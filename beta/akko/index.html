@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akko through time: terrain test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<style>
+:root{
+  /* Layout: the map is the whole screen; title, card and time slider float over it. */
+  --paper:#f2e9d6;
+  --ink:#2c2924;
+  --ink-soft:#6b6253;
+  --accent:#2e4a7a;
+  --panel:rgba(251,247,238,.95);
+  --rule:rgba(44,41,36,.16);
+  --display:"Spectral", Georgia, "Times New Roman", serif;
+  --body:"Figtree", "Segoe UI", system-ui, sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.45}
+.app{position:relative;height:100%;min-height:560px;overflow:hidden}
+#map{position:absolute;inset:0}
+
+/* markers */
+.site{display:flex;align-items:center;gap:6px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .7s ease}
+.site.on{opacity:1;pointer-events:auto}
+.site .dot{width:14px;height:14px;border-radius:50%;background:var(--panel);border:2.5px solid var(--accent);flex:none}
+.site .lbl{font-family:var(--display);font-size:15px;line-height:1.1;color:var(--ink);white-space:nowrap;text-shadow:0 0 3px #f2e9d6,0 0 3px #f2e9d6,0 0 6px #f2e9d6,0 0 6px #f2e9d6}
+.site.ruin .dot{border-color:var(--ink-soft);border-style:dotted;background:transparent}
+.site.ruin .lbl{color:var(--ink-soft);font-style:italic}
+.site.sel .dot{background:var(--accent)}
+.site:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.cityname{font-family:var(--display);font-weight:600;font-size:30px;color:var(--ink);white-space:nowrap;pointer-events:none;text-shadow:0 0 4px #e6efec,0 0 4px #e6efec,0 0 8px #e6efec;transition:opacity .45s ease}
+
+/* floating panels */
+.panel{position:absolute;z-index:2;background:var(--panel);border:1px solid var(--rule);border-radius:6px;box-shadow:0 6px 24px rgba(44,41,36,.12)}
+.title{top:16px;left:16px;padding:12px 16px;max-width:min(360px,calc(100% - 32px))}
+.title h1{font-family:var(--display);font-weight:600;font-size:22px;line-height:1.15;margin:0;text-wrap:balance}
+.title .tri{font-size:15px;color:var(--ink-soft);margin-top:2px}
+.title .mock{margin:8px 0 0;font-size:12.5px;color:var(--ink-soft);border-top:1px solid var(--rule);padding-top:8px}
+.title .mock b{color:var(--ink);font-weight:600}
+.title label{display:flex;gap:8px;align-items:center;margin-top:8px;font-size:13px;cursor:pointer}
+.title input[type=checkbox]{accent-color:var(--accent);width:15px;height:15px;margin:0}
+.linkbtn{all:unset;cursor:pointer;color:var(--accent);font-size:12.5px;text-decoration:underline;margin-top:6px;display:inline-block}
+.linkbtn[hidden]{display:none}
+.linkbtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.card{top:16px;right:56px;width:310px;max-height:calc(100% - 190px);overflow:auto;padding:14px 16px}
+.card .year{font-family:var(--display);font-size:34px;line-height:1;font-variant-numeric:tabular-nums}
+.card .period{font-weight:600;margin-top:6px}
+.card .ruler{display:flex;align-items:center;gap:8px;margin-top:4px;color:var(--ink-soft);font-size:14px}
+.swatch{width:14px;height:14px;border-radius:3px;border:1px solid var(--rule);flex:none;transition:background 1.1s ease}
+.card .note{margin:10px 0 0;font-size:14px}
+.card h2{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin:14px 0 6px;font-weight:600}
+.sites{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.sites button{all:unset;cursor:pointer;display:flex;gap:8px;align-items:baseline;width:100%;padding:4px 6px;border-radius:4px;font-size:14px;box-sizing:border-box}
+.sites button:hover,.sites button[aria-pressed="true"]{background:rgba(46,74,122,.10)}
+.sites button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.sites .d{width:8px;height:8px;border-radius:50%;border:2px solid var(--accent);flex:none;transform:translateY(-1px)}
+.sites .ruin .d{border-color:var(--ink-soft);border-style:dotted}
+.sites .ruin{color:var(--ink-soft);font-style:italic}
+.detail{margin-top:12px;border-top:1px solid var(--rule);padding-top:12px}
+.detail h3{font-family:var(--display);font-size:19px;margin:0 0 2px;font-weight:600}
+.detail .dates{font-size:13px;color:var(--ink-soft);font-variant-numeric:tabular-nums}
+.detail p{margin:8px 0 0;font-size:14px}
+.chip{display:inline-block;margin-top:8px;font-size:11.5px;font-weight:600;letter-spacing:.03em;padding:2px 8px;border-radius:999px;border:1px dashed var(--ink-soft);color:var(--ink-soft)}
+.detail .future{font-size:13px;color:var(--ink-soft);margin-top:10px;padding:8px 10px;background:rgba(44,41,36,.05);border-radius:4px}
+
+.time{left:16px;right:16px;bottom:34px;padding:10px 16px 8px}
+.time .row{display:flex;align-items:center;gap:12px}
+.play{all:unset;cursor:pointer;flex:none;font-size:13px;font-weight:600;color:var(--accent);padding:6px 12px;border:1.5px solid var(--accent);border-radius:999px;min-width:132px;text-align:center}
+.play:hover{background:rgba(46,74,122,.08)}
+.play:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+input[type=range]{-webkit-appearance:none;appearance:none;flex:1;min-width:0;height:28px;background:transparent;margin:0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:var(--ink-soft)}
+input[type=range]::-moz-range-track{height:4px;border-radius:2px;background:var(--ink-soft)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--accent);border:3px solid #fbf7ee;box-shadow:0 1px 5px rgba(0,0,0,.35);margin-top:-9px}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--accent);border:3px solid #fbf7ee;box-shadow:0 1px 5px rgba(0,0,0,.35)}
+input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.stops{display:flex;margin:2px 0 0 156px}
+.stops button{all:unset;cursor:pointer;flex:1 1 0;min-width:0;text-align:center;font-size:11.5px;line-height:1.2;color:var(--ink-soft);padding:6px 2px 4px;border-top:2px solid transparent;border-left:1px solid var(--rule)}
+.stops button:first-child{border-left-color:transparent}
+.stops button.on{color:var(--ink);font-weight:600;border-top-color:var(--accent)}
+.stops button:hover{color:var(--ink)}
+.stops button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+
+/* key dialog and error banner */
+.veil{position:absolute;inset:0;z-index:5;background:rgba(242,233,214,.86);display:flex;align-items:center;justify-content:center;padding:16px}
+.veil[hidden]{display:none}
+.keybox{background:#fbf7ee;border:1px solid var(--rule);border-radius:8px;box-shadow:0 10px 40px rgba(44,41,36,.2);padding:22px 24px;max-width:470px}
+.keybox h2{font-family:var(--display);font-size:22px;margin:0 0 8px;font-weight:600}
+.keybox p{margin:0 0 10px;font-size:14px}
+.keybox ol{margin:0 0 12px;padding-left:20px;font-size:14px}
+.keybox input{width:100%;font:inherit;padding:9px 10px;border:1.5px solid var(--ink-soft);border-radius:5px;background:#fff}
+.keybox input:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.keybox .go{all:unset;cursor:pointer;margin-top:12px;background:var(--accent);color:#fff;font-weight:600;padding:9px 18px;border-radius:999px}
+.keybox .go:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.keybox .small{font-size:12.5px;color:var(--ink-soft);margin:12px 0 0}
+.err{position:absolute;z-index:4;left:50%;transform:translateX(-50%);top:16px;background:#7a2e2e;color:#fff;padding:8px 14px;border-radius:6px;font-size:13.5px;max-width:min(520px,calc(100% - 32px))}
+.err[hidden]{display:none}
+
+@media (max-width:860px){
+  .stops button{font-size:0;padding:5px 0}
+  .stops button.on{font-size:11.5px;flex:0 0 auto;padding:5px 8px;white-space:nowrap}
+}
+@media (max-width:720px){
+  html,body{height:auto}
+  .app{height:auto;overflow:visible;display:flex;flex-direction:column;gap:12px;padding:0 0 16px}
+  #map{position:relative;inset:auto;height:auto;aspect-ratio:1/1}
+  .panel{position:relative;inset:auto;margin:0 16px;width:auto;max-width:none;max-height:none;box-shadow:none}
+  .title{order:-1;margin-top:16px}
+  .time{order:1}
+  .card{order:2}
+  .time .row{flex-wrap:wrap}
+  .stops{margin-left:0}
+}
+@media (prefers-reduced-motion:reduce){
+  .site,.cityname,.swatch{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="app">
+
+<div id="map" role="application" aria-label="Map of Akko and its bay, redrawn for the year chosen on the time slider"></div>
+
+<header class="panel title">
+  <h1>Akko through time</h1>
+  <div class="tri"><span lang="he" dir="rtl">עכו</span> · <span lang="ar" dir="rtl">عكّا</span> · Acre</div>
+  <p class="mock"><b>Terrain test.</b> The land is real. Outlines and site positions are hand-placed and approximate. Dates and descriptions are unverified placeholders; none of this is an anchor.</p>
+  <label for="modern"><input type="checkbox" id="modern"> Show today's roads and place names</label>
+  <button class="linkbtn" id="rekey" type="button" hidden>Change the Stadia key</button>
+</header>
+
+<aside class="panel card" aria-live="polite">
+  <div class="year" id="year"></div>
+  <div class="period" id="period"></div>
+  <div class="ruler"><span class="swatch" id="swatch"></span><span id="ruler"></span></div>
+  <p class="note" id="note"></p>
+  <h2>On the map in this year</h2>
+  <ul class="sites" id="sitelist"></ul>
+  <div class="detail" id="detail" hidden></div>
+</aside>
+
+<section class="panel time" aria-label="Time">
+  <div class="row">
+    <button class="play" id="play" type="button">Turn the periods</button>
+    <input type="range" id="t" min="0" max="13" step="0.002" value="8.5" aria-label="Year">
+  </div>
+  <div class="stops" id="stops"></div>
+</section>
+
+<div class="err" id="err" role="alert" hidden></div>
+
+<div class="veil" id="veil" hidden>
+  <form class="keybox" id="keyform">
+    <h2>One-time setup</h2>
+    <p>This page loads its terrain from Stadia Maps. Opened as a file on your computer, it needs your Stadia key.</p>
+    <ol>
+      <li>Sign in at stadiamaps.com and open the dashboard.</li>
+      <li>Click <b>Manage Properties</b>.</li>
+      <li>Under <b>Authentication Configuration</b>, generate an API key and copy it.</li>
+    </ol>
+    <label for="keyinput">Paste the key here</label>
+    <input id="keyinput" type="text" autocomplete="off" spellcheck="false" required>
+    <div><button class="go" id="gokey" type="button">Save and load the map</button></div>
+    <p class="small" id="keystatus" role="status"></p>
+    <p class="small">The key is kept in this browser only. It is written into no file.</p>
+  </form>
+</div>
+
+</div>
+
+<script>
+// ---------- Placeholder data. Every row would carry its source in the real atlas. ----------
+const STOPS = [
+  {name:"Middle Bronze", from:-2000, to:-1550, ruler:"Canaanite city-states", tint:"#d9c58f", note:"A fortified mound stands inland, east of the later city."},
+  {name:"Late Bronze",   from:-1550, to:-1200, ruler:"Egyptian New Kingdom", tint:"#e2b684", note:"The mound city sits inside Egypt's sphere in Canaan."},
+  {name:"Iron Age",      from:-1200, to:-539,  ruler:"Phoenician coast, Tyre's sphere", tint:"#cba3b3", note:"A Phoenician port town, still centred on the mound."},
+  {name:"Persian",       from:-539,  to:-332,  ruler:"Achaemenid Empire", tint:"#b9c79c", note:"Settlement starts to move down to the peninsula and its harbour."},
+  {name:"Hellenistic",   from:-332,  to:-63,   ruler:"Ptolemies, then Seleucids", tint:"#a7c4d2", note:"The city is refounded as Ptolemais and the mound empties."},
+  {name:"Roman",         from:-63,   to:324,   ruler:"Roman Empire", tint:"#d8a898", note:"A Roman colony spreads across the plain behind the harbour."},
+  {name:"Byzantine",     from:324,   to:638,   ruler:"Eastern Roman Empire", tint:"#c5b1d8", note:"A Christian city with its own bishop."},
+  {name:"Early Islamic", from:638,   to:1104,  ruler:"The caliphates", tint:"#a6cdb0", note:"The town contracts to the peninsula; the harbour is rebuilt."},
+  {name:"Crusader",      from:1104,  to:1291,  ruler:"Kingdom of Jerusalem", tint:"#e5c686", note:"The kingdom's chief port, and its capital after 1191."},
+  {name:"Mamluk",        from:1291,  to:1517,  ruler:"Mamluk Sultanate", tint:"#cdb8a2", note:"The city is razed in 1291 and lies largely in ruins."},
+  {name:"Ottoman",       from:1517,  to:1918,  ruler:"Ottoman Empire", tint:"#b5d0c1", note:"Rebuilt and walled in the eighteenth century."},
+  {name:"British Mandate",from:1918, to:1948,  ruler:"British Mandate for Palestine", tint:"#d8b4b4", note:"A new town grows north of the walls."},
+  {name:"State of Israel",from:1948, to:2026,  ruler:"State of Israel", tint:"#b4c6e0", note:"The modern city surrounds the walled Old City."}
+];
+
+const CITY_NAMES = [
+  {from:-500, to:-260, name:"Ake"},
+  {from:-260, to:638,  name:"Ptolemais"},
+  {from:638,  to:1104, name:"ʿAkkā"},
+  {from:1104, to:1291, name:"Acre"},
+  {from:1291, to:1918, name:"ʿAkkā"},
+  {from:1918, to:1948, name:"Acre"},
+  {from:1948, to:2027, name:"Akko · Acre"}
+];
+const CITY_LABEL_AT = [35.0638, 32.9212];
+
+function oval(cx, cy, rx, ry){
+  const r = [];
+  for (let i = 0; i <= 32; i++){ const a = i / 32 * 2 * Math.PI; r.push([cx + rx * Math.cos(a), cy + ry * Math.sin(a)]); }
+  return r;
+}
+const OLD  = [[35.0668,32.9246],[35.0738,32.9243],[35.0746,32.9205],[35.0728,32.9183],[35.0692,32.9174],[35.0656,32.9186],[35.0652,32.9216],[35.0668,32.9246]];
+const EXTENTS = [
+  {cls:"walled", from:-2000, to:-200, ring:oval(35.0878, 32.9213, 0.0023, 0.0016)},
+  {cls:"town",   from:-500,  to:-260, ring:[[35.0680,32.9232],[35.0735,32.9230],[35.0738,32.9200],[35.0720,32.9185],[35.0692,32.9178],[35.0665,32.9190],[35.0680,32.9232]]},
+  {cls:"town",   from:-260,  to:638,  ring:[[35.0668,32.9262],[35.0790,32.9275],[35.0855,32.9255],[35.0860,32.9200],[35.0790,32.9185],[35.0728,32.9183],[35.0692,32.9174],[35.0656,32.9186],[35.0652,32.9216],[35.0668,32.9262]]},
+  {cls:"town",   from:638,   to:1104, ring:OLD},
+  {cls:"walled", from:1104,  to:1291, ring:[[35.0668,32.9246],[35.0775,32.9248],[35.0780,32.9200],[35.0728,32.9183],[35.0692,32.9174],[35.0656,32.9186],[35.0652,32.9216],[35.0668,32.9246]]},
+  {cls:"walled", from:1200,  to:1291, ring:[[35.0672,32.9300],[35.0760,32.9296],[35.0775,32.9248],[35.0668,32.9246],[35.0672,32.9300]]},
+  {cls:"sprawl", from:1291,  to:1750, ring:OLD},
+  {cls:"town",   from:1291,  to:1750, ring:[[35.0700,32.9205],[35.0730,32.9205],[35.0728,32.9186],[35.0702,32.9182],[35.0700,32.9205]]},
+  {cls:"walled", from:1750,  to:2027, ring:OLD},
+  {cls:"town",   from:1920,  to:1948, ring:[[35.0672,32.9300],[35.0800,32.9305],[35.0805,32.9250],[35.0738,32.9243],[35.0668,32.9246],[35.0672,32.9300]]},
+  {cls:"town",   from:1948,  to:2027, ring:[[35.0680,32.9440],[35.0850,32.9450],[35.0990,32.9400],[35.1000,32.9280],[35.0950,32.9190],[35.0830,32.9150],[35.0746,32.9205],[35.0738,32.9243],[35.0668,32.9246],[35.0680,32.9440]]}
+];
+const EXT_PAINT = {
+  walled:{fill:"#2c2924", fo:.26, line:"#2c2924", lw:2.4, lo:1},
+  town:  {fill:"#2c2924", fo:.20, line:"#2c2924", lw:1.2, lo:.6},
+  sprawl:{fill:"#2c2924", fo:.09, line:"#2c2924", lw:1,   lo:.35, dash:[3,3]}
+};
+
+const SITES = [
+  {id:"tel", at:[35.0878,32.9213], side:"left", phases:[
+    {from:-2000, to:-332, name:"Akko", state:"active", blurb:"The city itself: a walled mound above the river plain."},
+    {from:-332,  to:2027, name:"Tel Akko (old mound)", state:"ruin", blurb:"The abandoned mound of the earlier city."}
+  ]},
+  {id:"harbour", at:[35.0716,32.9189], side:"right", phases:[
+    {from:-500, to:1291, name:"Harbour", state:"active", blurb:"The anchorage on the sheltered south-east side of the peninsula."},
+    {from:1291, to:1750, name:"Harbour (silted)", state:"ruin", blurb:"Little used after the city's destruction."},
+    {from:1750, to:2027, name:"Harbour", state:"active", blurb:"Back in use with the Ottoman rebuilding."}
+  ]},
+  {id:"hosp", at:[35.0694,32.9236], side:"left", phases:[
+    {from:1135, to:1291, name:"Hospitaller compound", state:"active", blurb:"Headquarters of the Order of St John."},
+    {from:1291, to:1750, name:"Hospitaller ruins", state:"ruin", blurb:"Standing ruins, later buried under new building."},
+    {from:1750, to:1918, name:"Citadel", state:"active", blurb:"Ottoman citadel raised over the Crusader halls."},
+    {from:1918, to:1948, name:"Citadel (prison)", state:"active", blurb:"Used as a prison under the Mandate."},
+    {from:1948, to:2027, name:"Citadel and Knights' Halls", state:"active", blurb:"Excavated and open to visitors."}
+  ]},
+  {id:"templar", at:[35.0662,32.9192], side:"left", phases:[
+    {from:1191, to:1291, name:"Templar fortress", state:"active", blurb:"The Templars' stronghold at the tip of the peninsula."},
+    {from:1291, to:2027, name:"Templar fortress (lost)", state:"ruin", blurb:"Destroyed; its remains lie partly under the sea."}
+  ]},
+  {id:"mont", at:[35.0715,32.9275], side:"right", phases:[
+    {from:1200, to:1291, name:"Montmusard", state:"active", blurb:"A walled northern suburb added as the city grew."}
+  ]},
+  {id:"jazzar", at:[35.0708,32.9227], side:"right", phases:[
+    {from:1781, to:2027, name:"Al-Jazzar Mosque", state:"active", blurb:"The city's main mosque, built by its governor."}
+  ]},
+  {id:"khan", at:[35.0696,32.9198], side:"right", phases:[
+    {from:1784, to:2027, name:"Khan al-ʿUmdan", state:"active", blurb:"A merchants' inn beside the harbour."}
+  ]},
+  {id:"newtown", at:[35.0755,32.9285], side:"right", phases:[
+    {from:1920, to:2027, name:"New town", state:"active", blurb:"Streets laid out beyond the walls."}
+  ]}
+];
+
+// ---------- helpers ----------
+const $ = id => document.getElementById(id);
+const fmt = y => y < 0 ? (-y) + " BCE" : y + " CE";
+const span = (a,b) => fmt(a) + " to " + (b >= 2026 ? "today" : fmt(b));
+const phaseAt = (site, y) => site.phases.find(p => y >= p.from && y < p.to);
+function showErr(msg){ const e = $("err"); e.textContent = msg; e.hidden = false; }
+
+// ---------- Stadia key: needed only when the page is opened as a file ----------
+const host = location.hostname;
+const needsKey = location.protocol === "file:" || host === "";
+let apiKey = "";
+function readKey(){ try { return localStorage.getItem("stadiaKey") || ""; } catch(e){ return ""; } }
+function saveKey(k){ try { localStorage.setItem("stadiaKey", k); } catch(e){} }
+
+// ---------- slider DOM ----------
+STOPS.forEach((s, i) => {
+  const b = document.createElement("button");
+  b.type = "button"; b.textContent = s.name; b.title = s.name + ", " + span(s.from, s.to);
+  b.addEventListener("click", () => { stopPlay(); slider.value = i + 0.5; update(); });
+  $("stops").appendChild(b);
+});
+const slider = $("t");
+let selected = null, lastSig = "", lastStop = -1, lastCity = null, timer = null;
+let map = null, ready = false, hiddenModern = [];
+const siteEls = {}; let cityEl = null;
+
+function yearOf(v){
+  const i = Math.min(Math.floor(v), STOPS.length - 1), f = v - i, s = STOPS[i];
+  return {i, year: Math.min(Math.round(s.from + f * (s.to - s.from)), 2026)};
+}
+
+function update(){
+  const {i, year} = yearOf(parseFloat(slider.value));
+  const stop = STOPS[i];
+  $("year").textContent = year === 0 ? "1 CE" : fmt(year);
+  slider.setAttribute("aria-valuetext", fmt(year) + ", " + stop.name);
+
+  if (i !== lastStop){
+    lastStop = i;
+    $("period").textContent = stop.name + " period";
+    $("ruler").textContent = stop.ruler;
+    $("note").textContent = stop.note;
+    $("swatch").style.background = stop.tint;
+    [...$("stops").children].forEach((b, k) => b.classList.toggle("on", k === i));
+    if (ready && map.getLayer("wash")) map.setPaintProperty("wash", "fill-color", stop.tint);
+  }
+
+  if (ready){
+    EXTENTS.forEach((e, k) => {
+      const on = year >= e.from && year < e.to, p = EXT_PAINT[e.cls];
+      if (e.on === on) return; e.on = on;
+      map.setPaintProperty("ext-f-" + k, "fill-opacity", on ? p.fo : 0);
+      map.setPaintProperty("ext-l-" + k, "line-opacity", on ? p.lo : 0);
+    });
+  }
+
+  const cn = CITY_NAMES.find(c => year >= c.from && year < c.to);
+  const cname = cn ? cn.name : "";
+  if (cityEl && cname !== lastCity){
+    lastCity = cname;
+    cityEl.style.opacity = 0;
+    setTimeout(() => { cityEl.textContent = cname; cityEl.style.opacity = 1; }, 180);
+  }
+
+  const visible = [];
+  SITES.forEach(s => {
+    const p = phaseAt(s, year), el = siteEls[s.id];
+    if (el){
+      el.classList.toggle("on", !!p);
+      el.tabIndex = p ? 0 : -1;
+      if (p){
+        el.querySelector(".lbl").textContent = p.name;
+        el.classList.toggle("ruin", p.state === "ruin");
+        el.setAttribute("aria-label", p.name);
+      }
+      el.classList.toggle("sel", selected === s.id && !!p);
+    }
+    if (p) visible.push({s, p});
+  });
+
+  const sig = visible.map(v => v.s.id + v.p.name).join("|") + "#" + selected;
+  if (sig !== lastSig){
+    lastSig = sig;
+    const ul = $("sitelist"); ul.textContent = "";
+    visible.forEach(({s, p}) => {
+      const li = document.createElement("li"), b = document.createElement("button");
+      b.type = "button"; b.className = p.state === "ruin" ? "ruin" : "";
+      b.setAttribute("aria-pressed", selected === s.id ? "true" : "false");
+      const d = document.createElement("span"); d.className = "d";
+      const n = document.createElement("span"); n.textContent = p.name;
+      b.append(d, n); b.addEventListener("click", () => select(s.id, true));
+      li.appendChild(b); ul.appendChild(li);
+    });
+    renderDetail(year);
+  }
+}
+
+function select(id, fly){
+  selected = selected === id ? null : id;
+  if (selected && fly && ready){
+    const s = SITES.find(x => x.id === id);
+    map.flyTo({center: s.at, zoom: Math.max(map.getZoom(), 15.2), speed: 0.6, curve: 1.4, essential: true});
+  }
+  lastSig = ""; update();
+}
+
+function renderDetail(year){
+  const box = $("detail");
+  if (!selected){ box.hidden = true; return; }
+  const s = SITES.find(x => x.id === selected), p = phaseAt(s, year);
+  box.hidden = false; box.textContent = "";
+  const h = document.createElement("h3"), d = document.createElement("div"), b = document.createElement("p");
+  d.className = "dates";
+  if (p){
+    h.textContent = p.name; d.textContent = span(p.from, p.to); b.textContent = p.blurb;
+  } else {
+    const first = s.phases[0];
+    h.textContent = first.name;
+    d.textContent = "Absent in " + fmt(year);
+    b.textContent = year < first.from ? "It appears on the map from " + fmt(first.from) + "." : "It has left the map by this year.";
+  }
+  const chip = document.createElement("span"); chip.className = "chip"; chip.textContent = "Placeholder · unverified";
+  const f = document.createElement("div"); f.className = "future";
+  f.textContent = "A finished card shows the quoted source, its citation and the original-language text here. One click further gives the note on why this reading was chosen, and a link to suggest a correction.";
+  box.append(h, d, b, chip, f);
+}
+
+// ---------- play ----------
+function stopPlay(){ if (timer){ clearInterval(timer); timer = null; $("play").textContent = "Turn the periods"; } }
+$("play").addEventListener("click", () => {
+  if (timer){ stopPlay(); return; }
+  if (parseFloat(slider.value) >= 12.99) slider.value = 0;
+  $("play").textContent = "Pause";
+  timer = setInterval(() => {
+    const v = parseFloat(slider.value) + 0.012;
+    if (v >= 13){ slider.value = 13; update(); stopPlay(); return; }
+    slider.value = v; update();
+  }, 40);
+});
+slider.addEventListener("input", () => { stopPlay(); update(); });
+
+// ---------- map ----------
+const MODERN = /transport|road|rail|street|highway|aeroway|airport|building|boundary|admin|poi|place|housenumber|bridge|tunnel|aerialway|ferry|path|pier|landuse|residential|urban|industrial|commercial|label|shield/i;
+
+function setModern(show){
+  hiddenModern.forEach(id => { if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", show ? "visible" : "none"); });
+}
+
+function startMap(){
+  if (typeof maplibregl === "undefined"){ showErr("The map library did not load. Check the internet connection and reload."); return; }
+  let styleUrl = "https://tiles.stadiamaps.com/styles/stamen_terrain.json";
+  if (apiKey) styleUrl += "?api_key=" + encodeURIComponent(apiKey);
+  if (window.ATLAS_TEST_STYLE) styleUrl = window.ATLAS_TEST_STYLE;
+
+  map = new maplibregl.Map({
+    container: "map",
+    style: styleUrl,
+    center: [35.0775, 32.9225],
+    zoom: 14.1,
+    minZoom: 9, maxZoom: 17.5,
+    maxBounds: [[34.6, 32.55], [35.6, 33.3]],
+    transformRequest: (url) => {
+      if (apiKey && /stadiamaps\.com/.test(url) && !/[?&]api_key=/.test(url)){
+        return {url: url + (url.includes("?") ? "&" : "?") + "api_key=" + encodeURIComponent(apiKey)};
+      }
+    }
+  });
+  map.addControl(new maplibregl.NavigationControl({showCompass:false}), "top-right");
+  map.addControl(new maplibregl.ScaleControl({unit:"metric"}), "bottom-left");
+
+  let failed = false;
+  map.on("error", (e) => {
+    if (failed || ready) return;
+    const st = e && e.error && e.error.status;
+    failed = true;
+    showErr(st === 401 || st === 403
+      ? "Stadia Maps refused the key. Use “Change the Stadia key” and paste it again."
+      : "The terrain could not be loaded. Check the internet connection and reload.");
+  });
+
+  map.on("load", () => {
+    const layers = map.getStyle().layers;
+    // Hide today's roads, buildings and labels; keep land, relief and water.
+    layers.forEach(l => {
+      const sl = l["source-layer"] || "";
+      if (l.type === "symbol" || MODERN.test(sl) || (l.type !== "raster" && l.type !== "hillshade" && l.type !== "background" && MODERN.test(l.id))){
+        hiddenModern.push(l.id);
+      }
+    });
+    setModern($("modern").checked);
+
+    // Our layers go just beneath the water, so the coast trims them.
+    const water = layers.find(l => /water|ocean|sea/i.test(l["source-layer"] || "") && l.type === "fill")
+               || layers.find(l => /water|ocean/i.test(l.id) && l.type === "fill");
+    const before = water ? water.id : undefined;
+
+    map.addSource("wash", {type:"geojson", data:{type:"Feature", properties:{}, geometry:{type:"Polygon", coordinates:[[[34,32],[36.5,32],[36.5,34],[34,34],[34,32]]]}}});
+    map.addLayer({id:"wash", type:"fill", source:"wash",
+      paint:{"fill-color": STOPS[Math.max(lastStop,0)].tint, "fill-opacity": water ? .34 : .2, "fill-color-transition":{duration:1100}}}, before);
+
+    EXTENTS.forEach((e, k) => {
+      const p = EXT_PAINT[e.cls];
+      map.addSource("ext-" + k, {type:"geojson", data:{type:"Feature", properties:{}, geometry:{type:"Polygon", coordinates:[e.ring]}}});
+      map.addLayer({id:"ext-f-" + k, type:"fill", source:"ext-" + k,
+        paint:{"fill-color":p.fill, "fill-opacity":0, "fill-opacity-transition":{duration:900}}}, before);
+      const lp = {"line-color":p.line, "line-width":p.lw, "line-opacity":0, "line-opacity-transition":{duration:900}};
+      if (p.dash) lp["line-dasharray"] = p.dash;
+      map.addLayer({id:"ext-l-" + k, type:"line", source:"ext-" + k, layout:{"line-join":"round"}, paint:lp}, before);
+    });
+
+    SITES.forEach(s => {
+      const el = document.createElement("div");
+      el.className = "site"; el.setAttribute("role", "button");
+      const dot = document.createElement("span"); dot.className = "dot";
+      const lbl = document.createElement("span"); lbl.className = "lbl";
+      if (s.side === "left"){ el.append(lbl, dot); } else { el.append(dot, lbl); }
+      el.addEventListener("click", (ev) => { ev.stopPropagation(); select(s.id, false); });
+      el.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " "){ ev.preventDefault(); select(s.id, false); } });
+      const wrap = document.createElement("div"); wrap.appendChild(el);
+      new maplibregl.Marker({element: wrap, anchor: s.side === "left" ? "right" : "left", offset: [s.side === "left" ? 7 : -7, 0]}).setLngLat(s.at).addTo(map);
+      siteEls[s.id] = el;
+    });
+    cityEl = document.createElement("div"); cityEl.className = "cityname";
+    const cwrap = document.createElement("div"); cwrap.style.pointerEvents = "none"; cwrap.appendChild(cityEl);
+    new maplibregl.Marker({element: cwrap, anchor: "right"}).setLngLat(CITY_LABEL_AT).addTo(map);
+
+    ready = true; $("err").hidden = true;
+    lastStop = -1; lastSig = ""; lastCity = null;
+    update();
+  });
+}
+
+$("modern").addEventListener("change", e => { if (ready) setModern(e.target.checked); });
+$("rekey").addEventListener("click", () => { $("keyinput").value = ""; $("veil").hidden = false; $("keyinput").focus(); });
+function useKey(){
+  const k = $("keyinput").value.trim();
+  if (!k){ $("keystatus").textContent = "Paste the key into the box first."; return; }
+  $("keystatus").textContent = "Loading the map…";
+  saveKey(k); apiKey = k;
+  if (map){ try { map.remove(); } catch(err){} map = null; ready = false; hiddenModern = []; EXTENTS.forEach(e => delete e.on); }
+  $("err").hidden = true; $("veil").hidden = true;
+  startMap();
+}
+$("gokey").addEventListener("click", useKey);
+$("keyform").addEventListener("submit", e => { e.preventDefault(); useKey(); });
+
+update();
+if (needsKey){
+  $("rekey").hidden = false;
+  apiKey = readKey();
+  if (apiKey) startMap(); else { $("veil").hidden = false; $("keyinput").focus(); }
+} else {
+  startMap();
+}
+</script>
+</body>
+</html>
