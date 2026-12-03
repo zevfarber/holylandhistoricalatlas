@@ -227,7 +227,7 @@ const EXTENTS = [
   {cls:"town",   from:1948,  to:2027, ring:[[35.0680,32.9440],[35.0850,32.9450],[35.0990,32.9400],[35.1000,32.9280],[35.0950,32.9190],[35.0830,32.9150],[35.0746,32.9205],[35.0738,32.9243],[35.0668,32.9246],[35.0680,32.9440]]}
 ];
 const EXT_PAINT = {
-  walled:{fill:"#2c2924", fo:.26, line:"#2c2924", lw:2.4, lo:1},
+  walled:{fill:"#2c2924", fo:.22, line:"#4a4036", lw:1.6, lo:.9},
   town:  {fill:"#2c2924", fo:.20, line:"#2c2924", lw:1.2, lo:.6},
   sprawl:{fill:"#2c2924", fo:.09, line:"#2c2924", lw:1,   lo:.35, dash:[3,3]}
 };
@@ -237,12 +237,12 @@ const SITES = [
     {from:-2000, to:-332, name:"Akko", state:"active", blurb:"The city itself: a walled mound above the river plain."},
     {from:-332,  to:2027, name:"Tel Akko (old mound)", state:"ruin", blurb:"The abandoned mound of the earlier city."}
   ]},
-  {id:"harbour", at:[35.0716,32.9189], side:"right", phases:[
+  {id:"harbour", at:[35.0705,32.9195], side:"right", phases:[
     {from:-500, to:1291, name:"Harbour", state:"active", blurb:"The anchorage on the sheltered south-east side of the peninsula."},
     {from:1291, to:1750, name:"Harbour (silted)", state:"ruin", blurb:"Little used after the city's destruction."},
     {from:1750, to:2027, name:"Harbour", state:"active", blurb:"Back in use with the Ottoman rebuilding."}
   ]},
-  {id:"hosp", at:[35.0694,32.9236], side:"left", phases:[
+  {id:"hosp", at:[35.0703,32.9236], side:"left", phases:[
     {from:1135, to:1291, name:"Hospitaller compound", state:"active", blurb:"Headquarters of the Order of St John."},
     {from:1291, to:1750, name:"Hospitaller ruins", state:"ruin", blurb:"Standing ruins, later buried under new building."},
     {from:1750, to:1918, name:"Citadel", state:"active", blurb:"Ottoman citadel raised over the Crusader halls."},
@@ -260,7 +260,7 @@ const SITES = [
     {from:1781, to:2027, name:"Al-Jazzar Mosque", state:"active", blurb:"The city's main mosque, built by its governor."}
   ]},
   {id:"khan", at:[35.0696,32.9198], side:"right", phases:[
-    {from:1784, to:2027, name:"Khan al-ʿUmdan", state:"active", blurb:"A merchants' inn beside the harbour."}
+    {from:1784, to:2027, name:"Khan al-Umdan", state:"active", blurb:"A merchants' inn beside the harbour."}
   ]},
   {id:"newtown", at:[35.0755,32.9285], side:"right", phases:[
     {from:1920, to:2027, name:"New town", state:"active", blurb:"Streets laid out beyond the walls."}
@@ -457,6 +457,16 @@ function startMap(){
       }
     });
     setModern($("modern").checked);
+
+    // Keep only natural water and ground cover: rivers and streams, sand and rock.
+    const setF = (id, f) => { if (map.getLayer(id)) map.setFilter(id, f); };
+    const rivers = ["match", ["get","class"], ["river","stream"], true, false];
+    ["waterway","waterway-shadow","waterway_outer_glow"].forEach(id => setF(id, rivers));
+    const ground = ["match", ["get","class"], ["sand","rock","wetland"], true, false];
+    ["landcover","landcover_outer_glow","landcover_outer_glow_2x"].forEach(id => setF(id, ground));
+    setF("landcover-low", ["step", ["zoom"], ["!=", ["get","class"], "urban"], 12, false]);
+    ["landcover-low_outer_glow","landcover-low_outer_glow_2x"].forEach(id => setF(id, ["!=", ["get","class"], "urban"]));
+    if (map.getLayer("nature-reserve")) map.setLayoutProperty("nature-reserve", "visibility", "none");
 
     // Our layers go just beneath the water, so the coast trims them.
     const water = layers.find(l => /water|ocean|sea/i.test(l["source-layer"] || "") && l.type === "fill")
