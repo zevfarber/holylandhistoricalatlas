@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <title>Akko through time: terrain test</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
@@ -442,7 +443,7 @@ function startMap(){
     const st = e && e.error && e.error.status;
     failed = true;
     showErr(st === 401 || st === 403
-      ? "Stadia Maps refused the key. Use “Change the Stadia key” and paste it again."
+      ? (needsKey ? "Stadia Maps refused the key. Use “Change the Stadia key” and paste it again." : "Stadia Maps does not recognise this website yet. Its address needs adding in the Stadia dashboard.")
       : "The terrain could not be loaded. Check the internet connection and reload.");
   });
 
