@@ -94,6 +94,7 @@ ol.names{margin:10px 0 0;padding-left:18px;font-size:13px;display:flex;flex-dire
 .anchor details ul{margin:6px 0 0;padding-left:18px}
 .anchor details .label{margin-top:8px}
 .anchor details p{margin:2px 0 0;font-size:13px}
+.anchor .piece{margin-top:10px;padding-top:10px;border-top:1px solid rgba(46,74,122,.18)}
 .anchor .fix{display:inline-block;margin-top:8px;font-size:12.5px;color:var(--accent)}
 .detail .future{font-size:13px;color:var(--ink-soft);margin-top:10px;padding:8px 10px;background:rgba(44,41,36,.05);border-radius:4px}
 
@@ -446,9 +447,8 @@ function renderNames(box){
   box.append(wrap);
 }
 
-function anchorBlock(a){
-  const wrap = el("div", "anchor");
-  wrap.append(el("div", "label", "Anchor"));
+// An anchor may carry further pieces of evidence in a.also: [{photo, quote, rtl, trans, transNote, where}], shown side by side.
+function evidence(wrap, a){
   if (a.photo){
     const f = el("figure", "photo"), im = document.createElement("img");
     im.src = a.photo.src; im.alt = "Photo: " + a.photo.caption; im.loading = "lazy"; f.append(im);
@@ -466,6 +466,13 @@ function anchorBlock(a){
     wrap.append(el("div", "imgslot", a.image || a.what));
   }
   if (a.where) wrap.append(el("div", "where", a.where));
+}
+
+function anchorBlock(a){
+  const wrap = el("div", "anchor"), also = a.also || [];
+  wrap.append(el("div", "label", also.length ? "Anchors" : "Anchor"));
+  evidence(wrap, a);
+  also.forEach(x => { const piece = el("div", "piece"); evidence(piece, x); wrap.append(piece); });
   const det = el("details", "more"); det.append(el("summary", null, "Read more"));
   const ul = el("ul"); (a.more || []).filter(Boolean).forEach(m => ul.append(el("li", null, m))); det.append(ul);
   if (a.alt){ det.append(el("div", "label", a.contested ? "Contested: how this is told" : "Alternatives")); det.append(el("p", null, a.alt)); }
