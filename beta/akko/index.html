@@ -82,6 +82,10 @@ ol.names{margin:10px 0 0;padding-left:18px;font-size:13px;display:flex;flex-dire
 .anchor{margin-top:12px;padding:10px 12px;border-left:3px solid var(--accent);background:rgba(46,74,122,.05);border-radius:0 4px 4px 0;font-size:13.5px}
 .anchor .label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);font-weight:600;margin:0 0 6px}
 .anchor .imgslot{border:1.5px dashed var(--ink-soft);border-radius:4px;padding:18px 10px;text-align:center;color:var(--ink-soft);font-size:12.5px;background:rgba(255,255,255,.5)}
+.anchor .photo{margin:0 0 8px}
+.anchor .photo img{display:block;width:100%;max-height:220px;object-fit:contain;background:#e9e4da;border-radius:3px}
+.anchor .photo figcaption{font-size:12px;color:var(--ink-soft);margin-top:4px}
+.anchor .photo a{color:var(--accent)}
 .anchor .quote{margin:0;font-family:var(--display);font-size:15px}
 .anchor .quote .trans{font-family:inherit;color:var(--ink-soft);font-size:13.5px}
 .anchor .where{margin-top:6px;font-size:12.5px;color:var(--ink-soft)}
@@ -154,7 +158,7 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:2
 <header class="panel title">
   <h1>Akko through time</h1>
   <div class="tri"><span lang="he" dir="rtl">עכו</span> · <span lang="ar" dir="rtl">عكّا</span> · Acre</div>
-  <p class="mock"><b>Terrain test.</b> The land is real. Outlines and site positions are hand-placed and approximate. Each period now has one anchor (see “How we know”); the other dates and descriptions are still placeholders.</p>
+  <p class="mock"><b>Terrain test.</b> The land is real. Outlines and site positions are hand-placed and approximate. Click a spot on the map to see its anchor: the evidence behind it. Anything not anchored is still a placeholder.</p>
   <button class="linkbtn" id="namesbtn" type="button">The history of the name</button>
   <label for="modern"><input type="checkbox" id="modern"> Show today's roads and place names</label>
   <button class="linkbtn" id="rekey" type="button" hidden>Change the Stadia key</button>
@@ -165,7 +169,6 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:2
   <div class="period" id="period"></div>
   <div class="ruler"><span class="swatch" id="swatch"></span><span id="ruler"></span></div>
   <p class="note" id="note"></p>
-  <button class="linkbtn" id="howbtn" type="button">How we know: the anchor for this period</button>
   <h2>On the map in this year</h2>
   <ul class="sites" id="sitelist"></ul>
   <div class="detail" id="detail" hidden></div>
@@ -222,73 +225,65 @@ const STOPS = [
 // The bar for each period: anchor that the city existed then, where it stood, and who ruled it. Nothing more for now.
 // status "checked" = the editor has checked the claim against the source; "draft" = source found and named, not yet checked.
 const PERIOD_ANCHORS = [
-  {status:"checked", claim:"Akko was already a fortified city, on the mound east of today's Old City (Tel Akko), defended by a massive earthen rampart, at least on the north.",
-   image:"Photo to come: the Middle Bronze rampart, still visible in the mound.", where:"Tel Akko, in place. Excavated remains.",
+  {site:"tel", photo:{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Tel_Akko_July_2011_%282%29.JPG/960px-Tel_Akko_July_2011_%282%29.JPG", caption:"Tel Akko today: the mound's steep slope, seen from the park below. A photo of the rampart itself is still to come.", credit:"Hanay, CC BY-SA 3.0", href:"https://commons.wikimedia.org/wiki/File:Tel_Akko_July_2011_(2).JPG"}, status:"checked", claim:"Akko was already a fortified city, on the mound east of today's Old City (Tel Akko), defended by a massive earthen rampart, at least on the north.",
+   where:"Tel Akko, in place. Excavated remains.",
    more:["M. Dothan, ‘Acco’, NEAEHL vol. 1 (1993), pp. 17–20.", "M. Artzy et al., ‘The Effects of Coastline and River Changes on Anchorages, Harbours, and Habitation Patterns: the case of Akko’, in S. Demesticha & L. Blue (eds), Under the Mediterranean I (Sidestone, dated 2020, issued 2021), pp. 267–278, at p. 268: in the north the rampart reached over 25 m high and 60 m wide.", "The name: Egyptian Execration Texts of the 19th–18th c. BCE curse ‘the prince of ʿkj’ (G. Posener, Princes et pays d’Asie et de Nubie, 1940, E 49, p. 87). Posener calls the reading likely but not certain."],
    alt:"The rampart was long drawn as a ring; Artzy et al. (p. 268) say it ‘did not surround the site’ and was not oval. In Middle Bronze IIB–C the city seems to have shrunk to the acropolis (Dothan, pp. 19–20)."},
-  {status:"draft", claim:"Akko was a city-state under Egypt. Its ruler, Satatna, wrote to Pharaoh calling himself the ruler of Akka and Pharaoh's servant.",
+  {site:"tel", status:"draft", claim:"Akko was a city-state under Egypt. Its ruler, Satatna, wrote to Pharaoh calling himself the ruler of Akka and Pharaoh's servant.",
    quote:"lú iri ak-ka^ki ARAD₂-ka", trans:"the man of the city of Akka, your servant", transNote:"word-for-word gloss",
    where:"Amarna letter EA 233, obverse line 5. Clay tablet found at el-Amarna, Egypt; Egyptian Museum, Cairo (CM 04767). Transliteration: CDLI P270996.",
    more:["EA 234 (Berlin, VAT 1641), from the same ruler: ‘Look, Akka is like the city of Magdalu in Egypt’ (rev. 12–14).", "EA 8 (Berlin, VAT 152): the king of Babylon complains that men of ‘Šutatna son of Šaratum of Akka’ killed his merchants in Canaan.", "W. L. Moran, The Amarna Letters (1992), EA 233–235.", "Where: the Late Bronze city is on the same mound (Dothan, NEAEHL vol. 1, pp. 16–20; to check).", "Akka is also no. 47 in Thutmose III's list of Canaanite towns at Karnak."],
    alt:"Whether Šutatna (EA 8), Satatna (EA 233–234) and Zitatna (EA 235) are one man, or father and son, is debated."},
-  {status:"draft", claim:"In 701 BCE Akko was one of the walled cities of Lulî, king of Sidon, that submitted to Sennacherib of Assyria.",
+  {site:"tel", photo:{src:"https://upload.wikimedia.org/wikipedia/commons/7/75/Taylor_Prism%2C_British_Museum.jpg", caption:"The Taylor Prism, one of the copies of Sennacherib's annals that name Akko.", credit:"Gary Todd, CC0", href:"https://commons.wikimedia.org/wiki/File:Taylor_Prism,_British_Museum.jpg"}, status:"draft", claim:"In 701 BCE Akko was one of the walled cities of Lulî, king of Sidon, that submitted to Sennacherib of Assyria.",
    quote:"URU.ú-šu-ú URU.ak-zi-bi URU.ak-ku-ú", trans:"Ušû, Akzibu, (and) Acco",
    where:"Sennacherib's annals, col. ii line 43, the end of a list of Lulî's cities, which ‘bowed down at my feet’. Clay prisms from Nineveh: the Oriental Institute Prism (Chicago, OIM A 2793) and the Taylor Prism (British Museum, BM 91032).",
    more:["A. K. Grayson & J. Novotny, The Royal Inscriptions of Sennacherib, RINAP 3/1 (2012), text 22 ii 43; online at ORACC (Q003496).", "The earliest copy, closest to the event: the Rassam Cylinder (700 BCE), RINAP 3/1 text 4, line 33.", "Where: the Iron Age city is still on the mound (Dothan, NEAEHL vol. 1; to check)."],
    alt:"Older translations render the name as Acre (e.g. Cogan)."},
-  {status:"draft", claim:"Under Persian rule, Akē was where the Persian army gathered for its campaign against Egypt, in the 370s BCE.",
+  {site:"tel", status:"draft", claim:"Under Persian rule, Akē was where the Persian army gathered for its campaign against Egypt, in the 370s BCE.",
    quote:"τῆς δὲ τῶν Περσῶν δυνάμεως ἀθροισθείσης εἰς πόλιν Ἄκην, ἠριθμήθησαν τῶν μὲν βαρβάρων εἴκοσι μυριάδες, ὧν ἦρχε Φαρνάβαζος", trans:"When the Persian army had assembled at the city of Acê it numbered two hundred thousand barbarians under the command of Pharnabazus",
    where:"Diodorus Siculus, Library of History 15.41.3 (written 1st c. BCE), under the archon year 374/3 BCE. Translation: C. L. Sherman, Loeb Classical Library vol. 7 (1952).",
    more:["Where: the city is still on the mound; the move to the peninsula comes in the 3rd–early 2nd c. BCE (Artzy et al., p. 268)."],
    alt:"Diodorus wrote three centuries later and his army sizes are usually inflated; the anchor here is the place, not the number."},
-  {status:"draft", claim:"Now called Ptolemais, the city was a royal meeting place: around 150 BCE Ptolemy VI of Egypt married his daughter to the Seleucid king Alexander Balas there.",
+  {site:"town", photo:{src:"https://upload.wikimedia.org/wikipedia/commons/5/56/Coin_of_Demetrius_II_Nicator%2C_Ptolemais_in_Phoenicia_mint.jpg", caption:"A coin of the Seleucid king Demetrius II, struck at the royal mint of Ptolemais.", credit:"Classical Numismatic Group, public domain", href:"https://commons.wikimedia.org/wiki/File:Coin_of_Demetrius_II_Nicator,_Ptolemais_in_Phoenicia_mint.jpg"}, status:"draft", claim:"Now called Ptolemais, the city was a royal meeting place: around 150 BCE Ptolemy VI of Egypt married his daughter to the Seleucid king Alexander Balas there.",
    quote:"καὶ εἰσῆλθον εἰς Πτολεμαΐδα ἔτους δευτέρου καὶ ἑξηκοστοῦ καὶ ἑκατοστοῦ … καὶ ἐποίησε τὸν γάμον αὐτῆς ἐν Πτολεμαΐδι", trans:"they came unto Ptolemais in the hundred threescore and second year … and celebrated her marriage at Ptolemais",
    where:"1 Maccabees 10:57–58 (written late 2nd c. BCE). Greek: Brenton's edition (1851); English: King James Apocrypha. Year 162 of the Seleucid era is 151/150 BCE.",
    more:["Seleucid rule: Polybius 5.61–62 has Antiochus III take Ptolemais in 219 BCE, for a time; 2 Maccabees 13:24–25 has a Seleucid governor ‘from Ptolemais’ in 163/2 BCE.", "Where: in this period the town moves from the mound to the peninsula (Artzy et al., p. 268)."],
    alt:"The usual date of about 200 BCE for the final Seleucid takeover is a scholarly inference from the battle of Panium; no ancient text names Ptolemais then."},
-  {status:"draft", claim:"Under Claudius the city became a Roman colony.",
+  {site:"town", photo:{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Monnaie_-_Bronze%2C_Ak%C3%A9_-_btv1b85363780_%281_of_2%29.jpg/960px-Monnaie_-_Bronze%2C_Ak%C3%A9_-_btv1b85363780_%281_of_2%29.jpg", caption:"A bronze coin of Ptolemais under Nero (Bibliothèque nationale de France). The reverse shows a man ploughing with oxen, the usual image of a colony's founding; legend still to read.", credit:"BnF, public domain", href:"https://commons.wikimedia.org/wiki/File:Monnaie_-_Bronze,_Aké_-_btv1b85363780_(1_of_2).jpg"}, status:"draft", claim:"Under Claudius the city became a Roman colony.",
    quote:"colonia Claudi Caesaris Ptolemais, quae quondam Acce", trans:"a colony of Claudius Caesar, Ptolemais, which was once Acce",
    where:"Pliny the Elder, Natural History 5.75 (Mayhoff 5.19.75; older numbering 5.17.75), written c. 77 CE.",
    more:["The colony's coins under Nero show the founder ploughing the city boundary (BnF, Babelon 1525; public domain)."],
    alt:"The exact year of the foundation, within Claudius' reign, is debated."},
-  {status:"draft", claim:"Around 570 CE a Christian pilgrim found Ptolemais a respectable city with monasteries.",
+  {site:"town", status:"draft", claim:"Around 570 CE a Christian pilgrim found Ptolemais a respectable city with monasteries.",
    quote:"Et inde uenimus Ptolomaida. Ciuitas honesta, monasteria bona.", trans:"And from there we came to Ptolemais, a respectable city with good monasteries.",
    where:"The Piacenza Pilgrim (anonymous, c. 570 CE), Itinerary §2. P. Geyer (ed.), CSEL 39 (1898), p. 160.",
    more:["Its bishop Aeneas signed at the Council of Nicaea in 325 (‘Aeneas Ptolemaidos’, province of Phoenicia).", "The Bordeaux Pilgrim (333 CE) lists ‘Ciuitas Ptolomaida’ on the coast road (Geyer, p. 19)."], alt:""},
-  {status:"draft", claim:"In the late 9th century Ibn Ṭūlūn, ruler of Egypt, had a fortified harbour built at Akko; the geographer al-Muqaddasī says his own grandfather built it.",
+  {site:"harbour", photo:{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Island_of_the_flies%2C_Akko%2C_Israel_02.jpg/960px-Island_of_the_flies%2C_Akko%2C_Israel_02.jpg", caption:"The Tower of Flies on the harbour's eastern breakwater today. Whether the breakwater's foundations are Ibn Ṭūlūn's is a scholarly question.", credit:"Yuval Y, CC BY 3.0", href:"https://commons.wikimedia.org/wiki/File:Island_of_the_flies,_Akko,_Israel_02.jpg"}, status:"draft", claim:"In the late 9th century Ibn Ṭūlūn, ruler of Egypt, had a fortified harbour built at Akko; the geographer al-Muqaddasī says his own grandfather built it.",
    quote:"ثم ذكر له جدنا ابو بكر البناء", rtl:"ar", trans:"Then one mentioned to Ibn Tulun the name of my grandfather, Abu Bakr, the architect",
    where:"al-Muqaddasī, Aḥsan al-taqāsīm (985 CE), ed. M. J. de Goeje (1877), pp. 162–163. Translation: G. Le Strange, Palestine under the Moslems (1890), pp. 328–329.",
    more:["He describes the method: a breakwater laid on rafts of sycamore beams, with a great gate to the west and a chain across it at night."],
    alt:"Whether the harbour's surviving eastern breakwater (under the Tower of Flies) is Ibn Ṭūlūn's work is a scholarly question."},
-  {status:"draft", claim:"Under the Crusaders Akko was the chief city of the Frankish states, as both Muslim and Christian visitors say.",
+  {site:"hosp", photo:{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Acre_-_Knights_Halls1.jpg/960px-Acre_-_Knights_Halls1.jpg", caption:"The Hospitallers' halls, still standing under the Ottoman citadel.", credit:"McKaby, CC BY-SA 4.0", href:"https://commons.wikimedia.org/wiki/File:Acre_-_Knights_Halls1.jpg"}, status:"draft", claim:"Under the Crusaders Akko was the chief city of the Frankish states, as both Muslim and Christian visitors say.",
    quote:"هي قاعدة مدن الافرنج بالشام", rtl:"ar", trans:"it is the capital of the Frankish cities in Syria", transNote:"literal translation",
    where:"Ibn Jubayr, Travels (he arrived on 18 September 1184), ed. W. Wright (1852), p. 306.",
    more:["Wilbrand of Oldenburg, who arrived on 25 August 1211, calls it ‘principalis et capitanea’, the principal and chief city of the Franks in Syria (Laurent 1864, p. 163).", "The Hospitallers' great halls still stand under the Ottoman citadel."], alt:""},
-  {status:"draft", claim:"After the Mamluk conquest of 1291 the city lay in ruins. The prince and historian Abu'l-Fidāʾ, who fought in the siege, says so.",
+  {site:"town", status:"draft", claim:"After the Mamluk conquest of 1291 the city lay in ruins. The prince and historian Abu'l-Fidāʾ, who fought in the siege, says so.",
    quote:"وهى الآن خراب … وحضرت فتوحها", rtl:"ar", trans:"it is now in ruins … and I was present at its conquest",
    where:"Abu'l-Fidāʾ, Taqwīm al-buldān (c. 1321), ed. Reinaud & de Slane (1840), p. 243.",
    more:["In his chronicle (al-Mukhtaṣar, year 690) he adds that the sultan ordered Acre ‘demolished to the ground’."], alt:""},
-  {status:"draft", claim:"Ẓāhir al-ʿUmar walled the city again around 1750, and Aḥmad Pasha al-Jazzār built its great mosque in 1781/2.",
-   image:"Photo to come: the six verses in marble over the mosque's entrance.", where:"Al-Jazzār Mosque, Akko Old City, in place. The last verse gives the date as a chronogram, 1196 AH (1781/2 CE). Text as printed by Arabic Wikipedia and Al Jazeera (2015); scholarly edition to find (Sharon, CIAP).",
+  {site:"town", photo:{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Acre-C-185.jpg/960px-Acre-C-185.jpg", caption:"The al-Jazzār Mosque. The dated verse inscription is over its entrance (a legible photo is still to come).", credit:"Bukvoed, CC BY 4.0", href:"https://commons.wikimedia.org/wiki/File:Acre-C-185.jpg"}, status:"draft", claim:"Ẓāhir al-ʿUmar walled the city again around 1750, and Aḥmad Pasha al-Jazzār built its great mosque in 1781/2.",
+   where:"Al-Jazzār Mosque, Akko Old City, in place. The last verse gives the date as a chronogram, 1196 AH (1781/2 CE). Text as printed by Arabic Wikipedia and Al Jazeera (2015); scholarly edition to find (Sharon, CIAP).",
    more:["Ẓāhir's walls: no primary source yet."], alt:""},
-  {status:"draft", claim:"The British census of 1922 counted 6,420 people in Acre, mostly Muslims, with a sizeable Christian minority.",
+  {site:"town", status:"draft", claim:"The British census of 1922 counted 6,420 people in Acre, mostly Muslims, with a sizeable Christian minority.",
    image:"Scan to come: the census table for Acre.", where:"J. B. Barron, Palestine: Report and General Abstracts of the Census of 1922 (1923), Table III, p. 6: Muslims 4,883; Christians 1,344; Bahá'ís 102; Jews 78; Druze 13.",
    more:["The 1931 census counted 7,897 (E. Mills, Census of Palestine 1931: Population of Villages, Towns and Administrative Areas, 1932, p. 99).", "British forces took Acre on 23 September 1918: ‘At Acre the 13th Cavalry Brigade met with little opposition’ (Allenby's despatch, London Gazette, supplement 31087, p. 15188)."],
    alt:"1918 marks the British military occupation. Civil government began in 1920, and the Mandate formally took effect in 1923."},
-  {status:"draft", claim:"The Old City of Akko was inscribed on UNESCO's World Heritage List in 2001.",
+  {site:"town", status:"draft", claim:"The Old City of Akko was inscribed on UNESCO's World Heritage List in 2001.",
    quote:"an exceptional picture of the layout and structures of the capital of the medieval Crusader Kingdom of Jerusalem", transNote:"criterion (iii), in the original English",
    where:"UNESCO World Heritage Committee, 25th session (Helsinki, 2001), decision 25 COM X.A; site no. 1042.",
    more:[], alt:""}
 ];
 
-function renderPeriod(box, i){
-  const stop = STOPS[i], a = PERIOD_ANCHORS[i];
-  box.hidden = false; box.textContent = "";
-  box.append(el("h3", null, "How we know: " + stop.name), el("div", "dates", rangeText(stop.from, stop.to, stop.exact)));
-  box.append(el("p", null, a.claim));
-  box.append(el("span", "chip", a.status === "checked" ? "Checked by the editor" : "Draft · source found, not yet checked"));
-  box.append(anchorBlock(a));
-}
 
 const CITY_NAMES = [
   {from:-500, to:-260, name:"Ake"},
@@ -328,10 +323,7 @@ const EXT_PAINT = {
 
 const SITES = [
   {id:"tel", at:[35.0878,32.9213], side:"left", phases:[
-    {from:-2000, to:-332, name:"Akko", state:"active", blurb:"Akko became a fortified city soon after 2000 BCE, defended by an earthen rampart that grew, in the north, to over 25 m high.",
-     anchor:{image:"Photo to come: the Middle Bronze rampart and Sea Gate, still visible in the mound.", where:"Tel Akko, in place. Excavated remains.",
-             more:["M. Dothan, ‘Acco’, in The New Encyclopedia of Archaeological Excavations in the Holy Land, vol. 1 (1993), pp. 17–20.", "Artzy et al., ‘The Effects of Coastline and River Changes … the case of Akko’, in Demesticha & Blue (eds), Under the Mediterranean I (dated 2020, issued 2021), p. 268."],
-             alt:"Artzy et al. (p. 268) say the rampart ‘did not surround the site’. In Middle Bronze IIB–C the city seems to have shrunk to the acropolis (Dothan, pp. 19–20)."}},
+    {from:-2000, to:-332, name:"Akko", state:"active", blurb:"The city on the mound."},
     {from:-332,  to:2027, name:"Tel Akko (old mound)", state:"ruin", blurb:"The abandoned mound of the earlier city."}
   ]},
   {id:"seagate", at:[35.0862,32.9226], side:"left", phases:[
@@ -345,6 +337,15 @@ const SITES = [
      anchor:{image:"Chart to come: sediment cores from the river mouth, redrawn from Giaime et al.", where:"Core samples, published 2018.",
              more:["Giaime, Morhange, Marriner, López-Cadavid & Artzy, ‘Geoarchaeological investigations at Akko, Israel’, Geoarchaeology 33.6 (2018), pp. 641–660.", "Artzy et al. 2020, Under the Mediterranean I, pp. 273–274."],
              alt:"A. Raban proposed an inner harbour in a basin inside the tell; the cores rule it out, as the bedrock there is too high for boats."}}
+  ]},
+  {id:"town", at:[35.0686,32.9214], side:"left", phases:[
+    {from:-332, to:-63, name:"Ptolemais", state:"active", blurb:"The city on the peninsula."},
+    {from:-63, to:324, name:"Ptolemais (Roman colony)", state:"active", blurb:"The city on the peninsula and the plain."},
+    {from:324, to:638, name:"Ptolemais", state:"active", blurb:"The city on the peninsula."},
+    {from:1291, to:1517, name:"Ruined city", state:"ruin", blurb:"The razed city."},
+    {from:1517, to:1918, name:"ʿAkkā (walled city)", state:"active", blurb:"The Ottoman city."},
+    {from:1918, to:1948, name:"Acre (old city)", state:"active", blurb:"The walled town."},
+    {from:1948, to:2027, name:"Old City of Akko", state:"active", blurb:"The walled Old City."}
   ]},
   {id:"harbour", at:[35.0705,32.9195], side:"right", phases:[
     {from:-500, to:1291, name:"Harbour", state:"active", blurb:"The anchorage on the sheltered south-east side of the peninsula."},
@@ -499,7 +500,6 @@ function renderDetail(year){
   const box = $("detail");
   if (!selected){ box.hidden = true; return; }
   if (selected === "names"){ renderNames(box); return; }
-  if (selected === "period"){ renderPeriod(box, yearOf(parseFloat(slider.value)).i); return; }
   const s = SITES.find(x => x.id === selected), p = phaseAt(s, year);
   box.hidden = false; box.textContent = "";
   const h = document.createElement("h3"), d = document.createElement("div"), b = document.createElement("p");
@@ -512,15 +512,16 @@ function renderDetail(year){
     d.textContent = "Absent in " + shownYear(year);
     b.textContent = year < first.from ? "It appears on the map from " + (first.exact ? fmt(first.from) : "c. " + fmt(approx(first.from))) + "." : "It has left the map by this year.";
   }
-  const chip = document.createElement("span"); chip.className = "chip"; chip.textContent = "Placeholder · unverified";
-  box.append(h, d, b, chip);
-  const a = (p && p.anchor) || {
-    what: "The evidence itself goes here: a picture of the remains, the inscription or the document, or its exact words.",
-    where: "What it is and where it is held.",
-    more: ["The publications that explain this evidence."],
-    alt: "Alternative readings, and scholars who disagree."
-  };
-  box.append(anchorBlock(a));
+  const pi = yearOf(parseFloat(slider.value)).i, pa = PERIOD_ANCHORS[pi];
+  const usePA = p && !p.anchor && pa && pa.site === s.id;
+  if (usePA) b.textContent = pa.claim;
+  const chip = document.createElement("span"); chip.className = "chip";
+  chip.textContent = "Not yet anchored";
+  box.append(h, d, b);
+  if (!(p && p.anchor) && !usePA){ box.append(chip); box.append(el("p", "where", "No evidence has been attached to this spot yet.")); }
+  const a = (p && p.anchor) || (usePA && pa);
+  if (a) box.append(anchorBlock(a));
+  else { const c = el("a", "fix", "Suggest a source or correction"); c.href = "mailto:connect@holylandhistoricalatlas.org?subject=Akko%20beta%20source"; box.append(c); }
 }
 
 // ---------- the history of the name ----------
@@ -558,7 +559,6 @@ function renderNames(box){
   box.hidden = false; box.textContent = "";
   box.append(el("h3", null, "The history of the name"), el("div", "dates", "Akko · ʿAkkā · Acre · Ptolemais"));
   box.append(el("p", null, "One city, many names. Each form below is shown with the anchor where it is first attested."));
-  const chip = el("span", "chip", "Placeholder · unverified"); box.append(chip);
   const ol = el("ol", "names");
   NAMES.forEach(n => {
     const li = el("li");
@@ -586,6 +586,12 @@ function el(tag, cls, text){ const e = document.createElement(tag); if (cls) e.c
 function anchorBlock(a){
   const wrap = el("div", "anchor");
   wrap.append(el("div", "label", "Anchor"));
+  if (a.photo){
+    const f = el("figure", "photo"), im = document.createElement("img");
+    im.src = a.photo.src; im.alt = "Photo: " + a.photo.caption; im.loading = "lazy"; f.append(im);
+    const fc = el("figcaption", null, a.photo.caption + " "), cr = el("a", null, "Photo: " + a.photo.credit);
+    cr.href = a.photo.href; cr.target = "_blank"; cr.rel = "noopener"; fc.append(cr); f.append(fc); wrap.append(f);
+  }
   if (a.quote){
     const q = el("blockquote", "quote"), o = el("span", "orig", a.quote);
     if (a.rtl){ o.lang = a.rtl; o.dir = "rtl"; }
@@ -593,7 +599,7 @@ function anchorBlock(a){
     if (a.trans) q.append(el("span", "trans", " (" + a.trans + ")"));
     if (a.transNote) q.append(el("span", "trans", " [" + a.transNote + "]"));
     wrap.append(q);
-  } else {
+  } else if (!a.photo){
     wrap.append(el("div", "imgslot", a.image || a.what));
   }
   if (a.where) wrap.append(el("div", "where", a.where));
@@ -607,7 +613,6 @@ function anchorBlock(a){
 }
 
 $("namesbtn").addEventListener("click", () => { if (selected !== "names") select("names", false); });
-$("howbtn").addEventListener("click", () => { if (selected !== "period") select("period", false); });
 
 // ---------- play ----------
 function stopPlay(){ if (timer){ clearInterval(timer); timer = null; $("play").textContent = "Turn the periods"; } }
