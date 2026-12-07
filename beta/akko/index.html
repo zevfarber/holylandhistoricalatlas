@@ -71,6 +71,18 @@ body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:
 .detail .dates{font-size:13px;color:var(--ink-soft);font-variant-numeric:tabular-nums}
 .detail p{margin:8px 0 0;font-size:14px}
 .chip{display:inline-block;margin-top:8px;font-size:11.5px;font-weight:600;letter-spacing:.03em;padding:2px 8px;border-radius:999px;border:1px dashed var(--ink-soft);color:var(--ink-soft)}
+.anchor{margin-top:12px;padding:10px 12px;border-left:3px solid var(--accent);background:rgba(46,74,122,.05);border-radius:0 4px 4px 0;font-size:13.5px}
+.anchor .label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);font-weight:600;margin:0 0 6px}
+.anchor .imgslot{border:1.5px dashed var(--ink-soft);border-radius:4px;padding:18px 10px;text-align:center;color:var(--ink-soft);font-size:12.5px;background:rgba(255,255,255,.5)}
+.anchor .quote{margin:0;font-family:var(--display);font-size:15px}
+.anchor .quote .trans{font-family:inherit;color:var(--ink-soft);font-size:13.5px}
+.anchor .where{margin-top:6px;font-size:12.5px;color:var(--ink-soft)}
+.anchor details{margin-top:8px}
+.anchor summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:13px}
+.anchor details ul{margin:6px 0 0;padding-left:18px}
+.anchor details .label{margin-top:8px}
+.anchor details p{margin:2px 0 0;font-size:13px}
+.anchor .fix{display:inline-block;margin-top:8px;font-size:12.5px;color:var(--accent)}
 .detail .future{font-size:13px;color:var(--ink-soft);margin-top:10px;padding:8px 10px;background:rgba(44,41,36,.05);border-radius:4px}
 
 .time{left:16px;right:16px;bottom:34px;padding:10px 16px 8px}
@@ -234,7 +246,9 @@ const EXT_PAINT = {
 
 const SITES = [
   {id:"tel", at:[35.0878,32.9213], side:"left", phases:[
-    {from:-2000, to:-332, name:"Akko", state:"active", blurb:"The city itself: a walled mound above the river plain."},
+    {from:-2000, to:-332, name:"Akko", state:"active", blurb:"Akko became a fortified city soon after 2000 BCE, ringed by an earthen rampart that grew to over 25 m high.",
+     anchor:{image:"Photo to come: the Middle Bronze rampart and Sea Gate, still visible in the mound.", where:"Tel Akko, in place. Excavated remains.",
+             more:["Artzy et al. 2020, ‘The Effects of Coastline and River Changes … the case of Akko’, in Demesticha & Blue (eds), Under the Mediterranean I, p. 268.", "M. Dothan, excavation reports, 1973–89."]}},
     {from:-332,  to:2027, name:"Tel Akko (old mound)", state:"ruin", blurb:"The abandoned mound of the earlier city."}
   ]},
   {id:"harbour", at:[35.0705,32.9195], side:"right", phases:[
@@ -389,9 +403,35 @@ function renderDetail(year){
     b.textContent = year < first.from ? "It appears on the map from " + fmt(first.from) + "." : "It has left the map by this year.";
   }
   const chip = document.createElement("span"); chip.className = "chip"; chip.textContent = "Placeholder · unverified";
-  const f = document.createElement("div"); f.className = "future";
-  f.textContent = "A finished card shows the quoted source, its citation and the original-language text here. One click further gives the note on why this reading was chosen, and a link to suggest a correction.";
-  box.append(h, d, b, chip, f);
+  box.append(h, d, b, chip);
+  const a = (p && p.anchor) || {
+    what: "The evidence itself goes here: a picture of the remains, the inscription or the document, or its exact words.",
+    where: "What it is and where it is held.",
+    more: ["The publications that explain this evidence."],
+    alt: "Alternative readings, and scholars who disagree."
+  };
+  box.append(anchorBlock(a));
+}
+
+function el(tag, cls, text){ const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+function anchorBlock(a){
+  const wrap = el("div", "anchor");
+  wrap.append(el("div", "label", "Truth anchor"));
+  if (a.quote){
+    const q = el("blockquote", "quote"); q.append(el("span", "orig", a.quote));
+    if (a.trans) q.append(el("span", "trans", " (" + a.trans + ")"));
+    wrap.append(q);
+  } else {
+    wrap.append(el("div", "imgslot", a.image || a.what));
+  }
+  wrap.append(el("div", "where", a.where));
+  const det = el("details", "more"); det.append(el("summary", null, "Read more"));
+  const ul = el("ul"); (a.more || []).forEach(m => ul.append(el("li", null, m))); det.append(ul);
+  if (a.alt){ det.append(el("div", "label", "Alternatives")); det.append(el("p", null, a.alt)); }
+  wrap.append(det);
+  const c = el("a", "fix", "Suggest a correction"); c.href = "mailto:connect@holylandhistoricalatlas.org?subject=Akko%20beta%20correction";
+  wrap.append(c);
+  return wrap;
 }
 
 // ---------- play ----------
