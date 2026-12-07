@@ -203,7 +203,7 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:2
 <script>
 // ---------- Placeholder data. Every row would carry its source in the real atlas. ----------
 const STOPS = [
-  {name:"Middle Bronze", from:-2000, to:-1550, ruler:"Canaanite city-states", tint:"#d9c58f", note:"Akko becomes a fortified city on the mound east of the later town, ringed by a great earthen rampart; ships anchor at the river mouth to the south."},
+  {name:"Middle Bronze", from:-2000, to:-1550, ruler:"Canaanite city-states", tint:"#d9c58f", note:"Akko becomes a fortified city on the mound east of the later town, defended by a great earthen rampart; ships anchor at the river mouth to the south."},
   {name:"Late Bronze",   from:-1550, to:-1200, ruler:"Egyptian New Kingdom", tint:"#e2b684", note:"The mound city sits inside Egypt's sphere in Canaan."},
   {name:"Iron Age",      from:-1200, to:-539,  ruler:"Phoenician kings (Sidon), then Assyria's vassals", tint:"#cba3b3", note:"A Phoenician port town, still centred on the mound."},
   {name:"Persian",       from:-539,  to:-332,  ruler:"Achaemenid Empire", tint:"#b9c79c", note:"Settlement starts to move down to the peninsula and its harbour."},
@@ -222,56 +222,62 @@ const STOPS = [
 // The bar for each period: anchor that the city existed then, where it stood, and who ruled it. Nothing more for now.
 // status "checked" = the editor has checked the claim against the source; "draft" = source found and named, not yet checked.
 const PERIOD_ANCHORS = [
-  {status:"checked", claim:"Akko was already a fortified city, on the mound east of today's Old City (Tel Akko), ringed by an earthen rampart.",
+  {status:"checked", claim:"Akko was already a fortified city, on the mound east of today's Old City (Tel Akko), defended by a massive earthen rampart, at least on the north.",
    image:"Photo to come: the Middle Bronze rampart, still visible in the mound.", where:"Tel Akko, in place. Excavated remains.",
-   more:["M. Dothan, ‘Acco’, NEAEHL vol. 1 (1993), pp. 17–20.", "Artzy et al. 2020, Under the Mediterranean I, p. 268.", "The name: Egyptian Execration Texts of the 19th–18th c. BCE curse a prince of ʿkj (G. Posener, Princes et pays d’Asie et de Nubie, 1940, E 49, p. 87)."],
-   alt:"In Middle Bronze IIB–C the city seems to have shrunk to the acropolis (Dothan, pp. 19–20)."},
+   more:["M. Dothan, ‘Acco’, NEAEHL vol. 1 (1993), pp. 17–20.", "M. Artzy et al., ‘The Effects of Coastline and River Changes on Anchorages, Harbours, and Habitation Patterns: the case of Akko’, in S. Demesticha & L. Blue (eds), Under the Mediterranean I (Sidestone, dated 2020, issued 2021), pp. 267–278, at p. 268: in the north the rampart reached over 25 m high and 60 m wide.", "The name: Egyptian Execration Texts of the 19th–18th c. BCE curse ‘the prince of ʿkj’ (G. Posener, Princes et pays d’Asie et de Nubie, 1940, E 49, p. 87). Posener calls the reading likely but not certain."],
+   alt:"The rampart was long drawn as a ring; Artzy et al. (p. 268) say it ‘did not surround the site’ and was not oval. In Middle Bronze IIB–C the city seems to have shrunk to the acropolis (Dothan, pp. 19–20)."},
   {status:"draft", claim:"Akko was a city-state under Egypt. Its ruler, Satatna, wrote to Pharaoh calling himself the ruler of Akka and Pharaoh's servant.",
    quote:"lú iri ak-ka^ki ARAD₂-ka", trans:"the man of the city of Akka, your servant", transNote:"word-for-word gloss",
    where:"Amarna letter EA 233, obverse line 5. Clay tablet found at el-Amarna, Egypt; Egyptian Museum, Cairo (CM 04767). Transliteration: CDLI P270996.",
-   more:["W. L. Moran, The Amarna Letters (1992), EA 233–235 (Satatna of Akka).", "EA 8: the king of Babylon complains that men of Satatna of Akka killed his merchants in Canaan.", "Where: the Late Bronze city is on the same mound (Dothan, NEAEHL vol. 1, pp. 16–20; to check).", "Akka is also in Thutmose III's list of Canaanite towns at Karnak (to add)."],
-   alt:""},
-  {status:"draft", claim:"In 701 BCE Akko was one of the walled cities of Lulî, king of Sidon, that fell to Sennacherib of Assyria.",
+   more:["EA 234 (Berlin, VAT 1641), from the same ruler: ‘Look, Akka is like the city of Magdalu in Egypt’ (rev. 12–14).", "EA 8 (Berlin, VAT 152): the king of Babylon complains that men of ‘Šutatna son of Šaratum of Akka’ killed his merchants in Canaan.", "W. L. Moran, The Amarna Letters (1992), EA 233–235.", "Where: the Late Bronze city is on the same mound (Dothan, NEAEHL vol. 1, pp. 16–20; to check).", "Akka is also no. 47 in Thutmose III's list of Canaanite towns at Karnak."],
+   alt:"Whether Šutatna (EA 8), Satatna (EA 233–234) and Zitatna (EA 235) are one man, or father and son, is debated."},
+  {status:"draft", claim:"In 701 BCE Akko was one of the walled cities of Lulî, king of Sidon, that submitted to Sennacherib of Assyria.",
    quote:"URU.ú-šu-ú URU.ak-zi-bi URU.ak-ku-ú", trans:"Ušû, Akzibu, (and) Acco",
-   where:"Sennacherib's annals, col. ii line 43, the end of a list of Lulî's cities. Clay prisms from Nineveh, among them the Taylor Prism (British Museum, BM 91032) and the Oriental Institute Prism (Chicago, A 2793).",
-   more:["A. K. Grayson & J. Novotny, The Royal Inscriptions of Sennacherib, RINAP 3/1 (2012), text 22; online at ORACC (Q003496).", "Where: the Iron Age city is still on the mound (Dothan, NEAEHL vol. 1; to check)."],
+   where:"Sennacherib's annals, col. ii line 43, the end of a list of Lulî's cities, which ‘bowed down at my feet’. Clay prisms from Nineveh: the Oriental Institute Prism (Chicago, OIM A 2793) and the Taylor Prism (British Museum, BM 91032).",
+   more:["A. K. Grayson & J. Novotny, The Royal Inscriptions of Sennacherib, RINAP 3/1 (2012), text 22 ii 43; online at ORACC (Q003496).", "The earliest copy, closest to the event: the Rassam Cylinder (700 BCE), RINAP 3/1 text 4, line 33.", "Where: the Iron Age city is still on the mound (Dothan, NEAEHL vol. 1; to check)."],
    alt:"Older translations render the name as Acre (e.g. Cogan)."},
   {status:"draft", claim:"Under Persian rule, Akē was where the Persian army gathered for its campaign against Egypt, in the 370s BCE.",
-   quote:"When the Persian army had assembled at the city of Acê it numbered two hundred thousand barbarians", transNote:"English translation; Greek to add",
-   where:"Diodorus Siculus, Library of History 15.41.3 (written 1st c. BCE). Translation: C. L. Sherman, Loeb Classical Library vol. 7 (1952).",
-   more:["Where: the city is still on the mound; the move to the peninsula comes in the 3rd–early 2nd c. BCE (Artzy et al. 2020)."],
+   quote:"τῆς δὲ τῶν Περσῶν δυνάμεως ἀθροισθείσης εἰς πόλιν Ἄκην, ἠριθμήθησαν τῶν μὲν βαρβάρων εἴκοσι μυριάδες, ὧν ἦρχε Φαρνάβαζος", trans:"When the Persian army had assembled at the city of Acê it numbered two hundred thousand barbarians under the command of Pharnabazus",
+   where:"Diodorus Siculus, Library of History 15.41.3 (written 1st c. BCE), under the archon year 374/3 BCE. Translation: C. L. Sherman, Loeb Classical Library vol. 7 (1952).",
+   more:["Where: the city is still on the mound; the move to the peninsula comes in the 3rd–early 2nd c. BCE (Artzy et al., p. 268)."],
    alt:"Diodorus wrote three centuries later and his army sizes are usually inflated; the anchor here is the place, not the number."},
   {status:"draft", claim:"Now called Ptolemais, the city was a royal meeting place: around 150 BCE Ptolemy VI of Egypt married his daughter to the Seleucid king Alexander Balas there.",
    quote:"καὶ εἰσῆλθον εἰς Πτολεμαΐδα ἔτους δευτέρου καὶ ἑξηκοστοῦ καὶ ἑκατοστοῦ … καὶ ἐποίησε τὸν γάμον αὐτῆς ἐν Πτολεμαΐδι", trans:"they came unto Ptolemais in the hundred threescore and second year … and celebrated her marriage at Ptolemais",
-   where:"1 Maccabees 10:57–58 (written late 2nd c. BCE). Greek text and translation: L. C. L. Brenton (1851). Year 162 of the Seleucid era is 151/150 BCE.",
-   more:["Where: in this period the town moves from the mound to the peninsula (Artzy et al. 2020)."],
-   alt:"The city passed from the Ptolemies to the Seleucids around 200 BCE (source to add)."},
+   where:"1 Maccabees 10:57–58 (written late 2nd c. BCE). Greek: Brenton's edition (1851); English: King James Apocrypha. Year 162 of the Seleucid era is 151/150 BCE.",
+   more:["Seleucid rule: Polybius 5.61–62 has Antiochus III take Ptolemais in 219 BCE, for a time; 2 Maccabees 13:24–25 has a Seleucid governor ‘from Ptolemais’ in 163/2 BCE.", "Where: in this period the town moves from the mound to the peninsula (Artzy et al., p. 268)."],
+   alt:"The usual date of about 200 BCE for the final Seleucid takeover is a scholarly inference from the battle of Panium; no ancient text names Ptolemais then."},
   {status:"draft", claim:"Under Claudius the city became a Roman colony.",
    quote:"colonia Claudi Caesaris Ptolemais, quae quondam Acce", trans:"a colony of Claudius Caesar, Ptolemais, which was once Acce",
-   where:"Pliny the Elder, Natural History 5.17.75 (written c. 77 CE).",
-   more:["The colony's own coins name it as a colonia (coin to choose)."],
-   alt:"The exact year of the foundation, within Claudius' reign (41–54 CE), is debated."},
+   where:"Pliny the Elder, Natural History 5.75 (Mayhoff 5.19.75; older numbering 5.17.75), written c. 77 CE.",
+   more:["The colony's coins under Nero show the founder ploughing the city boundary (BnF, Babelon 1525; public domain)."],
+   alt:"The exact year of the foundation, within Claudius' reign, is debated."},
   {status:"draft", claim:"Around 570 CE a Christian pilgrim found Ptolemais a respectable city with monasteries.",
-   quote:"Et inde venimus Ptolomaida. Civitas honesta, monasteria bona.", trans:"And from there we came to Ptolemais. This is an honest city, with good monasteries.",
-   where:"The Piacenza Pilgrim (anonymous, c. 570 CE), Itinerary §2. Latin: Bibliothek der Kirchenväter online (edition to confirm). Translation: A. S. Jacobs, adapted.",
-   more:["Bishops of Ptolemais signed the church councils (lists to add)."], alt:""},
-  {status:"draft", claim:"In the late 9th century, under Ibn Ṭūlūn, Akko's harbour was rebuilt; the geographer al-Muqaddasī says his own grandfather built it.",
-   image:"Photo to come: the harbour's submerged breakwater.", where:"al-Muqaddasī, Aḥsan al-taqāsīm (985 CE). Wording to transcribe from the Arabic; translation: B. A. Collins (1994).",
-   more:["A. Miquel, ‘al-Muḳaddasī’, Encyclopaedia of Islam, 2nd ed., vol. 7 (1993), p. 492."], alt:""},
-  {status:"draft", claim:"Akko was the kingdom's chief port, and its capital from 1191; the Hospitallers' great halls still stand.",
-   image:"Photo to come: the Hospitaller halls under the Ottoman citadel.", where:"Knights' Halls, Akko Old City, in place. Standing remains.",
-   more:["Eyewitness accounts of the city: Ibn Jubayr (1184), Wilbrand of Oldenburg (1212). Wording to transcribe."], alt:""},
-  {status:"draft", claim:"After the Mamluk conquest of 1291 the city lay largely in ruins, though its port was still used.",
-   image:"Quote to come.", where:"Abu'l-Fidāʾ, Taqwīm al-buldān (1321), entry on ʿAkkā. Wording to transcribe from the Arabic.",
-   more:["Abu'l-Fidāʾ, a Mamluk prince and historian, also fought in the siege of 1291 (source to check)."], alt:""},
-  {status:"draft", claim:"Ẓāhir al-ʿUmar walled the city again around 1750, and Aḥmad Pasha al-Jazzār built its great mosque in 1781.",
-   image:"Photo to come: the six verses in marble over the mosque's entrance.", where:"Al-Jazzār Mosque, Akko Old City, in place. The last verse hides the building's date in a chronogram (to transcribe and decode).",
-   more:["Ẓāhir's walls survive in part inside al-Jazzār's later ones (survey to cite)."], alt:""},
-  {status:"draft", claim:"The British census of 1922 counted about 6,400 people in Acre: mostly Muslims, with a sizeable Christian minority.",
-   image:"Scan to come: the census table for Acre.", where:"J. B. Barron, Palestine: Report and General Abstracts of the Census of 1922 (Jerusalem, 1923), Table III, Population of Municipal Areas, row for Acre. Exact total to check against the scan.",
-   more:["The 1931 census counted 7,897 (E. Mills, Census of Palestine 1931; page to check)."], alt:""},
+   quote:"Et inde uenimus Ptolomaida. Ciuitas honesta, monasteria bona.", trans:"And from there we came to Ptolemais, a respectable city with good monasteries.",
+   where:"The Piacenza Pilgrim (anonymous, c. 570 CE), Itinerary §2. P. Geyer (ed.), CSEL 39 (1898), p. 160.",
+   more:["Its bishop Aeneas signed at the Council of Nicaea in 325 (‘Aeneas Ptolemaidos’, province of Phoenicia).", "The Bordeaux Pilgrim (333 CE) lists ‘Ciuitas Ptolomaida’ on the coast road (Geyer, p. 19)."], alt:""},
+  {status:"draft", claim:"In the late 9th century Ibn Ṭūlūn, ruler of Egypt, had a fortified harbour built at Akko; the geographer al-Muqaddasī says his own grandfather built it.",
+   quote:"ثم ذكر له جدنا ابو بكر البناء", rtl:"ar", trans:"Then one mentioned to Ibn Tulun the name of my grandfather, Abu Bakr, the architect",
+   where:"al-Muqaddasī, Aḥsan al-taqāsīm (985 CE), ed. M. J. de Goeje (1877), pp. 162–163. Translation: G. Le Strange, Palestine under the Moslems (1890), pp. 328–329.",
+   more:["He describes the method: a breakwater laid on rafts of sycamore beams, with a great gate to the west and a chain across it at night."],
+   alt:"Whether the harbour's surviving eastern breakwater (under the Tower of Flies) is Ibn Ṭūlūn's work is a scholarly question."},
+  {status:"draft", claim:"Under the Crusaders Akko was the chief city of the Frankish states, as both Muslim and Christian visitors say.",
+   quote:"هي قاعدة مدن الافرنج بالشام", rtl:"ar", trans:"it is the capital of the Frankish cities in Syria", transNote:"literal translation",
+   where:"Ibn Jubayr, Travels (he arrived on 18 September 1184), ed. W. Wright (1852), p. 306.",
+   more:["Wilbrand of Oldenburg, who arrived on 25 August 1211, calls it ‘principalis et capitanea’, the principal and chief city of the Franks in Syria (Laurent 1864, p. 163).", "The Hospitallers' great halls still stand under the Ottoman citadel."], alt:""},
+  {status:"draft", claim:"After the Mamluk conquest of 1291 the city lay in ruins. The prince and historian Abu'l-Fidāʾ, who fought in the siege, says so.",
+   quote:"وهى الآن خراب … وحضرت فتوحها", rtl:"ar", trans:"it is now in ruins … and I was present at its conquest",
+   where:"Abu'l-Fidāʾ, Taqwīm al-buldān (c. 1321), ed. Reinaud & de Slane (1840), p. 243.",
+   more:["In his chronicle (al-Mukhtaṣar, year 690) he adds that the sultan ordered Acre ‘demolished to the ground’."], alt:""},
+  {status:"draft", claim:"Ẓāhir al-ʿUmar walled the city again around 1750, and Aḥmad Pasha al-Jazzār built its great mosque in 1781/2.",
+   image:"Photo to come: the six verses in marble over the mosque's entrance.", where:"Al-Jazzār Mosque, Akko Old City, in place. The last verse gives the date as a chronogram, 1196 AH (1781/2 CE). Text as printed by Arabic Wikipedia and Al Jazeera (2015); scholarly edition to find (Sharon, CIAP).",
+   more:["Ẓāhir's walls: no primary source yet."], alt:""},
+  {status:"draft", claim:"The British census of 1922 counted 6,420 people in Acre, mostly Muslims, with a sizeable Christian minority.",
+   image:"Scan to come: the census table for Acre.", where:"J. B. Barron, Palestine: Report and General Abstracts of the Census of 1922 (1923), Table III, p. 6: Muslims 4,883; Christians 1,344; Bahá'ís 102; Jews 78; Druze 13.",
+   more:["The 1931 census counted 7,897 (E. Mills, Census of Palestine 1931: Population of Villages, Towns and Administrative Areas, 1932, p. 99).", "British forces took Acre on 23 September 1918: ‘At Acre the 13th Cavalry Brigade met with little opposition’ (Allenby's despatch, London Gazette, supplement 31087, p. 15188)."],
+   alt:"1918 marks the British military occupation. Civil government began in 1920, and the Mandate formally took effect in 1923."},
   {status:"draft", claim:"The Old City of Akko was inscribed on UNESCO's World Heritage List in 2001.",
-   image:"Document to come: the decision text.", where:"UNESCO World Heritage Committee, 25th session (Helsinki, 2001); site no. 1042.",
+   quote:"an exceptional picture of the layout and structures of the capital of the medieval Crusader Kingdom of Jerusalem", transNote:"criterion (iii), in the original English",
+   where:"UNESCO World Heritage Committee, 25th session (Helsinki, 2001), decision 25 COM X.A; site no. 1042.",
    more:[], alt:""}
 ];
 
@@ -322,17 +328,17 @@ const EXT_PAINT = {
 
 const SITES = [
   {id:"tel", at:[35.0878,32.9213], side:"left", phases:[
-    {from:-2000, to:-332, name:"Akko", state:"active", blurb:"Akko became a fortified city soon after 2000 BCE, ringed by an earthen rampart that grew to over 25 m high.",
+    {from:-2000, to:-332, name:"Akko", state:"active", blurb:"Akko became a fortified city soon after 2000 BCE, defended by an earthen rampart that grew, in the north, to over 25 m high.",
      anchor:{image:"Photo to come: the Middle Bronze rampart and Sea Gate, still visible in the mound.", where:"Tel Akko, in place. Excavated remains.",
-             more:["M. Dothan, ‘Acco’, in The New Encyclopedia of Archaeological Excavations in the Holy Land, vol. 1 (1993), pp. 17–20.", "Artzy et al. 2020, ‘The Effects of Coastline and River Changes … the case of Akko’, in Demesticha & Blue (eds), Under the Mediterranean I, p. 268."],
-             alt:"In Middle Bronze IIB–C the city seems to have shrunk to the acropolis (Dothan, pp. 19–20)."}},
+             more:["M. Dothan, ‘Acco’, in The New Encyclopedia of Archaeological Excavations in the Holy Land, vol. 1 (1993), pp. 17–20.", "Artzy et al., ‘The Effects of Coastline and River Changes … the case of Akko’, in Demesticha & Blue (eds), Under the Mediterranean I (dated 2020, issued 2021), p. 268."],
+             alt:"Artzy et al. (p. 268) say the rampart ‘did not surround the site’. In Middle Bronze IIB–C the city seems to have shrunk to the acropolis (Dothan, pp. 19–20)."}},
     {from:-332,  to:2027, name:"Tel Akko (old mound)", state:"ruin", blurb:"The abandoned mound of the earlier city."}
   ]},
   {id:"seagate", at:[35.0862,32.9226], side:"left", phases:[
     {from:-1950, to:-1700, name:"Sea Gate", state:"active", blurb:"A gate built into the rampart in Middle Bronze IIA: about 20 m long, two chambers, three pairs of pilasters, four stone steps up, and an opening too narrow for wheeled vehicles. At the end of the period it was filled with sand.",
      anchor:{image:"Photo to come: the excavated gate in Area F.", where:"Tel Akko, Area F, in place. Excavated remains. Position on the map is approximate.",
              more:["M. Dothan, \u2018Acco\u2019, in The New Encyclopedia of Archaeological Excavations in the Holy Land, vol. 1 (1993), pp. 18\u201319.", "Area F final publication in preparation (Harvard, dir. A. Brody)."],
-             alt:"Dothan\u2019s text places Area F on the mound\u2019s northeastern side; the map follows his plan (p. 18), which shows it at the north-west."}}
+             alt:"Artzy et al. (p. 268) and the 2023 excavation plan place the gate in the north-western corner, as Dothan\u2019s plan does; his text\u2019s \u2018northeastern\u2019 may refer to the fortress."}}
   ]},
   {id:"anchorage", at:[35.0835,32.9105], side:"right", phases:[
     {from:-2000, to:-500, name:"Anchorage (river mouth)", state:"active", blurb:"Ships anchored at the mouth of the Naʿaman river, south of the mound, not in a harbour inside the city. Position on the map is approximate.",
@@ -533,7 +539,7 @@ const NAMES = [
   {form:"Πτολεμαΐς Ptolemais", lang:"Greek", when:"260s BCE to 7th c. CE",
    anchor:"Coins struck at the city with the new name (coin to choose).", note:"The official name; local use of the old name likely continued."},
   {form:"Colonia Claudi Caesaris Ptolemais", lang:"Latin", when:"c. 52–54 CE",
-   quote:"colonia Claudi Caesaris Ptolemais, quae quondam Acce", trans:"a colony of Claudius Caesar, Ptolemais, which was once Acce", where:"Pliny, Natural History 5.17.75"},
+   quote:"colonia Claudi Caesaris Ptolemais, quae quondam Acce", trans:"a colony of Claudius Caesar, Ptolemais, which was once Acce", where:"Pliny, Natural History 5.75"},
   {form:"عكّا ʿAkkā", lang:"Arabic", when:"7th c. CE to today", rtl:"ar",
    anchor:"al-Balādhurī, Futūḥ al-Buldān (9th c.); al-Muqaddasī (985). Wording to transcribe.", note:"The old Semitic name returns as the official one after the conquest."},
   {form:"Acre · Saint-Jean d'Acre", lang:"Latin / French", when:"12th–13th c.",
@@ -581,7 +587,9 @@ function anchorBlock(a){
   const wrap = el("div", "anchor");
   wrap.append(el("div", "label", "Anchor"));
   if (a.quote){
-    const q = el("blockquote", "quote"); q.append(el("span", "orig", a.quote));
+    const q = el("blockquote", "quote"), o = el("span", "orig", a.quote);
+    if (a.rtl){ o.lang = a.rtl; o.dir = "rtl"; }
+    q.append(o);
     if (a.trans) q.append(el("span", "trans", " (" + a.trans + ")"));
     if (a.transNote) q.append(el("span", "trans", " [" + a.transNote + "]"));
     wrap.append(q);
