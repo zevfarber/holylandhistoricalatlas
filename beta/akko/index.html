@@ -329,6 +329,14 @@ let selected = null, lastSig = "", lastStop = -1, lastCity = null, timer = null;
 let map = null, ready = false, hiddenModern = [];
 const siteEls = {}; let cityEl = null;
 
+// The slider moves smoothly, but the evidence does not date events to the year.
+// Show the year only as precisely as the period allows.
+function shownYear(y){
+  if (y >= 1900) return fmt(y);
+  const step = y < 1500 ? 50 : 10;
+  const r = Math.round(y / step) * step;
+  return "c. " + (r === 0 ? "1 CE" : fmt(r));
+}
 function yearOf(v){
   const i = Math.min(Math.floor(v), STOPS.length - 1), f = v - i, s = STOPS[i];
   return {i, year: Math.min(Math.round(s.from + f * (s.to - s.from)), 2026)};
@@ -337,12 +345,12 @@ function yearOf(v){
 function update(){
   const {i, year} = yearOf(parseFloat(slider.value));
   const stop = STOPS[i];
-  $("year").textContent = year === 0 ? "1 CE" : fmt(year);
+  $("year").textContent = shownYear(year);
   slider.setAttribute("aria-valuetext", fmt(year) + ", " + stop.name);
 
   if (i !== lastStop){
     lastStop = i;
-    $("period").textContent = stop.name + " period";
+    $("period").textContent = stop.name + " period, " + (stop.from < -500 ? "c. " : "") + fmt(stop.from).replace(/ (BCE|CE)$/, stop.from < 0 && stop.to > 0 ? " $1" : "") + "\u2013" + (stop.to >= 2026 ? "today" : fmt(stop.to));
     $("ruler").textContent = stop.ruler;
     $("note").textContent = stop.note;
     $("swatch").style.background = stop.tint;
