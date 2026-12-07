@@ -202,7 +202,7 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:2
 <script>
 // ---------- Placeholder data. Every row would carry its source in the real atlas. ----------
 const STOPS = [
-  {name:"Middle Bronze", from:-2000, to:-1550, ruler:"Canaanite city-states", tint:"#d9c58f", note:"A fortified mound stands inland, east of the later city."},
+  {name:"Middle Bronze", from:-2000, to:-1550, ruler:"Canaanite city-states", tint:"#d9c58f", note:"Akko becomes a fortified city on the mound east of the later town, ringed by a great earthen rampart; ships anchor at the river mouth to the south."},
   {name:"Late Bronze",   from:-1550, to:-1200, ruler:"Egyptian New Kingdom", tint:"#e2b684", note:"The mound city sits inside Egypt's sphere in Canaan."},
   {name:"Iron Age",      from:-1200, to:-539,  ruler:"Phoenician coast, Tyre's sphere", tint:"#cba3b3", note:"A Phoenician port town, still centred on the mound."},
   {name:"Persian",       from:-539,  to:-332,  ruler:"Achaemenid Empire", tint:"#b9c79c", note:"Settlement starts to move down to the peninsula and its harbour."},
@@ -259,6 +259,18 @@ const SITES = [
      anchor:{image:"Photo to come: the Middle Bronze rampart and Sea Gate, still visible in the mound.", where:"Tel Akko, in place. Excavated remains.",
              more:["Artzy et al. 2020, ‘The Effects of Coastline and River Changes … the case of Akko’, in Demesticha & Blue (eds), Under the Mediterranean I, p. 268.", "M. Dothan, excavation reports, 1973–89."]}},
     {from:-332,  to:2027, name:"Tel Akko (old mound)", state:"ruin", blurb:"The abandoned mound of the earlier city."}
+  ]},
+  {id:"seagate", at:[35.0862,32.9204], side:"left", phases:[
+    {from:-1950, to:-1550, name:"Sea Gate", state:"active", blurb:"A city gate facing the sea, built in Middle Bronze IIA: about 20 m long, with a boulder outer part and a thick mud-brick inner wall. Position on the map is approximate.",
+     anchor:{image:"Photo to come: the excavated gate in Area F.", where:"Tel Akko, Area F, in place. Excavated remains.",
+             more:["M. Dothan, ‘Acco’, in The New Encyclopedia of Archaeological Excavations in the Holy Land, vol. 1 (1993).", "Area F final publication in preparation (Harvard, dir. A. Brody)."],
+             alt:"Dimensions and date still to be checked against Dothan."}}
+  ]},
+  {id:"anchorage", at:[35.0835,32.9105], side:"right", phases:[
+    {from:-2000, to:-500, name:"Anchorage (river mouth)", state:"active", blurb:"Ships anchored at the mouth of the Naʿaman river, south of the mound, not in a harbour inside the city. Position on the map is approximate.",
+     anchor:{image:"Chart to come: sediment cores from the river mouth, redrawn from Giaime et al.", where:"Core samples, published 2018.",
+             more:["Giaime, Morhange, Marriner, López-Cadavid & Artzy, ‘Geoarchaeological investigations at Akko, Israel’, Geoarchaeology 33.6 (2018), pp. 641–660.", "Artzy et al. 2020, Under the Mediterranean I, pp. 273–274."],
+             alt:"A. Raban proposed an inner harbour in a basin inside the tell; the cores rule it out, as the bedrock there is too high for boats."}}
   ]},
   {id:"harbour", at:[35.0705,32.9195], side:"right", phases:[
     {from:-500, to:1291, name:"Harbour", state:"active", blurb:"The anchorage on the sheltered south-east side of the peninsula."},
