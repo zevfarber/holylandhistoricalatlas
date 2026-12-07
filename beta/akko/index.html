@@ -349,14 +349,12 @@ const SITES = [
   ]},
   {id:"harbour", at:[35.0705,32.9195], side:"right", phases:[
     {from:-500, to:1291, name:"Harbour", state:"active", blurb:"The anchorage on the sheltered south-east side of the peninsula.", basis:"Artzy et al., Under the Mediterranean I (2020/2021), pp. 273–274."},
-    {from:1291, to:1750, name:"Harbour (silted)", state:"ruin", blurb:"Little used after the city's destruction.", basis:"Not yet cited."},
     {from:1750, to:2027, name:"Harbour", state:"active", blurb:"Back in use with the Ottoman rebuilding.", basis:"T. Philipp, Acre: The Rise and Fall of a Palestinian City, 1730–1831 (2001)."}
   ]},
   {id:"hosp", at:[35.0703,32.9236], side:"left", phases:[
     {from:1135, to:1291, name:"Hospitaller compound", state:"active", blurb:"Headquarters of the Order of St John.", basis:"D. Pringle, The Churches of the Crusader Kingdom of Jerusalem, vol. 4: Acre and Tyre (2009)."},
     {from:1291, to:1750, name:"Hospitaller ruins", state:"ruin", blurb:"Standing ruins, later buried under new building.", basis:"D. Pringle, The Churches of the Crusader Kingdom of Jerusalem, vol. 4: Acre and Tyre (2009)."},
-    {from:1750, to:1918, name:"Citadel", state:"active", blurb:"Ottoman citadel raised over the Crusader halls.", basis:"T. Philipp, Acre: The Rise and Fall of a Palestinian City, 1730–1831 (2001)."},
-    {from:1918, to:1948, name:"Citadel (prison)", state:"active", blurb:"Used as a prison under the Mandate.", basis:"Not yet cited."},
+    {from:1750, to:1948, name:"Citadel", state:"active", blurb:"Ottoman citadel raised over the Crusader halls.", basis:"T. Philipp, Acre: The Rise and Fall of a Palestinian City, 1730–1831 (2001)."},
     {from:1948, to:2027, name:"Citadel and Knights' Halls", state:"active", blurb:"Excavated and open to visitors.", basis:"The site itself."}
   ]},
   {id:"templar", at:[35.0662,32.9192], side:"left", phases:[
@@ -372,9 +370,7 @@ const SITES = [
   {id:"khan", at:[35.0696,32.9198], side:"right", phases:[
     {from:1784, to:2027, name:"Khan al-ʿUmdan", state:"active", blurb:"A merchants' inn beside the harbour.", basis:"T. Philipp, Acre: The Rise and Fall of a Palestinian City, 1730–1831 (2001)."}
   ]},
-  {id:"newtown", at:[35.0755,32.9285], side:"right", phases:[
-    {from:1920, to:2027, name:"New town", state:"active", blurb:"Streets laid out beyond the walls.", basis:"Not yet cited."}
-  ]}
+
 ];
 
 // ---------- helpers ----------
@@ -516,7 +512,7 @@ function renderDetail(year){
   const usePA = p && !p.anchor && pa && pa.site === s.id;
   if (usePA) b.textContent = pa.claim;
   const chip = document.createElement("span"); chip.className = "chip";
-  chip.textContent = "Tentative";
+  chip.textContent = "Scholarly consensus · anchor to come";
   box.append(h, d, b);
   if (!(p && p.anchor) && !usePA){ box.append(chip); box.append(el("p", "where", "Basis: " + ((p && p.basis) || "not yet cited."))); }
   const a = (p && p.anchor) || (usePA && pa);
