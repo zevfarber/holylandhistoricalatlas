@@ -323,8 +323,8 @@ const EXT_PAINT = {
 
 const SITES = [
   {id:"tel", at:[35.0878,32.9213], side:"left", phases:[
-    {from:-2000, to:-332, name:"Akko", state:"active", blurb:"The city on the mound."},
-    {from:-332,  to:2027, name:"Tel Akko (old mound)", state:"ruin", blurb:"The abandoned mound of the earlier city."}
+    {from:-2000, to:-200, name:"Akko", state:"active", blurb:"The city on the mound."},
+    {from:-200,  to:2027, name:"Tel Akko (old mound)", state:"ruin", blurb:"The mound was largely abandoned once the town moved to the peninsula, in the 3rd to early 2nd century BCE.", basis:"Artzy et al., Under the Mediterranean I (2020/2021), p. 268."}
   ]},
   {id:"seagate", at:[35.0862,32.9226], side:"left", phases:[
     {from:-1950, to:-1700, name:"Sea Gate", state:"active", blurb:"A gate built into the rampart in Middle Bronze IIA: about 20 m long, two chambers, three pairs of pilasters, four stone steps up, and an opening too narrow for wheeled vehicles. At the end of the period it was filled with sand.",
@@ -339,7 +339,7 @@ const SITES = [
              alt:"A. Raban proposed an inner harbour in a basin inside the tell; the cores rule it out, as the bedrock there is too high for boats."}}
   ]},
   {id:"town", at:[35.0686,32.9214], side:"left", phases:[
-    {from:-332, to:-63, name:"Ptolemais", state:"active", blurb:"The city on the peninsula."},
+    {from:-300, to:-63, name:"Akē, then Ptolemais", state:"active", blurb:"The town spreads onto the peninsula; renamed Ptolemais in the 260s BCE."},
     {from:-63, to:324, name:"Ptolemais (Roman colony)", state:"active", blurb:"The city on the peninsula and the plain."},
     {from:324, to:638, name:"Ptolemais", state:"active", blurb:"The city on the peninsula."},
     {from:1291, to:1517, name:"Ruined city", state:"ruin", blurb:"The razed city."},
@@ -348,32 +348,32 @@ const SITES = [
     {from:1948, to:2027, name:"Old City of Akko", state:"active", blurb:"The walled Old City."}
   ]},
   {id:"harbour", at:[35.0705,32.9195], side:"right", phases:[
-    {from:-500, to:1291, name:"Harbour", state:"active", blurb:"The anchorage on the sheltered south-east side of the peninsula."},
-    {from:1291, to:1750, name:"Harbour (silted)", state:"ruin", blurb:"Little used after the city's destruction."},
-    {from:1750, to:2027, name:"Harbour", state:"active", blurb:"Back in use with the Ottoman rebuilding."}
+    {from:-500, to:1291, name:"Harbour", state:"active", blurb:"The anchorage on the sheltered south-east side of the peninsula.", basis:"Artzy et al., Under the Mediterranean I (2020/2021), pp. 273–274."},
+    {from:1291, to:1750, name:"Harbour (silted)", state:"ruin", blurb:"Little used after the city's destruction.", basis:"Not yet cited."},
+    {from:1750, to:2027, name:"Harbour", state:"active", blurb:"Back in use with the Ottoman rebuilding.", basis:"T. Philipp, Acre: The Rise and Fall of a Palestinian City, 1730–1831 (2001)."}
   ]},
   {id:"hosp", at:[35.0703,32.9236], side:"left", phases:[
-    {from:1135, to:1291, name:"Hospitaller compound", state:"active", blurb:"Headquarters of the Order of St John."},
-    {from:1291, to:1750, name:"Hospitaller ruins", state:"ruin", blurb:"Standing ruins, later buried under new building."},
-    {from:1750, to:1918, name:"Citadel", state:"active", blurb:"Ottoman citadel raised over the Crusader halls."},
-    {from:1918, to:1948, name:"Citadel (prison)", state:"active", blurb:"Used as a prison under the Mandate."},
-    {from:1948, to:2027, name:"Citadel and Knights' Halls", state:"active", blurb:"Excavated and open to visitors."}
+    {from:1135, to:1291, name:"Hospitaller compound", state:"active", blurb:"Headquarters of the Order of St John.", basis:"D. Pringle, The Churches of the Crusader Kingdom of Jerusalem, vol. 4: Acre and Tyre (2009)."},
+    {from:1291, to:1750, name:"Hospitaller ruins", state:"ruin", blurb:"Standing ruins, later buried under new building.", basis:"D. Pringle, The Churches of the Crusader Kingdom of Jerusalem, vol. 4: Acre and Tyre (2009)."},
+    {from:1750, to:1918, name:"Citadel", state:"active", blurb:"Ottoman citadel raised over the Crusader halls.", basis:"T. Philipp, Acre: The Rise and Fall of a Palestinian City, 1730–1831 (2001)."},
+    {from:1918, to:1948, name:"Citadel (prison)", state:"active", blurb:"Used as a prison under the Mandate.", basis:"Not yet cited."},
+    {from:1948, to:2027, name:"Citadel and Knights' Halls", state:"active", blurb:"Excavated and open to visitors.", basis:"The site itself."}
   ]},
   {id:"templar", at:[35.0662,32.9192], side:"left", phases:[
-    {from:1191, to:1291, name:"Templar fortress", state:"active", blurb:"The Templars' stronghold at the tip of the peninsula."},
-    {from:1291, to:2027, name:"Templar fortress (lost)", state:"ruin", blurb:"Destroyed; its remains lie partly under the sea."}
+    {from:1191, to:1291, name:"Templar fortress", state:"active", blurb:"The Templars' stronghold at the tip of the peninsula.", basis:"D. Pringle, The Churches of the Crusader Kingdom of Jerusalem, vol. 4: Acre and Tyre (2009)."},
+    {from:1291, to:2027, name:"Templar fortress (lost)", state:"ruin", blurb:"Destroyed; its remains lie partly under the sea.", basis:"D. Pringle, The Churches of the Crusader Kingdom of Jerusalem, vol. 4: Acre and Tyre (2009)."}
   ]},
   {id:"mont", at:[35.0715,32.9275], side:"right", phases:[
-    {from:1200, to:1291, name:"Montmusard", state:"active", blurb:"A walled northern suburb added as the city grew."}
+    {from:1200, to:1291, name:"Montmusard", state:"active", blurb:"A walled northern suburb added as the city grew.", basis:"Wilbrand of Oldenburg (1211), ed. Laurent (1864), p. 163; D. Pringle, The Churches of the Crusader Kingdom of Jerusalem, vol. 4: Acre and Tyre (2009)."}
   ]},
   {id:"jazzar", at:[35.0708,32.9227], side:"right", phases:[
-    {from:1781, to:2027, name:"Al-Jazzar Mosque", state:"active", blurb:"The city's main mosque, built by its governor."}
+    {from:1781, to:2027, name:"Al-Jazzar Mosque", state:"active", blurb:"The city's main mosque, built by its governor.", basis:"The building and its dated inscription (1196 AH = 1781/2)."}
   ]},
   {id:"khan", at:[35.0696,32.9198], side:"right", phases:[
-    {from:1784, to:2027, name:"Khan al-ʿUmdan", state:"active", blurb:"A merchants' inn beside the harbour."}
+    {from:1784, to:2027, name:"Khan al-ʿUmdan", state:"active", blurb:"A merchants' inn beside the harbour.", basis:"T. Philipp, Acre: The Rise and Fall of a Palestinian City, 1730–1831 (2001)."}
   ]},
   {id:"newtown", at:[35.0755,32.9285], side:"right", phases:[
-    {from:1920, to:2027, name:"New town", state:"active", blurb:"Streets laid out beyond the walls."}
+    {from:1920, to:2027, name:"New town", state:"active", blurb:"Streets laid out beyond the walls.", basis:"Not yet cited."}
   ]}
 ];
 
@@ -516,9 +516,9 @@ function renderDetail(year){
   const usePA = p && !p.anchor && pa && pa.site === s.id;
   if (usePA) b.textContent = pa.claim;
   const chip = document.createElement("span"); chip.className = "chip";
-  chip.textContent = "Not yet anchored";
+  chip.textContent = "Tentative";
   box.append(h, d, b);
-  if (!(p && p.anchor) && !usePA){ box.append(chip); box.append(el("p", "where", "No evidence has been attached to this spot yet.")); }
+  if (!(p && p.anchor) && !usePA){ box.append(chip); box.append(el("p", "where", "Basis: " + ((p && p.basis) || "not yet cited."))); }
   const a = (p && p.anchor) || (usePA && pa);
   if (a) box.append(anchorBlock(a));
   else { const c = el("a", "fix", "Suggest a source or correction"); c.href = "mailto:connect@holylandhistoricalatlas.org?subject=Akko%20beta%20source"; box.append(c); }
