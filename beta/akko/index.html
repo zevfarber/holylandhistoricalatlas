@@ -306,7 +306,18 @@ const SITES = [
 // ---------- helpers ----------
 const $ = id => document.getElementById(id);
 const fmt = y => y < 0 ? (-y) + " BCE" : y + " CE";
-const span = (a,b) => fmt(a) + " to " + (b >= 2026 ? "today" : fmt(b));
+// Rule (Dec 7, 2026): a date is shown exactly only when it is anchored (item.exact === true).
+// Every other date is rounded and marked "c.", so the map never claims more precision than its evidence.
+const approx = y => { const step = y < 1500 ? 50 : 10; const r = Math.round(y / step) * step; return r === 0 ? 1 : r; };
+function rangeText(a, b, exact){
+  const A = exact ? a : approx(a), B = b >= 2026 ? null : (exact ? b : approx(b));
+  const c = exact ? "" : "c. ";
+  if (B === null) return c + fmt(A) + " to today";
+  if (A < 0 && B < 0) return c + (-A) + "\u2013" + (-B) + " BCE";
+  if (A > 0 && B > 0) return c + A + "\u2013" + B + " CE";
+  return c + fmt(A) + "\u2013" + fmt(B);
+}
+const span = (a, b, exact) => rangeText(a, b, exact);
 const phaseAt = (site, y) => site.phases.find(p => y >= p.from && y < p.to);
 function showErr(msg){ const e = $("err"); e.textContent = msg; e.hidden = false; }
 
@@ -320,7 +331,7 @@ function saveKey(k){ try { localStorage.setItem("stadiaKey", k); } catch(e){} }
 // ---------- slider DOM ----------
 STOPS.forEach((s, i) => {
   const b = document.createElement("button");
-  b.type = "button"; b.textContent = s.name; b.title = s.name + ", " + span(s.from, s.to);
+  b.type = "button"; b.textContent = s.name; b.title = s.name + ", " + span(s.from, s.to, s.exact);
   b.addEventListener("click", () => { stopPlay(); slider.value = i + 0.5; update(); });
   $("stops").appendChild(b);
 });
@@ -329,14 +340,8 @@ let selected = null, lastSig = "", lastStop = -1, lastCity = null, timer = null;
 let map = null, ready = false, hiddenModern = [];
 const siteEls = {}; let cityEl = null;
 
-// The slider moves smoothly, but the evidence does not date events to the year.
-// Show the year only as precisely as the period allows.
-function shownYear(y){
-  if (y >= 1900) return fmt(y);
-  const step = y < 1500 ? 50 : 10;
-  const r = Math.round(y / step) * step;
-  return "c. " + (r === 0 ? "1 CE" : fmt(r));
-}
+// The slider moves smoothly, but its position is not evidence: its year is always rounded.
+function shownYear(y){ return "c. " + fmt(approx(y)); }
 function yearOf(v){
   const i = Math.min(Math.floor(v), STOPS.length - 1), f = v - i, s = STOPS[i];
   return {i, year: Math.min(Math.round(s.from + f * (s.to - s.from)), 2026)};
@@ -350,7 +355,7 @@ function update(){
 
   if (i !== lastStop){
     lastStop = i;
-    $("period").textContent = stop.name + " period, " + (stop.from < -500 ? "c. " : "") + fmt(stop.from).replace(/ (BCE|CE)$/, stop.from < 0 && stop.to > 0 ? " $1" : "") + "\u2013" + (stop.to >= 2026 ? "today" : fmt(stop.to));
+    $("period").textContent = stop.name + " period, " + rangeText(stop.from, stop.to, stop.exact);
     $("ruler").textContent = stop.ruler;
     $("note").textContent = stop.note;
     $("swatch").style.background = stop.tint;
@@ -426,12 +431,12 @@ function renderDetail(year){
   const h = document.createElement("h3"), d = document.createElement("div"), b = document.createElement("p");
   d.className = "dates";
   if (p){
-    h.textContent = p.name; d.textContent = span(p.from, p.to); b.textContent = p.blurb;
+    h.textContent = p.name; d.textContent = span(p.from, p.to, p.exact); b.textContent = p.blurb;
   } else {
     const first = s.phases[0];
     h.textContent = first.name;
-    d.textContent = "Absent in " + fmt(year);
-    b.textContent = year < first.from ? "It appears on the map from " + fmt(first.from) + "." : "It has left the map by this year.";
+    d.textContent = "Absent in " + shownYear(year);
+    b.textContent = year < first.from ? "It appears on the map from " + (first.exact ? fmt(first.from) : "c. " + fmt(approx(first.from))) + "." : "It has left the map by this year.";
   }
   const chip = document.createElement("span"); chip.className = "chip"; chip.textContent = "Placeholder · unverified";
   box.append(h, d, b, chip);
