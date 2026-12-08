@@ -1,0 +1,245 @@
+// Bethlehem: city data for the shared beta atlas map. Started 8 Dec 2026.
+// Bar for each period (Zev, 7 Dec): anchor that the town existed then, where it stood, and who ruled it.
+// status "checked" = the editor has checked the claim against the source; "draft" = source found and quoted, not yet checked.
+// Quotes marked "to check" or "to transcribe" have not been seen in the original yet. Never fill them in from memory.
+// Each map spot has one phase per period, so a card never shows a date from another period.
+(function(){
+const W = "https://upload.wikimedia.org/wikipedia/commons/", C = "https://commons.wikimedia.org/wiki/File:";
+
+const STOPS = [
+  {name:"Late Bronze",     from:-1550, to:-1150, ruler:"Canaanite city-states under Egypt", tint:"#e2b684", note:"The hill country south of Jerusalem belongs to the city-state of Jerusalem. A town of its land may be Bethlehem's first mention; the reading is debated."},
+  {name:"Iron Age",        from:-1150, to:-539,  ruler:"Kingdom of Judah, then Babylon", tint:"#cba3b3", note:"A town of Judah on its ridge south of Jerusalem: the home of David's family in the Bible, and named on a royal tax seal."},
+  {name:"Persian",         from:-539,  to:-332,  ruler:"Achaemenid Empire (province of Yehud)", tint:"#b9c79c", note:"Returning exiles are counted by their home towns; Bethlehem is one of them."},
+  {name:"Hellenistic",     from:-332,  to:-63,   ruler:"Ptolemies, Seleucids, then the Hasmoneans", tint:"#a7c4d2", note:"A village of Judaea. No anchor for these centuries yet."},
+  {name:"Roman",           from:-63,   to:324,   ruler:"Herod's kingdom, then the Roman province", tint:"#d8a898", note:"A village of Judaea, named in the Gospels as Jesus' birthplace; by the 2nd century a cave there is shown as the place."},
+  {name:"Byzantine",       from:324,   to:637,   ruler:"Eastern Roman Empire", tint:"#c5b1d8", note:"Constantine builds a basilica over the cave: the Church of the Nativity. Pilgrims come; monasteries grow around it."},
+  {name:"Early Islamic",   from:637,   to:1100,  ruler:"The caliphates", tint:"#a6cdb0", note:"A Christian village around its great church, visited by Christian and Muslim travellers."},
+  {name:"Crusader–Ayyubid",from:1100,  to:1260,  ruler:"Kingdom of Jerusalem, then the Ayyubids", tint:"#e5c686", note:"A Latin bishopric. The church is redecorated with mosaics in 1169."},
+  {name:"Mamluk",          from:1260,  to:1516,  ruler:"Mamluk Sultanate", tint:"#cdb8a2", note:"A village around the church, honoured by Christians and visited by Muslim travellers."},
+  {name:"Ottoman",         from:1516,  to:1917,  ruler:"Ottoman Empire", tint:"#b5d0c1", note:"A small town in the district of Jerusalem, many of its people Christian, its life tied to the church and to pilgrims."},
+  {name:"British",         from:1917,  to:1948,  ruler:"British military rule, then the British Mandate", tint:"#d8b4b4", note:"Taken by British forces in December 1917; part of Mandatory Palestine. The town spreads along its ridges."},
+  {name:"Jordanian rule",  from:1948,  to:1967,  ruler:"Jordan (annexed in 1950; contested)", tint:"#d4c9a8", note:"After the 1948 war Bethlehem is held by Jordan. Refugee camps are set up on its edges."},
+  {name:"Israeli rule",    from:1967,  to:1995,  ruler:"Israeli military government", tint:"#b4c6e0", note:"Israel captures the West Bank in June 1967 and governs Bethlehem through a military government. The terms used for this rule are contested."},
+  {name:"Palestinian Authority", from:1995, to:2026, exactFrom:true, ruler:"Palestinian Authority; Rachel's Tomb under Israeli security control (contested)", tint:"#c9c2d6", note:"Under the 1995 interim agreement the city passes to the Palestinian Authority, with Rachel's Tomb on its northern edge kept under Israeli security control."}
+];
+
+const PERIOD_ANCHORS = [
+  {site:"town", status:"draft", contested:true,
+   claim:"Bethlehem's first mention may come in a letter from Abdi-Heba, ruler of Jerusalem, to Pharaoh (14th century BCE): a town of the land of Jerusalem, Bit-Ninurta, has gone over to the men of Qiltu. Whether this town is Bethlehem is debated.",
+   quote:"iri kur u₂-ru-ša₁₀-lim{ki} šu-mu-ša / iri e₂ {d}nin-urta / iri lugal-ri pa-ṭa-ra-at",
+   trans:"a town of the land of Jerusalem, its name Bit-Ninurta, a town of the king, has defected", transNote:"literal translation",
+   where:"Amarna letter EA 290, reverse lines 1–3. Clay tablet found at el-Amarna, Egypt; Vorderasiatisches Museum, Berlin (VAT 1646). Transliteration: CDLI P271092.",
+   more:["W. L. Moran, The Amarna Letters (1992), pp. 333–334 (EA 290). The letter goes on: the town went over ‘[a]-šar lu₂-meš iri qi₂-il-…’, to where the men of Qiltu (Keilah) are, and Abdi-Heba asks for archers.", "Bit-Ninurta means ‘House of Ninurta’, a Mesopotamian god. The case for Bethlehem: the scribe may have written a local god's name (perhaps Laḥmu) with the sign for Ninurta, so that the name would be read Bit-Laḥmi (to check: the scholar who first proposed it)."],
+   alt:"Debated. The identification with Bethlehem rests on reading the god's name, not on the place. Other towns near Jerusalem have been proposed, among them Beth-Horon (Z. Kallai and H. Tadmor, 1969; to check). No Late Bronze remains are reported from Bethlehem itself (to check). The spot on the map is shown with a question mark for this reason."},
+  {site:"town", status:"draft",
+   claim:"In the Iron Age Bethlehem was a town of the kingdom of Judah, south of Jerusalem. A clay seal (bulla) of the 8th or 7th century BCE, found in Jerusalem, names it on a tax shipment to the king.",
+   quote:"בשבעת / בת לחם / [למל]ך", rtl:"he",
+   trans:"In the seventh (year) / Bat Leḥem (Bethlehem) / [for the ki]ng",
+   where:"Clay bulla, about 1.5 cm across, in ancient Hebrew script, found in sifted soil from the Israel Antiquities Authority excavations in the City of David, Jerusalem; announced 23 May 2012. Reading as given by the excavator, Eli Shukron (IAA announcement, reported by Israel Hayom and the Biblical Archaeology Society). The formal publication is to cite.",
+   also:[{quote:"וַיִּבֶן אֶת־בֵּית־לֶחֶם וְאֶת־עֵיטָם וְאֶת־תְּקוֹעַ", rtl:"he",
+     trans:"He built even Beth-lehem, and Etam, and Tekoa",
+     where:"2 Chronicles 11:6, in the list of towns King Rehoboam of Judah built up (11:5–10). Hebrew: Miqra according to the Masorah (via Sefaria), cantillation marks omitted; English: JPS 1917."}],
+   more:["The excavator's reading: in the seventh year of a king of Judah (Hezekiah, Manasseh or Josiah: ‘it is unclear’), a shipment was sent from Bethlehem to the king in Jerusalem; the bulla belongs to the group of ‘fiscal’ bullae that sealed tax shipments (IAA announcement, 23 May 2012).", "Ruth 1:1: ‘וַיֵּלֶךְ אִישׁ מִבֵּית לֶחֶם יְהוּדָה’ (a certain man of Beth-lehem in Judah went).", "1 Samuel 17:12: ‘וְדָוִד בֶּן־אִישׁ אֶפְרָתִי הַזֶּה מִבֵּית לֶחֶם יְהוּדָה וּשְׁמוֹ יִשַׁי’ (Now David was the son of that Ephrathite of Beth-lehem in Judah, whose name was Jesse).", "Micah 5:1: ‘וְאַתָּה בֵּית־לֶחֶם אֶפְרָתָה צָעִיר לִהְיוֹת בְּאַלְפֵי יְהוּדָה’ (But thou, Beth-lehem Ephrathah, which art little to be among the thousands of Judah).", "Judges 17:7: ‘נַעַר מִבֵּית לֶחֶם יְהוּדָה … וְהוּא לֵוִי’ (a young man out of Beth-lehem in Judah … who was a Levite).", "Joshua 19:15 names another Bethlehem, in Zebulun (Galilee); ‘Bethlehem of Judah’ tells the two apart."],
+   alt:"Where Iron Age Bethlehem stood: on the ridge of the old town, around and west of the later Church of the Nativity, by scholarly consensus; the excavation reports are still to cite. The bulla shows the town existed and paid tax to Judah's king; it does not show where the town stood. The seal spells the name בת לחם, without the yod of the Bible's בית לחם; the reading of the first and last lines is partly restored."},
+  {site:"town", status:"draft",
+   claim:"Under Persian rule Bethlehem's people are counted among the exiles who returned from Babylon to Judah.",
+   quote:"בְּנֵי בֵית־לָחֶם מֵאָה עֶשְׂרִים וּשְׁלֹשָׁה", rtl:"he", trans:"The children of Beth-lehem, a hundred twenty and three",
+   where:"Ezra 2:21, in the list of those ‘that went up out of the captivity’ (Ezra 2:1). Hebrew: Miqra according to the Masorah (via Sefaria), cantillation marks omitted; English: JPS 1917.",
+   more:["Nehemiah 7:26 repeats the list, counting ‘the men of Beth-lehem and Netophah’ together (to quote)."],
+   alt:"The list's date and purpose are debated: it may gather several waves of return over the 6th and 5th centuries BCE. No Persian-period remains are reported from Bethlehem itself (to check)."},
+  null,
+  {site:"town", status:"draft",
+   claim:"Under Herod and then Rome, Bethlehem was a village of Judaea south of Jerusalem. The Gospels of Matthew and Luke, written in the late 1st century CE, name it as Jesus' birthplace.",
+   quote:"Τοῦ δὲ Ἰησοῦ γεννηθέντος ἐν Βηθλεὲμ τῆς Ἰουδαίας ἐν ἡμέραις Ἡρῴδου τοῦ βασιλέως",
+   trans:"Now when Jesus was born in Bethlehem of Judaea in the days of Herod the king",
+   where:"Matthew 2:1. Greek: Westcott and Hort (1885), via the Perseus Digital Library; English: King James Version.",
+   more:["Matthew 2:5–6 quotes Micah 5:1 for Bethlehem; Luke 2:4 calls it ‘the city of David, which is called Bethlehem’ (Greek to quote).", "Jerome, who lived in Bethlehem, writes, about 395, that the place ‘was overshadowed by a grove of Tammuz, … that is of Adonis; and in the very cave where the infant Christ had uttered His earliest cry lamentation was made for the paramour of Venus’ (Letter 58.3; English of W. H. Fremantle, via New Advent; Latin to transcribe). He dates the grove from Hadrian's time."],
+   alt:"The Gospels are religious texts written decades after the events they tell; many historians doubt that Jesus was born in Bethlehem, and others accept it. What the anchor shows is that the village of Bethlehem in Judaea was known in the 1st century. Roman-period remains in Bethlehem are scant (to cite)."},
+  {site:"nativity", status:"draft",
+   photo:{src:W+"thumb/e/e2/Church_of_the_Nativity_mosaic_floor_2010.jpg/960px-Church_of_the_Nativity_mosaic_floor_2010.jpg", caption:"Part of the mosaic floor of the first, Constantinian church, seen below the present floor (2010).", credit:"Wknight94, CC BY-SA 3.0", href:C+"Church_of_the_Nativity_mosaic_floor_2010.jpg"},
+   claim:"By 333 CE a basilica had been built at Bethlehem, at the place of Jesus' birth, by order of the emperor Constantine: the Church of the Nativity. A pilgrim from Bordeaux saw it, with Rachel's tomb on the road from Jerusalem.",
+   quote:"Item ab Hierusalem euntibus Bethleem milia quattuor super strata in parte dextra est monumentum, ubi Rachel posita est, uxor Iacob. Inde milia duo a parte sinistra est Bethleem. Ubi natus est dominus Iesus Christus, ibi basilica facta est iusso Constantini.",
+   trans:"Also, going from Jerusalem to Bethlehem, four miles along the road, on the right, is the tomb where Rachel, Jacob's wife, was laid. From there, two miles on the left, is Bethlehem. Where the Lord Jesus Christ was born, there a basilica has been built by order of Constantine",
+   transNote:"literal translation",
+   where:"Itinerarium Burdigalense (the Bordeaux Pilgrim, 333 CE), ed. P. Geyer, Itinera Hierosolymitana, CSEL 39 (1898), p. 25. Read from the archive.org text of Geyer's edition (scanning errors corrected; to check against the page image). Mosaic floor: in place, under the nave of the present church.",
+   more:["Eusebius, Life of Constantine 3.41–43: Helena, the emperor's mother, honours the cave of the Nativity with a church (to quote).", "The present church is a rebuilding of the 6th century, usually credited to Justinian after damage in the Samaritan revolt of 529 (sources to check: Eutychius of Alexandria; Procopius, Buildings, to check).", "The Madaba mosaic map (6th century) shows Bethlehem (to check the vignette and find an open-licence image)."],
+   alt:"The church stands over a cave already shown as the birthplace in the 2nd century (see the cave on the map, Roman period). Whether this is the historical place of Jesus' birth cannot be shown; what is anchored is that the church and its cave were here from Constantine's time."},
+  {site:"town", status:"draft",
+   claim:"Under the caliphates Bethlehem was a Christian village around its great church. In 985 the geographer al-Muqaddasī describes it, with its church and the palm tree of the Qurʾān's story of Mary.",
+   quote:"Bait Lahm is a village about a league from Jerusalem, in the direction of Hebron. Jesus was born here … There is also a church (the Basilica of Constantine), the equal of which does not exist anywhere in the country round.",
+   transNote:"English of G. Le Strange (1890), whose words in parentheses are his own; the Arabic text is still to transcribe",
+   where:"al-Muqaddasī, Aḥsan al-taqāsīm (985 CE), ed. M. J. de Goeje, BGA III (1877), p. 172. Translation: G. Le Strange, Palestine under the Moslems (1890), p. 298.",
+   more:["The passage goes on: ‘there grew up here the palm-tree (mentioned in the Kuran, xix. 25); for although in this district palms are never found, this one grew by a miracle’ (Le Strange, p. 298).", "Nāṣir-i Khusraw, in 1047: ‘The place is called Bait al Lahm (Bethlehem). The Christians hold a festival here, and many will come for it all the way from Rum’ (Le Strange, p. 299).", "Yāqūt (13th century) tells that the caliph ʿUmar, at a monk's request, granted Bethlehem safe conduct (Le Strange, pp. 299–300; Arabic to check)."],
+   alt:"The Muslim conquest of Bethlehem itself, in the 630s, is not described in a contemporary source found so far (to check)."},
+  {site:"nativity", status:"draft",
+   photo:{src:W+"thumb/5/54/Beit-Lehem%2C_Mosa%C3%AFque_de_l%27%C3%89glise_I_MET_DP131344.jpg/960px-Beit-Lehem%2C_Mosa%C3%AFque_de_l%27%C3%89glise_I_MET_DP131344.jpg", caption:"‘Beit-Lehem, Mosaïque de l'Église’: the 12th-century wall mosaics of the Church of the Nativity, photographed by Auguste Salzmann, 1854 (Metropolitan Museum of Art).", credit:"Auguste Salzmann, CC0 (The Met)", href:C+"Beit-Lehem%2C_Mosa%C3%AFque_de_l%27%C3%89glise_I_MET_DP131344.jpg"},
+   claim:"In the 12th century Bethlehem was in the Frankish Kingdom of Jerusalem, the seat of a Latin bishop. In 1169 the Church of the Nativity was redecorated with mosaics, under both the Byzantine emperor and the king of Jerusalem.",
+   quote:"This work was finished by the hand of Ephraim, historiographer and artist in mosaic, in the reign of [the Byzantine emperor] Manuel Komnenos the Great, born in the purple, and in the time of the great king of Jerusalem, our lord Amalric, and the most holy bishop of sacred Bethlehem the lord Ralph in the year 6677 second indication",
+   transNote:"English of the Greek inscription as given by L. James, Medieval Mosaics database (the words in square brackets are hers; ‘indication’ = indiction); the Greek text is still to transcribe",
+   where:"Bilingual Greek and Latin mosaic inscription, choir of the Church of the Nativity, in place (Greek in fragments; the Latin is now lost). Year 6677 of the Byzantine era, 2nd indiction = 1169 CE.",
+   more:["al-Idrīsī (1154): ‘Bait Lahm is the place where the Lord Messiah was born, and it lies 6 miles distant from Jerusalem’ (Le Strange, Palestine under the Moslems, p. 299). He describes the church's cave ‘wherein the Lord Messiah was born’.", "Baldwin I was crowned king of Jerusalem in the Church of the Nativity on Christmas Day 1100 (Fulcher of Chartres 2.6; to check). Bethlehem became a bishopric in 1110 (to check).", "Saladin took Bethlehem in 1187; it returned to the Franks by treaty in 1229 (to check)."],
+   alt:"Manuel's name beside Amalric's may point to Byzantine overlordship of the kingdom, or only to the emperor's funding of the work; historians differ (A. A. Vasiliev, History of the Byzantine Empire, on the inscription)."},
+  {site:"town", status:"draft",
+   claim:"Under the Mamluks Bethlehem was a village around the church of the Nativity, honoured by Christians. Ibn Baṭṭūṭa visited it in 1326 on his way from Hebron to Jerusalem.",
+   quote:"وزرت أيضا بيت لحم، موضع ميلاد عيسى عليه السلام، وبه أثر جذع النخلة، وعليه عمارة كثيرة. والنصارى يعظمونه أشد التعظيم، ويضيفون من نزل به", rtl:"ar",
+   trans:"I also visited Bethlehem, the place of the birth of Jesus, peace be upon him. In it is the trace of the trunk of the palm tree, and over it there is much building. The Christians venerate it greatly and give hospitality to whoever stops there", transNote:"literal translation",
+   where:"Ibn Baṭṭūṭa, Tuḥfat al-nuẓẓār (dictated 1355), vol. 1. Text as on Arabic Wikisource (p. 24 of its edition); to collate with Defrémery and Sanguinetti's edition, vol. 1 (1853).",
+   more:["The palm-tree trunk recalls Qurʾān 19:23–25, where Mary gives birth beside a palm."],
+   alt:""},
+  {site:"town", status:"draft",
+   photo:{src:W+"thumb/d/d1/Market_Place%2C_Bethlehem%2C_Holy_Land%2C_%28i.e.%2C_West_Bank%29-LCCN2002724971.jpg/960px-Market_Place%2C_Bethlehem%2C_Holy_Land%2C_%28i.e.%2C_West_Bank%29-LCCN2002724971.jpg", caption:"‘Market Place, Bethlehem, Holy Land.’ Photochrom print, 1890–1900.", credit:"Detroit Publishing Co., Library of Congress (LCCN 2002724971), public domain", href:C+"Market_Place%2C_Bethlehem%2C_Holy_Land%2C_%28i.e.%2C_West_Bank%29-LCCN2002724971.jpg"},
+   claim:"Under Ottoman rule, from 1516, Bethlehem was a small town in the district of Jerusalem, many of its people Christian, its life tied to the Church of the Nativity and to pilgrims.",
+   where:"Photochrom print, Detroit Publishing Company, 1890–1900; Library of Congress, Photochrom Prints collection.",
+   more:["The Ottoman tax register of 1596 lists Bethlehem's households (W.-D. Hütteroth and K. Abdulfattah, Historical Geography of Palestine, 1977; to check).", "The rights of the churches in the Church of the Nativity were fixed by Ottoman decree, the ‘Status Quo’ of 1852 (L. G. A. Cust, The Status Quo in the Holy Places, 1930; to check)."],
+   alt:"An Ottoman document for Ottoman rule (the 1596 register entry, or the 1852 firman) is still to add; the photograph shows the town, not who ruled it."},
+  {site:"town", status:"draft",
+   photo:{src:W+"thumb/7/7e/Air_views_of_Palestine._Bethlehem_and_surroundings._Bethlehem._Showing_N._and_W._suburbs_LOC_matpc.22175.jpg/960px-Air_views_of_Palestine._Bethlehem_and_surroundings._Bethlehem._Showing_N._and_W._suburbs_LOC_matpc.22175.jpg", caption:"‘Air views of Palestine. Bethlehem and surroundings. Bethlehem. Showing N. and W. suburbs.’ American Colony photograph, 1931 (date as catalogued).", credit:"Library of Congress, Matson Collection (matpc.22175), public domain", href:C+"Air_views_of_Palestine._Bethlehem_and_surroundings._Bethlehem._Showing_N._and_W._suburbs_LOC_matpc.22175.jpg"},
+   claim:"British forces took Bethlehem in December 1917, with Jerusalem; Britain then ruled it, under the League of Nations Mandate from the 1920s. In 1931 the town is photographed from the air, spreading north and west along its ridges.",
+   where:"Photograph: American Colony Photo Department, 1931; Library of Congress, Matson Collection, matpc.22175.",
+   more:["The censuses of 1922 and 1931 give Bethlehem's population and religions (J. B. Barron, 1922; E. Mills, 1931; figures to read from the scans).", "The British advance on Bethlehem and Jerusalem, December 1917, is to anchor from Allenby's despatch (London Gazette)."],
+   alt:"1917 marks the British military occupation. Civil government began in 1920, and the Mandate formally took effect in 1923."},
+  {site:"town", status:"draft", contested:true,
+   claim:"After the 1948 war Bethlehem was held by Jordan. In April 1950 Jordan's parliament declared the union of the West Bank with the kingdom.",
+   quote:"Parliament, which represents both sides of the Jordan, resolves this day and declares: First, its support for complete unity between the two sides of the Jordan and their union into one State, which is the Hashemite Kingdom of Jordan …",
+   transNote:"English as published by Israel's Ministry of Foreign Affairs (via the Jewish Virtual Library); the Arabic text is still to transcribe",
+   where:"Resolution of the Jordanian Parliament, 24 April 1950.",
+   more:["Refugee camps on Bethlehem's edges (Dheisheh, ʿAida and al-ʿAzza) date from this time (dates and figures to anchor from UNRWA)."],
+   alt:"Few states recognized Jordan's annexation of the West Bank (to check which). Jordan gave up its claim in 1988. Palestinians remember 1948 as the Nakba (the catastrophe); Israelis as the War of Independence."},
+  {site:"town", status:"draft", contested:true,
+   claim:"Israel captured Bethlehem in the June 1967 war and governed it through a military government until 1995, when its powers passed to the Palestinian Authority's Council.",
+   quote:"Israel shall transfer powers and responsibilities as specified in this Agreement from the Israeli military government and its Civil Administration to the Council in accordance with this Agreement.", transNote:"original English",
+   where:"Israeli–Palestinian Interim Agreement on the West Bank and the Gaza Strip (Oslo II), Washington, 28 September 1995, Article I.1. Text: Jewish Virtual Library.",
+   more:["A primary document for the start of military rule in June 1967 is still to add (the military proclamations for the West Bank).", "Israeli forces left Bethlehem and the Palestinian Authority took over in December 1995 (date to anchor)."],
+   alt:"The words differ. UN bodies, the International Court of Justice and most states call the West Bank occupied territory; Israeli governments have used terms such as ‘administered territories’ or ‘Judea and Samaria’, and dispute that it is occupied."},
+  {site:"nativity", status:"draft", contested:true,
+   photo:{src:W+"thumb/e/e2/Church_of_the_Nativity_mosaic_floor_2010.jpg/960px-Church_of_the_Nativity_mosaic_floor_2010.jpg", caption:"Inside the Church of the Nativity, 2010: the Constantinian floor mosaic under the present floor.", credit:"Wknight94, CC BY-SA 3.0", href:C+"Church_of_the_Nativity_mosaic_floor_2010.jpg"},
+   claim:"Since 1995 Bethlehem has been governed by the Palestinian Authority, with Rachel's Tomb on its northern edge kept under Israeli security control. In 2012 UNESCO put the Church of the Nativity and the pilgrimage route on the World Heritage List, as a site in Palestine.",
+   quote:"Inscribes the Birthplace of Jesus, Church of the Nativity and the pilgrimage route, Bethlehem, Palestine, on the World Heritage List on the basis of criteria (iv) and (vi)", transNote:"original English",
+   where:"UNESCO World Heritage Committee, decision 36 COM 8B.5 (2012), paragraph 3. Text: whc.unesco.org.",
+   also:[{quote:"Without derogating from Palestinian security responsibility in the City of Bethlehem, the two sides hereby agree on the following security arrangements regarding Rachel's Tomb which will be considered a special case during the Interim Period",
+     where:"Oslo II (28 September 1995), Annex I, Article V, section ‘Rachel's Tomb’. Original English; text: Jewish Virtual Library."}],
+   more:["The same decision also put the site on the List of World Heritage in Danger, by emergency procedure, because of the state of the church (paragraph to check); it was taken off that list in 2019 after restoration (to check).", "In April–May 2002, during Israel's Operation Defensive Shield, armed Palestinians and others sheltered in the Church of the Nativity, besieged by the Israeli army for over a month (to anchor).", "Israel's separation barrier was built around Rachel's Tomb in the 2000s (to anchor)."],
+   alt:"Every step here is told differently. The 2012 listing was the first under the name of Palestine, after its admission to UNESCO in 2011; Israel and the United States objected to the emergency procedure (to check). Israel says the barrier and the security arrangements at Rachel's Tomb protect Jewish worshippers; Palestinians say they cut off the northern entrance of the city and its land (sources to cite for both)."}
+];
+
+const MOUND = [35.2050, 31.7046];   // the old town's ridge, west of the church (consensus location of the ancient town)
+const SITES = [
+  {id:"town", at:MOUND, side:"left", phases:[
+    {from:-1550, to:-1150, name:"Bit-Ninurta? (Bethlehem?)", state:"active", blurb:"A town of the land of Jerusalem, perhaps Bethlehem."},
+    {from:-1150, to:-539,  name:"Bethlehem (Beit Leḥem)", state:"active", blurb:"A town of Judah on its ridge south of Jerusalem."},
+    {from:-539,  to:-332,  name:"Bethlehem", state:"active", blurb:"A town of the province of Yehud."},
+    {from:-332,  to:-63,   name:"Bethlehem", state:"active", blurb:"A village of Judaea.", basis:"Scholarly consensus, from continuity before and after; no Hellenistic source or excavated layer cited yet."},
+    {from:-63,   to:324,   name:"Bethlehem", state:"active", blurb:"A village of Judaea, south of Jerusalem."},
+    {from:324,   to:637,   name:"Bethlehem", state:"active", blurb:"A pilgrim town around the Church of the Nativity, with monasteries.", basis:"Jerome lived and wrote here from 386 (to anchor); the Bordeaux Pilgrim (333) names the town."},
+    {from:637,   to:1100,  name:"Bayt Laḥm", state:"active", blurb:"A Christian village around its great church."},
+    {from:1100,  to:1260,  name:"Bethlehem", state:"active", blurb:"A walled Frankish town and bishop's seat around the church.", basis:"Walls: to check (D. Pringle, The Churches of the Crusader Kingdom of Jerusalem, vol. 1, 1993, s.v. Bethlehem)."},
+    {from:1260,  to:1516,  name:"Bayt Laḥm", state:"active", blurb:"A village around the church."},
+    {from:1516,  to:1917,  name:"Bayt Laḥm", state:"active", blurb:"A small town on its ridge, west of the church."},
+    {from:1917,  to:1948,  name:"Bethlehem", state:"active", blurb:"The town and its new suburbs along the ridges."},
+    {from:1948,  to:1967,  name:"Bethlehem (old town)", state:"active", blurb:"The historic core of the town."},
+    {from:1967,  to:1995,  name:"Bethlehem (old town)", state:"active", blurb:"The historic core of the town."},
+    {from:1995,  to:2027, exactFrom:true, name:"Bethlehem (old town)", state:"active", blurb:"The historic core of the city.", basis:"The old town itself; Oslo II (1995) names ‘the City of Bethlehem’ (see the Church of the Nativity card)."}
+  ]},
+  {id:"nativity", at:[35.20753,31.70421], side:"right", phases:[
+    {from:130, to:324, name:"The Nativity cave", state:"active", blurb:"A cave shown as Jesus' birthplace.",
+     anchor:{quote:"there is shown at Bethlehem the cave where He was born, and the manger in the cave where He was wrapped in swaddling-clothes",
+       transNote:"English of F. Crombie (Ante-Nicene Fathers, vol. 4); the Greek text is still to transcribe",
+       where:"Origen, Against Celsus 1.51 (written c. 248 CE). English via New Advent.",
+       more:["Justin Martyr, Dialogue with Trypho 78 (c. 155 CE): ‘since Joseph could not find a lodging in that village, he took up his quarters in a certain cave near the village’ (English, Ante-Nicene Fathers vol. 1, via New Advent; Greek to transcribe).", "Origen adds that ‘this sight is greatly talked of in surrounding places, even among the enemies of the faith’."],
+       alt:"The sources show that a cave was shown as the birthplace from the 2nd century; they cannot show that it was. That it is the cave under the present church is the church's own tradition, which the church's building from Constantine's time on makes likely."}},
+    {from:333, to:637, exactFrom:true, name:"Church of the Nativity", state:"active", blurb:"Constantine's basilica over the cave, rebuilt in the 6th century."},
+    {from:637, to:1100, name:"Church of the Nativity", state:"active", blurb:"The great church, still in Christian hands.", basis:"al-Muqaddasī (985) describes the church (see the Early Islamic card)."},
+    {from:1100, to:1260, name:"Church of the Nativity", state:"active", blurb:"The cathedral of the Latin bishop, redecorated with mosaics in 1169."},
+    {from:1260, to:1516, name:"Church of the Nativity", state:"active", blurb:"The church over the birthplace.", basis:"Ibn Baṭṭūṭa (1326): ‘much building’ over the birthplace (see the Mamluk card)."},
+    {from:1516, to:1917, name:"Church of the Nativity", state:"active", blurb:"Shared by the Greek Orthodox, Latin and Armenian churches.", basis:"The Ottoman Status Quo of 1852 (to anchor)."},
+    {from:1917, to:1948, name:"Church of the Nativity", state:"active", blurb:"The church over the birthplace.", basis:"The building itself."},
+    {from:1948, to:1967, name:"Church of the Nativity", state:"active", blurb:"The church over the birthplace.", basis:"The building itself."},
+    {from:1967, to:1995, name:"Church of the Nativity", state:"active", blurb:"The church over the birthplace.", basis:"The building itself."},
+    {from:1995, to:2027, exactFrom:true, name:"Church of the Nativity", state:"active", blurb:"A World Heritage Site since 2012."}
+  ]},
+  {id:"rachel", at:[35.20190,31.71940], side:"right", phases:[
+    {from:333, to:637, exactFrom:true, name:"Rachel's Tomb (by tradition)", state:"active", blurb:"A monument on the road from Jerusalem, shown as Rachel's tomb.",
+     anchor:{quote:"Item ab Hierusalem euntibus Bethleem milia quattuor super strata in parte dextra est monumentum, ubi Rachel posita est, uxor Iacob.",
+       trans:"Also, going from Jerusalem to Bethlehem, four miles along the road, on the right, is the tomb where Rachel, Jacob's wife, was laid", transNote:"literal translation",
+       where:"Itinerarium Burdigalense (the Bordeaux Pilgrim, 333 CE), ed. P. Geyer, CSEL 39 (1898), p. 25 (to check against the page image).",
+       more:["Genesis 35:19: ‘וַתָּמׇת רָחֵל וַתִּקָּבֵר בְּדֶרֶךְ אֶפְרָתָה הִוא בֵּית לָחֶם’ (And Rachel died, and was buried in the way to Ephrath—the same is Beth-lehem). Hebrew: Miqra according to the Masorah (via Sefaria); English: JPS 1917."],
+       alt:"The site is old but its identification is a tradition. 1 Samuel 10:2 places Rachel's tomb ‘in the border of Benjamin’, north of Jerusalem, and some scholars think the tradition moved south because of Genesis 35:19 (to quote). The present building is later; its Ottoman-period form was restored in 1841 with Moses Montefiore's support (to check)."}},
+    {from:637, to:1100, name:"Rachel's Tomb (by tradition)", state:"active", blurb:"The tomb on the road to Bethlehem.", basis:"Early Islamic geographers (to check which name it)."},
+    {from:1100, to:1260, name:"Rachel's Tomb (by tradition)", state:"active", blurb:"The tomb on the road to Bethlehem, under a dome.",
+     anchor:{quote:"Half-way down the road is the tomb of Rachel (Rahil), the mother of Joseph and of Benjamin, the two sons of Jacob — peace upon them all! The tomb is covered by twelve stones …",
+       transNote:"al-Idrīsī (1154), in the English of G. Le Strange (1890); the Arabic text is still to transcribe",
+       where:"al-Idrīsī, Nuzhat al-mushtāq (1154). Translation: G. Le Strange, Palestine under the Moslems (1890), p. 299.",
+       more:["Benjamin of Tudela (c. 1170) also describes the tomb's pillar and stones (to quote)."],
+       alt:""}},
+    {from:1260, to:1516, name:"Rachel's Tomb (by tradition)", state:"active", blurb:"The tomb on the road to Bethlehem.", basis:"Mamluk-period travellers (to cite)."},
+    {from:1516, to:1917, name:"Rachel's Tomb", state:"active", blurb:"A domed tomb on the Jerusalem–Hebron road.",
+     anchor:{photo:{src:W+"thumb/7/75/Tomb_of_Rachel%2C_Jerusalem%2C_Holy_Land-LCCN2002725025.jpg/960px-Tomb_of_Rachel%2C_Jerusalem%2C_Holy_Land-LCCN2002725025.jpg", caption:"‘Tomb of Rachel, Jerusalem, Holy Land.’ Photochrom print, 1890–1900.", credit:"Detroit Publishing Co., Library of Congress (LCCN 2002725025), public domain", href:C+"Tomb_of_Rachel%2C_Jerusalem%2C_Holy_Land-LCCN2002725025.jpg"},
+       where:"Photochrom print, Detroit Publishing Company, 1890–1900; Library of Congress, Photochrom Prints collection.",
+       more:["Restored in 1841 with the support of Moses Montefiore, who added an antechamber (to check)."],
+       alt:"Jews, Christians and Muslims have all venerated the site."}},
+    {from:1917, to:1948, name:"Rachel's Tomb", state:"active", blurb:"A domed tomb on the Jerusalem–Hebron road.", basis:"Photographs of the period (see the 1931 air views of the Bethlehem road, Library of Congress, matpc.15858)."},
+    {from:1948, to:1967, name:"Rachel's Tomb", state:"active", blurb:"On the road into Bethlehem, under Jordanian rule.", basis:"To anchor."},
+    {from:1967, to:1995, name:"Rachel's Tomb", state:"active", blurb:"On the road into Bethlehem, under Israeli rule.", basis:"To anchor."},
+    {from:1995, to:2027, exactFrom:true, name:"Rachel's Tomb (Israeli security control)", state:"active", blurb:"Left under Israeli security control by the 1995 agreement; walled off from Bethlehem by the separation barrier in the 2000s. Muslims also call it the Bilāl ibn Rabāḥ Mosque (to check).",
+     anchor:{quote:"While the Tomb, as well as the main road leading from Jerusalem to the Tomb, as indicated on map No.1, will be under the security responsibility of Israel, the free movement of Palestinians on the main road will continue.",
+       transNote:"original English",
+       where:"Oslo II (28 September 1995), Annex I, Article V, section ‘Rachel's Tomb’. Text: Jewish Virtual Library.",
+       more:["The section opens: ‘Without derogating from Palestinian security responsibility in the City of Bethlehem, the two sides hereby agree on the following security arrangements regarding Rachel's Tomb which will be considered a special case during the Interim Period’."],
+       contested:true,
+       alt:"Israel says the barrier and the arrangements protect Jewish worshippers at the tomb; Palestinians say they cut the northern entrance of Bethlehem and its land off from the city (sources to cite for both)."}}
+  ]}
+];
+
+const CITY_NAMES = [
+  {from:-1550, to:-1150, name:"Bethlehem?"},
+  {from:-1150, to:637,   name:"Bethlehem"},
+  {from:637,   to:1100,  name:"Bayt Laḥm"},
+  {from:1100,  to:1260,  name:"Bethlehem"},
+  {from:1260,  to:1917,  name:"Bayt Laḥm"},
+  {from:1917,  to:2027,  name:"Bethlehem · Bayt Laḥm"}
+];
+
+// All outlines are rough ovals, to replace with proper outlines.
+const EXTENTS = [
+  {cls:"town",   from:-1150, to:-63,  ring:oval(35.2055, 31.7046, 0.0025, 0.0012)},
+  {cls:"town",   from:-63,   to:637,  ring:oval(35.2055, 31.7046, 0.0035, 0.0015)},
+  {cls:"town",   from:637,   to:1917, ring:oval(35.2045, 31.7048, 0.0040, 0.0018)},
+  {cls:"town",   from:1917,  to:1948, ring:oval(35.2025, 31.7060, 0.0070, 0.0035)},
+  {cls:"sprawl", from:1948,  to:2027, ring:[[35.1880,31.7180],[35.2100,31.7190],[35.2200,31.7080],[35.2150,31.6950],[35.1960,31.6930],[35.1850,31.7040],[35.1880,31.7180]]}
+];
+
+const NAMES = [
+  {form:"Bit-Ninurta (?)", lang:"Akkadian", when:"14th c. BCE",
+   quote:"iri e₂ {d}nin-urta", trans:"the town of Bit-Ninurta", where:"Amarna letter EA 290, reverse line 2 (CDLI P271092)",
+   note:"Only if the town is Bethlehem, which is debated (see the Late Bronze card)."},
+  {form:"בית לחם Bat Leḥem", lang:"Hebrew (inscription)", when:"8th–7th c. BCE", rtl:"he",
+   quote:"בת לחם", trans:"Bethlehem", where:"Bulla from the City of David, Jerusalem (announced 2012)",
+   note:"Spelled without the yod of the biblical form."},
+  {form:"בֵּית לֶחֶם Beit Leḥem", lang:"Hebrew (Bible)", when:"Biblical", rtl:"he",
+   quote:"וַיֵּלֶךְ אִישׁ מִבֵּית לֶחֶם יְהוּדָה", trans:"a certain man of Beth-lehem in Judah went", where:"Ruth 1:1",
+   note:"Also called Ephrath or Ephrathah (Genesis 35:19; Micah 5:1), the name of the clan of its people (1 Samuel 17:12)."},
+  {form:"Βηθλεέμ Bēthleem", lang:"Greek", when:"1st c. CE on",
+   quote:"ἐν Βηθλεὲμ τῆς Ἰουδαίας", trans:"in Bethlehem of Judaea", where:"Matthew 2:1"},
+  {form:"Bethleem", lang:"Latin", when:"4th c. CE on",
+   quote:"Inde milia duo a parte sinistra est Bethleem", trans:"from there, two miles on the left, is Bethlehem", where:"Bordeaux Pilgrim (333 CE)"},
+  {form:"بيت لحم Bayt Laḥm", lang:"Arabic", when:"From the Early Islamic period to today", rtl:"ar",
+   quote:"وزرت أيضا بيت لحم", trans:"I also visited Bethlehem", where:"Ibn Baṭṭūṭa (1326)"},
+  {form:"בית לחם Beit Leḥem", lang:"Hebrew (modern)", when:"20th c. to today", rtl:"he",
+   anchor:"Modern Hebrew usage (source to cite)."}
+];
+const NAME_MORE = [
+  "Al-Muqaddasī (985) writes ‘Bait Lahm’ (Le Strange, Palestine under the Moslems, p. 298); the Arabic spelling is to transcribe from de Goeje's edition.",
+  "Hebrew leḥem means ‘bread’, Arabic laḥm ‘meat’; Aramaic and Syriac forms follow the Hebrew (to cite)."
+];
+const NAME_ALT = "The meaning is debated. The usual reading is ‘house of bread’. Others suggest ‘house of (the god) Laḥmu’ or of a Canaanite deity Laḥmu or Laḫama, which would fit the Amarna name if Bit-Ninurta is Bethlehem (to cite). Arabic Bayt Laḥm, ‘house of meat’, keeps the old consonants rather than a new meaning.";
+
+ATLAS.addCity({
+  id: "bethlehem", name: "Bethlehem", title: "Bethlehem through time",
+  tri: [{t:"בית לחם", lang:"he"}, {t:"بيت لحم", lang:"ar"}, {t:"Bethlehem"}],
+  center: [35.2040, 31.7110], zoom: 14.3, start: 5.5,
+  labelAt: [35.1990, 31.7010], stops: STOPS, anchors: PERIOD_ANCHORS, cityNames: CITY_NAMES,
+  extents: EXTENTS, sites: SITES,
+  names: NAMES, nameMore: NAME_MORE, nameAlt: NAME_ALT,
+  namesLine: "Bethlehem · Beit Leḥem · Bayt Laḥm"
+});
+})();
