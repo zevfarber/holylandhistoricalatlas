@@ -167,14 +167,20 @@ const SITES = [
     {from:-1150, to:2027, name:"Tell el-Ajjul (ruin)", state:"ruin", blurb:"The town is abandoned by the end of the Late Bronze Age.", basis:"W. M. F. Petrie, Ancient Gaza I–IV (1931–1934); dating to check."}
   ]},
   {id:"gaza", at:MOUND, side:"right", phases:[
-    {from:-1550, to:-332, name:"Gaza (the mound)", state:"active", blurb:"The city on its mound, under today's Old City."},
+    {from:-1550, to:-1150, name:"Gaza (the mound)", state:"active", blurb:"Egypt's base on the road into Canaan, on its mound under today's Old City."},
+    {from:-1150, to:-539, name:"Gaza (the mound)", state:"active", blurb:"The Philistine city on its mound, under today's Old City."},
+    {from:-539, to:-332, name:"Gaza (the mound)", state:"active", blurb:"The trading city on its mound, under today's Old City."},
     {from:-332,  to:-63,  name:"Gaza", state:"active", blurb:"The walled city on its mound."},
-    {from:-63,   to:637,  name:"Gaza", state:"active", blurb:"The city on and around the mound."},
+    {from:-63,   to:324,  name:"Gaza", state:"active", blurb:"The city on and around the mound."},
+    {from:324,   to:637,  name:"Gaza", state:"active", blurb:"The Christian city on and around the mound."},
     {from:637,   to:1100, name:"Ghazza", state:"active", blurb:"The town on the old mound."},
     {from:1100,  to:1260, name:"Gaza", state:"active", blurb:"The town on the old mound."},
-    {from:1260,  to:1917, name:"Ghazza", state:"active", blurb:"The town on the old mound."},
+    {from:1260,  to:1516, name:"Ghazza", state:"active", blurb:"The town on the old mound."},
+    {from:1516,  to:1917, name:"Ghazza", state:"active", blurb:"The town on the old mound."},
     {from:1917,  to:1948, name:"Gaza (old town)", state:"active", blurb:"The town on the old mound."},
-    {from:1948,  to:2027, name:"Old City of Gaza", state:"active", blurb:"The historic core of Gaza City."}
+    {from:1948,  to:1967, name:"Old City of Gaza", state:"active", blurb:"The historic core of Gaza City."},
+    {from:1967,  to:1994, name:"Old City of Gaza", state:"active", blurb:"The historic core of Gaza City."},
+    {from:1994,  to:2027, exactFrom:true, name:"Old City of Gaza", state:"active", blurb:"The historic core of Gaza City."}
   ]},
   {id:"mosque", at:[34.46447,31.50420], side:"left", phases:[
     {from:1150, to:1187, name:"Crusader church", state:"active", blurb:"The church of the Frankish city."},
