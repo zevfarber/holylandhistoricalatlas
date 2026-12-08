@@ -236,8 +236,8 @@ const NAME_ALT = "The meaning is debated. The usual reading is ‘house of bread
 ATLAS.addCity({
   id: "bethlehem", name: "Bethlehem", title: "Bethlehem through time",
   tri: [{t:"בית לחם", lang:"he"}, {t:"بيت لحم", lang:"ar"}, {t:"Bethlehem"}],
-  center: [35.2040, 31.7110], zoom: 14.3, start: 5.5,
-  labelAt: [35.1990, 31.7010], stops: STOPS, anchors: PERIOD_ANCHORS, cityNames: CITY_NAMES,
+  center: [35.2040, 31.7100], zoom: 14.0, start: 5.5,
+  labelAt: [35.1975, 31.7115], stops: STOPS, anchors: PERIOD_ANCHORS, cityNames: CITY_NAMES,
   extents: EXTENTS, sites: SITES,
   names: NAMES, nameMore: NAME_MORE, nameAlt: NAME_ALT,
   namesLine: "Bethlehem · Beit Leḥem · Bayt Laḥm"
