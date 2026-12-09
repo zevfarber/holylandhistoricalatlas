@@ -168,8 +168,8 @@ const NAME_ALT = "";
 ATLAS.addCity({
   id: "megiddo", name: "Megiddo", title: "Megiddo through time",
   tri: [{t:"מגידו", lang:"he"}, {t:"مجدو · اللجون", lang:"ar"}, {t:"Megiddo · al-Lajjūn"}],
-  center: [35.1790, 32.5790], zoom: 14.2, start: 0.2,
-  labelAt: [35.1640, 32.5880], stops: STOPS, anchors: PERIOD_ANCHORS, cityNames: CITY_NAMES,
+  center: [35.1800, 32.5765], zoom: 14.0, start: 0.2,
+  labelAt: [35.1600, 32.5800], stops: STOPS, anchors: PERIOD_ANCHORS, cityNames: CITY_NAMES,
   extents: EXTENTS, sites: SITES,
   names: NAMES, nameMore: NAME_MORE, nameAlt: NAME_ALT,
   namesLine: "Megiddo · Magidda · Magidu · Legio · al-Lajjūn"
