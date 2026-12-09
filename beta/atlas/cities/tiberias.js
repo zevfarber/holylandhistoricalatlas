@@ -159,8 +159,8 @@ const NAME_ALT = "";
 ATLAS.addCity({
   id: "tiberias", name: "Tiberias", title: "Tiberias through time",
   tri: [{t:"טבריה", lang:"he"}, {t:"طبرية", lang:"ar"}, {t:"Tiberias"}],
-  center: [35.5330, 32.7880], zoom: 13.6, start: 0.1,
-  labelAt: [35.5180, 32.7960], stops: STOPS, anchors: PERIOD_ANCHORS, cityNames: CITY_NAMES,
+  center: [35.5400, 32.7830], zoom: 13.3, start: 0.1,
+  labelAt: [35.5290, 32.7760], stops: STOPS, anchors: PERIOD_ANCHORS, cityNames: CITY_NAMES,
   extents: EXTENTS, sites: SITES,
   names: NAMES, nameMore: NAME_MORE, nameAlt: NAME_ALT,
   namesLine: "Hammath · Tiberias · Ṭabariyya · Tveria"
