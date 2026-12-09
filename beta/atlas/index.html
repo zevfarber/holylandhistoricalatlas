@@ -414,7 +414,10 @@ function renderDetail(year){
   if (usePA) b.textContent = pa.claim;
   box.append(h, d, b);
   if (!(p && p.anchor) && !usePA){
-    box.append(el("span", "chip", "Scholarly consensus · anchor to come"));
+    // Rule (Zev, 9 Dec 2026): modern facts rest on general knowledge, not scholarship; the anchor to come is a photo or document.
+    // A phase from 1900 on is "General knowledge"; earlier ones are "Scholarly consensus". phase.known ("general" / "consensus") overrides.
+    const general = p ? (p.known ? p.known === "general" : p.from >= 1900) : year >= 1900;
+    box.append(el("span", "chip", (general ? "General knowledge" : "Scholarly consensus") + " · anchor to come"));
     box.append(el("p", "where", "Basis: " + ((p && p.basis) || "not yet cited.")));
   }
   const a = (p && p.anchor) || (usePA && pa);
