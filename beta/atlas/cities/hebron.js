@@ -267,7 +267,7 @@ ATLAS.addCity({
   id: "hebron", name: "Hebron", title: "Hebron through time",
   tri: [{t:"חברון", lang:"he"}, {t:"الخليل", lang:"ar"}, {t:"Hebron · al-Khalīl"}],
   center: [35.1060, 31.5330], zoom: 13.2, start: 0.5,
-  labelAt: [35.0880, 31.5400], stops: STOPS, anchors: PERIOD_ANCHORS, cityNames: CITY_NAMES,
+  labelAt: [35.0985, 31.5190], stops: STOPS, anchors: PERIOD_ANCHORS, cityNames: CITY_NAMES,
   extents: EXTENTS, sites: SITES,
   names: NAMES, nameMore: NAME_MORE, nameAlt: NAME_ALT,
   namesLine: "Kiriath-arba · Hebron · Chebrōn · Ḥabrā · Saint Abraham · al-Khalīl"
