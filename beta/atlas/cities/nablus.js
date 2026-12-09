@@ -146,6 +146,20 @@ const PERIOD_ANCHORS = [
    alt:"Who says what. Palestinians describe the Israeli raids into Nablus since 2002 as violations of the agreements and of Palestinian self-rule; Israel says they target armed groups that the Palestinian Authority does not stop (statements to cite)."}
 ];
 
+// el-Burnat, the Iron Age I site on Mount Ebal (Zertal's "altar"), added 9 Dec at Zev's request. Contested: who says what.
+const EBAL = {
+  photo:{src:FP+"Joshua's_Altar_20.jpg?width=960", caption:"The excavated structure at el-Burnat on Mount Ebal, 2013.", credit:"Hoshvilim, CC BY-SA 4.0", href:C+"Joshua's_Altar_20.jpg"},
+  where:"el-Burnat, on the north-eastern spur of Mount Ebal, about 3 km north of Tell Balata. Found by A. Zertal in the Manasseh Hill Country Survey (1980) and excavated by him for the University of Haifa in 1982–1989. Dated by its pottery and two Egyptian scarabs to the late 13th and 12th centuries BCE (Zertal's dates, about 1250–1130 BCE; pages to cite).",
+  also:[{quote:"אָז יִבְנֶה יְהוֹשֻׁעַ מִזְבֵּחַ לַיהֹוָה אֱלֹהֵי יִשְׂרָאֵל בְּהַר עֵיבָל", rtl:"he",
+    trans:"Then Joshua built an altar unto the LORD, the God of Israel, in mount Ebal", transNote:"Hebrew: Miqra according to the Masorah (via Sefaria), cantillation marks omitted; English: JPS 1917",
+    where:"Joshua 8:30 (see also Deuteronomy 27:4–8). The text Zertal linked the site with; it says ‘in Mount Ebal’, not where on the mountain."}],
+  more:["Excavated finds: a stone structure about 9 by 7 m, about 4 m high, with no entrance, filled with layers of stones, earth, ash and burnt bones (cattle, sheep or goat, fallow deer), beside two paved courtyards and a ramp; collared-rim jars, offering vessels, two Egyptian scarabs dated by B. Brandl to the late 13th century BCE (A. Zertal, ‘An Early Iron Age Cultic Site on Mount Ebal: Excavation Seasons 1982–1987’, Tel Aviv 13–14, 1986–1987, pp. 105–165; to check).",
+    "Deuteronomy 27:4 commands the stones and the altar ‘in mount Ebal’; the Samaritan Pentateuch reads Mount Gerizim at this verse (to check and quote).",
+    "The ‘curse tablet’: a folded lead object reported from wet-sifting the site's old dump in 2019, said by S. Stripling, G. Galil and others to carry a Hebrew curse naming YHW (Heritage Science 11, 2023, article 105). Most scholars who answered see no writing on it: C. Rollston and A. Maeir (‘no writing … just random bumps and scratches’, Israel Exploration Journal 2023, as summarised on Wikipedia); A. Mazar read it as a net sinker. It is not used as an anchor here."],
+  contested:true,
+  alt:"Who says what. Zertal: an Israelite altar, the one in Joshua 8:30. I. Finkelstein: a cult site, but there are ‘considerable difficulties in identifying the main structure as an altar’, and the Joshua story reflects a later reality. A. Kempinski: a watchtower in a small Iron Age I village. B. Mazar: a cult site; N. Naʾaman: the cult place of early Iron Age Shechem. Z. Gal defended Zertal. Many agree it was a cult place of some kind; there is no consensus that it was Joshua's altar (quotes as summarised on Wikipedia, ‘Mount Ebal site’; pages to cite). Samaritans hold Mount Gerizim, not Ebal, to be the place of the altar."
+};
+
 const TEL = [35.28199, 32.21362];      // Tell Balata, ancient Shechem
 const OLD = [35.26139, 32.21889];      // Old City of Nablus
 const SITES = [
@@ -187,6 +201,11 @@ const SITES = [
     {from:324, to:637, name:"Mount Gerizim: church of Mary", state:"active", blurb:"The emperor Zeno builds a church to Mary Theotokos on the summit in 484, after a Samaritan revolt.", basis:"Procopius, Buildings 5.7 (to quote); the excavated octagonal church (Magen)."},
     ...perPeriod(637, 1918, {name:"Mount Gerizim", state:"active", blurb:"The Samaritans' holy mountain, where they hold their Passover.", basis:"To anchor (Samaritan chronicles; travellers)."}),
     ...perPeriod(1918, 2027, {name:"Mount Gerizim", state:"active", blurb:"The Samaritans' holy mountain and the site of their Passover sacrifice; since the late 20th century a Samaritan village (Kiryat Luza) on the summit.", basis:"To anchor (Mandate-era photographs of the Passover; the village)."})
+  ]},
+  {id:"ebal", at:[35.28740, 32.23946], side:"right", phases:[
+    {from:-1250, to:-1150, name:"el-Burnat (Mount Ebal site)", state:"active", blurb:"A stone structure with courtyards, burnt animal bones and offering vessels, on the north-eastern spur of Mount Ebal.", anchor:EBAL},
+    {from:-1150, to:-1100, name:"el-Burnat (Mount Ebal site)", state:"active", blurb:"A stone structure with courtyards, burnt animal bones and offering vessels; given up in the 12th century BCE.", anchor:EBAL},
+    ...perPeriod(-1100, 2027, {name:"el-Burnat (Mount Ebal site, ruin)", state:"ruin", blurb:"The abandoned Iron Age I structure, buried under a heap of stones until its excavation in 1982–1989.", basis:"A. Zertal's excavations (see the Late Bronze or Iron Age card of this spot)."})
   ]},
   {id:"well", at:[35.28533, 32.20946], side:"right", phases:[
     {from:100, to:324, name:"Jacob's Well", state:"active", blurb:"A well near Sychar, shown as Jacob's.",
@@ -298,7 +317,7 @@ const NAME_ALT = "Shekhem means ‘shoulder’ or ‘back’ in Hebrew, and is o
 ATLAS.addCity({
   id: "nablus", name: "Shechem–Nablus", title: "Shechem and Nablus through time",
   tri: [{t:"שכם", lang:"he"}, {t:"نابلس", lang:"ar"}, {t:"Shechem · Nablus"}],
-  center: [35.2780, 32.2120], zoom: 13.5, start: 0.5,
+  center: [35.2780, 32.2215], zoom: 13.4, start: 0.5,
   labelAt: [35.2560, 32.2265], stops: STOPS, anchors: PERIOD_ANCHORS, cityNames: CITY_NAMES,
   extents: EXTENTS, sites: SITES,
   names: NAMES, nameMore: NAME_MORE, nameAlt: NAME_ALT,
