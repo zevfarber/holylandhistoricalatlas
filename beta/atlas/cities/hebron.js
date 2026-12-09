@@ -53,7 +53,7 @@ const PERIOD_ANCHORS = [
    claim:"In the Iron Age Hebron was a town of the kingdom of Judah. Its name is one of four place names stamped on the handles of Judah's royal storage jars in the late 8th century BCE; the Bible makes it David's first royal seat.",
    quote:"למלך חברן",
    rtl:"he",
-   trans:"(Belonging) to the king. Hebron", transNote:"Paleo-Hebrew letters, written here in square script; ḥbrn without the vowel letter",
+   trans:"(Belonging) to the king. Hebron", transNote:"Paleo-Hebrew letters, written here in square script; ḥbrn without the vowel letter. Reading as given by the Israel Museum (‘belonging to the king, Hebron’); letters to check on the handle",
    where:"LMLK seal impression on a jar handle, late 8th century BCE (reign of Hezekiah). This handle: Israel Museum, Jerusalem (from Lachish; inventory number to check). The four LMLK place names are Hebron, Ziph, Socoh and mmšt.",
    also:[{quote:"וַיְהִי מִסְפַּר הַיָּמִים אֲשֶׁר הָיָה דָוִד מֶלֶךְ בְּחֶבְרוֹן עַל־בֵּית יְהוּדָה שֶׁבַע שָׁנִים וְשִׁשָּׁה חֳדָשִׁים", rtl:"he",
      trans:"And the time that David was king in Hebron over the house of Judah was seven years and six months.", transNote:"Hebrew: Miqra according to the Masorah (via Sefaria), cantillation marks omitted; English: JPS 1917",
