@@ -197,7 +197,7 @@ const SITES = [
        also:[{quote:"וקרוב לבית לחם כחצי מיל מצבת קבורת רחל על אם הדרך. והמצבה עשויה מאחת עשרה אבנים למנין בני יעקב. ועליה כפה בנויה על ארבעה עמודים. וכל היהודים העוברים חותמים שמם על אבני המצבה.", rtl:"he",
          trans:"and close thereto, at a distance of about half a mile, at the parting of the way, is the pillar of Rachel's grave, which is made up of eleven stones, corresponding with the number of the sons of Jacob. Upon it is a cupola resting on four columns, and all the Jews that pass by carve their names upon the stones of the pillar",
          transNote:"English of M. N. Adler (1907)",
-         where:"Benjamin of Tudela, Travels (c. 1170), ed. M. N. Adler (1907), Hebrew p. 26, English p. 23."}],
+         where:"Benjamin of Tudela, Travels (c. 1170), ed. M. N. Adler (1907), Hebrew p. 26, English p. 25."}],
        more:[],
        alt:"The two travellers differ on the number of stones: twelve in al-Idrīsī, eleven in Benjamin of Tudela."}},
     {from:1260, to:1516, name:"Rachel's Tomb (by tradition)", state:"active", blurb:"The tomb on the road to Bethlehem.", basis:"Mamluk-period travellers (to cite)."},
@@ -263,7 +263,7 @@ const NAMES = [
 ];
 const NAME_MORE = [
   "al-Muqaddasī (985) writes ‘بيت لحم’ (BGA III, p. 172); so do Ibn Baṭṭūṭa and al-Idrīsī.",
-  "Benjamin of Tudela (c. 1170) says Bethlehem ‘is called by the Christians Beth-Leon’ (Adler, 1907, p. 23).",
+  "Benjamin of Tudela (c. 1170) says Bethlehem ‘is called by the Christians Beth-Leon’ (Adler, 1907, p. 25).",
   "Hebrew leḥem means ‘bread’, Arabic laḥm ‘meat’ (L. Nigro, Vicino Oriente 19, 2015, p. 3)."
 ];
 const NAME_ALT = "Who says what. The usual reading is ‘house of bread’. O. Schroeder (OLZ 18, 1915, cols. 294–295) called that folk etymology and read ‘Haus der (Göttin) Laḫama’, house of the goddess Laḫama, as part of his case that EA 290's Bit-Ninurta is Bethlehem. W. F. Albright (AJSL 53, 1936; wording to check) made it ‘House of (the god) Lahmu’. Others, citing Keel and Küchler (1982, p. 963; to check), mention a reading ‘house of battle’ (Nigro 2015, n. 14). Arabic Bayt Laḥm, ‘house of meat’, keeps the old consonants rather than a new meaning.";
