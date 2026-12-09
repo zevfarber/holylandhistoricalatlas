@@ -149,7 +149,7 @@ const PERIOD_ANCHORS = [
 const TEL = [35.28199, 32.21362];      // Tell Balata, ancient Shechem
 const OLD = [35.26139, 32.21889];      // Old City of Nablus
 const SITES = [
-  {id:"tel", at:TEL, side:"right", phases:[
+  {id:"tel", at:TEL, side:"left", phases:[
     {from:-1900, to:-1550, name:"Shechem (Sekmem)", state:"active", blurb:"A walled Canaanite city on the mound, with massive walls and gates."},
     {from:-1550, to:-1150, name:"Šakmu (Shechem)", state:"active", blurb:"A Canaanite town in the land of Labʾayu."},
     {from:-1150, to:-539,  name:"Shechem", state:"active", blurb:"A town of the kingdom of Israel, destroyed in the Assyrian conquest of the 720s BCE."},
@@ -298,7 +298,7 @@ const NAME_ALT = "Shekhem means ‘shoulder’ or ‘back’ in Hebrew, and is o
 ATLAS.addCity({
   id: "nablus", name: "Shechem–Nablus", title: "Shechem and Nablus through time",
   tri: [{t:"שכם", lang:"he"}, {t:"نابلس", lang:"ar"}, {t:"Shechem · Nablus"}],
-  center: [35.2700, 32.2140], zoom: 14.0, start: 0.5,
+  center: [35.2780, 32.2120], zoom: 13.5, start: 0.5,
   labelAt: [35.2560, 32.2265], stops: STOPS, anchors: PERIOD_ANCHORS, cityNames: CITY_NAMES,
   extents: EXTENTS, sites: SITES,
   names: NAMES, nameMore: NAME_MORE, nameAlt: NAME_ALT,
