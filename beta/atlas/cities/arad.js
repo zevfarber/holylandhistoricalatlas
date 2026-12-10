@@ -6,7 +6,8 @@
 // The place moved, like Beersheba: ancient Arad is Tel Arad (an Early Bronze city below, a Judahite fortress on the hill);
 // modern Arad was founded in 1962 about 8 km to the east. No town stood here in 1948, so there is no "1948" stop (no community
 // is known to have been displaced from here in 1948). The Jahalin Bedouin, whose range reached Tell ʿArad, were removed
-// from the Negev c. 1951–52, and Bedouin from elsewhere were moved to Tel Arad then: that is the contested "Military rule" stop.
+// from the Negev c. 1951–52, and Bedouin from elsewhere were moved to Tel Arad then: that is the contested "Bedouin removals" stop
+// (Zev, 10 Dec: every removal of a population, Bedouin, Jewish or Arab, gets its own stop).
 (function(){
 const FP = "https://commons.wikimedia.org/wiki/Special:FilePath/", C = "https://commons.wikimedia.org/wiki/File:";
 
@@ -19,7 +20,9 @@ const STOPS = [
   {name:"Early Islamic", from:650,   to:860,   ruler:"The Umayyad, then Abbasid caliphates", tint:"#c9d6a6", note:"The old fort on the hill is rebuilt as a fortified station and used for about two centuries; after it, nothing more is built here."},
   {name:"Ruin and grazing land", from:860, to:1917, ruler:"The caliphates, the Crusader kingdom, Ayyubids, Mamluks, then the Ottoman Empire", tint:"#cdb8a2", note:"For a thousand years Tell ʿArad is a bare hill in Bedouin grazing land, used as a burial ground. The Bedouin keep its name, Arad."},
   {name:"British",       from:1917,  to:1948,  ruler:"British military rule, then the British Mandate (Beersheba district)", tint:"#d8b4b4", note:"The hill lies in the range of the Jahalin Bedouin. In 1921 a small group of Jewish Legion veterans tries to settle the area and leaves after a few months, for lack of water."},
-  {name:"Military rule", from:1948,  to:1962,  ruler:"Israel (the military government of the Negev)", tint:"#c9c0d8", note:"The area falls to Israel in the 1948–49 war. About 1951–52 the Jahalin are removed and cross to the West Bank, then ruled by Jordan, while Bedouin from other parts of the Negev are moved by the military government to the Tel Arad area. Israelis and Bedouin tell this differently; the primary accounts are still to quote."},
+  {name:"Israel",        from:1948,  to:1951,  ruler:"Israel (the military government of the Negev)", tint:"#c9c0d8", note:"The area falls to Israel in the 1948–49 war and comes under the military government of the Negev. The Jahalin still graze around Tell ʿArad."},
+  {name:"Bedouin removals", from:1951, to:1953, ruler:"Israel (the military government of the Negev)", tint:"#d6c2a0", note:"About 1951–52 the Jahalin are removed from the Tel Arad area and cross to the West Bank, then ruled by Jordan. At the same time the military government moves Bedouin families from other parts of the Negev, mostly from around Laqiya, to Tel Arad. Israelis and Bedouin tell this differently; the primary accounts of both sides are still to quote."},
+  {name:"Military rule", from:1953,  to:1962,  ruler:"Israel (the military government of the Negev)", tint:"#c9c0d8", note:"The Bedouin who remain in the Negev live in a closed zone under military rule; those moved to Tel Arad stay there. In 1959 Ben-Gurion announces a plan to settle the Bedouin in permanent towns."},
   {name:"Arad",          from:1962,  to:2026,  ruler:"Israel", tint:"#b4c6e0", note:"A new planned town, Arad, is founded in 1962 on the hills to the east; the excavations at Tel Arad begin the same year. Arad grows to some 29,000 people. Near the ancient site, Bedouin live in Tel Arad, a village the state does not recognise."}
 ];
 
@@ -86,6 +89,8 @@ const PERIOD_ANCHORS = [
    more:["In 1921 eleven Jewish Legion veterans tried to settle in the area, with the Mandate government's leave, and left after four months for lack of water (as given on Wikipedia; to anchor).", "The Jahalin's tribal land (dira) and grazing are described by Conder (1875) and Musil (to quote)."],
    alt:""},
   null,
+  null,
+  null,
   {site:"town", status:"draft",
    photo:{src:FP+"Arad_region_(997009453056905171.jpg?width=960", caption:"The Arad region in March 1962, as the new town was being prepared: a new road, a bus and a water tower.", credit:"Boris Carmi, National Library of Israel (997009453056905171), CC BY 4.0, via Wikimedia Commons", href:C+"Arad_region_(997009453056905171.jpg"},
    claim:"In 1962 Israel founded a new planned town, Arad, on the hills about 8 km east of the ancient site, named after it. The excavations at Tel Arad began the same year. Arad grew with immigrants, many from the former Soviet Union, to some 29,000 people, and became a city in 1995.",
@@ -93,7 +98,7 @@ const PERIOD_ANCHORS = [
    also:[{photo:{src:FP+"Arad_Aerial_View.jpg?width=960", caption:"Arad from the air, 2012.", credit:"Amos Meron, CC BY-SA 3.0, via Wikimedia Commons", href:C+"Arad_Aerial_View.jpg"},
      where:"General knowledge (the photo). Population 29,504 in 2024 (Israel's Central Bureau of Statistics, as cited; to check)."}],
    more:["The town was planned for 10,000–20,000 people by a team under Aryeh Eliav; the chief architect was Yona Pitelson (as given on Wikipedia; to anchor).", "Tel Arad is now a national park, with the lower city and the fortress partly restored.", "Tel Arad, the Bedouin village near the site, has about 1,700 people; the state does not recognise it and its homes are under demolition orders (to anchor)."],
-   alt:"For Israelis Arad is a desert town of the 1960s, named after the biblical city. For the Negev Bedouin the area is part of their land: the Jahalin, removed in the early 1950s, remember Tel Arad as their home, and the Bedouin of the Tel Arad village ask to be recognised where they live. See the Military rule stop."}
+   alt:"For Israelis Arad is a desert town of the 1960s, named after the biblical city. For the Negev Bedouin the area is part of their land: the Jahalin, removed in the early 1950s, remember Tel Arad as their home, and the Bedouin of the Tel Arad village ask to be recognised where they live. See the Bedouin removals stop."}
 ];
 
 const FORT = [35.1261, 31.2808];      // the Iron Age fortress and shrine (geotagged Commons photos of the shrine)
@@ -114,7 +119,7 @@ const SITES = [
     ...perPeriod(1962, 2027, {name:"Tel Arad fortress (national park)", state:"ruin", blurb:"Excavated by Yohanan Aharoni from 1962; the fortress walls and shrine are partly restored.", basis:"General knowledge."})
   ]},
   {id:"village", at:[35.1450, 31.2919], side:"right", phases:[
-    {from:1950, to:1962, name:"Tel Arad area (Bedouin moved here)", state:"active", blurb:"In 1951–52 the military government moved Bedouin families from other parts of the Negev, mostly from around Laqiya, to the Tel Arad area. Contested: see the Military rule stop. Position: the village of today (en.wikipedia).", basis:"G. Algazi, Journal of Palestine Studies (2024), from Israeli military reports and Bedouin testimony; Negev Coexistence Forum (dukium.org). Primary accounts to quote."},
+    ...perPeriod(1951, 1962, {name:"Tel Arad area (Bedouin moved here)", state:"active", blurb:"In 1951–52 the military government moved Bedouin families from other parts of the Negev, mostly from around Laqiya, to the Tel Arad area. Contested: see the Bedouin removals stop. Position: the village of today (en.wikipedia).", basis:"G. Algazi, Journal of Palestine Studies (2024), from Israeli military reports and Bedouin testimony; Negev Coexistence Forum (dukium.org). Primary accounts to quote."}),
     ...perPeriod(1962, 2027, {name:"Tel Arad (unrecognised Bedouin village)", state:"active", blurb:"A Bedouin village of about 1,700 people that the state does not recognise.", basis:"Negev Coexistence Forum (dukium.org); en.wikipedia (to anchor)."})
   ]},
   {id:"town", at:[35.2153, 31.2611], side:"left", phases:[
