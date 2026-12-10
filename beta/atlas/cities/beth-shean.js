@@ -190,7 +190,7 @@ const EXTENTS = [
   {cls:"town",   from:-330,  to:-63,   ring:oval(35.5045, 32.5078, 0.0020, 0.0012)},
   {cls:"town",   from:-63,   to:324,   ring:oval(35.5020, 32.5025, 0.0050, 0.0040)},
   {cls:"walled", from:324,   to:749,   ring:oval(35.5020, 32.5025, 0.0065, 0.0050)},
-  {cls:"town",   from:749,   to:1948,  ring:oval(35.5025, 32.4985, 0.0025, 0.0018)},
+  {cls:"town",   from:749,   to:1949,  ring:oval(35.5025, 32.4985, 0.0025, 0.0018)},
   {cls:"sprawl", from:1949,  to:2027,  ring:oval(35.4960, 32.4960, 0.0110, 0.0070)}
 ];
 
