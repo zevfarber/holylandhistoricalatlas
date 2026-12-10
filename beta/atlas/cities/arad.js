@@ -123,7 +123,7 @@ const SITES = [
 ];
 
 const CITY_NAMES = [
-  {from:-4000, to:-2650, name:"Arad (Early Bronze city)"},
+  {from:-4000, to:-2650, name:"Arad"},
   {from:-2650, to:-950,  name:"(no town)"},
   {from:-950,  to:135,   name:"Arad"},
   {from:135,   to:650,   name:"Arad (ruin)"},
@@ -163,8 +163,8 @@ const NAME_ALT = "The meaning of the name is not known. Arad in Syria (Arwad, Gr
 ATLAS.addCity({
   id: "arad", name: "Arad", title: "Arad and Tel Arad through time",
   tri: [{t:"ערד", lang:"he"}, {t:"عراد", lang:"ar"}, {t:"Arad · Tel Arad"}],
-  center: [35.1700, 31.2720], zoom: 12.2, start: 0.2,
-  labelAt: [35.1700, 31.2950], stops: STOPS, anchors: PERIOD_ANCHORS, cityNames: CITY_NAMES,
+  center: [35.1750, 31.2730], zoom: 12.2, start: 0.2,
+  labelAt: [35.1750, 31.2960], stops: STOPS, anchors: PERIOD_ANCHORS, cityNames: CITY_NAMES,
   extents: EXTENTS, sites: SITES,
   names: NAMES, nameMore: NAME_MORE, nameAlt: NAME_ALT,
   namesLine: "ʿArad · Arad · Tell ʿArād · Tel Arad"
