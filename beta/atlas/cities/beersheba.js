@@ -128,7 +128,7 @@ const SITES = [
     ...perPeriod(324, 1949, {name:"Tell es-Sabʿ (ruin)", state:"ruin", blurb:"The ruined mound east of the wells.", basis:"The mound itself; identified with biblical Beersheba by the excavators (see the Iron Age card)."}),
     ...perPeriod(1949, 2027, {name:"Tel Beer Sheva (ruin, national park)", state:"ruin", blurb:"Excavated 1969–76 and later; a national park and, since 2005, a World Heritage site with Megiddo and Hazor.", basis:"General knowledge; UNESCO 2005 (to anchor)."})
   ]},
-  {id:"town", at:OLD, side:"left", phases:[
+  {id:"town", at:OLD, side:"right", phases:[
     {from:-63, to:324, name:"Berosaba (village and garrison)", state:"active", blurb:"A large village by the wells, with a Roman garrison. Position approximate."},
     {from:324, to:637, name:"Berosaba", state:"active", blurb:"A Byzantine town with churches and a military camp."},
     {from:637, to:1900, name:"Bir al-Sabʿ (ruins)", state:"ruin", blurb:"The ruins of the Byzantine town, on the low hills north of the wells.", basis:"Robinson (1838): see the Wells and ruins card."},
@@ -141,7 +141,7 @@ const SITES = [
     ...perPeriod(637, 1949, {name:"The wells of Bir es-Sabʿ", state:"active", blurb:"Old stone-lined wells on the north bank of Wadi es-Sabʿ, used by the Bedouin. Position: the well shown today as Abraham's Well.", basis:"Robinson (1838)."}),
     ...perPeriod(1949, 2027, {name:"Abraham's Well (visitor centre)", state:"active", blurb:"An old well of the wadi, shown as Abraham's well, with a visitor centre.", basis:"General knowledge (to anchor)."})
   ]},
-  {id:"mosque", at:[34.78800, 31.24180], side:"right", phases:[
+  {id:"mosque", at:[34.78800, 31.24180], side:"left", phases:[
     {from:1906, to:1917, exactTo:true, name:"Great Mosque of Bir al-Sabʿ", state:"active", blurb:"The town's mosque, built in the first years of the Ottoman town (c. 1906; the building inscription is still to read). Position approximate, beside the saraya.", known:"consensus", basis:"He.wikipedia, Great Mosque of Beersheba (to anchor)."},
     {from:1917, to:1948, exactFrom:true, exactTo:true, name:"Great Mosque of Bir al-Sabʿ", state:"active", blurb:"The mosque of the Mandate town; Aref al-Aref (1934) praises its minaret.", basis:"Aref al-Aref (1934), as quoted on he.wikipedia (to check)."},
     {from:1948, to:1949, exact:true, name:"Great Mosque of Bir al-Sabʿ", state:"active", blurb:"Photographed by the Israeli army a day after the capture (see the 1948 card)."},

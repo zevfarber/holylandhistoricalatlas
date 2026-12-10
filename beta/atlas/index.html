@@ -420,7 +420,7 @@ function declutter(){
   const pad = 3, boxes = [];
   const grow = r => ({l: r.left - pad, r: r.right + pad, t: r.top - pad, b: r.bottom + pad});
   const hits = r => boxes.some(o => r.l < o.r && r.r > o.l && r.t < o.b && r.b > o.t);
-  on.forEach(x => boxes.push(grow(x.e.querySelector(".dot").getBoundingClientRect())));
+  on.forEach(x => { const r = x.e.querySelector(".dot").getBoundingClientRect(); boxes.push({l: r.left, r: r.right, t: r.top, b: r.bottom}); });
   const ce = cityEls[cur.id];
   if (ce && ce.textContent) boxes.push(grow(ce.getBoundingClientRect()));
   document.querySelectorAll(".panel").forEach(pn => { const r = pn.getBoundingClientRect(); if (r.width) boxes.push(grow(r)); });
