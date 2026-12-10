@@ -121,7 +121,7 @@ const SITES = [
   {id:"chalco", at:[34.77528, 31.23375], side:"left", phases:[
     {from:-4500, to:-3600, name:"Bir Abu Matar and Bir Safadi (Copper Age villages)", state:"active", blurb:"Villages of pits and underground rooms on the banks of the wadi. Position: Bir Abu Matar (en.wikipedia).", known:"consensus", basis:"Excavations of J. Perrot (1950s). See the Chalcolithic card."}
   ]},
-  {id:"tel", at:TEL, side:"right", phases:[
+  {id:"tel", at:TEL, side:"left", phases:[
     {from:-1150, to:-586, name:"Beersheba (Tel Beer Sheva)", state:"active", blurb:"A small walled town of Judah, destroyed about 700 BCE."},
     {from:-586, to:-63, name:"Tel Beer Sheva (forts)", state:"active", blurb:"Small Persian and Hellenistic forts on the old mound."},
     {from:-63, to:324, name:"Tel Beer Sheva (Roman fort)", state:"active", blurb:"A fort on the mound in the Herodian and Roman period.", basis:"Excavation reports (to cite)."},
@@ -193,7 +193,7 @@ const NAME_ALT = "Whether the name meant ‘well of the oath’ or ‘well of se
 ATLAS.addCity({
   id: "beersheba", name: "Beersheba", title: "Beersheba and Bir al-Sabʿ through time",
   tri: [{t:"באר שבע", lang:"he"}, {t:"بئر السبع", lang:"ar"}, {t:"Beersheba · Bir al-Sabʿ"}],
-  center: [34.8130, 31.2420], zoom: 13.2, start: 0.2,
+  center: [34.8200, 31.2440], zoom: 13.0, start: 0.2,
   labelAt: [34.8000, 31.2560], stops: STOPS, anchors: PERIOD_ANCHORS, cityNames: CITY_NAMES,
   extents: EXTENTS, sites: SITES,
   names: NAMES, nameMore: NAME_MORE, nameAlt: NAME_ALT,
