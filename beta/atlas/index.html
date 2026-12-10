@@ -229,6 +229,7 @@ function oval(cx, cy, rx, ry){
 <script src="cities/tiberias.js"></script>
 <script src="cities/jerusalem.js"></script>
 <script src="cities/megiddo.js"></script>
+<script src="cities/kiryat-shmona.js"></script>
 <script>
 const EXT_PAINT = {
   walled:{fill:"#2c2924", fo:.22, line:"#4a4036", lw:1.6, lo:.9},
@@ -272,10 +273,13 @@ const siteEls = {}, cityEls = {};
 const key = (c, s) => c.id + ":" + s.id;
 
 // The slider moves smoothly, but its position is not evidence: its year is always rounded.
-function shownYear(y){ return "c. " + fmt(approx(y)); }
+// A short stop whose both ends are anchored (e.g. "1948", 1948–1949) shows its year exactly.
+function shownYear(y, s){ return s && s.exact && s.to - s.from <= 5 ? fmt(y) : "c. " + fmt(approx(y)); }
 function yearOf(v){
   const st = cur.stops, i = Math.min(Math.floor(v), st.length - 1), f = Math.min(v - i, 1), s = st[i];
-  return {i, year: Math.min(Math.round(s.from + f * (s.to - s.from)), 2026)};
+  // Stay inside the stop: a one-year stop (1948–1949) must not round up into the next one.
+  const y = Math.round(s.from + f * (s.to - s.from));
+  return {i, year: Math.min(i < st.length - 1 ? Math.min(y, s.to - 1) : y, 2026)};
 }
 function valueFor(c, year){
   const st = c.stops;
@@ -320,7 +324,7 @@ function setCity(id, fly){
 function update(){
   const {i, year} = yearOf(parseFloat(slider.value));
   const stop = cur.stops[i];
-  $("year").textContent = shownYear(year);
+  $("year").textContent = shownYear(year, stop);
   slider.setAttribute("aria-valuetext", fmt(year) + ", " + stop.name);
 
   if (i !== lastStop){
