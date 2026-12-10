@@ -3,7 +3,7 @@
 // status "checked" = the editor has checked the claim against the source; "draft" = source found and quoted, not yet checked.
 // Quotes marked "to check" or "to transcribe" have not been seen in the original yet. Never fill them in from memory.
 (function(){
-const W = "https://upload.wikimedia.org/wikipedia/commons/", C = "https://commons.wikimedia.org/wiki/File:";
+const W = "https://upload.wikimedia.org/wikipedia/commons/", FP = "https://commons.wikimedia.org/wiki/Special:FilePath/", C = "https://commons.wikimedia.org/wiki/File:";
 
 const STOPS = [
   {name:"Early Bronze",    from:-3300, to:-2000, ruler:"An Egyptian outpost, then a Canaanite town", tint:"#d6cfa0", note:"Before Gaza: the first town in the area stands at Tell es-Sakan, 5 km south of today's city, on the Wadi Gaza."},
@@ -18,7 +18,9 @@ const STOPS = [
   {name:"Crusader–Ayyubid",from:1100,  to:1260,  ruler:"Kingdom of Jerusalem, then the Ayyubids", tint:"#e5c686", note:"The Franks refortify Gaza and build a church; Saladin takes it in 1187."},
   {name:"Mamluk",          from:1260,  to:1516,  ruler:"Mamluk Sultanate", tint:"#cdb8a2", note:"Seat of a Mamluk province, with new mosques, schools and baths."},
   {name:"Ottoman",         from:1516,  to:1917,  ruler:"Ottoman Empire", tint:"#b5d0c1", note:"A district town on its hill, among gardens and sand dunes."},
-  {name:"British",         from:1917,  to:1948,  ruler:"British military rule, then the British Mandate", tint:"#d8b4b4", note:"Taken by British forces in 1917 after three battles; part of Mandatory Palestine."},
+  {name:"British",         from:1917,  to:1929,  exactTo:true, ruler:"British military rule, then the British Mandate", tint:"#d8b4b4", note:"Taken by British forces in 1917 after three battles; part of Mandatory Palestine."},
+  {name:"1929",            from:1929,  to:1930,  exact:true, ruler:"British Mandate", tint:"#d6c2a0", note:"In the riots of August 1929 the small Jewish community of Gaza is taken out of the city under police guard, on 25 August, and the community is not re-formed. How it happened is told differently."},
+  {name:"Late Mandate",    from:1930,  to:1948,  exactTo:true, ruler:"British Mandate", tint:"#d8b4b4", note:"Gaza is the main town of the Mandate's southern district, an Arab town with almost no Jewish residents."},
   {name:"Egyptian rule",   from:1948,  to:1967,  ruler:"Egypt (military administration; not annexed)", tint:"#d4c9a8", note:"After the 1948 war, Gaza is the main city of the Gaza Strip, held by Egypt; its population swells with refugees."},
   {name:"Israeli rule",    from:1967,  to:1994,  ruler:"Israeli military government", tint:"#b4c6e0", note:"Israel captures the Strip in June 1967 and governs it through a military government. The terms used for this rule are contested."},
   {name:"Self-rule and war", from:1994,  to:2026,  exactFrom:true, ruler:"Palestinian Authority, then Hamas (from 2007); contested", tint:"#c9c2d6", note:"Palestinian self-rule begins in 1994. Israel withdraws in 2005; Hamas takes control in 2007. The war that began on 7 October 2023 leaves much of the city destroyed. A ceasefire has held, with violations, since October 2025, and the city's future is unsettled."}
@@ -117,6 +119,21 @@ const PERIOD_ANCHORS = [
    more:["The 1922 census of Palestine gives Gaza's population (J. B. Barron, Table III; figure to read from the scan).", "The date the British took Gaza, 7 November 1917, is to anchor from Allenby's despatch (London Gazette)."],
    alt:"1917 marks the British military occupation. Civil government began in 1920, and the Mandate formally took effect in 1923."},
   {site:"gaza", status:"draft", contested:true,
+   claim:"In the riots of August 1929 the Jews of Gaza, a community of about fifty, were sheltered first in the police station and then in the Jewish hotel beside it. On Sunday 25 August a crowd attacked the hotel; with the help of the British police and of a local notable, Saʿid al-Shawwa, and his sons, they were taken to a special train that evening and brought to Tel Aviv. The community was not re-formed, though a few Jews lived and worked in Gaza in the 1930s.",
+   quote:"אולם ה׳ סעיד אפנדי אל שואא ובניו עכבו את ההמון ממעשה זה. הצטיינו בהגנה על היהודים ביחוד בניו של שואא: עז אל דין וסעדי. […] במאמצי האופיצר הבריטי של המשטרה הועברו היהודים לרכבת מיוחדת, שבאה בשעה תשע. הרכבת לא התעכבה בשום תחנה, מלבד לוד, ובאה לתל־אביב בשעה 11,30.", rtl:"he",
+   trans:"But Mr Saʿid Effendi al-Shawwa and his sons held the crowd back from this. Especially outstanding in defending the Jews were Shawwa's sons, ʿIzz al-Din and Saʿdi. […] Through the efforts of the British police officer the Jews were brought to a special train, which came at nine o'clock. The train stopped at no station except Lod, and reached Tel Aviv at 11.30.", transNote:"translation ours",
+   where:"‘How the Jews of Gaza were saved’, told by ‘one of the refugees of Gaza’, Haaretz, 1 September 1929, p. 2 (National Library of Israel, Historical Jewish Press). A Jewish refugee's account, a week after the event. Read from the page image; the library's OCR is unreliable.",
+   also:[{quote:"…that during the disturbances in Gaza, Jews fired and threw acid on the Arabs from an hotel until the police threatened to fire upon them.",
+     where:"Official communiqué of the Palestine Government, Jerusalem, 1929 (exact date to confirm), suspending the Arabic paper al-Jāmiʿa al-ʿArabiyya for a week for publishing, among other reports, this one; the Government called them ‘false news calculated to arouse racial hatred’. League of Nations Archives, Mandates file S238/1/27/8 (press telegrams and communiqués), via the Internet Archive; OCR slips corrected. The Arab paper's own report, in its own words, is still to find."}],
+   more:["The same refugee's account: on Saturday 24 August the Jews shut themselves in their houses while Arabs closed their shops and anti-Jewish cries were heard; on a Jew's suggestion 44 Jews were taken to the police station and then to the Jewish hotel next to it. At 11.30 on Sunday a crowd carrying a flag and armed with swords stoned the hotel crying ‘Allahu akbar! Slaughter the Jews!’; the police guarding it fled, all but one, and the Jews were taken back to the police station by car, where they stayed until seven in the evening (Haaretz, 1 Sept. 1929, p. 2).", "Size of the community: a letter of 1926 from the secretary of Gaza's Hebrew community council gives 51 people, Ashkenazim and Sephardim (Moshe David Gaon archive, National Library of Israel; as summarised by A. Kitsis, ‘The Final Days of the Jewish Community in Gaza’, NLI blog, 19 Feb. 2024; letter to read).", "After 1929: a Jewish agronomist, Eliyahu Kapsuto, worked for the Gaza municipality in 1933, and Jewish tour groups kept visiting the city (same NLI article, citing the Holtzman and Gaon archives). So Jews did not vanish from Gaza at once, but the community as such ended.", "Later Jewish settlement nearby, not in the city: Kfar Darom, south of Gaza, founded in 1946 on land bought around 1930, abandoned in the 1948 war; and Israeli settlements in the Gaza Strip from the 1970s (Gush Katif and others), evacuated in August 2005 (sources to anchor)."],
+   alt:"Who says what. The Jewish refugee's account in Haaretz tells of a mob attacking Jews who had taken refuge, the police guard fleeing, and their rescue by the British police and the al-Shawwa family. The Arabic paper al-Jāmiʿa al-ʿArabiyya reported instead that Jews fired and threw acid at Arabs from the hotel; the Government suspended it, calling the report false. The refugee's account does not mention any shooting. But a National Library of Israel article, citing Haaretz of 1 September 1929 and a later recollection by Sara Yaffe (Maʿariv, 9 December 1956), says one of the Jews fired a gun and others poured acid on an intruder to drive the attackers back, which partly matches the Arab report (both still to read). Both sides tell of Arab notables who protected the Jews."},
+  {site:"gaza", status:"draft",
+   photo:{src:FP+"Gaza_minaret_LOC_matpc.21483.tif?width=960", caption:"‘Gaza minaret’, photographed between 1940 and 1946.", credit:"G. Eric and Edith Matson Photograph Collection, Library of Congress, public domain", href:C+"Gaza_minaret_LOC_matpc.21483.tif"},
+   claim:"Under the later Mandate Gaza was an Arab town, the main town of its district, with almost no Jews living in it after 1929.",
+   where:"Photograph: Matson Photo Service, 1940–1946 (Library of Congress, matpc 21483).",
+   more:["The 1931 census and the 1945 Village Statistics give Gaza's population by religion (figures to read from the scans)."],
+   alt:""},
+  {site:"gaza", status:"draft", contested:true,
    claim:"After the 1948 war Gaza was the main city of the Gaza Strip, held by Egypt. The Egypt–Israel armistice of 24 February 1949 drew the line around it.",
    quote:"In the GAZA-RAFAH area the Armistice Demarcation Line shall be as delineated in paragraph 2.B (i) of the Memorandum of 13 November 1948 …", transNote:"original English",
    where:"Egyptian–Israeli General Armistice Agreement, Rhodes, 24 February 1949, Article VI.1. Text: Avalon Project, Yale Law School.",
@@ -177,7 +194,9 @@ const SITES = [
     {from:1100,  to:1260, name:"Gaza", state:"active", blurb:"The town on the old mound."},
     {from:1260,  to:1516, name:"Ghazza", state:"active", blurb:"The town on the old mound."},
     {from:1516,  to:1917, name:"Ghazza", state:"active", blurb:"The town on the old mound."},
-    {from:1917,  to:1948, name:"Gaza (old town)", state:"active", blurb:"The town on the old mound."},
+    {from:1917,  to:1929, exactTo:true, name:"Gaza (old town)", state:"active", blurb:"The town on the old mound."},
+    {from:1929,  to:1930, exact:true, name:"Gaza (old town)", state:"active", blurb:"The town on the old mound. Its Jewish community leaves on 25 August 1929."},
+    {from:1930,  to:1948, exactTo:true, name:"Gaza (old town)", state:"active", blurb:"The town on the old mound."},
     {from:1948,  to:1967, name:"Old City of Gaza", state:"active", blurb:"The historic core of Gaza City."},
     {from:1967,  to:1994, name:"Old City of Gaza", state:"active", blurb:"The historic core of Gaza City."},
     {from:1994,  to:2027, exactFrom:true, name:"Old City of Gaza", state:"active", blurb:"The historic core of Gaza City."}
