@@ -413,7 +413,10 @@ function update(){
 // and shows on hover or when its spot is selected; every spot is also named in the card's list.
 function declutter(){
   const on = cur.sites.map(s => ({s, e: siteEls[key(cur, s)]})).filter(x => x.e && x.e.classList.contains("on"));
-  on.sort((a, b) => (b.s.id === selected) - (a.s.id === selected));
+  // Placed first get the best spot: the selected spot, then the period's main entry (the spot with its anchor).
+  const pa = cur.anchors[yearOf(parseFloat(slider.value)).i], mainId = pa && pa.site;
+  const rank = x => (x.s.id === selected ? 2 : 0) + (x.s.id === mainId ? 1 : 0);
+  on.sort((a, b) => rank(b) - rank(a));
   const pad = 3, boxes = [];
   const grow = r => ({l: r.left - pad, r: r.right + pad, t: r.top - pad, b: r.bottom + pad});
   const hits = r => boxes.some(o => r.l < o.r && r.r > o.l && r.t < o.b && r.b > o.t);
