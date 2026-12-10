@@ -194,7 +194,7 @@ ATLAS.addCity({
   id: "beersheba", name: "Beersheba", title: "Beersheba and Bir al-Sabʿ through time",
   tri: [{t:"באר שבע", lang:"he"}, {t:"بئر السبع", lang:"ar"}, {t:"Beersheba · Bir al-Sabʿ"}],
   center: [34.8135, 31.2440], zoom: 13.0, start: 0.2,
-  labelAt: [34.8000, 31.2560], stops: STOPS, anchors: PERIOD_ANCHORS, cityNames: CITY_NAMES,
+  labelAt: [34.8170, 31.2560], stops: STOPS, anchors: PERIOD_ANCHORS, cityNames: CITY_NAMES,
   extents: EXTENTS, sites: SITES,
   names: NAMES, nameMore: NAME_MORE, nameAlt: NAME_ALT,
   namesLine: "Be'er Sheva · Bersabee · Berosaba · Bir al-Sabʿ · Beersheba"
