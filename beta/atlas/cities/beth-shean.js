@@ -1,0 +1,232 @@
+// Beth-Shean / Scythopolis / Baysān: city data for the shared beta atlas map. Started 10 Dec 2026.
+// Bar for each period (Zev, 7 Dec): anchor that the town existed then, where it stood, and who ruled it.
+// status "checked" = the editor has checked the claim against the source; "draft" = source found and quoted, not yet checked.
+// Quotes marked "to check" have not been seen in the original edition yet. Never fill them in from memory.
+// Each map spot has one phase per period, so a card never shows a date from another period.
+// The place moved, like Megiddo and Beersheba: the Bronze and Iron Age town is the mound (Tel Beth-Shean, Tell el-Husn);
+// from Roman times the city of Scythopolis spread over the valley below it; after the earthquake of 749 the town
+// shrank to the south, where the Crusader fort, the Ottoman saraya and the town of Baysān stood.
+// 1948 has its own contested stop, as for every community displaced in 1948 (Zev, 10 Dec).
+(function(){
+const FP = "https://commons.wikimedia.org/wiki/Special:FilePath/", C = "https://commons.wikimedia.org/wiki/File:";
+
+const STOPS = [
+  {name:"Early towns",   from:-4500, to:-1450, ruler:"Villages and Canaanite towns, before Egypt", tint:"#e6d3b0", note:"People live on the mound from the Chalcolithic period on, with long gaps. In the Middle Bronze Age a Canaanite town stands on it, at the meeting of the Jezreel and Jordan valleys."},
+  {name:"Egyptian rule", from:-1450, to:-1130, ruler:"New Kingdom Egypt", tint:"#d9c38f", note:"After Thutmose III's campaigns Beth-shean becomes a base of Egyptian rule in Canaan: a garrison, a governor's house, temples, and stelae of the pharaohs Seti I and Ramesses II."},
+  {name:"Iron Age",      from:-1130, to:-732,  ruler:"Canaanite town, then the Kingdom of Israel", tint:"#cba3b3", note:"After the Egyptians leave, a Canaanite town, then a town of the northern Kingdom of Israel. The Bible tells that the Philistines hung Saul's body on its wall. The Assyrians burn it in 732 BCE."},
+  {name:"Assyrian–Persian", from:-732, to:-330, ruler:"Assyria, Babylon, then the Persian Empire", tint:"#c9c7a8", note:"After the Assyrian destruction the mound is almost empty for some four hundred years."},
+  {name:"Hellenistic",   from:-330,  to:-63,   ruler:"The Ptolemies, then the Seleucids; the Hasmoneans from about 107 BCE", tint:"#b9c79c", note:"A Greek city is founded here with a new name, Scythopolis (also called Nysa), fought over by the Ptolemaic and Seleucid kings."},
+  {name:"Roman",         from:-63,   to:324,   ruler:"Rome", tint:"#d8a898", note:"Rome rebuilds Scythopolis as the leading city of the Decapolis, the only one west of the Jordan. The city moves down from the mound into the valley: theatre, baths, colonnaded streets."},
+  {name:"Byzantine",     from:324,   to:635,   ruler:"Eastern Roman Empire (capital of Palaestina Secunda)", tint:"#c5b1d8", note:"Scythopolis is the capital of a province and one of the largest cities in the land: Christian, with Jewish and Samaritan communities and many churches."},
+  {name:"Early Islamic", from:635,   to:749,   ruler:"The caliphs (Rashidun, then Umayyad), district of al-Urdunn", tint:"#b8cda8", note:"After the Arab conquest the city is Baysān. The Umayyad caliph Hishām rebuilds its market street. In 749 a great earthquake throws down the city."},
+  {name:"Baysān",        from:749,   to:1517,  ruler:"The Abbasids and Fatimids, the Crusaders (1099–1187), the Ayyubids and the Mamluks", tint:"#cdb8a2", note:"The ruined city is not rebuilt. A smaller town of Baysān grows to the south of it, among palms and rice fields; the Crusaders build a small fort there."},
+  {name:"Ottoman",       from:1517,  to:1918,  ruler:"Ottoman Empire", tint:"#b5d0c1", note:"Baysān is a village of a few hundred people among the ruins, until the government house (saraya) and the Jezreel Valley railway of 1904 make it a small district town again."},
+  {name:"British",       from:1918,  to:1948,  exactTo:true, ruler:"British military rule, then the British Mandate", tint:"#d8b4b4", note:"Beisan is the town of its district: an Arab town, mostly Muslim, with Christians and, until 1936, a few Jewish families. The 1947 UN plan places it in the Jewish state."},
+  {name:"1948",          from:1948,  to:1949,  exact:true, ruler:"War: the Haganah, then the Israel Defense Forces", tint:"#d6c2a0", note:"Jewish forces take the mound on the night of 11 May 1948 and the town surrenders on 12 May. Within weeks its Arab people are gone, across the Jordan and to Nazareth. How they left is told differently."},
+  {name:"Israel",        from:1949,  to:2026,  exactFrom:true, ruler:"Israel", tint:"#b4c6e0", note:"Beit She'an is resettled by Jewish immigrants, many from North Africa, Iraq and Iran, and grows into a town of some 20,000. The ruins of Scythopolis become a national park."}
+];
+
+// Split one long phase along the period boundaries, so a card never shows a date from another period.
+function perPeriod(from, to, f){
+  return STOPS.filter(s => s.to > from && s.from < to).map(s => {
+    const a = Math.max(from, s.from), b = s.to >= 2026 && to >= 2026 ? 2027 : Math.min(to, s.to);
+    const p = Object.assign({}, f, {from:a, to:b});
+    if (a === s.from && (s.exactFrom || s.exact)) p.exactFrom = true;
+    if (b === s.to && (s.exactTo || s.exact)) p.exactTo = true;
+    return p;
+  });
+}
+
+const PERIOD_ANCHORS = [
+  null,
+  {site:"tel", status:"draft",
+   photo:{src:FP+"Victory_Stela_of_Seti_I_-_first_stela_-_Beth_Shean_-_1294_BCE.jpeg?width=960", caption:"The first stela of Seti I, from the mound of Beth-shean: a basalt monument of the pharaoh's first year.", credit:"Marsupium, CC0, via Wikimedia Commons", href:C+"Victory_Stela_of_Seti_I_-_first_stela_-_Beth_Shean_-_1294_BCE.jpeg"},
+   claim:"From the 15th century BCE Beth-shean was a base of Egyptian rule in Canaan, with a garrison, a governor's house and temples. In his first year (about 1290 BCE) the pharaoh Seti I set up a stela here telling how he sent an army to save the town.",
+   quote:"The wretched foe who is in the town of Hamath is gathering to himself many people, while he is seizing the town of Beth-Shan. Then there will be an alliance with them of Pahel. … Thereupon his majesty sent … the first army of the Re, (named) “Plentiful of Valor,” to the town of Beth-Shan",
+   transNote:"English of J. A. Wilson in ANET (3rd ed., 1969), p. 253; the hieroglyphic text to quote",
+   where:"The first stela of Seti I (year 1), basalt, found by the University of Pennsylvania on the mound in the 1920s (A. Rowe, The Topography and History of Beth-Shan, 1930). Now in Jerusalem (Rockefeller Museum; to check). Lines 14–21 in Wilson's numbering.",
+   more:["Thutmose III's list of conquered towns at Karnak names Beth-shean (no. 110; spelling to check against an edition), after his campaign of about 1457 BCE.", "An Amarna letter of the 14th century (EA 289, from Abdi-Heba of Jerusalem) mentions a garrison at Beth-shean (line and reading to check on CDLI, P271091).", "A second stela of Seti I, a stela of Ramesses II and a statue of Ramesses III were also found here; so were over fifty clay coffins with faces (excavation reports, to cite).", "The ‘House of the Egyptian governor’ (Building 1500) of the 12th century BCE can be seen on the mound. The garrison town burned about 1130 BCE (A. Mazar's excavations, 1989–96; to cite)."],
+   alt:"The second Seti stela mentions the ‘ʿApiru’; W. F. Albright read them as Hebrews. Most scholars today take ʿApiru as a social term for uprooted people, not a people (to cite)."},
+  {site:"tel", status:"draft",
+   photo:{src:FP+"Tel_Beisan_LOC_matpc.12231.jpg?width=960", caption:"The mound of Beth-shean (Tell el-Husn), photographed by the American Colony photographers (between 1898 and 1946; date to check).", credit:"Matson Collection, Library of Congress, public domain, via Wikimedia Commons", href:C+"Tel_Beisan_LOC_matpc.12231.jpg"},
+   claim:"After the Egyptians left, a Canaanite town and then a town of the Kingdom of Israel stood on the mound. The Bible tells that after Saul's death on Mount Gilboa the Philistines hung his body on the wall of Beth-shan. The town was burned in the Assyrian conquest of 732 BCE.",
+   quote:"וַיָּשִׂימוּ אֶת־כֵּלָיו בֵּית עַשְׁתָּרוֹת וְאֶת־גְּוִיָּתוֹ תָּקְעוּ בְּחוֹמַת בֵּית שָׁן", rtl:"he",
+   trans:"They placed his armor in the temple of Ashtaroth, and they impaled his body on the wall of Beth-shan", transNote:"1 Samuel 31:10; Hebrew and English (JPS) from Sefaria",
+   where:"1 Samuel 31:10–12 (also 1 Chronicles 10:10, where the place is not named). Judges 1:27 says the tribe of Manasseh did not take Beth-shean.",
+   also:[{quote:"וְכׇל־בֵּית שְׁאָן אֲשֶׁר אֵצֶל צָרְתַנָה מִתַּחַת לְיִזְרְעֶאל", rtl:"he",
+     trans:"and all Beth-shean, which is beside Zarethan, below Jezreel", transNote:"Hebrew and English (JPS) from Sefaria",
+     where:"1 Kings 4:12: Beth-shean in the district of Baana son of Ahilud, one of King Solomon's twelve districts."}],
+   more:["Pharaoh Shoshenq I (biblical Shishak) lists Beth-shean among the towns of his campaign of about 925 BCE (Karnak, Bubastite Portal; number to check).", "The Assyrian destruction of 732 BCE is the excavators' dating of the burnt layer (Mazar, to cite); no Assyrian text names Beth-shean.", "No Philistine remains have been found at Beth-shean; the excavators see a Canaanite town in the 11th century (to cite)."],
+   alt:"How much of the story of Saul and of Solomon's district list is history is debated; some date the lists to the 8th century or later (to cite). The anchor here is that the Bible knows Beth-shean as a walled town of the north."},
+  null,
+  {site:"iztabba", status:"draft",
+   claim:"In the Hellenistic period a Greek city was founded here, called Scythopolis, ‘city of the Scythians’, and also Nysa. It changed hands in the wars of the Ptolemaic and Seleucid kings; the historian Polybius names it in the campaign of Antiochus III in 218 BCE. The Hasmoneans took it about 107 BCE.",
+   quote:"Philoteria lies off the shore of the lake into which the river Jordan falls, and from which it issues again to traverse the plains round Scythopolis. Having obtained possession of both the above cities, which came to terms with him, …",
+   transNote:"English of W. R. Paton (Loeb, 1922–27), via LacusCurtius; the Greek to quote",
+   where:"Polybius, Histories 5.70.4–5 (Antiochus III in 218 BCE).",
+   also:[{quote:"From thence they departed to Scythopolis, which lieth six hundred furlongs from Jerusalem. But when the Jews that dwelt there had testified that the Scythopolitans dealt lovingly with them, and entreated them kindly in the time of their adversity; they gave them thanks …",
+     transNote:"King James Version (1611), via Wikisource; the Greek to quote",
+     where:"2 Maccabees 12:29–31 (Judah the Maccabee's campaign, about 163 BCE): a Jewish community living in Scythopolis."}],
+   more:["The excavators place the Hellenistic city on Tel Iztabba, the hill north of the stream, and a temple on the old mound (N. Tsori; G. Mazor and R. Bar-Nathan; to cite with pages).", "Josephus tells that the sons of John Hyrcanus took Scythopolis (Antiquities 13.280; to quote).", "Why ‘Scythians’ is not known: Scythian soldiers settled here, or a memory of the Scythian raid of the 7th century BCE told by Herodotus (1.105), or a Greek form of the old name (to cite)."],
+   alt:""},
+  {site:"centre", status:"draft",
+   photo:{src:FP+"Roman_theatre,_built_at_the_end_of_the_2nd_century_on_the_remains_of_a_1st_century_AD_theatre,_which_could_seat_about_7,000_spectators,_Scythopolis_(Beth-She'an),_Israel_(15769227562).jpg?width=960", caption:"The Roman theatre of Scythopolis, built at the end of the 2nd century CE over a theatre of the 1st century.", credit:"Carole Raddato, CC BY-SA 2.0, via Wikimedia Commons", href:C+"Roman_theatre,_built_at_the_end_of_the_2nd_century_on_the_remains_of_a_1st_century_AD_theatre,_which_could_seat_about_7,000_spectators,_Scythopolis_(Beth-She'an),_Israel_(15769227562).jpg"},
+   claim:"After Pompey's conquest in 63 BCE Scythopolis was rebuilt as a free Greek city under Rome and became the leading city of the Decapolis, the league of ten cities, and the only one west of the Jordan. The city moved down from the mound into the valley below: theatre, baths, temples and colonnaded streets.",
+   quote:"Iungitur et latere Syriae Decapolitana regio, a numero oppidorum … Scythopolim, antea Nysam, a Libero Patre sepulta nutrice ibi Scythis deductis",
+   trans:"Joined to it on the side of Syria is the Decapolis region, named from the number of its towns … Scythopolis, formerly Nysa, (so called) from Father Liber, who buried his nurse there, Scythians having been settled there", transNote:"literal translation; Latin as on LacusCurtius (Mayhoff's text)",
+   where:"Pliny the Elder, Natural History 5.74 (about 77 CE).",
+   more:["The refounding under Gabinius (57–55 BCE): Josephus, Antiquities 14.88 (to quote).", "In 66 CE, at the start of the revolt against Rome, the Jews of Scythopolis sided with the city against the rebels and were then massacred by their neighbours (Josephus, War 2.466–476; to quote).", "The city's coins name it ‘Nysa Scythopolis’ (to cite with a coin)."],
+   alt:""},
+  {site:"centre", status:"draft",
+   photo:{src:FP+"Rehov_Synagogue_Mosaic.jpg?width=960", caption:"The mosaic inscription from the synagogue at Rehov, 5 km south of Beth-shean, 6th–7th century: the longest Hebrew inscription found in the land. It lists which fruits are forbidden in Beth-shean in the Sabbatical year, and where the city's bounds lie.", credit:"Talmoryair, CC BY-SA 3.0, via Wikimedia Commons (Israel Museum, Jerusalem)", href:C+"Rehov_Synagogue_Mosaic.jpg"},
+   claim:"In the Byzantine period Scythopolis was the capital of the province of Palaestina Secunda and one of the largest cities of the land, mostly Christian, with Jewish and Samaritan communities. A Jewish legal inscription of the period names the city's gates and its bounds.",
+   quote:"אילו המקומות המותרין סביבות בית שאן מן הדרום שהיא פילי דקמפון עד חקלה חיורתה … מן הצפון שהיא פילי דסכותה", rtl:"he",
+   trans:"These are the places permitted around Beth Shean: on the south, that is the gate of the field (Kampon), as far as the White Field … on the north, that is the gate of Sukkot", transNote:"literal translation; text as given on he.wikipedia (after Y. Sussmann, Tarbiz 43, 1974), to check against the edition",
+   where:"The Rehov inscription, lines 12–14 (line numbers to check), mosaic floor of the synagogue at Rehov, found 1973; Israel Museum. It opens: ‘these fruits are forbidden in Beth Shean in the Seventh Year’.",
+   more:["Scythopolis became the capital of Palaestina Secunda about 400 CE (to cite).", "Cyril of Scythopolis (about 525–559), born here, wrote the lives of the monks of the Judaean desert (to quote).", "The House of Leontis with its menorah mosaic, a Samaritan synagogue, and the monastery of Lady Mary with its zodiac mosaic were all found in the city (to cite).", "Size: some 40,000 people in the 6th century, as often stated (to cite)."],
+   alt:""},
+  {site:"centre", status:"draft",
+   photo:{src:FP+"Building_Inscription_from_Bazaar_Gate,_Beth_Shean,_738_AD,_Stone_%26_Gold-Glass_Mosaic_(42316301135).jpg?width=960", caption:"The building inscription of the market gate of Baysān, 738 CE, stone and gold-glass mosaic, now in the Israel Museum.", credit:"Gary Todd, CC0, via Wikimedia Commons", href:C+"Building_Inscription_from_Bazaar_Gate,_Beth_Shean,_738_AD,_Stone_%26_Gold-Glass_Mosaic_(42316301135).jpg"},
+   claim:"After the Arab conquest (the battle of Fiḥl/Pella and Baysān, 635) the city kept its old name in Arabic, Baysān, and its Christian people lived on beside newcomers. The Umayyad caliph Hishām rebuilt its main market street; the mosaic over the market gate records it. In 749 an earthquake threw the city down.",
+   quote:"In the name of Allah, the Compassionate the Merciful. Ordered this building the servant of Allah Hisham, Commander of the Faithful, [to be built] by the governor Ishaq bin Qabisa (completed in) the year [ ] and one hundred.",
+   transNote:"English as given by the University of Sussex Byzantine mosaics database, after Khamis 2001; the Arabic to quote",
+   where:"Mosaic building inscription of the market (left pier of the gate), dated AH 120 (December 737 – December 738 CE). E. Khamis, ‘Two Wall Mosaic Inscriptions from the Umayyad Market Place in Bet Shean/Baysan’, BSOAS 64.2 (2001), pp. 159–176.",
+   more:["The earthquake of 749: the collapsed columns still lie where they fell in the national park. Its date (18 January 749, or 747/748) is debated (to cite).", "The day of the battle was remembered in Arabic as ‘the day of Baysān’ (al-Balādhurī; to quote).", "Al-Bakrī praised the wine of Baysān (to quote)."],
+   alt:""},
+  {site:"town", status:"draft",
+   claim:"After the earthquake the great city was not rebuilt. A smaller town of Baysān grew to the south of it. In 985 the geographer al-Muqaddasī, from Jerusalem, describes it on the river, among palms and rice fields. The Crusaders built a small fort here; Saladin's forces destroyed it in 1183.",
+   quote:"بيسان على النهر كثيرة النخيل وأرزاز فلسطين والأردن منها، غزيرة المياه رحبة، إلا أن ماءها ثقيل", rtl:"ar",
+   trans:"Baysān is on the river, with many palms; the rice of Filasṭīn and al-Urdunn comes from it. Its water is plentiful, the town spacious, but its water is heavy", transNote:"literal translation",
+   where:"al-Muqaddasī, Aḥsan al-taqāsīm (985 CE). Arabic as on Arabic Wikisource; to check against M. J. de Goeje, BGA III (1877), p. 162. English also in G. Le Strange, Palestine under the Moslems (1890), pp. 410–411, whose text adds: ‘The Mosque stands in the market place, and many men of piety make their home in this town.’",
+   also:[{quote:"I, Yakut, who have been there many times (thirteenth century), never saw more than two palm-trees here",
+     transNote:"English of G. Le Strange (1890), p. 411",
+     where:"Yāqūt al-Ḥamawī, Muʿjam al-buldān (about 1225), entry Baysān: the town still stands, but its palms are gone."}],
+   more:["Tancred took Baysān in 1099; it became a lordship of the Kingdom of Jerusalem (Bessan), later part of the fief of Belvoir (to cite).", "The Crusader fort south-east of the Roman theatre was taken and destroyed in 1183 (to quote a chronicle).", "Ishtori Haparḥi, a Jewish scholar from Provence, settled in Beisan and finished his geography of the land, Kaftor va-Feraḥ, there in 1322 (to quote).", "The Mamluk bridge Jisr al-Maqṭūʿa over the stream, and Baysān as a station of the Mamluk post road from Cairo to Damascus (to cite)."],
+   alt:""},
+  {site:"town", status:"draft",
+   photo:{src:FP+"Plan_of_Beisan-Scythopolis_from_the_1871-77_Palestine_Exploration_Fund_Survey_of_Palestine.jpg?width=960", caption:"Plan of Beisan and the ruins of Scythopolis, from the Survey of Western Palestine (1871–77).", credit:"Palestine Exploration Fund, public domain, via Wikimedia Commons", href:C+"Plan_of_Beisan-Scythopolis_from_the_1871-77_Palestine_Exploration_Fund_Survey_of_Palestine.jpg"},
+   claim:"Under the Ottomans Baysān was a poor village among the ruins, paying tribute to the Bedouin of the Jordan valley. The Swiss traveller J. L. Burckhardt passed through on 2 July 1812. At the end of the 19th century the government built a saraya here, and in 1904 the Jezreel Valley railway reached it.",
+   quote:"The ruins of Scythopolis are of considerable extent … The present village of Bysan contains seventy or eighty houses; its inhabitants are in a miserable condition, from being exposed to the depredations of the Bedouins of the Ghor, to whom they also pay a heavy tribute.",
+   where:"J. L. Burckhardt, Travels in Syria and the Holy Land (1822), p. 343 (read in the archive.org scan).",
+   more:["The saraya (government house) of basalt, beside the Crusader fort: built 1892 according to the heritage council's sign on Commons, ‘end of the 19th century’ in other accounts (to anchor).", "The Jezreel Valley railway (Haifa–Derʿa, part of the Hejaz railway system) opened its Beisan station in 1904 (to anchor).", "The Ottoman tax register of 1596 lists Baysān (Hütteroth and Abdulfattah 1977, to cite)."],
+   alt:""},
+  {site:"town", status:"draft",
+   photo:{src:FP+"Air_films_(1937)._Beisan_mound_LOC_matpc.17062.jpg?width=960", caption:"Beisan from the air, 1937: the mound in front, the town behind it.", credit:"Matson Collection, Library of Congress, public domain, via Wikimedia Commons", href:C+"Air_films_(1937)._Beisan_mound_LOC_matpc.17062.jpg"},
+   claim:"British forces took Beisan in September 1918. Under the Mandate it was the town of the Beisan sub-district: 1,941 people in 1922 and about 5,000 in 1945, almost all Arabs, Muslim and Christian. Its small Jewish community left in the riots of 1936. The UN partition plan of 1947 placed the town in the Jewish state.",
+   quote:"Baisan: 1,941 persons (1,687 Muslims, 213 Christians, 41 Jews)",
+   transNote:"figures as cited by Wikipedia; to check against the page",
+   where:"Census of Palestine 1922, ed. J. B. Barron (1923), Table for the Beisan sub-district (page to check). Village Statistics 1945: 5,180 people (he.wikipedia) or 5,540 (en.wikipedia); to check against the table.",
+   more:["The capture on 20 September 1918, by the 4th Cavalry Division in the Battle of Megiddo (to anchor with the war diary or the official history).", "The Jewish community, some 95–250 people, left in April 1936; the Jewish doctor who stayed, Dr Yosef Lehrs, was shot in 1937 (as given on Wikipedia; to anchor).", "UN General Assembly resolution 181 (29 November 1947), with its map (to quote)."],
+   alt:""},
+  {site:"town", status:"draft", contested:true,
+   photo:{src:FP+"Beit_She'an_ii.jpg?width=960", caption:"Beit She'an in 1948, after its capture: a photograph in the Palmach album of the Yiftach Brigade's 3rd Battalion, captioned ‘Beit She'an, last stop’.", credit:"Palmach archive, public domain, via Wikimedia Commons (date in 1948 to check)", href:C+"Beit_She'an_ii.jpg"},
+   claim:"In April and May 1948 Jewish forces surrounded Beisan; many of the well-off families had already left. On the night of 11 May the Haganah took the mound, and on 12 May the town surrendered. Most of its people fled across the Jordan; within days most of those who stayed were sent across the Jordan, and on 28 May the last, mostly Christians, were taken to Nazareth. A Jewish soldier and a Palestinian boy of the town remember it.",
+   quote:"We brought 10 buses to Beit She'an, and told the residents that they could go to Nazareth or to Jenin, or cross the Jordan River and go to the Hashemite kingdom, and that we would not interfere or intervene. … Most of them crossed the Jordan and we stayed in Beit She'an for another three months, with our main mission being to make sure they didn't come back.",
+   transNote:"English as published by Haaretz",
+   where:"Zamir (first name and book to find), of the Golani Brigade's 13th Battalion, which took the town, as quoted by Y. Melman, ‘We put the Arabs on buses’, Haaretz, 11 February 2005 (opening read on haaretz.com; the quotes via the JVP repost, Haaretz paywalled). He adds: ‘Nor can you forget that most of the Arabs in the Land of Israel were not expelled, but fled – as they were told to by the Supreme Arab Council.’",
+   also:[{quote:"We had no army to protect us. There was no battle, no resistance, no killing, we were simply taken over, occupied, on Wednesday, May 12, 1948.",
+     where:"Naim Ateek, born in Beisan in 1937, later an Anglican priest in Jerusalem; his family was sent by bus to Nazareth. As quoted by R. P. Sellers, Baptist News Global, 11 June 2021 (the book he quotes from to find)."}],
+   more:["Morris on the fall of Beisan (B. Morris, The Birth of the Palestinian Refugee Problem Revisited, 2004; pages to check): the surrender of 12–13 May, the expulsion of most of those left on 14–15 May, and of the rest, mostly Christians, to Nazareth or across the Jordan on 28 May (as given on he.wikipedia; to quote).", "Yosef Weitz of the Jewish National Fund wrote in his diary on 4 May 1948 that the Beit Shean valley is ‘the gate for our state in the Galilee’ and its ‘clearing’ the need of the hour (as quoted in M. Shahin, Palestine: A Guide, 2005; the diary itself to quote).", "The Palestinian historian Saleh Abdel Jawad holds that the town was bombed from the air ‘as a tool of expulsion’ (as quoted on Wikipedia; to cite).", "Arnon Golan: the remaining residents were expelled ‘following the town's surrender on 13 May’ (Israel Affairs 9, 2002, as quoted on Wikipedia).", "The Israeli army report of the capture, the surrender terms, and a refugee who went across the Jordan are still to quote."],
+   alt:"Who says what. In Israel the taking of Beisan is remembered as part of Operation Gideon, opening the Beit Shean valley, the way in for the Arab Legion from Transjordan, on the eve of the Arab invasion; the town surrendered, and most of its people are said to have fled. Palestinians remember Baysān among the towns lost in the Nakba (the catastrophe) of 1948: a town that did not fight, whose people were driven out and never allowed back. The two accounts quoted here agree on the facts that matter most: the town did not resist, and its people were put on buses and sent away; the soldier adds that most Arabs fled on their leaders' orders, a claim historians have long debated (see Read more)."},
+  {site:"town", status:"draft",
+   photo:{src:FP+"Beit_shean.jpg?width=960", caption:"Beit She'an from the air, 2014. The ruins of Scythopolis and the mound are at the top.", credit:"Omer berner, CC BY-SA 4.0, via Wikimedia Commons", href:C+"Beit_shean.jpg"},
+   claim:"From 1949 Beit She'an was resettled by Jewish immigrants, first in a transit camp (maʿabara) and then as a development town; many came from North Africa, Iraq and Iran. It became a city in 1999 and has about 20,000 people (2024). The ruins of Scythopolis were excavated from 1986 and opened as a national park.",
+   where:"General knowledge (the photo); population from Israel's Central Bureau of Statistics (end of 2024: 20,252, as cited by Wikipedia; to check).",
+   more:["The resettlement in June 1949, and the name Beit She'an (he.wikipedia; to anchor with the government decision or a newspaper).", "The town was shelled from Jordan in 1968–70, and attacked in 1974 and 2002 (to anchor).", "The ancient city has been on Israel's UNESCO tentative list since 2000 (to anchor)."],
+   alt:"For Israelis Beit She'an is a development town of the Mizrahi immigration and the home of one of the country's great archaeological parks. For Palestinians it is Baysān, a town of 1948 whose people became refugees in Jordan and in Nazareth; a few of its old buildings, among them the saraya, still stand. See the 1948 card."}
+];
+
+const TEL = [35.50331, 32.50437];      // Tel Beth-Shean (Tell el-Husn), OpenStreetMap
+const CENTRE = [35.50185, 32.50237];   // Palladius Street, centre of Scythopolis, OpenStreetMap
+const IZTABBA = [35.50467, 32.50800];  // Tel Iztabba, OpenStreetMap
+const TOWN = [35.50340, 32.49835];     // Crusader fort and saraya, from geotagged photos on Commons (approximate)
+const SITES = [
+  {id:"tel", at:TEL, side:"right", phases:[
+    {from:-4500, to:-1450, name:"Beth-shean (the mound)", state:"active", blurb:"A settlement on the mound from the Chalcolithic period, with gaps; a Canaanite town in the Middle Bronze Age.", known:"consensus", basis:"Excavations: G. M. FitzGerald's deep cut (1933); A. Mazar (1989–96). To cite with pages."},
+    {from:-1450, to:-1130, name:"Beth-shean (Egyptian garrison town)", state:"active", blurb:"A base of Egyptian rule: garrison, governor's house, temples, stelae."},
+    {from:-1130, to:-732, name:"Beth-shean", state:"active", blurb:"A Canaanite town, then a town of the Kingdom of Israel; burned in 732 BCE."},
+    {from:-732, to:-330, name:"Tel Beth-shean (almost empty)", state:"ruin", blurb:"Little building on the mound after the Assyrian destruction.", known:"consensus", basis:"Excavation reports (Mazar, to cite)."},
+    {from:-330, to:-63, name:"Scythopolis: temple on the mound", state:"active", blurb:"A temple on the summit of the old mound in the Hellenistic period.", known:"consensus", basis:"Excavation reports (to cite)."},
+    {from:-63, to:324, name:"Acropolis of Scythopolis", state:"active", blurb:"A temple on the summit above the Roman city (to which god, to check).", known:"consensus", basis:"Excavation reports (to cite)."},
+    {from:324, to:635, name:"Acropolis of Scythopolis (round church)", state:"active", blurb:"A round church on the summit, inside the city wall.", known:"consensus", basis:"Penn excavations of the 1920s (to cite)."},
+    {from:635, to:749, name:"The mound (Baysān)", state:"active", blurb:"The old acropolis of the Umayyad town.", known:"consensus", basis:"Excavation reports (to cite)."},
+    ...perPeriod(749, 1948, {name:"Tell el-Ḥuṣn (ruin)", state:"ruin", blurb:"The ruined mound above the ruins of Scythopolis: ‘the hill of the fort’.", basis:"Burckhardt (1812) and the PEF Survey (see the Ottoman card)."}),
+    {from:1948, to:1949, exact:true, name:"Tell el-Ḥuṣn (taken 11 May 1948)", state:"ruin", blurb:"Taken by the Haganah on the night of 11 May 1948, the day before the town surrendered (see the 1948 card)."},
+    ...perPeriod(1949, 2027, {name:"Tel Beth Shean (national park)", state:"ruin", blurb:"The excavated mound, part of Beit She'an National Park.", basis:"General knowledge."})
+  ]},
+  {id:"iztabba", at:IZTABBA, side:"right", phases:[
+    {from:-330, to:-63, name:"Nysa-Scythopolis (Tel Iztabba)", state:"active", blurb:"The Hellenistic city on the hill north of the stream; abandoned when the Hasmoneans took it, about 107 BCE. Position: Tel Iztabba.", known:"consensus", basis:"Excavations on Tel Iztabba (to cite)."},
+    ...perPeriod(-63, 2027, {name:"Tel Iztabba", state:"ruin", blurb:"The hill north of the stream: the Hellenistic city, then a cemetery and a monastery (Lady Mary, to check).", basis:"Excavation reports (to cite)."})
+  ]},
+  {id:"centre", at:CENTRE, side:"left", phases:[
+    {from:-63, to:324, name:"Scythopolis", state:"active", blurb:"The Roman city in the valley below the mound: theatre, baths, temples, colonnaded streets. Position: the city centre in the national park."},
+    {from:324, to:635, name:"Scythopolis", state:"active", blurb:"The Byzantine capital of Palaestina Secunda, walled, with many churches."},
+    {from:635, to:749, name:"Baysān", state:"active", blurb:"The Umayyad city; its market street rebuilt under the caliph Hishām."},
+    ...perPeriod(749, 1949, {name:"Ruins of Scythopolis", state:"ruin", blurb:"The city thrown down by the earthquake of 749, under the later town's fields.", basis:"Burckhardt (1812): ‘heaps of black hewn stones’ (see the Ottoman card)."}),
+    ...perPeriod(1949, 2027, {name:"Beit She'an National Park", state:"ruin", blurb:"The excavated centre of Scythopolis, with the columns as they fell in 749.", basis:"General knowledge."})
+  ]},
+  {id:"town", at:TOWN, side:"left", phases:[
+    ...perPeriod(749, 1517, {name:"Baysān", state:"active", blurb:"The smaller town south of the ruined city; a Crusader fort here in the 12th century. Position approximate: the Crusader fort."}),
+    {from:1517, to:1918, name:"Baysān (village, then district town)", state:"active", blurb:"A village among the ruins; the saraya and the railway at the end of the Ottoman period. Position approximate: the saraya."},
+    {from:1918, to:1948, exactTo:true, name:"Beisan / Baysān", state:"active", blurb:"The town of the Beisan sub-district under the Mandate."},
+    {from:1948, to:1949, exact:true, name:"Baysān / Beit She'an (surrendered 12 May 1948)", state:"active", blurb:"Surrendered to the Haganah; its Arab people fled or were sent away in May 1948."},
+    ...perPeriod(1949, 2027, {name:"Beit She'an", state:"active", blurb:"The Israeli town, built around the old saraya and the Crusader fort."})
+  ]}
+];
+
+const CITY_NAMES = [
+  {from:-4500, to:-1450, name:"(the mound of Beth-shean)"},
+  {from:-1450, to:-330,  name:"Beth-shean"},
+  {from:-330,  to:635,   name:"Scythopolis · Nysa"},
+  {from:635,   to:1948,  name:"Baysān · Beisan"},
+  {from:1948,  to:1949,  name:"Baysān · Beit She'an"},
+  {from:1949,  to:2027,  name:"Beit She'an"}
+];
+
+// All outlines are rough ovals, to replace with proper outlines.
+const EXTENTS = [
+  {cls:"town",   from:-4500, to:-1450, ring:oval(35.5033, 32.5044, 0.0010, 0.0007)},
+  {cls:"walled", from:-1450, to:-732,  ring:oval(35.5033, 32.5044, 0.0012, 0.0009)},
+  {cls:"town",   from:-330,  to:-63,   ring:oval(35.5045, 32.5078, 0.0020, 0.0012)},
+  {cls:"town",   from:-63,   to:324,   ring:oval(35.5020, 32.5025, 0.0050, 0.0040)},
+  {cls:"walled", from:324,   to:749,   ring:oval(35.5020, 32.5025, 0.0065, 0.0050)},
+  {cls:"town",   from:749,   to:1948,  ring:oval(35.5025, 32.4985, 0.0025, 0.0018)},
+  {cls:"sprawl", from:1949,  to:2027,  ring:oval(35.4960, 32.4960, 0.0110, 0.0070)}
+];
+
+const NAMES = [
+  {form:"Beth-shean (Egyptian Bt-šꜣr)", lang:"Egyptian", when:"From the 15th c. BCE",
+   anchor:"In Thutmose III's list of towns at Karnak (no. 110) and on the stelae of Seti I found on the mound (see the Egyptian rule card). Transliteration to check against an edition; Commons has a detail of the name on Seti's first stela.",
+   note:"Egyptian writes l and r alike, so the -r stands for the -n of the Hebrew."},
+  {form:"בֵּית שְׁאָן Beth-shean", lang:"Hebrew (Bible)", when:"Biblical", rtl:"he",
+   quote:"וְלֹא־הוֹרִישׁ מְנַשֶּׁה אֶת־בֵּית־שְׁאָן", trans:"Manasseh did not dispossess Beth-shean", where:"Judges 1:27",
+   note:"Also spelled בֵּית שָׁן, Beth-shan (1 Samuel 31:10)."},
+  {form:"Σκυθόπολις Scythopolis", lang:"Greek", when:"From the 3rd c. BCE",
+   quote:"the plains round Scythopolis", trans:"Paton's English; the Greek to quote", where:"Polybius 5.70.4, of the year 218 BCE"},
+  {form:"Nysa", lang:"Greek and Latin", when:"Hellenistic and Roman",
+   quote:"Scythopolim, antea Nysam", trans:"Scythopolis, formerly Nysa", where:"Pliny, Natural History 5.74",
+   note:"Named for Nysa, the nurse of Dionysus, who by the city's legend was buried here."},
+  {form:"בית שאן Beit Shean", lang:"Hebrew (Rabbinic)", when:"Late Roman and Byzantine", rtl:"he",
+   quote:"הפירות הללו אסורין בבית שאן בשביעית", trans:"these fruits are forbidden in Beth Shean in the Seventh Year", where:"The Rehov inscription, its opening words (6th–7th c.; see the Byzantine card)"},
+  {form:"بيسان Baysān", lang:"Arabic", when:"From the 7th c.", rtl:"ar",
+   quote:"بيسان على النهر كثيرة النخيل", trans:"Baysān is on the river, with many palms", where:"al-Muqaddasī (985)",
+   note:"The old Semitic name, not the Greek one, lived on in Arabic. Western travellers wrote Bysan, Beisan, Bisan."},
+  {form:"בית שאן Beit She'an", lang:"Hebrew", when:"From 1949",
+   anchor:"The Israeli town's official name (Bet She'an), taken from the Bible (general knowledge)."}
+];
+const NAME_MORE = [
+  "The Semitic name survived the Greek one: Scythopolis was used for a thousand years, but the people of the land went on saying Beth-shean, and Arabic Baysān continues it.",
+  "Rabbinic texts also call the city בישן and ‘Beth Shean’ in Aramaic forms (to cite)."
+];
+const NAME_ALT = "What ‘Beth-shean’ means is uncertain: ‘house of Shan’ (a god's name?) or ‘house of quiet’ have been proposed (to cite). Why the Greeks called it ‘city of the Scythians’ is also uncertain (see the Hellenistic card).";
+
+ATLAS.addCity({
+  id: "beth-shean", name: "Beth-Shean", title: "Beth-Shean, Scythopolis and Baysān through time",
+  tri: [{t:"בית שאן", lang:"he"}, {t:"بيسان", lang:"ar"}, {t:"Beth-Shean · Scythopolis · Baysān"}],
+  center: [35.5010, 32.5020], zoom: 14.6, start: 0.2,
+  labelAt: [35.4960, 32.5080], stops: STOPS, anchors: PERIOD_ANCHORS, cityNames: CITY_NAMES,
+  extents: EXTENTS, sites: SITES,
+  names: NAMES, nameMore: NAME_MORE, nameAlt: NAME_ALT,
+  namesLine: "Beth-shean · Scythopolis · Nysa · Baysān · Beisan · Beit She'an"
+});
+})();
