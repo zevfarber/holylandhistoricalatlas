@@ -29,10 +29,16 @@ body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:
 #map{position:absolute;inset:0}
 
 /* markers */
-.site{display:flex;align-items:center;gap:6px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .7s ease}
+.site{position:relative;width:14px;height:14px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .7s ease}
 .site.on{opacity:1;pointer-events:auto}
-.site .dot{width:14px;height:14px;border-radius:50%;background:var(--panel);border:2.5px solid var(--accent);flex:none}
-.site .lbl{font-family:var(--display);font-size:15px;line-height:1.1;color:var(--ink);white-space:nowrap;text-shadow:0 0 3px #f2e9d6,0 0 3px #f2e9d6,0 0 6px #f2e9d6,0 0 6px #f2e9d6}
+.site .dot{display:block;width:14px;height:14px;border-radius:50%;background:var(--panel);border:2.5px solid var(--accent)}
+/* Each label sits right, left, above or below its dot, whichever does not run into another label (see declutter()). */
+.site .lbl{position:absolute;top:50%;left:20px;transform:translateY(-50%);font-family:var(--display);font-size:15px;line-height:1.1;color:var(--ink);white-space:nowrap;text-shadow:0 0 3px #f2e9d6,0 0 3px #f2e9d6,0 0 6px #f2e9d6,0 0 6px #f2e9d6}
+.site.pl .lbl{left:auto;right:20px}
+.site.pt .lbl{top:auto;bottom:17px;left:50%;transform:translateX(-50%)}
+.site.pb .lbl{top:17px;left:50%;transform:translateX(-50%)}
+.site.nolbl .lbl{visibility:hidden}
+.site.nolbl:hover .lbl,.site.nolbl.sel .lbl,.site.nolbl:focus-visible .lbl{visibility:visible;z-index:3;background:var(--panel);padding:1px 5px;border-radius:3px;box-shadow:0 2px 8px rgba(44,41,36,.18)}
 .site.ruin .dot{border-color:var(--ink-soft);border-style:dotted;background:transparent}
 .site.ruin .lbl{color:var(--ink-soft);font-style:italic}
 .site.sel .dot{background:var(--accent)}
@@ -356,7 +362,7 @@ function update(){
     const cn = c.cityNames.find(n => year >= n.from && year < n.to), cname = cn ? cn.name : "";
     if (cname !== lastCity){
       lastCity = cname; ce.style.opacity = 0; clearTimeout(ce._t);
-      ce._t = setTimeout(() => { ce.textContent = cname; ce.style.opacity = 1; }, 180);
+      ce._t = setTimeout(() => { ce.textContent = cname; ce.style.opacity = 1; queueDeclutter(); }, 180);
     }
   });
 
@@ -376,6 +382,8 @@ function update(){
     if (p) visible.push({s, p});
   }));
 
+  if (ready) declutter();
+
   const sig = cur.id + "#" + visible.map(v => v.s.id + v.p.name).join("|") + "#" + selected + "#" + i;
   if (sig !== lastSig){
     lastSig = sig;
@@ -390,6 +398,35 @@ function update(){
     renderDetail(year);
   }
 }
+
+// Keep site labels from running into each other: place each label right, left, above or below its dot
+// (the city's preferred side first, the selected spot first of all). A label that fits nowhere is hidden
+// and shows on hover or when its spot is selected; every spot is also named in the card's list.
+function declutter(){
+  const on = cur.sites.map(s => ({s, e: siteEls[key(cur, s)]})).filter(x => x.e && x.e.classList.contains("on"));
+  on.sort((a, b) => (b.s.id === selected) - (a.s.id === selected));
+  const pad = 3, boxes = [];
+  const grow = r => ({l: r.left - pad, r: r.right + pad, t: r.top - pad, b: r.bottom + pad});
+  const hits = r => boxes.some(o => r.l < o.r && r.r > o.l && r.t < o.b && r.b > o.t);
+  on.forEach(x => boxes.push(grow(x.e.querySelector(".dot").getBoundingClientRect())));
+  const ce = cityEls[cur.id];
+  if (ce && ce.textContent) boxes.push(grow(ce.getBoundingClientRect()));
+  const PL = ["pr", "pl", "pt", "pb"];
+  on.forEach(({s, e}) => {
+    const lbl = e.querySelector(".lbl"), prefs = s.side === "left" ? ["pl", "pr", "pt", "pb"] : ["pr", "pl", "pt", "pb"];
+    e.classList.remove("nolbl");
+    let ok = null;
+    for (const p of prefs){
+      PL.forEach(c => e.classList.toggle(c, c === p));
+      const r = grow(lbl.getBoundingClientRect());
+      if (!hits(r)){ ok = r; break; }
+    }
+    if (ok) boxes.push(ok);
+    else { PL.forEach(c => e.classList.toggle(c, c === prefs[0])); e.classList.add("nolbl"); }
+  });
+}
+let declutterQueued = false;
+function queueDeclutter(){ if (declutterQueued) return; declutterQueued = true; requestAnimationFrame(() => { declutterQueued = false; if (ready && cur) declutter(); }); }
 
 function select(id, fly){
   selected = selected === id ? null : id;
@@ -554,6 +591,7 @@ function startMap(){
       : "The terrain could not be loaded. Check the internet connection and reload.");
   });
 
+  map.on("zoom", queueDeclutter); map.on("resize", queueDeclutter);
   map.on("load", () => {
     const layers = map.getStyle().layers;
     // Hide today's roads, buildings and labels; keep land, relief and water.
@@ -598,12 +636,12 @@ function startMap(){
       c.sites.forEach(s => {
         const e = el("div", "site"); e.setAttribute("role", "button");
         const dot = el("span", "dot"), lbl = el("span", "lbl");
-        if (s.side === "left"){ e.append(lbl, dot); } else { e.append(dot, lbl); }
+        e.append(dot, lbl);
         const pick = () => { if (cur !== c) setCity(c.id, false); select(s.id, false); };
         e.addEventListener("click", ev => { ev.stopPropagation(); pick(); });
         e.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " "){ ev.preventDefault(); pick(); } });
         const wrap = el("div"); wrap.appendChild(e);
-        new maplibregl.Marker({element: wrap, anchor: s.side === "left" ? "right" : "left", offset: [s.side === "left" ? 7 : -7, 0]}).setLngLat(s.at).addTo(map);
+        new maplibregl.Marker({element: wrap, anchor: "center"}).setLngLat(s.at).addTo(map);
         siteEls[key(c, s)] = e;
       });
       const ce = el("div", "cityname");
