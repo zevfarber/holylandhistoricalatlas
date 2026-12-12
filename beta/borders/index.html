@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Borders through time: beta prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<style>
+:root{
+  --paper:#f2e9d6; --ink:#2c2924; --ink-soft:#6b6253; --accent:#2e4a7a;
+  --panel:rgba(251,247,238,.95); --rule:rgba(44,41,36,.16);
+  --display:"Spectral", Georgia, "Times New Roman", serif;
+  --body:"Figtree", "Segoe UI", system-ui, sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.45}
+.app{position:relative;height:100%;min-height:560px;overflow:hidden}
+#map{position:absolute;inset:0}
+
+/* area labels on the map */
+.alab{cursor:pointer;text-align:center;opacity:0;pointer-events:none;transition:opacity .8s ease;white-space:nowrap;
+  text-shadow:0 0 3px #f2e9d6,0 0 3px #f2e9d6,0 0 6px #f2e9d6,0 0 6px #f2e9d6}
+.alab.on{opacity:1;pointer-events:auto}
+.alab .n{font-family:var(--display);font-weight:600;font-size:17px;line-height:1.1;color:var(--ink)}
+.alab .alt{font-size:11.5px;color:var(--ink-soft);line-height:1.25;margin-top:1px}
+.alab .alt i{font-style:normal;font-family:var(--display);font-size:13px;color:var(--ink)}
+.alab.nb .n{font-weight:400;font-style:italic;font-size:15px;color:var(--ink-soft)}
+.alab.nb .alt i{color:var(--ink-soft)}
+.alab.city .n{font-size:13px;font-weight:400}
+.alab.city.hide{opacity:0;pointer-events:none}
+.alab.wash .hd{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);font-weight:600}
+.alab.wash .n{font-style:italic;font-weight:400;font-size:16px}
+.alab.sel .n{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px}
+.alab:hover .n{text-decoration:underline dotted;text-underline-offset:4px}
+.alab:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.arrow{font-size:12px;font-style:italic;color:var(--ink-soft);opacity:0;transition:opacity .8s ease;white-space:nowrap;pointer-events:none;
+  text-shadow:0 0 3px #f2e9d6,0 0 3px #f2e9d6,0 0 6px #f2e9d6}
+.arrow.on{opacity:1}
+
+/* panels */
+.panel{position:absolute;z-index:2;background:var(--panel);border:1px solid var(--rule);border-radius:6px;box-shadow:0 6px 24px rgba(44,41,36,.12)}
+.title{top:16px;left:16px;padding:12px 16px;max-width:min(330px,calc(100% - 32px))}
+.title h1{font-family:var(--display);font-weight:600;font-size:22px;line-height:1.15;margin:0}
+.title .mock{margin:8px 0 0;font-size:12.5px;color:var(--ink-soft);border-top:1px solid var(--rule);padding-top:8px}
+.title .mock b{color:var(--ink);font-weight:600}
+.legend{list-style:none;margin:8px 0 0;padding:0;font-size:12.5px;display:flex;flex-direction:column;gap:5px}
+.legend li{display:flex;align-items:center;gap:8px}
+.legend .k{width:28px;height:14px;flex:none;border-radius:2px}
+.k.soft{background:radial-gradient(ellipse at center,rgba(77,120,166,.55) 30%,rgba(77,120,166,0) 75%)}
+.k.firm{background:rgba(77,120,166,.3);border:1.6px solid #3b3a36}
+.k.wash{background:rgba(201,162,39,.16)}
+.k.nb{background:radial-gradient(ellipse at center,rgba(155,141,122,.5) 30%,rgba(155,141,122,0) 75%)}
+.linkbtn{color:var(--accent);font-size:12.5px;display:inline-block;margin-top:8px}
+
+.card{top:16px;right:56px;width:330px;max-height:calc(100% - 170px);overflow:auto;padding:14px 16px}
+.card .year{font-family:var(--display);font-size:30px;line-height:1;font-variant-numeric:tabular-nums}
+.card .etitle{font-weight:600;margin-top:6px}
+.card .note{margin:8px 0 0;font-size:14px}
+.card .hint{margin:10px 0 0;font-size:12.5px;color:var(--ink-soft)}
+.back{all:unset;cursor:pointer;display:inline-block;font-size:13px;color:var(--accent);margin-bottom:8px}
+.back:hover{text-decoration:underline}
+.back:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.detail h3{font-family:var(--display);font-size:20px;margin:0 0 4px;font-weight:600;line-height:1.2}
+.detail h4{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin:12px 0 4px;font-weight:600}
+.detail p{margin:6px 0 0;font-size:14px}
+.nlist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.nlist .nm{font-family:var(--display);font-size:16px;font-weight:600}
+.nlist .or{font-family:var(--display);font-size:14px;color:var(--ink-soft);margin-left:4px}
+.nlist .by{font-size:12.5px;color:var(--ink-soft)}
+.chip{display:inline-block;margin-top:8px;font-size:11.5px;font-weight:600;letter-spacing:.03em;padding:2px 8px;border-radius:999px;border:1px dashed var(--ink-soft);color:var(--ink-soft)}
+.chip.anch{border-style:solid;border-color:var(--accent);color:var(--accent)}
+.chip.edge{margin-left:4px}
+.anchor{margin-top:10px;padding:10px 12px;border-left:3px solid var(--accent);background:rgba(46,74,122,.05);border-radius:0 4px 4px 0;font-size:13.5px}
+.anchor .label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);font-weight:600;margin:0 0 6px}
+.anchor .quote{margin:0;font-family:var(--display);font-size:15px}
+.anchor .trans{color:var(--ink-soft);font-size:13.5px;margin-top:2px}
+.anchor .where{margin-top:6px;font-size:12.5px;color:var(--ink-soft)}
+.anchor .chk{font-size:11.5px;color:#8a5a00;margin-top:4px}
+details.more{margin-top:10px;font-size:13.5px}
+details.more summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:13px}
+.future{font-size:13px;color:var(--ink-soft);margin-top:10px;padding:8px 10px;background:rgba(44,41,36,.05);border-radius:4px}
+
+.time{left:16px;right:16px;bottom:34px;padding:10px 16px 8px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:28px;background:transparent;margin:0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:var(--ink-soft)}
+input[type=range]::-moz-range-track{height:4px;border-radius:2px;background:var(--ink-soft)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--accent);border:3px solid #fbf7ee;box-shadow:0 1px 5px rgba(0,0,0,.35);margin-top:-9px}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--accent);border:3px solid #fbf7ee;box-shadow:0 1px 5px rgba(0,0,0,.35)}
+input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.stops{display:flex;justify-content:space-between;margin:0 -6px}
+.stops button{all:unset;cursor:pointer;text-align:center;font-size:12px;line-height:1.2;color:var(--ink-soft);padding:4px 6px;border-top:2px solid transparent}
+.stops button span{display:block;font-size:11px}
+.stops button.on{color:var(--ink);font-weight:600;border-top-color:var(--accent)}
+.stops button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.err{position:absolute;z-index:4;left:50%;transform:translateX(-50%);top:16px;background:#7a2e2e;color:#fff;padding:8px 14px;border-radius:6px;font-size:13.5px}
+.err[hidden]{display:none}
+
+@media (max-width:760px){
+  html,body{height:auto}
+  .app{height:auto;overflow:visible;display:flex;flex-direction:column;gap:12px;padding:0 0 16px}
+  #map{position:relative;inset:auto;aspect-ratio:1/1.1}
+  .panel{position:relative;inset:auto;margin:0 16px;width:auto;max-width:none;max-height:none;box-shadow:none}
+  .title{order:-1;margin-top:16px}
+  .time{order:1}
+  .card{order:2}
+}
+@media (prefers-reduced-motion:reduce){ .alab,.arrow{transition:none} }
+</style>
+</head>
+<body>
+<div class="app">
+<div id="map" role="application" aria-label="Map of the region with the borders of the era chosen on the time slider"></div>
+
+<header class="panel title">
+  <h1>Borders through time</h1>
+  <p class="mock"><b>A rough prototype, four eras only.</b> Who held which land, and what each part was called. Shapes are hand-drawn. Click any area or name for the reasoning and the evidence.</p>
+  <ul class="legend">
+    <li><span class="k soft"></span>Approximate: no line known, so the colour fades out</li>
+    <li><span class="k firm"></span>A signed, documented border</li>
+    <li><span class="k wash"></span>An empire over the whole region</li>
+    <li><span class="k nb"></span>Neighbouring lands, in muted colours</li>
+  </ul>
+  <a class="linkbtn" href="../atlas/">← Back to the cities map</a> &nbsp;
+  <a class="linkbtn" href="../names/">Names of the land</a>
+</header>
+
+<aside class="panel card" aria-live="polite">
+  <div id="era"></div>
+  <div class="detail" id="detail" hidden></div>
+</aside>
+
+<section class="panel time" aria-label="Era">
+  <input type="range" id="t" min="0" max="3" step="1" value="0" aria-label="Era">
+  <div class="stops" id="stops"></div>
+</section>
+<div class="err" id="err" role="alert" hidden></div>
+</div>
+
+<script src="borders.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const ERAS = window.BORDERS.eras;
+const STATUS = {anchor:"Anchor", consensus:"Scholarly consensus, anchor to come", general:"General knowledge · anchor to come"};
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+// A soft oval for a city's land; a slight wobble so it does not look like a drawn circle.
+function blob(lon, lat, rx, ry){
+  const kx = 111.32 * Math.cos(lat * Math.PI / 180), ky = 110.57, r = [];
+  for (let i = 0; i <= 36; i++){
+    const a = i / 36 * 2 * Math.PI, w = 1 + .08 * Math.sin(3 * a + lon) + .05 * Math.cos(5 * a + lat);
+    r.push([lon + rx * w * Math.cos(a) / kx, lat + ry * w * Math.sin(a) / ky]);
+  }
+  return r;
+}
+ERAS.forEach(e => e.features.forEach(f => {
+  if (f.blob){ f.ring = blob(...f.blob); f.label = f.label || {at:[f.blob[0], f.blob[1]], cls:"city"}; }
+  f.ring = f.ring.map(([x, y]) => [x <= 32.6 ? 31.4 : x >= 37.45 ? 38.8 : x, y <= 28.85 ? 28.0 : y >= 34.45 ? 35.4 : y]);
+  const r = f.ring; if (r[0][0] !== r[r.length-1][0] || r[0][1] !== r[r.length-1][1]) r.push(r[0]);
+}));
+
+// ---------- card ----------
+let eraIx = 0, selected = null;
+function eraCard(){
+  const e = ERAS[eraIx];
+  let h = `<div class="year">${esc(e.year)}</div><div class="etitle">${esc(e.title)}</div><p class="note">${esc(e.note)}</p>`;
+  if (e.era_anchor) h += anchorHtml(e.era_anchor, "Anchor for the whole map");
+  h += `<p class="hint">Click an area or a name on the map for why it is drawn that way.</p>`;
+  $("era").innerHTML = h;
+}
+function anchorHtml(a, lbl){
+  return `<div class="anchor"><p class="label">${esc(lbl || "Anchor")}</p><p class="quote">${esc(a.orig)}</p><div class="trans">${esc(a.trans)}</div><div class="where">${esc(a.where)}</div>${a.check ? `<div class="chk">Quoted from memory, ${esc(a.check)}</div>` : ""}</div>`;
+}
+function showDetail(f){
+  selected = f;
+  document.querySelectorAll(".alab.sel").forEach(x => x.classList.remove("sel"));
+  if (f && f._lab) f._lab.classList.add("sel");
+  if (map && ready) ERAS.forEach(e => map.setFilter(e.id + "-sel", ["==", ["get","id"], f ? f.id : ""]));
+  const d = $("detail");
+  if (!f){ d.hidden = true; $("era").hidden = false; return; }
+  const edge = f.kind === "wash" ? "Empire wash" : f.edge === "firm" ? "Documented border" : "Approximate edge";
+  let h = `<button class="back" type="button" id="back">← ${esc(ERAS[eraIx].year)}: the whole map</button>`;
+  h += `<h3>${esc(f.title)}</h3><span class="chip ${f.status === "anchor" ? "anch" : ""}">${esc(STATUS[f.status])}</span><span class="chip edge">${edge}</span>`;
+  h += `<h4>${f.names.length > 1 ? "Names, and who used them" : "Name"}</h4><ul class="nlist">` + f.names.map(n =>
+    `<li><span class="nm">${esc(n.n)}</span><span class="or">${esc(n.orig)}</span><div class="by">used by ${esc(n.by)}</div></li>`).join("") + `</ul>`;
+  h += `<h4>Why this shape</h4><p>${esc(f.shape)}</p>`;
+  (f.anchors || []).forEach(a => h += anchorHtml(a));
+  if (f.more) h += `<details class="more"><summary>Read more</summary><p>${esc(f.more)}</p></details>`;
+  if (f.future) h += `<div class="future">To come: ${esc(f.future)}</div>`;
+  d.innerHTML = h; d.hidden = false; $("era").hidden = true;
+  $("back").addEventListener("click", () => showDetail(null));
+  d.parentElement.scrollTop = 0;
+}
+
+// ---------- time ----------
+const slider = $("t");
+ERAS.forEach((e, i) => {
+  const b = document.createElement("button"); b.type = "button";
+  b.innerHTML = `${esc(e.tick)}<span>${esc(e.year)}</span>`;
+  b.addEventListener("click", () => { slider.value = i; setEra(i); });
+  $("stops").appendChild(b);
+});
+slider.addEventListener("input", () => setEra(+slider.value));
+
+function setEra(i){
+  eraIx = i; showDetail(null); eraCard();
+  [...$("stops").children].forEach((b, k) => b.classList.toggle("on", k === i));
+  try { history.replaceState(null, "", "#" + ERAS[i].id); } catch(err){}
+  ERAS.forEach((e, k) => {
+    const on = k === i;
+    e.features.forEach(f => f._lab && f._lab.classList.toggle("on", on));
+    (e._arrows || []).forEach(a => a.classList.toggle("on", on));
+    if (!map || !ready) return;
+    for (const [id, prop, val] of LAYERS(e)) map.setPaintProperty(id, prop, on ? val : 0);
+  });
+  zoomLabels();
+}
+
+// ---------- soft areas: painted on a canvas, blurred, then laid on the map ----------
+// MapLibre cannot feather a polygon's edge, so each era's approximate areas are drawn here and blurred.
+// Where two areas meet, their colours blend: the edge is a zone, not a line.
+const EXT = {w:31.5, e:38.7, s:28.1, n:35.3}, CW = 1400;
+const my = lat => Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360));
+const CH = Math.round(CW * (my(EXT.n) - my(EXT.s)) / ((EXT.e - EXT.w) * Math.PI / 180));
+const KM = (EXT.e - EXT.w) * 111.32 * Math.cos(31.7 * Math.PI / 180) / CW;   // km per canvas pixel, roughly
+const px = ([lon, lat]) => [(lon - EXT.w) / (EXT.e - EXT.w) * CW, (my(EXT.n) - my(lat)) / (my(EXT.n) - my(EXT.s)) * CH];
+// Group: [kinds, opacity, blur in km]
+const GROUPS = [[["wash"], .17, 26], [["neighbor"], .30, 11], [["unit"], .36, 9], [["city"], .42, 5]];
+const hasFilter = (() => { try { const c = document.createElement("canvas").getContext("2d"); c.filter = "blur(2px)"; return c.filter === "blur(2px)"; } catch(e){ return false; } })();
+
+function boxBlur(ctx, r){   // fallback where canvas filters are missing (older Safari): three box passes, premultiplied
+  const w = ctx.canvas.width, h = ctx.canvas.height, img = ctx.getImageData(0, 0, w, h), d = img.data, n = w * h;
+  const ch = [new Float32Array(n), new Float32Array(n), new Float32Array(n), new Float32Array(n)], tmp = new Float32Array(Math.max(w, h));
+  for (let i = 0; i < n; i++){ const al = d[i*4+3] / 255; ch[3][i] = al; ch[0][i] = d[i*4] * al; ch[1][i] = d[i*4+1] * al; ch[2][i] = d[i*4+2] * al; }
+  const pass = (a, len, cnt, stride, off) => {
+    for (let l = 0; l < cnt; l++){
+      const base = l * off; let acc = 0;
+      for (let k = -r; k <= r; k++) acc += a[base + Math.min(len - 1, Math.max(0, k)) * stride];
+      for (let k = 0; k < len; k++){
+        tmp[k] = acc / (2 * r + 1);
+        acc += a[base + Math.min(len - 1, k + r + 1) * stride] - a[base + Math.max(0, k - r) * stride];
+      }
+      for (let k = 0; k < len; k++) a[base + k * stride] = tmp[k];
+    }
+  };
+  for (const a of ch) for (let t = 0; t < 3; t++){ pass(a, w, h, 1, w); pass(a, h, w, w, 1); }
+  for (let i = 0; i < n; i++){ const al = ch[3][i]; d[i*4+3] = al * 255; if (al > 1e-4){ d[i*4] = ch[0][i] / al; d[i*4+1] = ch[1][i] / al; d[i*4+2] = ch[2][i] / al; } }
+  ctx.putImageData(img, 0, 0);
+}
+
+function paintEra(e){
+  const out = document.createElement("canvas"); out.width = CW; out.height = CH;
+  const o = out.getContext("2d");
+  GROUPS.forEach(([kinds, alpha, km]) => {
+    const fs = e.features.filter(f => kinds.includes(f.kind) && f.edge === "soft");
+    if (!fs.length) return;
+    const c = document.createElement("canvas"); c.width = CW; c.height = CH;
+    const g = c.getContext("2d"), blur = km / KM;
+    if (hasFilter) g.filter = `blur(${(blur / 2).toFixed(1)}px)`;
+    fs.forEach(f => {
+      g.beginPath(); f.ring.forEach((p, i) => { const [x, y] = px(p); i ? g.lineTo(x, y) : g.moveTo(x, y); });
+      g.closePath(); g.fillStyle = f.color; g.fill();
+    });
+    if (!hasFilter) boxBlur(g, Math.max(1, Math.round(blur / 3)));
+    o.globalAlpha = alpha; o.drawImage(c, 0, 0);
+  });
+  return out;
+}
+
+// ---------- map ----------
+let map = null, ready = false;
+const MODERN = /transport|road|rail|street|highway|aeroway|airport|building|boundary|admin|poi|place|housenumber|bridge|tunnel|aerialway|ferry|path|pier|landuse|residential|urban|industrial|commercial|label|shield/i;
+// The opacity each layer has when its era is showing.
+const LAYERS = e => [
+  [e.id + "-softr", "raster-opacity", 1], [e.id + "-wash", "fill-opacity", 0],
+  [e.id + "-nb", "fill-opacity", .3], [e.id + "-unit", "fill-opacity", .36],
+  [e.id + "-firm", "line-opacity", .8], [e.id + "-sel", "line-opacity", .95] ];
+
+function zoomLabels(){
+  if (!map) return;
+  const z = map.getZoom();
+  document.querySelectorAll(".alab.city").forEach(x => x.classList.toggle("hide", z < 6.4));
+}
+
+function startMap(){
+  if (typeof maplibregl === "undefined"){ $("err").textContent = "The map library did not load. Check the internet connection and reload."; $("err").hidden = false; return; }
+  map = new maplibregl.Map({
+    container: "map",
+    style: window.ATLAS_TEST_STYLE || "https://tiles.stadiamaps.com/styles/stamen_terrain.json",
+    center: [35.4, 31.85], zoom: innerWidth < 760 ? 6.4 : 7.35, minZoom: 5.8, maxZoom: 11,
+    maxBounds: [[31.6, 28.2], [38.6, 35.2]]
+  });
+  map.addControl(new maplibregl.NavigationControl({showCompass:false}), "top-right");
+  map.addControl(new maplibregl.ScaleControl({unit:"metric"}), "bottom-left");
+  map.on("error", e => { if (!ready){ $("err").textContent = "The terrain could not be loaded. Reload the page."; $("err").hidden = false; } });
+  map.on("zoom", zoomLabels);
+
+  map.on("load", () => {
+    const layers = map.getStyle().layers;
+    layers.forEach(l => {
+      const sl = l["source-layer"] || "";
+      if (l.type === "symbol" || MODERN.test(sl) || (l.type !== "raster" && l.type !== "hillshade" && l.type !== "background" && MODERN.test(l.id)))
+        map.setLayoutProperty(l.id, "visibility", "none");
+    });
+    // Our areas go just beneath the water, so the coast and the lakes trim them.
+    const water = layers.find(l => /water|ocean|sea/i.test(l["source-layer"] || "") && l.type === "fill")
+               || layers.find(l => /water|ocean/i.test(l.id) && l.type === "fill");
+    const before = water ? water.id : undefined;
+    const T = {duration: 900};
+
+    ERAS.forEach(e => {
+      map.addSource(e.id, {type:"geojson", data:{type:"FeatureCollection", features: e.features.map(f => ({
+        type:"Feature", properties:{id:f.id, kind:f.kind, edge:f.edge, color:f.color}, geometry:{type:"Polygon", coordinates:[f.ring]}}))}});
+      const kindIs = k => ["match", ["get","kind"], k, true, false];
+      const add = (id, type, filter, paint) => map.addLayer({id: e.id + id, type, source: e.id, filter, paint:
+        Object.assign(paint, {[type + "-opacity"]: 0, [type + "-opacity-transition"]: T}), layout: type === "line" ? {"line-join":"round"} : {}}, before);
+      map.addSource(e.id + "-soft", {type:"canvas", canvas: paintEra(e), animate:false,
+        coordinates:[[EXT.w, EXT.n], [EXT.e, EXT.n], [EXT.e, EXT.s], [EXT.w, EXT.s]]});
+      map.addLayer({id: e.id + "-softr", type:"raster", source: e.id + "-soft",
+        paint:{"raster-opacity":0, "raster-opacity-transition":T, "raster-fade-duration":0, "raster-resampling":"linear"}}, before);
+      add("-wash", "fill", kindIs("wash"), {"fill-color":["get","color"]});
+      add("-nb", "fill", ["all", kindIs("neighbor"), ["==", ["get","edge"], "firm"]], {"fill-color":["get","color"]});
+      add("-unit", "fill", ["all", ["match", ["get","kind"], ["unit","city"], true, false], ["==", ["get","edge"], "firm"]], {"fill-color":["get","color"]});
+      // invisible copies of every area, only to catch clicks
+      add("-hit", "fill", true, {"fill-color":"#000"});
+      add("-firm", "line", ["==", ["get","edge"], "firm"], {"line-color":"#3b3a36", "line-width":["interpolate", ["linear"], ["zoom"], 6, 1.2, 10, 2.4]});
+      add("-sel", "line", ["==", ["get","id"], ""], {"line-color":"#2e4a7a", "line-width":2.5, "line-dasharray":[2, 1.5]});
+    });
+
+    // Clicks: the smallest kind of thing under the pointer wins (a city over a kingdom over an empire).
+    const RANK = {city:0, unit:1, neighbor:2, wash:3};
+    map.on("click", ev => {
+      const e = ERAS[eraIx];
+      const hits = map.queryRenderedFeatures(ev.point, {layers:[e.id + "-hit"]});
+      if (!hits.length){ showDetail(null); return; }
+      hits.sort((a, b) => RANK[a.properties.kind] - RANK[b.properties.kind]);
+      showDetail(e.features.find(f => f.id === hits[0].properties.id));
+    });
+    map.on("mousemove", ev => {
+      const e = ERAS[eraIx];
+      map.getCanvas().style.cursor = map.queryRenderedFeatures(ev.point, {layers:[e.id + "-hit"]}).length ? "pointer" : "";
+    });
+    ready = true;
+    setEra(eraIx);
+  });
+
+  // Names on the map: HTML, so each can carry who used it.
+  ERAS.forEach(e => {
+    e.features.forEach(f => {
+      if (!f.label) return;
+      const d = document.createElement("div");
+      const cls = f.kind === "wash" ? "wash" : f.kind === "neighbor" ? "nb" : f.kind === "city" ? "city" : "";
+      d.className = "alab " + cls; d.tabIndex = 0; d.setAttribute("role", "button");
+      let h = "";
+      if (f.kind === "wash") h += `<div class="hd">${esc(f.title)}</div>`;
+      const main = f.label.text || (f.kind === "city" ? f.title.split(":")[0] : f.names[0].n);
+      h += `<div class="n">${esc(main)}</div>`;
+      if (f.names.length > 1 && f.names.every(n => n.t)){
+        const rest = f.label.text ? f.names : f.names.slice(1);
+        h += `<div class="alt">` + rest.map(n => `${esc(n.t)}: <i>${esc(n.n)}</i>`).join(" · ") + `</div>`;
+      }
+      d.innerHTML = h;
+      d.setAttribute("aria-label", f.title);
+      const go = ev => { ev.stopPropagation(); showDetail(f); };
+      d.addEventListener("click", go);
+      d.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " "){ ev.preventDefault(); go(ev); } });
+      f._lab = d;
+      const w = document.createElement("div"); w.appendChild(d);   // MapLibre sets the wrapper's opacity; ours fades the inner element
+      new maplibregl.Marker({element: w, anchor: "center"}).setLngLat(f.label.at).addTo(map);
+    });
+    e._arrows = (e.arrows || []).map(a => {
+      const d = document.createElement("div"); d.className = "arrow"; d.textContent = a.text;
+      const w = document.createElement("div"); w.appendChild(d);
+      new maplibregl.Marker({element: w, anchor: "center"}).setLngLat(a.at).addTo(map);
+      return d;
+    });
+  });
+}
+
+const start = Math.max(0, ERAS.findIndex(e => "#" + e.id === location.hash));
+slider.value = start; eraIx = start; eraCard();
+startMap();
+setEra(start);
+</script>
+</body>
+</html>

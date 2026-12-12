@@ -1,0 +1,338 @@
+// Borders through time: rough prototype, 12 Dec 2026. Four eras only, to test the look.
+// Same rules as the city stops and the names page:
+//   status "anchor"    = a primary source behind the area or its name (quote + translation). check:"to check" = quoted from memory.
+//   status "consensus" = scholarly consensus, anchor to come.   status "general" = after 1900, general knowledge, anchor to come.
+//   edge "soft"  = approximate: drawn as a colour that fades at its edge. No line.
+//   edge "firm"  = a documented border (a signed line). Drawn as a firm line.
+//   kind "wash"  = an empire over the whole region, drawn faint; its local units sit on top.
+//   kind "neighbor" = a land next door, in muted colour.   kind "unit" = a polity or province of the land itself.
+//   blob:[lon,lat,rxKm,ryKm] draws a soft oval (for small city lands, where only the centre is known).
+//   names: every name of the area, each with who used it.
+// All shapes are hand-drawn and rough. Rings may run out into the sea: the coast trims them.
+(function(){
+const C = {
+  gold:"#c9a227", rust:"#b0623a", blue:"#4d78a6", green:"#6f9a54", plum:"#8a6fa8", ochre:"#a8743f",
+  terra:"#b5653b", wine:"#8b3a3a",
+  mGrey:"#8f93a3", mTaupe:"#9b8d7a", mSand:"#a69d80", mClay:"#a3958a", mStone:"#b5ae9c", mDust:"#a6a089"
+};
+
+window.BORDERS = { eras: [
+
+/* ================= Late Bronze ================= */
+{ id:"lb", tick:"Late Bronze", year:"c. 1350 BCE", title:"Late Bronze Age: Egypt's province in Canaan",
+  note:"There is no single country here. Dozens of small city-kings rule from walled towns, and all of them answer to Pharaoh. Their letters to Egypt (the Amarna letters) name the towns and the kings, but no borders. So each city's land is drawn as a soft patch around the city, and Egypt's rule as a faint wash over all of them.",
+  features:[
+  { id:"lb-egypt", kind:"wash", color:C.gold, edge:"soft",
+    ring:[[32.7,31.1],[33.5,30.9],[34.3,30.75],[34.9,30.6],[35.3,30.9],[35.6,31.3],[35.85,32.0],[36.25,32.4],[36.65,33.0],[36.85,33.6],[36.6,34.25],[36.0,34.45],[35.4,34.45],[34.9,34.0],[34.4,32.0],[33.5,31.4],[32.7,31.3]],
+    label:{at:[34.62,31.02], cls:"wash"},
+    title:"Egypt's province in Asia",
+    names:[
+      {n:"Canaan", t:"local kings", orig:"Kinaḫḫi / Kinaḫnu", by:"kings writing to Pharaoh (the Amarna letters, in Akkadian)"},
+      {n:"Ḫurru (Kharu)", t:"Egypt", orig:"Ḫꜣrw", by:"Egyptian scribes"} ],
+    status:"anchor",
+    shape:"The wash covers the towns whose kings wrote to Pharaoh as his servants, from Gaza in the south to Byblos and Damascus in the north. Its edge is a guess: Egypt ruled through towns and roads, not over a measured line.",
+    anchors:[{ orig:"KUR Ki-na-aḫ-ḫi KUR-ka u LUGAL.MEŠ-šu ÌR.MEŠ-ka", trans:"“Canaan is your land, and its kings are your servants.”",
+      where:"Amarna letter EA 8, line 25 (Burna-Buriash of Babylon to Amenhotep IV), c. 1350 BCE", check:"to check" }],
+    more:"Two names for one area, used by different people at the same time: the kings of the region (and Babylon) said Canaan; Egyptian scribes also said Ḫurru, after the Hurrians. The older Egyptian name Retjenu (see the names page) belongs to the Middle Bronze Age. How far north Egypt's rule reached shifted as the Hittites pushed south.",
+    future:"Candidate anchor for Ḫurru: Papyrus Anastasi I or Merneptah's Amada stele." },
+
+  { id:"lb-shasu", kind:"neighbor", color:C.mSand, edge:"soft",
+    ring:[[34.5,30.6],[34.95,30.0],[34.95,29.3],[36.0,29.15],[36.35,30.3],[36.05,31.0],[35.6,31.1],[35.25,30.85]],
+    label:{at:[35.75,30.65], cls:"nb"},
+    title:"Seir: lands of the Shasu",
+    names:[{n:"Seir; the Shasu", orig:"tꜣ šꜣsw sʿrr", by:"Egyptian scribes (Shasu = pastoral groups)"}],
+    status:"consensus",
+    shape:"Herding peoples of the south-east, outside the towns. No borders at all: the patch only says where Egyptian texts place them.",
+    anchors:[], future:"Candidate anchor: Ramesses II's lists (“the land of the Shasu of Seir”), and the Soleb list of Amenhotep III." },
+
+  { id:"lb-hazor", kind:"city", color:C.terra, edge:"soft", blob:[35.57,33.02,17,22],
+    title:"Hazor", names:[{n:"Hazor", orig:"Ḫaṣura", by:"Amarna letters"}], status:"anchor",
+    shape:"The largest city of the land. Its king even calls himself “king.” The patch is a guess at the land it ruled, around the Hula valley.",
+    anchors:[{ orig:"Ḫa-ṣú-ra", trans:"Letters of Abdi-Tirši, king of Hazor, to Pharaoh.", where:"Amarna letter EA 228", check:"to check" }] },
+  { id:"lb-megiddo", kind:"city", color:C.terra, edge:"soft", blob:[35.18,32.58,15,11],
+    title:"Megiddo", names:[{n:"Megiddo", orig:"Magidda", by:"Amarna letters"}], status:"anchor",
+    shape:"Biridiya of Megiddo guards the pass and the Jezreel valley for Pharaoh.",
+    anchors:[{ orig:"Ma-gi-id-da", trans:"Letters of Biridiya of Megiddo.", where:"Amarna letters EA 242–246", check:"to check" }] },
+  { id:"lb-shechem", kind:"city", color:C.terra, edge:"soft", blob:[35.26,32.18,24,30],
+    title:"Shechem: the land of Labʾayu", names:[{n:"Shechem", orig:"Šakmi", by:"Amarna letters"}], status:"anchor",
+    shape:"Drawn large on purpose: Labʾayu of Shechem rules much of the hill country, and the other kings complain that he takes their towns.",
+    anchors:[{ orig:"Ša-ak-mi", trans:"Letters of Labʾayu, and complaints about him.", where:"Amarna letters EA 252–254 (and EA 289)", check:"to check" }] },
+  { id:"lb-jerusalem", kind:"city", color:C.terra, edge:"soft", blob:[35.2,31.72,15,19],
+    title:"Jerusalem", names:[{n:"Jerusalem", orig:"Urusalim", by:"Amarna letters"}], status:"anchor",
+    shape:"Abdi-Ḫeba of Jerusalem writes that the “lands of the king” around him are being lost. The patch is a guess.",
+    anchors:[{ orig:"URU Ú-ru-ša10-lim", trans:"Letters of Abdi-Ḫeba of Jerusalem.", where:"Amarna letters EA 285–290", check:"to check" }] },
+  { id:"lb-gezer", kind:"city", color:C.terra, edge:"soft", blob:[34.92,31.86,12,10],
+    title:"Gezer", names:[{n:"Gezer", orig:"Gazru", by:"Amarna letters"}], status:"anchor", shape:"A city-king of the edge of the hills, between the coast and Jerusalem.",
+    anchors:[{ orig:"Ga-az-ri", trans:"Letters of Milkilu of Gezer.", where:"Amarna letters EA 267–271", check:"to check" }] },
+  { id:"lb-lachish", kind:"city", color:C.terra, edge:"soft", blob:[34.85,31.56,13,11],
+    title:"Lachish", names:[{n:"Lachish", orig:"Lakisa", by:"Amarna letters"}], status:"anchor", shape:"A city-king of the low hills (Shephelah).",
+    anchors:[{ orig:"La-ki-ši", trans:"Letters of Zimredda and Šipṭi-Baʿlu of Lachish.", where:"Amarna letters EA 328–332", check:"to check" }] },
+  { id:"lb-ashkelon", kind:"city", color:C.terra, edge:"soft", blob:[34.55,31.67,11,11],
+    title:"Ashkelon", names:[{n:"Ashkelon", orig:"Ašqaluna", by:"Amarna letters"}], status:"anchor", shape:"A port city-king on the southern coast.",
+    anchors:[{ orig:"Aš-qa-lu-na", trans:"Letters of Yidya of Ashkelon.", where:"Amarna letters EA 320–326", check:"to check" }] },
+  { id:"lb-gaza", kind:"city", color:C.gold, edge:"soft", blob:[34.45,31.5,13,13],
+    title:"Gaza: Egypt's base", names:[{n:"Gaza", orig:"Ḫazzatu · Gḏt", by:"Amarna letters; Egyptian texts"}], status:"consensus",
+    shape:"Not a city-king's land but Egypt's own centre in the province, at the end of the road from Egypt across north Sinai. So it takes Egypt's colour.",
+    anchors:[], future:"Candidate anchor: Thutmose III's annals at Karnak (Gaza as his base for the Megiddo campaign)." },
+  { id:"lb-akko", kind:"city", color:C.terra, edge:"soft", blob:[35.08,32.93,11,11],
+    title:"Akko", names:[{n:"Akko", orig:"Akka", by:"Amarna letters"}], status:"anchor", shape:"A port city-king on the northern bay.",
+    anchors:[{ orig:"Ak-ka", trans:"Letters of Surata of Akko.", where:"Amarna letters EA 232–234", check:"to check" }] },
+  { id:"lb-pella", kind:"city", color:C.terra, edge:"soft", blob:[35.62,32.45,10,12],
+    title:"Pella", names:[{n:"Pella", orig:"Piḫilu", by:"Amarna letters"}], status:"anchor", shape:"A city-king east of the Jordan.",
+    anchors:[{ orig:"Pi-ḫi-li", trans:"Letters of Mut-Baʿlu of Pella.", where:"Amarna letters EA 255–256", check:"to check" }] },
+  { id:"lb-tyre", kind:"city", color:C.terra, edge:"soft", blob:[35.22,33.27,11,13],
+    title:"Tyre", names:[{n:"Tyre", orig:"Ṣurru", by:"Amarna letters"}], status:"anchor", shape:"An island city-king on the northern coast.",
+    anchors:[{ orig:"Ṣur-ri", trans:"Letters of Abi-Milku of Tyre.", where:"Amarna letters EA 146–155", check:"to check" }] },
+  { id:"lb-damascus", kind:"city", color:C.terra, edge:"soft", blob:[36.3,33.5,26,26],
+    title:"Damascus: the land of Upe", names:[{n:"Upe; Damascus", orig:"Upe · Dimašqa", by:"Amarna letters"}], status:"consensus",
+    shape:"The northern end of Egypt's province, facing the Hittites.", anchors:[], future:"Anchor: Amarna letters naming Upe and Damascus (EA 53, EA 197)." }
+  ],
+  arrows:[ {at:[32.95,30.55], text:"← Egypt"}, {at:[36.55,34.3], text:"Hittite kingdom, and the lands it took from Egypt ↑"} ] },
+
+/* ================= Iron II ================= */
+{ id:"iron", tick:"Iron Age II", year:"c. 750 BCE", title:"Iron Age II: kingdoms side by side",
+  note:"Now the land is shared by kingdoms with names: Israel and Judah in the hills, the Philistine cities on the coast, Phoenicia to the north, Aram, Ammon, Moab and Edom to the east. Their texts say who fought whom over which towns, but they draw no lines. Every edge here fades. Assyria will swallow most of them from c. 734 BCE on.",
+  features:[
+  { id:"iron-israel", kind:"unit", color:C.blue, edge:"soft",
+    ring:[[34.68,32.05],[34.95,32.0],[35.2,31.93],[35.45,31.95],[35.62,31.9],[35.78,31.95],[36.0,32.15],[36.0,32.55],[35.9,32.75],[35.72,32.95],[35.75,33.2],[35.62,33.3],[35.4,33.15],[35.12,33.05],[34.85,32.9]],
+    label:{at:[35.28,32.42]},
+    title:"Israel",
+    names:[
+      {n:"Israel", t:"its own name", orig:"ישראל", by:"itself, and its neighbours Moab and Aram"},
+      {n:"House of Omri", t:"Assyria", orig:"Bīt-Ḫumri", by:"Assyrian kings (after the founder of its ruling house)"} ],
+    status:"anchor",
+    shape:"The northern kingdom, ruled from Samaria: Galilee, the Jezreel valley, the central hills and Gilead across the Jordan. Under Jeroboam II (c. 750) it reached furthest. The line with Judah ran just north of Jerusalem; with Aram and Moab it moved back and forth with each war.",
+    anchors:[{ orig:"עמרי. מלך. ישראל. ויענו. את. מאב. ימן. רבן", trans:"“Omri was king of Israel, and he oppressed Moab many days.”",
+      where:"Mesha Stele, lines 4–5 (Louvre AO 5066), c. 840 BCE", check:"to check" }],
+    more:"Two names for one kingdom, used at the same time: its own people and neighbours said Israel, while Assyria named it after its ruling house. A third, Samaria, becomes the name of the Assyrian province after 720 BCE. The larger “Land of Israel” is a different, later idea (see the names page)." },
+
+  { id:"iron-judah", kind:"unit", color:C.rust, edge:"soft",
+    ring:[[34.85,31.85],[35.2,31.9],[35.45,31.93],[35.55,31.75],[35.42,31.0],[34.92,30.85],[34.62,31.05],[34.72,31.3],[34.8,31.45],[34.82,31.7]],
+    label:{at:[35.08,31.38]},
+    title:"Judah",
+    names:[
+      {n:"Judah", t:"its own name", orig:"יהודה", by:"itself"},
+      {n:"Yaudu", t:"Assyria", orig:"KUR Ia-ú-da-a-a", by:"Assyrian kings"},
+      {n:"House of David", t:"Aram", orig:"ביתדוד", by:"an Aramaean king (Tel Dan stele; reading debated)"} ],
+    status:"anchor",
+    shape:"The southern kingdom, ruled from Jerusalem: the Judean hills, the low hills (Shephelah) and the Negev down to Arad and Beersheba. The Shephelah edge with Philistia moved with each war.",
+    anchors:[{ orig:"ᵐḪa-za-qi-a-ú KUR Ia-ú-da-a-a", trans:"“As for Hezekiah the Judahite, who had not submitted to my yoke…”",
+      where:"Annals of Sennacherib (Taylor Prism, British Museum 91032), col. iii, 701 BCE", check:"to check" }] },
+
+  { id:"iron-philistia", kind:"unit", color:C.green, edge:"soft",
+    ring:[[34.0,31.15],[34.4,31.1],[34.62,31.05],[34.72,31.3],[34.8,31.45],[34.82,31.7],[34.85,31.85],[34.95,32.0],[34.68,32.08],[34.3,31.8]],
+    label:{at:[34.52,31.55]},
+    title:"Philistia",
+    names:[
+      {n:"Philistia", t:"the Bible", orig:"פלשת", by:"the Bible"},
+      {n:"Palastu", t:"Assyria", orig:"KUR Pa-la-as-tu", by:"Assyrian kings"} ],
+    status:"anchor",
+    shape:"Not one kingdom but a set of city-states on the southern coast (Gaza, Ashkelon, Ashdod, Ekron, Gath). Drawn as one area because outsiders named them as one land.",
+    anchors:[{ orig:"KUR Pa-la-as-tu", trans:"“…Tyre, Sidon, Ḫumri [Israel], Edom, Palastu [Philistia], as far as the Great Sea of the setting sun.”",
+      where:"Nimrud slab of Adad-nirari III, c. 800 BCE", check:"to check" }],
+    more:"This is the root of the later name Palestine. In this period it means only the southern coast; see the names page before reading it back." },
+
+  { id:"iron-phoenicia", kind:"neighbor", color:C.mGrey, edge:"soft",
+    ring:[[34.85,32.9],[35.12,33.05],[35.4,33.15],[35.62,33.3],[35.78,33.7],[35.95,34.45],[34.8,34.45]],
+    label:{at:[35.42,33.62], cls:"nb"},
+    title:"Phoenicia: Tyre and Sidon",
+    names:[{n:"Tyre and Sidon", t:"their own names", orig:"צר · צידן", by:"themselves, the Bible, Assyria"}, {n:"Phoenicia", t:"Greeks, later", orig:"Φοινίκη", by:"Greeks (later)"}],
+    status:"anchor", shape:"Port cities of the northern coast, rich from sea trade. Their land behind the coast is narrow.",
+    anchors:[{ orig:"KUR Ṣur-ra-a-a KUR Ṣi-du-na-a-a", trans:"“…Tyre, Sidon, Ḫumri…”", where:"Nimrud slab of Adad-nirari III, c. 800 BCE", check:"to check" }] },
+
+  { id:"iron-aram", kind:"neighbor", color:C.mTaupe, edge:"soft",
+    ring:[[35.62,33.3],[35.75,33.2],[35.72,32.95],[35.9,32.75],[36.0,32.55],[36.4,32.5],[37.4,32.55],[37.4,34.45],[35.95,34.45],[35.78,33.7]],
+    label:{at:[36.45,33.25], cls:"nb"},
+    title:"Aram (Damascus)",
+    names:[{n:"Aram", t:"its own name", orig:"ארם", by:"itself and the Bible"}, {n:"Ša-imērišu", t:"Assyria", orig:"KUR ša-ANŠE-šu", by:"Assyrian kings"}],
+    status:"anchor", shape:"The Aramaean kingdom of Damascus. In the 9th century it took Gilead and the north from Israel; by 750 Israel had taken much of it back. The Golan edge is the most fought-over line on this map.",
+    anchors:[{ orig:"מלך ישראל … ביתדוד", trans:"An Aramaean king boasts of killing a “king of Israel” and a king of the “House of David.”", where:"Tel Dan Stele, lines 8–9 (Israel Museum), c. 840–800 BCE", check:"to check" }] },
+
+  { id:"iron-ammon", kind:"neighbor", color:C.mClay, edge:"soft",
+    ring:[[35.82,31.75],[35.78,31.95],[36.0,32.15],[36.3,32.18],[36.42,31.85],[36.2,31.6],[35.95,31.62]],
+    label:{at:[36.12,31.9], cls:"nb"},
+    title:"Ammon",
+    names:[{n:"Ammon", orig:"בני עמון · bn ʿmn", by:"itself (seals) and the Bible"}],
+    status:"anchor", shape:"A small kingdom around Rabbah (today's Amman), at the edge of the desert.",
+    anchors:[{ orig:"Ba-ʾa-sa … KUR A-ma-na-a-a", trans:"“…Baʿasa son of Ruḫubi, the Ammonite…”", where:"Kurkh Monolith of Shalmaneser III (British Museum 118884), 853 BCE", check:"to check" }] },
+
+  { id:"iron-moab", kind:"neighbor", color:C.mSand, edge:"soft",
+    ring:[[35.58,31.78],[35.82,31.75],[35.95,31.62],[36.12,31.3],[36.02,31.0],[35.6,31.0],[35.5,31.15]],
+    label:{at:[35.82,31.35], cls:"nb"},
+    title:"Moab",
+    names:[{n:"Moab", orig:"מאב", by:"itself (Mesha Stele) and the Bible"}],
+    status:"anchor", shape:"East of the Dead Sea, between the Zered and, after Mesha's wars, north past the Arnon to Medeba. The northern edge is drawn where Mesha says he took it.",
+    anchors:[{ orig:"אנך. משע. בנ. כמשית. מלכ. מאב", trans:"“I am Mesha son of Kemosh[-yat], king of Moab…”", where:"Mesha Stele, line 1 (Louvre AO 5066), c. 840 BCE", check:"to check" }] },
+
+  { id:"iron-edom", kind:"neighbor", color:C.mStone, edge:"soft",
+    ring:[[35.45,31.0],[36.02,31.0],[36.2,30.4],[35.9,29.6],[35.0,29.4],[34.95,29.6],[35.1,30.2],[35.3,30.6]],
+    label:{at:[35.65,30.45], cls:"nb"},
+    title:"Edom",
+    names:[{n:"Edom", t:"its own name", orig:"אדום", by:"itself and the Bible"}, {n:"Udumu", t:"Assyria", orig:"KUR Ú-du-mu", by:"Assyrian kings"}],
+    status:"anchor", shape:"The highlands south of the Dead Sea and east of the Arava, with the copper mines of the Arava. Whether Edom or Judah held the Negev edge changed over time.",
+    anchors:[{ orig:"KUR Ú-du-mu", trans:"“…Ḫumri, Edom, Palastu…”", where:"Nimrud slab of Adad-nirari III, c. 800 BCE", check:"to check" }] }
+  ],
+  arrows:[ {at:[32.95,30.55], text:"← Egypt"}, {at:[36.9,34.3], text:"Assyria ↗ (conquest from c. 734 BCE)"} ] },
+
+/* ================= Roman ================= */
+{ id:"roman", tick:"Roman", year:"c. 30 CE", title:"Roman period: one empire, many units",
+  note:"Rome rules the whole region, drawn as a faint wash. Inside it are smaller units with their own rulers: a Roman governor in Judaea, Herod's sons in Galilee, Perea and the north-east, a league of Greek cities (the Decapolis). Outside, to the south and east, is the Nabataean kingdom, a client of Rome but not yet a province (it is annexed in 106 CE).",
+  era_anchor:{ orig:"ἡγεμονεύοντος Ποντίου Πιλάτου τῆς Ἰουδαίας, καὶ τετρααρχοῦντος τῆς Γαλιλαίας Ἡρῴδου, Φιλίππου δὲ τοῦ ἀδελφοῦ αὐτοῦ τετρααρχοῦντος τῆς Ἰτουραίας καὶ Τραχωνίτιδος χώρας",
+    trans:"“…when Pontius Pilate was governor of Judaea, and Herod was tetrarch of Galilee, and his brother Philip tetrarch of Ituraea and the region of Trachonitis…”",
+    where:"Gospel of Luke 3:1 (dated there to the 15th year of Tiberius, c. 28–29 CE)", check:"to check" },
+  features:[
+  { id:"rom-wash", kind:"wash", color:C.wine, edge:"soft",
+    ring:[[32.6,34.45],[37.45,34.45],[37.45,32.5],[37.0,32.3],[36.6,32.0],[36.1,31.8],[35.85,31.65],[35.62,31.5],[35.5,31.35],[35.3,31.2],[35.0,31.15],[34.6,31.15],[34.25,31.2],[33.2,30.9],[33.0,30.0],[32.6,29.8]],
+    label:{at:[36.95,33.95], cls:"wash"},
+    title:"The Roman Empire",
+    names:[{n:"Province of Syria; Egypt", orig:"Syria · Aegyptus", by:"Roman administration"}],
+    status:"consensus",
+    shape:"The wash marks Roman rule. Most of the region belongs to the great province of Syria, governed from Antioch; the units drawn on top are the ones that matter for the land.",
+    anchors:[] },
+
+  { id:"rom-judaea", kind:"unit", color:C.rust, edge:"soft",
+    ring:[[34.5,31.75],[34.7,31.45],[34.68,31.2],[35.0,31.15],[35.3,31.2],[35.5,31.35],[35.55,31.8],[35.55,32.25],[35.5,32.35],[35.27,32.46],[35.05,32.5],[34.92,32.66],[34.6,32.62]],
+    label:{at:[35.12,31.85]},
+    title:"Judaea (with Samaria and Idumea)",
+    names:[{n:"Iudaea", t:"Rome", orig:"IVDAEA", by:"Roman administration"}, {n:"Ioudaia", t:"Greek writers", orig:"Ἰουδαία", by:"Greek writers, Josephus, the Gospels"}],
+    status:"anchor",
+    shape:"From 6 CE ruled by a Roman prefect from Caesarea on the coast. It includes Judea itself, Samaria and Idumea in the south. Its northern edge with Galilee ran by Ginae (today's Jenin), which Josephus names.",
+    anchors:[{ orig:"[PON]TIVS PILATVS [PRAEF]ECTVS IVDA[EAE]", trans:"“Pontius Pilate, prefect of Judaea.”", where:"Pilate stone from the theatre of Caesarea (Israel Museum), c. 26–36 CE", check:"to check" }],
+    more:"Josephus describes the bounds of Galilee, Samaria, Judaea and Perea in Jewish War 3.35–58. That passage is the main source for this whole map, and the next anchor to add." },
+
+  { id:"rom-galilee", kind:"unit", color:C.blue, edge:"soft",
+    ring:[[35.05,32.55],[35.27,32.46],[35.5,32.55],[35.56,32.7],[35.6,32.85],[35.6,33.05],[35.45,33.15],[35.25,33.1],[35.15,32.95],[35.13,32.7]],
+    label:{at:[35.33,32.83]},
+    title:"Galilee (tetrarchy of Herod Antipas)",
+    names:[{n:"Galilee", orig:"Γαλιλαία · הגליל", by:"Greek writers; Jews (Hebrew and Aramaic)"}],
+    status:"anchor",
+    shape:"Inland hill country and the west shore of the Sea of Galilee. The coast (Ptolemais, today's Akko) belongs to Syria, so Galilee does not reach the sea.",
+    anchors:[{ orig:"ΗΡΩΔΟΥ ΤΕΤΡΑΡΧΟΥ", trans:"“Of Herod the tetrarch.” Struck at Tiberias, the city Antipas founded.", where:"Bronze coins of Herod Antipas, Tiberias, c. 19–39 CE (image to come)", check:"to check" }] },
+
+  { id:"rom-perea", kind:"unit", color:C.green, edge:"soft",
+    ring:[[35.56,32.32],[35.58,31.8],[35.62,31.5],[35.85,31.65],[35.85,31.85],[35.78,32.1],[35.7,32.32]],
+    label:{at:[35.72,31.92]},
+    title:"Perea (also Herod Antipas)",
+    names:[{n:"Perea", orig:"Περαία", by:"Josephus (Greek: “the land across”)"}],
+    status:"consensus",
+    shape:"The Jewish land east of the Jordan, from Pella in the north to the fortress of Machaerus in the south. Same ruler as Galilee, but the Decapolis lies between them.",
+    anchors:[], future:"Anchor: Josephus, Jewish War 3.46–47 (“from Machaerus to Pella”)." },
+
+  { id:"rom-philip", kind:"unit", color:C.plum, edge:"soft",
+    ring:[[35.63,32.88],[35.65,33.25],[35.85,33.35],[36.2,33.3],[36.7,33.0],[36.75,32.72],[36.4,32.62],[36.1,32.72],[35.75,32.73],[35.66,32.76]],
+    label:{at:[36.15,33.02], text:"Tetrarchy of Philip"},
+    title:"Tetrarchy of Philip",
+    names:[{n:"Gaulanitis, Batanea, Trachonitis, Auranitis", t:"Josephus", orig:"Γαυλανῖτις · Βαταναία · Τραχωνῖτις", by:"Josephus"}, {n:"Ituraea and Trachonitis", t:"Luke", orig:"Ἰτουραία καὶ Τραχωνῖτις", by:"Luke 3:1"}],
+    status:"anchor",
+    shape:"The Golan and the basalt lands east of it, under Herod's son Philip, with his capital at Caesarea Philippi (Banias).",
+    anchors:[{ orig:"Φιλίππου … τετρααρχοῦντος τῆς Ἰτουραίας καὶ Τραχωνίτιδος χώρας", trans:"“…Philip tetrarch of Ituraea and the region of Trachonitis…”", where:"Gospel of Luke 3:1", check:"to check" }],
+    more:"Two writers, two sets of names for nearly the same land: Josephus lists its districts; Luke names it after the Ituraeans and Trachonitis." },
+
+  { id:"rom-decapolis", kind:"unit", color:C.gold, edge:"soft",
+    ring:[[35.45,32.45],[35.55,32.55],[35.62,32.78],[35.75,32.73],[36.1,32.6],[36.12,32.2],[36.05,31.85],[35.88,31.85],[35.8,32.08],[35.66,32.35]],
+    label:{at:[35.92,32.38]},
+    title:"The Decapolis",
+    names:[{n:"Decapolis", orig:"Δεκάπολις", by:"Greek and Roman writers (“ten cities”)"}],
+    status:"consensus",
+    shape:"Not one territory: a group of self-governing Greek cities, each with its own land (Scythopolis/Beth-Shean, Gadara, Hippos, Pella, Gerasa, Philadelphia/Amman and others). Drawn as one soft area to keep the map readable.",
+    anchors:[], future:"Anchor: Pliny the Elder, Natural History 5.74, the list of the Decapolis cities." },
+
+  { id:"rom-syria", kind:"neighbor", color:C.mGrey, edge:"soft",
+    ring:[[34.6,32.62],[34.92,32.66],[35.05,32.55],[35.13,32.7],[35.15,32.95],[35.25,33.1],[35.45,33.15],[35.6,33.05],[35.65,33.25],[35.85,33.35],[36.2,33.3],[36.7,33.0],[37.45,33.0],[37.45,34.45],[34.6,34.45]],
+    label:{at:[35.55,33.8], cls:"nb"},
+    title:"Province of Syria (Ptolemais, Tyre, Sidon, Damascus)",
+    names:[{n:"Syria", orig:"Syria · Συρία", by:"Roman administration"}],
+    status:"consensus", shape:"The coast north of Carmel and the lands around Damascus are ruled directly from Antioch.", anchors:[] },
+
+  { id:"rom-coast", kind:"neighbor", color:C.mDust, edge:"soft",
+    ring:[[34.15,31.25],[34.62,31.18],[34.7,31.45],[34.5,31.75],[34.2,31.5]],
+    label:{at:[34.4,31.45], cls:"nb"},
+    title:"Gaza and Ashkelon",
+    names:[{n:"Gaza; Ashkelon", orig:"Γάζα · Ἀσκάλων", by:"Greek and Roman writers"}],
+    status:"consensus", shape:"Greek cities of the southern coast, outside Judaea: Ashkelon a free city, Gaza attached to Syria after Herod's death (4 BCE).",
+    anchors:[], future:"Anchor: Josephus, Antiquities 17.320 (Gaza, Gadara and Hippos detached and added to Syria)." },
+
+  { id:"rom-nabataea", kind:"neighbor", color:C.mSand, edge:"soft",
+    ring:[[34.25,31.2],[34.6,31.15],[35.0,31.15],[35.3,31.2],[35.5,31.35],[35.62,31.5],[35.85,31.65],[36.1,31.8],[36.6,32.0],[37.0,32.3],[37.45,32.5],[37.45,28.85],[34.9,28.85],[33.9,29.5],[33.0,30.0],[33.2,30.9]],
+    label:{at:[35.45,30.35], cls:"nb"},
+    title:"The Nabataean kingdom",
+    names:[{n:"Nabataeans", t:"their own name", orig:"נבטו · nbṭw", by:"themselves (Aramaic inscriptions)"}, {n:"Arabia", t:"Greeks and Romans", orig:"Ἀραβία", by:"Greek and Roman writers"}],
+    status:"consensus",
+    shape:"Caravan kingdom of Petra: the Negev, Edom, southern Transjordan and the Hauran. Outside the Roman wash on purpose: allied to Rome but ruled by its own kings until 106 CE.",
+    anchors:[], future:"Anchor: coins of Aretas IV (“Aretas king of the Nabataeans, who loves his people”), or 2 Corinthians 11:32." }
+  ],
+  arrows:[ {at:[32.95,30.55], text:"← Roman Egypt"}, {at:[36.85,34.3], text:"Antioch, seat of the governor of Syria ↑"} ] },
+
+/* ================= 1949–1967 ================= */
+{ id:"y1949", tick:"Armistice lines", year:"1949–1967", title:"The armistice lines",
+  note:"For the first time on this map the lines are firm: they were signed. The 1949 armistice agreements between Israel and Egypt, Lebanon, Jordan and Syria fixed lines that held until June 1967. They were meant as ceasefire lines, not final borders. The rest of former Mandate Palestine is held by Jordan (the West Bank) and Egypt (the Gaza Strip).",
+  firm:true,
+  features:[
+  { id:"y-israel", kind:"unit", color:C.blue, edge:"firm",
+    ring:[[35.10,33.09],[35.20,33.08],[35.33,33.07],[35.42,33.06],[35.50,33.09],[35.55,33.25],[35.58,33.28],[35.62,33.25],[35.63,33.10],[35.64,32.95],[35.64,32.88],[35.65,32.82],[35.63,32.72],[35.58,32.68],[35.57,32.62],[35.56,32.42],[35.45,32.48],[35.38,32.52],[35.29,32.54],[35.2,32.54],[35.1,32.5],[35.05,32.43],[35.03,32.37],[35.03,32.3],[34.98,32.2],[34.96,32.15],[35.0,32.05],[34.98,31.97],[34.95,31.87],[34.97,31.82],[35.05,31.8],[35.12,31.8],[35.18,31.81],[35.22,31.79],[35.22,31.76],[35.15,31.74],[35.1,31.73],[35.03,31.7],[34.97,31.62],[34.93,31.55],[34.9,31.45],[34.95,31.38],[35.05,31.36],[35.15,31.36],[35.25,31.39],[35.35,31.45],[35.45,31.5],[35.5,31.3],[35.5,31.0],[35.4,30.85],[35.3,30.6],[35.2,30.35],[35.12,30.1],[35.06,29.9],[34.99,29.55],[34.91,29.49],[34.86,29.65],[34.75,29.95],[34.62,30.25],[34.52,30.5],[34.43,30.88],[34.33,31.08],[34.27,31.22],[34.37,31.28],[34.43,31.38],[34.49,31.47],[34.54,31.54],[34.57,31.59],[34.45,31.66],[34.5,32.0],[34.75,32.9],[35.0,33.12]],
+    label:{at:[34.92,30.9]},
+    title:"Israel",
+    names:[{n:"Israel", orig:"מדינת ישראל", by:"the State of Israel"}],
+    status:"anchor",
+    shape:"Inside the 1949 armistice lines (later called the “Green Line,” after the colour it was drawn in). In the south and north the lines follow the older borders of 1906 (with Egypt) and 1923 (with Lebanon and Syria). Not drawn: the demilitarised zones on the Syrian front, the no-man's land at Latrun and in Jerusalem, and the Israeli enclave on Mount Scopus.",
+    anchors:[
+      { orig:"Israel–Jordan General Armistice Agreement", trans:"Signed at Rhodes. Its maps fix the line around the West Bank and through Jerusalem.", where:"Rhodes, 3 April 1949 (UN Treaty Series vol. 42)", check:"to check" },
+      { orig:"Israel–Egypt General Armistice Agreement", trans:"Fixes the line around the Gaza Strip and follows the old 1906 line in the Negev.", where:"Rhodes, 24 February 1949 (UN Treaty Series vol. 42)", check:"to check" },
+      { orig:"Israel–Lebanon and Israel–Syria General Armistice Agreements", trans:"In the north, the lines follow the 1923 Mandate border, with demilitarised zones on the Syrian front.", where:"Ras en-Naqura, 23 March 1949; Hill 232 near Mahanayim, 20 July 1949", check:"to check" } ],
+    more:"The agreements say the lines are not political borders and do not settle anyone's claims. That is why the same line is called a border by some and an armistice or ceasefire line by others. Each name should be shown with who uses it." },
+
+  { id:"y-westbank", kind:"unit", color:C.ochre, edge:"firm",
+    ring:[[35.56,32.42],[35.45,32.48],[35.38,32.52],[35.29,32.54],[35.2,32.54],[35.1,32.5],[35.05,32.43],[35.03,32.37],[35.03,32.3],[34.98,32.2],[34.96,32.15],[35.0,32.05],[34.98,31.97],[34.95,31.87],[34.97,31.82],[35.05,31.8],[35.12,31.8],[35.18,31.81],[35.22,31.79],[35.22,31.76],[35.15,31.74],[35.1,31.73],[35.03,31.7],[34.97,31.62],[34.93,31.55],[34.9,31.45],[34.95,31.38],[35.05,31.36],[35.15,31.36],[35.25,31.39],[35.35,31.45],[35.45,31.5],[35.53,31.75],[35.55,32.0],[35.57,32.3]],
+    label:{at:[35.25,32.0]},
+    title:"West Bank (held by Jordan)",
+    names:[{n:"West Bank", orig:"الضفة الغربية", by:"Jordan, after it annexed the area in 1950"}],
+    status:"general",
+    shape:"The hill country west of the Jordan, including east Jerusalem and the Old City, held by Jordan from 1948. Jordan annexed it in 1950; only a few states recognised the annexation.",
+    anchors:[], future:"Anchor: the Jordanian parliament's resolution of 1950 uniting the two banks (date to fix from the text)." },
+
+  { id:"y-gaza", kind:"unit", color:C.green, edge:"firm",
+    ring:[[34.22,31.32],[34.27,31.22],[34.37,31.28],[34.43,31.38],[34.49,31.47],[34.54,31.54],[34.57,31.59],[34.45,31.66],[34.1,31.4]],
+    label:{at:[34.18,31.5]},
+    title:"Gaza Strip (under Egypt)",
+    names:[{n:"Gaza Strip", orig:"قطاع غزة", by:"Egypt and the armistice"}],
+    status:"general",
+    shape:"The strip of coast around Gaza left on the Egyptian side of the 1949 line. Egypt governed it but did not annex it; a nominal “All-Palestine Government” sat in Gaza and then Cairo.",
+    anchors:[], future:"Anchor: the Israel–Egypt armistice map; the All-Palestine Government's declaration of 1948." },
+
+  { id:"y-jordan", kind:"neighbor", color:C.mSand, edge:"firm",
+    ring:[[35.0,29.36],[34.99,29.55],[35.06,29.9],[35.12,30.1],[35.2,30.35],[35.3,30.6],[35.4,30.85],[35.5,31.0],[35.5,31.3],[35.45,31.5],[35.53,31.75],[35.55,32.0],[35.57,32.3],[35.56,32.42],[35.57,32.62],[35.58,32.66],[35.75,32.73],[35.95,32.72],[36.1,32.55],[36.4,32.4],[37.45,32.35],[37.45,30.1],[36.75,29.87],[36.5,29.5],[36.07,29.19]],
+    label:{at:[36.25,31.25], cls:"nb"},
+    title:"Jordan",
+    names:[{n:"Jordan", orig:"المملكة الأردنية الهاشمية", by:"itself (called Transjordan until 1949)"}],
+    status:"general", shape:"East of the Jordan river, the Dead Sea and the Arava, with its port at Aqaba. The kingdom also holds the West Bank in these years.", anchors:[] },
+
+  { id:"y-egypt", kind:"neighbor", color:C.mDust, edge:"firm",
+    ring:[[32.6,31.5],[34.1,31.4],[34.22,31.32],[34.27,31.22],[34.33,31.08],[34.43,30.88],[34.52,30.5],[34.62,30.25],[34.75,29.95],[34.86,29.65],[34.91,29.49],[34.7,28.85],[32.6,28.85]],
+    label:{at:[33.7,30.2], cls:"nb"},
+    title:"Egypt (Sinai)",
+    names:[{n:"Egypt", orig:"مصر", by:"itself"}],
+    status:"general", shape:"The Sinai. The line from Rafah to Taba is the boundary agreed between the Ottoman Empire and British-run Egypt in 1906; the armistice followed it.",
+    anchors:[], future:"Anchor: the Ottoman–Egyptian boundary agreement of 1 October 1906 (text to fetch)." },
+
+  { id:"y-lebanon", kind:"neighbor", color:C.mGrey, edge:"firm",
+    ring:[[34.8,33.12],[35.10,33.09],[35.20,33.08],[35.33,33.07],[35.42,33.06],[35.50,33.09],[35.55,33.25],[35.58,33.28],[35.7,33.3],[35.86,33.42],[36.05,33.6],[36.3,33.85],[36.4,34.1],[36.45,34.45],[34.8,34.45]],
+    label:{at:[35.6,33.75], cls:"nb"},
+    title:"Lebanon", names:[{n:"Lebanon", orig:"لبنان", by:"itself"}], status:"general",
+    shape:"North of the 1923 Mandate line, which the Israel–Lebanon armistice kept.", anchors:[] },
+
+  { id:"y-syria", kind:"neighbor", color:C.mClay, edge:"firm",
+    ring:[[35.58,33.28],[35.62,33.25],[35.63,33.10],[35.64,32.95],[35.64,32.88],[35.65,32.82],[35.63,32.72],[35.58,32.66],[35.75,32.73],[35.95,32.72],[36.1,32.55],[36.4,32.4],[37.45,32.35],[37.45,34.45],[36.45,34.45],[36.4,34.1],[36.3,33.85],[36.05,33.6],[35.86,33.42],[35.7,33.3]],
+    label:{at:[36.5,33.2], cls:"nb"},
+    title:"Syria", names:[{n:"Syria", orig:"سوريا", by:"itself"}], status:"general",
+    shape:"Including the Golan Heights, held by Syria until June 1967. Along the line with Israel were demilitarised zones (not drawn).", anchors:[] },
+
+  { id:"y-saudi", kind:"neighbor", color:C.mStone, edge:"firm",
+    ring:[[35.0,29.36],[36.07,29.19],[36.5,29.5],[36.75,29.87],[37.45,30.1],[37.45,28.85],[34.95,28.85]],
+    label:{at:[36.6,29.15], cls:"nb"},
+    title:"Saudi Arabia", names:[{n:"Saudi Arabia", orig:"المملكة العربية السعودية", by:"itself"}], status:"general",
+    shape:"South-east of Aqaba.", anchors:[] }
+  ],
+  arrows:[] }
+
+]};
+})();
