@@ -129,7 +129,7 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:2
 
 <header class="panel title">
   <h1>Borders through time</h1>
-  <p class="mock"><b>A rough prototype, four eras only.</b> Who held which land, and what each part was called. Shapes are hand-drawn. Click any area or name for the reasoning and the evidence.</p>
+  <p class="mock"><b>A rough prototype, eight eras so far.</b> Who held which land, and what each part was called. Shapes are hand-drawn. Click any area or name for the reasoning and the evidence.</p>
   <ul class="legend">
     <li><span class="k soft"></span>Approximate: no line known, so the colour fades out</li>
     <li><span class="k firm"></span>A signed, documented border</li>
@@ -146,7 +146,7 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:2
 </aside>
 
 <section class="panel time" aria-label="Era">
-  <input type="range" id="t" min="0" max="3" step="1" value="0" aria-label="Era">
+  <input type="range" id="t" min="0" max="7" step="1" value="0" aria-label="Era">
   <div class="stops" id="stops"></div>
 </section>
 <div class="err" id="err" role="alert" hidden></div>
@@ -224,6 +224,7 @@ ERAS.forEach((e, i) => {
   b.addEventListener("click", () => { slider.value = i; setEra(i); });
   $("stops").appendChild(b);
 });
+slider.max = ERAS.length - 1;
 slider.addEventListener("input", () => setEra(+slider.value));
 
 function setEra(i){
