@@ -119,7 +119,7 @@ window.BORDERS = { eras: [
     anchors:[{ orig:"ᵐḪa-za-qi-a-ú KUR Ia-ú-da-a-a", trans:"“As for Hezekiah the Judahite, who had not submitted to my yoke…”",
       where:"Annals of Sennacherib (Taylor Prism, British Museum 91032), col. iii, 701 BCE", check:"to check" }] },
 
-  { id:"iron-philistia", kind:"unit", color:C.green, edge:"soft",
+  { id:"iron-philistia", kind:"unit", color:C.plum, edge:"soft",
     ring:[[34.0,31.15],[34.4,31.1],[34.62,31.05],[34.72,31.3],[34.8,31.45],[34.82,31.7],[34.85,31.85],[34.95,32.0],[34.68,32.08],[34.3,31.8]],
     label:{at:[34.52,31.55]},
     title:"Philistia",
@@ -290,7 +290,7 @@ window.BORDERS = { eras: [
     shape:"The hill country west of the Jordan, including east Jerusalem and the Old City, held by Jordan from 1948. Jordan annexed it in 1950; only a few states recognised the annexation.",
     anchors:[], future:"Anchor: the Jordanian parliament's resolution of 1950 uniting the two banks (date to fix from the text)." },
 
-  { id:"y-gaza", kind:"unit", color:C.green, edge:"firm",
+  { id:"y-gaza", kind:"unit", color:C.plum, edge:"firm",
     ring:[[34.22,31.32],[34.27,31.22],[34.37,31.28],[34.43,31.38],[34.49,31.47],[34.54,31.54],[34.57,31.59],[34.45,31.66],[34.1,31.4]],
     label:{at:[34.18,31.5]},
     title:"Gaza Strip (under Egypt)",

@@ -230,7 +230,7 @@ const CH = Math.round(CW * (my(EXT.n) - my(EXT.s)) / ((EXT.e - EXT.w) * Math.PI 
 const KM = (EXT.e - EXT.w) * 111.32 * Math.cos(31.7 * Math.PI / 180) / CW;   // km per canvas pixel, roughly
 const px = ([lon, lat]) => [(lon - EXT.w) / (EXT.e - EXT.w) * CW, (my(EXT.n) - my(lat)) / (my(EXT.n) - my(EXT.s)) * CH];
 // Group: [kinds, opacity, blur in km]
-const GROUPS = [[["wash"], .17, 26], [["neighbor"], .30, 11], [["unit"], .36, 9], [["city"], .42, 5]];
+const GROUPS = [[["wash"], .22, 26], [["neighbor"], .40, 11], [["unit"], .55, 9], [["city"], .6, 5]];
 const hasFilter = (() => { try { const c = document.createElement("canvas").getContext("2d"); c.filter = "blur(2px)"; return c.filter === "blur(2px)"; } catch(e){ return false; } })();
 
 function boxBlur(ctx, r){   // fallback where canvas filters are missing (older Safari): three box passes, premultiplied
@@ -278,7 +278,7 @@ const MODERN = /transport|road|rail|street|highway|aeroway|airport|building|boun
 // The opacity each layer has when its era is showing.
 const LAYERS = e => [
   [e.id + "-softr", "raster-opacity", 1], [e.id + "-wash", "fill-opacity", 0],
-  [e.id + "-nb", "fill-opacity", .3], [e.id + "-unit", "fill-opacity", .36],
+  [e.id + "-nb", "fill-opacity", .38], [e.id + "-unit", "fill-opacity", .5],
   [e.id + "-firm", "line-opacity", .8], [e.id + "-sel", "line-opacity", .95] ];
 
 function zoomLabels(){
