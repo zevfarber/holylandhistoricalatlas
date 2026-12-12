@@ -38,7 +38,13 @@ function perPeriod(from, to, f){
 }
 
 const PERIOD_ANCHORS = [
-  null,
+  {site:"tel", status:"draft",
+   photo:{src:"img/penn-34-20-362.jpg", caption:"A burnished, fluted pot of ‘Khirbet Kerak ware’ from the mound of Beth-Shean (Penn excavations, Level XII), Early Bronze III, c. 2700–2300 BCE.", credit:"Object 34-20-362. Courtesy of the Penn Museum", href:"https://collections.penn.museum/collections/object/316547"},
+   claim:"People lived on the mound from the Chalcolithic period on, with long gaps. In the Early Bronze Age it held a town, whose levels yield pottery like this pot; in the Middle Bronze Age a Canaanite town stood on it, at the meeting of the Jezreel and Jordan valleys.",
+   quote:"We can now turn our attention to the burnished Khirbet Kerak ware, which is found in great profusion in Level XII and in the lower part of Level XI … The ware, which is not wheel-made, appears to have been introduced during the occupation of Level XII (presumably from the north, as it has not been noted in Southern Palestine)",
+   where:"G. M. FitzGerald, ‘The Earliest Pottery of Beth-Shan’, The Museum Journal 24/1 (1935), pp. 5–32, at p. 18; the pot above is his Plate VII no. 6. ‘Level XII’ is the Penn expedition's numbering, not the strata of the later Hebrew University dig. The excavators' own report.",
+   more:["FitzGerald (p. 5, from the scan's text layer) on the level above: Level XB held ‘pottery and objects dating from the second period of the Middle Bronze Age, somewhere about 1700 B.C.’", "Penn dates the pot to Early Bronze III (2700–2300 BCE); FitzGerald weighed late EB against early MB for this group and settled on EB III."],
+   alt:""},
   {site:"tel", status:"draft",
    photo:{src:FP+"Victory_Stela_of_Seti_I_-_first_stela_-_Beth_Shean_-_1294_BCE.jpeg?width=960", caption:"The first stela of Seti I, from the mound of Beth-shean: a basalt monument of the pharaoh's first year.", credit:"Marsupium, CC0, via Wikimedia Commons", href:C+"Victory_Stela_of_Seti_I_-_first_stela_-_Beth_Shean_-_1294_BCE.jpeg"},
    claim:"From the 15th century BCE Beth-shean was a base of Egyptian rule in Canaan, with a garrison, a governor's house and temples. In his first year (about 1290 BCE) the pharaoh Seti I set up a stela here telling how he sent an army to save the town.",
