@@ -38,7 +38,7 @@ window.BORDERS = { eras: [
 
   { id:"lb-shasu", kind:"neighbor", color:C.mSand, edge:"soft",
     ring:[[34.5,30.6],[34.95,30.0],[34.95,29.3],[36.0,29.15],[36.35,30.3],[36.05,31.0],[35.6,31.1],[35.25,30.85]],
-    label:{at:[35.75,30.65], cls:"nb"},
+    label:{at:[35.85,30.95], cls:"nb"},
     title:"Seir: lands of the Shasu",
     names:[{n:"Seir; the Shasu", orig:"tꜣ šꜣsw sʿrr", by:"Egyptian scribes (Shasu = pastoral groups)"}],
     status:"consensus",

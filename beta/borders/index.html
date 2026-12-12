@@ -34,7 +34,9 @@ body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:
 .alab.nb .alt i{color:var(--ink-soft)}
 .alab.city .n{font-size:13px;font-weight:400}
 .alab.city.hide{opacity:0;pointer-events:none}
-.alab.wash .hd{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);font-weight:600}
+.alab.wash .hd{display:inline-block;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#fff;font-weight:600;
+  background:var(--wc,#8b3a3a);padding:3px 9px;border-radius:999px;text-shadow:none;margin-bottom:3px;box-shadow:0 1px 4px rgba(44,41,36,.25)}
+.alab.wash:hover .hd{filter:brightness(1.12)}
 .alab.wash .n{font-style:italic;font-weight:400;font-size:16px}
 .alab.sel .n{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px}
 .alab:hover .n{text-decoration:underline dotted;text-underline-offset:4px}
@@ -63,6 +65,14 @@ body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:
 .card .etitle{font-weight:600;margin-top:6px}
 .card .note{margin:8px 0 0;font-size:14px}
 .card .hint{margin:10px 0 0;font-size:12.5px;color:var(--ink-soft)}
+.areas h4{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin:10px 0 4px;font-weight:600}
+.arow{display:flex;flex-wrap:wrap;gap:4px}
+.abtn{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:13px;padding:2px 9px 2px 6px;border:1px solid var(--rule);border-radius:999px;background:rgba(255,255,255,.6)}
+.abtn:hover{border-color:var(--accent)}
+.abtn:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.abtn.wash{font-weight:600}
+.abtn.neighbor{color:var(--ink-soft)}
+.abtn .sw{width:10px;height:10px;border-radius:50%;flex:none}
 .back{all:unset;cursor:pointer;display:inline-block;font-size:13px;color:var(--accent);margin-bottom:8px}
 .back:hover{text-decoration:underline}
 .back:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
@@ -170,8 +180,17 @@ function eraCard(){
   const e = ERAS[eraIx];
   let h = `<div class="year">${esc(e.year)}</div><div class="etitle">${esc(e.title)}</div><p class="note">${esc(e.note)}</p>`;
   if (e.era_anchor) h += anchorHtml(e.era_anchor, "Anchor for the whole map");
-  h += `<p class="hint">Click an area or a name on the map for why it is drawn that way.</p>`;
+  const order = {wash:0, unit:1, city:2, neighbor:3}, head = {wash:"Empire", unit:"The land", city:"City-kings", neighbor:"Neighbours"};
+  const fs = e.features.slice().sort((a, b) => order[a.kind] - order[b.kind]);
+  let last = "";
+  h += `<div class="areas">`;
+  fs.forEach(f => {
+    if (f.kind !== last){ h += `${last ? "</div>" : ""}<h4>${head[f.kind]}</h4><div class="arow">`; last = f.kind; }
+    h += `<button type="button" class="abtn ${f.kind}" data-id="${f.id}"><span class="sw" style="background:${f.color}"></span>${esc(f.kind === "wash" ? f.title : (f.label && f.label.text) || (f.kind === "city" ? f.title.split(":")[0] : f.names[0].n))}</button>`;
+  });
+  h += `</div></div><p class="hint">Or click an area or a name on the map.</p>`;
   $("era").innerHTML = h;
+  $("era").querySelectorAll(".abtn").forEach(b => b.addEventListener("click", () => showDetail(e.features.find(f => f.id === b.dataset.id))));
 }
 function anchorHtml(a, lbl){
   return `<div class="anchor"><p class="label">${esc(lbl || "Anchor")}</p><p class="quote">${esc(a.orig)}</p><div class="trans">${esc(a.trans)}</div><div class="where">${esc(a.where)}</div>${a.check ? `<div class="chk">Quoted from memory, ${esc(a.check)}</div>` : ""}</div>`;
@@ -230,7 +249,7 @@ const CH = Math.round(CW * (my(EXT.n) - my(EXT.s)) / ((EXT.e - EXT.w) * Math.PI 
 const KM = (EXT.e - EXT.w) * 111.32 * Math.cos(31.7 * Math.PI / 180) / CW;   // km per canvas pixel, roughly
 const px = ([lon, lat]) => [(lon - EXT.w) / (EXT.e - EXT.w) * CW, (my(EXT.n) - my(lat)) / (my(EXT.n) - my(EXT.s)) * CH];
 // Group: [kinds, opacity, blur in km]
-const GROUPS = [[["wash"], .22, 26], [["neighbor"], .40, 11], [["unit"], .55, 9], [["city"], .6, 5]];
+const GROUPS = [[["wash"], .4, 16], [["neighbor"], .40, 11], [["unit"], .55, 9], [["city"], .6, 5]];
 const hasFilter = (() => { try { const c = document.createElement("canvas").getContext("2d"); c.filter = "blur(2px)"; return c.filter === "blur(2px)"; } catch(e){ return false; } })();
 
 function boxBlur(ctx, r){   // fallback where canvas filters are missing (older Safari): three box passes, premultiplied
@@ -264,7 +283,12 @@ function paintEra(e){
     if (hasFilter) g.filter = `blur(${(blur / 2).toFixed(1)}px)`;
     fs.forEach(f => {
       g.beginPath(); f.ring.forEach((p, i) => { const [x, y] = px(p); i ? g.lineTo(x, y) : g.moveTo(x, y); });
-      g.closePath(); g.fillStyle = f.color; g.fill();
+      g.closePath(); g.fillStyle = f.color;
+      if (f.kind === "wash"){
+        // An empire: a faint fill, plus a broad band along its edge so its reach stands out.
+        g.globalAlpha = .55; g.fill(); g.globalAlpha = 1;
+        g.strokeStyle = f.color; g.lineWidth = 14 / KM; g.lineJoin = "round"; g.stroke();
+      } else g.fill();
     });
     if (!hasFilter) boxBlur(g, Math.max(1, Math.round(blur / 3)));
     o.globalAlpha = alpha; o.drawImage(c, 0, 0);
@@ -357,7 +381,7 @@ function startMap(){
       const cls = f.kind === "wash" ? "wash" : f.kind === "neighbor" ? "nb" : f.kind === "city" ? "city" : "";
       d.className = "alab " + cls; d.tabIndex = 0; d.setAttribute("role", "button");
       let h = "";
-      if (f.kind === "wash") h += `<div class="hd">${esc(f.title)}</div>`;
+      if (f.kind === "wash"){ h += `<div class="hd">Empire · ${esc(f.title)}</div>`; d.style.setProperty("--wc", f.color === "#c9a227" ? "#9a7a12" : f.color); }
       const main = f.label.text || (f.kind === "city" ? f.title.split(":")[0] : f.names[0].n);
       h += `<div class="n">${esc(main)}</div>`;
       if (f.names.length > 1 && f.names.every(n => n.t)){
