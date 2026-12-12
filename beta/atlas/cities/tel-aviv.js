@@ -2,12 +2,16 @@
 // Jaffa has its own entry; this one covers the new city and the villages on whose land it grew.
 // First pass: periods and spots from general knowledge (Zev, 9 Dec: modern facts are "General knowledge", a photo is the eventual anchor),
 // no anchors yet. Anchors come from Grok's report (brief: holylandatlas-research/briefs/tel-aviv.md). Never fill quotes in from memory.
+// Tel Qasile (Philistine town on the Yarkon, inside today's city) added 12 Dec at Zev's request: the three earliest stops.
 // Removals, each its own stop (Zev, 10 Dec): the Ottoman expulsion of Jaffa and Tel Aviv's Jews in 1917; the emptying in 1948 of the
 // Arab villages now inside the city (al-Shaykh Muwannis, Summayl, Salama, al-Jammasin). The 1948 stop shows only a bare frame until each
 // side's account is anchored; no unanchored or one-sided claim (Zev, 11 Dec).
 (function(){
 
 const STOPS = [
+  {name:"Philistine town", from:-1150, to:-980, ruler:"The Philistines", tint:"#d9c9a8", note:"On a low hill on the north bank of the Yarkon, near its mouth, the Philistines found a port town, Tell Qasile, with a temple rebuilt three times. It is burnt about 980 BCE."},
+  {name:"Later settlements", from:-980, to:1400, ruler:"Israel, Assyria, Persia, the Hellenistic kingdoms, Rome, Byzantium, the caliphates, Crusaders and Mamluks", tint:"#cdb8a2", note:"The hill on the Yarkon is settled again and again on a small scale, from the Iron Age to the Mamluk period."},
+  {name:"Dunes and fields", from:1400, to:1909, ruler:"The Mamluks, then the Ottoman Empire (from 1516)", tint:"#cdb8a2", note:"North of Jaffa lie sand dunes, orchards and the fields of Arab villages along the Yarkon."},
   {name:"Founding", from:1909, to:1917, ruler:"The Ottoman Empire", tint:"#cdb8a2", note:"In 1909 a group of Jewish families from Jaffa draw lots for plots on the sand dunes to its north and build a garden suburb, Ahuzat Bayit, soon named Tel Aviv. Older Jewish quarters such as Neve Tzedek (1887) stand between it and Jaffa."},
   {name:"1917", from:1917, to:1918, exact:true, ruler:"The Ottoman Empire, then British military rule (from November 1917)", tint:"#d6c2a0", note:"In the spring of 1917, as the British front nears, the Ottoman authorities order the Jews of Jaffa and Tel Aviv to leave. Most go north to Galilee and Samaria; many return after the British take Jaffa in November 1917."},
   {name:"British", from:1918, to:1948, ruler:"British military rule, then the British Mandate", tint:"#d8b4b4", note:"Tel Aviv becomes a separate town (1921) and a municipality (1934), and grows into the largest Jewish city in the land, with the 'White City' of the 1930s and its own port (1936). Arab villages stand on its northern and eastern edges."},
@@ -28,6 +32,12 @@ function perPeriod(from, to, f){
 const PERIOD_ANCHORS = STOPS.map(() => null);
 
 const SITES = [
+  {id:"qasile", at:[34.7975, 32.1015], side:"right", phases:[
+    ...perPeriod(-1150, -980, {name:"Tell Qasile (Philistine town)", state:"active", blurb:"Port town with a Philistine temple, on the Yarkon. Position approximate.", known:"consensus", basis:"Excavations of Benjamin Mazar (1948–50) and Amihai Mazar (1971–74; to cite)."}),
+    ...perPeriod(-980, 1400, {name:"Tell Qasile (later settlements)", state:"active", blurb:"Small settlements on the hill over many periods.", known:"consensus", basis:"Excavation reports (to cite)."}),
+    ...perPeriod(1400, 1949, {name:"Tell Qasile (mound)", state:"ruin", blurb:"A low mound on the north bank of the Yarkon.", known:"consensus", basis:"Survey of Palestine map (to cite)."}),
+    ...perPeriod(1949, 2027, {name:"Tel Qasile (Eretz Israel Museum)", state:"ruin", blurb:"Excavated from 1948; now inside the grounds of the Eretz Israel Museum.", known:"general", basis:"The site itself."})
+  ]},
   {id:"ahuzat", at:[34.7720, 32.0636], side:"left", phases:[
     ...perPeriod(1909, 1917, {name:"Ahuzat Bayit", state:"active", blurb:"The first houses, around today's Rothschild Boulevard and Herzl Street.", known:"general", basis:"General knowledge; to anchor (the 1909 lottery photo)."}),
     ...perPeriod(1917, 1918, {name:"Tel Aviv (1917)", state:"ruin", blurb:"Emptied of most of its people by the Ottoman order; see the 1917 stop.", known:"general", basis:"General knowledge; to anchor."}),
@@ -52,6 +62,7 @@ const SITES = [
 ];
 
 const CITY_NAMES = [
+  {from:-1150, to:1909, name:"(Tell Qasile)"},
   {from:1909, to:1910, name:"Ahuzat Bayit"},
   {from:1910, to:1950, name:"Tel Aviv"},
   {from:1950, to:2027, name:"Tel Aviv–Yafo"}
@@ -74,7 +85,7 @@ const NAME_ALT = "Tel Aviv, 'hill of spring', is Nahum Sokolow's Hebrew title fo
 ATLAS.addCity({
   id: "tel-aviv", name: "Tel Aviv", title: "Tel Aviv through time",
   tri: [{t:"תל אביב", lang:"he"}, {t:"تل أبيب", lang:"ar"}, {t:"Tel Aviv"}],
-  center: [34.7850, 32.0800], zoom: 12.6, start: 0.1,
+  center: [34.7850, 32.0800], zoom: 12.6, start: 0.7,
   labelAt: [34.7760, 32.0760], stops: STOPS, anchors: PERIOD_ANCHORS, cityNames: CITY_NAMES,
   extents: EXTENTS, sites: SITES,
   names: NAMES, nameMore: NAME_MORE, nameAlt: NAME_ALT,
