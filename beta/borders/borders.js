@@ -549,7 +549,7 @@ window.BORDERS = { eras:[
               orig:"צר · צידן",
               by:"themselves, the Bible, Assyria" },
             { n:"Phoenicia",
-              t:"Greeks, later",
+              t:"the Greeks' name for them, used later",
               orig:"Φοινίκη",
               by:"Greeks (later)" }
           ],
@@ -871,7 +871,7 @@ window.BORDERS = { eras:[
               orig:"צר · צידן",
               by:"themselves, the Bible, Assyria" },
             { n:"Phoenicia",
-              t:"Greeks, later",
+              t:"the Greeks' name for them, used later",
               orig:"Φοινίκη",
               by:"Greeks (later)" }
           ],
@@ -1176,7 +1176,7 @@ window.BORDERS = { eras:[
               orig:"צר · צידן",
               by:"themselves, the Bible, Assyria" },
             { n:"Phoenicia",
-              t:"Greeks, later",
+              t:"the Greeks' name for them, used later",
               orig:"Φοινίκη",
               by:"Greeks (later)" }
           ],
@@ -1464,7 +1464,7 @@ window.BORDERS = { eras:[
               orig:"צר · צידן",
               by:"themselves, the Bible, Assyria" },
             { n:"Phoenicia",
-              t:"Greeks, later",
+              t:"the Greeks' name for them, used later",
               orig:"Φοινίκη",
               by:"Greeks (later)" }
           ],
@@ -1726,7 +1726,7 @@ window.BORDERS = { eras:[
               orig:"צר · צידן",
               by:"themselves, the Bible, Assyria" },
             { n:"Phoenicia",
-              t:"Greeks, later",
+              t:"the Greeks' name for them, used later",
               orig:"Φοινίκη",
               by:"Greeks (later)" }
           ],
