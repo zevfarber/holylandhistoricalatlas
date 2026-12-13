@@ -3,7 +3,7 @@
 // ruled it. Consensus / general-knowledge labels, no anchors yet; anchors from Grok (briefs/damascus.md).
 // Removals, each its own stop (Zev, 10 and 12 Dec): 732 BCE (Tiglath-pileser III deports the people to Kir), 1401 (Timur sacks the
 // city and carries off its craftsmen), 1860 (Christians killed, survivors flee), 2011–2024 (civil war; frame only, nothing claimed
-// about who did what until each side is anchored, Zev 11 Dec). Whether the Jewish departure needs its own stop is asked in the brief.
+// about who did what until each side is anchored, Zev 11 Dec). Jewish flight 1947–49 and the 1992 departure added 13 Dec at Zev's request.
 (function(){
 
 const STOPS = [
@@ -19,7 +19,11 @@ const STOPS = [
   {name:"1860", from:1860, to:1861, exact:true, ruler:"The Ottoman Empire", tint:"#d6c2a0", note:"In July 1860 the Christian quarter is attacked and burned; thousands of Christians are killed and many flee. The Ottoman government punishes those it holds responsible."},
   {name:"Late Ottoman", from:1861, to:1918, ruler:"The Ottoman Empire", tint:"#cdb8a2", note:"Damascus is the capital of the province of Syria, linked by railway to the Hijaz and Beirut."},
   {name:"Faisal and the French Mandate", from:1918, to:1946, ruler:"The Arab government of Faisal (1918–20), then France", tint:"#b9c9d6", note:"Faisal rules from Damascus until the French take the city in July 1920. It is the capital of Syria under the French Mandate."},
-  {name:"Syria", from:1946, to:2011, ruler:"The Syrian Republic", tint:"#a9c4b0", note:"Damascus is the capital of independent Syria; from 1970 the country is ruled by Hafez al-Assad, then from 2000 by his son Bashar."},
+  {name:"Syria", from:1946, to:1947, ruler:"The Syrian Republic", tint:"#a9c4b0", note:"Damascus is the capital of independent Syria from April 1946."},
+  {name:"1947–1949", from:1947, to:1950, exact:true, ruler:"The Syrian Republic", tint:"#d6c2a0", note:"After the UN partition vote of November 1947 and through the 1948 war, the Jews of Syria face riots, attacks and new restrictions; in August 1949 a bomb at the Menarsha synagogue in Damascus kills worshippers. Many of the city's Jews leave, mostly in secret, since emigration is barred. Accounts of these years are being gathered; each side's account will be shown once anchored."},
+  {name:"Syria", from:1950, to:1992, ruler:"The Syrian Republic; from 1970 Hafez al-Assad", tint:"#a9c4b0", note:"Damascus is the capital of Syria. A small Jewish community remains in the old Jewish quarter, barred from emigrating."},
+  {name:"1992", from:1992, to:1993, exact:true, ruler:"Hafez al-Assad", tint:"#d6c2a0", note:"Syria lifts the travel ban on its Jews, and almost all of the remaining community leaves, ending Jewish life in Damascus."},
+  {name:"Syria", from:1993, to:2011, ruler:"Hafez al-Assad, then from 2000 his son Bashar", tint:"#a9c4b0", note:"Damascus is the capital of Syria; the old Jewish quarter is almost empty."},
   {name:"Civil war", from:2011, to:2024, ruler:"The Assad government", tint:"#d6c2a0", note:"War in Syria. Very many Syrians flee their homes, inside the country and abroad, including from the suburbs of Damascus. Accounts of what happened differ; each side's account will be shown once anchored."},
   {name:"After Assad", from:2024, to:2026, ruler:"The Syrian transitional government", tint:"#a9c4b0", note:"In December 2024 Bashar al-Assad's government falls and he leaves the country."}
 ];
