@@ -212,7 +212,7 @@ function eraCard(){
   let last = "";
   h += `<div class="areas">`;
   fs.forEach(f => {
-    if (f.kind !== last){ h += `${last ? "</div>" : ""}<h4>${f.kind === "wash" && f.tag ? f.tag : head[f.kind]}</h4><div class="arow">`; last = f.kind; }
+    if (f.kind !== last){ h += `${last ? "</div>" : ""}<h4>${f.kind === "wash" && f.tag ? f.tag : f.kind === "city" && e.cityHead ? e.cityHead : head[f.kind]}</h4><div class="arow">`; last = f.kind; }
     h += `<button type="button" class="abtn ${f.kind}" data-id="${f.id}"><span class="sw" style="background:${f.color}"></span>${esc(f.kind === "wash" ? f.title : (f.label && f.label.text) || (f.kind === "city" ? f.title.split(":")[0] : f.names[0].n))}</button>`;
   });
   h += `</div></div><p class="hint">Or click an area or a name on the map.</p>`;
