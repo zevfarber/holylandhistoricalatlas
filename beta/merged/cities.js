@@ -247,7 +247,10 @@ function enter(c, year){
   $("erarow").hidden = true; $("cityrow").hidden = false;
   // title panel
   const t = $("citytitle"); t.textContent = ""; t.hidden = false;
-  const bb = mk("button", "backmap", "← Back to the whole map"); bb.type = "button"; bb.addEventListener("click", () => leave(false));
+  const bb = mk("button", "backmap", "← Back to the whole map"); bb.type = "button"; bb.addEventListener("click", exitCity);
+  // The way out stays on screen (even with the text hidden); Esc and the browser's Back button work too.
+  const lb = $("leavebtn"); lb.textContent = "← Leave " + c.name + ", back to the whole map"; lb.append(mk("span", "k", "Esc")); lb.hidden = false;
+  try { history.pushState({city: c.id}, "", location.href); } catch(err){}
   const h1 = mk("h1", null, c.title), tri = mk("div", "tri");
   c.tri.forEach((x, k) => { if (k) tri.append(" · "); const s = mk("span", null, x.t); if (x.lang){ s.lang = x.lang; s.dir = "rtl"; } tri.append(s); });
   const nb = mk("button", "linkbtn", "The history of the name"); nb.type = "button"; nb.style.cssText = "all:unset;cursor:pointer;color:var(--accent);font-size:12.5px;text-decoration:underline;display:inline-block;margin-top:8px";
@@ -296,7 +299,7 @@ function leave(silent){
   siteMarkers.forEach(m => m.remove()); siteMarkers = []; siteEls = {};
   extIds.forEach(id => { [id + "-f", id + "-l"].forEach(l => map.getLayer(l) && map.removeLayer(l)); if (map.getSource(id)) map.removeSource(id); });
   extIds = [];
-  inCity = cur = null; selected = null;
+  inCity = cur = null; selected = null; $("leavebtn").hidden = true;
   document.querySelector(".app").classList.remove("incity");
   $("maptitle").hidden = false; $("citytitle").hidden = true; $("cm").hidden = true; $("era").hidden = false;
   $("erarow").hidden = false; $("cityrow").hidden = true;
@@ -309,6 +312,19 @@ function leave(silent){
   map.once("moveend", () => { labels(); const b = marks[c.id]; if (b && b.classList.contains("on")) openCard(c); });
 }
 
+// Leaving goes through the browser's history, so Back, Esc and the buttons all end the same way.
+function exitCity(){
+  if (!inCity) return;
+  if (history.state && history.state.city) history.back(); else leave(false);
+}
+$("leavebtn").addEventListener("click", exitCity);
+window.addEventListener("popstate", () => { if (inCity) leave(false); });
+document.addEventListener("keydown", ev => {
+  if (ev.key !== "Escape") return;
+  if (inCity){ ev.preventDefault(); exitCity(); }
+  else if (popup){ popup.remove(); popup = null; }
+});
+
 function update(){
   const {i, year} = yearOf(parseFloat(cs.value)), stop = cur.stops[i];
   const box = $("cm");
@@ -320,7 +336,7 @@ function update(){
     if (k !== eraIx){ slider.value = k; setEra(k, true); }
     const e = ERAS[eraIx];
     $("bgera").textContent = "Borders underneath: " + e.tick + " (" + e.year + ").";
-    try { history.replaceState(null, "", "#" + e.id + "/" + cur.id); } catch(err){}
+    try { history.replaceState({city: cur.id}, "", "#" + e.id + "/" + cur.id); } catch(err){}
   }
   cs.setAttribute("aria-valuetext", fmtY(year) + ", " + stop.name);
   cur.extents.forEach((e, k) => {
