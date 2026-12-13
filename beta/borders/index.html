@@ -104,10 +104,23 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;heigh
 input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--accent);border:3px solid #fbf7ee;box-shadow:0 1px 5px rgba(0,0,0,.35)}
 input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
 .stops{display:flex;justify-content:space-between;margin:0 -6px}
-.stops button{all:unset;cursor:pointer;text-align:center;font-size:12px;line-height:1.2;color:var(--ink-soft);padding:4px 6px;border-top:2px solid transparent}
+.stops button{all:unset;cursor:pointer;text-align:center;font-size:11px;line-height:1.2;color:var(--ink-soft);padding:4px 6px;border-top:2px solid transparent}
 .stops button span{display:block;font-size:11px}
 .stops button.on{color:var(--ink);font-weight:600;border-top-color:var(--accent)}
 .stops button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.stops button.ev{color:#8a2f2f}
+.stops button.ev.on{border-top-color:#8a2f2f}
+.arrow.rem{color:#8a2f2f;font-style:normal;font-weight:600;font-size:13px}
+.removal{margin-top:10px;padding:8px 10px;border-left:3px solid #8a2f2f;background:rgba(138,47,47,.07);border-radius:0 4px 4px 0;font-size:13.5px}
+.removal p{margin:4px 0 0}
+.removal .rl{margin:0;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8a2f2f;font-weight:600}
+.debatebtn{all:unset;cursor:pointer;display:block;margin-top:10px;padding:8px 10px;border:1.5px solid var(--accent);border-radius:6px;color:var(--accent);font-weight:600;font-size:13.5px}
+.debatebtn:hover{background:rgba(46,74,122,.08)}
+.debatebtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.view{margin-top:10px;padding-top:8px;border-top:1px solid var(--rule)}
+.view h4{text-transform:none;letter-spacing:0;font-size:14px;color:var(--ink);margin:0}
+.view .who,.view .works{font-size:12.5px;color:var(--ink-soft)}
+ul.ev{margin:4px 0 0;padding-left:18px;font-size:13.5px;display:flex;flex-direction:column;gap:6px}
 .err{position:absolute;z-index:4;left:50%;transform:translateX(-50%);top:16px;background:#7a2e2e;color:#fff;padding:8px 14px;border-radius:6px;font-size:13.5px}
 .err[hidden]{display:none}
 
@@ -129,7 +142,7 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:2
 
 <header class="panel title">
   <h1>Borders through time</h1>
-  <p class="mock"><b>A rough prototype, eight eras so far.</b> Who held which land, and what each part was called. Shapes are hand-drawn. Click any area or name for the reasoning and the evidence.</p>
+  <p class="mock"><b>A rough prototype, still growing.</b> Who held which land, and what each part was called. Shapes are hand-drawn. Click any area or name for the reasoning and the evidence.</p>
   <ul class="legend">
     <li><span class="k soft"></span>Approximate: no line known, so the colour fades out</li>
     <li><span class="k firm"></span>A signed, documented border</li>
@@ -168,6 +181,9 @@ function blob(lon, lat, rx, ry){
   }
   return r;
 }
+// An event stop (a removal) can reuse the map of another era: copy its areas under new ids.
+ERAS.forEach(e => { if (e.same){ const t = ERAS.find(x => x.id === e.same);
+  e.features = JSON.parse(JSON.stringify(t.features)).map(f => Object.assign(f, {id: e.id + "~" + f.id})); } });
 ERAS.forEach(e => e.features.forEach(f => {
   if (f.blob){ f.ring = blob(...f.blob); f.label = f.label || {at:[f.blob[0], f.blob[1]], cls:"city"}; }
   f.ring = f.ring.map(([x, y]) => [x <= 32.6 ? 31.4 : x >= 37.45 ? 38.8 : x, y <= 28.85 ? 28.0 : y >= 34.45 ? 35.4 : y]);
@@ -179,6 +195,12 @@ let eraIx = 0, selected = null;
 function eraCard(){
   const e = ERAS[eraIx];
   let h = `<div class="year">${esc(e.year)}</div><div class="etitle">${esc(e.title)}</div><p class="note">${esc(e.note)}</p>`;
+  if (e.removal){
+    const r = e.removal;
+    h += `<div class="removal"><p class="rl">Removal of a people</p><p><b>Who:</b> ${esc(r.who)}<br><b>By:</b> ${esc(r.by)}<br><b>To:</b> ${esc(r.to)}</p><p>${esc(r.text)}</p></div>`;
+    r.anchors.forEach(a => h += anchorHtml(a));
+  }
+  if (e.debate) h += `<button class="debatebtn" type="button" id="debatebtn">${esc(e.debate.title)} →</button>`;
   if (e.era_anchor) h += anchorHtml(e.era_anchor, "Anchor for the whole map");
   const order = {wash:0, unit:1, city:2, neighbor:3}, head = {wash:"Empire", unit:"The land", city:"City-kings", neighbor:"Neighbours"};
   const fs = e.features.slice().sort((a, b) => order[a.kind] - order[b.kind]);
@@ -190,10 +212,20 @@ function eraCard(){
   });
   h += `</div></div><p class="hint">Or click an area or a name on the map.</p>`;
   $("era").innerHTML = h;
+  if (e.debate) $("debatebtn").addEventListener("click", () => showDebate(e));
   $("era").querySelectorAll(".abtn").forEach(b => b.addEventListener("click", () => showDetail(e.features.find(f => f.id === b.dataset.id))));
 }
 function anchorHtml(a, lbl){
   return `<div class="anchor"><p class="label">${esc(lbl || "Anchor")}</p><p class="quote">${esc(a.orig)}</p>${a.trans ? `<div class="trans">${esc(a.trans)}</div>` : ""}<div class="where">${esc(a.where)}</div>${a.check ? `<div class="chk">${a.check === "to check" ? "Quoted from memory, to check" : "Not yet seen in full: " + esc(a.check)}</div>` : ""}</div>`;
+}
+function showDebate(e){
+  const d = e.debate;
+  let h = `<button class="back" type="button" id="back">← ${esc(e.year)}: the whole map</button><h3>${esc(d.title)}</h3><p>${esc(d.intro)}</p>`;
+  d.views.forEach(v => h += `<div class="view"><h4>${esc(v.name)}</h4><p class="who">${esc(v.who)}</p><p>${esc(v.holds)}</p><p class="works">${esc(v.works)}</p></div>`);
+  h += `<h4>The evidence, and how each side reads it</h4><ul class="ev">` + d.evidence.map(x => `<li><b>${esc(x.item)}.</b> ${esc(x.reads)}</li>`).join("") + `</ul>`;
+  h += `<p class="hint">Scholarship, not anchors: views summarised in our words, with works to read. Exact quotes and pages are being checked.</p>`;
+  selected = null; const det = $("detail"); det.innerHTML = h; det.hidden = false; $("era").hidden = true;
+  $("back").addEventListener("click", () => showDetail(null)); det.parentElement.scrollTop = 0;
 }
 function showDetail(f){
   selected = f;
@@ -202,7 +234,7 @@ function showDetail(f){
   if (map && ready) ERAS.forEach(e => map.setFilter(e.id + "-sel", ["==", ["get","id"], f ? f.id : ""]));
   const d = $("detail");
   if (!f){ d.hidden = true; $("era").hidden = false; return; }
-  const edge = f.kind === "wash" ? "Empire wash" : f.edge === "firm" ? "Documented border" : "Approximate edge";
+  const edge = f.kind === "wash" ? "Empire wash" : f.edge === "firm" ? "Documented border" : f.edge === "dashed" ? "A text's description, not a drawn border" : "Approximate edge";
   let h = `<button class="back" type="button" id="back">← ${esc(ERAS[eraIx].year)}: the whole map</button>`;
   h += `<h3>${esc(f.title)}</h3><span class="chip ${f.status === "anchor" ? "anch" : ""}">${esc(STATUS[f.status])}</span><span class="chip edge">${edge}</span>`;
   h += `<h4>${f.names.length > 1 ? "Names, and who used them" : "Name"}</h4><ul class="nlist">` + f.names.map(n =>
@@ -221,6 +253,7 @@ const slider = $("t");
 ERAS.forEach((e, i) => {
   const b = document.createElement("button"); b.type = "button";
   b.innerHTML = `${esc(e.tick)}<span>${esc(e.year)}</span>`;
+  if (e.kind === "event") b.classList.add("ev");
   b.addEventListener("click", () => { slider.value = i; setEra(i); });
   $("stops").appendChild(b);
 });
@@ -304,7 +337,7 @@ const MODERN = /transport|road|rail|street|highway|aeroway|airport|building|boun
 const LAYERS = e => [
   [e.id + "-softr", "raster-opacity", 1], [e.id + "-wash", "fill-opacity", 0],
   [e.id + "-nb", "fill-opacity", .38], [e.id + "-unit", "fill-opacity", .5],
-  [e.id + "-firm", "line-opacity", .8], [e.id + "-sel", "line-opacity", .95] ];
+  [e.id + "-firm", "line-opacity", .8], [e.id + "-dash", "line-opacity", .95], [e.id + "-sel", "line-opacity", .95] ];
 
 function zoomLabels(){
   if (!map) return;
@@ -353,6 +386,7 @@ function startMap(){
       add("-unit", "fill", ["all", ["match", ["get","kind"], ["unit","city"], true, false], ["==", ["get","edge"], "firm"]], {"fill-color":["get","color"]});
       // invisible copies of every area, only to catch clicks
       add("-hit", "fill", true, {"fill-color":"#000"});
+      add("-dash", "line", ["==", ["get","edge"], "dashed"], {"line-color":["get","color"], "line-width":["interpolate", ["linear"], ["zoom"], 6, 2, 10, 3.5], "line-dasharray":[3, 2]});
       add("-firm", "line", ["==", ["get","edge"], "firm"], {"line-color":"#3b3a36", "line-width":["interpolate", ["linear"], ["zoom"], 6, 1.2, 10, 2.4]});
       add("-sel", "line", ["==", ["get","id"], ""], {"line-color":"#2e4a7a", "line-width":2.5, "line-dasharray":[2, 1.5]});
     });
@@ -399,7 +433,7 @@ function startMap(){
       new maplibregl.Marker({element: w, anchor: "center"}).setLngLat(f.label.at).addTo(map);
     });
     e._arrows = (e.arrows || []).map(a => {
-      const d = document.createElement("div"); d.className = "arrow"; d.textContent = a.text;
+      const d = document.createElement("div"); d.className = "arrow" + (a.cls ? " " + a.cls : ""); d.textContent = a.text;
       const w = document.createElement("div"); w.appendChild(d);
       new maplibregl.Marker({element: w, anchor: "center"}).setLngLat(a.at).addTo(map);
       return d;
