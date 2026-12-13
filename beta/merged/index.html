@@ -331,11 +331,12 @@ function oval(cx, cy, rx, ry){
     const [ai, bi] = await Promise.all([get("../atlas/index.html"), get("../borders/index.html")]);
     const bv = (bi.match(/<script src="(borders\.js[^"]*)"/) || [0, "borders.js"])[1];
     const cities = [...ai.matchAll(/<script src="(cities\/[^"]+)"/g)].map(m => "../atlas/" + m[1]);
-    for (const s of ["../borders/" + bv, ...cities]) await load(s).catch(err => console.error("not loaded:", err.message));
+    // All files download at once; async=false keeps them running in this order.
+    const data = ["../borders/" + bv, ...cities].map(s => load(s).catch(err => console.error("not loaded:", err.message)));
+    const own = ["main-cities.js?v=2", "engine.js?v=2", "cities.js?v=2"].map(load);
+    await Promise.all(data);
     if (!window.BORDERS) throw new Error("borders.js");
-    await load("main-cities.js?v=1");
-    await load("engine.js?v=1");
-    await load("cities.js?v=1");
+    await Promise.all(own);
   } catch(err){ console.error(err); fail("The map's data did not load. Reload the page."); }
 })();
 </script>
