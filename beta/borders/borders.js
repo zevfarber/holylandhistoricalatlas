@@ -508,7 +508,7 @@ window.BORDERS = { eras:[
           ] }
       ],
       arrows:[
-        { at:[36.7,34.0],
+        { at:[36.7,34],
           text:"↑ Hamath: King Toi sends gifts (2 Samuel 8)" },
         { at:[32.95,30.55],
           text:"← Egypt" }
@@ -2468,8 +2468,8 @@ window.BORDERS = { eras:[
           kind:"wash",
           color:"#8b3a3a",
           edge:"soft",
-          ring:[[34.25,31.3],[34.6,31.15],[35.1,31.15],[35.35,30.9],[35.15,30.3],[34.95,29.55],[35.05,29.45],[35.55,29.95],[35.8,30.4],[35.95,31],[35.9,31.6],[35.75,31.9],[35.62,32.05],[35.6,32.6],[35.7,32.8],[35.68,33],[35.65,33.25],[35.55,33.35],[35.75,33.55],[35.7,33.75],[35.62,34.08],[35.3,34.12],[34.6,32.5]],
-          label:{ at:[34.85,31.05],
+          ring:[[34.28,31.42],[34.55,31.25],[35.1,31.2],[35.38,31],[35.42,30.3],[35.6,30.15],[35.78,30.4],[35.95,31],[35.9,31.6],[35.75,31.9],[35.62,32.05],[35.6,32.6],[35.7,32.8],[35.68,33],[35.65,33.25],[35.55,33.35],[35.75,33.55],[35.7,33.75],[35.62,34.08],[35.3,34.12],[34.6,32.5]],
+          label:{ at:[34.2,32.05],
             cls:"wash" },
           title:"Kingdom of Jerusalem",
           names:[
@@ -2487,7 +2487,7 @@ window.BORDERS = { eras:[
               by:"Arabic writers (the crusaders are al-Ifranj, “the Franks”)" }
           ],
           status:"anchor",
-          shape:"Drawn here like an empire wash, because it is the frame inside which the lordships sit. Its eastern edge across the Jordan (Oultrejordain, with Kerak) and its line in the Golan were both fought over constantly.",
+          shape:"Drawn as a faint wash, like the empires on other maps, because it is the frame inside which the lordships sit. Its eastern edge across the Jordan (Oultrejordain, with Kerak) and its line in the Golan were both fought over constantly. In the south-west the kingdom ended at Gaza and the castle of Darum (Deir al-Balah); Sinai and the open Negev were not held.",
           anchors:[
             { orig:"nam qui fuimus Occidentales, nunc facti sumus Orientales. qui fuit Romanus aut Francus, hac in terra factus est Galilaeus aut Palaestinus.",
               trans:"“For we who were Westerners have now become Easterners. He who was a Roman or a Frank has in this land become a Galilean or a Palestinian.”",
@@ -2499,7 +2499,8 @@ window.BORDERS = { eras:[
               trans:"“…through the lands of the Franks.”",
               where:"Ibn Jubayr, Travels (1184), Wright–de Goeje ed. (1907), pp. 287–288" }
           ],
-          more:"The Muslim traveller Ibn Jubayr crossed the kingdom in 1184 and describes Muslim farmers living under Frankish lords near Acre and Tyre. John of Ibelin's list of lordships and the knights each owed is the main source for the patchwork. Ibelin wrote in the mid-13th century, looking back; his list fits the kingdom before 1187." },
+          more:"The Muslim traveller Ibn Jubayr crossed the kingdom in 1184 and describes Muslim farmers living under Frankish lords near Acre and Tyre. John of Ibelin's list of lordships and the knights each owed is the main source for the patchwork. Ibelin wrote in the mid-13th century, looking back; his list fits the kingdom before 1187.",
+          tag:"Kingdom" },
         { id:"cr-beirut",
           kind:"unit",
           color:"#8f93a3",
@@ -2633,7 +2634,7 @@ window.BORDERS = { eras:[
           kind:"unit",
           color:"#b5653b",
           edge:"soft",
-          ring:[[34.25,31.3],[34.6,31.15],[35.1,31.15],[35.1,31.3],[35.03,31.5],[35,31.65],[34.98,31.85],[34.95,32.1],[34.6,32.15],[34.4,31.7]],
+          ring:[[34.28,31.42],[34.55,31.25],[35.1,31.2],[35.1,31.3],[35.03,31.5],[35,31.65],[34.98,31.85],[34.95,32.1],[34.6,32.15],[34.4,31.7]],
           label:{ at:[34.72,31.62] },
           title:"County of Jaffa and Ascalon",
           names:[
@@ -2652,8 +2653,8 @@ window.BORDERS = { eras:[
           kind:"unit",
           color:"#a8743f",
           edge:"soft",
-          ring:[[35.5,31.75],[35.42,31.62],[35.2,31.62],[35.03,31.5],[35.1,31.3],[35.35,30.9],[35.15,30.3],[34.95,29.55],[35.05,29.45],[35.55,29.95],[35.8,30.4],[35.95,31],[35.9,31.6],[35.75,31.9],[35.62,32.05]],
-          label:{ at:[35.68,30.9] },
+          ring:[[35.5,31.75],[35.42,31.62],[35.2,31.62],[35.03,31.5],[35.1,31.3],[35.1,31.2],[35.38,31],[35.42,30.3],[35.6,30.15],[35.78,30.4],[35.95,31],[35.9,31.6],[35.75,31.9],[35.62,32.05]],
+          label:{ at:[35.68,30.85] },
           title:"Oultrejordain and St Abraham (Hebron)",
           names:[
             { n:"Oultrejordain",
@@ -2662,7 +2663,7 @@ window.BORDERS = { eras:[
               by:"French speakers (“beyond the Jordan”)" }
           ],
           status:"anchor",
-          shape:"Castles across the Jordan (Kerak, Montréal) controlling the road between Damascus, Egypt and Mecca, held together with Hebron (St Abraham) west of the Dead Sea. Its lord, Reynald of Châtillon, raided caravans from here.",
+          shape:"Castles across the Jordan (Kerak, and Montréal at Shawbak further south) controlling the road between Damascus, Egypt and Mecca, held together with Hebron (St Abraham) west of the Dead Sea. Its lord, Reynald of Châtillon, raided caravans from here. Ayla (Aqaba) on the Red Sea had been Frankish from c. 1116, but Saladin took it in 1170, so by 1180 the lordship ends around Shawbak and Wu'ayra near Petra.",
           anchors:[
             { orig:"La seignorie dou Crac et de Mont Real et de saint Abraham deit LX. chevaliers",
               trans:"“The lordship of Kerak, Montréal and St Abraham owes 60 knights.”",
@@ -2670,7 +2671,8 @@ window.BORDERS = { eras:[
             { orig:"حصن الكرك وهو من اعظم حصون النصارى وهو المعترض في طريق الحجاز … وهو سرارة ارض فلسطين",
               trans:"“The fortress of Kerak, one of the greatest fortresses of the Christians; it lies across the Hijaz road … it is the choicest part of the land of Filasṭīn.”",
               where:"Ibn Jubayr, Travels (1184), p. 287, on Saladin's siege of Kerak" }
-          ] },
+          ],
+          future:"Anchor for Saladin taking Ayla in 1170 (e.g. Abu Shama or Ibn al-Athir), and for Montréal's southern reach." },
         { id:"cr-tripoli",
           kind:"neighbor",
           color:"#b5ae9c",
@@ -2695,7 +2697,7 @@ window.BORDERS = { eras:[
           kind:"neighbor",
           color:"#a69d80",
           edge:"soft",
-          ring:[[35.62,32.05],[35.75,31.9],[35.9,31.6],[35.95,31],[35.8,30.4],[35.55,29.95],[35.05,29.45],[34.95,28.85],[37.45,28.85],[37.45,34.45],[36.35,34.45],[36.3,34.3],[35.85,34],[35.62,34.08],[35.7,33.75],[35.75,33.55],[35.55,33.35],[35.65,33.25],[35.68,33],[35.7,32.8],[35.6,32.6]],
+          ring:[[35.62,32.05],[35.75,31.9],[35.9,31.6],[35.95,31],[35.78,30.4],[35.6,30.15],[35.45,29.6],[35.5,28.85],[37.45,28.85],[37.45,34.45],[36.35,34.45],[36.3,34.3],[35.85,34],[35.62,34.08],[35.7,33.75],[35.75,33.55],[35.55,33.35],[35.65,33.25],[35.68,33],[35.7,32.8],[35.6,32.6]],
           label:{ at:[36.4,32.6],
             cls:"nb" },
           title:"Saladin's realm: Damascus",
@@ -2716,7 +2718,7 @@ window.BORDERS = { eras:[
           kind:"neighbor",
           color:"#a6a089",
           edge:"soft",
-          ring:[[32.6,31.2],[34.25,31.3],[34.6,31.15],[35.1,31.15],[35.35,30.9],[35.15,30.3],[34.95,29.55],[34.9,28.85],[32.6,28.85]],
+          ring:[[32.6,31.2],[34.28,31.42],[34.55,31.25],[35.1,31.2],[35.38,31],[35.42,30.3],[35.6,30.15],[35.45,29.6],[35.5,28.85],[32.6,28.85]],
           label:{ at:[33.8,30.3],
             cls:"nb" },
           title:"Saladin's realm: Egypt",
@@ -2727,7 +2729,7 @@ window.BORDERS = { eras:[
               by:"Arabic writers" }
           ],
           status:"anchor",
-          shape:"Egypt, Saladin's base since 1169. The Sinai between was desert, crossed by armies.",
+          shape:"Egypt, Saladin's base since 1169, with Ayla on the Red Sea (taken from the Franks in 1170). Sinai and the Negev between were desert, crossed by armies and caravans, not the kingdom's.",
           anchors:[
             { orig:"واختلاف القوافل من مصر الى دمشق على بلاد الافرنج غير منقطع",
               trans:"“…and the caravans go from Egypt to Damascus through the lands of the Franks without break.”",

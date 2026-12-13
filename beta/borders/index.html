@@ -212,7 +212,7 @@ function eraCard(){
   let last = "";
   h += `<div class="areas">`;
   fs.forEach(f => {
-    if (f.kind !== last){ h += `${last ? "</div>" : ""}<h4>${head[f.kind]}</h4><div class="arow">`; last = f.kind; }
+    if (f.kind !== last){ h += `${last ? "</div>" : ""}<h4>${f.kind === "wash" && f.tag ? f.tag : head[f.kind]}</h4><div class="arow">`; last = f.kind; }
     h += `<button type="button" class="abtn ${f.kind}" data-id="${f.id}"><span class="sw" style="background:${f.color}"></span>${esc(f.kind === "wash" ? f.title : (f.label && f.label.text) || (f.kind === "city" ? f.title.split(":")[0] : f.names[0].n))}</button>`;
   });
   h += `</div></div><p class="hint">Or click an area or a name on the map.</p>`;
@@ -240,7 +240,7 @@ function showDetail(f){
   if (map && ready) ERAS.forEach(e => map.setFilter(e.id + "-sel", ["==", ["get","id"], f ? f.id : ""]));
   const d = $("detail");
   if (!f){ d.hidden = true; $("era").hidden = false; return; }
-  const edge = f.kind === "wash" ? "Empire wash" : f.edge === "firm" ? "Documented border" : f.edge === "dashed" ? "A text's description, not a drawn border" : f.edge === "dotted" ? "A text's description: ruled from outside, not part of the kingdom" : "Approximate edge";
+  const edge = f.kind === "wash" ? (f.tag ? f.tag + ": the frame over the parts" : "Empire wash") : f.edge === "firm" ? "Documented border" : f.edge === "dashed" ? "A text's description, not a drawn border" : f.edge === "dotted" ? "A text's description: ruled from outside, not part of the kingdom" : "Approximate edge";
   let h = `<button class="back" type="button" id="back">← ${esc(ERAS[eraIx].year)}: the whole map</button>`;
   h += `<h3>${esc(f.title)}</h3><span class="chip ${f.status === "anchor" ? "anch" : ""}">${esc(STATUS[f.status])}</span><span class="chip edge">${edge}</span>`;
   h += `<h4>${f.names.length > 1 ? "Names, and who used them" : "Name"}</h4><ul class="nlist">` + f.names.map(n =>
@@ -455,7 +455,7 @@ function startMap(){
       const cls = f.kind === "wash" ? "wash" : f.kind === "neighbor" ? "nb" : f.kind === "city" ? "city" : "";
       d.className = "alab " + cls; d.tabIndex = 0; d.setAttribute("role", "button");
       let h = "";
-      if (f.kind === "wash"){ h += `<div class="hd">Empire · ${esc(f.title)}</div>`; d.style.setProperty("--wc", f.color === "#c9a227" ? "#9a7a12" : f.color); }
+      if (f.kind === "wash"){ h += `<div class="hd">${esc(f.tag || "Empire")} · ${esc(f.title)}</div>`; d.style.setProperty("--wc", f.color === "#c9a227" ? "#9a7a12" : f.color); }
       const main = f.label.text || (f.kind === "city" ? f.title.split(":")[0] : f.names[0].n);
       h += `<div class="n">${esc(main)}</div>`;
       if (f.names.length > 1 && f.names.every(n => n.t)){
