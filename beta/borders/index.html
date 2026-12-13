@@ -170,7 +170,7 @@ ul.ev{margin:4px 0 0;padding-left:18px;font-size:13.5px;display:flex;flex-direct
 <div class="err" id="err" role="alert" hidden></div>
 </div>
 
-<script src="borders.js?v=998c6b3"></script>
+<script src="borders.js?v=wide1"></script>
 <script>
 const $ = id => document.getElementById(id);
 const ERAS = window.BORDERS.eras;
@@ -227,11 +227,21 @@ function showDebate(e){
   const d = e.debate;
   let h = `<button class="back" type="button" id="back">← ${esc(e.year)}: the whole map</button><h3>${esc(d.title)}</h3><p>${esc(d.intro)}</p>`;
   d.views.forEach(v => h += `<div class="view"><h4>${esc(v.name)}</h4><p class="who">${esc(v.who)}</p><p>${esc(v.holds)}</p><p class="works">${esc(v.works)}</p></div>`);
-  if (d.notes) d.notes.forEach(n => h += `<div class="view"><h4>${esc(n.name)}</h4>${n.who ? `<p class="who">${esc(n.who)}</p>` : ""}<p>${esc(n.text)}</p>${n.works ? `<p class="works">${esc(n.works)}</p>` : ""}</div>`);
+  if (d.notes) d.notes.forEach(n => h += `<div class="view"><h4>${esc(n.name)}</h4>${n.who ? `<p class="who">${esc(n.who)}</p>` : ""}<p>${esc(n.text)}</p>${n.works ? `<p class="works">${esc(n.works)}</p>` : ""}${n.toggle ? `<button class="debatebtn" type="button" id="wideBtn">${wide ? "Hide" : "Show"} this picture on the map</button>` : ""}</div>`);
   h += `<h4>The evidence, and how each side reads it</h4><ul class="ev">` + d.evidence.map(x => `<li><b>${esc(x.item)}.</b> ${esc(x.reads)}</li>`).join("") + `</ul>`;
   h += `<p class="hint">Scholarship, not anchors: views summarised in our words, with works to read. Exact quotes and pages are being checked.</p>`;
   selected = null; const det = $("detail"); det.innerHTML = h; det.hidden = false; $("era").hidden = true;
   $("back").addEventListener("click", () => showDetail(null)); det.parentElement.scrollTop = 0;
+  const wb = $("wideBtn");
+  if (wb) wb.addEventListener("click", () => { setWide(e, !wide); wb.textContent = (wide ? "Hide" : "Show") + " this picture on the map"; });
+}
+// An optional outline (e.g. the Bible's widest picture), never shown unless asked for.
+let wide = false;
+function setWide(e, on){
+  wide = on;
+  ERAS.forEach(x => { if (x.wide && map && ready) map.setLayoutProperty(x.id + "-wide", "visibility", on && x === e ? "visible" : "none"); });
+  if (on && e.wide) frame([{ring: e.wide.ring, kind:"unit"}]);
+  if (e._wideLab) e._wideLab.classList.toggle("on", on);
 }
 function showDetail(f){
   selected = f;
@@ -298,6 +308,7 @@ slider.max = ERAS.length - 1;
 slider.addEventListener("input", () => setEra(+slider.value));
 
 function setEra(i){
+  if (wide) setWide(ERAS[eraIx], false);
   eraIx = i; showDetail(null); eraCard();
   [...$("stops").children].forEach((b, k) => b.classList.toggle("on", k === i));
   try { history.replaceState(null, "", "#" + ERAS[i].id); } catch(err){}
@@ -458,6 +469,14 @@ function startMap(){
       add("-dash", "line", ["match", ["get","edge"], ["dashed","plan"], true, false], {"line-color":["get","color"], "line-width":["interpolate", ["linear"], ["zoom"], 6, 2, 10, 3.5], "line-dasharray":[3, 2]});
       add("-dot", "line", ["==", ["get","edge"], "dotted"], {"line-color":["get","color"], "line-width":["interpolate", ["linear"], ["zoom"], 6, 2, 10, 3.5], "line-dasharray":[0.6, 2.2]});
       map.addLayer({id: e.id + "-firm", type:"line", source: e.id + "-lines", layout:{"line-join":"round"}, paint:{"line-opacity":0, "line-opacity-transition":T, "line-color":"#3b3a36", "line-width":["interpolate", ["linear"], ["zoom"], 6, 1.2, 10, 2.4]}}, before);
+      if (e.wide){
+        map.addSource(e.id + "-wide", {type:"geojson", data:{type:"Feature", properties:{}, geometry:{type:"LineString", coordinates:e.wide.ring.concat([e.wide.ring[0]])}}});
+        map.addLayer({id: e.id + "-wide", type:"line", source: e.id + "-wide", layout:{visibility:"none", "line-join":"round"},
+          paint:{"line-color": e.wide.color, "line-width":2.4, "line-dasharray":[3, 2]}}, before);
+        const d = document.createElement("div"); d.className = "arrow"; d.textContent = e.wide.label;
+        const w = document.createElement("div"); w.appendChild(d);
+        new maplibregl.Marker({element: w, anchor: "center"}).setLngLat(e.wide.at).addTo(map); e._wideLab = d;
+      }
       add("-sel", "line", ["==", ["get","id"], ""], {"line-color":"#2e4a7a", "line-width":2.5, "line-dasharray":[2, 1.5]});
     });
 

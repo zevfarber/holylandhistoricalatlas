@@ -305,7 +305,7 @@ window.BORDERS = { eras:[
       tick:"United Monarchy",
       year:"c. 950 BCE",
       title:"David and Solomon: a debated kingdom",
-      note:"The Bible describes one kingdom of Israel under David and Solomon, ruled from Jerusalem, with neighbouring kingdoms as its vassals. Whether such a kingdom existed, and how large it was, is one of the most argued questions in the field. This map keeps three things apart: dashed lines for the kingdom as the Bible describes it, dotted lines for the neighbours it describes as vassals or tribute-payers (not part of Israel), and a soft patch for what every side accepts. Open “The debate” for the main views, each in its own terms.",
+      note:"The Bible describes one kingdom of Israel under David and Solomon, ruled from Jerusalem, with neighbouring kingdoms as its vassals. Whether such a kingdom existed, and how large it was, is one of the most argued questions in the field. On this map: the dashed blue line is the land of the tribes as the Bible describes it, “from Dan to Beersheba”, with Gilead east of the Jordan; dotted lines mark the neighbours the Bible describes as vassals or tribute-payers (not part of Israel); the soft patch around Jerusalem is what every side accepts; the Negev sites, Timna and Ezion-geber are places argued over. The Bible's widest picture, from the Euphrates to Egypt, is not drawn here; it is in “The debate”, where it can be shown on the map.",
       debate:{ title:"The debate: how big was David and Solomon's kingdom?",
         intro:"Scholars agree that Jerusalem existed in the 10th century BCE and that a “House of David” was remembered as Judah's royal line by the 9th. The main debate today is between two positions: a real kingdom based in Jerusalem that ruled the hill country and more, and a much smaller polity, Judah alone or the highlands around Jerusalem (the “low chronology”). Each is given in its own terms, with the main evidence and how each side reads it. Summaries are ours; exact quotes and pages are being checked.",
         views:[
@@ -338,8 +338,9 @@ window.BORDERS = { eras:[
         ],
         notes:[
           { name:"The Bible's widest picture: “from the River to the border of Egypt”",
-            text:"1 Kings describes Solomon ruling all the kingdoms from the Euphrates (“the River”) to the land of the Philistines and the border of Egypt, “from Tiphsah to Gaza” (1 Kings 5:1, 5:4; 4:21, 4:24 in English Bibles). The great majority of historians, on both sides of the debate above, read this as an ideal or an overstatement rather than a description of real rule, so it is not drawn on the map.",
-            works:"Anchor text: 1 Kings 5:1 and 5:4 (quoted from memory, to check)." },
+            text:"1 Kings describes Solomon ruling all the kingdoms from the Euphrates (“the River”) to the land of the Philistines and the border of Egypt, “from Tiphsah to Gaza” (1 Kings 5:1, 5:4; 4:21, 4:24 in English Bibles). The great majority of historians, on both sides of the debate above, read this as an ideal or an overstatement rather than a description of real rule, so it is not drawn on the map unless you ask for it.",
+            works:"Anchor text: 1 Kings 5:1 and 5:4 (quoted from memory, to check).",
+            toggle:true },
           { name:"A third position: a later literary creation (the “minimalists”)",
             who:"e.g. Thomas L. Thompson; Niels Peter Lemche; Philip R. Davies",
             text:"The United Monarchy is a story composed centuries later (Persian or Hellenistic period), telling us about its writers, not the 10th century. Most scholars today, on both sides of the main debate, set it aside, especially since the Tel Dan stele (below) named a “House of David”.",
@@ -583,7 +584,11 @@ window.BORDERS = { eras:[
         { at:[32.95,30.55],
           text:"← Egypt" }
       ],
-      cityHead:"Places in the debate" },
+      cityHead:"Places in the debate",
+      wide:{ color:"#c9a227",
+        at:[37.2,34.9],
+        label:"The Bible's widest picture: “from the River” (1 Kings 5)",
+        ring:[[34.3,31.35],[33.8,31.1],[34.5,29.62],[35,29.5],[36.2,29.3],[36.9,30.6],[37.5,32],[38.3,34],[38.3,35.9],[37.6,36.1],[36.6,35.6],[36.2,34.6],[35.95,34],[35.62,33.3],[35.1,33.05],[34.95,32.9],[34.9,32.4],[34.95,32],[34.85,31.7],[34.7,31.4]] } },
     { id:"iron",
       tick:"Iron Age II",
       year:"c. 750 BCE",
