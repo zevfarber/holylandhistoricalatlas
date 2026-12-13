@@ -1,4 +1,5 @@
 // Akko (Acre): city data for the shared beta atlas map.
+// 13 Dec 2026: own stops added for 1104, 1291 and 1948 (Zev, 12 Dec: every removal or flight, any period); 1948 bare frame until both sides anchored.
 // Copied from beta/akko/index.html at commit 6ba4f00 (7 Dec 2026). Edit Akko's data here from now on.
 (function(){
 const STOPS = [
@@ -10,11 +11,14 @@ const STOPS = [
   {name:"Roman",         from:-63,   to:324,   ruler:"Roman Empire", tint:"#d8a898", note:"A Roman colony spreads across the plain behind the harbour."},
   {name:"Byzantine",     from:324,   to:638,   ruler:"Eastern Roman Empire", tint:"#c5b1d8", note:"A Christian city with its own bishop."},
   {name:"Early Islamic", from:638,   to:1104,  ruler:"The caliphates", tint:"#a6cdb0", note:"The town contracts to the peninsula; the harbour is rebuilt."},
-  {name:"Crusader",      from:1104,  to:1291,  ruler:"Kingdom of Jerusalem", tint:"#e5c686", note:"The kingdom's chief port, and its capital after 1191."},
-  {name:"Mamluk",        from:1291,  to:1517,  ruler:"Mamluk Sultanate", tint:"#cdb8a2", note:"The city is razed in 1291 and lies largely in ruins."},
+  {name:"1104", from:1104, to:1105, exact:true, ruler:"Kingdom of Jerusalem", tint:"#d6c2a0", note:"King Baldwin I, with a Genoese fleet, takes Akko after a siege. Its Muslim people are allowed to leave under the surrender terms; the chroniclers say some were attacked and robbed as they went."},
+  {name:"Crusader",      from:1105,  to:1291,  ruler:"Kingdom of Jerusalem", tint:"#e5c686", note:"The kingdom's chief port, and its capital after 1191."},
+  {name:"1291", from:1291, to:1292, exact:true, ruler:"Mamluk Sultanate", tint:"#d6c2a0", note:"The Mamluk sultan al-Ashraf Khalīl takes Akko by storm after a siege of six weeks. Many of its Frankish people are killed or taken captive; others flee by sea to Cyprus. The city is razed."},
+  {name:"Mamluk",        from:1292,  to:1517,  ruler:"Mamluk Sultanate", tint:"#cdb8a2", note:"The city is razed in 1291 and lies largely in ruins."},
   {name:"Ottoman",       from:1517,  to:1918,  ruler:"Ottoman Empire", tint:"#b5d0c1", note:"Rebuilt and walled in the eighteenth century."},
   {name:"British Mandate",from:1918, to:1948,  ruler:"British Mandate for Palestine", tint:"#d8b4b4", note:"A new town grows north of the walls."},
-  {name:"State of Israel",from:1948, to:2026,  ruler:"State of Israel", tint:"#b4c6e0", note:"The modern city surrounds the walled Old City."}
+  {name:"1948", from:1948, to:1949, exact:true, ruler:"War, then Israel", tint:"#d6c2a0", note:"In May 1948 Jewish forces take Akko, and most of its Arab people flee or are driven out. How and why this happened is told differently. The accounts are being gathered; each side's account will be shown here, in its own words, once it is anchored."},
+  {name:"State of Israel",from:1949, to:2026,  ruler:"State of Israel", tint:"#b4c6e0", note:"The modern city surrounds the walled Old City."}
 ];
 
 // ---------- How we know: one anchor per period (Dec 7, 2026) ----------
@@ -59,10 +63,12 @@ const PERIOD_ANCHORS = [
    where:"al-Muqaddasī, Aḥsan al-taqāsīm (985 CE), ed. M. J. de Goeje (1877), pp. 162–163. Translation: G. Le Strange, Palestine under the Moslems (1890), pp. 328–329.",
    more:["He describes the method: a breakwater laid on rafts of sycamore beams, with a great gate to the west and a chain across it at night."],
    alt:"Whether the harbour's surviving eastern breakwater (under the Tower of Flies) is Ibn Ṭūlūn's work is a scholarly question."},
+  null,
   {site:"hosp", photo:{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Acre_-_Knights_Halls1.jpg/960px-Acre_-_Knights_Halls1.jpg", caption:"The Hospitallers' halls, still standing under the Ottoman citadel.", credit:"McKaby, CC BY-SA 4.0", href:"https://commons.wikimedia.org/wiki/File:Acre_-_Knights_Halls1.jpg"}, status:"draft", claim:"Under the Crusaders Akko was the chief city of the Frankish states, as both Muslim and Christian visitors say.",
    quote:"هي قاعدة مدن الافرنج بالشام", rtl:"ar", trans:"it is the capital of the Frankish cities in Syria", transNote:"literal translation",
    where:"Ibn Jubayr, Travels (he arrived on 18 September 1184), ed. W. Wright (1852), p. 306.",
    more:["Wilbrand of Oldenburg, who arrived on 25 August 1211, calls it ‘principalis et capitanea’, the principal and chief city of the Franks in Syria (Laurent 1864, p. 163).", "The Hospitallers' great halls still stand under the Ottoman citadel."], alt:""},
+  null,
   {site:"town", status:"draft", claim:"After the Mamluk conquest of 1291 the city lay in ruins. The prince and historian Abu'l-Fidāʾ, who fought in the siege, says so.",
    quote:"وهى الآن خراب … وحضرت فتوحها", rtl:"ar", trans:"it is now in ruins … and I was present at its conquest",
    where:"Abu'l-Fidāʾ, Taqwīm al-buldān (c. 1321), ed. Reinaud & de Slane (1840), p. 243.",
@@ -74,6 +80,7 @@ const PERIOD_ANCHORS = [
    image:"Scan to come: the census table for Acre.", where:"J. B. Barron, Palestine: Report and General Abstracts of the Census of 1922 (1923), Table III, p. 6: Muslims 4,883; Christians 1,344; Bahá'ís 102; Jews 78; Druze 13.",
    more:["The 1931 census counted 7,897 (E. Mills, Census of Palestine 1931: Population of Villages, Towns and Administrative Areas, 1932, p. 99).", "British forces took Acre on 23 September 1918: ‘At Acre the 13th Cavalry Brigade met with little opposition’ (Allenby's despatch, London Gazette, supplement 31087, p. 15188)."],
    alt:"1918 marks the British military occupation. Civil government began in 1920, and the Mandate formally took effect in 1923."},
+  null,
   {site:"town", status:"draft", claim:"The Old City of Akko was inscribed on UNESCO's World Heritage List in 2001.",
    quote:"an exceptional picture of the layout and structures of the capital of the medieval Crusader Kingdom of Jerusalem", transNote:"criterion (iii), in the original English",
    where:"UNESCO World Heritage Committee, 25th session (Helsinki, 2001), decision 25 COM X.A; site no. 1042.",
