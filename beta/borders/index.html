@@ -191,7 +191,7 @@ ERAS.forEach(e => { if (e.same){ const t = ERAS.find(x => x.id === e.same);
   e.features = JSON.parse(JSON.stringify(t.features)).map(f => Object.assign(f, {id: e.id + "~" + f.id})); } });
 ERAS.forEach(e => e.features.forEach(f => {
   if (f.blob){ f.ring = blob(...f.blob); f.label = f.label || {at:[f.blob[0], f.blob[1]], cls:"city"}; }
-  f.ring = f.ring.map(([x, y]) => [x <= 32.6 ? 31.4 : x >= 37.45 ? 38.8 : x, y <= 28.85 ? 28.0 : y >= 34.45 ? 35.4 : y]);
+  f.ring = f.ring.map(([x, y]) => [x === 32.6 ? 31.4 : x === 37.45 ? 38.8 : x, y === 28.85 ? 28.0 : y === 34.45 ? 35.4 : y]);   // only the exact frame-edge values stretch past the frame
   const r = f.ring; if (r[0][0] !== r[r.length-1][0] || r[0][1] !== r[r.length-1][1]) r.push(r[0]);
 }));
 
