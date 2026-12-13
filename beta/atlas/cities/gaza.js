@@ -11,19 +11,25 @@ const STOPS = [
   {name:"Late Bronze",     from:-1550, to:-1150, ruler:"Egyptian New Kingdom", tint:"#e2b684", note:"Gaza appears by name, as Egypt's base on the coast road into Canaan."},
   {name:"Iron Age",        from:-1150, to:-539,  ruler:"Philistine kings, then Assyria's vassals", tint:"#cba3b3", note:"One of the five Philistine cities, on its mound inland from the sea."},
   {name:"Persian",         from:-539,  to:-332,  ruler:"Achaemenid Empire", tint:"#b9c79c", note:"A large trading city at the end of the incense road from Arabia."},
-  {name:"Hellenistic",     from:-332,  to:-63,   ruler:"Alexander, the Ptolemies, then the Seleucids", tint:"#a7c4d2", note:"Alexander takes the walled city after a siege; it changes hands between the Macedonian kingdoms."},
+  {name:"332 BCE",         from:-332,  to:-331,  exact:true, ruler:"Alexander the Great", tint:"#d6c2a0", note:"Alexander takes Gaza after a siege of about two months. Its defenders are killed and the women and children are sold into slavery; Alexander resettles the city with people from the area."},
+  {name:"Hellenistic",     from:-331,  to:-96,   ruler:"Alexander, the Ptolemies, then the Seleucids", tint:"#a7c4d2", note:"Alexander takes the walled city after a siege; it changes hands between the Macedonian kingdoms."},
+  {name:"96 BCE",          from:-96,   to:-95,   exact:true, ruler:"The Hasmonean king Alexander Jannaeus", tint:"#d6c2a0", note:"After a year-long siege the Hasmonean king Alexander Jannaeus takes Gaza by treachery, and his troops kill its people and destroy the city."},
+  {name:"Hasmonean",       from:-95,   to:-63,   ruler:"The Hasmonean kingdom", tint:"#a7c4d2", note:"Gaza lies largely in ruins under Hasmonean rule, until the Romans take the region and the city is rebuilt."},
   {name:"Roman",           from:-63,   to:324,   ruler:"Roman Empire", tint:"#d8a898", note:"A Greek city of the Roman East, with its port at Maiumas on the coast."},
   {name:"Byzantine",       from:324,   to:637,   ruler:"Eastern Roman Empire", tint:"#c5b1d8", note:"A Christian city with schools of rhetoric, shown on the Madaba mosaic map."},
   {name:"Early Islamic",   from:637,   to:1100,  ruler:"The caliphates", tint:"#a6cdb0", note:"A town on the high road to Egypt, remembered as the burial place of the Prophet's great-grandfather."},
   {name:"Crusader–Ayyubid",from:1100,  to:1260,  ruler:"Kingdom of Jerusalem, then the Ayyubids", tint:"#e5c686", note:"The Franks refortify Gaza and build a church; Saladin takes it in 1187."},
   {name:"Mamluk",          from:1260,  to:1516,  ruler:"Mamluk Sultanate", tint:"#cdb8a2", note:"Seat of a Mamluk province, with new mosques, schools and baths."},
   {name:"Ottoman",         from:1516,  to:1917,  ruler:"Ottoman Empire", tint:"#b5d0c1", note:"A district town on its hill, among gardens and sand dunes."},
-  {name:"British",         from:1917,  to:1929,  exactTo:true, ruler:"British military rule, then the British Mandate", tint:"#d8b4b4", note:"Taken by British forces in 1917 after three battles; part of Mandatory Palestine."},
+  {name:"1917",            from:1917,  to:1918,  exact:true, ruler:"The Ottoman Empire, then British military rule", tint:"#d6c2a0", note:"With the front line at Gaza in spring 1917, the Ottoman authorities order its people out of the town. Britain takes the emptied town in November 1917, after three battles."},
+  {name:"British",         from:1918,  to:1929,  exactTo:true, ruler:"British military rule, then the British Mandate", tint:"#d8b4b4", note:"Taken by British forces in 1917 after three battles; part of Mandatory Palestine."},
   {name:"1929",            from:1929,  to:1930,  exact:true, ruler:"British Mandate", tint:"#d6c2a0", note:"In the riots of August 1929 the small Jewish community of Gaza is taken out of the city under police guard, on 25 August, and the community is not re-formed. How it happened is told differently."},
   {name:"Late Mandate",    from:1930,  to:1948,  exactTo:true, ruler:"British Mandate", tint:"#d8b4b4", note:"Gaza is the main town of the Mandate's southern district, an Arab town with almost no Jewish residents."},
   {name:"Egyptian rule",   from:1948,  to:1967,  ruler:"Egypt (military administration; not annexed)", tint:"#d4c9a8", note:"After the 1948 war, Gaza is the main city of the Gaza Strip, held by Egypt; its population swells with refugees."},
   {name:"Israeli rule",    from:1967,  to:1994,  ruler:"Israeli military government", tint:"#b4c6e0", note:"Israel captures the Strip in June 1967 and governs it through a military government. The terms used for this rule are contested."},
-  {name:"Self-rule and war", from:1994,  to:2026,  exactFrom:true, ruler:"Palestinian Authority, then Hamas (from 2007); contested", tint:"#c9c2d6", note:"Palestinian self-rule begins in 1994. Israel withdraws in 2005; Hamas takes control in 2007. The war that began on 7 October 2023 leaves much of the city destroyed. A ceasefire has held, with violations, since October 2025, and the city's future is unsettled."}
+  {name:"Self-rule",       from:1994,  to:2023,  exactFrom:true, ruler:"Palestinian Authority, then Hamas (from 2007); contested", tint:"#c9c2d6", note:"Palestinian self-rule begins in 1994. Israel withdraws in 2005; Hamas takes control in 2007."},
+  {name:"2023–2025",       from:2023,  to:2025,  exact:true, ruler:"Contested (war)", tint:"#d6c2a0", note:"War from 7 October 2023. Most of the people of Gaza City leave their homes, many of them more than once. How and why is told differently; each side's account will be shown once anchored."},
+  {name:"Ceasefire",       from:2025,  to:2026,  exactFrom:true, ruler:"Contested: Hamas in part of the Strip, Israeli forces in the rest; a UN-endorsed transitional plan", tint:"#c9c2d6", note:"Much of the city is destroyed. A ceasefire has held, with violations, since October 2025, and the city's future is unsettled."}
 ];
 
 const PERIOD_ANCHORS = [
@@ -63,12 +69,15 @@ const PERIOD_ANCHORS = [
    where:"Arrian, Anabasis of Alexander 2.25.4 (written 2nd c. CE). Greek: Mnemosyne library, Centre for the Greek Language; English: E. J. Chinnock (1884).",
    more:["Herodotus (2.159; 3.5) describes a great city, Kadytis, on this coast, ‘not much smaller than Sardis’; most scholars take it to be Gaza (wording to transcribe).", "Quintus Curtius (4.6.7) calls the commander Betis and stresses his loyalty to Darius (to check).", "The coin's legend, as catalogued by the BnF: ‘°ZH (caractères phéniciens)’; dated ‘c. 450–331 avant J.-C. (Gitler-Tal)’."],
    alt:"Some older scholars identified Herodotus' Kadytis with Jerusalem rather than Gaza."},
+  null, // 332 BCE (removal), anchors from Grok (gaza-2)
   {site:"gaza", status:"draft",
    claim:"Gaza was a large walled city on a high mound, about 20 stades (some 3.5 km) from the sea. Alexander took it after a siege of about two months in 332 BCE.",
    quote:"μεγάλη δὲ πόλις ἡ Γάζα ἦν καὶ ἐπὶ χώματος ὑψηλοῦ ᾤκιστο καὶ τεῖχος περιεβέβλητο αὐτῇ ὀχυρόν", trans:"The city of Gaza was large, and had been built upon a lofty mound, around which a strong wall had been carried",
    where:"Arrian, Anabasis of Alexander 2.26.1. Greek: Mnemosyne library, Centre for the Greek Language; English: E. J. Chinnock (1884).",
    more:["The same passage gives the distance from the sea: ‘Ἀπέχει δὲ ἡ Γάζα τῆς μὲν θαλάσσης εἴκοσι μάλιστα σταδίους’ (Gaza is about twenty stades from the sea).", "Ptolemaic and Seleucid rule: Polybius 16.22a on Gaza's loyal resistance to Antiochus III (to check).", "The Hasmonean king Alexander Jannaeus took and sacked Gaza around 96 BCE (Josephus, Antiquities 13.358–364; to check)."],
    alt:"Arrian wrote four centuries later, from lost histories by Ptolemy and Aristobulus. The ‘mound’ is Gaza's ancient tell, now under the Old City. Strabo (16.2.30) says Gaza stayed deserted after its destruction; later sources show it was rebuilt (to check)."},
+  null, // 96 BCE (removal)
+  null, // Hasmonean
   {site:"gaza", status:"draft",
    photo:{src:W+"thumb/b/b3/Monnaie_-_Bronze%2C_Gaza%2C_Jud%C3%A9e%2C_Hadrien_-_btv1b8498931p_%282_of_2%29.jpg/960px-Monnaie_-_Bronze%2C_Gaza%2C_Jud%C3%A9e%2C_Hadrien_-_btv1b8498931p_%282_of_2%29.jpg", caption:"A bronze coin of Gaza under Hadrian, 133/134 CE. Reverse legend, as catalogued: ΓΑΖΑ ΜΑΡΝΑ (Gaza, Marnas), the city and its god (BnF; RPC III 12706).", credit:"Bibliothèque nationale de France, public domain", href:C+"Monnaie_-_Bronze%2C_Gaza%2C_Jud%C3%A9e%2C_Hadrien_-_btv1b8498931p_%282_of_2%29.jpg"},
    claim:"Gaza was a Greek city under Rome. After Herod's death (4 BCE) Augustus detached it from the Jewish kingdom and attached it to the Roman province of Syria.",
@@ -112,6 +121,7 @@ const PERIOD_ANCHORS = [
    where:"Bonaparte, letter ‘To the sheikhs and ulema of Gaza’, Khan Yunis, 6 ventôse an VII (24 February 1799): Correspondance de Napoléon Ier, vol. 5 (1860), no. 3991. Photograph: American Colony Photo Department, about 1900; Library of Congress, Matson Collection, matpc.01377.",
    more:["The Ottoman tax register of 1596 lists Gaza's quarters (W.-D. Hütteroth and K. Abdulfattah, Historical Geography of Palestine, 1977; to check).", "The next day's letter (no. 3992, Gaza, 8 ventôse an VII): ‘le général Kleber prenait possession de la ville de Gaza’ (General Kléber was taking possession of the town of Gaza).", "Qasr al-Basha in the Old City served as a governor's residence (to anchor)."],
    alt:"An Ottoman document for Ottoman rule (a firman, or the 1596 register itself) is still to add; Napoleon's letter shows it from outside."},
+  null, // 1917 (removal)
   {site:"gaza", status:"draft",
    photo:{src:W+"e/ee/RuinsOfGaza.jpg", caption:"‘Ruins of Gaza at the time of the great attack, 1917.’", credit:"American Colony Photo Department, public domain", href:C+"RuinsOfGaza.jpg"},
    claim:"In 1917 Gaza was on the Ottoman front line. British forces took it in November 1917, after three battles; Britain then ruled it, under the League of Nations Mandate from the 1920s.",
@@ -145,6 +155,8 @@ const PERIOD_ANCHORS = [
    where:"Agreement on the Gaza Strip and the Jericho Area (the Cairo Agreement), 4 May 1994, Article III.1.",
    more:["A primary document for the start of military rule in June 1967 is still to add (the military proclamations for the Gaza Strip).", "Israeli settlements were built in the Strip from the 1970s (to anchor).", "The first Intifada broke out in Gaza in December 1987 (to anchor)."],
    alt:"The words differ. UN bodies, the International Court of Justice and most states call the Strip occupied territory; Israeli governments have used terms such as ‘administered territories’, and dispute that the occupation continued after 2005."},
+  null, // Self-rule (1994–2023)
+  null, // 2023–2025 (displacement; frame only until each side is anchored)
   {site:"gaza", status:"draft", contested:true,
    photo:{src:W+"thumb/2/27/Great_Mosque_of_Gaza_%28Omari_Mosque%29.jpg/960px-Great_Mosque_of_Gaza_%28Omari_Mosque%29.jpg", caption:"The Great Mosque of Gaza in November 2022, before the war.", credit:"Dan Palraz, CC BY-SA 4.0", href:C+"Great_Mosque_of_Gaza_%28Omari_Mosque%29.jpg"},
    claim:"Palestinian self-rule began in 1994. Since the war that began in October 2023, the city's future has been unsettled. In November 2025 the UN Security Council endorsed a transitional plan for Gaza.",
