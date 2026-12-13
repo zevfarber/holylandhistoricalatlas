@@ -33,7 +33,8 @@ body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:
 .alab.nb .n{font-weight:400;font-style:italic;font-size:15px;color:var(--ink-soft)}
 .alab.nb .alt i{color:var(--ink-soft)}
 .alab.city .n{font-size:13px;font-weight:400}
-.alab.city.hide{opacity:0;pointer-events:none}
+.alab.hide{opacity:0 !important;pointer-events:none !important}
+.alab.noalt .alt{display:none}
 .alab.wash .hd{display:inline-block;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#fff;font-weight:600;
   background:var(--wc,#8b3a3a);padding:3px 9px;border-radius:999px;text-shadow:none;margin-bottom:3px;box-shadow:0 1px 4px rgba(44,41,36,.25)}
 .alab.wash:hover .hd{filter:brightness(1.12)}
@@ -172,7 +173,7 @@ ul.ev{margin:4px 0 0;padding-left:18px;font-size:13.5px;display:flex;flex-direct
 <div class="err" id="err" role="alert" hidden></div>
 </div>
 
-<script src="borders.js?v=hell1"></script>
+<script src="borders.js?v=conq1"></script>
 <script>
 const $ = id => document.getElementById(id);
 const ERAS = window.BORDERS.eras;
@@ -277,7 +278,8 @@ function pad(){
 }
 function bbox(fs){
   let b = [180, 90, -180, -90];
-  fs.forEach(f => f.ring.forEach(([x, y]) => { b[0] = Math.min(b[0], x); b[1] = Math.min(b[1], y); b[2] = Math.max(b[2], x); b[3] = Math.max(b[3], y); }));
+  const edge = ([x, y]) => x <= 31.4 || x >= 37.45 || y <= 28.0 || y >= 34.45;   // points that only stretch an area off the map
+  fs.forEach(f => f.ring.forEach(([x, y]) => { if (fs.length > 1 && edge([x, y])) return; b[0] = Math.min(b[0], x); b[1] = Math.min(b[1], y); b[2] = Math.max(b[2], x); b[3] = Math.max(b[3], y); }));
   return [[Math.max(b[0], 30.3), Math.max(b[1], 27.3)], [Math.min(b[2], 41.7), Math.min(b[3], 36.7)]];
 }
 function frame(fs, mz){
@@ -407,10 +409,26 @@ const LAYERS = e => [
   [e.id + "-nb", "fill-opacity", .38], [e.id + "-unit", "fill-opacity", .5],
   [e.id + "-firm", "line-opacity", .8], [e.id + "-dash", "line-opacity", .95], [e.id + "-dot", "line-opacity", .95], [e.id + "-plan", "fill-opacity", .32], [e.id + "-sel", "line-opacity", .95] ];
 
+// Names must never sit on top of each other. Show them in order of importance (the land's units,
+// then places, then empires and neighbours); a name that would overlap one already shown first drops
+// its second line of other names, and if it still overlaps it is hidden until the map is zoomed in.
+const PRI = {unit:0, city:1, wash:2, neighbor:3};
 function zoomLabels(){
   if (!map) return;
-  const z = map.getZoom();
-  document.querySelectorAll(".alab.city").forEach(x => x.classList.toggle("hide", z < 6.4));
+  const e = ERAS[eraIx]; if (!e) return;
+  const fs = e.features.filter(f => f._lab).sort((a, b) => PRI[a.kind] - PRI[b.kind]);
+  const placed = [];
+  const hit = r => placed.some(q => r.left < q.right + 4 && r.right > q.left - 4 && r.top < q.bottom + 2 && r.bottom > q.top - 2);
+  (e._arrows || []).forEach(a => placed.push(a.getBoundingClientRect()));
+  fs.forEach(f => {
+    const d = f._lab; d.classList.remove("noalt", "hide");
+    if (f === selected){ placed.push(d.getBoundingClientRect()); return; }
+    if (hit(d.getBoundingClientRect())){
+      d.classList.add("noalt");
+      if (hit(d.getBoundingClientRect())){ d.classList.add("hide"); return; }
+    }
+    placed.push(d.getBoundingClientRect());
+  });
 }
 
 function startMap(){
@@ -424,7 +442,7 @@ function startMap(){
   map.addControl(new maplibregl.NavigationControl({showCompass:false}), "top-right");
   map.addControl(new maplibregl.ScaleControl({unit:"metric"}), "bottom-left");
   map.on("error", e => { if (!ready){ $("err").textContent = "The terrain could not be loaded. Reload the page."; $("err").hidden = false; } });
-  map.on("zoom", zoomLabels);
+  map.on("moveend", zoomLabels);
 
   map.on("load", () => {
     const layers = map.getStyle().layers;
