@@ -193,7 +193,7 @@ function eraCard(){
   $("era").querySelectorAll(".abtn").forEach(b => b.addEventListener("click", () => showDetail(e.features.find(f => f.id === b.dataset.id))));
 }
 function anchorHtml(a, lbl){
-  return `<div class="anchor"><p class="label">${esc(lbl || "Anchor")}</p><p class="quote">${esc(a.orig)}</p><div class="trans">${esc(a.trans)}</div><div class="where">${esc(a.where)}</div>${a.check ? `<div class="chk">Quoted from memory, ${esc(a.check)}</div>` : ""}</div>`;
+  return `<div class="anchor"><p class="label">${esc(lbl || "Anchor")}</p><p class="quote">${esc(a.orig)}</p>${a.trans ? `<div class="trans">${esc(a.trans)}</div>` : ""}<div class="where">${esc(a.where)}</div>${a.check ? `<div class="chk">${a.check === "to check" ? "Quoted from memory, to check" : "Not yet seen in full: " + esc(a.check)}</div>` : ""}</div>`;
 }
 function showDetail(f){
   selected = f;
