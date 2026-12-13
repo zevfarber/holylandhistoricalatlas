@@ -1,0 +1,497 @@
+// Merged map: the cities layer on the borders map, and the city view you enter from it (13 Dec 2026).
+// Rules (Zev and the coordinator, 13 Dec 2026):
+//  - One year axis. Every borders stop has a year (engine.js, eraYear); each city shows the period of its own
+//    file (../atlas/cities/<id>.js) that covers that year. A city with no period covering the year is hidden.
+//  - A handful of main cities per stop (main-cities.js); the others appear as you zoom in.
+//  - Hidden is not "did not exist": a city whose every spot is a ruin in that year shows as a faint ruin mark,
+//    only at close zoom. A city whose file does not reach that year (not yet researched) stays hidden.
+//  - Click a city: a small card (its name in that period, one line, "Enter city"). Entering keeps the year;
+//    going back returns to the same borders stop and view.
+// The city view reuses the cities map's engine (beta/atlas/index.html): spots, town outlines, anchors.
+(function(){
+const CITY = ATLAS.cities;
+const mk = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const fmtY = y => y < 0 ? (-y) + " BCE" : y + " CE";
+const approx = y => { const step = y < 1500 ? 50 : 10; const r = Math.round(y / step) * step; return r === 0 ? 1 : r; };
+function rangeText(a, b, exA, exB){
+  if (exB === undefined) exB = exA;
+  const A = exA ? a : approx(a), B = b >= 2026 ? null : (exB ? b : approx(b));
+  const cA = exA ? "" : "c. ", cB = exB ? "" : "c. ";
+  if (B === null) return cA + fmtY(A) + " to today";
+  if (A < 0 && B < 0) return cA + (-A) + "–" + (exA === exB ? "" : cB) + (-B) + " BCE";
+  if (A > 0 && B > 0) return cA + A + "–" + (exA === exB ? "" : cB) + B + " CE";
+  return cA + fmtY(A) + "–" + cB + fmtY(B);
+}
+const spanOf = o => rangeText(o.from, o.to, !!(o.exact || o.exactFrom), !!(o.exact || o.exactTo));
+const phaseAt = (site, y) => site.phases.find(p => y >= p.from && y < p.to);
+const isEvent = s => !!s.exact && s.to - s.from <= 3;
+
+// ---------- a city in a given year ----------
+function stopAt(c, y){
+  const st = c.stops, last = st[st.length - 1];
+  return st.find(s => y >= s.from && y < s.to) || (y >= last.to && last.to >= 2026 ? last : null);
+}
+function cityAt(c, y){
+  const stop = stopAt(c, y); if (!stop) return null;
+  const ph = c.sites.map(s => phaseAt(s, y)).filter(Boolean);
+  const cn = c.cityNames.find(n => y >= n.from && y < n.to);
+  let name = (cn && cn.name) || c.name, ruin = ph.length > 0 && ph.every(p => p.state === "ruin");
+  if (/^\(.*\)$/.test(name)){ name = c.name + " · " + name.slice(1, -1); ruin = true; }   // e.g. "(no town)"
+  return {stop, ruin, event: isEvent(stop), name};
+}
+
+// Regions for the side list, from where the city lies.
+const REGIONS = ["Galilee and the north", "Coast and lowlands", "Hill country", "Jordan valley", "South and Negev", "East of the Jordan", "Lebanon and Syria"];
+function regionOf(c){
+  const [x, y] = c.center;
+  if (y >= 33.1 && (x < 35.45 || x > 35.8)) return REGIONS[6];
+  if (x > 35.8) return REGIONS[5];
+  if (y < 31.45) return REGIONS[4];
+  if (y >= 32.55) return REGIONS[0];
+  if (x > 35.38) return REGIONS[3];
+  if (x < 34.98) return REGIONS[1];
+  return REGIONS[2];
+}
+CITY.forEach(c => c._region = regionOf(c));
+
+function mainList(e){
+  if (Array.isArray(e.main)) return e.main;
+  const T = window.MAIN_CITIES || {};
+  for (let k = ERAS.indexOf(e); k >= 0; k--) if (T[ERAS[k].id]) return T[ERAS[k].id];
+  return [];
+}
+
+// ---------- state ----------
+let now = [];            // [{c, at}] for the current borders stop
+let popup = null, inCity = null;
+const marks = {};
+
+function compute(){
+  const e = ERAS[eraIx], y = e._y, main = mainList(e);
+  // A city the borders map already names as a city-state in this stop keeps only its dot here (no second name).
+  const named = e.features.filter(f => f.kind === "city" && f.label).map(f => f.label.at);
+  now = CITY.map(c => {
+    const at = cityAt(c, y); if (!at) return null;
+    at.main = main.includes(c.id) || at.event;
+    at.dup = named.some(([x, yy]) => Math.abs(x - c.center[0]) < 0.12 && Math.abs(yy - c.center[1]) < 0.12);
+    return {c, at};
+  }).filter(Boolean);
+}
+
+// ---------- markers ----------
+function makeMarkers(){
+  CITY.forEach(c => {
+    const d = mk("div", "cmk"); d.tabIndex = -1; d.setAttribute("role", "button");
+    d.append(mk("span", "cd"), mk("span", "cl", c.name));
+    const go = ev => { ev.stopPropagation(); openCard(c); };
+    d.addEventListener("click", go);
+    d.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " "){ ev.preventDefault(); go(ev); } });
+    const w = mk("div"); w.appendChild(d);
+    new maplibregl.Marker({element: w, anchor: "center"}).setLngLat(c.center).addTo(map);
+    marks[c.id] = d;
+  });
+}
+
+// Which city names show: main ones always, others from zoom 8.2, ruins from zoom 9 (a main ruin always).
+// A name that would sit on an area's name or another city's name keeps only its dot (hover shows the name).
+function labels(){
+  if (!map || !Object.keys(marks).length) return;
+  const z = map.getZoom(), shown = new Set();
+  const rank = x => (x.at.main ? 0 : 2) + (x.at.ruin ? 1 : 0);
+  const order = now.slice().sort((a, b) => rank(a) - rank(b));
+  const boxes = [];
+  const grow = (r, p) => ({left: r.left - p, right: r.right + p, top: r.top - p, bottom: r.bottom + p});
+  const hit = r => boxes.some(q => r.left < q.right && r.right > q.left && r.top < q.bottom && r.bottom > q.top);
+  document.querySelectorAll(".alab.on:not(.hide), .arrow.on").forEach(a => boxes.push(a.getBoundingClientRect()));
+  document.querySelectorAll(".panel").forEach(p => { const r = p.getBoundingClientRect(); if (r.width) boxes.push(grow(r, 4)); });
+  order.forEach(({c, at}) => {
+    // A city the borders map already draws as a city-state is reached from that area's card instead.
+    const vis = !at.dup && (at.main || (at.ruin ? z >= 9 : z >= 8.2));
+    if (!vis) return;
+    shown.add(c.id);
+    const d = marks[c.id];
+    d.querySelector(".cl").textContent = at.name;
+    d.className = "cmk on" + (at.main ? " main" : "") + (at.ruin ? " ruin" : "") + (at.event ? " ev" : "");
+    d.tabIndex = 0; d.setAttribute("aria-label", at.name + (at.ruin ? " (ruin)" : "") + ": open");
+    // the name goes right of the dot, else left, above or below; if it fits nowhere only the dot shows
+    const lbl = d.querySelector(".cl"), PL = ["pr", "pl", "pt", "pb"];
+    let ok = null;
+    for (const pos of PL){
+      PL.forEach(k => d.classList.toggle(k, k === pos));
+      const r = grow(lbl.getBoundingClientRect(), 2);
+      if (!hit(r)){ ok = r; break; }
+    }
+    boxes.push(d.querySelector(".cd").getBoundingClientRect());
+    if (ok) boxes.push(ok); else { PL.forEach(k => d.classList.toggle(k, k === "pr")); d.classList.add("nolbl"); }
+  });
+  CITY.forEach(c => { if (!shown.has(c.id)){ const d = marks[c.id]; d.className = "cmk"; d.tabIndex = -1; } });
+}
+
+// ---------- side list: the cities of this period, by region ----------
+function sideList(){
+  const box = $("clist"); box.textContent = "";
+  const e = ERAS[eraIx];
+  box.append(mk("h4", null, "Cities in " + e.year + " (" + now.length + ")"));
+  box.append(mk("p", "hint2", "Bold: the main cities of this period. Faint: in ruins then. Click one to fly there."));
+  REGIONS.forEach(r => {
+    const xs = now.filter(x => x.c._region === r).sort((a, b) => (b.at.main - a.at.main) || (a.at.ruin - b.at.ruin) || a.at.name.localeCompare(b.at.name));
+    if (!xs.length) return;
+    box.append(mk("h5", null, r));
+    const ul = mk("ul");
+    xs.forEach(({c, at}) => {
+      const li = mk("li"), b = mk("button");
+      b.type = "button"; b.className = (at.main ? "main" : "") + (at.ruin ? " ruin" : "") + (at.event ? " ev" : "");
+      b.append(mk("span", "d"), mk("span", null, at.name));
+      if (at.name !== c.name && !c.name.includes(at.name)) b.append(mk("small", null, "(" + c.name + ")"));
+      b.addEventListener("click", () => {
+        map.flyTo({center: c.center, zoom: Math.max(map.getZoom(), at.ruin ? 9.4 : 8.6), speed: 0.9, essential: true});
+        map.once("moveend", () => openCard(c));
+      });
+      li.append(b); ul.append(li);
+    });
+    box.append(ul);
+  });
+  if (!now.length) box.append(mk("p", "hint2", "No city on the map has a period this early yet."));
+}
+
+// ---------- the small card ----------
+function openCard(c){
+  if (popup) popup.remove();
+  const y = ERAS[eraIx]._y, at = cityAt(c, y); if (!at) return;
+  const d = mk("div");
+  d.append(mk("h3", null, at.name));
+  if (at.name !== c.name) d.append(mk("div", "usual", "Today: " + c.name));
+  d.append(mk("div", "per", at.stop.name + " · " + spanOf(at.stop)));
+  const first = (at.stop.note || "").split(/(?<=[.!?])\s+/)[0];
+  d.append(mk("p", "one", first));
+  if (at.ruin) d.append(mk("div", "rn", "In ruins in this period."));
+  const b = mk("button", "enter", "Enter " + c.name + " →"); b.type = "button";
+  b.addEventListener("click", () => enter(c, y));
+  d.append(b);
+  popup = new maplibregl.Popup({className: "cpop", offset: 12, maxWidth: "280px", focusAfterOpen: true}).setLngLat(c.center).setDOMContent(d).addTo(map);
+}
+
+// ---------- hooks called by engine.js ----------
+function onEra(quiet){
+  if (popup && !quiet){ popup.remove(); popup = null; }
+  compute(); sideList(); labels();
+}
+function mapReady(){
+  makeMarkers();
+  map.on("zoom", () => { if (!inCity) labels(); });
+  compute(); labels();
+  const want = location.hash.slice(1).split("/")[1];
+  const c = want && CITY.find(x => x.id === want);
+  if (c && cityAt(c, ERAS[eraIx]._y)) setTimeout(() => enter(c, ERAS[eraIx]._y), 300);
+}
+function areaHook(f, d){
+  if (f.kind !== "city" || !f.label) return;
+  const [x, y] = f.label.at, hit = now.find(n => Math.abs(x - n.c.center[0]) < 0.12 && Math.abs(y - n.c.center[1]) < 0.12);
+  if (!hit) return;
+  const b = mk("button", "debatebtn", "Enter " + hit.c.name + " in this period →"); b.type = "button";
+  b.addEventListener("click", () => enter(hit.c, ERAS[eraIx]._y));
+  const h3 = d.querySelector("h3"); h3.after(b);
+}
+window.CITIES = {onEra, areaHook, mapReady, labels: () => { if (!inCity) labels(); }, inside: () => !!inCity};
+onEra(true);
+if (ready) mapReady();
+
+// ======================================================================================
+// The city view: the cities map's engine, run inside this page for one city at a time.
+// ======================================================================================
+const EXT_PAINT = {
+  walled:{fill:"#2c2924", fo:.22, line:"#4a4036", lw:1.6, lo:.9},
+  town:  {fill:"#2c2924", fo:.20, line:"#2c2924", lw:1.2, lo:.6},
+  sprawl:{fill:"#2c2924", fo:.09, line:"#2c2924", lw:1,   lo:.35, dash:[3,3]}
+};
+const cs = $("ct");
+let cur = null, selected = null, lastSig = "", lastStop = -1, back = null, siteEls = {}, siteMarkers = [], extIds = [];
+
+function shownYear(y, s){ return s && s.exact && s.to - s.from <= 5 ? fmtY(y) : "c. " + fmtY(approx(y)); }
+function yearOf(v){
+  const st = cur.stops, i = Math.min(Math.floor(v), st.length - 1), f = Math.min(v - i, 1), s = st[i];
+  const y = Math.round(s.from + f * (s.to - s.from));
+  return {i, year: Math.min(i < st.length - 1 ? Math.min(y, s.to - 1) : y, 2026)};
+}
+function valueFor(c, year){
+  const st = c.stops;
+  if (year < st[0].from) return 0;
+  for (let i = 0; i < st.length; i++){ const s = st[i]; if (year >= s.from && year < s.to) return i + (year - s.from) / (s.to - s.from); }
+  return st.length - 0.001;
+}
+// The borders stop that goes with a year in a city: for a one-off event stop, the borders event of that year if
+// there is one; otherwise the latest ordinary borders stop at or before the year.
+function eraFor(year, stop){
+  if (stop && isEvent(stop)){
+    const k = ERAS.findIndex(e => e.kind === "event" && e._y >= stop.from && e._y < stop.to);
+    if (k >= 0) return k;
+  }
+  let best = 0;
+  ERAS.forEach((e, k) => { if (e.kind !== "event" && e._y <= year) best = k; });
+  return best;
+}
+function beforeLayer(){
+  const layers = map.getStyle().layers;
+  const w = layers.find(l => /water|ocean|sea/i.test(l["source-layer"] || "") && l.type === "fill") || layers.find(l => /water|ocean/i.test(l.id) && l.type === "fill");
+  return w ? w.id : undefined;
+}
+
+function enter(c, year){
+  if (popup){ popup.remove(); popup = null; }
+  if (inCity) leave(true);
+  inCity = cur = c; selected = null; lastSig = ""; lastStop = -1;
+  back = {era: eraIx, year, stop: stopAt(c, year), center: map.getCenter(), zoom: map.getZoom()};
+  document.querySelector(".app").classList.add("incity");
+  showDetail(null);
+  $("maptitle").hidden = true; $("era").hidden = true; $("detail").hidden = true; $("cm").hidden = false;
+  $("erarow").hidden = true; $("cityrow").hidden = false;
+  // title panel
+  const t = $("citytitle"); t.textContent = ""; t.hidden = false;
+  const bb = mk("button", "backmap", "← Back to the whole map"); bb.type = "button"; bb.addEventListener("click", () => leave(false));
+  const h1 = mk("h1", null, c.title), tri = mk("div", "tri");
+  c.tri.forEach((x, k) => { if (k) tri.append(" · "); const s = mk("span", null, x.t); if (x.lang){ s.lang = x.lang; s.dir = "rtl"; } tri.append(s); });
+  const nb = mk("button", "linkbtn", "The history of the name"); nb.type = "button"; nb.style.cssText = "all:unset;cursor:pointer;color:var(--accent);font-size:12.5px;text-decoration:underline;display:inline-block;margin-top:8px";
+  nb.addEventListener("click", () => { if (selected !== "names") select("names", false); });
+  const bg = mk("p", "bgera"); bg.id = "bgera";
+  t.append(bb, h1, tri, nb, bg);
+  // the city's own periods
+  $("ctname").textContent = c.name;
+  const stops = $("cstops"); stops.textContent = "";
+  c.stops.forEach((s, i) => {
+    const b = mk("button", isEvent(s) ? "ev" : null, s.name); b.type = "button"; b.title = s.name + ", " + spanOf(s);
+    b.addEventListener("click", () => { cs.value = i + 0.5; update(); });
+    stops.append(b);
+  });
+  cs.max = c.stops.length; cs.value = valueFor(c, year);
+  // town outlines and spots
+  const before = beforeLayer();
+  c.extents.forEach((e, k) => {
+    const p = EXT_PAINT[e.cls], id = "cx-" + c.id + "-" + k; delete e.on;
+    map.addSource(id, {type:"geojson", data:{type:"Feature", properties:{}, geometry:{type:"Polygon", coordinates:[e.ring]}}});
+    map.addLayer({id: id + "-f", type:"fill", source:id, paint:{"fill-color":p.fill, "fill-opacity":0, "fill-opacity-transition":{duration:900}}}, before);
+    const lp = {"line-color":p.line, "line-width":p.lw, "line-opacity":0, "line-opacity-transition":{duration:900}};
+    if (p.dash) lp["line-dasharray"] = p.dash;
+    map.addLayer({id: id + "-l", type:"line", source:id, layout:{"line-join":"round"}, paint:lp}, before);
+    extIds.push(id);
+  });
+  siteEls = {};
+  c.sites.forEach(s => {
+    const e = mk("div", "site"); e.setAttribute("role", "button");
+    e.append(mk("span", "dot"), mk("span", "lbl"));
+    const pick = () => select(s.id, false);
+    e.addEventListener("click", ev => { ev.stopPropagation(); pick(); });
+    e.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " "){ ev.preventDefault(); pick(); } });
+    const w = mk("div"); w.appendChild(e);
+    siteMarkers.push(new maplibregl.Marker({element: w, anchor: "center"}).setLngLat(s.at).addTo(map));
+    siteEls[s.id] = e;
+  });
+  map.flyTo({center: c.center, zoom: c.zoom, speed: 1.1, curve: 1.5, essential: true});
+  map.once("moveend", () => { if (cur === c) declutter(); });
+  update();
+}
+
+function leave(silent){
+  if (!inCity) return;
+  const c = cur, {year, i} = yearOf(parseFloat(cs.value)), stop = c.stops[i];
+  siteMarkers.forEach(m => m.remove()); siteMarkers = []; siteEls = {};
+  extIds.forEach(id => { [id + "-f", id + "-l"].forEach(l => map.getLayer(l) && map.removeLayer(l)); if (map.getSource(id)) map.removeSource(id); });
+  extIds = [];
+  inCity = cur = null; selected = null;
+  document.querySelector(".app").classList.remove("incity");
+  $("maptitle").hidden = false; $("citytitle").hidden = true; $("cm").hidden = true; $("era").hidden = false;
+  $("erarow").hidden = false; $("cityrow").hidden = true;
+  if (silent) return;
+  // Same period as when you entered: back to that borders stop and the same view. Moved in time: the stop of that year.
+  const same = stop === back.stop;
+  const k = same ? back.era : eraFor(year, stop);
+  slider.value = k; setEra(k);
+  if (same){ map.stop(); map.flyTo({center: back.center, zoom: back.zoom, speed: 1.1, curve: 1.5, essential: true}); }
+  map.once("moveend", () => { labels(); const b = marks[c.id]; if (b && b.classList.contains("on")) openCard(c); });
+}
+
+function update(){
+  const {i, year} = yearOf(parseFloat(cs.value)), stop = cur.stops[i];
+  const box = $("cm");
+  if (i !== lastStop){
+    lastStop = i;
+    [...$("cstops").children].forEach((b, k) => b.classList.toggle("on", k === i));
+    // the borders map underneath follows the year
+    const k = eraFor(year, stop);
+    if (k !== eraIx){ slider.value = k; setEra(k, true); }
+    const e = ERAS[eraIx];
+    $("bgera").textContent = "Borders underneath: " + e.tick + " (" + e.year + ").";
+    try { history.replaceState(null, "", "#" + e.id + "/" + cur.id); } catch(err){}
+  }
+  cs.setAttribute("aria-valuetext", fmtY(year) + ", " + stop.name);
+  cur.extents.forEach((e, k) => {
+    const on = year >= e.from && year < e.to, p = EXT_PAINT[e.cls], id = "cx-" + cur.id + "-" + k;
+    if (e.on === on) return; e.on = on;
+    if (map.getLayer(id + "-f")){ map.setPaintProperty(id + "-f", "fill-opacity", on ? p.fo : 0); map.setPaintProperty(id + "-l", "line-opacity", on ? p.lo : 0); }
+  });
+  const visible = [];
+  cur.sites.forEach(s => {
+    const p = phaseAt(s, year), e = siteEls[s.id];
+    if (e){
+      e.classList.toggle("on", !!p); e.tabIndex = p ? 0 : -1;
+      if (p){ e.querySelector(".lbl").textContent = p.name; e.classList.toggle("ruin", p.state === "ruin"); e.setAttribute("aria-label", p.name); }
+      e.classList.toggle("sel", selected === s.id && !!p);
+    }
+    if (p) visible.push({s, p});
+  });
+  declutter();
+  const cn = cur.cityNames.find(n => year >= n.from && year < n.to);
+  const sig = cur.id + "#" + visible.map(v => v.s.id + v.p.name).join("|") + "#" + selected + "#" + i + "#" + shownYear(year, stop);
+  if (sig === lastSig) return;
+  lastSig = sig;
+  box.textContent = "";
+  box.append(mk("div", "year", shownYear(year, stop)));
+  box.append(mk("div", "period", ((cn && cn.name) || cur.name) + " · " + stop.name + ", " + spanOf(stop)));
+  const r = mk("div", "ruler"), sw = mk("span", "swatch"); sw.style.background = stop.tint; r.append(sw, mk("span", null, stop.ruler)); box.append(r);
+  box.append(mk("p", "note", stop.note));
+  box.append(mk("h2", null, "On the map in this year"));
+  const ul = mk("ul", "sites"), pa = cur.anchors[i], mainId = pa && pa.site;
+  visible.sort((a, b) => (b.s.id === mainId) - (a.s.id === mainId));
+  visible.forEach(({s, p}) => {
+    const li = mk("li"), b = mk("button"), main = s.id === mainId;
+    b.type = "button"; b.className = (p.state === "ruin" ? "ruin" : "") + (main ? " main" : "");
+    b.setAttribute("aria-pressed", selected === s.id ? "true" : "false");
+    const nm = mk("span", null, p.name); if (main) nm.append(mk("span", "tag", " · main entry"));
+    b.append(mk("span", "d"), nm); b.addEventListener("click", () => select(s.id, true));
+    li.appendChild(b); ul.appendChild(li);
+  });
+  box.append(ul);
+  const det = mk("div", "detail"); det.hidden = true; box.append(det);
+  renderDetail(det, year, i);
+}
+cs.addEventListener("input", update);
+
+function declutter(){
+  if (!cur) return;
+  const on = cur.sites.map(s => ({s, e: siteEls[s.id]})).filter(x => x.e && x.e.classList.contains("on"));
+  const pa = cur.anchors[yearOf(parseFloat(cs.value)).i], mainId = pa && pa.site;
+  const rank = x => (x.s.id === selected ? 2 : 0) + (x.s.id === mainId ? 1 : 0);
+  on.sort((a, b) => rank(b) - rank(a));
+  const pad = 3, boxes = [];
+  const grow = r => ({l: r.left - pad, r: r.right + pad, t: r.top - pad, b: r.bottom + pad});
+  const hits = r => boxes.some(o => r.l < o.r && r.r > o.l && r.t < o.b && r.b > o.t);
+  on.forEach(x => { const r = x.e.querySelector(".dot").getBoundingClientRect(); boxes.push({l: r.left, r: r.right, t: r.top, b: r.bottom}); });
+  document.querySelectorAll(".panel").forEach(pn => { const r = pn.getBoundingClientRect(); if (r.width) boxes.push(grow(r)); });
+  const PL = ["pr", "pl", "pt", "pb", "ptr", "ptl", "pbr", "pbl"];
+  on.forEach(({s, e}) => {
+    const lbl = e.querySelector(".lbl"), prefs = s.side === "left" ? ["pl", "pr", "pt", "pb", "ptl", "ptr", "pbl", "pbr"] : PL;
+    e.classList.remove("nolbl");
+    let ok = null;
+    for (const p of prefs){
+      PL.forEach(k => e.classList.toggle(k, k === p));
+      const r = grow(lbl.getBoundingClientRect());
+      if (!hits(r)){ ok = r; break; }
+    }
+    if (ok) boxes.push(ok);
+    else { PL.forEach(k => e.classList.toggle(k, k === prefs[0])); e.classList.add("nolbl"); }
+  });
+}
+let dq = false;
+map && map.on("zoom", () => { if (cur && !dq){ dq = true; requestAnimationFrame(() => { dq = false; declutter(); }); } });
+
+function select(id, fly){
+  selected = selected === id ? null : id;
+  if (selected && fly){
+    const s = cur.sites.find(x => x.id === id);
+    if (s) map.flyTo({center: s.at, zoom: Math.max(map.getZoom(), cur.zoom + 1), speed: 0.6, curve: 1.4, essential: true});
+  }
+  lastSig = ""; update();
+  if (selected){ const d = $("cm").querySelector(".detail"); if (d) d.scrollIntoView({block: "start", behavior: "smooth"}); }
+}
+
+const mailto = subj => "mailto:connect@holylandhistoricalatlas.org?subject=" + encodeURIComponent(cur.name + " beta " + subj);
+
+function backButton(){
+  const b = mk("button", "back", "← Back to " + cur.name + " in this period"); b.type = "button";
+  b.addEventListener("click", () => { selected = null; lastSig = ""; update(); document.querySelector(".card").scrollTo({top: 0, behavior: "smooth"}); });
+  return b;
+}
+
+function renderDetail(box, year, pi){
+  if (!selected){ box.hidden = true; return; }
+  if (selected === "names"){ renderNames(box); return; }
+  const s = cur.sites.find(x => x.id === selected);
+  if (!s){ box.hidden = true; return; }
+  const p = phaseAt(s, year);
+  box.hidden = false; box.textContent = ""; box.append(backButton());
+  const h = mk("h3"), d = mk("div", "dates"), b = mk("p");
+  if (p){ h.textContent = p.name; d.textContent = spanOf(p); b.textContent = p.blurb; }
+  else {
+    const first = s.phases[0];
+    h.textContent = first.name; d.textContent = "Absent in " + shownYear(year);
+    b.textContent = year < first.from ? "It appears on the map from " + (first.exact || first.exactFrom ? fmtY(first.from) : "c. " + fmtY(approx(first.from))) + "." : "It has left the map by this year.";
+  }
+  const pa = cur.anchors[pi], usePA = p && !p.anchor && pa && pa.site === s.id;
+  if (usePA) b.textContent = pa.claim;
+  box.append(h, d, b);
+  if (!(p && p.anchor) && !usePA){
+    const general = p ? (p.known ? p.known === "general" : p.from >= 1900) : year >= 1900;
+    box.append(mk("span", "chip", (general ? "General knowledge" : "Scholarly consensus") + " · anchor to come"));
+    box.append(mk("p", "where", "Basis: " + ((p && p.basis) || "not yet cited.")));
+  }
+  const a = (p && p.anchor) || (usePA && pa);
+  if (a) box.append(anchorBlock(a));
+  else { const c = mk("a", "fix", "Suggest a source or correction"); c.href = mailto("source"); box.append(c); }
+}
+
+function renderNames(box){
+  box.hidden = false; box.textContent = ""; box.append(backButton());
+  box.append(mk("h3", null, "The history of the name"), mk("div", "dates", cur.namesLine));
+  box.append(mk("p", null, "One city, many names. Each form below is shown with the anchor where it is first attested."));
+  const ol = mk("ol", "names");
+  cur.names.forEach(n => {
+    const li = mk("li"), head = mk("div", "nform");
+    head.append(mk("b", null, n.form), mk("span", "nmeta", " · " + n.lang + " · " + n.when)); li.append(head);
+    const a = mk("div", "nanchor");
+    if (n.quote){
+      const q = mk("span", "orig", n.quote); if (n.rtl){ q.lang = n.rtl; q.dir = "rtl"; }
+      a.append(q, mk("span", "trans", " (" + n.trans + ") "), mk("span", "nwhere", "— " + n.where));
+    } else a.textContent = n.anchor;
+    li.append(a);
+    if (n.note) li.append(mk("div", "nnote", n.note));
+    ol.append(li);
+  });
+  box.append(ol);
+  const det = mk("details", "more"); det.append(mk("summary", null, "Read more"));
+  const ul = mk("ul"); (cur.nameMore || []).forEach(m => ul.append(mk("li", null, m))); det.append(ul);
+  if (cur.nameAlt){ det.append(mk("div", "label", "Etymology and alternatives")); det.append(mk("p", null, cur.nameAlt)); }
+  const wrap = mk("div", "anchor"); wrap.append(det);
+  const c = mk("a", "fix", "Suggest a correction"); c.href = mailto("name history"); wrap.append(c);
+  box.append(wrap);
+}
+
+function evidence(wrap, a){
+  if (a.photo){
+    const f = mk("figure", "photo"), im = document.createElement("img");
+    im.src = /^https?:|^\//.test(a.photo.src) ? a.photo.src : "../atlas/" + a.photo.src;
+    im.alt = "Photo: " + a.photo.caption; im.loading = "lazy"; f.append(im);
+    const fc = mk("figcaption", null, a.photo.caption + " "), cr = mk("a", null, "Photo: " + a.photo.credit);
+    cr.href = a.photo.href; cr.target = "_blank"; cr.rel = "noopener"; fc.append(cr); f.append(fc); wrap.append(f);
+  }
+  if (a.quote){
+    const q = mk("blockquote", "quote"), o = mk("span", "orig", a.quote);
+    if (a.rtl){ o.lang = a.rtl; o.dir = "rtl"; }
+    q.append(o);
+    if (a.trans) q.append(mk("span", "trans", " (" + a.trans + ")"));
+    if (a.transNote) q.append(mk("span", "trans", " [" + a.transNote + "]"));
+    wrap.append(q);
+  } else if (!a.photo) wrap.append(mk("div", "imgslot", a.image || a.what));
+  if (a.where) wrap.append(mk("div", "where", a.where));
+}
+function anchorBlock(a){
+  const wrap = mk("div", "anchor"), also = a.also || [];
+  wrap.append(mk("div", "label", also.length ? "Anchors" : "Anchor"));
+  evidence(wrap, a);
+  also.forEach(x => { const piece = mk("div", "piece"); evidence(piece, x); wrap.append(piece); });
+  const det = mk("details", "more"); det.append(mk("summary", null, "Read more"));
+  const ul = mk("ul"); (a.more || []).filter(Boolean).forEach(m => ul.append(mk("li", null, m))); det.append(ul);
+  if (a.alt){ det.append(mk("div", "label", a.contested ? "Contested: how this is told" : "Alternatives")); det.append(mk("p", null, a.alt)); }
+  wrap.append(det);
+  const c = mk("a", "fix", "Suggest a correction"); c.href = mailto("correction"); wrap.append(c);
+  return wrap;
+}
+})();

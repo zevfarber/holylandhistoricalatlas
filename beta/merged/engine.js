@@ -1,0 +1,401 @@
+const $ = id => document.getElementById(id);
+const ERAS = window.BORDERS.eras;
+const STATUS = {anchor:"Anchor", consensus:"Scholarly consensus, anchor to come", general:"General knowledge · anchor to come"};
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+// A soft oval for a city's land; a slight wobble so it does not look like a drawn circle.
+function blob(lon, lat, rx, ry){
+  const kx = 111.32 * Math.cos(lat * Math.PI / 180), ky = 110.57, r = [];
+  for (let i = 0; i <= 36; i++){
+    const a = i / 36 * 2 * Math.PI, w = 1 + .08 * Math.sin(3 * a + lon) + .05 * Math.cos(5 * a + lat);
+    r.push([lon + rx * w * Math.cos(a) / kx, lat + ry * w * Math.sin(a) / ky]);
+  }
+  return r;
+}
+// An event stop (a removal) can reuse the map of another era: copy its areas under new ids.
+ERAS.forEach(e => { if (e.same){ const t = ERAS.find(x => x.id === e.same);
+  e.features = JSON.parse(JSON.stringify(t.features)).map(f => Object.assign(f, {id: e.id + "~" + f.id})); } });
+ERAS.forEach(e => e.features.forEach(f => {
+  if (f.blob){ f.ring = blob(...f.blob); f.label = f.label || {at:[f.blob[0], f.blob[1]], cls:"city"}; }
+  f.ring = f.ring.map(([x, y]) => [x === 32.6 ? 30.2 : x === 37.45 ? 40.0 : x, y === 28.85 ? 27.0 : y === 34.45 ? 36.6 : y]);   // only the exact frame-edge values stretch past the frame
+  const r = f.ring; if (r[0][0] !== r[r.length-1][0] || r[0][1] !== r[r.length-1][1]) r.push(r[0]);
+}));
+
+// Merged map (beta/merged/): this file is the borders map's engine (beta/borders/index.html, 13 Dec 2026),
+// with hooks for the cities layer in cities.js. Marked "MERGED:" where it differs.
+// MERGED: every era gets a number on one year axis, so any stop knows which city period to show.
+// era.y (a number) wins if borders.js ever sets it; otherwise it is read from era.year, with a few fixes.
+const Y_FIX = {dep1948a: 1948, bab586: -586, depFlight: 636, sas620: 620};
+function eraYear(e){
+  if (typeof e.y === "number") return e.y;
+  if (Y_FIX[e.id] != null) return Y_FIX[e.id];
+  const s = String(e.year), nums = (s.match(/\d+/g) || ["0"]).map(Number), big = nums.find(n => n >= 100);
+  const n = big != null ? big : nums[0];
+  return /BCE/.test(s) ? -n : n;
+}
+ERAS.forEach(e => e._y = eraYear(e));
+// ---------- card ----------
+let eraIx = 0, selected = null;
+function eraCard(){
+  const e = ERAS[eraIx];
+  let h = `<div class="year">${esc(e.year)}</div><div class="etitle">${esc(e.title)}</div>${e.span ? `<p class="span">How long: ${esc(e.span)}</p>` : ""}<p class="note">${esc(e.note)}</p>`;
+  if (e.removal){
+    const r = e.removal;
+    h += `<div class="removal"><p class="rl">Removal of a people</p><p><b>Who:</b> ${esc(r.who)}<br><b>By:</b> ${esc(r.by)}<br><b>To:</b> ${esc(r.to)}</p><p>${esc(r.text)}</p></div>`;
+    r.anchors.forEach(a => h += anchorHtml(a));
+  }
+  if (e.debate) h += `<button class="debatebtn" type="button" id="debatebtn">${esc(e.debate.title)} →</button>`;
+  if (e.era_anchor) h += anchorHtml(e.era_anchor, "Anchor for the whole map");
+  const order = {wash:0, unit:1, city:2, neighbor:3}, head = {wash:"Empire", unit:"The land", city:"City-kings", neighbor:"Neighbours"};
+  const fs = e.features.slice().sort((a, b) => order[a.kind] - order[b.kind]);
+  let last = "";
+  h += `<div class="areas">`;
+  fs.forEach(f => {
+    if (f.kind !== last){ h += `${last ? "</div>" : ""}<h4>${f.kind === "wash" && f.tag ? f.tag : f.kind === "city" && e.cityHead ? e.cityHead : head[f.kind]}</h4><div class="arow">`; last = f.kind; }
+    h += `<button type="button" class="abtn ${f.kind}" data-id="${f.id}"><span class="sw" style="background:${f.color}"></span>${esc(f.kind === "wash" ? f.title : (f.label && f.label.text) || (f.kind === "city" ? f.title.split(":")[0] : f.names[0].n))}</button>`;
+  });
+  h += `</div></div><p class="hint">Or click an area or a name on the map.</p>`;
+  $("era").innerHTML = h;
+  if (e.debate) $("debatebtn").addEventListener("click", () => showDebate(e));
+  $("era").querySelectorAll(".abtn").forEach(b => b.addEventListener("click", () => showDetail(e.features.find(f => f.id === b.dataset.id))));
+}
+function anchorHtml(a, lbl){
+  return `<div class="anchor"><p class="label">${esc(lbl || "Anchor")}</p><p class="quote">${esc(a.orig)}</p>${a.trans ? `<div class="trans">${esc(a.trans)}</div>` : ""}<div class="where">${esc(a.where)}</div>${a.check ? `<div class="chk">${a.check === "to check" ? "Quoted from memory, to check" : "Not yet seen in full: " + esc(a.check)}</div>` : ""}</div>`;
+}
+function showDebate(e){
+  const d = e.debate;
+  let h = `<button class="back" type="button" id="back">← ${esc(e.year)}: the whole map</button><h3>${esc(d.title)}</h3><p>${esc(d.intro)}</p>`;
+  d.views.forEach(v => h += `<div class="view"><h4>${esc(v.name)}</h4><p class="who">${esc(v.who)}</p><p>${esc(v.holds)}</p><p class="works">${esc(v.works)}</p></div>`);
+  if (d.notes) d.notes.forEach(n => h += `<div class="view"><h4>${esc(n.name)}</h4>${n.who ? `<p class="who">${esc(n.who)}</p>` : ""}<p>${esc(n.text)}</p>${n.works ? `<p class="works">${esc(n.works)}</p>` : ""}${n.toggle ? `<button class="debatebtn" type="button" id="wideBtn">${wide ? "Hide" : "Show"} this picture on the map</button>` : ""}</div>`);
+  h += `<h4>The evidence, and how each side reads it</h4><ul class="ev">` + d.evidence.map(x => `<li><b>${esc(x.item)}.</b> ${esc(x.reads)}</li>`).join("") + `</ul>`;
+  h += `<p class="hint">Scholarship, not anchors: views summarised in our words, with works to read. Exact quotes and pages are being checked.</p>`;
+  selected = null; const det = $("detail"); det.innerHTML = h; det.hidden = false; $("era").hidden = true;
+  $("back").addEventListener("click", () => showDetail(null)); det.parentElement.scrollTop = 0;
+  const wb = $("wideBtn");
+  if (wb) wb.addEventListener("click", () => { setWide(e, !wide); wb.textContent = (wide ? "Hide" : "Show") + " this picture on the map"; });
+}
+// An optional outline (e.g. the Bible's widest picture), never shown unless asked for.
+let wide = false;
+function setWide(e, on){
+  wide = on;
+  ERAS.forEach(x => { if (x.wide && map && ready) map.setLayoutProperty(x.id + "-wide", "visibility", on && x === e ? "visible" : "none"); });
+  if (on && e.wide) frame([{ring: e.wide.ring, kind:"unit"}]);
+  if (e._wideLab) e._wideLab.classList.toggle("on", on);
+}
+function showDetail(f){
+  selected = f;
+  document.querySelectorAll(".alab.sel").forEach(x => x.classList.remove("sel"));
+  if (f && f._lab) f._lab.classList.add("sel");
+  if (map && ready) ERAS.forEach(e => map.setFilter(e.id + "-sel", ["==", ["get","id"], f ? f.id : ""]));
+  const d = $("detail");
+  if (!f){ d.hidden = true; $("era").hidden = false; return; }
+  const edge = f.kind === "wash" ? (f.tag ? f.tag + ": the frame over the parts" : "Empire wash") : f.edge === "firm" ? "Documented border" : f.edge === "dashed" ? "A text's description, not a drawn border" : f.edge === "plan" ? "A plan's line, never carried out" : f.edge === "dotted" ? "A text's description: ruled from outside, not part of the kingdom" : "Approximate edge";
+  let h = `<button class="back" type="button" id="back">← ${esc(ERAS[eraIx].year)}: the whole map</button>`;
+  h += `<h3>${esc(f.title)}</h3><span class="chip ${f.status === "anchor" ? "anch" : ""}">${esc(STATUS[f.status])}</span><span class="chip edge">${edge}</span>`;
+  if (f.lasted) h += `<p class="span">How long: ${esc(f.lasted)}</p>`;
+  h += `<h4>${f.names.length > 1 ? "Names, and who used them" : "Name"}</h4><ul class="nlist">` + f.names.map(n =>
+    `<li><span class="nm">${esc(n.n)}</span><span class="or">${esc(n.orig)}</span><div class="by">used by ${esc(n.by)}</div></li>`).join("") + `</ul>`;
+  h += `<h4>Why this shape</h4><p>${esc(f.shape)}</p>`;
+  (f.anchors || []).forEach(a => h += anchorHtml(a));
+  if (f.more) h += `<details class="more"><summary>Read more</summary><p>${esc(f.more)}</p></details>`;
+  if (f.future) h += `<div class="future">To come: ${esc(f.future)}</div>`;
+  d.innerHTML = h; d.hidden = false; $("era").hidden = true;
+  if (f.kind !== "wash") frame([f]);
+  if (window.CITIES) CITIES.areaHook(f, d);   // MERGED: a city-state's card offers to enter the city
+  $("back").addEventListener("click", () => showDetail(null));
+  d.parentElement.scrollTop = 0;
+}
+
+// ---------- framing: hide the text panels, and move the map to what is being shown ----------
+let bare = false;
+function pad(){
+  const w = innerWidth, narrow = w < 760;
+  if (narrow) return {top:20, bottom:20, left:20, right:20};
+  return {top:40, bottom:150, left: bare ? 30 : 370, right: bare ? 60 : 410};
+}
+function bbox(fs){
+  let b = [180, 90, -180, -90];
+  const edge = ([x, y]) => x <= 31.4 || x >= 37.45 || y <= 28.0 || y >= 34.45;   // points that only stretch an area off the map
+  fs.forEach(f => f.ring.forEach(([x, y]) => { if (fs.length > 1 && edge([x, y])) return; b[0] = Math.min(b[0], x); b[1] = Math.min(b[1], y); b[2] = Math.max(b[2], x); b[3] = Math.max(b[3], y); }));
+  return [[Math.max(b[0], 30.3), Math.max(b[1], 27.3)], [Math.min(b[2], 41.7), Math.min(b[3], 36.7)]];
+}
+function frame(fs, mz){
+  if (!map || !fs.length) return;
+  try { map.fitBounds(bbox(fs), {padding: pad(), duration: 900, maxZoom: mz || 9}); } catch(err){ console.error("frame", err.message); }
+}
+// The era's own areas (not the empire wash or neighbours) decide the view; if it has none, all of them.
+function frameEra(e){
+  let fs = e.features.filter(f => f.kind === "unit" || f.kind === "city" || f.edge === "dotted");
+  if (!fs.length) fs = e.features.filter(f => f.kind !== "wash");
+  frame(fs, 7.6);
+}
+$("textbtn").addEventListener("click", () => {
+  bare = !bare;
+  document.querySelector(".app").classList.toggle("bare", bare);
+  $("textbtn").textContent = bare ? "Show text" : "Hide text";
+  $("textbtn").setAttribute("aria-pressed", bare);
+  if (window.CITIES && CITIES.inside()) return;
+  if (selected) frame([selected]); else frameEra(ERAS[eraIx]);
+});
+
+// ---------- time ----------
+const slider = $("t");
+ERAS.forEach((e, i) => {
+  const b = document.createElement("button"); b.type = "button";
+  b.innerHTML = `${esc(e.tick)}<span>${esc(e.year)}</span>`;
+  if (e.kind === "event") b.classList.add("ev");
+  b.addEventListener("click", () => { slider.value = i; setEra(i); });
+  $("stops").appendChild(b);
+});
+slider.max = ERAS.length - 1;
+slider.addEventListener("input", () => setEra(+slider.value));
+
+function setEra(i, quiet){
+  if (wide) setWide(ERAS[eraIx], false);
+  eraIx = i;
+  if (!quiet){ showDetail(null); eraCard(); }   // MERGED: quiet = only the map changes (inside a city)
+  [...$("stops").children].forEach((b, k) => { b.classList.toggle("on", k === i); if (k === i) try { b.scrollIntoView({inline:"center", block:"nearest", behavior:"smooth"}); } catch(err){} });
+  if (!quiet) try { history.replaceState(null, "", "#" + ERAS[i].id); } catch(err){}
+  ERAS.forEach((e, k) => {
+    const on = k === i;
+    e.features.forEach(f => f._lab && f._lab.classList.toggle("on", on));
+    (e._arrows || []).forEach(a => a.classList.toggle("on", on));
+    if (!map || !ready) return;
+    for (const [id, prop, val] of LAYERS(e)) map.setPaintProperty(id, prop, on ? val : 0);
+  });
+  zoomLabels();
+  if (window.CITIES) CITIES.onEra(quiet);
+  if (map && ready && !quiet) frameEra(ERAS[i]);
+}
+
+// ---------- soft areas: painted on a canvas, blurred, then laid on the map ----------
+// MapLibre cannot feather a polygon's edge, so each era's approximate areas are drawn here and blurred.
+// Where two areas meet, their colours blend: the edge is a zone, not a line.
+const EXT = {w:30.6, e:39.6, s:27.4, n:36.0}, CW = 1700;
+const my = lat => Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360));
+const CH = Math.round(CW * (my(EXT.n) - my(EXT.s)) / ((EXT.e - EXT.w) * Math.PI / 180));
+const KM = (EXT.e - EXT.w) * 111.32 * Math.cos(31.7 * Math.PI / 180) / CW;   // km per canvas pixel, roughly
+const px = ([lon, lat]) => [(lon - EXT.w) / (EXT.e - EXT.w) * CW, (my(EXT.n) - my(lat)) / (my(EXT.n) - my(EXT.s)) * CH];
+// Group: [kinds, opacity, blur in km]
+const GROUPS = [[["wash"], .4, 16], [["neighbor"], .40, 11], [["unit"], .55, 9], [["city"], .6, 5]];
+const hasFilter = (() => { try { const c = document.createElement("canvas").getContext("2d"); c.filter = "blur(2px)"; return c.filter === "blur(2px)"; } catch(e){ return false; } })();
+
+function boxBlur(ctx, r){   // fallback where canvas filters are missing (older Safari): three box passes, premultiplied
+  const w = ctx.canvas.width, h = ctx.canvas.height, img = ctx.getImageData(0, 0, w, h), d = img.data, n = w * h;
+  const ch = [new Float32Array(n), new Float32Array(n), new Float32Array(n), new Float32Array(n)], tmp = new Float32Array(Math.max(w, h));
+  for (let i = 0; i < n; i++){ const al = d[i*4+3] / 255; ch[3][i] = al; ch[0][i] = d[i*4] * al; ch[1][i] = d[i*4+1] * al; ch[2][i] = d[i*4+2] * al; }
+  const pass = (a, len, cnt, stride, off) => {
+    for (let l = 0; l < cnt; l++){
+      const base = l * off; let acc = 0;
+      for (let k = -r; k <= r; k++) acc += a[base + Math.min(len - 1, Math.max(0, k)) * stride];
+      for (let k = 0; k < len; k++){
+        tmp[k] = acc / (2 * r + 1);
+        acc += a[base + Math.min(len - 1, k + r + 1) * stride] - a[base + Math.max(0, k - r) * stride];
+      }
+      for (let k = 0; k < len; k++) a[base + k * stride] = tmp[k];
+    }
+  };
+  for (const a of ch) for (let t = 0; t < 3; t++){ pass(a, w, h, 1, w); pass(a, h, w, w, 1); }
+  for (let i = 0; i < n; i++){ const al = ch[3][i]; d[i*4+3] = al * 255; if (al > 1e-4){ d[i*4] = ch[0][i] / al; d[i*4+1] = ch[1][i] / al; d[i*4+2] = ch[2][i] / al; } }
+  ctx.putImageData(img, 0, 0);
+}
+
+function paintEra(e){
+  const out = document.createElement("canvas"); out.width = CW; out.height = CH;
+  const o = out.getContext("2d");
+  GROUPS.forEach(([kinds, alpha, km]) => {
+    const fs = e.features.filter(f => kinds.includes(f.kind) && f.edge === "soft");
+    if (!fs.length) return;
+    const c = document.createElement("canvas"); c.width = CW; c.height = CH;
+    const g = c.getContext("2d"), blur = km / KM;
+    if (hasFilter) g.filter = `blur(${(blur / 2).toFixed(1)}px)`;
+    fs.forEach(f => {
+      g.beginPath(); f.ring.forEach((p, i) => { const [x, y] = px(p); i ? g.lineTo(x, y) : g.moveTo(x, y); });
+      g.closePath(); g.fillStyle = f.color;
+      if (f.kind === "wash"){
+        // An empire: a faint fill, plus a broad band along its edge so its reach stands out.
+        g.globalAlpha = .55; g.fill(); g.globalAlpha = 1;
+        g.strokeStyle = f.color; g.lineWidth = 14 / KM; g.lineJoin = "round"; g.stroke();
+      } else g.fill();
+    });
+    if (!hasFilter) boxBlur(g, Math.max(1, Math.round(blur / 3)));
+    o.globalAlpha = alpha; o.drawImage(c, 0, 0);
+  });
+  // Neighbours with a documented border: flat colour (their borders are drawn as lines on the map).
+  const nb = e.features.filter(f => f.kind === "neighbor" && f.edge === "firm");
+  if (nb.length){
+    o.globalAlpha = .38;
+    nb.forEach(f => { o.beginPath(); f.ring.forEach((p, i) => { const [x, y] = px(p); i ? o.lineTo(x, y) : o.moveTo(x, y); }); o.closePath(); o.fillStyle = f.color; o.fill(); });
+  }
+  // Nothing on this map has an edge out here: fade every colour out in a wide oval around the land,
+  // so no area ends in a straight or square cut.
+  o.globalAlpha = 1; o.globalCompositeOperation = "destination-in";
+  const [cx, cy] = px([35.3, 31.8]), deg = CW / (EXT.e - EXT.w);
+  o.save(); o.translate(cx, cy); o.scale(1, 1.25);
+  const gr = o.createRadialGradient(0, 0, 2.7 * deg, 0, 0, 4.3 * deg);
+  gr.addColorStop(0, "rgba(0,0,0,1)"); gr.addColorStop(.5, "rgba(0,0,0,.45)"); gr.addColorStop(1, "rgba(0,0,0,0)");
+  o.fillStyle = gr; o.fillRect(-CW * 2, -CH * 2, CW * 4, CH * 4);
+  o.restore();
+  o.globalCompositeOperation = "source-over";
+  return out;
+}
+
+// ---------- map ----------
+let map = null, ready = false;
+const MODERN = /transport|road|rail|street|highway|aeroway|airport|building|boundary|admin|poi|place|housenumber|bridge|tunnel|aerialway|ferry|path|pier|landuse|residential|urban|industrial|commercial|label|shield/i;
+// The opacity each layer has when its era is showing.
+const LAYERS = e => [
+  [e.id + "-softr", "raster-opacity", 1], [e.id + "-wash", "fill-opacity", 0],
+  [e.id + "-nb", "fill-opacity", .38], [e.id + "-unit", "fill-opacity", .5],
+  [e.id + "-firm", "line-opacity", .8], [e.id + "-dash", "line-opacity", .95], [e.id + "-dot", "line-opacity", .95], [e.id + "-plan", "fill-opacity", .32], [e.id + "-sel", "line-opacity", .95] ];
+
+// Names must never sit on top of each other. Show them in order of importance (the land's units,
+// then places, then empires and neighbours); a name that would overlap one already shown first drops
+// its second line of other names, and if it still overlaps it is hidden until the map is zoomed in.
+const PRI = {unit:0, city:1, wash:2, neighbor:3};
+function zoomLabels(){
+  if (!map) return;
+  const e = ERAS[eraIx]; if (!e) return;
+  const fs = e.features.filter(f => f._lab).sort((a, b) => PRI[a.kind] - PRI[b.kind]);
+  const placed = [];
+  const hit = r => placed.some(q => r.left < q.right + 4 && r.right > q.left - 4 && r.top < q.bottom + 2 && r.bottom > q.top - 2);
+  (e._arrows || []).forEach(a => placed.push(a.getBoundingClientRect()));
+  fs.forEach(f => {
+    const d = f._lab; d.classList.remove("noalt", "hide");
+    if (f === selected){ placed.push(d.getBoundingClientRect()); return; }
+    if (hit(d.getBoundingClientRect())){
+      d.classList.add("noalt");
+      if (hit(d.getBoundingClientRect())){ d.classList.add("hide"); return; }
+    }
+    placed.push(d.getBoundingClientRect());
+  });
+  if (window.CITIES) CITIES.labels();   // MERGED: city names go after the area names
+}
+
+function startMap(){
+  if (typeof maplibregl === "undefined"){ $("err").textContent = "The map library did not load. Check the internet connection and reload."; $("err").hidden = false; return; }
+  map = new maplibregl.Map({
+    container: "map",
+    style: window.ATLAS_TEST_STYLE || "https://tiles.stadiamaps.com/styles/stamen_terrain.json",
+    center: [35.4, 31.85], zoom: innerWidth < 760 ? 6.4 : 7.35, minZoom: 4.6, maxZoom: 17.5,
+    maxBounds: [[25.0,24.0],[46.0,39.0]]
+  });
+  map.addControl(new maplibregl.NavigationControl({showCompass:false}), "top-right");
+  map.addControl(new maplibregl.ScaleControl({unit:"metric"}), "bottom-left");
+  map.on("error", e => { if (!ready){ $("err").textContent = "The terrain could not be loaded. Reload the page."; $("err").hidden = false; } });
+  map.on("moveend", zoomLabels);
+
+  map.on("load", () => {
+    const layers = map.getStyle().layers;
+    layers.forEach(l => {
+      const sl = l["source-layer"] || "";
+      if (l.type === "symbol" || MODERN.test(sl) || (l.type !== "raster" && l.type !== "hillshade" && l.type !== "background" && MODERN.test(l.id)))
+        map.setLayoutProperty(l.id, "visibility", "none");
+    });
+    // Our areas go just beneath the water, so the coast and the lakes trim them.
+    const water = layers.find(l => /water|ocean|sea/i.test(l["source-layer"] || "") && l.type === "fill")
+               || layers.find(l => /water|ocean/i.test(l.id) && l.type === "fill");
+    const before = water ? water.id : undefined;
+    const T = {duration: 900};
+
+    ERAS.forEach(e => {
+      map.addSource(e.id, {type:"geojson", data:{type:"FeatureCollection", features: e.features.map(f => ({
+        type:"Feature", properties:{id:f.id, kind:f.kind, edge:f.edge, color:f.color}, geometry:{type:"Polygon", coordinates:[f.ring]}}))}});
+      // Firm lines: drop the segments that only run along the edge of the drawing (they are not borders).
+      const outer = ([x, y]) => x <= 31.4 || x >= 37.45 || y <= 28.0 || y >= 34.45;
+      const lines = [];
+      e.features.filter(f => f.edge === "firm").forEach(f => {
+        let cur = [];
+        for (let i = 1; i < f.ring.length; i++){
+          const a = f.ring[i - 1], b = f.ring[i];
+          if (outer(a) && outer(b)){ if (cur.length > 1) lines.push(cur); cur = []; continue; }
+          if (!cur.length) cur.push(a);
+          cur.push(b);
+        }
+        if (cur.length > 1) lines.push(cur);
+      });
+      map.addSource(e.id + "-lines", {type:"geojson", data:{type:"FeatureCollection", features: lines.map(l => ({type:"Feature", properties:{}, geometry:{type:"LineString", coordinates:l}}))}});
+      const kindIs = k => ["match", ["get","kind"], k, true, false];
+      const add = (id, type, filter, paint) => map.addLayer({id: e.id + id, type, source: e.id, filter, paint:
+        Object.assign(paint, {[type + "-opacity"]: 0, [type + "-opacity-transition"]: T}), layout: type === "line" ? {"line-join":"round"} : {}}, before);
+      map.addSource(e.id + "-soft", {type:"canvas", canvas: paintEra(e), animate:false,
+        coordinates:[[EXT.w, EXT.n], [EXT.e, EXT.n], [EXT.e, EXT.s], [EXT.w, EXT.s]]});
+      map.addLayer({id: e.id + "-softr", type:"raster", source: e.id + "-soft",
+        paint:{"raster-opacity":0, "raster-opacity-transition":T, "raster-fade-duration":0, "raster-resampling":"linear"}}, before);
+      add("-wash", "fill", kindIs("wash"), {"fill-color":["get","color"]});
+      add("-nb", "fill", ["==", ["get","id"], "~none~"], {"fill-color":["get","color"]});   // firm neighbours are painted on the canvas now
+      add("-unit", "fill", ["all", ["match", ["get","kind"], ["unit","city"], true, false], ["==", ["get","edge"], "firm"]], {"fill-color":["get","color"]});
+      // invisible copies of every area, only to catch clicks
+      add("-hit", "fill", true, {"fill-color":"#000"});
+      add("-plan", "fill", ["==", ["get","edge"], "plan"], {"fill-color":["get","color"]});
+      add("-dash", "line", ["match", ["get","edge"], ["dashed","plan"], true, false], {"line-color":["get","color"], "line-width":["interpolate", ["linear"], ["zoom"], 6, 2, 10, 3.5], "line-dasharray":[3, 2]});
+      add("-dot", "line", ["==", ["get","edge"], "dotted"], {"line-color":["get","color"], "line-width":["interpolate", ["linear"], ["zoom"], 6, 2, 10, 3.5], "line-dasharray":[0.6, 2.2]});
+      map.addLayer({id: e.id + "-firm", type:"line", source: e.id + "-lines", layout:{"line-join":"round"}, paint:{"line-opacity":0, "line-opacity-transition":T, "line-color":"#3b3a36", "line-width":["interpolate", ["linear"], ["zoom"], 6, 1.2, 10, 2.4]}}, before);
+      if (e.wide){
+        map.addSource(e.id + "-wide", {type:"geojson", data:{type:"Feature", properties:{}, geometry:{type:"LineString", coordinates:e.wide.ring.concat([e.wide.ring[0]])}}});
+        map.addLayer({id: e.id + "-wide", type:"line", source: e.id + "-wide", layout:{visibility:"none", "line-join":"round"},
+          paint:{"line-color": e.wide.color, "line-width":2.4, "line-dasharray":[3, 2]}}, before);
+        const d = document.createElement("div"); d.className = "arrow"; d.textContent = e.wide.label;
+        const w = document.createElement("div"); w.appendChild(d);
+        new maplibregl.Marker({element: w, anchor: "center"}).setLngLat(e.wide.at).addTo(map); e._wideLab = d;
+      }
+      add("-sel", "line", ["==", ["get","id"], ""], {"line-color":"#2e4a7a", "line-width":2.5, "line-dasharray":[2, 1.5]});
+    });
+
+    // Clicks: the smallest kind of thing under the pointer wins (a city over a kingdom over an empire).
+    const RANK = {city:0, unit:1, neighbor:2, wash:3};
+    map.on("click", ev => {
+      if (window.CITIES && CITIES.inside()) return;   // MERGED: inside a city, the areas are background only
+      const e = ERAS[eraIx];
+      const hits = map.queryRenderedFeatures(ev.point, {layers:[e.id + "-hit"]});
+      if (!hits.length){ showDetail(null); return; }
+      hits.sort((a, b) => RANK[a.properties.kind] - RANK[b.properties.kind]);
+      showDetail(e.features.find(f => f.id === hits[0].properties.id));
+    });
+    map.on("mousemove", ev => {
+      const e = ERAS[eraIx];
+      if (window.CITIES && CITIES.inside()){ map.getCanvas().style.cursor = ""; return; }
+      map.getCanvas().style.cursor = map.queryRenderedFeatures(ev.point, {layers:[e.id + "-hit"]}).length ? "pointer" : "";
+    });
+    ready = true;
+    if (window.CITIES) CITIES.mapReady();
+    setEra(eraIx);
+  });
+
+  // Names on the map: HTML, so each can carry who used it.
+  ERAS.forEach(e => {
+    e.features.forEach(f => {
+      if (!f.label) return;
+      const d = document.createElement("div");
+      const cls = f.kind === "wash" ? "wash" : f.kind === "neighbor" ? "nb" : f.kind === "city" ? "city" : "";
+      d.className = "alab " + cls; d.tabIndex = 0; d.setAttribute("role", "button");
+      let h = "";
+      if (f.kind === "wash"){ h += `<div class="hd">${esc(f.tag || "Empire")} · ${esc(f.title)}</div>`; d.style.setProperty("--wc", f.color === "#c9a227" ? "#9a7a12" : f.color); }
+      const main = f.label.text || (f.kind === "city" ? f.title.split(":")[0] : f.names[0].n);
+      h += `<div class="n">${esc(main)}</div>`;
+      if (f.names.length > 1 && f.names.every(n => n.t)){
+        const rest = f.label.text ? f.names : f.names.slice(1);
+        h += `<div class="alt">` + rest.map(n => `<i>${esc(n.n)}</i> (${esc(n.t)})`).join(" · ") + `</div>`;
+      }
+      d.innerHTML = h;
+      d.setAttribute("aria-label", f.title);
+      const go = ev => { ev.stopPropagation(); showDetail(f); };
+      d.addEventListener("click", go);
+      d.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " "){ ev.preventDefault(); go(ev); } });
+      f._lab = d;
+      const w = document.createElement("div"); w.appendChild(d);   // MapLibre sets the wrapper's opacity; ours fades the inner element
+      new maplibregl.Marker({element: w, anchor: "center"}).setLngLat(f.label.at).addTo(map);
+    });
+    e._arrows = (e.arrows || []).map(a => {
+      const d = document.createElement("div"); d.className = "arrow" + (a.cls ? " " + a.cls : ""); d.textContent = a.text;
+      const w = document.createElement("div"); w.appendChild(d);
+      new maplibregl.Marker({element: w, anchor: "center"}).setLngLat(a.at).addTo(map);
+      return d;
+    });
+  });
+}
+
+const start = Math.max(0, ERAS.findIndex(e => e.id === location.hash.slice(1).split("/")[0]));
+slider.value = start; eraIx = start; eraCard();
+startMap();
+setEra(start);
