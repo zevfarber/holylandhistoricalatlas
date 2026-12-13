@@ -180,9 +180,17 @@ function mapReady(){
   makeMarkers();
   map.on("zoom", () => { if (!inCity) labels(); });
   compute(); labels();
-  const want = location.hash.slice(1).split("/")[1];
+  // #<era>/<city> enters the city in that era's year. #<city> alone (old cities-map links) enters it at its own start.
+  const parts = START_HASH.slice(1).split("/");
+  const want = parts[1] || (!ERAS.some(e => e.id === parts[0]) ? parts[0] : null);
   const c = want && CITY.find(x => x.id === want);
-  if (c && cityAt(c, ERAS[eraIx]._y)) setTimeout(() => enter(c, ERAS[eraIx]._y), 300);
+  if (!c) return;
+  setTimeout(() => {
+    if (parts[1]){ if (cityAt(c, ERAS[eraIx]._y)) enter(c, ERAS[eraIx]._y); return; }
+    const v = c.start != null ? c.start : 0.5, i = Math.min(Math.floor(v), c.stops.length - 1), s = c.stops[i];
+    const y = Math.round(s.from + (v - i) * (s.to - s.from)), k = eraFor(y, s);
+    slider.value = k; setEra(k, true); enter(c, y);
+  }, 300);
 }
 function areaHook(f, d){
   if (f.kind !== "city" || !f.label) return;

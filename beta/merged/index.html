@@ -282,7 +282,7 @@ ul.ev{margin:4px 0 0;padding-left:18px;font-size:13.5px;display:flex;flex-direct
 <header class="panel title">
   <div id="maptitle">
     <h1>The Holy Land through time</h1>
-    <p class="mock"><b>Merged map, first version (beta).</b> Borders and cities on one map and one year. The main cities of each period are shown; zoom in for more. Click a city to enter it. Shapes are hand-drawn; click any area or name for the reasoning and the evidence.</p>
+    <p class="mock"><b>Beta map.</b> Borders and cities on one map and one year. The main cities of each period are shown; zoom in for more. Click a city to enter it. Shapes are hand-drawn; click any area or name for the reasoning and the evidence.</p>
     <ul class="legend">
       <li><span class="k soft"></span>Approximate: no line known, so the colour fades out</li>
       <li><span class="k firm"></span>A signed, documented border</li>
@@ -290,9 +290,7 @@ ul.ev{margin:4px 0 0;padding-left:18px;font-size:13.5px;display:flex;flex-direct
       <li><span class="k nb"></span>Neighbouring lands, in muted colours</li>
     </ul>
     <div class="clist" id="clist"></div>
-    <a class="linkbtn" href="../borders/">Borders map alone</a> &nbsp;
-    <a class="linkbtn" href="../atlas/">Cities map alone</a> &nbsp;
-    <a class="linkbtn" href="../names/">Names of the land</a>
+        <a class="linkbtn" href="../names/">Names of the land</a>
   </div>
   <div id="citytitle" hidden></div>
 </header>
@@ -323,6 +321,7 @@ ul.ev{margin:4px 0 0;padding-left:18px;font-size:13.5px;display:flex;flex-direct
 // Nothing is copied: the borders data (../borders/borders.js) and every city file (../atlas/cities/*.js)
 // are loaded live, and the lists of files are read from the two pages themselves, so new stops and new
 // cities appear here as soon as they are published there.
+const START_HASH = location.hash;   // read before the engine rewrites it
 const ATLAS = {cities: [], addCity(c){ this.cities.push(c); }};
 function oval(cx, cy, rx, ry){
   const r = [];
@@ -339,7 +338,7 @@ function oval(cx, cy, rx, ry){
     const cities = [...ai.matchAll(/<script src="(cities\/[^"]+)"/g)].map(m => "../atlas/" + m[1]);
     // All files download at once; async=false keeps them running in this order.
     const data = ["../borders/" + bv, ...cities].map(s => load(s).catch(err => console.error("not loaded:", err.message)));
-    const own = ["main-cities.js?v=3", "engine.js?v=3", "cities.js?v=3"].map(load);
+    const own = ["main-cities.js?v=5", "engine.js?v=3", "cities.js?v=5"].map(load);
     await Promise.all(data);
     if (!window.BORDERS) throw new Error("borders.js");
     await Promise.all(own);
