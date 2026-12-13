@@ -305,22 +305,18 @@ window.BORDERS = { eras:[
       tick:"United Monarchy",
       year:"c. 950 BCE",
       title:"David and Solomon: a debated kingdom",
-      note:"The Bible describes one kingdom of Israel under David and Solomon, ruled from Jerusalem and reaching far beyond the land. Whether such a kingdom existed, and how large it was, is one of the most argued questions in the field. So this map shows two things apart: dashed lines for what the Bible describes, and a soft patch for what every side accepts. Open “The debate” for each view in its own terms.",
-      debate:{ title:"The debate: was there a United Monarchy?",
-        intro:"Scholars agree that Jerusalem existed in the 10th century BCE and that a “House of David” was remembered as Judah's royal line by the 9th. They disagree about what David and Solomon ruled. Three main positions are given here, each in its own terms, with the main evidence and how each side reads it. Summaries are ours; exact quotes and pages are being checked.",
+      note:"The Bible describes one kingdom of Israel under David and Solomon, ruled from Jerusalem, with neighbouring kingdoms as its vassals. Whether such a kingdom existed, and how large it was, is one of the most argued questions in the field. This map keeps three things apart: dashed lines for the kingdom as the Bible describes it, dotted lines for the neighbours it describes as vassals or tribute-payers (not part of Israel), and a soft patch for what every side accepts. Open “The debate” for the main views, each in its own terms.",
+      debate:{ title:"The debate: how big was David and Solomon's kingdom?",
+        intro:"Scholars agree that Jerusalem existed in the 10th century BCE and that a “House of David” was remembered as Judah's royal line by the 9th. The main debate today is between two positions: a real kingdom based in Jerusalem that ruled the hill country and more, and a much smaller polity, Judah alone or the highlands around Jerusalem (the “low chronology”). Each is given in its own terms, with the main evidence and how each side reads it. Summaries are ours; exact quotes and pages are being checked.",
         views:[
           { name:"A real kingdom, smaller than the Bible's picture but substantial",
-            who:"e.g. Amihai Mazar; Yosef Garfinkel; Avraham Faust; Eilat Mazar; Kenneth Kitchen",
-            holds:"David and Solomon ruled a real state from Jerusalem in the 10th century BCE. Fortified towns, building in Jerusalem and the dating of key layers fit the biblical outline at its core, even if the Bible enlarges it.",
-            works:"A. Mazar, “Archaeology and the Biblical Narrative: The Case of the United Monarchy” (2010); Y. Garfinkel, S. Ganor and M. Hasel, In the Footsteps of King David (2018); K. A. Kitchen, On the Reliability of the Old Testament (2003)" },
-          { name:"Real kings of a small hill-country realm (the “low chronology”)",
+            who:"e.g. Amihai Mazar; Avraham Faust; Yosef Garfinkel; Eilat Mazar",
+            holds:"David and Solomon ruled a real state from Jerusalem in the 10th century BCE. Fortified towns, building in Jerusalem and the dating of key layers fit the biblical outline at its core, even if the Bible enlarges it. Many in this camp separate the kingdom itself from a looser sphere around it: neighbours such as Damascus or Moab as vassals or tribute-payers at most, not parts of Israel.",
+            works:"A. Mazar, “Archaeology and the Biblical Narrative: The Case of the United Monarchy” (2010); A. Faust, “The Emergence of Iron Age Israel” and related studies; Y. Garfinkel, S. Ganor and M. Hasel, In the Footsteps of King David (2018)" },
+          { name:"A small highland polity (the “low chronology”)",
             who:"e.g. Israel Finkelstein (with Neil Asher Silberman); Nadav Naʾaman holds a related middle view",
-            holds:"David and Solomon were real, but chiefs of a modest highland polity around Jerusalem. The monumental gates and palaces once credited to Solomon belong to the 9th-century Omride kings of the north. The great united kingdom is a later Judahite picture of the past.",
-            works:"I. Finkelstein and N. A. Silberman, The Bible Unearthed (2001) and David and Solomon (2006); N. Naʾaman, “Sources and Composition in the History of David” (1996)" },
-          { name:"A later literary creation (the “minimalists”)",
-            who:"e.g. Thomas L. Thompson; Niels Peter Lemche; Philip R. Davies",
-            holds:"The United Monarchy is a story composed centuries later (Persian or Hellenistic period). It tells us about its writers, not about the 10th century. Without contemporary texts naming David or Solomon, there is no historical kingdom to map.",
-            works:"P. R. Davies, In Search of ‘Ancient Israel’ (1992); T. L. Thompson, The Mythic Past (1999); N. P. Lemche, The Israelites in History and Tradition (1998)" }
+            holds:"David and Solomon were real, but chiefs of a modest polity: Judah alone, or the highlands around Jerusalem. The monumental gates and palaces once credited to Solomon belong to the 9th-century Omride kings of the north. The great united kingdom is a later Judahite picture of the past.",
+            works:"I. Finkelstein and N. A. Silberman, The Bible Unearthed (2001) and David and Solomon (2006); N. Naʾaman, “Sources and Composition in the History of David” (1996)" }
         ],
         evidence:[
           { item:"Tel Dan stele, “House of David” (c. 840 BCE)",
@@ -333,6 +329,15 @@ window.BORDERS = { eras:[
             reads:"Eilat Mazar proposed David's palace; others date the remains differently or doubt that they belong to one building." },
           { item:"The list of Shoshenq I (Shishak) at Karnak (c. 925 BCE)",
             reads:"It names many places in the north and the Negev but not Jerusalem. Readers disagree whether this tells us anything about a kingdom there." }
+        ],
+        notes:[
+          { name:"The Bible's widest picture: “from the River to the border of Egypt”",
+            text:"1 Kings describes Solomon ruling all the kingdoms from the Euphrates (“the River”) to the land of the Philistines and the border of Egypt, “from Tiphsah to Gaza” (1 Kings 5:1, 5:4; 4:21, 4:24 in English Bibles). The great majority of historians, on both sides of the debate above, read this as an ideal or an overstatement rather than a description of real rule, so it is not drawn on the map.",
+            works:"Anchor text: 1 Kings 5:1 and 5:4 (quoted from memory, to check)." },
+          { name:"A third position: a later literary creation (the “minimalists”)",
+            who:"e.g. Thomas L. Thompson; Niels Peter Lemche; Philip R. Davies",
+            text:"The United Monarchy is a story composed centuries later (Persian or Hellenistic period), telling us about its writers, not the 10th century. Most scholars today, on both sides of the main debate, set it aside, especially since the Tel Dan stele (below) named a “House of David”.",
+            works:"P. R. Davies, In Search of ‘Ancient Israel’ (1992); T. L. Thompson, The Mythic Past (1999)" }
         ] },
       features:[
         { id:"um-core",
@@ -354,10 +359,10 @@ window.BORDERS = { eras:[
           kind:"unit",
           color:"#4d78a6",
           edge:"dashed",
-          ring:[[34.75,31.15],[35.45,31.15],[35.6,31.8],[35.6,32.7],[35.7,33],[35.68,33.3],[35.4,33.15],[35.1,33.05],[34.95,32.9],[34.9,32.4],[34.95,32],[34.85,31.7],[34.7,31.4]],
+          ring:[[34.75,31.15],[35.45,31.15],[35.55,31.5],[35.75,31.45],[36.05,31.6],[36.15,32.1],[35.95,32.55],[35.75,32.75],[35.7,33],[35.68,33.3],[35.4,33.15],[35.1,33.05],[34.95,32.9],[34.9,32.4],[34.95,32],[34.85,31.7],[34.7,31.4]],
           label:{ at:[35.22,32.62],
             text:"“From Dan to Beersheba”" },
-          title:"Israel and Judah as the Bible describes them",
+          title:"The kingdom of Israel, as the Bible describes it",
           names:[
             { n:"All Israel",
               t:"the Bible",
@@ -365,33 +370,11 @@ window.BORDERS = { eras:[
               by:"the books of Samuel and Kings" }
           ],
           status:"anchor",
-          shape:"Dashed, because this is a text's description, not a border anyone drew. “From Dan to Beersheba” is the Bible's phrase for the whole land of the tribes, north to south.",
+          shape:"Dashed, because this is a text's description, not a border anyone drew. “From Dan to Beersheba” is the Bible's phrase for the land of the tribes, north to south; the tribes of Reuben, Gad and half of Manasseh east of the Jordan (Gilead) belong to it too. The neighbours beyond are drawn separately: the Bible itself describes them as subject peoples, not as Israel.",
           anchors:[
             { orig:"וַיֵּשֶׁב יְהוּדָה וְיִשְׂרָאֵל לָבֶטַח אִישׁ תַּחַת גַּפְנוֹ … מִדָּן וְעַד־בְּאֵר שָׁבַע כֹּל יְמֵי שְׁלֹמֹה",
               trans:"“And Judah and Israel dwelt safely, every man under his vine … from Dan even to Beer-sheba, all the days of Solomon.”",
               where:"1 Kings 5:5 (4:25 in English Bibles)",
-              check:"to check" }
-          ] },
-        { id:"um-bible2",
-          kind:"unit",
-          color:"#c9a227",
-          edge:"dashed",
-          ring:[[34.9,29.5],[35,29.4],[36.2,29.3],[36.6,30.6],[36.8,31.6],[37.45,32.2],[37.45,34.45],[35.9,34.45],[35.6,33.35],[35.4,33.15],[35.1,33.05],[34.95,32.9],[34.9,32.4],[34.95,32],[34.85,31.7],[34.7,31.4],[34.5,31],[34.6,30.5]],
-          label:{ at:[36.25,30.85],
-            text:"Solomon's dominion (1 Kings 5)" },
-          title:"Solomon's dominion, as 1 Kings describes it",
-          names:[
-            { n:"all the kingdoms from the River",
-              t:"1 Kings",
-              orig:"כָּל־הַמַּמְלָכוֹת מִן־הַנָּהָר",
-              by:"the book of Kings" }
-          ],
-          status:"anchor",
-          shape:"Dashed: the Bible's description of Solomon's rule over the kingdoms around, from the Euphrates to the border of Egypt, with the Philistine land outside it and a port at Ezion-geber on the Red Sea. No contemporary text outside the Bible confirms it; see “The debate.”",
-          anchors:[
-            { orig:"וּשְׁלֹמֹה הָיָה מוֹשֵׁל בְּכָל־הַמַּמְלָכוֹת מִן־הַנָּהָר אֶרֶץ פְּלִשְׁתִּים וְעַד גְּבוּל מִצְרָיִם",
-              trans:"“And Solomon ruled over all the kingdoms from the River unto the land of the Philistines, and unto the border of Egypt.”",
-              where:"1 Kings 5:1 (4:21 in English Bibles)",
               check:"to check" }
           ] },
         { id:"um-philistia",
@@ -433,11 +416,100 @@ window.BORDERS = { eras:[
           status:"consensus",
           shape:"The Bible names Hiram of Tyre as Solomon's ally and trading partner, not his subject.",
           anchors:[],
-          future:"Anchor: 1 Kings 5:15 (5:1 in English Bibles), Hiram king of Tyre." }
+          future:"Anchor: 1 Kings 5:15 (5:1 in English Bibles), Hiram king of Tyre." },
+        { id:"um-aram",
+          kind:"neighbor",
+          color:"#8a6db0",
+          edge:"dotted",
+          ring:[[35.75,33.05],[36.05,32.8],[36.6,32.85],[36.9,33.3],[36.75,33.75],[36.25,33.85],[35.95,33.55]],
+          label:{ at:[36.35,33.35],
+            cls:"nb" },
+          title:"Aram-Damascus, a vassal in the Bible's account",
+          names:[
+            { n:"Aram of Damascus",
+              t:"the Bible",
+              orig:"אֲרַם דַּמֶּשֶׂק",
+              by:"the book of Samuel" }
+          ],
+          status:"anchor",
+          shape:"Dotted: the Bible says David put garrisons in Aram of Damascus and the Arameans paid him tribute. It describes a subject kingdom, not part of Israel; and it has Damascus break away again under Solomon (1 Kings 11:23–25).",
+          anchors:[
+            { orig:"וַיָּשֶׂם דָּוִד נְצִבִים בַּאֲרַם דַּמֶּשֶׂק וַתְּהִי אֲרָם לְדָוִד לַעֲבָדִים נוֹשְׂאֵי מִנְחָה",
+              trans:"“Then David put garrisons in Syria of Damascus: and the Syrians became servants to David, and brought gifts.”",
+              where:"2 Samuel 8:6",
+              check:"to check" }
+          ],
+          more:"Outside the Bible, Aram-Damascus first appears in Assyrian records of the 9th century BCE, as a strong kingdom of its own." },
+        { id:"um-ammon",
+          kind:"neighbor",
+          color:"#8a6db0",
+          edge:"dotted",
+          ring:[[35.85,31.55],[36.05,31.6],[36.15,32.1],[36.4,32.15],[36.45,31.75],[36.2,31.55]],
+          label:{ at:[36.3,31.85],
+            cls:"nb" },
+          title:"Ammon, conquered in the Bible's account",
+          names:[
+            { n:"the Ammonites",
+              t:"the Bible",
+              orig:"בְּנֵי עַמּוֹן",
+              by:"the Bible" }
+          ],
+          status:"anchor",
+          shape:"Dotted: the Bible has David take Rabbah, Ammon's capital (today's Amman), and its crown, and put its people to forced labour. A subject people in the story, not one of the tribes.",
+          anchors:[
+            { orig:"וַיִּקַּח אֶת־עֲטֶרֶת־מַלְכָּם מֵעַל רֹאשׁוֹ … וַתְּהִי עַל־רֹאשׁ דָּוִד",
+              trans:"“And he took their king's crown from off his head … and it was set on David's head.”",
+              where:"2 Samuel 12:30",
+              check:"to check" }
+          ] },
+        { id:"um-moab",
+          kind:"neighbor",
+          color:"#8a6db0",
+          edge:"dotted",
+          ring:[[35.55,31.45],[35.85,31.5],[36.15,31.45],[36.2,31],[35.95,30.95],[35.6,31.05]],
+          label:{ at:[35.95,31.22],
+            cls:"nb" },
+          title:"Moab, a tribute-payer in the Bible's account",
+          names:[
+            { n:"Moab",
+              t:"the Bible",
+              orig:"מוֹאָב",
+              by:"the Bible and Moab's own Mesha stele" }
+          ],
+          status:"anchor",
+          shape:"Dotted: the Bible says Moab became David's servants and paid tribute. A subject kingdom with its own king, not part of Israel.",
+          anchors:[
+            { orig:"וַתְּהִי מוֹאָב לְדָוִד לַעֲבָדִים נֹשְׂאֵי מִנְחָה",
+              trans:"“And so the Moabites became David's servants, and brought gifts.”",
+              where:"2 Samuel 8:2",
+              check:"to check" }
+          ] },
+        { id:"um-edom",
+          kind:"neighbor",
+          color:"#8a6db0",
+          edge:"dotted",
+          ring:[[35.4,30.95],[35.95,30.95],[35.85,30.3],[35.4,29.6],[35,29.55],[35.15,30.3]],
+          label:{ at:[35.55,30.35],
+            cls:"nb" },
+          title:"Edom, garrisoned in the Bible's account",
+          names:[
+            { n:"Edom",
+              t:"the Bible",
+              orig:"אֱדוֹם",
+              by:"the Bible" }
+          ],
+          status:"anchor",
+          shape:"Dotted: the Bible says David put garrisons throughout Edom. It also has Solomon build ships at Ezion-geber near Eilat (1 Kings 9:26). A subject land in the story, not part of Israel.",
+          anchors:[
+            { orig:"וַיָּשֶׂם בֶּאֱדוֹם נְצִבִים … וַיְהִי כָל־אֱדוֹם עֲבָדִים לְדָוִד",
+              trans:"“And he put garrisons in Edom … and all they of Edom became David's servants.”",
+              where:"2 Samuel 8:14",
+              check:"to check" }
+          ] }
       ],
       arrows:[
-        { at:[36.95,34.3],
-          text:"to the Euphrates, as 1 Kings describes ↗" },
+        { at:[36.7,34.0],
+          text:"↑ Hamath: King Toi sends gifts (2 Samuel 8)" },
         { at:[32.95,30.55],
           text:"← Egypt" }
       ] },

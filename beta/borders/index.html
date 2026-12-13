@@ -227,6 +227,7 @@ function showDebate(e){
   const d = e.debate;
   let h = `<button class="back" type="button" id="back">← ${esc(e.year)}: the whole map</button><h3>${esc(d.title)}</h3><p>${esc(d.intro)}</p>`;
   d.views.forEach(v => h += `<div class="view"><h4>${esc(v.name)}</h4><p class="who">${esc(v.who)}</p><p>${esc(v.holds)}</p><p class="works">${esc(v.works)}</p></div>`);
+  if (d.notes) d.notes.forEach(n => h += `<div class="view"><h4>${esc(n.name)}</h4>${n.who ? `<p class="who">${esc(n.who)}</p>` : ""}<p>${esc(n.text)}</p>${n.works ? `<p class="works">${esc(n.works)}</p>` : ""}</div>`);
   h += `<h4>The evidence, and how each side reads it</h4><ul class="ev">` + d.evidence.map(x => `<li><b>${esc(x.item)}.</b> ${esc(x.reads)}</li>`).join("") + `</ul>`;
   h += `<p class="hint">Scholarship, not anchors: views summarised in our words, with works to read. Exact quotes and pages are being checked.</p>`;
   selected = null; const det = $("detail"); det.innerHTML = h; det.hidden = false; $("era").hidden = true;
@@ -239,7 +240,7 @@ function showDetail(f){
   if (map && ready) ERAS.forEach(e => map.setFilter(e.id + "-sel", ["==", ["get","id"], f ? f.id : ""]));
   const d = $("detail");
   if (!f){ d.hidden = true; $("era").hidden = false; return; }
-  const edge = f.kind === "wash" ? "Empire wash" : f.edge === "firm" ? "Documented border" : f.edge === "dashed" ? "A text's description, not a drawn border" : "Approximate edge";
+  const edge = f.kind === "wash" ? "Empire wash" : f.edge === "firm" ? "Documented border" : f.edge === "dashed" ? "A text's description, not a drawn border" : f.edge === "dotted" ? "A text's description: ruled from outside, not part of the kingdom" : "Approximate edge";
   let h = `<button class="back" type="button" id="back">← ${esc(ERAS[eraIx].year)}: the whole map</button>`;
   h += `<h3>${esc(f.title)}</h3><span class="chip ${f.status === "anchor" ? "anch" : ""}">${esc(STATUS[f.status])}</span><span class="chip edge">${edge}</span>`;
   h += `<h4>${f.names.length > 1 ? "Names, and who used them" : "Name"}</h4><ul class="nlist">` + f.names.map(n =>
@@ -259,7 +260,7 @@ let bare = false;
 function pad(){
   const w = innerWidth, narrow = w < 760;
   if (narrow) return {top:20, bottom:20, left:20, right:20};
-  return {top:30, bottom:120, left: bare ? 30 : 370, right: bare ? 60 : 410};
+  return {top:40, bottom:150, left: bare ? 30 : 370, right: bare ? 60 : 410};
 }
 function bbox(fs){
   let b = [180, 90, -180, -90];
@@ -272,7 +273,7 @@ function frame(fs){
 }
 // The era's own areas (not the empire wash or neighbours) decide the view; if it has none, all of them.
 function frameEra(e){
-  let fs = e.features.filter(f => f.kind === "unit" || f.kind === "city");
+  let fs = e.features.filter(f => f.kind === "unit" || f.kind === "city" || f.edge === "dotted");
   if (!fs.length) fs = e.features.filter(f => f.kind !== "wash");
   frame(fs);
 }
@@ -374,7 +375,7 @@ const MODERN = /transport|road|rail|street|highway|aeroway|airport|building|boun
 const LAYERS = e => [
   [e.id + "-softr", "raster-opacity", 1], [e.id + "-wash", "fill-opacity", 0],
   [e.id + "-nb", "fill-opacity", .38], [e.id + "-unit", "fill-opacity", .5],
-  [e.id + "-firm", "line-opacity", .8], [e.id + "-dash", "line-opacity", .95], [e.id + "-sel", "line-opacity", .95] ];
+  [e.id + "-firm", "line-opacity", .8], [e.id + "-dash", "line-opacity", .95], [e.id + "-dot", "line-opacity", .95], [e.id + "-sel", "line-opacity", .95] ];
 
 function zoomLabels(){
   if (!map) return;
@@ -424,6 +425,7 @@ function startMap(){
       // invisible copies of every area, only to catch clicks
       add("-hit", "fill", true, {"fill-color":"#000"});
       add("-dash", "line", ["==", ["get","edge"], "dashed"], {"line-color":["get","color"], "line-width":["interpolate", ["linear"], ["zoom"], 6, 2, 10, 3.5], "line-dasharray":[3, 2]});
+      add("-dot", "line", ["==", ["get","edge"], "dotted"], {"line-color":["get","color"], "line-width":["interpolate", ["linear"], ["zoom"], 6, 2, 10, 3.5], "line-dasharray":[0.6, 2.2]});
       add("-firm", "line", ["==", ["get","edge"], "firm"], {"line-color":"#3b3a36", "line-width":["interpolate", ["linear"], ["zoom"], 6, 1.2, 10, 2.4]});
       add("-sel", "line", ["==", ["get","id"], ""], {"line-color":"#2e4a7a", "line-width":2.5, "line-dasharray":[2, 1.5]});
     });
