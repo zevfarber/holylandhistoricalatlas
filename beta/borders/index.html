@@ -191,7 +191,7 @@ ERAS.forEach(e => { if (e.same){ const t = ERAS.find(x => x.id === e.same);
   e.features = JSON.parse(JSON.stringify(t.features)).map(f => Object.assign(f, {id: e.id + "~" + f.id})); } });
 ERAS.forEach(e => e.features.forEach(f => {
   if (f.blob){ f.ring = blob(...f.blob); f.label = f.label || {at:[f.blob[0], f.blob[1]], cls:"city"}; }
-  f.ring = f.ring.map(([x, y]) => [x === 32.6 ? 31.4 : x === 37.45 ? 38.8 : x, y === 28.85 ? 28.0 : y === 34.45 ? 35.4 : y]);   // only the exact frame-edge values stretch past the frame
+  f.ring = f.ring.map(([x, y]) => [x === 32.6 ? 30.2 : x === 37.45 ? 40.0 : x, y === 28.85 ? 27.0 : y === 34.45 ? 36.6 : y]);   // only the exact frame-edge values stretch past the frame
   const r = f.ring; if (r[0][0] !== r[r.length-1][0] || r[0][1] !== r[r.length-1][1]) r.push(r[0]);
 }));
 
@@ -315,7 +315,7 @@ function setEra(i){
 // ---------- soft areas: painted on a canvas, blurred, then laid on the map ----------
 // MapLibre cannot feather a polygon's edge, so each era's approximate areas are drawn here and blurred.
 // Where two areas meet, their colours blend: the edge is a zone, not a line.
-const EXT = {w:31.5, e:38.7, s:28.1, n:35.3}, CW = 1400;
+const EXT = {w:30.6, e:39.6, s:27.4, n:36.0}, CW = 1700;
 const my = lat => Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360));
 const CH = Math.round(CW * (my(EXT.n) - my(EXT.s)) / ((EXT.e - EXT.w) * Math.PI / 180));
 const KM = (EXT.e - EXT.w) * 111.32 * Math.cos(31.7 * Math.PI / 180) / CW;   // km per canvas pixel, roughly
@@ -365,6 +365,22 @@ function paintEra(e){
     if (!hasFilter) boxBlur(g, Math.max(1, Math.round(blur / 3)));
     o.globalAlpha = alpha; o.drawImage(c, 0, 0);
   });
+  // Neighbours with a documented border: flat colour (their borders are drawn as lines on the map).
+  const nb = e.features.filter(f => f.kind === "neighbor" && f.edge === "firm");
+  if (nb.length){
+    o.globalAlpha = .38;
+    nb.forEach(f => { o.beginPath(); f.ring.forEach((p, i) => { const [x, y] = px(p); i ? o.lineTo(x, y) : o.moveTo(x, y); }); o.closePath(); o.fillStyle = f.color; o.fill(); });
+  }
+  // Nothing on this map has an edge out here: fade every colour out in a wide oval around the land,
+  // so no area ends in a straight or square cut.
+  o.globalAlpha = 1; o.globalCompositeOperation = "destination-in";
+  const [cx, cy] = px([35.3, 31.8]), deg = CW / (EXT.e - EXT.w);
+  o.save(); o.translate(cx, cy); o.scale(1, 1.25);
+  const gr = o.createRadialGradient(0, 0, 2.7 * deg, 0, 0, 4.3 * deg);
+  gr.addColorStop(0, "rgba(0,0,0,1)"); gr.addColorStop(.5, "rgba(0,0,0,.45)"); gr.addColorStop(1, "rgba(0,0,0,0)");
+  o.fillStyle = gr; o.fillRect(-CW * 2, -CH * 2, CW * 4, CH * 4);
+  o.restore();
+  o.globalCompositeOperation = "source-over";
   return out;
 }
 
@@ -412,6 +428,20 @@ function startMap(){
     ERAS.forEach(e => {
       map.addSource(e.id, {type:"geojson", data:{type:"FeatureCollection", features: e.features.map(f => ({
         type:"Feature", properties:{id:f.id, kind:f.kind, edge:f.edge, color:f.color}, geometry:{type:"Polygon", coordinates:[f.ring]}}))}});
+      // Firm lines: drop the segments that only run along the edge of the drawing (they are not borders).
+      const outer = ([x, y]) => x <= 31.4 || x >= 37.45 || y <= 28.0 || y >= 34.45;
+      const lines = [];
+      e.features.filter(f => f.edge === "firm").forEach(f => {
+        let cur = [];
+        for (let i = 1; i < f.ring.length; i++){
+          const a = f.ring[i - 1], b = f.ring[i];
+          if (outer(a) && outer(b)){ if (cur.length > 1) lines.push(cur); cur = []; continue; }
+          if (!cur.length) cur.push(a);
+          cur.push(b);
+        }
+        if (cur.length > 1) lines.push(cur);
+      });
+      map.addSource(e.id + "-lines", {type:"geojson", data:{type:"FeatureCollection", features: lines.map(l => ({type:"Feature", properties:{}, geometry:{type:"LineString", coordinates:l}}))}});
       const kindIs = k => ["match", ["get","kind"], k, true, false];
       const add = (id, type, filter, paint) => map.addLayer({id: e.id + id, type, source: e.id, filter, paint:
         Object.assign(paint, {[type + "-opacity"]: 0, [type + "-opacity-transition"]: T}), layout: type === "line" ? {"line-join":"round"} : {}}, before);
@@ -420,14 +450,14 @@ function startMap(){
       map.addLayer({id: e.id + "-softr", type:"raster", source: e.id + "-soft",
         paint:{"raster-opacity":0, "raster-opacity-transition":T, "raster-fade-duration":0, "raster-resampling":"linear"}}, before);
       add("-wash", "fill", kindIs("wash"), {"fill-color":["get","color"]});
-      add("-nb", "fill", ["all", kindIs("neighbor"), ["==", ["get","edge"], "firm"]], {"fill-color":["get","color"]});
+      add("-nb", "fill", ["==", ["get","id"], "~none~"], {"fill-color":["get","color"]});   // firm neighbours are painted on the canvas now
       add("-unit", "fill", ["all", ["match", ["get","kind"], ["unit","city"], true, false], ["==", ["get","edge"], "firm"]], {"fill-color":["get","color"]});
       // invisible copies of every area, only to catch clicks
       add("-hit", "fill", true, {"fill-color":"#000"});
       add("-plan", "fill", ["==", ["get","edge"], "plan"], {"fill-color":["get","color"]});
       add("-dash", "line", ["match", ["get","edge"], ["dashed","plan"], true, false], {"line-color":["get","color"], "line-width":["interpolate", ["linear"], ["zoom"], 6, 2, 10, 3.5], "line-dasharray":[3, 2]});
       add("-dot", "line", ["==", ["get","edge"], "dotted"], {"line-color":["get","color"], "line-width":["interpolate", ["linear"], ["zoom"], 6, 2, 10, 3.5], "line-dasharray":[0.6, 2.2]});
-      add("-firm", "line", ["==", ["get","edge"], "firm"], {"line-color":"#3b3a36", "line-width":["interpolate", ["linear"], ["zoom"], 6, 1.2, 10, 2.4]});
+      map.addLayer({id: e.id + "-firm", type:"line", source: e.id + "-lines", layout:{"line-join":"round"}, paint:{"line-opacity":0, "line-opacity-transition":T, "line-color":"#3b3a36", "line-width":["interpolate", ["linear"], ["zoom"], 6, 1.2, 10, 2.4]}}, before);
       add("-sel", "line", ["==", ["get","id"], ""], {"line-color":"#2e4a7a", "line-width":2.5, "line-dasharray":[2, 1.5]});
     });
 
