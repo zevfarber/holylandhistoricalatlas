@@ -3352,7 +3352,7 @@ window.BORDERS = { eras:[
           kind:"wash",
           color:"#8b3a3a",
           edge:"soft",
-          ring:[[32.6,34.45],[37.45,34.45],[37.45,28.85],[32.6,28.85]],
+          ring:[[33.75,31.2],[34.25,31.2],[34.62,31.08],[35,30.92],[35.46,31.15],[35.62,31.5],[35.95,31.5],[36.45,31.6],[37.45,31.6],[37.45,34.45],[34.6,34.45],[34.3,33.2],[33.9,32.2],[33.4,31.5]],
           label:{ at:[36.95,33.95] },
           title:"Rome (province of Syria)",
           names:[
@@ -3360,7 +3360,7 @@ window.BORDERS = { eras:[
               by:"the Roman province" }
           ],
           status:"consensus",
-          shape:"Rome's power over the whole region, from the new province of Syria.",
+          shape:"Rome's power over the whole region, from the new province of Syria. Drawn south only to the Egyptian border at Rhinocorura (el-Arish): Egypt was still the Ptolemies’ kingdom until 30 BCE, and the Nabataeans to the south and east stayed outside the province.",
           anchors:[
             { orig:"κατέταξεν εἰς τὴν Συριακὴν ἐπαρχίαν",
               trans:"Pompey “assigned [the freed cities] to the province of Syria”. (translation by our researcher)",
@@ -5175,7 +5175,7 @@ window.BORDERS = { eras:[
           kind:"unit",
           color:"#b0623a",
           edge:"soft",
-          ring:[[32.9,31.1],[34.2,31.22],[34.6,31.16],[34.6,32.8],[34.95,32.75],[35.05,32.52],[35.4,32.42],[35.55,32.3],[35.55,31.75],[35.52,31.45],[35.4,31.3],[35.6,30.4],[35.3,29.4],[35,29.3],[33.6,28.85],[32.9,30]],
+          ring:[[33.8,31.15],[34.2,31.22],[34.6,31.16],[34.6,32.8],[34.95,32.75],[35.05,32.52],[35.4,32.42],[35.55,32.3],[35.55,31.75],[35.52,31.45],[35.4,31.3],[35.6,30.4],[35.3,29.4],[35,29.4],[34.9,29.5],[34.4,30.3],[34,30.8]],
           label:{ at:[35,31.4] },
           title:"Jund Filasṭīn",
           names:[
@@ -5184,7 +5184,7 @@ window.BORDERS = { eras:[
               orig:"فلسطين" }
           ],
           status:"consensus",
-          shape:"The southern province: Ramla, Lydda, Jerusalem, Gaza, Ascalon, Caesarea, Nablus and the south. Its exact lines are approximate.",
+          shape:"The southern province: Ramla, Lydda, Jerusalem, Gaza, Ascalon, Caesarea, Nablus and the south. Its exact lines are approximate. Drawn to al-ʿArīsh in the west and Ayla (Aqaba) in the south; the Sinai interior is left out.",
           anchors:[
             { orig:"ولّى الوليد بن عبد الملك سليمن بن عبد الملك جند فلسطين",
               trans:"“Al-Walid ibn-ʿAbd-al-Malik made Sulaiman ibn-ʿAbd-al-Malik governor of the province of Palestine [Jund Filasṭīn].” Al-Yaʿqūbī lists its districts: Īliyāʾ (Bayt al-Maqdis), Lydda, ʿAmwās, Nablus, Sebastia, Caesarea, Yubnā, Jaffa, Bayt Jibrīn, Ascalon and Gaza.",
