@@ -5548,10 +5548,23 @@ window.BORDERS = { eras:[
       title:"Saladin takes Jerusalem; the Franks must leave",
       note:"After defeating the Frankish army at Hattin (July 1187), Saladin took most of the kingdom. Jerusalem surrendered in October 1187 on terms: its Frankish (Latin) inhabitants could leave on paying a ransom; those who could not pay were, by the sources, enslaved. Eastern Christians could stay. Jews were later allowed to settle again in the city.",
       removal:{ who:"The Frankish (Latin) inhabitants of Jerusalem and the conquered towns",
-        by:"Saladin, under the terms of surrender",
+        by:"Saladin, under the terms of surrender (2 October 1187)",
         to:"Tyre, Tripoli, Antioch, Egypt (by sea to Europe)",
-        text:"This stop shows only the bare frame for now. The accounts from each side will appear here in their own words once anchored.",
-        anchors:[] } },
+        text:"The terms, as both sides record them: a ransom for each person, forty days to pay, safe conduct to Tyre for those who paid, and slavery for those who could not. The sources' numbers differ, and each is given here as the source gives it. Child's ransom: one dinar (Bahāʾ al-Dīn; Ernoul) or two (ʿImād al-Dīn; Ibn al-Athīr). People in the city: “more than a hundred thousand” (ʿImād); “sixty thousand men … besides the women and children” (Ibn al-Athīr). Left unransomed and taken: 16,000 (Ibn al-Athīr); 11,000 poor (Ernoul). Treasury: about 100,000 dinars (ʿImād) or about 220,000 (Bahāʾ al-Dīn). Also freed: about 3,000 Muslim captives held in the city (Bahāʾ al-Dīn). Not yet found: a Jewish or an Eastern-Christian account.",
+        anchors:[
+          { orig:"وكانت قاعدة الصلح انهم قطعوا على انفسهم عن كل رجل عشرة دنانير وعن كل امراة خمسة دنانير صورية وعن كل صغير ذكر او انثى دينارا واحدا فمن احضر القطيعة سلم نفسه والا اخذ اسيرا",
+            trans:"“The basis of the peace was that they bound themselves, for each man ten dinars, for each woman five Tyrian dinars, for each child, male or female, one dinar. Whoever brought the payment saved himself; otherwise he was taken captive.” Those who paid were brought to “their place of safety, which was the city of Tyre”.",
+            where:"Bahāʾ al-Dīn (Saladin's secretary), al-Nawādir, Recueil des historiens des croisades, Historiens orientaux III, p. 101.7–13" },
+          { orig:"وكان فيه اكثر من مائة الف انسان، من رجال ونساء وصبيان",
+            trans:"“There were in it more than a hundred thousand people, men, women and children.” And: “those who remained remained under slavery and captivity, awaiting the end of the set term”.",
+            where:"ʿImād al-Dīn al-Iṣfahānī (Saladin's secretary), quoted by Abū Shāma, al-Rawḍatayn, Recueil des historiens des croisades, Historiens orientaux IV (1898), pp. 330–331" },
+          { orig:"وبقي بعد هذا جميعه من لم يكن معه ما يعطي واخذ اسيرا ستة عشر الف ادمي ما بين رجل وامراة وصبي",
+            trans:"“And after all this there remained those who had nothing to give, and sixteen thousand human beings were taken captive, men, women and children.”",
+            where:"Ibn al-Athīr, al-Kāmil, Recueil des historiens des croisades, Historiens orientaux I, p. 702" },
+          { orig:"Dont atirerent illeuques que li hom donroit .x. besans; et li feme .v., et li enfes .i.",
+            trans:"“Then they settled there that a man would give 10 bezants, a woman 5, and a child 1.” Of the poor left unransomed, “11,000 were found”.",
+            where:"Chronique d'Ernoul (Frankish), ed. Mas Latrie (1871), pp. 222, 228" }
+        ] } },
     { id:"ayy1192",
       tick:"After Saladin",
       year:"c. 1192",
@@ -5567,14 +5580,19 @@ window.BORDERS = { eras:[
           label:{ at:[36.95,33.95] },
           title:"The Ayyubid realm",
           names:[
-            { n:"the Ayyubids",
-              by:"after Saladin's father Ayyub" }
+            { n:"the Ayyubids (Banū Ayyūb)",
+              orig:"دولة بني أيوب",
+              by:"Arabic writers, after Saladin's father Ayyūb (e.g. al-Maqrīzī: “the state of the Banū Ayyūb”)" }
           ],
           status:"consensus",
           shape:"Saladin's lands, from Egypt to Syria, divided among his family after his death in 1193.",
-          anchors:[],
+          anchors:[
+            { orig:"وزيد فيها الرملة لهم ولدّ ايضا … او مناصفتها … ولا يكون لهم حديث في الجبليات",
+              trans:"“And Ramla and Lydda were added for them too … or half of them … and they were to have no say in the hill country.” Three years' peace from 22 Shaʿbān 588 (2 September 1192).",
+              where:"Bahāʾ al-Dīn, al-Nawādir, Recueil des historiens des croisades, Historiens orientaux III, p. 344" }
+          ],
           tag:"Sultanate",
-          lasted:"c. 1171–1250 in Egypt; to 1260 in Syria" },
+          lasted:"c. 1171–1250 in Egypt; here c. 1187–1260" },
         { id:"a1-coast",
           kind:"unit",
           color:"#8b3a3a",
@@ -5592,9 +5610,17 @@ window.BORDERS = { eras:[
               by:"modern historians" }
           ],
           status:"consensus",
-          shape:"From Tyre to Jaffa, with Akko as capital. Approximate. The name “Kingdom of Jerusalem” was kept as a claim after Jerusalem was lost in 1187; the capital was Akko, and Jerusalem itself was held again only in 1229–1244. Historians often call this the “Second Kingdom” or the “Kingdom of Acre”.",
-          anchors:[],
-          lasted:"the second kingdom, 1192–1291" },
+          shape:"From Tyre to Jaffa, with Akko as capital. Approximate. The name “Kingdom of Jerusalem” was kept as a claim after Jerusalem was lost in 1187; the capital was Akko, and Jerusalem itself was held again only in 1229–1244. Historians often call this the “Second Kingdom” or the “Kingdom of Acre”. The truce names Jaffa, Caesarea, Arsuf, Haifa and Akko with their districts; Tyre is not named because it had stayed Frankish since 1187 (an inference). Ramla and Lydda were to be added “or half of them”: shared, so the edge there is soft. Ascalon was to be razed.",
+          anchors:[
+            { orig:"فذكروا يافا واعمالها واخرج الرملة منها ولد ويبنا ومجدل يابا ثم ذكر قيسارية واعمالها وارسوف واعمالها وحيفا واعمالها وعكا واعمالها واخرج منها الناصرة وصفورية",
+              trans:"“They named Jaffa and its districts (and he excluded from it Ramla, Lydda, Yibnā and Majdal Yābā), then Caesarea and its districts, Arsuf and its districts, Haifa and its districts, and Akko and its districts (and he excluded from it Nazareth and Ṣaffūriya).” The truce of 1192.",
+              where:"Bahāʾ al-Dīn Ibn Shaddād, al-Nawādir al-sulṭāniyya, Recueil des historiens des croisades, Historiens orientaux III (1884), p. 343.4–7" },
+            { orig:"les barons dou royaume de Jerusalem … lor dame rayne de Jerusalem … & le patriarche Abert les corouna en la cité de Sur",
+              trans:"“The barons of the kingdom of Jerusalem … their lady the queen of Jerusalem … and the patriarch Albert crowned them in the city of Tyre.” (1210: the kingdom keeps its name and crowns its rulers in Tyre, without Jerusalem.)",
+              where:"Templar of Tyre, Gestes des Chiprois, §67, p. 18" }
+          ],
+          lasted:"the second kingdom, 1192–1291",
+          more:"Ascalon: the Itinerarium says it was to be destroyed “to be rebuilt by no man before the end of three years” (Itinerarium VI.27, ed. Stubbs, p. 428)." },
         { id:"a1-jerusalem",
           kind:"city",
           color:"#7a3f2a",
@@ -5610,7 +5636,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Under Ayyubid rule from 1187; Christian pilgrims could visit under the 1192 treaty.",
-          anchors:[] },
+          anchors:[
+            { orig:"Concessit etiam Salahadinus ut Joppe restauraretur Christicolis libere et quiete inhabitanda, cum universa regione vicina, locis maritimis et montanis … et ad Sanctum Dominicum Sepulcrum absque cujuscunque pensionis exactione accessum",
+              trans:"“Saladin also granted that Jaffa be restored, to be lived in freely and quietly by the Christians, with all the country near it, on the coast and in the hills … and access to the Holy Sepulchre of the Lord without any toll.” (The Arabic account says instead that the Franks were to have “no say in the hill country”.)",
+              where:"Itinerarium peregrinorum et gesta regis Ricardi VI.27, ed. Stubbs (1864), p. 429" }
+          ] },
         { id:"x-tripoli",
           kind:"neighbor",
           color:"#8f93a3",
@@ -5624,14 +5654,18 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The Frankish county to the north, until 1289.",
-          anchors:[] }
+          anchors:[
+            { orig:"واشترطوا هم دخول صاحب انطاكية وطرابلس في الصلح",
+              trans:"“And they for their part stipulated that the lord of Antioch and Tripoli be included in the peace.”",
+              where:"Bahāʾ al-Dīn, al-Nawādir, Recueil des historiens des croisades, Historiens orientaux III, p. 345" }
+          ] }
       ],
       cityHead:"Places" },
     { id:"fr1229",
       tick:"Frederick II",
       year:"1229–1244",
       title:"Jerusalem returned by treaty",
-      span:"Frankish Jerusalem, the second time: 1229–1244 (15 years)",
+      span:"Frankish Jerusalem, the second time: 1229–1244, with a break (the city was lost and handed back again; the usual date of the loss, 1239, is not yet anchored)",
       note:"In 1229 the Emperor Frederick II, by treaty with the Ayyubid sultan al-Kamil and without a battle, got Jerusalem (with the Temple Mount left to the Muslims), Bethlehem, Nazareth and a corridor to the coast. In the early 1240s the Franks also regained Galilee with Tiberias and Safed, Beaufort and Ascalon.",
       features:[
         { id:"f2-ayy",
@@ -5642,12 +5676,17 @@ window.BORDERS = { eras:[
           label:{ at:[36.95,33.95] },
           title:"The Ayyubid realm",
           names:[
-            { n:"the Ayyubids",
-              by:"after Saladin's father Ayyub" }
+            { n:"the Ayyubids (Banū Ayyūb)",
+              orig:"دولة بني أيوب",
+              by:"Arabic writers, after Saladin's father Ayyūb (e.g. al-Maqrīzī: “the state of the Banū Ayyūb”)" }
           ],
           status:"consensus",
           shape:"Saladin's lands, from Egypt to Syria, divided among his family after his death in 1193.",
-          anchors:[],
+          anchors:[
+            { orig:"I. Li soldans baille a l'impereour ou a ses baillis Jerusalem le exalchie, quil en face cho que ilh vora, de garnir ou autre chose",
+              trans:"“I. The sultan hands over to the emperor or his bailiffs Jerusalem the exalted, that he may do with it what he wishes, to fortify or anything else.” (III: no Muslim to be stopped from pilgrimage to Bethlehem.)",
+              where:"Treaty of 1229, Old French fragment, MGH Constitutiones II no. 120, p. 160" }
+          ],
           tag:"Sultanate",
           lasted:"c. 1171–1250 in Egypt; to 1260 in Syria" },
         { id:"f2-coast",
@@ -5667,8 +5706,18 @@ window.BORDERS = { eras:[
               by:"modern historians" }
           ],
           status:"consensus",
-          shape:"The coast from Beirut and Sidon to Jaffa (and Ascalon from 1240), the corridor to Jerusalem and Bethlehem, and, from the 1240s, Galilee. Approximate. The name “Kingdom of Jerusalem” was kept as a claim after Jerusalem was lost in 1187; the capital was Akko, and Jerusalem itself was held again only in 1229–1244. Historians often call this the “Second Kingdom” or the “Kingdom of Acre”.",
-          anchors:[],
+          shape:"The coast from Beirut and Sidon to Jaffa (and Ascalon from 1240), the corridor to Jerusalem and Bethlehem, and, from the 1240s, Galilee. Approximate. The name “Kingdom of Jerusalem” was kept as a claim after Jerusalem was lost in 1187; the capital was Akko, and Jerusalem itself was held again only in 1229–1244. Historians often call this the “Second Kingdom” or the “Kingdom of Acre”. The two sides' accounts of 1229 differ: Frederick claims the land down to the sea and Jaffa, with Bethlehem, Nazareth, Toron and Sidon, and the right to rebuild the walls; Abū l-Fidāʾ gives only the villages on the Akko–Jerusalem road and the walls left in ruins. The corridor is drawn soft between the two.",
+          anchors:[
+            { orig:"non solum restitutum est nobis corpus civitatis sancte, set tota contrata, sicut descendit inde usque ad maritimam et castrum Ioppen … civitas etiam Nazareth et tota terra media inter Accon et civitatem eamdem, terra tota Torronis …, civitas quoque Sydonis cum tota planitie",
+              trans:"Frederick II's account: “not only the body of the holy city has been restored to us, but the whole country as it runs down from there to the sea and the castle of Jaffa … the city of Nazareth and all the land between Akko and it, the whole land of Toron …, the city of Sidon with all its plain”; and he may rebuild Jerusalem's walls.",
+              where:"Frederick II to Pope Gregory IX, March 1229, MGH Constitutiones II no. 122, p. 165" },
+            { orig:"اجاب الانبرطور الى تسليم القدس اليه على ان تستمر اسواره خرابا ولا يعمرها الفرنج … ويكون لهم من القرايا ما هو على الطريق من عكا الى القدس فقط",
+              trans:"The Ayyubid account: “He agreed with the emperor to hand Jerusalem over to him, on condition that its walls stay in ruins and the Franks not rebuild them … and that they have, of the villages, only those on the road from Akko to Jerusalem.”",
+              where:"Abū l-Fidāʾ, al-Mukhtaṣar, Recueil des historiens des croisades, Historiens orientaux I, p. 104.10–14" },
+            { orig:"وسلما ايضا اليهم القدس بما فيه من المزارات",
+              trans:"In 641 H. (1243/44): the Ayyubid princes of Damascus and al-Karak handed Tiberias and Ascalon to the Franks, “and they handed over to them Jerusalem too, with its places of visitation”.",
+              where:"Abū l-Fidāʾ, al-Mukhtaṣar, Recueil des historiens des croisades, Historiens orientaux I, p. 122.5–8" }
+          ],
           lasted:"Jerusalem held 1229–1244" },
         { id:"x-tripoli",
           kind:"neighbor",
@@ -5682,7 +5731,7 @@ window.BORDERS = { eras:[
               by:"Latin sources" }
           ],
           status:"consensus",
-          shape:"The Frankish county to the north, until 1289.",
+          shape:"The Frankish county to the north, until 1289. No source from 1229–1244 itself seen; the count of Tripoli is named in 1213 and 1271.",
           anchors:[] }
       ],
       cityHead:"Places" },
@@ -5694,10 +5743,24 @@ window.BORDERS = { eras:[
       title:"Khwarazmian troops sack Jerusalem",
       note:"In 1244 Khwarazmian horsemen, allied to the Ayyubid ruler of Egypt, stormed Jerusalem. The Christian inhabitants were killed or fled, and the city was left largely empty. Weeks later the Franks and their Syrian allies were crushed at La Forbie (Harbiyya) near Gaza. Jerusalem never returned to Frankish rule.",
       removal:{ who:"The Christian inhabitants of Jerusalem",
-        by:"Khwarazmian troops in Egypt's service",
+        by:"Khwarazmian horsemen allied with the Ayyubid sultan of Egypt, al-Ṣāliḥ Ayyūb",
         to:"Killed, or fled to the coast",
-        text:"This stop shows only the bare frame for now. The accounts from each side will appear here in their own words once anchored.",
-        anchors:[] } },
+        text:"Both the Latin and the Arabic accounts describe the killing and flight of the city's Christians. Their numbers differ: “more than 30,000” killed (the Eracles); more than 6,000 fled and “scarcely three hundred” escaped (the patriarch's letter); the men “wiped out”, women and children taken (al-Maqrīzī). Abū l-Fidāʾ records only that al-Ṣāliḥ Ayyūb took Gaza, the coast and Jerusalem, and says nothing of a sack. Weeks later the Franks and their Syrian allies were crushed at La Forbie (Harbiyya) near Gaza.",
+        anchors:[
+          { orig:"Corosmini irruentes in illos trucidarunt eosdem, ita quod ex tanto populo vix evaserunt trecenti semivivi relicti",
+            trans:"“The Khwarazmians fell on them and slaughtered them, so that of so great a people scarcely three hundred escaped, left half alive.” (Of more than six thousand who fled through the hills.)",
+            where:"Letter of Robert, patriarch of Jerusalem, and the prelates, in Matthew Paris, Chronica Majora IV, ed. Luard (1877), pp. 339–340" },
+          { orig:"Ainsi furent si surpris que il y ot ocis entre homes et femes et enfans plus de .xxx. mille",
+            trans:"“So they were taken by surprise, and there were killed, men, women and children, more than 30,000.”",
+            where:"L'Estoire de Eracles, Recueil des historiens des croisades, Historiens occidentaux II (1859), p. 428" },
+          { orig:"وهجم الخوارزمية على القدس وبذلوا السيف في من كان به من النصارى حتى افنوا الرجال وسبوا النساء والاولاد",
+            trans:"“The Khwarazmians fell on Jerusalem and put to the sword the Christians who were in it, until they had wiped out the men; they took the women and children captive.”",
+            where:"al-Maqrīzī, al-Sulūk I, ed. ʿAṭā (1997), p. 419",
+            check:"Shamela text only; page image not seen" },
+          { orig:"واستولى الملك الصالح ايوب على غزة والسواحل والقدس",
+            trans:"“al-Malik al-Ṣāliḥ Ayyūb took Gaza, the coast and Jerusalem.” (No word of a sack.)",
+            where:"Abū l-Fidāʾ, al-Mukhtaṣar, Recueil des historiens des croisades, Historiens orientaux I, p. 122" }
+        ] } },
     { id:"mam1260",
       tick:"ʿAyn Jālūt",
       year:"1260",
@@ -5713,12 +5776,17 @@ window.BORDERS = { eras:[
           label:{ at:[36.95,33.95] },
           title:"The Mamluk sultanate",
           names:[
-            { n:"dawlat al-Atrāk (the state of the Turks)",
-              by:"Arabic writers of the time" }
+            { n:"the Turkish Mamluk kings",
+              orig:"ملوك الترك المماليك",
+              by:"al-Maqrīzī (15th c.), al-Sulūk I p. 459 (Shamela text)" }
           ],
           status:"consensus",
           shape:"From Cairo, ruling Egypt and, after 1260, Syria.",
-          anchors:[],
+          anchors:[
+            { orig:"في هذه السنة كانت هزيمة التتر في يوم الجمعة الخامس والعشرين من شهر رمضان على عين جالوت … فانهزمت التتر هزيمة قبيحة واخذتهم سيوف المسلمين وقتل مقدمهم كتبغا",
+              trans:"“In this year was the defeat of the Tatars, on Friday 25 Ramaḍān [3 September 1260], at ʿAyn Jālūt … The Tatars were shamefully routed, the swords of the Muslims took them, and their commander Kitbugha was killed.” He places the battle “in the Ghawr”.",
+              where:"Abū l-Fidāʾ, al-Mukhtaṣar, Recueil des historiens des croisades, Historiens orientaux I (1872), p. 143.11–17" }
+          ],
           tag:"Sultanate",
           lasted:"1250–1517 in Egypt; here 1260–1516" },
         { id:"m1-coast",
@@ -5739,7 +5807,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"From Beirut to Jaffa, with Akko the capital. Approximate. The name “Kingdom of Jerusalem” was kept as a claim after Jerusalem was lost in 1187; the capital was Akko, and Jerusalem itself was held again only in 1229–1244. Historians often call this the “Second Kingdom” or the “Kingdom of Acre”.",
-          anchors:[],
+          anchors:[
+            { orig:"baill dou royaume de Jerusalem",
+              trans:"“Bailiff of the kingdom of Jerusalem.” (1268)",
+              where:"Templar of Tyre, Gestes des Chiprois, §367, p. 191" }
+          ],
           lasted:"to 1291" },
         { id:"m1-ainjalut",
           kind:"city",
@@ -5756,7 +5828,12 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The Mamluk victory over the Mongols, by the spring of Harod in the Jezreel valley.",
-          anchors:[] },
+          anchors:[
+            { orig:"في هذه السنة كانت هزيمة التتر في يوم الجمعة الخامس والعشرين من شهر رمضان على عين جالوت … فانهزمت التتر هزيمة قبيحة واخذتهم سيوف المسلمين وقتل مقدمهم كتبغا",
+              trans:"“In this year was the defeat of the Tatars, on Friday 25 Ramaḍān [3 September 1260], at ʿAyn Jālūt … The Tatars were shamefully routed, the swords of the Muslims took them, and their commander Kitbugha was killed.” He places the battle “in the Ghawr”.",
+              where:"Abū l-Fidāʾ, al-Mukhtaṣar, Recueil des historiens des croisades, Historiens orientaux I (1872), p. 143.11–17" }
+          ],
+          more:"The source says only “ʿAyn Jālūt … in the Ghawr”; the spring of Harod is the usual identification (Amitai-Preiss, Mongols and Mamluks, 1995)." },
         { id:"x-tripoli",
           kind:"neighbor",
           color:"#8f93a3",
@@ -5770,7 +5847,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The Frankish county to the north, until 1289.",
-          anchors:[] }
+          anchors:[
+            { orig:"وكانت انطاكية للبرنس بيمند بن بيمند وله معها طرابلس وكان مقيما بطرابلس",
+              trans:"“Antioch belonged to the Prince Bohemond son of Bohemond, who had Tripoli with it and was living in Tripoli.”",
+              where:"Abū l-Fidāʾ, al-Mukhtaṣar, Recueil des historiens des croisades, Historiens orientaux I, p. 152" }
+          ] }
       ],
       cityHead:"Places" },
     { id:"dep1265",
@@ -5783,8 +5864,21 @@ window.BORDERS = { eras:[
       removal:{ who:"The Frankish inhabitants of Caesarea, Arsuf, Safed, Jaffa and other towns",
         by:"Sultan Baybars",
         to:"Akko and the remaining coast, or Europe",
-        text:"This stop shows only the bare frame for now. The accounts from each side will appear here in their own words once anchored.",
-        anchors:[] } },
+        text:"Frankish and Arabic accounts agree on the main events, each in its own words. Caesarea was taken and demolished, and Arsuf taken, in 1265 (“more than 1,000” taken at Arsuf, says the Eracles). Safed surrendered in July 1266 under a promise of safety, and its defenders were then killed “to the last of them” (Abū l-Fidāʾ; the Frankish accounts say the same). At Jaffa in March 1268 “many common people” were killed and the rest let go to Akko with their goods under safe-conduct (the Eracles and the Templar of Tyre, 7 or 8 March). Antioch, outside this map, fell in May 1268: 17,000 killed and more than 100,000 taken, by the Templar of Tyre's count.",
+        anchors:[
+          { orig:"سار الملك الظاهر بيبرس … ونازل قيسارية الشام … وفتحها بعد ستة ايام من نزوله … وامر بها فهدمت ثم سار الى ارسوف ونازلها وفتحها",
+            trans:"“al-Malik al-Ẓāhir Baybars marched … besieged Caesarea … and took it six days after he arrived … and ordered it demolished; then he marched on Arsuf, besieged it and took it.” (663 H., 1265)",
+            where:"Abū l-Fidāʾ, al-Mukhtaṣar, Recueil des historiens des croisades, Historiens orientaux I, p. 150.16–18" },
+          { orig:"وفتحها في تاسع عشر شعبان المذكور بالامان ثم قتل اهلها عن آخرهم",
+            trans:"Safed: “and took it on 19 Shaʿbān, under a grant of safety; then he killed its people to the last of them.” (664 H., 1266)",
+            where:"Abū l-Fidāʾ, al-Mukhtaṣar, Recueil des historiens des croisades, Historiens orientaux I, p. 151.5–9" },
+          { orig:"sauves les vies de ceus dedens; et les devoit conduire jusques en Acre … Mes li soudans failli des convenances, et les fist touz occirre de fors le chastel",
+            trans:"Safed: “the lives of those inside to be spared; and he was to escort them to Akko … But the sultan broke the agreement and had them all killed outside the castle.”",
+            where:"L'Estoire de Eracles, Recueil des historiens des croisades, Historiens occidentaux II (1859), pp. 454–455" },
+          { orig:"prist Jaffe a .vii. jors de mars par traison et sor trives, et occist moult de menue gent, et laissa aler les autres o toutes lor choses en Acre, et lor dona conduit",
+            trans:"Jaffa, 1268: “took Jaffa on 7 March by treachery and during a truce, and killed many of the common people, and let the others go with all their goods to Akko, and gave them safe-conduct.”",
+            where:"L'Estoire de Eracles, Recueil des historiens des croisades, Historiens occidentaux II (1859), p. 456" }
+        ] } },
     { id:"mam1271",
       tick:"Baybars",
       year:"c. 1272",
@@ -5799,12 +5893,18 @@ window.BORDERS = { eras:[
           label:{ at:[36.95,33.95] },
           title:"The Mamluk sultanate",
           names:[
-            { n:"dawlat al-Atrāk (the state of the Turks)",
-              by:"Arabic writers of the time" }
+            { n:"the Turkish Mamluk kings",
+              orig:"ملوك الترك المماليك",
+              by:"al-Maqrīzī (15th c.), al-Sulūk I p. 459 (Shamela text)" }
           ],
           status:"consensus",
           shape:"From Cairo, ruling Egypt and, after 1260, Syria.",
-          anchors:[],
+          anchors:[
+            { orig:"امر بعمارة هذا الجسر المبارك مولانا السلطان الاعظم الملك الظاهر ركن الدين بيبرس … في شهر رمضان سنة احد وسبعين وستما[ية]",
+              trans:"“The building of this blessed bridge was ordered by our master, the very great Sultan al-Malik al-Ẓāhir Rukn al-Dīn Baybars … in the month of Ramaḍān, the year 671 [1273].” On the bridge at Jindās, by Lod.",
+              where:"Clermont-Ganneau, Archaeological Researches in Palestine II (1896), p. 112",
+              check:"printed from his copy; no photo of the stone seen" }
+          ],
           tag:"Sultanate",
           lasted:"1250–1517 in Egypt; here 1260–1516" },
         { id:"m2-coast",
@@ -5825,7 +5925,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Akko, Tyre, Sidon, Beirut and ʿAtlit, with a little land around them. Approximate. The name “Kingdom of Jerusalem” was kept as a claim after Jerusalem was lost in 1187; the capital was Akko, and Jerusalem itself was held again only in 1229–1244. Historians often call this the “Second Kingdom” or the “Kingdom of Acre”.",
-          anchors:[],
+          anchors:[
+            { orig:"Le roy Hugue de Jerusalem & de Chipre pasa de Chipre à Acre",
+              trans:"“King Hugh of Jerusalem and Cyprus crossed from Cyprus to Akko.” (1271)",
+              where:"Templar of Tyre, Gestes des Chiprois, §380, p. 200" }
+          ],
           lasted:"to 1291" },
         { id:"m2-safed",
           kind:"city",
@@ -5842,7 +5946,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Rebuilt by Baybars as the seat of the Mamluk north.",
-          anchors:[] },
+          anchors:[
+            { orig:"ولما فتحها الظاهر بيبرس رحمه الله عظم شأنها ورفع مقدارها",
+              trans:"“When al-Ẓāhir Baybars conquered it, he made great its standing and raised its rank.”",
+              where:"al-Qalqashandī, Ṣubḥ al-aʿshā IV, p. 150" }
+          ] },
         { id:"x-tripoli",
           kind:"neighbor",
           color:"#8f93a3",
@@ -5856,7 +5964,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The Frankish county to the north, until 1289.",
-          anchors:[] }
+          anchors:[
+            { orig:"Baymont, prince d'Antioche & conte de Triple … & se party & ala à Triple en son païs",
+              trans:"“Bohemond, prince of Antioch and count of Tripoli … left and went to Tripoli, to his own land.” (1271)",
+              where:"Templar of Tyre, Les Gestes des Chiprois, ed. Raynaud (1887), §380, p. 200" }
+          ] }
       ],
       cityHead:"Places" },
     { id:"dep1291",
@@ -5867,10 +5979,26 @@ window.BORDERS = { eras:[
       title:"Akko falls; the Franks leave the coast for good",
       note:"In May 1291 Sultan al-Ashraf Khalil took Akko after a siege. Tyre, Sidon, Beirut and ʿAtlit were given up within weeks. Many inhabitants were killed or enslaved; others escaped by sea to Cyprus. The Mamluks then razed most of the coastal towns so that no Crusade could land there again, and the coast stayed thinly settled for centuries.",
       removal:{ who:"The Frankish inhabitants of Akko and the coastal towns",
-        by:"Sultan al-Ashraf Khalil",
+        by:"Sultan al-Ashraf Khalīl",
         to:"Cyprus and Europe, by sea",
-        text:"This stop shows only the bare frame for now. The accounts from each side will appear here in their own words once anchored.",
-        anchors:[] } },
+        text:"Akko was stormed in May 1291: “Friday 18 May”, says the Templar of Tyre; the eyewitness Abū l-Fidāʾ's printed text gives Friday 17 Jumādā al-ākhira 690 (which his translator makes 17 June), a month that may be a slip. Those who held out in the towers were beheaded, and the city was demolished. Sidon, Beirut, Tyre and ʿAtlit were then abandoned or taken within weeks; the Frankish rich left by ship, and at Tyre “the poor wretched people stayed” (the Templar of Tyre). The refugees went to Cyprus. Tyre and Akko were left ruined so that no enemy could hold them again (al-Qalqashandī).",
+        anchors:[
+          { orig:"Et ensi fu prise & délivre la dite sité d'Acre le jour dou veredy, à .xviij. jours de may dou dit an",
+            trans:"“And so the said city of Akko was taken and delivered up on Friday 18 May of that year.” Also: “This time all was lost, so that the Christians did not hold one palm's breadth of land in Syria”; and the people who escaped took refuge in Cyprus, “in great poverty”.",
+            where:"Templar of Tyre, Gestes des Chiprois, pp. 256, 258–259" },
+          { orig:"ولما هجمها المسلمون هرب جماعة من اهلها في المراكب … فامر بهم فضربت اعناقهم عن آخرهم حول عكا ثم امر بمدينة عكا فهدمت الى الارض ودكت دكا",
+            trans:"“When the Muslims stormed it, a number of its people fled in the ships … [those in the towers] he ordered, and they were beheaded to the last of them around Akko. Then he ordered the city of Akko, and it was demolished to the ground and levelled flat.”",
+            where:"Abū l-Fidāʾ (an eyewitness), al-Mukhtaṣar, Recueil des historiens des croisades, Historiens orientaux I, p. 164.9–14" },
+          { orig:"فاخلوا صيدا وبيروت … وكذلك هرب اهل مدينة صور … ثم تسلم عثليث",
+            trans:"“They evacuated Sidon and Beirut … likewise the people of the city of Tyre fled … then he took over ʿAthlīth.”",
+            where:"Abū l-Fidāʾ, al-Mukhtaṣar, Recueil des historiens des croisades, Historiens orientaux I, p. 164.17–19" },
+          { orig:"& les povres gens chaitis demourerent, homes & femes & anfans, que n'en avoyent vaissiau ou recullir",
+            trans:"Tyre: the king's bailiff and the rich left by sea, “and the poor wretched people stayed, men, women and children, who had no ship to take them”.",
+            where:"Templar of Tyre, Gestes des Chiprois, §504, p. 254" },
+          { orig:"فلما فتحها المسلمون في سنة تسعين وستمائة مع عكا خربوها خوفا أن يتحصن بها العدو، وهي خراب إلى الآن",
+            trans:"Tyre: “when the Muslims conquered it in 690 together with Akko, they ruined it for fear the enemy might fortify himself in it, and it is in ruins to this day.”",
+            where:"al-Qalqashandī (c. 1412), Ṣubḥ al-aʿshā IV, p. 153" }
+        ] } },
     { id:"mam1350",
       tick:"Mamluk provinces",
       year:"c. 1350",
@@ -5886,12 +6014,17 @@ window.BORDERS = { eras:[
           label:{ at:[36.95,33.95] },
           title:"The Mamluk sultanate",
           names:[
-            { n:"dawlat al-Atrāk (the state of the Turks)",
-              by:"Arabic writers of the time" }
+            { n:"the Turkish Mamluk kings",
+              orig:"ملوك الترك المماليك",
+              by:"al-Maqrīzī (15th c.), al-Sulūk I p. 459 (Shamela text)" }
           ],
           status:"consensus",
           shape:"From Cairo, ruling Egypt and, after 1260, Syria.",
-          anchors:[],
+          anchors:[
+            { orig:"النيابة الأولى (نيابة دمشق؛ وفيها جملتان)",
+              trans:"“The first niyāba [province]: the niyāba of Damascus.” The next heading: “the second niyāba (of the niyābas of the sultanate in the Syrian lands): the niyāba of Aleppo”.",
+              where:"al-Qalqashandī (c. 1412), Ṣubḥ al-aʿshā IV (Cairo 1914), p. 180; p. 215" }
+          ],
           tag:"Sultanate",
           lasted:"1250–1517 in Egypt; here 1260–1516" },
         { id:"m3-safad",
@@ -5903,13 +6036,20 @@ window.BORDERS = { eras:[
             text:"Province of Safad" },
           title:"Province of Safad",
           names:[
-            { n:"Mamlakat Ṣafad",
-              by:"Mamluk administration",
-              orig:"مملكة صفد" }
+            { n:"Niyābat Ṣafad",
+              orig:"نيابة صفد",
+              by:"the Mamluk administration (al-Qalqashandī)" }
           ],
           status:"consensus",
-          shape:"Galilee and the coast from Akko to Tyre. Approximate.",
-          anchors:[] },
+          shape:"Galilee and the coast from Tyre south to ʿAtlit: north to the Litani, east to the Ḥūla, south to the Jordan bridge below Tiberias (al-ʿUmarī's bounds). Drawn soft; the coast south of Haifa to ʿAtlit belongs here too.",
+          anchors:[
+            { orig:"وحدها من القبلة الغور حيث جسر الصنبرة من وراء طبرية؛ وحدها من المشرق الملاحة الفاصلة بين بلاد الشقيف وبين حولة بانياس؛ وحدها من الشمال نهر ليطا، وحدها من الغرب البحر",
+              trans:"“Its boundary to the south is the Ghawr where the bridge of al-Ṣinnabra is, behind Tiberias; to the east, the salt-marsh dividing the lands of al-Shaqīf from the Ḥūla of Bāniyās; to the north, the river Līṭā [Litani]; to the west, the sea.”",
+              where:"al-ʿUmarī, al-Taʿrīf (c. 1340), quoted by al-Qalqashandī, Ṣubḥ al-aʿshā IV, p. 150" },
+            { orig:"وهي كورة بين قاقون وعكا … وهو آخر الأعمال الصفدية",
+              trans:"ʿAtlit: “a district between Qāqūn and Akko … the last of the Ṣafad works.” And of Akko: “it was the capital of this coast before Ṣafad; when it was ruined, Ṣafad was set in its place.”",
+              where:"al-Qalqashandī, Ṣubḥ al-aʿshā IV, pp. 152–153" }
+          ] },
         { id:"m3-gaza",
           kind:"unit",
           color:"#a8743f",
@@ -5924,8 +6064,12 @@ window.BORDERS = { eras:[
               orig:"نيابة غزة" }
           ],
           status:"consensus",
-          shape:"The coastal plain from Gaza north, with Ramla and Lydda. Approximate.",
-          anchors:[] },
+          shape:"The coastal plain from Gaza north, with Ramla and Lydda. Approximate. Al-Qalqashandī lists Ramla and Lydda as separate wilāyas of Damascus' western district, next to Gaza rather than inside it; so the edge toward them is soft.",
+          anchors:[
+            { orig:"فأما النيابتان: فالأولى - (نيابة غزة) أو تقدمة العسكر بها",
+              trans:"“As for the two niyābas [of the western district of Damascus]: the first is the niyāba of Gaza, or the command of the army there.”",
+              where:"al-Qalqashandī, Ṣubḥ al-aʿshā IV, p. 198" }
+          ] },
         { id:"m3-quds",
           kind:"unit",
           color:"#b0623a",
@@ -5936,12 +6080,16 @@ window.BORDERS = { eras:[
           title:"Jerusalem and Hebron",
           names:[
             { n:"Niyābat al-Quds",
-              by:"Mamluk administration (from 1376)",
+              by:"the Mamluk administration (from 777 H. = 1375/76)",
               orig:"نيابة القدس" }
           ],
           status:"consensus",
           shape:"Under Damascus until it became a province of its own in 1376, with Hebron. Approximate.",
-          anchors:[] },
+          anchors:[
+            { orig:"الثانية - (نيابة القدس) - وقد تقدم أنها كانت في الزمن المتقدم ولاية صغيرة وأن النيابة استحدثت فيها في سنة سبع وسبعين وسبعمائة … وقد جرت العادة أن يضاف إليها نظر القدس ومقام الخليل",
+              trans:"“The second, the niyāba of al-Quds. In former times it was a small wilāya; the niyāba was newly made there in the year 777 [1375/76] … and it has become the custom to add to it the supervision of al-Quds and of the shrine of al-Khalīl [Hebron].”",
+              where:"al-Qalqashandī, Ṣubḥ al-aʿshā IV, p. 199" }
+          ] },
         { id:"m3-damascus",
           kind:"neighbor",
           color:"#a69d80",
@@ -5956,7 +6104,14 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Damascus held Nablus, ʿAjlūn and the Balqāʾ directly, and the governors of the south answered to it.",
-          anchors:[] },
+          anchors:[
+            { orig:"النيابة الأولى (نيابة دمشق؛ وفيها جملتان)",
+              trans:"“The first niyāba [province]: the niyāba of Damascus.” The next heading: “the second niyāba (of the niyābas of the sultanate in the Syrian lands): the niyāba of Aleppo”.",
+              where:"al-Qalqashandī (c. 1412), Ṣubḥ al-aʿshā IV (Cairo 1914), p. 180; p. 215" },
+            { orig:"(ولاية نابلس) وهي باقية على حالها في الانفراد بالولاية",
+              trans:"“The wilāya of Nablus, which remains as it was, a wilāya on its own.” Listed with ʿAjlūn and the Balqāʾ (Ḥisbān and al-Salt) under Damascus.",
+              where:"al-Qalqashandī, Ṣubḥ al-aʿshā IV, pp. 200–201" }
+          ] },
         { id:"m3-karak",
           kind:"neighbor",
           color:"#a3958a",
@@ -5971,7 +6126,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The south-east, from the great castle of Kerak.",
-          anchors:[] }
+          anchors:[
+            { orig:"النيابة السادسة (نيابة الكرك؛ وفيها جملتان)",
+              trans:"“The sixth niyāba: the niyāba of al-Karak.”",
+              where:"al-Qalqashandī, Ṣubḥ al-aʿshā IV, p. 241" }
+          ] }
       ],
       cityHead:"Places" },
     { id:"ott1516",
@@ -5989,13 +6148,19 @@ window.BORDERS = { eras:[
           label:{ at:[36.95,33.95] },
           title:"The Ottoman Empire",
           names:[
-            { n:"Devlet-i ʿAliyye (the Sublime State)",
-              by:"the Ottomans themselves" }
+            { n:"Sultan of the Rūm, the Arabs and the Persians",
+              orig:"سلطان الروم والعرب والعجم",
+              by:"Suleiman's title on Jerusalem's Damascus Gate (944 H. = 1537/38)" }
           ],
           status:"consensus",
           shape:"From Istanbul.",
-          anchors:[],
-          lasted:"here 1516–1917/1918" }
+          anchors:[
+            { orig:"امر بانشاء هذا السور المبارك مولانا السلطان الاعظم والخاقان المكرم سلطان الروم والعرب والعجم",
+              trans:"“Ordered the building of this blessed wall our master the very great sultan and honoured khāqān, sultan of the Rūm, the Arabs and the Persians …” (part of the line is worn away)",
+              where:"Jerusalem, Damascus Gate: van Berchem, CIA II.1, no. 120, p. 438" }
+          ],
+          lasted:"here 1516–1917/1918",
+          future:"Wanted: a source of 1516–17 itself (Ibn Iyās, Ibn Ṭūlūn), and the Ottomans' own name for their state, anchored." }
       ] },
     { id:"ott1550",
       tick:"Ottoman sanjaks",
@@ -6012,12 +6177,20 @@ window.BORDERS = { eras:[
           label:{ at:[36.95,33.95] },
           title:"The Ottoman Empire",
           names:[
-            { n:"Devlet-i ʿAliyye (the Sublime State)",
-              by:"the Ottomans themselves" }
+            { n:"Sultan of the Rūm, the Arabs and the Persians",
+              orig:"سلطان الروم والعرب والعجم",
+              by:"Suleiman's title on Jerusalem's Damascus Gate (944 H. = 1537/38)" }
           ],
           status:"consensus",
           shape:"From Istanbul.",
-          anchors:[],
+          anchors:[
+            { orig:"امر بانشاء هذا الصور المبارك مولانا السلطان سليمان ابن سلطان سليم خان بتاريخ في سنة اربع واربعين وتسعمائة",
+              trans:"“Ordered the building of this blessed wall our master the sultan Süleyman son of sultan Selim Khan, dated in the year 944 [1537–38].”",
+              where:"Jerusalem, north wall: van Berchem, Matériaux pour un Corpus Inscriptionum Arabicarum II.1, Jérusalem “Ville” (1922), no. 119, p. 437" },
+            { orig:"امر بانشاء هذا السور المبارك مولانا السلطان الاعظم والخاقان المكرم سلطان الروم والعرب والعجم",
+              trans:"“Ordered the building of this blessed wall our master the very great sultan and honoured khāqān, sultan of the Rūm, the Arabs and the Persians …” (part of the line is worn away)",
+              where:"Jerusalem, Damascus Gate: van Berchem, CIA II.1, no. 120, p. 438" }
+          ],
           lasted:"here 1516–1917/1918" },
         { id:"o2-safad",
           kind:"unit",
@@ -6029,11 +6202,13 @@ window.BORDERS = { eras:[
           title:"Sanjak of Safad",
           names:[
             { n:"Ṣafed sancağı",
-              by:"Ottoman administration" }
+              by:"name as used in modern scholarship (the register's own wording not yet seen)" }
           ],
           status:"consensus",
           shape:"Galilee and the coast to Akko. Approximate.",
-          anchors:[] },
+          anchors:[],
+          more:"Read more: W.-D. Hütteroth & K. Abdulfattah, Historical Geography of Palestine, Transjordan and Southern Syria in the Late 16th Century (1977); A. Cohen & B. Lewis, Population and Revenue in the Towns of Palestine in the Sixteenth Century (1978).",
+          future:"Wanted: the Ottoman tax registers (tahrir defterleri) or a kanunname naming this sanjak, in an open copy." },
         { id:"o2-lajjun",
           kind:"unit",
           color:"#6f9a54",
@@ -6044,11 +6219,13 @@ window.BORDERS = { eras:[
           title:"Sanjak of Lajjun",
           names:[
             { n:"Leccun sancağı",
-              by:"Ottoman administration" }
+              by:"name as used in modern scholarship (the register's own wording not yet seen)" }
           ],
           status:"consensus",
           shape:"The Jezreel valley and Carmel, named for its seat at al-Lajjūn (Legio). Approximate.",
-          anchors:[] },
+          anchors:[],
+          more:"Read more: W.-D. Hütteroth & K. Abdulfattah, Historical Geography of Palestine, Transjordan and Southern Syria in the Late 16th Century (1977); A. Cohen & B. Lewis, Population and Revenue in the Towns of Palestine in the Sixteenth Century (1978).",
+          future:"Wanted: the Ottoman tax registers (tahrir defterleri) or a kanunname naming this sanjak, in an open copy." },
         { id:"o2-nablus",
           kind:"unit",
           color:"#c9a227",
@@ -6059,11 +6236,13 @@ window.BORDERS = { eras:[
           title:"Sanjak of Nablus",
           names:[
             { n:"Nablus sancağı",
-              by:"Ottoman administration" }
+              by:"name as used in modern scholarship (the register's own wording not yet seen)" }
           ],
           status:"consensus",
           shape:"The hills around Nablus. Approximate.",
-          anchors:[] },
+          anchors:[],
+          more:"Read more: W.-D. Hütteroth & K. Abdulfattah, Historical Geography of Palestine, Transjordan and Southern Syria in the Late 16th Century (1977); A. Cohen & B. Lewis, Population and Revenue in the Towns of Palestine in the Sixteenth Century (1978).",
+          future:"Wanted: the Ottoman tax registers (tahrir defterleri) or a kanunname naming this sanjak, in an open copy." },
         { id:"o2-quds",
           kind:"unit",
           color:"#b0623a",
@@ -6074,11 +6253,13 @@ window.BORDERS = { eras:[
           title:"Sanjak of Jerusalem",
           names:[
             { n:"Kudüs-i Şerif sancağı",
-              by:"Ottoman administration" }
+              by:"name as used in modern scholarship (the register's own wording not yet seen)" }
           ],
           status:"consensus",
           shape:"Jerusalem, Bethlehem and Hebron. Approximate.",
-          anchors:[] },
+          anchors:[],
+          more:"Read more: W.-D. Hütteroth & K. Abdulfattah, Historical Geography of Palestine, Transjordan and Southern Syria in the Late 16th Century (1977); A. Cohen & B. Lewis, Population and Revenue in the Towns of Palestine in the Sixteenth Century (1978).",
+          future:"Wanted: the Ottoman tax registers (tahrir defterleri) or a kanunname naming this sanjak, in an open copy." },
         { id:"o2-gaza",
           kind:"unit",
           color:"#a8743f",
@@ -6089,11 +6270,13 @@ window.BORDERS = { eras:[
           title:"Sanjak of Gaza",
           names:[
             { n:"Gazze sancağı",
-              by:"Ottoman administration" }
+              by:"name as used in modern scholarship (the register's own wording not yet seen)" }
           ],
           status:"consensus",
-          shape:"The coastal plain with Gaza, Ramla and Jaffa. Approximate.",
-          anchors:[] },
+          shape:"The coastal plain with Gaza, Ramla and Jaffa. Approximate. Whether Ramla and Jaffa lay in the Gaza sanjak (as usually drawn) is not yet checked against a register.",
+          anchors:[],
+          more:"Read more: W.-D. Hütteroth & K. Abdulfattah, Historical Geography of Palestine, Transjordan and Southern Syria in the Late 16th Century (1977); A. Cohen & B. Lewis, Population and Revenue in the Towns of Palestine in the Sixteenth Century (1978).",
+          future:"Wanted: the Ottoman tax registers (tahrir defterleri) or a kanunname naming this sanjak, in an open copy." },
         { id:"o2-ajlun",
           kind:"neighbor",
           color:"#a69d80",
@@ -6104,11 +6287,13 @@ window.BORDERS = { eras:[
           title:"Sanjak of ʿAjlūn",
           names:[
             { n:"ʿAclun sancağı",
-              by:"Ottoman administration" }
+              by:"name as used in modern scholarship (the register's own wording not yet seen)" }
           ],
           status:"consensus",
           shape:"Across the Jordan.",
-          anchors:[] },
+          anchors:[],
+          more:"Read more: W.-D. Hütteroth & K. Abdulfattah, Historical Geography of Palestine, Transjordan and Southern Syria in the Late 16th Century (1977); A. Cohen & B. Lewis, Population and Revenue in the Towns of Palestine in the Sixteenth Century (1978).",
+          future:"Wanted: the Ottoman tax registers (tahrir defterleri) or a kanunname naming this sanjak, in an open copy." },
         { id:"o2-dam",
           kind:"neighbor",
           color:"#8f93a3",
@@ -6119,11 +6304,13 @@ window.BORDERS = { eras:[
           title:"Damascus and the north",
           names:[
             { n:"Şam eyaleti (province of Damascus)",
-              by:"Ottoman administration" }
+              by:"name as used in modern scholarship (the register's own wording not yet seen)" }
           ],
           status:"consensus",
           shape:"The provincial capital to which these districts answered.",
-          anchors:[] }
+          anchors:[],
+          more:"Read more: W.-D. Hütteroth & K. Abdulfattah, Historical Geography of Palestine, Transjordan and Southern Syria in the Late 16th Century (1977); A. Cohen & B. Lewis, Population and Revenue in the Towns of Palestine in the Sixteenth Century (1978).",
+          future:"Wanted: the Ottoman tax registers (tahrir defterleri) or a kanunname naming this sanjak, in an open copy." }
       ] },
     { id:"ottoman",
       tick:"Late Ottoman",
