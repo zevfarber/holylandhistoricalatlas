@@ -7767,7 +7767,7 @@ window.BORDERS = { eras:[
           edge:"firm",
           ring:[[35.774,33.333],[35.82,33.36],[35.855,33.414],[35.866,33.399],[35.843,33.329],[35.844,33.279],[35.873,33.222],[35.904,33.13],[35.877,33.012],[35.924,32.966],[35.862,32.885],[35.821,32.792],[35.76,32.747],[35.844,32.848],[35.887,32.957],[35.858,33.049],[35.831,33.107],[35.835,33.193],[35.788,33.264]],
           label:{ at:[36.12,32.95],
-            text:"UN zone (UNDOF)" },
+            text:"UN buffer zone (since 1974)" },
           title:"UN zone on the Golan (UNDOF)",
           names:[
             { n:"Area of Separation",
@@ -7993,14 +7993,20 @@ window.BORDERS = { eras:[
           color:"#c9c9c9",
           edge:"firm",
           ring:[[35.774,33.333],[35.82,33.36],[35.855,33.414],[35.866,33.399],[35.843,33.329],[35.844,33.279],[35.873,33.222],[35.904,33.13],[35.877,33.012],[35.924,32.966],[35.862,32.885],[35.821,32.792],[35.76,32.747],[35.844,32.848],[35.887,32.957],[35.858,33.049],[35.831,33.107],[35.835,33.193],[35.788,33.264]],
-          label:{ at:[36.12,32.95] },
+          label:{ at:[36.12,32.95],
+            text:"UN buffer zone (since 1974)" },
           title:"UN zone on the Golan (UNDOF)",
           names:[
-            { n:"Area of separation",
-              by:"the 1974 disengagement agreement" }
+            { n:"Area of Separation",
+              t:"the agreement's term",
+              by:"Israel–Syria disengagement agreement, 1974" }
           ],
-          status:"general",
-          shape:"The 1974 UN buffer zone." },
+          status:"consensus",
+          shape:"The strip between the two lines, patrolled by UN observers (UNDOF) from 1974, with Quneitra inside it.",
+          anchors:[
+            { orig:"The area between Line A and the line designated as Line B on the attached Map will be an area of separation. In this area will be stationed the United Nations Disengagement Observer Force",
+              where:"Israel–Syria Agreement on Disengagement, 1974, B.3 (S/11302/Add.1)" }
+          ] },
         { id:"y82-lebanon",
           kind:"neighbor",
           color:"#8f93a3",
@@ -8200,14 +8206,20 @@ window.BORDERS = { eras:[
           color:"#c9c9c9",
           edge:"firm",
           ring:[[35.774,33.333],[35.82,33.36],[35.855,33.414],[35.866,33.399],[35.843,33.329],[35.844,33.279],[35.873,33.222],[35.904,33.13],[35.877,33.012],[35.924,32.966],[35.862,32.885],[35.821,32.792],[35.76,32.747],[35.844,32.848],[35.887,32.957],[35.858,33.049],[35.831,33.107],[35.835,33.193],[35.788,33.264]],
-          label:{ at:[36.12,32.95] },
+          label:{ at:[36.12,32.95],
+            text:"UN buffer zone (since 1974)" },
           title:"UN zone on the Golan (UNDOF)",
           names:[
-            { n:"Area of separation",
-              by:"the 1974 disengagement agreement" }
+            { n:"Area of Separation",
+              t:"the agreement's term",
+              by:"Israel–Syria disengagement agreement, 1974" }
           ],
-          status:"general",
-          shape:"The 1974 UN buffer zone." },
+          status:"consensus",
+          shape:"The strip between the two lines, patrolled by UN observers (UNDOF) from 1974, with Quneitra inside it.",
+          anchors:[
+            { orig:"The area between Line A and the line designated as Line B on the attached Map will be an area of separation. In this area will be stationed the United Nations Disengagement Observer Force",
+              where:"Israel–Syria Agreement on Disengagement, 1974, B.3 (S/11302/Add.1)" }
+          ] },
         { id:"o1-lebanon",
           kind:"neighbor",
           color:"#8f93a3",
@@ -8474,14 +8486,20 @@ window.BORDERS = { eras:[
           color:"#c9c9c9",
           edge:"firm",
           ring:[[35.774,33.333],[35.82,33.36],[35.855,33.414],[35.866,33.399],[35.843,33.329],[35.844,33.279],[35.873,33.222],[35.904,33.13],[35.877,33.012],[35.924,32.966],[35.862,32.885],[35.821,32.792],[35.76,32.747],[35.844,32.848],[35.887,32.957],[35.858,33.049],[35.831,33.107],[35.835,33.193],[35.788,33.264]],
-          label:{ at:[36.12,32.95] },
+          label:{ at:[36.12,32.95],
+            text:"UN buffer zone (since 1974)" },
           title:"UN zone on the Golan (UNDOF)",
           names:[
-            { n:"Area of separation",
-              by:"the 1974 disengagement agreement" }
+            { n:"Area of Separation",
+              t:"the agreement's term",
+              by:"Israel–Syria disengagement agreement, 1974" }
           ],
-          status:"general",
-          shape:"The 1974 UN buffer zone." },
+          status:"consensus",
+          shape:"The strip between the two lines, patrolled by UN observers (UNDOF) from 1974, with Quneitra inside it.",
+          anchors:[
+            { orig:"The area between Line A and the line designated as Line B on the attached Map will be an area of separation. In this area will be stationed the United Nations Disengagement Observer Force",
+              where:"Israel–Syria Agreement on Disengagement, 1974, B.3 (S/11302/Add.1)" }
+          ] },
         { id:"o2-lebanon",
           kind:"neighbor",
           color:"#8f93a3",
@@ -8800,7 +8818,7 @@ window.BORDERS = { eras:[
             [[35.1932,32.4384],[35.191,32.44],[35.1904,32.4425],[35.1932,32.4384]]
           ],
           ring:[[35.2173,31.5723],[35.1947,31.5691],[35.2012,31.58],[35.2213,31.5743],[35.2109,31.5903],[35.2326,31.5889],[35.2373,31.604],[35.2488,31.6111],[35.2896,31.5951],[35.3193,31.6046],[35.3278,31.5623],[35.3174,31.5605],[35.3138,31.5317],[35.2955,31.5072],[35.2565,31.4789],[35.2383,31.4485],[35.1953,31.4462],[35.1871,31.4687],[35.2306,31.4771],[35.2357,31.4944],[35.2622,31.5208],[35.2422,31.5327],[35.2431,31.5424],[35.2258,31.5537],[35.2173,31.5723]],
-          label:{ at:[35.04, 31.62] },
+          label:{ at:[35.04,31.62] },
           title:"Area B (Palestinian civil control, Israeli security control)",
           names:[
             { n:"Area B",
@@ -8834,7 +8852,7 @@ window.BORDERS = { eras:[
             [[35.1156,31.5817],[35.1164,31.5816],[35.1146,31.5752],[35.1085,31.5678],[35.0925,31.5689],[35.0878,31.5816],[35.1035,31.59],[35.1156,31.5817]]
           ],
           ring:[[35.2214,32.3155],[35.2591,32.3337],[35.2591,32.3456],[35.2383,32.3522],[35.2386,32.3555],[35.2368,32.3643],[35.2176,32.3609],[35.2342,32.4065],[35.2648,32.3893],[35.3289,32.3952],[35.3507,32.3896],[35.3706,32.3564],[35.3922,32.3552],[35.4047,32.3385],[35.3911,32.3197],[35.3977,32.2921],[35.3957,32.2731],[35.3428,32.2756],[35.3103,32.2655],[35.2968,32.2463],[35.2848,32.2437],[35.2739,32.257],[35.209,32.2631],[35.2067,32.3017],[35.2073,32.3025],[35.2277,32.3],[35.2247,32.3083],[35.2245,32.3085],[35.2214,32.3155]],
-          label:{ at:[35.32, 32.33] },
+          label:{ at:[35.32,32.33] },
           title:"Area A (full Palestinian control), and H1 in Hebron",
           names:[
             { n:"Area A",
@@ -8897,14 +8915,20 @@ window.BORDERS = { eras:[
           color:"#c9c9c9",
           edge:"firm",
           ring:[[35.774,33.333],[35.82,33.36],[35.855,33.414],[35.866,33.399],[35.843,33.329],[35.844,33.279],[35.873,33.222],[35.904,33.13],[35.877,33.012],[35.924,32.966],[35.862,32.885],[35.821,32.792],[35.76,32.747],[35.844,32.848],[35.887,32.957],[35.858,33.049],[35.831,33.107],[35.835,33.193],[35.788,33.264]],
-          label:{ at:[36.12,32.95] },
+          label:{ at:[36.12,32.95],
+            text:"UN buffer zone (since 1974)" },
           title:"UN zone on the Golan (UNDOF)",
           names:[
-            { n:"Area of separation",
-              by:"the 1974 disengagement agreement" }
+            { n:"Area of Separation",
+              t:"the agreement's term",
+              by:"Israel–Syria disengagement agreement, 1974" }
           ],
-          status:"general",
-          shape:"The 1974 UN buffer zone." },
+          status:"consensus",
+          shape:"The strip between the two lines, patrolled by UN observers (UNDOF) from 1974, with Quneitra inside it.",
+          anchors:[
+            { orig:"The area between Line A and the line designated as Line B on the attached Map will be an area of separation. In this area will be stationed the United Nations Disengagement Observer Force",
+              where:"Israel–Syria Agreement on Disengagement, 1974, B.3 (S/11302/Add.1)" }
+          ] },
         { id:"y00-lebanon",
           kind:"neighbor",
           color:"#8f93a3",
@@ -9228,7 +9252,7 @@ window.BORDERS = { eras:[
             [[35.1932,32.4384],[35.191,32.44],[35.1904,32.4425],[35.1932,32.4384]]
           ],
           ring:[[35.2173,31.5723],[35.1947,31.5691],[35.2012,31.58],[35.2213,31.5743],[35.2109,31.5903],[35.2326,31.5889],[35.2373,31.604],[35.2488,31.6111],[35.2896,31.5951],[35.3193,31.6046],[35.3278,31.5623],[35.3174,31.5605],[35.3138,31.5317],[35.2955,31.5072],[35.2565,31.4789],[35.2383,31.4485],[35.1953,31.4462],[35.1871,31.4687],[35.2306,31.4771],[35.2357,31.4944],[35.2622,31.5208],[35.2422,31.5327],[35.2431,31.5424],[35.2258,31.5537],[35.2173,31.5723]],
-          label:{ at:[35.04, 31.62] },
+          label:{ at:[35.04,31.62] },
           title:"Area B (Palestinian civil control, Israeli security control)",
           names:[
             { n:"Area B",
@@ -9262,7 +9286,7 @@ window.BORDERS = { eras:[
             [[35.1156,31.5817],[35.1164,31.5816],[35.1146,31.5752],[35.1085,31.5678],[35.0925,31.5689],[35.0878,31.5816],[35.1035,31.59],[35.1156,31.5817]]
           ],
           ring:[[35.2214,32.3155],[35.2591,32.3337],[35.2591,32.3456],[35.2383,32.3522],[35.2386,32.3555],[35.2368,32.3643],[35.2176,32.3609],[35.2342,32.4065],[35.2648,32.3893],[35.3289,32.3952],[35.3507,32.3896],[35.3706,32.3564],[35.3922,32.3552],[35.4047,32.3385],[35.3911,32.3197],[35.3977,32.2921],[35.3957,32.2731],[35.3428,32.2756],[35.3103,32.2655],[35.2968,32.2463],[35.2848,32.2437],[35.2739,32.257],[35.209,32.2631],[35.2067,32.3017],[35.2073,32.3025],[35.2277,32.3],[35.2247,32.3083],[35.2245,32.3085],[35.2214,32.3155]],
-          label:{ at:[35.32, 32.33] },
+          label:{ at:[35.32,32.33] },
           title:"Area A (full Palestinian control), and H1 in Hebron",
           names:[
             { n:"Area A",
@@ -9310,14 +9334,20 @@ window.BORDERS = { eras:[
           color:"#c9c9c9",
           edge:"firm",
           ring:[[35.774,33.333],[35.82,33.36],[35.855,33.414],[35.866,33.399],[35.843,33.329],[35.844,33.279],[35.873,33.222],[35.904,33.13],[35.877,33.012],[35.924,32.966],[35.862,32.885],[35.821,32.792],[35.76,32.747],[35.844,32.848],[35.887,32.957],[35.858,33.049],[35.831,33.107],[35.835,33.193],[35.788,33.264]],
-          label:{ at:[36.12,32.95] },
+          label:{ at:[36.12,32.95],
+            text:"UN buffer zone (since 1974)" },
           title:"UN zone on the Golan (UNDOF)",
           names:[
-            { n:"Area of separation",
-              by:"the 1974 disengagement agreement" }
+            { n:"Area of Separation",
+              t:"the agreement's term",
+              by:"Israel–Syria disengagement agreement, 1974" }
           ],
-          status:"general",
-          shape:"The 1974 UN buffer zone." },
+          status:"consensus",
+          shape:"The strip between the two lines, patrolled by UN observers (UNDOF) from 1974, with Quneitra inside it.",
+          anchors:[
+            { orig:"The area between Line A and the line designated as Line B on the attached Map will be an area of separation. In this area will be stationed the United Nations Disengagement Observer Force",
+              where:"Israel–Syria Agreement on Disengagement, 1974, B.3 (S/11302/Add.1)" }
+          ] },
         { id:"y05-lebanon",
           kind:"neighbor",
           color:"#8f93a3",
@@ -9650,7 +9680,7 @@ window.BORDERS = { eras:[
             [[35.1932,32.4384],[35.191,32.44],[35.1904,32.4425],[35.1932,32.4384]]
           ],
           ring:[[35.2173,31.5723],[35.1947,31.5691],[35.2012,31.58],[35.2213,31.5743],[35.2109,31.5903],[35.2326,31.5889],[35.2373,31.604],[35.2488,31.6111],[35.2896,31.5951],[35.3193,31.6046],[35.3278,31.5623],[35.3174,31.5605],[35.3138,31.5317],[35.2955,31.5072],[35.2565,31.4789],[35.2383,31.4485],[35.1953,31.4462],[35.1871,31.4687],[35.2306,31.4771],[35.2357,31.4944],[35.2622,31.5208],[35.2422,31.5327],[35.2431,31.5424],[35.2258,31.5537],[35.2173,31.5723]],
-          label:{ at:[35.04, 31.62] },
+          label:{ at:[35.04,31.62] },
           title:"Area B (Palestinian civil control, Israeli security control)",
           names:[
             { n:"Area B",
@@ -9684,7 +9714,7 @@ window.BORDERS = { eras:[
             [[35.1156,31.5817],[35.1164,31.5816],[35.1146,31.5752],[35.1085,31.5678],[35.0925,31.5689],[35.0878,31.5816],[35.1035,31.59],[35.1156,31.5817]]
           ],
           ring:[[35.2214,32.3155],[35.2591,32.3337],[35.2591,32.3456],[35.2383,32.3522],[35.2386,32.3555],[35.2368,32.3643],[35.2176,32.3609],[35.2342,32.4065],[35.2648,32.3893],[35.3289,32.3952],[35.3507,32.3896],[35.3706,32.3564],[35.3922,32.3552],[35.4047,32.3385],[35.3911,32.3197],[35.3977,32.2921],[35.3957,32.2731],[35.3428,32.2756],[35.3103,32.2655],[35.2968,32.2463],[35.2848,32.2437],[35.2739,32.257],[35.209,32.2631],[35.2067,32.3017],[35.2073,32.3025],[35.2277,32.3],[35.2247,32.3083],[35.2245,32.3085],[35.2214,32.3155]],
-          label:{ at:[35.32, 32.33] },
+          label:{ at:[35.32,32.33] },
           title:"Area A (full Palestinian control), and H1 in Hebron",
           names:[
             { n:"Area A",
@@ -9742,6 +9772,25 @@ window.BORDERS = { eras:[
           ],
           status:"general",
           shape:"Israel applied its law here in December 1981; Syria and most states regard it as Syrian land under occupation. Each side's words: to be added." },
+        { id:"td-undof",
+          kind:"unit",
+          color:"#c9c9c9",
+          edge:"firm",
+          ring:[[35.774,33.333],[35.82,33.36],[35.855,33.414],[35.866,33.399],[35.843,33.329],[35.844,33.279],[35.873,33.222],[35.904,33.13],[35.877,33.012],[35.924,32.966],[35.862,32.885],[35.821,32.792],[35.76,32.747],[35.844,32.848],[35.887,32.957],[35.858,33.049],[35.831,33.107],[35.835,33.193],[35.788,33.264]],
+          label:{ at:[36.12,32.95],
+            text:"1974 UN buffer zone" },
+          title:"The 1974 UN buffer zone (held by Israel since December 2024)",
+          names:[
+            { n:"Area of Separation",
+              t:"the agreement's term",
+              by:"Israel–Syria disengagement agreement, 1974" }
+          ],
+          status:"consensus",
+          shape:"The strip between the two 1974 lines, patrolled by UN observers (UNDOF) from 1974. Israel’s army has held it since December 2024, as part of the zone drawn around it.",
+          anchors:[
+            { orig:"The area between Line A and the line designated as Line B on the attached Map will be an area of separation. In this area will be stationed the United Nations Disengagement Observer Force",
+              where:"Israel–Syria Agreement on Disengagement, 1974, B.3 (S/11302/Add.1)" }
+          ] },
         { id:"td-syr",
           kind:"unit",
           color:"#7f9cc0",
