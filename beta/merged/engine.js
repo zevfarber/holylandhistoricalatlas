@@ -27,6 +27,34 @@ ERAS.forEach(e => e.features.forEach(f => {
   const r = f.ring; if (r[0][0] !== r[r.length-1][0] || r[0][1] !== r[r.length-1][1]) r.push(r[0]);
 }));
 
+// A name belongs inside its area. If a unit's name was placed outside it, move it to the roomiest
+// point inside; if the area is too thin to hold a name (a strip, a small zone), leave the name
+// where it was and draw a thin leader line from it into the area.
+function insideRing(pt, r){ let c = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++){
+  const [xi, yi] = r[i], [xj, yj] = r[j];
+  if ((yi > pt[1]) !== (yj > pt[1]) && pt[0] < (xj - xi) * (pt[1] - yi) / (yj - yi) + xi) c = !c; } return c; }
+function segDist(p, a, b, k){ const ax = a[0]*k, bx = b[0]*k, px_ = p[0]*k, dx = bx-ax, dy = b[1]-a[1];
+  const t = Math.max(0, Math.min(1, ((px_-ax)*dx + (p[1]-a[1])*dy) / (dx*dx + dy*dy || 1)));
+  return Math.hypot(px_ - (ax + t*dx), p[1] - (a[1] + t*dy)); }
+function roomiest(f){
+  const rs = RINGS(f), all = rs.flat(), k = Math.cos(all[0][1] * Math.PI / 180);
+  let b = [180, 90, -180, -90]; all.forEach(([x, y]) => { b = [Math.min(b[0], x), Math.min(b[1], y), Math.max(b[2], x), Math.max(b[3], y)]; });
+  let best = null, bestD = -1;
+  for (let i = 1; i < 30; i++) for (let j = 1; j < 30; j++){
+    const p = [b[0] + (b[2]-b[0]) * i / 30, b[1] + (b[3]-b[1]) * j / 30];
+    const ring = rs.find(r => insideRing(p, r)); if (!ring) continue;
+    let d = Infinity; for (let n = 1; n < ring.length; n++) d = Math.min(d, segDist(p, ring[n-1], ring[n], k));
+    if (d > bestD){ bestD = d; best = p; }
+  }
+  return best ? {p: best, d: bestD} : null;
+}
+ERAS.forEach(e => e.features.forEach(f => {
+  if (f.kind !== "unit" || !f.label || !f.label.at) return;
+  if (RINGS(f).some(r => insideRing(f.label.at, r))) return;
+  const r = roomiest(f); if (!r) return;
+  if (r.d >= 0.06) f.label.at = r.p; else f._lead = [f.label.at, r.p];
+}));
+
 // Merged map (beta/merged/): this file is the borders map's engine (beta/borders/index.html, 13 Dec 2026),
 // with hooks for the cities layer in cities.js. Marked "MERGED:" where it differs.
 // MERGED: every era gets a number on one year axis, so any stop knows which city period to show.
@@ -238,7 +266,7 @@ function paintEra(e){
   // so no area ends in a straight or square cut.
   o.globalAlpha = 1; o.globalCompositeOperation = "destination-in";
   const [cx, cy] = px([35.3, 31.8]), deg = CW / (EXT.e - EXT.w);
-  o.save(); o.translate(cx, cy); o.scale(1, 1.25);
+  o.save(); o.translate(cx, cy); o.scale(1, 1.12);   // reaches nothing at the drawing's top and right edges, so no colour ends in a straight cut
   const gr = o.createRadialGradient(0, 0, 2.7 * deg, 0, 0, 4.3 * deg);
   gr.addColorStop(0, "rgba(0,0,0,1)"); gr.addColorStop(.5, "rgba(0,0,0,.45)"); gr.addColorStop(1, "rgba(0,0,0,0)");
   o.fillStyle = gr; o.fillRect(-CW * 2, -CH * 2, CW * 4, CH * 4);
@@ -254,7 +282,7 @@ const MODERN = /transport|road|rail|street|highway|aeroway|airport|building|boun
 const LAYERS = e => [
   [e.id + "-softr", "raster-opacity", 1], [e.id + "-wash", "fill-opacity", 0],
   [e.id + "-nb", "fill-opacity", .38], [e.id + "-unit", "fill-opacity", .5],
-  [e.id + "-firm", "line-opacity", .8], [e.id + "-dash", "line-opacity", .95], [e.id + "-dot", "line-opacity", .95], [e.id + "-plan", "fill-opacity", .32], [e.id + "-sel", "line-opacity", .95] ];
+  [e.id + "-firm", "line-opacity", .8], [e.id + "-dash", "line-opacity", .95], [e.id + "-dot", "line-opacity", .95], [e.id + "-plan", "fill-opacity", .32], [e.id + "-sel", "line-opacity", .95], [e.id + "-lead", "line-opacity", .85] ];
 
 // Names must never sit on top of each other. Show them in order of importance (the land's units,
 // then places, then empires and neighbours); a name that would overlap one already shown first drops
@@ -315,7 +343,7 @@ function startMap(){
         let cur = [];
         for (let i = 1; i < ring.length; i++){
           const a = ring[i - 1], b = ring[i];
-          if (outer(a) && outer(b)){ if (cur.length > 1) lines.push(cur); cur = []; continue; }
+          if (outer(a) || outer(b)){ if (cur.length > 1) lines.push(cur); cur = []; continue; }   // a line that runs off the drawing stops at its edge
           if (!cur.length) cur.push(a);
           cur.push(b);
         }
@@ -346,6 +374,9 @@ function startMap(){
         const w = document.createElement("div"); w.appendChild(d);
         new maplibregl.Marker({element: w, anchor: "center"}).setLngLat(e.wide.at).addTo(map); e._wideLab = d;
       }
+      // leader lines from a name to a thin area it sits beside
+      map.addSource(e.id + "-leads", {type:"geojson", data:{type:"FeatureCollection", features: e.features.filter(f => f._lead).map(f => ({type:"Feature", properties:{}, geometry:{type:"LineString", coordinates:f._lead}}))}});
+      map.addLayer({id: e.id + "-lead", type:"line", source: e.id + "-leads", paint:{"line-opacity":0, "line-opacity-transition":T, "line-color":"#3b3a36", "line-width":1.2, "line-dasharray":[1, 1.5]}});
       add("-sel", "line", ["==", ["get","id"], ""], {"line-color":"#2e4a7a", "line-width":2.5, "line-dasharray":[2, 1.5]});
     });
 
