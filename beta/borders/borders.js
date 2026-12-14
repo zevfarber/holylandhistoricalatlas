@@ -307,28 +307,40 @@ window.BORDERS = { eras:[
       title:"David and Solomon: a debated kingdom",
       note:"The Bible describes one kingdom of Israel under David and Solomon, ruled from Jerusalem, with neighbouring kingdoms as its vassals. Whether such a kingdom existed, and how large it was, is one of the most argued questions in the field. On this map: the dashed blue line is the land of the tribes as the Bible describes it, “from Dan to Beersheba”, with Gilead east of the Jordan; dotted lines mark the neighbours the Bible describes as vassals or tribute-payers (not part of Israel); the soft patch around Jerusalem is what every side accepts; the Negev sites, Timna and Ezion-geber are places argued over. The Bible's widest picture, from the Euphrates to Egypt, is not drawn here; it is in “The debate”, where it can be shown on the map.",
       debate:{ title:"The debate: how big was David and Solomon's kingdom?",
-        intro:"Scholars agree that Jerusalem existed in the 10th century BCE and that a “House of David” was remembered as Judah's royal line by the 9th. The main debate today is between two positions: a real kingdom based in Jerusalem that ruled the hill country and more, and a much smaller polity, Judah alone or the highlands around Jerusalem (the “low chronology”). Each is given in its own terms, with the main evidence and how each side reads it. Summaries are ours; exact quotes and pages are being checked.",
+        intro:"Scholars agree that Jerusalem existed in the 10th century BCE and that a “House of David” was remembered as Judah's royal line by the 9th. The main debate today is between two positions: a real kingdom based in Jerusalem that ruled the hill country and more, and a much smaller polity, Judah alone or the highlands around Jerusalem (the “low chronology”). Each is given in its own terms, with the main evidence and how each side reads it. Summaries are ours; each view also has a short quote in its holders' own words, with the page.",
         views:[
           { name:"A real kingdom, smaller than the Bible's picture but substantial",
-            who:"e.g. Amihai Mazar; Avraham Faust; Yosef Garfinkel; Eilat Mazar",
-            holds:"David and Solomon ruled a real state from Jerusalem in the 10th century BCE. Fortified towns, building in Jerusalem and the dating of key layers fit the biblical outline at its core, even if the Bible enlarges it. Many in this camp separate the kingdom itself from a looser sphere around it: neighbours such as Damascus or Moab as vassals or tribute-payers at most, not parts of Israel.",
-            works:"A. Mazar, “Archaeology and the Biblical Narrative: The Case of the United Monarchy” (2010); A. Faust, “The Emergence of Iron Age Israel” and related studies; Y. Garfinkel, S. Ganor and M. Hasel, In the Footsteps of King David (2018)" },
+            who:"e.g. Amihai Mazar; Avraham Faust; Yosef Garfinkel; William G. Dever; Eilat Mazar",
+            holds:"David and Solomon ruled a real kingdom from Jerusalem in the 10th century BCE, smaller than the Bible's picture; how far north it reached is argued even among this view's holders. Fortified towns such as Khirbet Qeiyafa and the dating of key layers fit the biblical outline at its core, even if the Bible enlarges it. Many in this camp separate the kingdom itself from a looser sphere around it: neighbours such as Damascus or Moab as vassals or tribute-payers at most, not parts of Israel.",
+            works:"Y. Garfinkel, “The 10th Century BCE in Judah” (JJAR 1, 2021, free online); W. G. Dever, “Solomon, Scripture, and Science” (JJAR 1, 2021, free online); A. Mazar, “Archaeology and the Biblical Narrative: The Case of the United Monarchy” (2010); A. Faust, “The Emergence of Iron Age Israel” and related studies; Y. Garfinkel, S. Ganor and M. Hasel, In the Footsteps of King David (2018)",
+            quote:[
+              { q:"Toward the very end of the 11th or the very beginning of the 10th century BCE, David left Hebron and established Jerusalem as his capital city. This was the time when a fortified city was built at Khirbet Qeiyafa.",
+                where:"Y. Garfinkel, “The 10th Century BCE in Judah: Archaeology and the Biblical Tradition”, Journal of Judaism and Archaeology Research 1 (2021), p. 146" },
+              { q:"The results show that by the 10th century BCE in Judah we have a polity that represents a centralized state or kingdom. It was likely ruled by Solomon, even if the “larger-than-life” portrait of the Bible is exaggerated.",
+                where:"W. G. Dever, “Solomon, Scripture, and Science: The Rise of the Judahite State in the 10th Century BCE”, JJAR 1 (2021), p. 102" }
+            ] },
           { name:"A small highland polity (the “low chronology”)",
             who:"e.g. Israel Finkelstein (with Neil Asher Silberman); Nadav Naʾaman holds a related middle view",
             holds:"David and Solomon were real, but chiefs of a modest polity: Judah alone, or the highlands around Jerusalem. The monumental gates and palaces once credited to Solomon belong to the 9th-century Omride kings of the north. The great united kingdom is a later Judahite picture of the past.",
-            works:"I. Finkelstein and N. A. Silberman, The Bible Unearthed (2001) and David and Solomon (2006); N. Naʾaman, “Sources and Composition in the History of David” (1996)" }
+            works:"I. Finkelstein, The Forgotten Kingdom: The Archaeology and History of Northern Israel (SBL, 2013, open access); I. Finkelstein and N. A. Silberman, The Bible Unearthed (2001) and David and Solomon (2006); N. Naʾaman, “Sources and Composition in the History of David” (1996)",
+            quote:[
+              { q:"it is clear today that the biblical idea of a great united monarchy is a literary construct that represents the territorial ideology, kingship concepts, and theological ideas of late monarchic, Judahite authors",
+                where:"I. Finkelstein, The Forgotten Kingdom (SBL, 2013), p. 9" },
+              { q:"the Jerusalem chiefs could have taken over the ex-Saulide territories in the hill country (and the western Gilead?). This could have been the historical seed behind the memory in late-monarchic Judah of a great “united monarchy” in the time of the early Davidides.",
+                where:"I. Finkelstein, The Forgotten Kingdom (SBL, 2013), p. 60 n. 7" }
+            ] }
         ],
         evidence:[
           { item:"Tel Dan stele, “House of David” (c. 840 BCE)",
-            reads:"Most read ביתדוד as the dynasty of David, so a founder named David was remembered a century or so later. Some minimalists questioned the reading or its meaning; and all agree it says nothing about the size of David's realm." },
+            reads:"Most read ביתדוד as the dynasty of David, so a founder named David was remembered a century or so later. Some minimalists questioned the reading (Davies in 1996: “a claim which others dispute”); and all agree it says nothing about the size of David's realm." },
           { item:"Khirbet Qeiyafa, a fortified town above the Elah valley (c. 1000 BCE)",
-            reads:"Garfinkel and colleagues see a Judahite royal fortress, evidence of a state. Others assign it to a different (e.g. Philistine-facing or northern, Saulide) polity, or see it as local." },
+            reads:"Garfinkel and colleagues see a Judahite royal fortress on the border of Philistia, evidence of a state; Dever agrees it is “almost certainly Judahite”. Others assign it to a north-Israelite (Saulide) polity at Gibeon/Gibeah (Finkelstein), or see it as a late-Canaanite stronghold (Naʾaman; Koch)." },
           { item:"Six-chambered gates at Hazor, Megiddo and Gezer (cf. 1 Kings 9:15)",
-            reads:"Once dated to Solomon. Low-chronology scholars redate them to the 9th century; others defend a 10th-century date for some. Radiocarbon dates are argued both ways." },
+            reads:"Once dated to Solomon (Dever and Holladay at Gezer). Finkelstein and Ussishkin redate them to the 9th-century Omride kings of the north; Dever still defends a 10th-century date for the Gezer gate. Radiocarbon dates are argued both ways." },
           { item:"Large building remains in the City of David, Jerusalem",
-            reads:"Eilat Mazar proposed David's palace; others date the remains differently or doubt that they belong to one building." },
+            reads:"Eilat Mazar proposed David's palace. Garfinkel notes that some date these structures to the 10th century and others later, and that nothing there can yet be “absolutely dated” to the early 10th century." },
           { item:"The list of Shoshenq I (Shishak) at Karnak (c. 925 BCE)",
-            reads:"It names many places in the north and the Negev but not Jerusalem. Readers disagree whether this tells us anything about a kingdom there." },
+            reads:"It names many places in the north and the Negev but not Jerusalem. Many (e.g. Kitchen) read it with 1 Kings 14: Jerusalem paid a heavy ransom and was spared. Finkelstein rejects that reading." },
           { item:"The Negev highland sites (10th century BCE)",
             reads:"Many on the “real kingdom” side read them as fortresses of a state, built or held from Jerusalem. The low-chronology camp and others see local or pastoral settlements tied to the Arabah copper trade, not ruled from Jerusalem." },
           { item:"Ezion-geber, Solomon's port (1 Kings 9:26)",
@@ -339,12 +351,16 @@ window.BORDERS = { eras:[
         notes:[
           { name:"The Bible's widest picture: “from the River to the border of Egypt”",
             text:"1 Kings describes Solomon ruling all the kingdoms from the Euphrates (“the River”) to the land of the Philistines and the border of Egypt, “from Tiphsah to Gaza” (1 Kings 5:1, 5:4; 4:21, 4:24 in English Bibles). The great majority of historians, on both sides of the debate above, read this as an ideal or an overstatement rather than a description of real rule, so it is not drawn on the map unless you ask for it.",
-            works:"Anchor text: 1 Kings 5:1 and 5:4 (quoted from memory, to check).",
+            works:"Anchor texts: 1 Kings 5:1, “And Solomon ruled over all the kingdoms from the River unto the land of the Philistines, and unto the border of Egypt”, and 5:4, “from Tiphsah even to Gaza” (Hebrew text and JPS 1917 translation). Finkelstein (2013, p. 8) takes 5:4 as probably added in the Persian period.",
             toggle:true },
           { name:"A third position: a later literary creation (the “minimalists”)",
             who:"e.g. Thomas L. Thompson; Niels Peter Lemche; Philip R. Davies",
-            text:"The United Monarchy is a story composed centuries later (Persian or Hellenistic period), telling us about its writers, not the 10th century. Most scholars today, on both sides of the main debate, set it aside, especially since the Tel Dan stele (below) named a “House of David”.",
-            works:"P. R. Davies, In Search of ‘Ancient Israel’ (1992); T. L. Thompson, The Mythic Past (1999)" }
+            text:"The United Monarchy is a story composed centuries later, telling us about its writers, not the 10th century. Most scholars today, on both sides of the main debate, set it aside, especially since the Tel Dan stele (below) named a “House of David”.",
+            works:"P. R. Davies, “Introduction”, in The Origins of the Ancient Israelite States (1996); P. R. Davies, In Search of ‘Ancient Israel’ (1992); T. L. Thompson, The Mythic Past (1999)",
+            quote:[
+              { q:"For the only David we know of, and the only twelve-tribe Israel we know of, are the biblical ones. Without the biblical story these characters would not belong to any history that we can recover.",
+                where:"P. R. Davies, “Introduction”, in V. Fritz and P. R. Davies (eds), The Origins of the Ancient Israelite States (1996), p. 15" }
+            ] }
         ] },
       features:[
         { id:"um-core",
@@ -361,7 +377,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"What every side accepts for c. 950 BCE: Jerusalem was there and was lived in, with villages in the hills around it. Who ruled it, and over how much more, is the debate.",
-          anchors:[] },
+          anchors:[
+            { orig:"וַיִּלְכֹּד דָּוִד אֵת מְצֻדַת צִיּוֹן הִיא עִיר דָּוִד",
+              trans:"“Nevertheless David took the stronghold of Zion; the same is the city of David.” (No text written in the 10th century names Jerusalem; this is the Bible's account.)",
+              where:"2 Samuel 5:7" }
+          ] },
         { id:"um-bible1",
           kind:"unit",
           color:"#4d78a6",
@@ -379,10 +399,12 @@ window.BORDERS = { eras:[
           status:"anchor",
           shape:"Dashed, because this is a text's description, not a border anyone drew. “From Dan to Beersheba” is the Bible's phrase for the land of the tribes, north to south; the tribes of Reuben, Gad and half of Manasseh east of the Jordan (Gilead) belong to it too. The neighbours beyond are drawn separately: the Bible itself describes them as subject peoples, not as Israel.",
           anchors:[
-            { orig:"וַיֵּשֶׁב יְהוּדָה וְיִשְׂרָאֵל לָבֶטַח אִישׁ תַּחַת גַּפְנוֹ … מִדָּן וְעַד־בְּאֵר שָׁבַע כֹּל יְמֵי שְׁלֹמֹה",
-              trans:"“And Judah and Israel dwelt safely, every man under his vine … from Dan even to Beer-sheba, all the days of Solomon.”",
-              where:"1 Kings 5:5 (4:25 in English Bibles)",
-              check:"to check" }
+            { orig:"וַיֵּשֶׁב יְהוּדָה וְיִשְׂרָאֵל לָבֶטַח אִישׁ תַּחַת גַּפְנוֹ וְתַחַת תְּאֵנָתוֹ מִדָּן וְעַד־בְּאֵר שָׁבַע כֹּל יְמֵי שְׁלֹמֹה",
+              trans:"“And Judah and Israel dwelt safely, every man under his vine and under his fig-tree, from Dan even to Beer-sheba, all the days of Solomon.”",
+              where:"1 Kings 5:5 (4:25 in English Bibles)" },
+            { orig:"מִדָּן וְעַד־בְּאֵר שָׁבַע",
+              trans:"“from Dan even to Beer-sheba”",
+              where:"2 Samuel 3:10" }
           ] },
         { id:"um-philistia",
           kind:"neighbor",
@@ -399,11 +421,14 @@ window.BORDERS = { eras:[
               by:"the Bible" }
           ],
           status:"anchor",
-          shape:"The Philistine cities on the southern coast. The Bible itself puts them outside Solomon's rule (“unto the land of the Philistines”).",
+          shape:"1 Kings 5:1, as Chronicles reads it, makes the land of the Philistines the edge of Solomon's rule. 1 Kings 5:4 reaches Gaza, and 1 Kings 2:39 still has a king of Gath under Solomon. Finkelstein (2013, p. 8) takes 1 Kings 5:4 as “probably inserted in the Persian period”.",
           anchors:[
             { orig:"KUR.pa-la-as-tú",
               trans:"“…Tyre, Sidon, (Bīt-)Ḫumri (Israel), Edom, (and) Philistia (Palastu), as far as the Great Sea of the Setting Sun.”",
-              where:"Calah (Nimrud) slab of Adad-nirari III, lines 12–13, c. 800 BCE. RIMA 3 A.0.104.8 (Grayson)" }
+              where:"Calah (Nimrud) slab of Adad-nirari III, lines 12–13, c. 800 BCE. RIMA 3 A.0.104.8 (Grayson)" },
+            { orig:"אָכִישׁ בֶּן־מַעֲכָה מֶלֶךְ גַּת",
+              trans:"“Achish, son of Maacah, king of Gath”, in Solomon's reign.",
+              where:"1 Kings 2:39" }
           ],
           more:"This is the root of the later name Palestine. In this period it means only the southern coast; see the names page before reading it back." },
         { id:"um-tyre",
@@ -422,7 +447,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The Bible names Hiram of Tyre as Solomon's ally and trading partner, not his subject.",
-          anchors:[],
+          anchors:[
+            { orig:"וַיִּשְׁלַח חִירָם מֶלֶךְ־צוֹר אֶת־עֲבָדָיו אֶל־שְׁלֹמֹה … וַיִּכְרְתוּ בְרִית שְׁנֵיהֶם",
+              trans:"“And Hiram king of Tyre sent his servants unto Solomon … and they two made a league together.” (The Bible's account; 1 Kings 9:11 adds that Solomon gave Hiram twenty cities in Galilee.)",
+              where:"1 Kings 5:15, 5:26" }
+          ],
           future:"Anchor: 1 Kings 5:15 (5:1 in English Bibles), Hiram king of Tyre." },
         { id:"um-aram",
           kind:"neighbor",
@@ -550,10 +579,9 @@ window.BORDERS = { eras:[
           status:"anchor",
           shape:"Dotted, because this is the Bible's claim and an open question. Kings places Solomon's fleet at Ezion-geber, beside Eilat, in the land of Edom. Whether that reflects the 10th century depends on finding 10th-century remains there. The usual candidate, Tell el-Kheleifeh near Aqaba, was first dated to Solomon's time by its excavator, but a later re-study of the finds dated its buildings to the 8th century BCE and after. Even among scholars who accept a substantial kingdom, fewer accept this port than the Negev sites.",
           anchors:[
-            { orig:"וָאֳנִי עָשָׂה הַמֶּלֶךְ שְׁלֹמֹה בְּעֶצְיוֹן־גֶּבֶר אֲשֶׁר אֶת־אֵלוֹת עַל־שְׂפַת יַם־סוּף בְּאֶרֶץ אֱדוֹם",
-              trans:"“And king Solomon made a navy of ships in Ezion-geber, which is beside Eloth, on the shore of the Red sea, in the land of Edom.”",
-              where:"1 Kings 9:26",
-              check:"to check" }
+            { orig:"בְּעֶצְיוֹן־גֶּבֶר אֲשֶׁר אֶת־אֵלוֹת עַל־שְׂפַת יַם־סוּף בְּאֶרֶץ אֱדוֹם",
+              trans:"“in Ezion-geber, which is beside Eloth, on the shore of the Red Sea, in the land of Edom.”",
+              where:"1 Kings 9:26" }
           ],
           more:"Tell el-Kheleifeh: dug by Nelson Glueck in 1938–40; re-assessed by Gary Pratico (1985, 1993). Some propose other locations for Ezion-geber, such as the island of Jezirat Faraun. On the city map, under Eilat: holylandhistoricalatlas.org/beta/atlas/#eilat",
           future:"Anchor: Pratico's re-assessment; Glueck's report; any newer finds." },
@@ -815,16 +843,20 @@ window.BORDERS = { eras:[
       removal:{ who:"Israelites of Galilee, the north and Gilead",
         by:"Tiglath-pileser III of Assyria",
         to:"Assyria",
-        text:"Both the Assyrian king and the Bible say the people were carried away. Neither gives a total for this campaign. Assyria's practice was to move conquered peoples in both directions, to break resistance.",
+        text:"Both the Assyrian king and the Bible say the people were carried away. The Bible gives no number. An Assyrian list of captives “of sixteen districts”, probably of Israel (the name is restored), gives figures adding up to 13,520. Assyria's practice was to move conquered peoples in both directions, to break resistance. In the same campaign the Bible has the people of Damascus carried off to Kir (2 Kings 16:9); the Assyrian texts list people deported from towns of the land of Damascus.",
         anchors:[
           { orig:"וַיִּקַּח אֶת־עִיּוֹן וְאֶת־אָבֵל בֵּית־מַעֲכָה וְאֶת־יָנוֹחַ וְאֶת־קֶדֶשׁ וְאֶת־חָצוֹר וְאֶת־הַגִּלְעָד וְאֶת־הַגָּלִילָה כֹּל אֶרֶץ נַפְתָּלִי וַיַּגְלֵם אַשּׁוּרָה",
             trans:"“…and took Ijon, and Abel-beth-maacah, and Janoah, and Kedesh, and Hazor, and Gilead, and Galilee, all the land of Naphtali; and he carried them captive to Assyria.”",
-            where:"2 Kings 15:29",
-            check:"to check" },
-          { orig:"KUR.É-ḫu-um-ri-a … gi-mir UN.MEŠ-šú … a-na KUR aš-šur.KI ú-ra-a",
-            trans:"“The land of Bīt-Ḫumria (Israel) … all its people … I carried off to Assyria.”",
-            where:"Summary inscription of Tiglath-pileser III (RINAP 1, Tiglath-pileser III 42)",
-            check:"to check" }
+            where:"2 Kings 15:29" },
+          { orig:"KUR.É-ḫu-um-ri-a … [... ti]-il-lut LÚ.[ERIM.ḪI.A-šu ...] ⸢pu⸣-ḫur UN.MEŠ-šu [... a-na] KUR aš-šur ú-ra-a",
+            trans:"“(As for) the land Bīt-Ḫumrî (Israel), I brought [to] Assyria [..., its “au]xiliary [army” ...] (and) all of its people, [...].” (Tadmor and Yamada's translation; brackets = broken or restored)",
+            where:"Summary inscription of Tiglath-pileser III (RINAP 1, Tiglath-pileser III 42), lines 15′–17′" },
+          { orig:"13 LIM 5 ME 20",
+            trans:"“(altogether) 13,520 [people]”: a list of captives of sixteen dis[tricts of the land Bīt-Ḫumrî (Israel)], with entries of 226, 400 and 656.",
+            where:"Tiglath-pileser III 21, lines 3′–9′ (RINAP 1). The name of Israel is restored, so that the list is Israel's is likely, not certain" },
+          { orig:"וַיַּגְלֵם לָראוּבֵנִי וְלַגָּדִי וְלַחֲצִי שֵׁבֶט מְנַשֶּׁה וַיְבִיאֵם לַחְלַח וְחָבוֹר וְהָרָא וּנְהַר גּוֹזָן",
+            trans:"“…he carried them away, even the Reubenites, and the Gadites, and the half-tribe of Manasseh, and brought them unto Halah, and Habor, and Hara, and to the river of Gozan.” (Gilead; no number)",
+            where:"1 Chronicles 5:26" }
         ] },
       arrows:[
         { at:[35.98,33.2],
@@ -853,7 +885,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Assyria now rules the region through provinces under its own governors, and through vassal kings who pay tribute.",
-          anchors:[] },
+          anchors:[
+            { orig:"a-na mi-ṣir KUR aš-šur ú-ter-ra",
+              trans:"“I annexed (them) to Assyria”, said of Gilead, Abil-šiṭṭi and Damascus.",
+              where:"Tiglath-pileser III 42, line 7′ (RINAP 1)" }
+          ] },
         { id:"as732-magiddu",
           kind:"unit",
           color:"#7d4b6b",
@@ -865,12 +901,17 @@ window.BORDERS = { eras:[
           names:[
             { n:"Magiddu",
               t:"Assyria",
-              orig:"KUR.ma-gi-du-u",
+              orig:"URU.ma-gi-du-ú",
               by:"Assyrian administration" }
           ],
           status:"consensus",
           shape:"Galilee and the Jezreel valley, taken from Israel and ruled from Megiddo by an Assyrian governor.",
-          anchors:[] },
+          anchors:[
+            { orig:"URU.sa-me-ri-na / URU.di-maš-qa / URU.du-uʾ-ri / URU.ma-gi-du-ú",
+              trans:"“Samaria / Damascus / Dor / Megiddo”, in an Assyrian list of provinces.",
+              where:"SAA 11 2 (“List of Provinces”, Fales and Postgate 1995), col. ii 1–4",
+              check:"the list is undated; that these provinces were set up in 732 BCE is scholars' inference" }
+          ] },
         { id:"as732-duru",
           kind:"unit",
           color:"#7d4b6b",
@@ -882,12 +923,17 @@ window.BORDERS = { eras:[
           names:[
             { n:"Duʾru",
               t:"Assyria",
-              orig:"KUR.du-ʾu-ru",
+              orig:"URU.du-uʾ-ri · URU.du-uʾ-ru",
               by:"Assyrian administration" }
           ],
           status:"consensus",
           shape:"The coastal plain of Sharon, ruled from Dor.",
-          anchors:[] },
+          anchors:[
+            { orig:"URU.sa-me-ri-na / URU.di-maš-qa / URU.du-uʾ-ri / URU.ma-gi-du-ú",
+              trans:"“Samaria / Damascus / Dor / Megiddo”, in an Assyrian list of provinces.",
+              where:"SAA 11 2 (“List of Provinces”, Fales and Postgate 1995), col. ii 1–4",
+              check:"the list is undated; that these provinces were set up in 732 BCE is scholars' inference" }
+          ] },
         { id:"as732-galaza",
           kind:"unit",
           color:"#7d4b6b",
@@ -897,14 +943,18 @@ window.BORDERS = { eras:[
             text:"Province of Gilead" },
           title:"Province of Gilead",
           names:[
-            { n:"Galʿaza",
+            { n:"Gilead",
               t:"Assyria",
-              orig:"KUR.gal-ʾa-a-za",
-              by:"Assyrian administration (reading and existence debated)" }
+              orig:"URU.ga-al-[ʾa-a-di]",
+              by:"Tiglath-pileser III (a city; the end of the name is restored)" }
           ],
           status:"consensus",
-          shape:"Gilead across the Jordan. Whether Assyria made it a province of its own is debated.",
-          anchors:[] },
+          shape:"Gilead across the Jordan. Tiglath-pileser III says he annexed Gilead and Abil-šiṭṭi, “the border of the land Bīt-Ḫumrî (Israel)”. No text yet seen names a province of Gilead; that it became one is scholars' inference. (An older reading, “Galʿaza”, has not been traced to a source.)",
+          anchors:[
+            { orig:"URU.ga-al-[ʾa-a-di] … a-na mi-ṣir KUR aš-šur ú-ter-ra",
+              where:"Tiglath-pileser III 42, lines 6′–7′ (RINAP 1)",
+              trans:"“Gil[ead … and] Abil-šiṭṭi, which are the border of the land Bīt-Ḫumrî (Israel) … I annexed to Assyria.” (Tadmor and Yamada; the city name is restored)" }
+          ] },
         { id:"as732-damascus",
           kind:"unit",
           color:"#7d4b6b",
@@ -921,7 +971,15 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The kingdom of Aram-Damascus, conquered in 732 BCE and made a province.",
-          anchors:[] },
+          anchors:[
+            { where:"Tiglath-pileser III 49, rev. 3–4 (RINAP 1). The governor clause is restored",
+              check:"the Akkadian signs are not quoted here; translation from the RINAP edition",
+              orig:"“[I annexed] to Assyria the extensive [land of Bīt]-Ḫazā-il (Damascus) in its entirety … [and I placed a eunuch of mine as provincial governor over them].”" },
+            { orig:"URU.sa-me-ri-na / URU.di-maš-qa / URU.du-uʾ-ri / URU.ma-gi-du-ú",
+              trans:"“Samaria / Damascus / Dor / Megiddo”, in an Assyrian list of provinces.",
+              where:"SAA 11 2 (“List of Provinces”, Fales and Postgate 1995), col. ii 1–4",
+              check:"the list is undated; that these provinces were set up in 732 BCE is scholars' inference" }
+          ] },
         { id:"as732-israel",
           kind:"unit",
           color:"#4d78a6",
@@ -942,10 +1000,9 @@ window.BORDERS = { eras:[
           status:"anchor",
           shape:"All that is left of the northern kingdom: the hill country around Samaria, under King Hoshea, whom Assyria installed. It pays tribute.",
           anchors:[
-            { orig:"KUR.É-ḫu-um-ri-a … ᵐpa-qa-ḫa LUGAL-šú-nu is-ki-pu-ma ᵐa-ú-si-ʾ a-na LUGAL-ti ina UGU-šú-nu áš-kun",
-              trans:"“(As for) the land of Bīt-Ḫumria (Israel) … they overthrew their king Pekah, and I placed Hoshea as king over them.”",
-              where:"Summary inscription of Tiglath-pileser III from Calah (RINAP 1, Tiglath-pileser III 42), c. 730 BCE",
-              check:"to check" }
+            { orig:"⸢m⸣pa-qa-ḫa LUGAL-⸢šú-nu⸣ [x]-du-x-x-ma ma-ú-si-ʾi [a-na LUGAL-ti i]-na UGU-šú-nu áš-kun",
+              trans:"“[I/they] killed Peqah, their king, and I placed Hoshea [as king o]ver them.” (The verb is broken; Naʾaman proposed “he died”.) The next line lists Hoshea's tribute: ten talents of gold and talents of silver.",
+              where:"Summary inscription of Tiglath-pileser III from Calah (RINAP 1, Tiglath-pileser III 42), lines 17′–18′, c. 730 BCE" }
           ] },
         { id:"as732-judah",
           kind:"unit",
@@ -977,7 +1034,10 @@ window.BORDERS = { eras:[
             { orig:"מלך ישראל … ביתדוד",
               trans:"An Aramaean king claims to have killed a “king of Israel” and a king of the “House of David.”",
               where:"Tel Dan Stele, lines 8–9 (Israel Museum, IAA 1993-3162), c. 840–800 BCE",
-              check:"seen only in secondary transcriptions; reading “House of David” is the majority view" }
+              check:"seen only in secondary transcriptions; reading “House of David” is the majority view" },
+            { orig:"mia-ú-ḫa-zi KUR.ia-ú-da-a-a",
+              trans:"“Jehoahaz (Ahaz) of the land Judah”, among the kings who paid tribute.",
+              where:"Tiglath-pileser III 47, rev. 11′ (RINAP 1)" }
           ] },
         { id:"as732-philistia",
           kind:"neighbor",
@@ -1002,7 +1062,10 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"KUR.pa-la-as-tú",
               trans:"“…Tyre, Sidon, (Bīt-)Ḫumri (Israel), Edom, (and) Philistia (Palastu), as far as the Great Sea of the Setting Sun.”",
-              where:"Calah (Nimrud) slab of Adad-nirari III, lines 12–13, c. 800 BCE. RIMA 3 A.0.104.8 (Grayson)" }
+              where:"Calah (Nimrud) slab of Adad-nirari III, lines 12–13, c. 800 BCE. RIMA 3 A.0.104.8 (Grayson)" },
+            { orig:"“[Mi]tinti of the land Ashkelon … [Ḫa]nūnu of the city Gaza”, among the tribute-payers. (Another text tells how Ḫanūnu of Gaza fled to Egypt and was restored to his place.)",
+              where:"Tiglath-pileser III 47, rev. 11′; 42, lines 8′–14′ (RINAP 1)",
+              check:"the Akkadian signs are not quoted here; translation from the RINAP edition" }
           ],
           more:"This is the root of the later name Palestine. In this period it means only the southern coast; see the names page before reading it back." },
         { id:"as732-phoenicia",
@@ -1028,7 +1091,10 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"KUR.ṣur-ru KUR.ṣi-du-nu",
               trans:"“Tyre, Sidon…”",
-              where:"Calah slab of Adad-nirari III, line 12, c. 800 BCE. RIMA 3 A.0.104.8" }
+              where:"Calah slab of Adad-nirari III, line 12, c. 800 BCE. RIMA 3 A.0.104.8" },
+            { orig:"“[Hi]ram of Tyre”.",
+              where:"Tiglath-pileser III 49, rev. 5 (RINAP 1). Partly restored",
+              check:"the Akkadian signs are not quoted here; translation from the RINAP edition" }
           ] },
         { id:"as732-ammon",
           kind:"neighbor",
@@ -1046,6 +1112,9 @@ window.BORDERS = { eras:[
           status:"anchor",
           shape:"A small kingdom around Rabbah (today's Amman), at the edge of the desert.",
           anchors:[
+            { orig:"msa-ni-pu URU.É-am-ma-na-a-a msa-la-ma-nu KUR.ma-ʾa-ba-a-a … mqa-uš-ma-la-ka KUR.ú-du-mu-a-a",
+              trans:"“Sanīpu of the land Bīt-Ammon, Salāmānu of the land Moab, … Qauš-malaka of the land Edom”, among the tribute-payers.",
+              where:"Tiglath-pileser III 47, rev. 10′–11′ (RINAP 1)" },
             { orig:"šá ᵐba-aʾ-sa DUMU ru-ḫu-bi KUR.a-ma-na-a-a",
               trans:"“…troops of Baʾsa of Bīt-Ruḫubi, of the land Ammon.”",
               where:"Kurkh Monolith of Shalmaneser III, col. ii 94–95, 853 BCE. RIMA 3 A.0.102.2 (Grayson)" }
@@ -1066,6 +1135,9 @@ window.BORDERS = { eras:[
           status:"anchor",
           shape:"East of the Dead Sea, between the Zered and, after Mesha's wars, north past the Arnon to Medeba. The northern edge is drawn where Mesha says he took it.",
           anchors:[
+            { orig:"msa-ni-pu URU.É-am-ma-na-a-a msa-la-ma-nu KUR.ma-ʾa-ba-a-a … mqa-uš-ma-la-ka KUR.ú-du-mu-a-a",
+              trans:"“Sanīpu of the land Bīt-Ammon, Salāmānu of the land Moab, … Qauš-malaka of the land Edom”, among the tribute-payers.",
+              where:"Tiglath-pileser III 47, rev. 10′–11′ (RINAP 1)" },
             { orig:"אנך·משע·בן·כמש[ית]·מלך·מאב·הדיבני",
               trans:"“I am Mesha, son of Kemosh[-yat], king of Moab, the Dibonite.”",
               where:"Mesha Stele, line 1 (Louvre AO 5066), c. 840 BCE. Cooke (1903), no. 1. Brackets = restored" }
@@ -1091,6 +1163,9 @@ window.BORDERS = { eras:[
           status:"anchor",
           shape:"The highlands south of the Dead Sea and east of the Arava, with the copper mines of the Arava. Whether Edom or Judah held the Negev edge changed over time.",
           anchors:[
+            { orig:"msa-ni-pu URU.É-am-ma-na-a-a msa-la-ma-nu KUR.ma-ʾa-ba-a-a … mqa-uš-ma-la-ka KUR.ú-du-mu-a-a",
+              trans:"“Sanīpu of the land Bīt-Ammon, Salāmānu of the land Moab, … Qauš-malaka of the land Edom”, among the tribute-payers.",
+              where:"Tiglath-pileser III 47, rev. 10′–11′ (RINAP 1)" },
             { orig:"KUR.ú-du-mu",
               trans:"“…(Bīt-)Ḫumri, Edom, Philistia…”",
               where:"Calah slab of Adad-nirari III, line 12, c. 800 BCE. RIMA 3 A.0.104.8" }
@@ -1112,20 +1187,23 @@ window.BORDERS = { eras:[
       removal:{ who:"Israelites of Samaria",
         by:"Shalmaneser V and Sargon II of Assyria",
         to:"Assyria and the cities of the Medes",
-        text:"Sargon gives a number for the people he carried off (27,290 in one version of his annals; versions differ slightly). The Bible names the places they were taken to, and the peoples Assyria brought in from Babylon, Cuthah, Hamath and elsewhere, the ancestors, in its account, of later Samaria's mixed population.",
+        text:"Sargon gives a number for the people he carried off: 27,290 in most copies of one text (other copies have 27,280, and apparently 24,280), and another text is restored by its editors as 47,280. The Bible names the places they were taken to, and the peoples Assyria brought in from Babylon, Cuthah, Hamath and elsewhere, the ancestors, in its account, of later Samaria's mixed population. Sargon also says he settled Arab tribes in Samaria some years later.",
         anchors:[
-          { orig:"בִּשְׁנַת הַתְּשִׁיעִית לְהוֹשֵׁעַ לָכַד מֶלֶךְ־אַשּׁוּר אֶת־שֹׁמְרוֹן וַיֶּגֶל אֶת־יִשְׂרָאֵל אַשּׁוּרָה",
-            trans:"“In the ninth year of Hoshea the king of Assyria took Samaria, and carried Israel away unto Assyria.”",
-            where:"2 Kings 17:6",
-            check:"to check" },
-          { orig:"27,290 UN.MEŠ … aš-lu-la",
-            trans:"“…I carried off 27,290 people…”",
-            where:"Sargon II, annals or display inscription from Khorsabad",
-            check:"to check" },
-          { orig:"וַיָּבֵא מֶלֶךְ־אַשּׁוּר מִבָּבֶל וּמִכּוּתָה … וַיֹּשֶׁב בְּעָרֵי שֹׁמְרוֹן תַּחַת בְּנֵי יִשְׂרָאֵל",
-            trans:"“And the king of Assyria brought men from Babylon, and from Cuthah … and placed them in the cities of Samaria instead of the children of Israel.”",
-            where:"2 Kings 17:24",
-            check:"to check" }
+          { orig:"בִּשְׁנַת הַתְּשִׁעִית לְהוֹשֵׁעַ לָכַד מֶלֶךְ־אַשּׁוּר אֶת־שֹׁמְרוֹן וַיֶּגֶל אֶת־יִשְׂרָאֵל אַשּׁוּרָה וַיֹּשֶׁב אוֹתָם בַּחְלַח וּבְחָבוֹר נְהַר גּוֹזָן וְעָרֵי מָדָי",
+            trans:"“In the ninth year of Hoshea, the king of Assyria took Samaria, and carried Israel away unto Assyria, and placed them in Halah, and in Habor, on the river of Gozan, and in the cities of the Medes.”",
+            where:"2 Kings 17:6" },
+          { orig:"URU.sa-me-ri-na al-me ak-šud … 27 LIM 2 ME 90 UN.MEŠ a-šib ŠÀ-šú áš-lu-la",
+            trans:"“I surrounded (and) conquered the city Samaria. I carried off as booty 27,290 of its inhabitants, conscripted fifty chariots from among them, and allowed the remainder to practice their (normal) occupations. I set a eunuch of mine over them.” (Frame's translation)",
+            where:"Sargon II 7 (Khorsabad), lines 23–24 (RINAP 2). Copies differ: 27,290, 27,280, apparently 24,280" },
+          { orig:"[20?]+27 LIM 2 ME 80 UN.MEŠ",
+            trans:"“47,280 people” (the first figure restored) … “I settled the remainder of them in Assyria. I restored the city Samaria … I brought there people from the lands that I had conquered. I set a eunuch of mine as provincial governor over them.”",
+            where:"Sargon II 74 (Nimrud Prism), col. iv 25–41 (RINAP 2). The 47,280 follows Naʾaman's restoration" },
+          { orig:"Tamudu, Ibādidi, Marsīmani, Ḫayappa",
+            trans:"“(As for) the Tamudu, [I]bādidi, Marsīma[ni], (and) Ḫayappa (tribes), faraway Arabs … I deported the remainder of them, and (re)settled (them) in the city Samaria.”",
+            where:"Sargon II 1 (Khorsabad Annals), lines 120–123 (RINAP 2)" },
+          { orig:"וַיָּבֵא מֶלֶךְ־אַשּׁוּר מִבָּבֶל וּמִכּוּתָה וּמֵעַוָּא וּמֵחֲמָת וּסְפַרְוַיִם וַיֹּשֶׁב בְּעָרֵי שֹׁמְרוֹן תַּחַת בְּנֵי יִשְׂרָאֵל",
+            trans:"“And the king of Assyria brought men from Babylon, and from Cuthah, and from Avva, and from Hamath and Sepharvaim, and placed them in the cities of Samaria instead of the children of Israel.”",
+            where:"2 Kings 17:24" }
         ] },
       arrows:[
         { at:[35.98,33.2],
@@ -1157,7 +1235,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Assyria now rules the region through provinces under its own governors, and through vassal kings who pay tribute.",
-          anchors:[] },
+          anchors:[
+            { orig:"it-ti UN.MEŠ KUR aš-šur.KI am-nu-šú-nu-ti",
+              trans:"“I considered them as people of Assyria”, said of Samaria.",
+              where:"Sargon II 74, col. iv 41 (RINAP 2)" }
+          ] },
         { id:"as720-magiddu",
           kind:"unit",
           color:"#7d4b6b",
@@ -1169,12 +1251,17 @@ window.BORDERS = { eras:[
           names:[
             { n:"Magiddu",
               t:"Assyria",
-              orig:"KUR.ma-gi-du-u",
+              orig:"URU.ma-gi-du-ú",
               by:"Assyrian administration" }
           ],
           status:"consensus",
           shape:"Galilee and the Jezreel valley, taken from Israel and ruled from Megiddo by an Assyrian governor.",
-          anchors:[] },
+          anchors:[
+            { orig:"URU.sa-me-ri-na / URU.di-maš-qa / URU.du-uʾ-ri / URU.ma-gi-du-ú",
+              trans:"“Samaria / Damascus / Dor / Megiddo”, in an Assyrian list of provinces.",
+              where:"SAA 11 2 (“List of Provinces”, Fales and Postgate 1995), col. ii 1–4",
+              check:"the list is undated; that these provinces were set up in 732 BCE is scholars' inference" }
+          ] },
         { id:"as720-duru",
           kind:"unit",
           color:"#7d4b6b",
@@ -1186,12 +1273,17 @@ window.BORDERS = { eras:[
           names:[
             { n:"Duʾru",
               t:"Assyria",
-              orig:"KUR.du-ʾu-ru",
+              orig:"URU.du-uʾ-ri · URU.du-uʾ-ru",
               by:"Assyrian administration" }
           ],
           status:"consensus",
           shape:"The coastal plain of Sharon, ruled from Dor.",
-          anchors:[] },
+          anchors:[
+            { orig:"URU.sa-me-ri-na / URU.di-maš-qa / URU.du-uʾ-ri / URU.ma-gi-du-ú",
+              trans:"“Samaria / Damascus / Dor / Megiddo”, in an Assyrian list of provinces.",
+              where:"SAA 11 2 (“List of Provinces”, Fales and Postgate 1995), col. ii 1–4",
+              check:"the list is undated; that these provinces were set up in 732 BCE is scholars' inference" }
+          ] },
         { id:"as720-galaza",
           kind:"unit",
           color:"#7d4b6b",
@@ -1201,14 +1293,18 @@ window.BORDERS = { eras:[
             text:"Province of Gilead" },
           title:"Province of Gilead",
           names:[
-            { n:"Galʿaza",
+            { n:"Gilead",
               t:"Assyria",
-              orig:"KUR.gal-ʾa-a-za",
-              by:"Assyrian administration (reading and existence debated)" }
+              orig:"URU.ga-al-[ʾa-a-di]",
+              by:"Tiglath-pileser III (a city; the end of the name is restored)" }
           ],
           status:"consensus",
-          shape:"Gilead across the Jordan. Whether Assyria made it a province of its own is debated.",
-          anchors:[] },
+          shape:"Gilead across the Jordan. Tiglath-pileser III says he annexed Gilead and Abil-šiṭṭi, “the border of the land Bīt-Ḫumrî (Israel)”. No text yet seen names a province of Gilead; that it became one is scholars' inference. (An older reading, “Galʿaza”, has not been traced to a source.)",
+          anchors:[
+            { orig:"URU.ga-al-[ʾa-a-di] … a-na mi-ṣir KUR aš-šur ú-ter-ra",
+              where:"Tiglath-pileser III 42, lines 6′–7′ (RINAP 1)",
+              trans:"“Gil[ead … and] Abil-šiṭṭi, which are the border of the land Bīt-Ḫumrî (Israel) … I annexed to Assyria.” (Tadmor and Yamada; the city name is restored)" }
+          ] },
         { id:"as720-damascus",
           kind:"unit",
           color:"#7d4b6b",
@@ -1225,7 +1321,15 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The kingdom of Aram-Damascus, conquered in 732 BCE and made a province.",
-          anchors:[] },
+          anchors:[
+            { where:"Tiglath-pileser III 49, rev. 3–4 (RINAP 1). The governor clause is restored",
+              check:"the Akkadian signs are not quoted here; translation from the RINAP edition",
+              orig:"“[I annexed] to Assyria the extensive [land of Bīt]-Ḫazā-il (Damascus) in its entirety … [and I placed a eunuch of mine as provincial governor over them].”" },
+            { orig:"URU.sa-me-ri-na / URU.di-maš-qa / URU.du-uʾ-ri / URU.ma-gi-du-ú",
+              trans:"“Samaria / Damascus / Dor / Megiddo”, in an Assyrian list of provinces.",
+              where:"SAA 11 2 (“List of Provinces”, Fales and Postgate 1995), col. ii 1–4",
+              check:"the list is undated; that these provinces were set up in 732 BCE is scholars' inference" }
+          ] },
         { id:"as720-samerina",
           kind:"unit",
           color:"#7d4b6b",
@@ -1247,10 +1351,9 @@ window.BORDERS = { eras:[
           status:"anchor",
           shape:"The last part of the kingdom of Israel, now an Assyrian province governed from the city of Samaria. The kingdom of Israel is gone.",
           anchors:[
-            { orig:"URU.sa-me-ri-na al-me KUR-ud",
-              trans:"“I besieged and conquered Samaria.”",
-              where:"Annals and display inscriptions of Sargon II, Khorsabad, c. 720–710 BCE",
-              check:"to check" }
+            { orig:"URU.sa-me-ri-na al-me ak-šud",
+              trans:"“I surrounded (and) conquered the city Samaria … I set a eunuch of mine over them.”",
+              where:"Sargon II 7, line 23 (RINAP 2); the province also in Sargon II 74, iv 37–40, and in the list of provinces SAA 11 2, ii 1" }
           ] },
         { id:"as720-judah",
           kind:"unit",
@@ -1274,8 +1377,11 @@ window.BORDERS = { eras:[
               by:"an Aramaean king (Tel Dan stele; reading debated)" }
           ],
           status:"anchor",
-          shape:"Judah survives as a kingdom, but as Assyria's vassal: King Ahaz pays tribute.",
+          shape:"Judah survives as a kingdom, but as Assyria's vassal. Its king pays tribute (Ahaz or Hezekiah, depending on how Hezekiah's reign is dated; the Assyrian text names no king).",
           anchors:[
+            { orig:"mu-šak-niš KUR.ia-ú-du šá a-šar-šú ru-ú-qu",
+              trans:"Sargon “who subjugated the land Judah, whose location is far away”.",
+              where:"Sargon II 73, line 8 (RINAP 2)" },
             { orig:"ù ᵐḫa-za-qi-a-ú KUR.ia-ú-da-a-a ša la ik-nu-šú a-na ni-ri-ia",
               trans:"“Moreover, as for Hezekiah of the land Judah, who had not submitted to my yoke…”",
               where:"Annals of Sennacherib (Taylor Prism, British Museum 91032), col. iii 18–19, 701 BCE. RINAP 3/1 Sennacherib 22 (Grayson & Novotny)" },
@@ -1303,8 +1409,14 @@ window.BORDERS = { eras:[
               by:"Assyrian kings" }
           ],
           status:"anchor",
-          shape:"The Philistine cities, now Assyrian vassals (Gaza's king fled to Egypt and returned to submit).",
+          shape:"The Philistine cities, now Assyrian vassals. In 720 BCE Ḫanūnu, king of Gaza, fought Sargon at Raphia and was captured. (His flight to Egypt and return belong to 734 BCE.)",
           anchors:[
+            { orig:"a-na ⸢LUGAL⸣.[MEŠ-ni] ša ⸢KUR⸣.pi-liš-te KUR.ia-ú-di KUR.ú-⸢du⸣-[me?] ⸢KUR.ma⸣-a-bi",
+              trans:"“to the ki[ngs] of the lands Philistia, Judah, Ed[om], (and) Moab” (the Ashdod affair, c. 712–711 BCE)",
+              where:"Sargon II 82, col. vii 25″–27″ (RINAP 2)" },
+            { orig:"“…at the city Rapḫia … I captured Ḫanūnu, king of the city Gaza.”",
+              where:"Sargon II 7, line 25 (RINAP 2)",
+              check:"the Akkadian signs are not quoted here; translation from the RINAP edition" },
             { orig:"KUR.pa-la-as-tú",
               trans:"“…Tyre, Sidon, (Bīt-)Ḫumri (Israel), Edom, (and) Philistia (Palastu), as far as the Great Sea of the Setting Sun.”",
               where:"Calah (Nimrud) slab of Adad-nirari III, lines 12–13, c. 800 BCE. RIMA 3 A.0.104.8 (Grayson)" }
@@ -1351,6 +1463,10 @@ window.BORDERS = { eras:[
           status:"anchor",
           shape:"A small kingdom around Rabbah (today's Amman), at the edge of the desert.",
           anchors:[
+            { orig:"LÚ.MAḪ-MEŠ KUR.⸢mu-ṣur⸣-a.a KUR.ḫa-za-ta-a.a KUR.ia-ú-du-a.a KUR.ma-ʾa-ba-a.a KUR.ba-an—am-ma-na-a.a",
+              trans:"“The emissaries from Egypt, Gaza, Judah, Moab and Ammon entered Calah … with their tribute. … The Edomite, Ashdodite and Ekronite [……].”",
+              where:"Letter from Calah, SAA 19 159, rev. 5–7 (Luukko 2012), under Tiglath-pileser III or Sargon II",
+              check:"exact year not given" },
             { orig:"šá ᵐba-aʾ-sa DUMU ru-ḫu-bi KUR.a-ma-na-a-a",
               trans:"“…troops of Baʾsa of Bīt-Ruḫubi, of the land Ammon.”",
               where:"Kurkh Monolith of Shalmaneser III, col. ii 94–95, 853 BCE. RIMA 3 A.0.102.2 (Grayson)" }
@@ -1371,6 +1487,13 @@ window.BORDERS = { eras:[
           status:"anchor",
           shape:"East of the Dead Sea, between the Zered and, after Mesha's wars, north past the Arnon to Medeba. The northern edge is drawn where Mesha says he took it.",
           anchors:[
+            { orig:"a-na ⸢LUGAL⸣.[MEŠ-ni] ša ⸢KUR⸣.pi-liš-te KUR.ia-ú-di KUR.ú-⸢du⸣-[me?] ⸢KUR.ma⸣-a-bi",
+              trans:"“to the ki[ngs] of the lands Philistia, Judah, Ed[om], (and) Moab”",
+              where:"Sargon II 82, col. vii 25″–27″ (RINAP 2), c. 712–711 BCE" },
+            { orig:"LÚ.MAḪ-MEŠ KUR.⸢mu-ṣur⸣-a.a KUR.ḫa-za-ta-a.a KUR.ia-ú-du-a.a KUR.ma-ʾa-ba-a.a KUR.ba-an—am-ma-na-a.a",
+              trans:"“The emissaries from Egypt, Gaza, Judah, Moab and Ammon entered Calah … with their tribute. … The Edomite, Ashdodite and Ekronite [……].”",
+              where:"Letter from Calah, SAA 19 159, rev. 5–7 (Luukko 2012), under Tiglath-pileser III or Sargon II",
+              check:"exact year not given" },
             { orig:"אנך·משע·בן·כמש[ית]·מלך·מאב·הדיבני",
               trans:"“I am Mesha, son of Kemosh[-yat], king of Moab, the Dibonite.”",
               where:"Mesha Stele, line 1 (Louvre AO 5066), c. 840 BCE. Cooke (1903), no. 1. Brackets = restored" }
@@ -1396,6 +1519,9 @@ window.BORDERS = { eras:[
           status:"anchor",
           shape:"The highlands south of the Dead Sea and east of the Arava, with the copper mines of the Arava. Whether Edom or Judah held the Negev edge changed over time.",
           anchors:[
+            { orig:"a-na ⸢LUGAL⸣.[MEŠ-ni] ša ⸢KUR⸣.pi-liš-te KUR.ia-ú-di KUR.ú-⸢du⸣-[me?] ⸢KUR.ma⸣-a-bi",
+              trans:"“to the ki[ngs] of the lands Philistia, Judah, Ed[om], (and) Moab”",
+              where:"Sargon II 82, col. vii 25″–27″ (RINAP 2), c. 712–711 BCE" },
             { orig:"KUR.ú-du-mu",
               trans:"“…(Bīt-)Ḫumri, Edom, Philistia…”",
               where:"Calah slab of Adad-nirari III, line 12, c. 800 BCE. RIMA 3 A.0.104.8" }
@@ -1416,20 +1542,26 @@ window.BORDERS = { eras:[
       removal:{ who:"Judahites of the Shephelah and the fortified towns, Lachish above all",
         by:"Sennacherib of Assyria",
         to:"Assyria",
-        text:"Sennacherib gives a very large number of people taken as spoil (200,150); many historians think it exaggerated or a count of all people affected. His palace at Nineveh showed the siege of Lachish and its people leading their animals into exile. Jerusalem was not taken; the Bible and Sennacherib each tell why in their own way.",
+        text:"Sennacherib gives a very large number of people taken as booty (200,150); many historians think it exaggerated or a count of all people affected. The Bible says he took all the fortified cities of Judah but gives no count of captives. His palace at Nineveh showed the siege of Lachish and its people leading their animals into exile. Jerusalem was not taken; the Bible and Sennacherib each tell why in their own way: the Bible tells of the Assyrian camp struck down and Sennacherib's return to Nineveh; Sennacherib tells of Hezekiah's tribute sent after him to Nineveh.",
         anchors:[
-          { orig:"46 URU.MEŠ-šú É BÀD.MEŠ dan-nu-ti … 2 ME LIM 1 LIM 1 ME 50 UN.MEŠ TUR GAL NITA u MUNUS … ú-še-ṣa-am-ma šal-la-tiš am-nu",
-            trans:"“(I besieged and conquered) 46 of his fortified walled cities … I brought out 200,150 people, young and old, male and female … and counted them as spoil.”",
-            where:"Annals of Sennacherib (Taylor Prism, British Museum 91032), col. iii (RINAP 3/1, Sennacherib 22)",
-            check:"to check" },
-          { orig:"ᵐḫa-za-qi-a-ú … ki-ma iṣ-ṣur qu-up-pi qé-reb URU.ur-sa-li-im-mu URU LUGAL-ti-šú e-sír-šú",
-            trans:"“As for Hezekiah, I confined him inside Jerusalem, his royal city, like a bird in a cage.”",
-            where:"Annals of Sennacherib, col. iii",
-            check:"to check" },
+          { orig:"ù mḫa-za-qi-a-ú KUR.ia-ú-da-a-a ša la ik-nu-šú a-na ni-ri-ia 46 URU.MEŠ-šú dan-nu-ti É BÀD.MEŠ ù URU.MEŠ TUR.MEŠ ša li-me-ti-šú-nu … al-me KUR-ud 2 ME LIM 1 ME 50 UN.MEŠ TUR GAL NITA ù MUNUS … ú-še-ṣa-am-ma šal-la-tiš am-nu",
+            trans:"“Moreover, (as for) Hezekiah of the land Judah, who had not submitted to my yoke, I surrounded (and) conquered forty-six of his fortified cities, fortresses, and small(er) settlements in their environs … I brought out of them 200,150 people, young (and) old, male and female, horses, mules, donkeys, camels, oxen, and sheep and goats, which were without number, and I counted (them) as booty.” (Grayson and Novotny)",
+            where:"Annals of Sennacherib (Taylor Prism, British Museum 91032, one copy of the text), col. iii 18–27 (RINAP 3/1, Sennacherib 22)" },
+          { orig:"šá-a-šú GIM MUŠEN qu-up-pi qé-reb URU.ur-sa-li-im-mu URU LUGAL-ti-šú e-sír-šú",
+            trans:"“As for him (Hezekiah), I confined him inside the city Jerusalem, his royal city, like a bird in a cage.”",
+            where:"Annals of Sennacherib, col. iii 27–29 (RINAP 3/1, Sennacherib 22)" },
+          { orig:"עָלָה סַנְחֵרִיב מֶלֶךְ־אַשּׁוּר עַל כׇּל־עָרֵי יְהוּדָה הַבְּצֻרוֹת וַיִּתְפְּשֵׂם",
+            trans:"“Sennacherib king of Assyria came up against all the fortified cities of Judah, and took them.” (No number of captives.)",
+            where:"2 Kings 18:13" },
+          { orig:"וַיַּךְ בְּמַחֲנֵה אַשּׁוּר מֵאָה שְׁמוֹנִים וַחֲמִשָּׁה אָלֶף … וַיָּשׇׁב … וַיֵּשֶׁב בְּנִינְוֵה",
+            trans:"“…and smote in the camp of the Assyrians a hundred fourscore and five thousand … So Sennacherib king of Assyria departed, and went and returned, and dwelt at Nineveh.”",
+            where:"2 Kings 19:35–36" },
           { orig:"Lachish reliefs",
-            trans:"Wall reliefs from Sennacherib's palace at Nineveh: the siege of Lachish, and families leaving the city as captives.",
-            where:"British Museum, Room 10 (image to come)",
-            check:"to check" }
+            trans:"Wall reliefs from Sennacherib's palace at Nineveh: families leaving Lachish with carts and belongings.",
+            where:"British Museum, Room 10. Photo: Zunkir, CC BY-SA 4.0 (Wikimedia Commons)",
+            img:"https://commons.wikimedia.org/wiki/Special:FilePath/Capture_of_Lachish_-_booty_and_exiles.jpg?width=640",
+            page:"https://commons.wikimedia.org/wiki/File:Capture_of_Lachish_-_booty_and_exiles.jpg",
+            credit:"Zunkir, CC BY-SA 4.0" }
         ] },
       features:[
         { id:"sen701-wash",
@@ -1448,7 +1580,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Assyria now rules the region through provinces under its own governors, and through vassal kings who pay tribute.",
-          anchors:[] },
+          anchors:[
+            { orig:"LUGAL KUR aš-šur.KI",
+              trans:"“king of Assyria”",
+              where:"Sennacherib 22, col. i 2 (RINAP 3/1)" }
+          ] },
         { id:"sen701-magiddu",
           kind:"unit",
           color:"#7d4b6b",
@@ -1460,12 +1596,17 @@ window.BORDERS = { eras:[
           names:[
             { n:"Magiddu",
               t:"Assyria",
-              orig:"KUR.ma-gi-du-u",
+              orig:"URU.ma-gi-du-ú",
               by:"Assyrian administration" }
           ],
           status:"consensus",
           shape:"Galilee and the Jezreel valley, taken from Israel and ruled from Megiddo by an Assyrian governor.",
-          anchors:[] },
+          anchors:[
+            { orig:"URU.sa-me-ri-na / URU.di-maš-qa / URU.du-uʾ-ri / URU.ma-gi-du-ú",
+              trans:"“Samaria / Damascus / Dor / Megiddo”, in an Assyrian list of provinces.",
+              where:"SAA 11 2 (“List of Provinces”, Fales and Postgate 1995), col. ii 1–4",
+              check:"the list is undated; that these provinces were set up in 732 BCE is scholars' inference" }
+          ] },
         { id:"sen701-duru",
           kind:"unit",
           color:"#7d4b6b",
@@ -1477,12 +1618,17 @@ window.BORDERS = { eras:[
           names:[
             { n:"Duʾru",
               t:"Assyria",
-              orig:"KUR.du-ʾu-ru",
+              orig:"URU.du-uʾ-ri · URU.du-uʾ-ru",
               by:"Assyrian administration" }
           ],
           status:"consensus",
           shape:"The coastal plain of Sharon, ruled from Dor.",
-          anchors:[] },
+          anchors:[
+            { orig:"URU.sa-me-ri-na / URU.di-maš-qa / URU.du-uʾ-ri / URU.ma-gi-du-ú",
+              trans:"“Samaria / Damascus / Dor / Megiddo”, in an Assyrian list of provinces.",
+              where:"SAA 11 2 (“List of Provinces”, Fales and Postgate 1995), col. ii 1–4",
+              check:"the list is undated; that these provinces were set up in 732 BCE is scholars' inference" }
+          ] },
         { id:"sen701-galaza",
           kind:"unit",
           color:"#7d4b6b",
@@ -1492,14 +1638,18 @@ window.BORDERS = { eras:[
             text:"Province of Gilead" },
           title:"Province of Gilead",
           names:[
-            { n:"Galʿaza",
+            { n:"Gilead",
               t:"Assyria",
-              orig:"KUR.gal-ʾa-a-za",
-              by:"Assyrian administration (reading and existence debated)" }
+              orig:"URU.ga-al-[ʾa-a-di]",
+              by:"Tiglath-pileser III (a city; the end of the name is restored)" }
           ],
           status:"consensus",
-          shape:"Gilead across the Jordan. Whether Assyria made it a province of its own is debated.",
-          anchors:[] },
+          shape:"Gilead across the Jordan. Tiglath-pileser III says he annexed Gilead and Abil-šiṭṭi, “the border of the land Bīt-Ḫumrî (Israel)”. No text yet seen names a province of Gilead; that it became one is scholars' inference. (An older reading, “Galʿaza”, has not been traced to a source.)",
+          anchors:[
+            { orig:"URU.ga-al-[ʾa-a-di] … a-na mi-ṣir KUR aš-šur ú-ter-ra",
+              where:"Tiglath-pileser III 42, lines 6′–7′ (RINAP 1)",
+              trans:"“Gil[ead … and] Abil-šiṭṭi, which are the border of the land Bīt-Ḫumrî (Israel) … I annexed to Assyria.” (Tadmor and Yamada; the city name is restored)" }
+          ] },
         { id:"sen701-damascus",
           kind:"unit",
           color:"#7d4b6b",
@@ -1516,7 +1666,15 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The kingdom of Aram-Damascus, conquered in 732 BCE and made a province.",
-          anchors:[] },
+          anchors:[
+            { where:"Tiglath-pileser III 49, rev. 3–4 (RINAP 1). The governor clause is restored",
+              check:"the Akkadian signs are not quoted here; translation from the RINAP edition",
+              orig:"“[I annexed] to Assyria the extensive [land of Bīt]-Ḫazā-il (Damascus) in its entirety … [and I placed a eunuch of mine as provincial governor over them].”" },
+            { orig:"URU.sa-me-ri-na / URU.di-maš-qa / URU.du-uʾ-ri / URU.ma-gi-du-ú",
+              trans:"“Samaria / Damascus / Dor / Megiddo”, in an Assyrian list of provinces.",
+              where:"SAA 11 2 (“List of Provinces”, Fales and Postgate 1995), col. ii 1–4",
+              check:"the list is undated; that these provinces were set up in 732 BCE is scholars' inference" }
+          ] },
         { id:"sen701-samerina",
           kind:"unit",
           color:"#7d4b6b",
@@ -1538,10 +1696,12 @@ window.BORDERS = { eras:[
           status:"anchor",
           shape:"The last part of the kingdom of Israel, now an Assyrian province governed from the city of Samaria. The kingdom of Israel is gone.",
           anchors:[
-            { orig:"URU.sa-me-ri-na al-me KUR-ud",
-              trans:"“I besieged and conquered Samaria.”",
-              where:"Annals and display inscriptions of Sargon II, Khorsabad, c. 720–710 BCE",
-              check:"to check" }
+            { orig:"“…eponymy of Nabû-kēnu-uṣur, governor of the city Samaria” (690 BCE).",
+              where:"Sennacherib 230, line 126 (RINAP 3/1); also SAA 6 147–148",
+              check:"the Akkadian signs are not quoted here; translation from the RINAP edition" },
+            { orig:"URU.sa-me-ri-na al-me ak-šud",
+              trans:"“I surrounded (and) conquered the city Samaria … I set a eunuch of mine over them.”",
+              where:"Sargon II 7, line 23 (RINAP 2); the province also in Sargon II 74, iv 37–40, and in the list of provinces SAA 11 2, ii 1" }
           ] },
         { id:"sen701-judah",
           kind:"unit",
@@ -1567,10 +1727,9 @@ window.BORDERS = { eras:[
           status:"anchor",
           shape:"Jerusalem was not taken, and Hezekiah kept his throne. But the low hills (Shephelah), with Lachish, were cut away and given to the Philistine kings loyal to Assyria.",
           anchors:[
-            { orig:"URU.MEŠ-šú ša áš-lu-lu … a-na ᵐmi-ti-in-ti LUGAL URU.as-du-di ᵐpa-di-i LUGAL URU.am-qar-ru-na ù ᵐṣil-EN LUGAL URU.ḫa-zi-ti ad-din",
-              trans:"“His cities which I had plundered I detached from his land and gave to Mitinti, king of Ashdod, Padî, king of Ekron, and Ṣilli-Bēl, king of Gaza.”",
-              where:"Annals of Sennacherib (Taylor Prism), col. iii (RINAP 3/1, Sennacherib 22)",
-              check:"to check" }
+            { orig:"URU.MEŠ-šú ša áš-lu-la ul-tu qé-reb KUR-šú ab-tuq-ma a-na mmi-ti-in-ti LUGAL URU.as-du-di mpa-di-i LUGAL URU.am-qar-ru-na ù mGISSU-EN LUGAL URU.ḫa-zi-ti ad-din-ma ú-ṣa-aḫ-ḫir KUR-su",
+              trans:"“I detached from his land the cities of his that I had plundered and I gave (them) to Mitinti, the king of the city Ashdod, Padî, the king of the city Ekron, and Ṣilli-Bēl, the king of the city Gaza, and (thereby) made his land smaller.” (The text names no towns; that they were the Shephelah, with Lachish, is scholars' inference.)",
+              where:"Annals of Sennacherib, col. iii 30–34 (RINAP 3/1, Sennacherib 22)" }
           ] },
         { id:"sen701-philistia",
           kind:"neighbor",
@@ -1591,8 +1750,14 @@ window.BORDERS = { eras:[
               by:"Assyrian kings" }
           ],
           status:"anchor",
-          shape:"Ashdod, Ekron and Gaza, loyal to Assyria, receive the Judahite towns of the Shephelah.",
+          shape:"Ashdod, Ekron and Gaza (and, in one version, Ashkelon), loyal to Assyria, receive the Judahite towns of the Shephelah.",
           anchors:[
+            { orig:"URU.MEŠ-šú ša áš-lu-la ul-tu qé-reb KUR-šú ab-tuq-ma a-na mmi-ti-in-ti LUGAL URU.as-du-di mpa-di-i LUGAL URU.am-qar-ru-na ù mGISSU-EN LUGAL URU.ḫa-zi-ti ad-din-ma ú-ṣa-aḫ-ḫir KUR-su",
+              trans:"“I detached from his land the cities of his that I had plundered and I gave (them) to Mitinti, the king of the city Ashdod, Padî, the king of the city Ekron, and Ṣilli-Bēl, the king of the city Gaza, and (thereby) made his land smaller.” (The text names no towns; that they were the Shephelah, with Lachish, is scholars' inference.)",
+              where:"Annals of Sennacherib, col. iii 30–34 (RINAP 3/1, Sennacherib 22)" },
+            { orig:"“the king[s of] the cities [Ashdo]d, Ashkelon, Ekron, (and) Gaza”",
+              where:"Sennacherib 46, lines 29–30 (RINAP 3/1)",
+              check:"the Akkadian signs are not quoted here; translation from the RINAP edition" },
             { orig:"KUR.pa-la-as-tú",
               trans:"“…Tyre, Sidon, (Bīt-)Ḫumri (Israel), Edom, (and) Philistia (Palastu), as far as the Great Sea of the Setting Sun.”",
               where:"Calah (Nimrud) slab of Adad-nirari III, lines 12–13, c. 800 BCE. RIMA 3 A.0.104.8 (Grayson)" }
@@ -1617,8 +1782,11 @@ window.BORDERS = { eras:[
               by:"Greeks (later)" }
           ],
           status:"anchor",
-          shape:"Port cities of the northern coast, rich from sea trade. Their land behind the coast is narrow.",
+          shape:"Port cities of the northern coast, rich from sea trade. In 701 BCE Sidon's king ruled a coast reaching south to Akzib and Akko; he fled, and Sennacherib set up a new king.",
           anchors:[
+            { orig:"Lulî, “the king of the city Sidon”, fled; his fortified cities were “Great Sidon, Lesser Sidon, Bīt-Zitti, Ṣarepta, Maḫalliba, Ušû, Akzibu, (and) Acco”. Tu-Baʾlu was put on his throne.",
+              where:"Annals of Sennacherib, col. ii 37–47 (RINAP 3/1, Sennacherib 22)",
+              check:"the Akkadian signs are not quoted here; translation from the RINAP edition" },
             { orig:"KUR.ṣur-ru KUR.ṣi-du-nu",
               trans:"“Tyre, Sidon…”",
               where:"Calah slab of Adad-nirari III, line 12, c. 800 BCE. RIMA 3 A.0.104.8" }
@@ -1639,6 +1807,9 @@ window.BORDERS = { eras:[
           status:"anchor",
           shape:"A small kingdom around Rabbah (today's Amman), at the edge of the desert.",
           anchors:[
+            { orig:"“Būdi-il of the land Bīt-Ammon, Kammūsu-nadbi of the land Moab, Aya-rāmu of the land Edom” brought gifts.",
+              where:"Annals of Sennacherib, col. ii 50–57 (RINAP 3/1, Sennacherib 22)",
+              check:"the Akkadian signs are not quoted here; translation from the RINAP edition" },
             { orig:"šá ᵐba-aʾ-sa DUMU ru-ḫu-bi KUR.a-ma-na-a-a",
               trans:"“…troops of Baʾsa of Bīt-Ruḫubi, of the land Ammon.”",
               where:"Kurkh Monolith of Shalmaneser III, col. ii 94–95, 853 BCE. RIMA 3 A.0.102.2 (Grayson)" }
@@ -1659,6 +1830,9 @@ window.BORDERS = { eras:[
           status:"anchor",
           shape:"East of the Dead Sea, between the Zered and, after Mesha's wars, north past the Arnon to Medeba. The northern edge is drawn where Mesha says he took it.",
           anchors:[
+            { orig:"“Būdi-il of the land Bīt-Ammon, Kammūsu-nadbi of the land Moab, Aya-rāmu of the land Edom” brought gifts.",
+              where:"Annals of Sennacherib, col. ii 50–57 (RINAP 3/1, Sennacherib 22)",
+              check:"the Akkadian signs are not quoted here; translation from the RINAP edition" },
             { orig:"אנך·משע·בן·כמש[ית]·מלך·מאב·הדיבני",
               trans:"“I am Mesha, son of Kemosh[-yat], king of Moab, the Dibonite.”",
               where:"Mesha Stele, line 1 (Louvre AO 5066), c. 840 BCE. Cooke (1903), no. 1. Brackets = restored" }
@@ -1684,6 +1858,9 @@ window.BORDERS = { eras:[
           status:"anchor",
           shape:"The highlands south of the Dead Sea and east of the Arava, with the copper mines of the Arava. Whether Edom or Judah held the Negev edge changed over time.",
           anchors:[
+            { orig:"“Būdi-il of the land Bīt-Ammon, Kammūsu-nadbi of the land Moab, Aya-rāmu of the land Edom” brought gifts.",
+              where:"Annals of Sennacherib, col. ii 50–57 (RINAP 3/1, Sennacherib 22)",
+              check:"the Akkadian signs are not quoted here; translation from the RINAP edition" },
             { orig:"KUR.ú-du-mu",
               trans:"“…(Bīt-)Ḫumri, Edom, Philistia…”",
               where:"Calah slab of Adad-nirari III, line 12, c. 800 BCE. RIMA 3 A.0.104.8" }
@@ -1703,20 +1880,29 @@ window.BORDERS = { eras:[
       removal:{ who:"Judahites: the king, nobles, craftsmen and much of Jerusalem's people",
         by:"Nebuchadnezzar II of Babylon",
         to:"Babylonia (and, after Gedaliah's murder, flight to Egypt)",
-        text:"The sources give different numbers. Kings speaks of 10,000 (or 8,000) taken in 597; Jeremiah lists three deportations totalling 4,600 people. Many remained in the land. Some fled to Egypt, a forced flight of its own.",
+        text:"The sources give different numbers. Kings speaks of 10,000 taken in 597 (and elsewhere 7,000 fighting men and 1,000 craftsmen); Jeremiah lists three deportations totalling 4,600 people; Josephus gives 10,832 for 597. Many remained in the land. After Gedaliah's murder, “all the people, both small and great” fled to Egypt, in the Bible's words: a forced flight of its own.",
         anchors:[
-          { orig:"iṣ-ṣa-bat URU … LUGAL iṣ-ṣa-bat LUGAL šá ŠÀ-bi-šú ina ŠÀ-bi ip-te-qid",
-            trans:"“He seized the city (of Judah) on the second of Adar and captured the king. He appointed there a king of his own choice.”",
-            where:"Babylonian Chronicle (ABC 5, British Museum 21946), reverse lines 12–13, for 597 BCE",
-            check:"to check" },
-          { orig:"וַיִּשְׂרֹף אֶת־בֵּית־יְהוָה וְאֶת־בֵּית הַמֶּלֶךְ … וְאֵת יֶתֶר הָעָם … הֶגְלָה נְבוּזַרְאֲדָן",
-            trans:"“And he burnt the house of the LORD, and the king's house … and the residue of the people … did Nebuzaradan carry away captive.”",
-            where:"2 Kings 25:9–11",
-            check:"to check" },
-          { orig:"כָּל־נֶפֶשׁ אַרְבַּעַת אֲלָפִים וְשֵׁשׁ מֵאוֹת",
-            trans:"“All the persons were four thousand and six hundred.”",
-            where:"Jeremiah 52:28–30 (three deportations: 3,023, 832, 745)",
-            check:"to check" }
+          { orig:"ina muḫḫi āl ia-a-ḫu-du iddi-ma ina (araḫ)addari ūmu II-KÁM āla iṣ-ṣa-bat šarra ik-ta-šad / šarra šá libbi-šú ina lìb-bi ip-te-qid bi-lat-sa kabittu(tú) il-[qa-am-m]a ana babili(KI) ulterib(ib)",
+            trans:"“…encamped against (i.e. besieged) the city of Judah and on the second day of the month of Adar he seized the city and captured the king. He appointed there a king of his own choice (lit. heart), received its heavy tribute and sent (them) to Babylon.” (Wiseman. The chronicle names no king; the Bible says the king taken in 597 was Jehoiachin.)",
+            where:"Babylonian Chronicle (ABC 5, British Museum 21946), reverse 11–13, for 597 BCE. Wiseman, Chronicles of Chaldaean Kings (1956), pp. 72–73. Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0",
+            img:"https://commons.wikimedia.org/wiki/Special:FilePath/The_cuneiform_inscription_highlights_the_conquest_of_Jerusalem_and_the_surrender_of_Jehoiakim%2C_king_of_Judah%2C_in_597_BCE._From_Babylon%2C_Iraq.jpg?width=640",
+            page:"https://commons.wikimedia.org/wiki/File:The_cuneiform_inscription_highlights_the_conquest_of_Jerusalem_and_the_surrender_of_Jehoiakim%2C_king_of_Judah%2C_in_597_BCE._From_Babylon%2C_Iraq.jpg",
+            credit:"Osama Shukir Muhammed Amin, CC BY-SA 4.0" },
+          { orig:"עֲשֶׂרֶת אֲלָפִים גּוֹלֶה … כׇּל־אַנְשֵׁי הַחַיִל שִׁבְעַת אֲלָפִים וְהֶחָרָשׁ וְהַמַּסְגֵּר אֶלֶף",
+            trans:"“…even ten thousand captives, and all the craftsmen and the smiths … all the men of might, even seven thousand, and the craftsmen and the smiths a thousand.” (597 BCE)",
+            where:"2 Kings 24:14, 24:16" },
+          { orig:"וַיִּשְׂרֹף אֶת־בֵּית־יְהֹוָה וְאֶת־בֵּית הַמֶּלֶךְ … וְאֵת יֶתֶר הָעָם הַנִּשְׁאָרִים בָּעִיר … הֶגְלָה נְבוּזַרְאֲדָן רַב־טַבָּחִים",
+            trans:"“And he burnt the house of the LORD, and the king's house … And the residue of the people that were left in the city … did Nebuzaradan the captain of the guard carry away captive.” (586 BCE)",
+            where:"2 Kings 25:9–11" },
+          { orig:"יְהוּדִים שְׁלֹשֶׁת אֲלָפִים וְעֶשְׂרִים וּשְׁלֹשָׁה … נֶפֶשׁ שְׁמֹנֶה מֵאוֹת שְׁלֹשִׁים וּשְׁנָיִם … נֶפֶשׁ שְׁבַע מֵאוֹת אַרְבָּעִים וַחֲמִשָּׁה כׇּל־נֶפֶשׁ אַרְבַּעַת אֲלָפִים וְשֵׁשׁ מֵאוֹת",
+            trans:"Three deportations, in Nebuchadrezzar's years 7, 18 and 23: “three thousand Jews and twenty and three … eight hundred thirty and two persons … seven hundred forty and five persons; all the persons were four thousand and six hundred.”",
+            where:"Jeremiah 52:28–30" },
+          { orig:"ἦσαν δὲ οὗτοι πάντες εἰς μυρίους ὀκτακοσίους τριακονταδύο",
+            trans:"“…and these were in all 10,832.” (597 BCE)",
+            where:"Josephus, Jewish Antiquities 10.101 (Niese); translation by our researcher" },
+          { orig:"וַיָּקֻמוּ כׇל־הָעָם מִקָּטֹן וְעַד־גָּדוֹל … וַיָּבֹאוּ מִצְרָיִם כִּי יָרְאוּ מִפְּנֵי כַשְׂדִּים",
+            trans:"“And all the people, both small and great … arose, and came to Egypt; for they were afraid of the Chaldeans.” (Jeremiah 43:7: “and they came even to Tahpanhes”.)",
+            where:"2 Kings 25:26" }
         ] },
       features:[
         { id:"bab586-wash",
@@ -1731,11 +1917,20 @@ window.BORDERS = { eras:[
             { n:"Babylon",
               t:"itself",
               orig:"Bābili",
-              by:"the Neo-Babylonian kings" }
+              by:"the Neo-Babylonian kings" },
+            { n:"Akkad",
+              t:"Babylon",
+              orig:"māt Akkadi",
+              by:"the Babylonian chronicles (“the king of Akkad”)" }
           ],
           status:"consensus",
           shape:"Babylon has taken over Assyria's western lands.",
-          anchors:[] },
+          anchors:[
+            { orig:"At that time Nebuchadrezzar conquered the whole area of the Ḫatti-country.",
+              trans:"(Wiseman's translation; Ḫatti-land = Syria and the Levant.)",
+              where:"Babylonian Chronicle (BM 21946), obverse 8. Wiseman (1956), pp. 68–69",
+              check:"Akkadian not given here" }
+          ] },
         { id:"bab586-judah",
           kind:"unit",
           color:"#b0623a",
@@ -1750,12 +1945,16 @@ window.BORDERS = { eras:[
               by:"the Bible" },
             { n:"Yaḫudu",
               t:"Babylon",
-              orig:"KUR.ia-a-ḫu-du",
-              by:"Babylonian scribes" }
+              orig:"āl ia-a-ḫu-du (“the city of Judah”)",
+              by:"the Babylonian Chronicle" }
           ],
           status:"consensus",
           shape:"With Jerusalem destroyed, the poor of the land who remained were governed by Gedaliah from Mizpah, north of Jerusalem, as a Babylonian province. After Gedaliah was murdered, many fled to Egypt.",
-          anchors:[],
+          anchors:[
+            { orig:"וְהָעָם הַנִּשְׁאָר בְּאֶרֶץ יְהוּדָה … וַיַּפְקֵד עֲלֵיהֶם אֶת־גְּדַלְיָהוּ … וַיָּבֹאוּ אֶל־גְּדַלְיָהוּ הַמִּצְפָּה",
+              trans:"“And as for the people that were left in the land of Judah … even over them he made Gedaliah … governor … they came to Gedaliah to Mizpah.”",
+              where:"2 Kings 25:22–23" }
+          ],
           future:"Anchor: 2 Kings 25:22–26 or Jeremiah 40–43 on Gedaliah at Mizpah and the flight to Egypt." },
         { id:"bab586-edom",
           kind:"neighbor",
@@ -1773,7 +1972,12 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"With Judah broken, Edomites move into the southern hills and the Negev, the later Idumea.",
-          anchors:[] },
+          anchors:[
+            { orig:"אֶת־שְׁנֵי הַגּוֹיִם וְאֶת־שְׁתֵּי הָאֲרָצוֹת לִי תִהְיֶינָה וִירַשְׁנוּהָ",
+              trans:"Said of Edom (Mount Seir): “These two nations and these two countries shall be mine, and we will possess it.” (A letter from the fort of Arad, no. 24, warns “lest Edom should come there”; its printed text is being checked before it is quoted.)",
+              where:"Ezekiel 35:10" }
+          ],
+          future:"Arad ostracon 24, line 20 (Aharoni 1981): check the printed text (ארמ or אדם) on an authorised copy." },
         { id:"bab586-samerina",
           kind:"unit",
           color:"#7d4b6b",
@@ -1795,10 +1999,12 @@ window.BORDERS = { eras:[
           status:"anchor",
           shape:"The former Assyrian province of Samaria, now under Babylon.",
           anchors:[
-            { orig:"URU.sa-me-ri-na al-me KUR-ud",
-              trans:"“I besieged and conquered Samaria.”",
-              where:"Annals and display inscriptions of Sargon II, Khorsabad, c. 720–710 BCE",
-              check:"to check" }
+            { orig:"URU.sa-me-ri-na al-me ak-šud",
+              trans:"“I surrounded (and) conquered the city Samaria … I set a eunuch of mine over them.”",
+              where:"Sargon II 7, line 23 (RINAP 2); the province also in Sargon II 74, iv 37–40, and in the list of provinces SAA 11 2, ii 1" },
+            { orig:"וַיָּבֹאוּ אֲנָשִׁים מִשְּׁכֶם מִשִּׁלוֹ וּמִשֹּׁמְרוֹן",
+              trans:"“…there came certain men from Shechem, from Shiloh, and from Samaria.” (After 586 BCE; no Babylonian text naming the province has been found.)",
+              where:"Jeremiah 41:5" }
           ] },
         { id:"bab586-magiddu",
           kind:"unit",
@@ -1811,12 +2017,17 @@ window.BORDERS = { eras:[
           names:[
             { n:"Magiddu",
               t:"Assyria",
-              orig:"KUR.ma-gi-du-u",
+              orig:"URU.ma-gi-du-ú",
               by:"Assyrian administration" }
           ],
           status:"consensus",
           shape:"Galilee and the Jezreel valley, taken from Israel and ruled from Megiddo by an Assyrian governor.",
-          anchors:[] },
+          anchors:[
+            { orig:"URU.sa-me-ri-na / URU.di-maš-qa / URU.du-uʾ-ri / URU.ma-gi-du-ú",
+              trans:"“Samaria / Damascus / Dor / Megiddo”, in an Assyrian list of provinces.",
+              where:"SAA 11 2 (“List of Provinces”, Fales and Postgate 1995), col. ii 1–4",
+              check:"the list is undated; that these provinces were set up in 732 BCE is scholars' inference" }
+          ] },
         { id:"bab586-duru",
           kind:"unit",
           color:"#7d4b6b",
@@ -1828,12 +2039,17 @@ window.BORDERS = { eras:[
           names:[
             { n:"Duʾru",
               t:"Assyria",
-              orig:"KUR.du-ʾu-ru",
+              orig:"URU.du-uʾ-ri · URU.du-uʾ-ru",
               by:"Assyrian administration" }
           ],
           status:"consensus",
           shape:"The coastal plain of Sharon, ruled from Dor.",
-          anchors:[] },
+          anchors:[
+            { orig:"URU.sa-me-ri-na / URU.di-maš-qa / URU.du-uʾ-ri / URU.ma-gi-du-ú",
+              trans:"“Samaria / Damascus / Dor / Megiddo”, in an Assyrian list of provinces.",
+              where:"SAA 11 2 (“List of Provinces”, Fales and Postgate 1995), col. ii 1–4",
+              check:"the list is undated; that these provinces were set up in 732 BCE is scholars' inference" }
+          ] },
         { id:"bab586-philistia",
           kind:"neighbor",
           color:"#8a6fa8",
@@ -1853,8 +2069,11 @@ window.BORDERS = { eras:[
               by:"Assyrian kings" }
           ],
           status:"anchor",
-          shape:"Babylon destroyed Ashkelon in 604 BCE and deported its king; the Philistine cities never recovered as kingdoms.",
+          shape:"Babylon took Ashkelon in 604 BCE, captured its king and turned the city into ruins; the Philistine cities never recovered as kingdoms.",
           anchors:[
+            { orig:"a-na (āl)iš?-qi?-il-lu-nu illik-ma … iṣ-ṣa-bat-su / šarra-šú ik-ta-šad … / āla ana tili u kar-me ut-tir",
+              trans:"“He marched to the city of Askelon and captured it in the month of Kislev. He captured its king and plundered it … He turned the city into a mound and heaps of ruins.” (604 BCE; the city's name is read with question marks.)",
+              where:"Babylonian Chronicle (BM 21946), obverse 18–20. Wiseman (1956), pp. 68–69" },
             { orig:"KUR.pa-la-as-tú",
               trans:"“…Tyre, Sidon, (Bīt-)Ḫumri (Israel), Edom, (and) Philistia (Palastu), as far as the Great Sea of the Setting Sun.”",
               where:"Calah (Nimrud) slab of Adad-nirari III, lines 12–13, c. 800 BCE. RIMA 3 A.0.104.8 (Grayson)" }
@@ -1883,7 +2102,13 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"KUR.ṣur-ru KUR.ṣi-du-nu",
               trans:"“Tyre, Sidon…”",
-              where:"Calah slab of Adad-nirari III, line 12, c. 800 BCE. RIMA 3 A.0.104.8" }
+              where:"Calah slab of Adad-nirari III, line 12, c. 800 BCE. RIMA 3 A.0.104.8" },
+            { orig:"אֶל־מֶלֶךְ צֹר וְאֶל־מֶלֶךְ צִידוֹן",
+              trans:"Envoys of “the king of Tyre and the king of Zidon” at Jerusalem under Zedekiah.",
+              where:"Jeremiah 27:3" },
+            { orig:"ἐπʼ Ἰθωβάλου τοῦ βασιλέως ἐπολιόρκησε Ναβουχοδονόσορος τὴν Τύρον ἐπʼ ἔτη δεκατρία",
+              trans:"“In the reign of King Ithobal, Nebuchadnezzar besieged Tyre for thirteen years.” (Citing “the Phoenician records”; compare Ezekiel 29:18.)",
+              where:"Josephus, Against Apion 1.156 (Niese); translation by our researcher" }
           ] },
         { id:"bab586-ammon",
           kind:"neighbor",
@@ -1901,6 +2126,12 @@ window.BORDERS = { eras:[
           status:"anchor",
           shape:"A small kingdom around Rabbah (today's Amman), at the edge of the desert.",
           anchors:[
+            { orig:"אֶל־מֶלֶךְ אֱדוֹם וְאֶל־מֶלֶךְ מוֹאָב וְאֶל־מֶלֶךְ בְּנֵי עַמּוֹן",
+              trans:"Envoys of “the king of Edom, and the king of Moab, and the king of the children of Ammon”.",
+              where:"Jeremiah 27:3" },
+            { orig:"ἐπολέμησε καὶ Μωαβίταις καὶ Ἀμμανίταις",
+              trans:"“He made war on both the Moabites and the Ammonites” (Nebuchadnezzar's 23rd year).",
+              where:"Josephus, Jewish Antiquities 10.181 (Niese); translation by our researcher" },
             { orig:"šá ᵐba-aʾ-sa DUMU ru-ḫu-bi KUR.a-ma-na-a-a",
               trans:"“…troops of Baʾsa of Bīt-Ruḫubi, of the land Ammon.”",
               where:"Kurkh Monolith of Shalmaneser III, col. ii 94–95, 853 BCE. RIMA 3 A.0.102.2 (Grayson)" }
@@ -1921,6 +2152,12 @@ window.BORDERS = { eras:[
           status:"anchor",
           shape:"East of the Dead Sea, between the Zered and, after Mesha's wars, north past the Arnon to Medeba. The northern edge is drawn where Mesha says he took it.",
           anchors:[
+            { orig:"אֶל־מֶלֶךְ אֱדוֹם וְאֶל־מֶלֶךְ מוֹאָב וְאֶל־מֶלֶךְ בְּנֵי עַמּוֹן",
+              trans:"Envoys of “the king of Edom, and the king of Moab, and the king of the children of Ammon”.",
+              where:"Jeremiah 27:3" },
+            { orig:"ἐπολέμησε καὶ Μωαβίταις καὶ Ἀμμανίταις",
+              trans:"“He made war on both the Moabites and the Ammonites” (Nebuchadnezzar's 23rd year).",
+              where:"Josephus, Jewish Antiquities 10.181 (Niese); translation by our researcher" },
             { orig:"אנך·משע·בן·כמש[ית]·מלך·מאב·הדיבני",
               trans:"“I am Mesha, son of Kemosh[-yat], king of Moab, the Dibonite.”",
               where:"Mesha Stele, line 1 (Louvre AO 5066), c. 840 BCE. Cooke (1903), no. 1. Brackets = restored" }
