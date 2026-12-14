@@ -4718,7 +4718,7 @@ window.BORDERS = { eras:[
         ] } },
     { id:"jer638",
       tick:"Jerusalem surrenders",
-      year:"c. 637/638",
+      year:"c. 636–638",
       title:"Jerusalem surrenders to the caliph Umar",
       note:"After a long siege, Jerusalem surrendered on terms, by most accounts to the caliph Umar in person, through the Patriarch Sophronius; the sources date it from 636 to 638. Al-Ṭabarī preserves an assurance of safety for the city's Christians, with a clause that no Jews shall live with them; how much of its wording is authentic is debated. The Christian writer Sebeos tells that Jews, for a time with the conquerors' help, set up a place of prayer on the Temple site and were then pushed out of it; later Jewish sources tell of Jewish families allowed back into the city. The details are debated.",
       features:[
@@ -4834,7 +4834,8 @@ window.BORDERS = { eras:[
               where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 138.13–14; Theophanes, de Boor p. 339.32–33" }
           ] }
       ],
-      cityHead:"Places" },
+      cityHead:"Places",
+      y:637 },
     { id:"cae640",
       tick:"Caesarea falls",
       year:"640/641",
