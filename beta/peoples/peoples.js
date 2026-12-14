@@ -328,8 +328,8 @@ window.PEOPLES = [
   todo:["The last dated mention of Ammonites as a people after Nehemiah (e.g. 1 Maccabees 5:6, if it counts as evidence for its own time).","Their own name on Ammonite seals and the Tell Siran bottle: quote from an edition.","1 Maccabees 5:6–8 (Judas against the sons of Ammon): quote.","Justin Martyr, Dialogue 119, on Ammonites in his own day: check.","A population estimate."] },
 
 /* ======================================================================= */
-{ id:"phoenicians", name:"Phoenicians", era:"Ancient", color:"#7d6f9a",
-  lede:"The port peoples of Tyre and Sidon, who also lived along the coast of this land: at Akhziv and Akko in the Iron Age, and from Dor to Jaffa when the Persian king gave that coast to Sidon. They never called themselves Phoenicians: that is the Greeks' word. First pass, from sources already on the atlas; more research is under way.",
+{ id:"phoenicians", name:"Coastal Canaanites (“Phoenicians”)", era:"Ancient", color:"#7d6f9a",
+  lede:"The port peoples of Tyre and Sidon, who also lived along the coast of this land: at Akhziv and Akko in the Iron Age, and from Dor to Jaffa when the Persian king gave that coast to Sidon. “Phoenicians” is the Greeks' word for them; in their own writing they are Sidonians and Tyrians, and the Bible calls them the same. Whether they were a people apart, or the coastal part of one continuous Canaanite population that Greek traders gave a name of its own, is an open question shown here as such. This entry will become part of a single Canaanite line once that is researched. First pass, from sources already on the atlas; more research is under way.",
   domain:[-1200, 400],
   presence:[[-1150,0],[-1000,0.45],[-800,0.8],[-450,1],[-250,0.75],[-50,0.35],[150,0.1],[250,0]],
   nameLives:{ from:250, to:400, label:"“Phoenice” lives on as a Roman province name" },
@@ -370,7 +370,7 @@ window.PEOPLES = [
       towns:[["Tyre",[35.195,33.271]],["Sidon",[35.371,33.563]],["Akko",[35.069,32.921]],["Dor",[34.915,32.617]],["Jaffa",[34.752,32.054]]] }
   ],
   related:[{ t:"Main map: the Persian period (the Phoenician coast)", href:"../merged/#persian" }],
-  todo:["Maresha's “Sidonians” (Hellenistic tomb inscription): quote.","Did they call themselves Canaanites? (coins of Laodicea; Augustine): check.","The last Phoenician inscriptions on the coast of the land.","A population estimate for the coastal towns."] },
+  todo:["Phoenician or Canaanite? Quote each scholarly view in its own words (e.g. J. Quinn, In Search of the Phoenicians, 2018, and her critics).","Maresha's “Sidonians” (Hellenistic tomb inscription): quote.","Did they call themselves Canaanites? (coins of Laodicea; Augustine): check.","The last Phoenician inscriptions on the coast of the land.","A population estimate for the coastal towns."] },
 
 /* ======================================================================= */
 { id:"circassians", name:"Circassians", era:"Modern", color:"#3f7a6a",
@@ -458,7 +458,7 @@ window.PEOPLES = [
 
 // Peoples on Zev's list not yet worked through. Shown as rows with no band, so nothing is drawn before it is researched.
 window.PEOPLES_NEXT = [
-  { name:"Canaanites / Amorites", era:"Bronze Age", hint:"The peoples of the land writ large in the Bronze Age. Names used by outsiders (Mesopotamia, Egypt) and in the Bible; what they called themselves is the open question." },
+  { name:"Canaanites / Amorites", era:"Bronze Age → Iron Age", hint:"The peoples of the land writ large. Names used by outsiders (Mesopotamia, Egypt) and in the Bible; what they called themselves is the open question. Planned as one line running on into the Iron Age coast, where the Greeks called them Phoenicians; scholars who see the Phoenicians as a culture of their own will be quoted beside those who do not." },
   { name:"Hurrians", era:"Bronze Age", hint:"Hurrian names among the land's rulers in the Amarna letters, and Egypt's name Ḫurru for the land. To check: the archaeological and genetic evidence for people of Caucasus-related ancestry in the Bronze Age, and whether it continues into the Iron Age." },
   { name:"Israelites", era:"Iron Age", hint:"Held for careful work. An identity that more than one later people claims: both Judeans and Samaritans consider themselves Israel." },
   { name:"Judeans / Jews", era:"Iron Age → today", hint:"Held for careful work. Overlaps with Israelites; when “Judean” becomes “Jew” is argued among scholars." },
