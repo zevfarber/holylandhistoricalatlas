@@ -379,7 +379,7 @@ function startMap(){
       // leader lines from a name to a thin area it sits beside
       map.addSource(e.id + "-leads", {type:"geojson", data:{type:"FeatureCollection", features: e.features.filter(f => f._lead).map(f => ({type:"Feature", properties:{}, geometry:{type:"LineString", coordinates:f._lead}}))}});
       map.addLayer({id: e.id + "-lead", type:"line", source: e.id + "-leads", paint:{"line-opacity":0, "line-opacity-transition":T, "line-color":"#3b3a36", "line-width":1.2, "line-dasharray":[1, 1.5]}});
-      add("-sel", "line", ["==", ["get","id"], ""], {"line-color":"#2e4a7a", "line-width":2.5, "line-dasharray":[2, 1.5]});
+      add("-sel", "line", ["==", ["get","id"], ""], {"line-color":"#c0392b", "line-width":3, "line-blur":0.5});   // the clicked area: a plain red outline, so it is not mistaken for a kind of border
     });
 
     // Clicks: the smallest kind of thing under the pointer wins (a city over a kingdom over an empire).
