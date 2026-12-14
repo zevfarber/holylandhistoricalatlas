@@ -2882,7 +2882,7 @@ window.BORDERS = { eras:[
           kind:"wash",
           color:"#8b3a3a",
           edge:"soft",
-          ring:[[32.6,34.45],[37.45,34.45],[37.45,28.85],[32.6,28.85]],
+          ring:[[33.75,31.2],[34.25,31.2],[34.62,31.08],[35,30.92],[35.46,31.15],[35.62,31.5],[35.95,31.5],[36.45,31.6],[37.45,31.6],[37.45,34.45],[34.6,34.45],[34.3,33.2],[33.9,32.2],[33.4,31.5]],
           label:{ at:[36.95,33.95] },
           title:"The Seleucid kingdom",
           names:[
@@ -2890,7 +2890,7 @@ window.BORDERS = { eras:[
               by:"Seleucid administration (the province's name)" }
           ],
           status:"consensus",
-          shape:"The whole land, now ruled from Antioch.",
+          shape:"The whole land, now ruled from Antioch: coele-Syria and Phoenicia south to the Egyptian border at Rhinocorura (el-Arish), with Syria to the north and east. Not Egypt or Sinai (still Ptolemaic), and not the desert south and east of the Dead Sea, where the Nabataeans ranged. Rough: the kingdom reached far beyond this map, to Mesopotamia and Iran.",
           anchors:[
             { orig:"Ἀπολλώνιον Θρασαίου, τὸν … Κοίλης Συρίας καὶ Φοινίκης στρατηγόν",
               trans:"“Apollonius son of Thrasaeus, the governor of Coele-Syria and Phoenicia” (2 Maccabees 4:4 has the words the other way round). (translation by our researcher)",
@@ -2928,7 +2928,7 @@ window.BORDERS = { eras:[
           kind:"wash",
           color:"#8b3a3a",
           edge:"soft",
-          ring:[[32.6,34.45],[37.45,34.45],[37.45,28.85],[32.6,28.85]],
+          ring:[[33.75,31.2],[34.25,31.2],[34.62,31.08],[35,30.92],[35.46,31.15],[35.62,31.5],[35.95,31.5],[36.45,31.6],[37.45,31.6],[37.45,34.45],[34.6,34.45],[34.3,33.2],[33.9,32.2],[33.4,31.5]],
           label:{ at:[36.95,33.95] },
           title:"The Seleucid kingdom, weakening",
           names:[
@@ -2936,7 +2936,7 @@ window.BORDERS = { eras:[
               by:"after their founder" }
           ],
           status:"consensus",
-          shape:"Still the overlords on paper, but divided by civil wars.",
+          shape:"Still the overlords on paper, but divided by civil wars. Coele-Syria and Phoenicia south to the Egyptian border at Rhinocorura (el-Arish), with Syria to the north and east. Not Egypt or Sinai (still Ptolemaic), and not the desert south and east of the Dead Sea, where the Nabataeans ranged. Rough: the kingdom reached far beyond this map, to Mesopotamia and Iran.",
           anchors:[
             { orig:"Ὑμεῖς κατακρατεῖτε τῆς Ἰόππης καὶ Γαζαρηνῶν καὶ τῆς ἄκρας ἐν Ἰερουσαλήμ, πόλεις τῆς βασιλείας μου",
               trans:"Antiochus VII to Simon: “You hold Joppa and Gazara and the citadel in Jerusalem, cities of my kingdom.” (translation by our researcher)",
