@@ -143,7 +143,7 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 </footer>
 </div>
 
-<script src="peoples.js?v=3"></script>
+<script src="peoples.js?v=4"></script>
 <script>
 (function(){
 "use strict";
@@ -244,8 +244,8 @@ function marker(svg, ev, x, y, r){
 
 /* ---------- one people ---------- */
 function anchorHTML(a){
-  const sci = a.kind === "science";
-  return `<div class="anchor${sci ? " sci" : ""}"><p class="label">${sci ? "Scientific evidence" : "Anchor"}</p>
+  const sci = a.kind === "science", trad = a.kind === "tradition";
+  return `<div class="anchor${sci ? " sci" : ""}"><p class="label">${sci ? "Scientific evidence" : trad ? "Later tradition · used only as an end-point" : "Anchor"}</p>
     <p class="o"${dirA(a.orig)}>${esc(a.orig)}</p>${a.trans ? `<p class="t">${esc(a.trans)}</p>` : ""}
     <div class="w">${esc(a.where)}${a.check ? ` · <span class="chk">${esc(a.check)}</span>` : ""}</div></div>`;
 }

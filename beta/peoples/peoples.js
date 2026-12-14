@@ -253,8 +253,9 @@ window.PEOPLES = [
       { y:-800, label:"Iron Age", value:"No estimate found yet", status:"none", how:"Surveys of the Kerak plateau counted sites; a population figure from them is still to find.", source:"To research (asked of our researcher)" }
     ],
     ending:{ status:"anchor",
-      text:"A fade with no event. Moab stops being a kingdom under Babylon in the 6th century BCE. In the 5th century Moabites are still named as a people, among the foreign wives of Judah's men. That is the last dated mention found so far; how long a Moabite identity lasted after it is not known. In their land, Arabs and then Nabataeans followed. Later texts that speak of Moabites (in the Bible's laws, or in rabbinic debate) are not evidence that a Moabite people still existed then.",
+      text:"A fade with no event. Moab stops being a kingdom under Babylon in the 6th century BCE. In the 5th century Moabites are still named as a people, among the foreign wives of Judah's men. That is the last dated mention found so far; how long a Moabite identity lasted after it is not known. In their land, Arabs and then Nabataeans followed. By about 100 CE they were certainly gone: the rabbis of that time debate when they disappeared (see the end-point below).",
       anchors:[
+        { orig:"בּוֹ בַיּוֹם בָּא יְהוּדָה גֵּר עַמּוֹנִי … וְכִי עַמּוֹנִים וּמוֹאָבִים בִּמְקוֹמָן הֵן?", trans:"“On that day Judah, an Ammonite convert, came … But are the Ammonites and Moabites still in their own territory?” Used here ONLY as an end-point: the rabbis debate a theory of when these peoples vanished, which shows that by their time no Ammonites or Moabites were around as a people. Their explanation (Sennacherib “mingled all the nations”) is legend, not evidence.", where:"Mishnah Yadayim 4:4 (compiled c. 200 CE; the debate is set in the time of Rabban Gamaliel and Rabbi Joshua, c. 100 CE). Hebrew: Kehati edition; translation J. Kulp (Mishnah Yadayim, Mishnah Yomit), via Sefaria", kind:"tradition" },
         { orig:"גַּם בַּיָּמִים הָהֵם רָאִיתִי אֶת־הַיְּהוּדִים הֹשִׁיבוּ נָשִׁים אַשְׁדֳּדִיּוֹת עַמֳּנִיּוֹת מוֹאֲבִיּוֹת", trans:"“In those days also saw I the Jews that had married women of Ashdod, of Ammon, and of Moab.”", where:"Nehemiah 13:23 (c. 430 BCE). Hebrew (Miqra according to the Masorah, qere) and JPS 1917, via Sefaria" },
       ],
       views:[] }
@@ -262,7 +263,8 @@ window.PEOPLES = [
   events:[
     { y:-840, label:"Mesha's stele", kind:"event", status:"anchor", text:"Mesha, king of Moab, tells his wars with Israel in his own words." },
     { y:-734, label:"Assyrian tribute", kind:"event", status:"anchor", text:"Salamanu of Moab pays tribute to Tiglath-pileser III." },
-    { y:-430, label:"Moabite wives", kind:"event", status:"anchor", text:"Nehemiah 13:23 still names Moabites as a people." }
+    { y:-430, label:"Moabite wives", kind:"event", status:"anchor", text:"Nehemiah 13:23 still names Moabites as a people." },
+    { y:100, label:"Gone by now (end-point)", kind:"event", status:"anchor", text:"By the time of Rabban Gamaliel (c. 100 CE) the rabbis debate when Ammonites and Moabites disappeared (Mishnah Yadayim 4:4): no later than this, they were not around as peoples. The passage's own explanation is legend." }
   ],
   places:[
     { label:"c. 840 BCE", y:-840, status:"anchor", note:"Mesha's Moab, from the Zered north past the Arnon to Medeba.",
@@ -300,8 +302,9 @@ window.PEOPLES = [
       { y:-700, label:"Iron Age", value:"No estimate found yet", status:"none", how:"", source:"To research (asked of our researcher)" }
     ],
     ending:{ status:"anchor",
-      text:"No end event. The kingdom passes under Babylon; Tobiah “the Ammonite” is a power in Nehemiah's day, and his family still holds the Ammanitis under the Ptolemies, though by then “Ammanitis” is the name of a district, not proof of an Ammonite people. The last dated mention of Ammonites as a people found so far is Nehemiah's. The city becomes Greek Philadelphia, but the old name survives: Amman. Later texts that speak of Ammonites (the Bible's laws, rabbinic debate) are not evidence that the people still existed then.",
+      text:"No end event. The kingdom passes under Babylon; Tobiah “the Ammonite” is a power in Nehemiah's day, and his family still holds the Ammanitis under the Ptolemies, though by then “Ammanitis” is the name of a district, not proof of an Ammonite people. The last dated mention of Ammonites as a people found so far is Nehemiah's. The city becomes Greek Philadelphia, but the old name survives: Amman. By about 100 CE they were certainly gone: the rabbis of that time debate when they disappeared (see the end-point below).",
       anchors:[
+        { orig:"בּוֹ בַיּוֹם בָּא יְהוּדָה גֵּר עַמּוֹנִי … וְכִי עַמּוֹנִים וּמוֹאָבִים בִּמְקוֹמָן הֵן?", trans:"“On that day Judah, an Ammonite convert, came … But are the Ammonites and Moabites still in their own territory?” Used here ONLY as an end-point: the rabbis debate a theory of when these peoples vanished, which shows that by their time no Ammonites or Moabites were around as a people. Their explanation (Sennacherib “mingled all the nations”) is legend, not evidence.", where:"Mishnah Yadayim 4:4 (compiled c. 200 CE; the debate is set in the time of Rabban Gamaliel and Rabbi Joshua, c. 100 CE). Hebrew: Kehati edition; translation J. Kulp (Mishnah Yadayim, Mishnah Yomit), via Sefaria", kind:"tradition" },
         { orig:"גַּם בַּיָּמִים הָהֵם רָאִיתִי אֶת־הַיְּהוּדִים הֹשִׁיבוּ נָשִׁים אַשְׁדֳּדִיּוֹת עַמֳּנִיּוֹת מוֹאֲבִיּוֹת", trans:"“In those days also saw I the Jews that had married women of Ashdod, of Ammon, and of Moab.”", where:"Nehemiah 13:23 (c. 430 BCE). Hebrew (Miqra according to the Masorah, qere) and JPS 1917, via Sefaria" }
       ],
       views:[] }
@@ -310,7 +313,8 @@ window.PEOPLES = [
     { y:-853, label:"Ammon against Assyria", kind:"event", status:"anchor", text:"Shalmaneser III's Kurkh Monolith: troops of Ammon at Qarqar." },
     { y:-734, label:"Assyrian tribute", kind:"event", status:"anchor", text:"Sanipu of Bit-Ammon pays tribute to Tiglath-pileser III." },
     { y:-445, label:"Tobiah the Ammonite", kind:"event", status:"anchor", text:"Nehemiah's rival (Nehemiah 2:19)." },
-    { y:-259, label:"Ammanitis under the Ptolemies", kind:"event", status:"anchor", text:"Zenon papyri: Toubias' cavalry settlers in the Ammanitis." }
+    { y:-259, label:"Ammanitis under the Ptolemies", kind:"event", status:"anchor", text:"Zenon papyri: Toubias' cavalry settlers in the Ammanitis." },
+    { y:100, label:"Gone by now (end-point)", kind:"event", status:"anchor", text:"By the time of Rabban Gamaliel (c. 100 CE) the rabbis debate when Ammonites and Moabites disappeared (Mishnah Yadayim 4:4): no later than this, they were not around as peoples. The passage's own explanation is legend." }
   ],
   places:[
     { label:"c. 734 BCE", y:-734, status:"anchor", note:"The kingdom around Rabbah (Amman).",
