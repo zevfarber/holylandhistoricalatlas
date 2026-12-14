@@ -15,7 +15,13 @@ function blob(lon, lat, rx, ry){
 // An event stop (a removal) can reuse the map of another era: copy its areas under new ids.
 ERAS.forEach(e => { if (e.same){ const t = ERAS.find(x => x.id === e.same);
   e.features = JSON.parse(JSON.stringify(t.features)).map(f => Object.assign(f, {id: e.id + "~" + f.id})); } });
+// An area in many pieces (e.g. Areas A and B) gives parts:[ring, ring, ...]; ring is then its first piece.
+const RINGS = f => f.parts || [f.ring];
+const fixRing = r => { r = r.map(([x, y]) => [x === 32.6 ? 30.2 : x === 37.45 ? 40.0 : x, y === 28.85 ? 27.0 : y === 34.45 ? 36.6 : y]);
+  if (r[0][0] !== r[r.length-1][0] || r[0][1] !== r[r.length-1][1]) r.push(r[0]); return r; };
+ERAS.forEach(e => e.features.forEach(f => { if (f.parts){ f.parts = f.parts.map(fixRing); f.ring = f.parts[0]; } }));
 ERAS.forEach(e => e.features.forEach(f => {
+  if (f.parts) return;
   if (f.blob){ f.ring = blob(...f.blob); f.label = f.label || {at:[f.blob[0], f.blob[1]], cls:"city"}; }
   f.ring = f.ring.map(([x, y]) => [x === 32.6 ? 30.2 : x === 37.45 ? 40.0 : x, y === 28.85 ? 27.0 : y === 34.45 ? 36.6 : y]);   // only the exact frame-edge values stretch past the frame
   const r = f.ring; if (r[0][0] !== r[r.length-1][0] || r[0][1] !== r[r.length-1][1]) r.push(r[0]);
@@ -117,8 +123,8 @@ function pad(){
 }
 function bbox(fs){
   let b = [180, 90, -180, -90];
-  const edge = ([x, y]) => x <= 31.4 || x >= 37.45 || y <= 28.0 || y >= 34.45;   // points that only stretch an area off the map
-  fs.forEach(f => f.ring.forEach(([x, y]) => { if (fs.length > 1 && edge([x, y])) return; b[0] = Math.min(b[0], x); b[1] = Math.min(b[1], y); b[2] = Math.max(b[2], x); b[3] = Math.max(b[3], y); }));
+  const edge = ([x, y]) => x <= 31.4 || x >= 39.35 || y <= 28.0 || y >= 34.45;   // points that only stretch an area off the map
+  fs.forEach(f => RINGS(f).flat().forEach(([x, y]) => { if (fs.length > 1 && edge([x, y])) return; b[0] = Math.min(b[0], x); b[1] = Math.min(b[1], y); b[2] = Math.max(b[2], x); b[3] = Math.max(b[3], y); }));
   return [[Math.max(b[0], 30.3), Math.max(b[1], 27.3)], [Math.min(b[2], 41.7), Math.min(b[3], 36.7)]];
 }
 function frame(fs, mz){
@@ -212,8 +218,7 @@ function paintEra(e){
     const g = c.getContext("2d"), blur = km / KM;
     if (hasFilter) g.filter = `blur(${(blur / 2).toFixed(1)}px)`;
     fs.forEach(f => {
-      g.beginPath(); f.ring.forEach((p, i) => { const [x, y] = px(p); i ? g.lineTo(x, y) : g.moveTo(x, y); });
-      g.closePath(); g.fillStyle = f.color;
+      g.beginPath(); RINGS(f).forEach(r => { r.forEach((p, i) => { const [x, y] = px(p); i ? g.lineTo(x, y) : g.moveTo(x, y); }); g.closePath(); }); g.fillStyle = f.color;
       if (f.kind === "wash"){
         // An empire: a faint fill, plus a broad band along its edge so its reach stands out.
         g.globalAlpha = .55; g.fill(); g.globalAlpha = 1;
@@ -227,7 +232,7 @@ function paintEra(e){
   const nb = e.features.filter(f => f.kind === "neighbor" && f.edge === "firm");
   if (nb.length){
     o.globalAlpha = .38;
-    nb.forEach(f => { o.beginPath(); f.ring.forEach((p, i) => { const [x, y] = px(p); i ? o.lineTo(x, y) : o.moveTo(x, y); }); o.closePath(); o.fillStyle = f.color; o.fill(); });
+    nb.forEach(f => { o.beginPath(); RINGS(f).forEach(r => { r.forEach((p, i) => { const [x, y] = px(p); i ? o.lineTo(x, y) : o.moveTo(x, y); }); o.closePath(); }); o.fillStyle = f.color; o.fill(); });
   }
   // Nothing on this map has an edge out here: fade every colour out in a wide oval around the land,
   // so no area ends in a straight or square cut.
@@ -302,20 +307,20 @@ function startMap(){
 
     ERAS.forEach(e => {
       map.addSource(e.id, {type:"geojson", data:{type:"FeatureCollection", features: e.features.map(f => ({
-        type:"Feature", properties:{id:f.id, kind:f.kind, edge:f.edge, color:f.color}, geometry:{type:"Polygon", coordinates:[f.ring]}}))}});
+        type:"Feature", properties:{id:f.id, kind:f.kind, edge:f.edge, color:f.color}, geometry: f.parts ? {type:"MultiPolygon", coordinates: f.parts.map(r => [r])} : {type:"Polygon", coordinates:[f.ring]}}))}});
       // Firm lines: drop the segments that only run along the edge of the drawing (they are not borders).
-      const outer = ([x, y]) => x <= 31.4 || x >= 37.45 || y <= 28.0 || y >= 34.45;
+      const outer = ([x, y]) => x <= 31.4 || x >= 39.35 || y <= 28.0 || y >= 34.45;
       const lines = [];
-      e.features.filter(f => f.edge === "firm").forEach(f => {
+      e.features.filter(f => f.edge === "firm").forEach(f => RINGS(f).forEach(ring => {
         let cur = [];
-        for (let i = 1; i < f.ring.length; i++){
-          const a = f.ring[i - 1], b = f.ring[i];
+        for (let i = 1; i < ring.length; i++){
+          const a = ring[i - 1], b = ring[i];
           if (outer(a) && outer(b)){ if (cur.length > 1) lines.push(cur); cur = []; continue; }
           if (!cur.length) cur.push(a);
           cur.push(b);
         }
         if (cur.length > 1) lines.push(cur);
-      });
+      }));
       map.addSource(e.id + "-lines", {type:"geojson", data:{type:"FeatureCollection", features: lines.map(l => ({type:"Feature", properties:{}, geometry:{type:"LineString", coordinates:l}}))}});
       const kindIs = k => ["match", ["get","kind"], k, true, false];
       const add = (id, type, filter, paint) => map.addLayer({id: e.id + id, type, source: e.id, filter, paint:
