@@ -458,6 +458,13 @@ window.PEOPLES = [
 
 // Peoples on Zev's list not yet worked through. Shown as rows with no band, so nothing is drawn before it is researched.
 window.PEOPLES_NEXT = [
+  { name:"Canaanites / Amorites", era:"Bronze Age", hint:"The peoples of the land writ large in the Bronze Age. Names used by outsiders (Mesopotamia, Egypt) and in the Bible; what they called themselves is the open question." },
+  { name:"Hurrians", era:"Bronze Age", hint:"Hurrian names among the land's rulers in the Amarna letters, and Egypt's name Ḫurru for the land. To check: the archaeological and genetic evidence for people of Caucasus-related ancestry in the Bronze Age, and whether it continues into the Iron Age." },
+  { name:"Israelites", era:"Iron Age", hint:"Held for careful work. An identity that more than one later people claims: both Judeans and Samaritans consider themselves Israel." },
+  { name:"Judeans / Jews", era:"Iron Age → today", hint:"Held for careful work. Overlaps with Israelites; when “Judean” becomes “Jew” is argued among scholars." },
+  { name:"Samaritans", era:"Persian period → today", hint:"Held for careful work. They call themselves Israelites and “keepers” (Shamerim); others named them after Samaria. Still here." },
   { name:"Greeks of the classical period", era:"Classical", hint:"Settlers and soldiers versus local people who took up Greek ways: who counts as a Greek? Research under way." },
+  { name:"Nabataeans", era:"Classical", hint:"Arab traders and herders with a kingdom at Petra; nbṭw in their own inscriptions. The question: are they distinct from the later Arabs of the land, or the same people under an older name?" },
+  { name:"Arabs", era:"Antiquity → today", hint:"Held for careful work. What they have called themselves in each period, and when “Palestinian” comes to mark them off from other Arabs. That last question has its own research track, and nothing on it appears here before it is reviewed." },
   { name:"Druze", era:"Medieval → today", hint:"A closed community since c. 1043 CE; call themselves al-Muwaḥḥidūn. When they reached Galilee, the Carmel and the Golan. Research under way (the Carmel villages are already on the main map at Daliyat al-Karmil)." }
 ];
