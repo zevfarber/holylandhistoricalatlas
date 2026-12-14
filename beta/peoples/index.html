@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Peoples of the land: beta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<style>
+:root{--paper:#f2e9d6;--ink:#2c2924;--ink-soft:#6b6253;--accent:#2e4a7a;--panel:#fbf7ee;--rule:rgba(44,41,36,.16);--warn:#8a4b14;--rem:#8a2f2f;
+  --display:"Spectral",Georgia,"Times New Roman",serif;--body:"Figtree","Segoe UI",system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 18px 60px}
+a{color:var(--accent)}
+header h1{font-family:var(--display);font-weight:600;font-size:34px;line-height:1.15;margin:6px 0 4px}
+header .tri{color:var(--ink-soft);font-size:16px}
+.back{font-size:13.5px}
+.panel{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:12px 16px;margin:16px 0;font-size:14px}
+.panel p{margin:0 0 8px}.panel p:last-child{margin:0}
+h2{font-family:var(--display);font-weight:600;font-size:24px;margin:30px 0 8px}
+h3{font-family:var(--display);font-weight:600;font-size:18px;margin:0 0 4px}
+details.method{background:var(--panel);border:1px solid var(--rule);border-radius:6px;margin:16px 0}
+details.method>summary{cursor:pointer;padding:10px 16px;font-weight:600;font-size:14.5px;list-style:none}
+details.method>summary::before{content:"▸ ";color:var(--accent)}
+details.method[open]>summary::before{content:"▾ "}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:10px;padding:0 16px 14px}
+.mcard{border:1px solid var(--rule);border-radius:5px;padding:10px 12px;background:#fff8;font-size:13.5px}
+.mcard h4{margin:0 0 4px;font-size:14px}
+.mcard p{margin:0 0 6px}.mcard p:last-child{margin:0}
+.mcard .lab{font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-soft);font-weight:600}
+.chip{display:inline-block;font-size:11.5px;font-weight:600;letter-spacing:.03em;padding:2px 9px;border-radius:999px;border:1px dashed var(--ink-soft);color:var(--ink-soft);white-space:nowrap}
+.chip.ach{border:1px solid var(--accent);color:var(--accent)}
+.chip.est{border:1px solid #5d6b3a;color:#5d6b3a}
+.chip.anc{border:1px solid var(--warn);color:var(--warn)}
+.chip.none{border:1px dotted var(--ink-soft);color:var(--ink-soft);font-weight:500}
+.chip.rem{border:1px solid var(--rem);background:var(--rem);color:#fff}
+.chip.end{border:1px solid var(--ink);color:var(--ink)}
+/* overview */
+.ov{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:10px 6px 4px;margin:12px 0}
+.ov>svg{display:block;width:100%;height:auto;font-family:var(--body)}
+.ov .row{cursor:pointer}
+.ov .row:hover .rlab{text-decoration:underline}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12.5px;color:var(--ink-soft);padding:4px 12px 8px;align-items:center}
+.legend svg{vertical-align:middle}
+/* a people */
+section.people{border-top:2px solid var(--rule);margin-top:34px;padding-top:6px;scroll-margin-top:10px}
+section.people h2{margin:14px 0 2px;font-size:28px}
+.lede{font-size:15.5px;max-width:780px;margin:4px 0 8px}
+.band{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:8px 6px 4px;margin:10px 0}
+.band svg{display:block;width:100%;height:auto;font-family:var(--body)}
+.band .ev{cursor:pointer}
+.evbox{font-size:13.5px;padding:6px 12px 8px;min-height:2.2em;color:var(--ink)}
+.evbox .y{font-weight:600;font-variant-numeric:tabular-nums}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:820px){.grid2{grid-template-columns:1fr}}
+.q{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:12px 14px;font-size:14px}
+.q .qh{display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin-bottom:4px}
+.q .qh h3{font-size:17px}
+.q p{margin:4px 0}
+.q.wide{grid-column:1/-1}
+.names{display:flex;flex-direction:column;gap:6px;margin-top:6px}
+.nm{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.nm .n{font-family:var(--display);font-size:16px;font-weight:600}
+.nm .o{font-family:var(--display);color:var(--ink-soft)}
+.nm .by{font-size:12.5px;color:var(--ink-soft)}
+.nm .by b{color:var(--ink);font-weight:600}
+.nm.own .n{color:var(--accent)}
+.anchor{margin-top:8px;padding:8px 10px;border-left:3px solid var(--accent);background:rgba(46,74,122,.05);border-radius:0 4px 4px 0;font-size:13.5px}
+.anchor.sci{border-left-color:#5d6b3a;background:rgba(93,107,58,.06)}
+.anchor .label{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);font-weight:600;margin:0 0 3px}
+.anchor .o{font-family:var(--display);font-size:15.5px;margin:0}
+.anchor .t{margin:2px 0 0}
+.anchor .w{font-size:12.5px;color:var(--ink-soft);margin-top:3px}
+.anchor .chk{font-size:11.5px;color:var(--warn);font-weight:600}
+details.more{margin-top:6px;font-size:13px}
+details.more summary{cursor:pointer;color:var(--accent);font-weight:600}
+table.pop{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:6px}
+table.pop th{text-align:left;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);font-weight:600;border-bottom:1px solid var(--rule);padding:4px 6px}
+table.pop td{border-bottom:1px solid var(--rule);padding:6px;vertical-align:top}
+table.pop td.v{font-weight:600}
+table.pop .src{font-size:12.5px;color:var(--ink-soft)}
+.views{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin-top:8px}
+.view{border:1px solid var(--rule);border-radius:5px;padding:8px 10px;background:#fff8;font-size:13.5px}
+.view b{display:block;font-size:12.5px;color:var(--ink-soft);margin-bottom:2px}
+.mapwrap{position:relative;height:360px;border:1px solid var(--rule);border-radius:6px;overflow:hidden;background:#e6dcc4}
+.mapwrap .m{position:absolute;inset:0}
+.snaps{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 6px}
+.snaps button{font:600 12.5px var(--body);padding:3px 11px;border-radius:999px;border:1.5px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer}
+.snaps button.on{background:var(--accent);color:#fff}
+.snapnote{font-size:13.5px;margin:4px 0 0;min-height:1.5em}
+.town{display:flex;align-items:center;gap:4px;font-size:12px;font-weight:600;color:var(--ink);text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 2px #fff;white-space:nowrap;pointer-events:none}
+.town i{width:7px;height:7px;border-radius:50%;background:var(--ink);border:1.5px solid #fff;display:inline-block;flex:none}
+.todo{font-size:13px;color:var(--ink-soft);background:rgba(44,41,36,.05);border-radius:5px;padding:8px 12px;margin-top:12px}
+.todo ul{margin:4px 0 0;padding-left:18px}
+.related{font-size:13.5px;margin-top:8px}
+.next{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.next .card{background:var(--panel);border:1px dashed var(--rule);border-radius:6px;padding:10px 12px;font-size:13.5px}
+.next .card b{font-family:var(--display);font-size:16px}
+footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid var(--rule);padding-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="back" href="../merged/">← Back to the beta map</a>
+  <h1>Peoples of the land</h1>
+  <div class="tri">When they came, what they called themselves, where they lived, how many they were, and how they ended</div>
+</header>
+
+<div class="panel">
+  <p><b>Beta, and on its own for now.</b> This page tries out how the atlas will trace a people through time. It is not on the map yet: once the shape is right, it will be joined to the map the way the cities and the borders were.</p>
+  <p>Three examples from different eras are worked through below: the <b>Philistines</b> and the <b>Edomites / Idumeans</b> (ancient) and the <b>Circassians</b> (modern). The rest of the list follows once the method is settled.</p>
+  <p><b>How to read the bands.</b> A band shows how clearly our sources show a people as a <i>distinct group</i> in the land, not how many they were. Short of an expulsion, peoples rarely end on a date: they thin out, mix and change names, so the band fades. A dotted line after a band means the <i>name</i> lived on after the people.</p>
+</div>
+
+<details class="method" id="method">
+  <summary>How we trace a people: the method (five questions)</summary>
+  <div class="mgrid" id="mgrid"></div>
+</details>
+
+<h2>All peoples, one time line</h2>
+<div class="ov"><svg id="ov" viewBox="0 0 1000 200" role="img" aria-label="Peoples on one time line"></svg>
+  <div class="legend">
+    <span><svg width="46" height="12"><defs><linearGradient id="lg1"><stop offset="0" stop-color="#7a6a55" stop-opacity="0"/><stop offset=".5" stop-color="#7a6a55" stop-opacity=".85"/><stop offset="1" stop-color="#7a6a55" stop-opacity=".1"/></linearGradient></defs><rect width="46" height="12" rx="3" fill="url(#lg1)"/></svg> a people, fading in and out</span>
+    <span><svg width="40" height="12"><line x1="2" y1="6" x2="38" y2="6" stroke="#7a6a55" stroke-width="2" stroke-dasharray="2 4" stroke-linecap="round"/></svg> only the name lives on</span>
+    <span><svg width="14" height="14"><path d="M7 1 L13 7 L7 13 L1 7 Z" fill="#8a2f2f"/></svg> removal stop on the main map</span>
+    <span><svg width="14" height="14"><circle cx="7" cy="7" r="4.5" fill="#fff" stroke="#2c2924" stroke-width="1.6"/></svg> arrival or event</span>
+    <span>Grey rows: on the list, not yet researched (nothing is drawn before it is).</span>
+  </div>
+</div>
+
+<main id="peoples"></main>
+
+<h2>Next on the list</h2>
+<div class="next" id="next"></div>
+
+<footer>
+  This is an early beta. Quotes marked <span style="color:var(--warn);font-weight:600">in orange</span> still need checking against the published edition. If you see a problem, know a better source, or want to help, write to <a href="mailto:connect@holylandhistoricalatlas.org">connect@holylandhistoricalatlas.org</a>.
+</footer>
+</div>
+
+<script src="peoples.js?v=1"></script>
+<script>
+(function(){
+"use strict";
+const P = window.PEOPLES, NEXT = window.PEOPLES_NEXT || [];
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const dirA = s => /[֐-ۿ]/.test(s) ? ' dir="auto"' : '';
+const yr = y => y < 0 ? `${-y} BCE` : (y < 1000 ? `${y} CE` : `${y}`);
+const cyr = y => (Math.abs(y) % 50 === 0 || y > 1800) ? yr(y) : "c. " + yr(y);
+const $ = id => document.getElementById(id);
+const SVGNS = "http://www.w3.org/2000/svg";
+
+const STATUS = {
+  anchor:   ["ach", "Anchor"],
+  consensus:["",    "Scholarly consensus · anchor to come"],
+  general:  ["",    "General knowledge · anchor to come"],
+  estimate: ["est", "Scholar's estimate"],
+  ancient:  ["anc", "Ancient writer's figure"],
+  none:     ["none","Nothing found yet"],
+  thin:     ["none","Thin evidence"],
+  "to quote":["none","Their words still to quote"]
+};
+const chip = st => { const s = STATUS[st]; return s ? `<span class="chip ${s[0]}">${s[1]}</span>` : ""; };
+const ENDS = { merged:"Merged", expelled:"Expelled", left:"Left", here:"Still here" };
+
+/* ---------- the method ---------- */
+const METHOD = [
+  ["1 · When did they come?", "A first mention in a dated source (an inscription, a letter, a chronicle), and the first archaeological sign of a new way of life. Where the two disagree, both are shown.", "The arrival is a fade-in on the band, as wide as our uncertainty. A people who did not “come” from anywhere in our sources (like Edom) is said so plainly.", "Reading a later legend of origins back as history. Treating the first mention as the first presence."],
+  ["2 · What did they call themselves?", "Their own writing: inscriptions, seals, letters, coins, later their own books. Then every name others gave them, each tagged by who used it (a neighbour, an empire, the Bible, Greek writers, scholars).", "Their own name first, in blue; the others below, each with its user. Where no own name survives, we say so rather than borrow an outsider's.", "Assuming a people had one name for itself. Many named themselves by city or tribe; the “people” name is often an outsider's."],
+  ["3 · Where did they live?", "Excavated settlements with their material culture; place lists in texts; later, censuses and travellers' counts by village.", "Soft areas on a small map, one snapshot per period, with their main towns. The edges are blurred on purpose.", "Drawing pottery as people: a style can spread without its makers."],
+  ["4 · How many were they?", "Only a published estimate with its source and method, or a count from a census or an eyewitness. Ancient writers' figures are shown as what they are.", "A table of numbers by date, each with who made it and how. A range where scholars differ; “nothing found yet” where nobody has published one.", "Ancient numbers taken at face value; one scholar's guess shown as fact."],
+  ["5 · How did they end?", "The last dated mention as a group; signs of mixing (names, language, DNA where it exists); and every expulsion, flight or ban.", "One of: still here · merged (into whom) · left · expelled, or a mix. The band fades for mixing; an expulsion is a removal stop and links to the main map. Where the sources disagree, each speaks in its own words.", "Writing the end as a single date when it was a long fading; or the opposite, hiding an expulsion inside a fade."]
+];
+$("mgrid").innerHTML = METHOD.map(([h, ev, show, trap]) => `<div class="mcard"><h4>${h}</h4>
+  <p><span class="lab">What counts as evidence</span><br>${esc(ev)}</p>
+  <p><span class="lab">How it is shown</span><br>${esc(show)}</p>
+  <p><span class="lab">The trap</span><br>${esc(trap)}</p></div>`).join("") +
+  `<div class="mcard"><h4>The same rules as the rest of the atlas</h4>
+  <p>An <b>Anchor</b> is the primary evidence itself: an exact quote with a translation, or an image. Scholarship is the “read more” layer. A date that is not rounded must be anchored. Where sources disagree, each side speaks in its own words and the atlas takes no side. Only the core claims (they were here, then, there) need anchors.</p></div>`;
+
+/* ---------- drawing a band ---------- */
+let gid = 0;
+function el(tag, attrs, parent){ const e = document.createElementNS(SVGNS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+function levelAt(p, y){
+  const k = p.presence; if (y <= k[0][0]) return k[0][1]; if (y >= k[k.length-1][0]) return k[k.length-1][1];
+  for (let i = 1; i < k.length; i++) if (y <= k[i][0]){ const [a, la] = k[i-1], [b, lb] = k[i]; return la + (lb - la) * (y - a) / (b - a); }
+  return 0;
+}
+// Draw the presence band of p between years d0..d1 mapped onto x0..x1 at y, height h.
+function drawBand(svg, defs, p, X, d0, d1, y, h, opt){
+  const id = "g" + (gid++), g = el("linearGradient", {id, x1:X(d0), x2:X(d1), y1:0, y2:0, gradientUnits:"userSpaceOnUse"}, defs);
+  const stops = p.presence.filter(([t]) => t >= d0 && t <= d1).map(([t, l]) => [t, l]);
+  [d0, d1].forEach(t => { if (!stops.some(s => s[0] === t)) stops.push([t, levelAt(p, t)]); });
+  stops.sort((a, b) => a[0] - b[0]).forEach(([t, l]) => el("stop", {offset:((t - d0) / (d1 - d0)).toFixed(4), "stop-color":p.color, "stop-opacity":(l * .88).toFixed(3)}, g));
+  const a = Math.max(d0, p.presence[0][0]), b = Math.min(d1, p.presence[p.presence.length-1][0]);
+  if (b > a) el("rect", {x:X(a), y, width:Math.max(1.5, X(b) - X(a)), height:h, rx:Math.min(4, h/3), fill:`url(#${id})`}, svg);
+  if (p.nameLives){
+    const s = Math.max(d0, p.nameLives.from), e = Math.min(d1, p.nameLives.to);
+    if (e > s) el("line", {x1:X(s), x2:X(e), y1:y + h/2, y2:y + h/2, stroke:p.color, "stroke-width":2.2, "stroke-dasharray":"2 5", "stroke-linecap":"round", opacity:.8}, svg);
+  }
+}
+function axis(svg, X, d0, d1, y, step, top){
+  el("line", {x1:X(d0), x2:X(d1), y1:y, y2:y, stroke:"#2c2924", "stroke-opacity":.25}, svg);
+  const first = Math.ceil(d0 / step) * step;
+  for (let t = first; t <= d1; t += step){
+    el("line", {x1:X(t), x2:X(t), y1:top, y2:y, stroke:"#2c2924", "stroke-opacity":.07}, svg);
+    const tx = el("text", {x:X(t), y:y + 14, "text-anchor":"middle", "font-size":11, fill:"#6b6253"}, svg); tx.textContent = t === 0 ? "1 CE" : yr(t);
+  }
+}
+function marker(svg, ev, x, y, r){
+  if (ev.kind === "removal") return el("path", {d:`M${x} ${y-r-1} L${x+r+1} ${y} L${x} ${y+r+1} L${x-r-1} ${y} Z`, fill:"#8a2f2f"}, svg);
+  if (ev.kind === "outside") return el("circle", {cx:x, cy:y, r:r-.5, fill:"#fff", stroke:"#6b6253", "stroke-width":1.4, "stroke-dasharray":"2 2"}, svg);
+  return el("circle", {cx:x, cy:y, r:r-.5, fill:ev.kind === "arrive" ? "#2c2924" : "#fff", stroke:"#2c2924", "stroke-width":1.6}, svg);
+}
+
+/* ---------- overview ---------- */
+(function overview(){
+  const svg = $("ov"), defs = el("defs", {}, svg);
+  const D0 = -1400, D1 = 2030, L = 190, R = 985, rows = P.length + NEXT.length, RH = 30, top = 8;
+  const H = top + rows * RH + 28; svg.setAttribute("viewBox", `0 0 1000 ${H}`);
+  const X = t => L + (t - D0) / (D1 - D0) * (R - L);
+  axis(svg, X, D0, D1, top + rows * RH + 4, 500, top);
+  P.forEach((p, i) => {
+    const y = top + i * RH, g = el("g", {class:"row"}, svg);
+    g.addEventListener("click", () => document.getElementById(p.id).scrollIntoView({behavior:"smooth"}));
+    el("rect", {x:0, y, width:1000, height:RH, fill:"transparent"}, g);
+    const t = el("text", {x:L - 10, y:y + RH/2 + 4, "text-anchor":"end", "font-size":13.5, "font-weight":600, fill:"#2c2924", class:"rlab"}, g); t.textContent = p.name;
+    drawBand(g, defs, p, X, D0, D1, y + 7, RH - 14);
+    (p.events || []).filter(e => e.kind === "removal").forEach(e => marker(g, e, X(e.y), y + RH/2, 4));
+    const tt = el("title", {}, g); tt.textContent = p.name + ": " + p.ending.label;
+  });
+  NEXT.forEach((n, j) => {
+    const y = top + (P.length + j) * RH;
+    const t = el("text", {x:L - 10, y:y + RH/2 + 4, "text-anchor":"end", "font-size":13.5, fill:"#9a9080"}, svg); t.textContent = n.name;
+    const s = el("text", {x:L + 6, y:y + RH/2 + 4, "font-size":12, "font-style":"italic", fill:"#9a9080"}, svg); s.textContent = "not yet researched";
+  });
+})();
+
+/* ---------- one people ---------- */
+function anchorHTML(a){
+  const sci = a.kind === "science";
+  return `<div class="anchor${sci ? " sci" : ""}"><p class="label">${sci ? "Scientific evidence" : "Anchor"}</p>
+    <p class="o"${dirA(a.orig)}>${esc(a.orig)}</p>${a.trans ? `<p class="t">${esc(a.trans)}</p>` : ""}
+    <div class="w">${esc(a.where)}${a.check ? ` · <span class="chk">${esc(a.check)}</span>` : ""}</div></div>`;
+}
+function anchorsBlock(list, openFirst){
+  if (!list || !list.length) return "";
+  const [first, ...rest] = list;
+  return (openFirst ? anchorHTML(first) : "") + ((openFirst ? rest : list).length ? `<details class="more"><summary>${openFirst ? "More anchors" : "Anchors"} (${(openFirst ? rest : list).length})</summary>${(openFirst ? rest : list).map(anchorHTML).join("")}</details>` : "");
+}
+
+function bandChart(p, host, box){
+  const svg = el("svg", {viewBox:"0 0 1000 150", role:"img", "aria-label":p.name + " over time"}, host), defs = el("defs", {}, svg);
+  const [D0, D1] = p.domain, L = 20, R = 980, X = t => L + (t - D0) / (D1 - D0) * (R - L);
+  const span = D1 - D0, step = span > 1000 ? 200 : span > 400 ? 100 : 25;
+  axis(svg, X, D0, D1, 124, step, 6);
+  drawBand(svg, defs, p, X, D0, D1, 34, 30);
+  (p.phases || []).forEach(ph => {
+    const a = Math.max(D0, ph.from), b = Math.min(D1, ph.to), mid = (X(a) + X(b)) / 2;
+    const t = el("text", {x:mid, y:26, "text-anchor":"middle", "font-size":13, "font-weight":600, fill:"#2c2924"}, svg); t.textContent = ph.label;
+    el("line", {x1:X(a) + 2, x2:X(b) - 2, y1:30, y2:30, stroke:"#2c2924", "stroke-opacity":.25}, svg);
+  });
+  // events: markers on a line below the band, staggered labels shown in the box
+  const evs = (p.events || []).filter(e => e.y >= D0 && e.y <= D1);
+  const show = e => { box.innerHTML = `<span class="y">${esc(cyr(e.y))}</span> · <b>${esc(e.label)}</b> ${chip(e.status)} ${e.kind === "removal" ? '<span class="chip rem">Removal stop</span>' : ""}<br>${esc(e.text)}${e.map ? ` <a href="../merged/#${esc(e.map)}">Open on the main map →</a>` : ""}`; };
+  evs.forEach((e, i) => {
+    const g = el("g", {class:"ev", tabindex:0}, svg), x = X(e.y);
+    el("line", {x1:x, x2:x, y1:66, y2:96, stroke:"#2c2924", "stroke-opacity":.3}, g);
+    el("circle", {cx:x, cy:100, r:11, fill:"transparent"}, g);
+    marker(g, e, x, 100, 5.5);
+    const tt = el("title", {}, g); tt.textContent = cyr(e.y) + ": " + e.label;
+    g.addEventListener("click", () => show(e)); g.addEventListener("mouseenter", () => show(e)); g.addEventListener("focus", () => show(e));
+  });
+  box.innerHTML = `<span style="color:var(--ink-soft)">Point at a mark on the line to read the event.${p.nameLives ? ` The dotted line: ${esc(p.nameLives.label)}.` : ""}</span>`;
+}
+
+function namesHTML(p){
+  const n = p.q.names, own = n.own;
+  let h = `<div class="names"><div class="nm own"><span class="by"><b>Their own name:</b></span> ${chip(own.status)}</div><p style="margin:0">${esc(own.text)}</p>${anchorsBlock(own.anchors, false)}`;
+  h += `<div class="by" style="margin-top:6px"><b>What others called them:</b></div>`;
+  n.others.forEach(o => {
+    h += `<div class="nm"><span class="n">${esc(o.n)}</span>${o.orig ? `<span class="o"${dirA(o.orig)}>${esc(o.orig)}</span>` : ""}<span class="by">used by <b>${esc(o.by)}</b></span> ${chip(o.status)}</div>`;
+    if (o.anchor) h += `<details class="more"><summary>Anchor</summary>${anchorHTML(o.anchor)}</details>`;
+  });
+  return h + `</div>`;
+}
+
+function popHTML(p){
+  const rows = p.q.population.map(r => `<tr><td>${esc(r.label)}</td><td class="v">${esc(r.value)}</td><td>${chip(r.status)}<div class="src">${esc(r.how || "")}</div><div class="src">${esc(r.source)}${r.range ? ` · ${esc(r.range)}` : ""}${r.check ? ` · <span class="chk" style="color:var(--warn);font-weight:600">${esc(r.check)}</span>` : ""}</div></td></tr>`).join("");
+  return `<table class="pop"><thead><tr><th>When</th><th>How many</th><th>Who says so, and how</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+
+function endingHTML(p){
+  const e = p.q.ending;
+  let h = `<p>${esc(e.text)}</p>`;
+  if (e.views && e.views.length) h += `<div class="views">${e.views.map(v => `<div class="view"><b>${esc(v.who)}</b>${esc(v.says)} ${chip(v.status)}</div>`).join("")}</div>`;
+  h += anchorsBlock(e.anchors, false);
+  return h;
+}
+
+function render(p){
+  const s = document.createElement("section"); s.className = "people"; s.id = p.id;
+  s.innerHTML = `<h2>${esc(p.name)}</h2>
+    <div><span class="chip">${esc(p.era)}</span> <span class="chip end">${esc(ENDS[p.ending.type] || "")}</span> <span style="font-size:13px;color:var(--ink-soft)">${esc(p.ending.label)}</span></div>
+    <p class="lede">${esc(p.lede)}</p>
+    <div class="band"><div class="bh"></div><div class="evbox"></div></div>
+    <div class="grid2">
+      <div class="q"><div class="qh"><h3>1 · When did they come?</h3>${chip(p.q.came.status)}</div><p>${esc(p.q.came.text)}</p>${anchorsBlock(p.q.came.anchors, true)}</div>
+      <div class="q"><div class="qh"><h3>2 · What did they call themselves?</h3></div>${namesHTML(p)}</div>
+      <div class="q wide"><div class="qh"><h3>3 · Where did they live?</h3>${chip(p.q.where.status)}</div><p>${esc(p.q.where.text)}</p>
+        <div class="snaps"></div><div class="mapwrap"><div class="m"></div></div><p class="snapnote"></p></div>
+      <div class="q wide"><div class="qh"><h3>4 · How many were they?</h3></div>${popHTML(p)}</div>
+      <div class="q wide"><div class="qh"><h3>5 · How did they end?</h3>${chip(p.q.ending.status)}</div>${endingHTML(p)}</div>
+    </div>
+    <div class="related">${(p.related || []).map(r => `<a href="${esc(r.href)}">${esc(r.t)}</a>`).join(" · ")}</div>
+    ${p.todo && p.todo.length ? `<div class="todo"><b>Still to do</b><ul>${p.todo.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}`;
+  $("peoples").appendChild(s);
+  bandChart(p, s.querySelector(".bh"), s.querySelector(".evbox"));
+  setupMap(p, s);
+}
+
+/* ---------- small maps ---------- */
+const MODERN = /transport|road|rail|street|highway|aeroway|airport|building|boundary|admin|poi|place|housenumber|bridge|tunnel|aerialway|ferry|path|pier|landuse|residential|urban|industrial|commercial|label|shield/i;
+const EXT = {w:33.2, e:37.6, s:28.8, n:34.2}, CW = 1100;
+const my = lat => Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360));
+const CH = Math.round(CW * (my(EXT.n) - my(EXT.s)) / ((EXT.e - EXT.w) * Math.PI / 180));
+const KM = (EXT.e - EXT.w) * 111.32 * Math.cos(31.7 * Math.PI / 180) / CW;
+const px = ([lon, lat]) => [(lon - EXT.w) / (EXT.e - EXT.w) * CW, (my(EXT.n) - my(lat)) / (my(EXT.n) - my(EXT.s)) * CH];
+const hasFilter = (() => { try { const c = document.createElement("canvas").getContext("2d"); c.filter = "blur(2px)"; return c.filter === "blur(2px)"; } catch(e){ return false; } })();
+function paint(canvas, snap, color){
+  const g = canvas.getContext("2d"); g.clearRect(0, 0, CW, CH);
+  const blur = 9 / KM;
+  (snap.areas || []).forEach((ring, i) => {
+    const faint = snap.faint || (snap.faintAreas || []).includes(i);
+    g.save(); if (hasFilter) g.filter = `blur(${(blur / 2).toFixed(1)}px)`;
+    g.globalAlpha = faint ? .28 : .55; g.fillStyle = color; g.beginPath();
+    ring.forEach((p, k) => { const [x, y] = px(p); k ? g.lineTo(x, y) : g.moveTo(x, y); }); g.closePath(); g.fill(); g.restore();
+  });
+}
+function setupMap(p, s){
+  const snaps = s.querySelector(".snaps"), note = s.querySelector(".snapnote"), box = s.querySelector(".m");
+  let map = null, waterId, ready = false, markers = [], cur = 0, started = false;
+  const show = i => {
+    cur = i; [...snaps.children].forEach((b, k) => b.classList.toggle("on", k === i));
+    const sn = p.places[i]; note.innerHTML = `<b>${esc(sn.label)}.</b> ${esc(sn.note)} ${chip(sn.status)}`;
+    if (!map || !ready) return;
+    if (map.getLayer("soft")) map.removeLayer("soft"); if (map.getSource("soft")) map.removeSource("soft");
+    const canvas = document.createElement("canvas"); canvas.width = CW; canvas.height = CH; paint(canvas, sn, p.color);
+    map.addSource("soft", {type:"canvas", canvas, animate:false, coordinates:[[EXT.w, EXT.n], [EXT.e, EXT.n], [EXT.e, EXT.s], [EXT.w, EXT.s]]});
+    map.addLayer({id:"soft", type:"raster", source:"soft", paint:{"raster-opacity":1, "raster-fade-duration":0}}, waterId);
+    markers.forEach(m => m.remove()); markers = (sn.towns || []).map(([n, at]) => {
+      const d = document.createElement("div"); d.className = "town"; d.innerHTML = `<i></i>${esc(n)}`;
+      return new maplibregl.Marker({element:d, anchor:"left", offset:[-4, 0]}).setLngLat(at).addTo(map);
+    });
+    const pts = [].concat(...(sn.areas || []), (sn.towns || []).map(t => t[1]));
+    if (pts.length){ const b = new maplibregl.LngLatBounds(pts[0], pts[0]); pts.forEach(q => b.extend(q)); map.fitBounds(b, {padding:{top:40, bottom:56, left:40, right:130}, maxZoom:9, duration:700}); }
+  };
+  p.places.forEach((sn, i) => { const b = document.createElement("button"); b.textContent = sn.label; b.onclick = () => show(i); snaps.appendChild(b); });
+  show(0);
+  const start = () => {
+    if (started) return; started = true;
+    if (typeof maplibregl === "undefined"){ box.textContent = "The map library did not load."; return; }
+    map = new maplibregl.Map({container:box, style:"https://tiles.stadiamaps.com/styles/stamen_terrain.json", center:[35.2, 31.6], zoom:7, minZoom:5, maxZoom:12, attributionControl:false, cooperativeGestures:true});
+    map.addControl(new maplibregl.AttributionControl({compact:true}), "bottom-right");
+    map.addControl(new maplibregl.NavigationControl({showCompass:false}), "top-right");
+    map.on("load", () => {
+      const layers = map.getStyle().layers;
+      layers.forEach(l => { const sl = l["source-layer"] || ""; if (l.type === "symbol" || MODERN.test(sl) || (l.type !== "raster" && l.type !== "hillshade" && l.type !== "background" && MODERN.test(l.id))) map.setLayoutProperty(l.id, "visibility", "none"); });
+      const water = layers.find(l => /water|ocean|sea/i.test(l["source-layer"] || "") && l.type === "fill") || layers.find(l => /water|ocean/i.test(l.id) && l.type === "fill");
+      waterId = water ? water.id : undefined; ready = true;
+      show(cur);
+    });
+  };
+  if ("IntersectionObserver" in window){ const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)){ start(); io.disconnect(); } }, {rootMargin:"300px"}); io.observe(box); }
+  else start();
+}
+
+P.forEach(render);
+$("next").innerHTML = NEXT.map(n => `<div class="card"><b>${esc(n.name)}</b> <span class="chip">${esc(n.era)}</span><p style="margin:6px 0 0">${esc(n.hint)}</p></div>`).join("");
+if (location.hash){ const t = document.getElementById(location.hash.slice(1)); if (t) setTimeout(() => t.scrollIntoView(), 50); }
+})();
+</script>
+</body>
+</html>
