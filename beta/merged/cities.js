@@ -343,7 +343,18 @@ function update(){
     const k = eraFor(year, stop);
     if (k !== eraIx){ slider.value = k; setEra(k, true); }
     const e = ERAS[eraIx];
-    $("bgera").textContent = "Borders underneath: " + e.tick + " (" + e.year + ").";
+    // what the lines and colours underneath are: no names are drawn on the map inside a city
+    const sw = f => {
+      const st = f.edge === "dashed" || f.edge === "plan" ? `border:2px dashed ${f.color};background:transparent`
+        : f.edge === "dotted" ? `border:2px dotted ${f.color};background:transparent`
+        : f.edge === "firm" ? `border:1.5px solid #3b3a36;background:${f.color}`
+        : `background:${f.color};filter:blur(1.5px);opacity:.8`;
+      return `<span style="display:inline-block;width:14px;height:10px;margin-right:6px;vertical-align:-1px;border-radius:2px;${st}"></span>`;
+    };
+    const keyFs = e.features.filter(f => f.kind === "unit" || f.kind === "wash" || /dashed|dotted|plan/.test(f.edge)).slice(0, 10);
+    $("bgera").innerHTML = "Borders underneath: " + esc(e.tick) + " (" + esc(e.year) + ")." +
+      (keyFs.length ? `<div style="margin-top:6px;line-height:1.55">` + keyFs.map(f => `<div>${sw(f)}${esc(f.title)}</div>`).join("") + `</div>` : "") +
+      (e.debate ? `<div style="margin-top:6px">Debated by historians: “${esc(e.debate.title || "The debate")}” on the whole map gives each view.</div>` : "");
     try { history.replaceState({city: cur.id}, "", "#" + e.id + "/" + cur.id); } catch(err){}
   }
   cs.setAttribute("aria-valuetext", fmtY(year) + ", " + stop.name);
