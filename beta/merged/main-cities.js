@@ -8,7 +8,7 @@ window.MAIN_CITIES = {
   um:        ["jerusalem", "hazor", "megiddo", "gaza", "tyre", "damascus"],
   iron:      ["jerusalem", "lachish", "hazor", "megiddo", "gaza", "ashdod", "tyre", "damascus"],
   dep732:    ["hazor", "megiddo", "damascus", "jerusalem", "gaza", "tyre"],
-  dep720:    ["jerusalem", "megiddo", "lachish", "gaza", "ashdod", "damascus"],
+  dep720:    ["jerusalem", "megiddo", "lachish", "gaza", "ashdod", "damascus", "dor"],
   sen701:    ["lachish", "jerusalem", "ashkelon", "ashdod", "gaza"],
   bab586:    ["jerusalem", "lachish", "bethlehem", "ashkelon", "gaza", "tyre"],
   persian:   ["jerusalem", "gaza", "akko", "jaffa", "tyre", "sidon", "damascus"],
