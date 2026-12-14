@@ -228,12 +228,12 @@ window.PEOPLES = [
 
 /* ======================================================================= */
 { id:"moabites", name:"Moabites", era:"Ancient", color:"#9a8a4e",
-  lede:"The people of the plateau east of the Dead Sea, one of the few who name themselves in a long text of their own, the Mesha stele. Named as a people until the Persian period; by about 100 CE rabbis already argued whether Moabites still existed at all. First pass, from sources already on the atlas; more research is under way.",
+  lede:"The people of the plateau east of the Dead Sea, one of the few who name themselves in a long text of their own, the Mesha stele. The last dated mention of Moabites as a people so far found is Nehemiah's, in the 5th century BCE; after that they fade without an event. First pass, from sources already on the atlas; more research is under way.",
   domain:[-1300, 400],
-  presence:[[-1150,0],[-1000,0.35],[-850,1],[-600,0.9],[-500,0.6],[-430,0.45],[-200,0.15],[100,0.05],[150,0]],
-  nameLives:{ from:150, to:400, label:"“Moabitis” lives on as a district name" },
+  presence:[[-1150,0],[-1000,0.35],[-850,1],[-600,0.9],[-500,0.6],[-430,0.45],[-330,0.12],[-250,0]],
+  nameLives:{ from:-250, to:400, label:"“Moabitis” lives on as a district name" },
   phases:[{from:-1000, to:-200, label:"Moab · Ma'ab · Muʾaba"}],
-  ending:{ type:"merged", label:"Merged into the peoples around them; the date is argued even in antiquity" },
+  ending:{ type:"merged", label:"Merged into the peoples around them" },
   q:{
     came:{ status:"consensus",
       text:"Not a people who came from elsewhere in our sources. A kingdom of Moab appears in the 9th century BCE, in its own king's inscription and in the Bible; earlier Egyptian mentions are still to check. Settled villages spread across the plateau in the Iron Age.",
@@ -253,21 +253,16 @@ window.PEOPLES = [
       { y:-800, label:"Iron Age", value:"No estimate found yet", status:"none", how:"Surveys of the Kerak plateau counted sites; a population figure from them is still to find.", source:"To research (asked of our researcher)" }
     ],
     ending:{ status:"anchor",
-      text:"A fade with no event. Moab stops being a kingdom under Babylon in the 6th century BCE. In the 5th century Moabites are still named as a people, among the foreign wives of Judah's men. By about 100 CE, when a convert asked whether the old ban on Ammonites and Moabites still applied, the rabbis themselves argued whether those peoples still existed, and the majority said they had long been mixed. In their land, Arabs and Nabataeans followed.",
+      text:"A fade with no event. Moab stops being a kingdom under Babylon in the 6th century BCE. In the 5th century Moabites are still named as a people, among the foreign wives of Judah's men. That is the last dated mention found so far; how long a Moabite identity lasted after it is not known. In their land, Arabs and then Nabataeans followed. Later texts that speak of Moabites (in the Bible's laws, or in rabbinic debate) are not evidence that a Moabite people still existed then.",
       anchors:[
         { orig:"גַּם בַּיָּמִים הָהֵם רָאִיתִי אֶת־הַיְּהוּדִים הֹשִׁיבוּ נָשִׁים אַשְׁדֳּדִיּוֹת עַמֳּנִיּוֹת מוֹאֲבִיּוֹת", trans:"“In those days also saw I the Jews that had married women of Ashdod, of Ammon, and of Moab.”", where:"Nehemiah 13:23 (c. 430 BCE). Hebrew (Miqra according to the Masorah, qere) and JPS 1917, via Sefaria" },
-        { orig:"בּוֹ בַיּוֹם בָּא יְהוּדָה גֵּר עַמּוֹנִי … אָמַר לוֹ רַבִּי יְהוֹשֻׁעַ: וְכִי עַמּוֹנִים וּמוֹאָבִים בִּמְקוֹמָן הֵן? כְּבָר עָלָה סַנְחֵרִיב מֶלֶךְ אַשּׁוּר וּבִלְבֵּל אֶת כָּל הָאֻמּוֹת", trans:"“On that day Judah, an Ammonite convert, came … R. Joshua said to him: But are the Ammonites and Moabites still in their own territory? Sanheriv, the king of Assyria, has long since come up and mingled all the nations.” Rabban Gamaliel answered with Jeremiah 49:6: “they have already returned.” The sages sided with R. Joshua.", where:"Mishnah Yadayim 4:4 (compiled c. 200 CE; the debate is set c. 100 CE). Hebrew: Kehati edition; translation J. Kulp (Mishnah Yomit), via Sefaria" }
       ],
-      views:[
-        { who:"Rabbi Joshua (Mishnah Yadayim 4:4)", says:"“Sanheriv, the king of Assyria, has long since come up and mingled all the nations.”", status:"anchor" },
-        { who:"Rabban Gamaliel (same passage)", says:"Jeremiah promised the Ammonites' return: “they have already returned.”", status:"anchor" }
-      ] }
+      views:[] }
   },
   events:[
     { y:-840, label:"Mesha's stele", kind:"event", status:"anchor", text:"Mesha, king of Moab, tells his wars with Israel in his own words." },
     { y:-734, label:"Assyrian tribute", kind:"event", status:"anchor", text:"Salamanu of Moab pays tribute to Tiglath-pileser III." },
-    { y:-430, label:"Moabite wives", kind:"event", status:"anchor", text:"Nehemiah 13:23 still names Moabites as a people." },
-    { y:100, label:"“Are they still in their place?”", kind:"event", status:"anchor", text:"Mishnah Yadayim 4:4: the rabbis argue whether Moabites and Ammonites still exist." }
+    { y:-430, label:"Moabite wives", kind:"event", status:"anchor", text:"Nehemiah 13:23 still names Moabites as a people." }
   ],
   places:[
     { label:"c. 840 BCE", y:-840, status:"anchor", note:"Mesha's Moab, from the Zered north past the Arnon to Medeba.",
@@ -279,11 +274,11 @@ window.PEOPLES = [
 
 /* ======================================================================= */
 { id:"ammonites", name:"Ammonites", era:"Ancient", color:"#7f8a5a",
-  lede:"The people of Rabbah, today's Amman, at the desert's edge. A kingdom under Assyria and Babylon, then a district run by the Tobiad family, Ammanitis, into Greek times. Like the Moabites they fade out without an event. First pass, from sources already on the atlas; more research is under way.",
+  lede:"The people of Rabbah, today's Amman, at the desert's edge. A kingdom under Assyria and Babylon; in Nehemiah's day Tobiah \u201cthe Ammonite\u201d; in Greek times the district keeps the name, Ammanitis. Like the Moabites they fade out without an event. First pass, from sources already on the atlas; more research is under way.",
   domain:[-1100, 400],
-  presence:[[-1050,0],[-950,0.4],[-853,0.9],[-734,1],[-580,0.85],[-445,0.7],[-259,0.5],[-160,0.35],[100,0.1],[180,0]],
-  nameLives:{ from:180, to:400, label:"Ammon lives on in Amman's name; Philadelphia is the city's Greek name" },
-  phases:[{from:-950, to:-300, label:"bn ʿmn · Bīt-Ammon"},{from:-300, to:100, label:"Ammanitis"}],
+  presence:[[-1050,0],[-950,0.4],[-853,0.9],[-734,1],[-580,0.85],[-445,0.7],[-330,0.3],[-200,0.08],[-150,0]],
+  nameLives:{ from:-150, to:400, label:"Ammon lives on in Amman's name; Philadelphia is the city's Greek name" },
+  phases:[{from:-950, to:-300, label:"bn ʿmn · Bīt-Ammon"},{from:-300, to:-150, label:"Ammanitis"}],
   ending:{ type:"merged", label:"Merged into the peoples around them" },
   q:{
     came:{ status:"consensus",
@@ -305,22 +300,17 @@ window.PEOPLES = [
       { y:-700, label:"Iron Age", value:"No estimate found yet", status:"none", how:"", source:"To research (asked of our researcher)" }
     ],
     ending:{ status:"anchor",
-      text:"No end event. The kingdom passes under Babylon; Tobiah “the Ammonite” is a power in Nehemiah's day, and his family still holds the Ammanitis under the Ptolemies. By about 100 CE an “Ammonite convert” stands before the rabbis, and they argue whether Ammonites still exist as a people; the majority say Assyria long ago mixed all the nations. The city becomes Greek Philadelphia, but the old name survives: Amman.",
+      text:"No end event. The kingdom passes under Babylon; Tobiah “the Ammonite” is a power in Nehemiah's day, and his family still holds the Ammanitis under the Ptolemies, though by then “Ammanitis” is the name of a district, not proof of an Ammonite people. The last dated mention of Ammonites as a people found so far is Nehemiah's. The city becomes Greek Philadelphia, but the old name survives: Amman. Later texts that speak of Ammonites (the Bible's laws, rabbinic debate) are not evidence that the people still existed then.",
       anchors:[
-        { orig:"בּוֹ בַיּוֹם בָּא יְהוּדָה גֵּר עַמּוֹנִי … אָמַר לוֹ רַבִּי יְהוֹשֻׁעַ: וְכִי עַמּוֹנִים וּמוֹאָבִים בִּמְקוֹמָן הֵן? כְּבָר עָלָה סַנְחֵרִיב מֶלֶךְ אַשּׁוּר וּבִלְבֵּל אֶת כָּל הָאֻמּוֹת", trans:"“On that day Judah, an Ammonite convert, came … R. Joshua said to him: But are the Ammonites and Moabites still in their own territory? Sanheriv, the king of Assyria, has long since come up and mingled all the nations.” Rabban Gamaliel answered with Jeremiah 49:6: “they have already returned.” The sages sided with R. Joshua.", where:"Mishnah Yadayim 4:4 (compiled c. 200 CE; the debate is set c. 100 CE). Hebrew: Kehati edition; translation J. Kulp (Mishnah Yomit), via Sefaria" },
         { orig:"גַּם בַּיָּמִים הָהֵם רָאִיתִי אֶת־הַיְּהוּדִים הֹשִׁיבוּ נָשִׁים אַשְׁדֳּדִיּוֹת עַמֳּנִיּוֹת מוֹאֲבִיּוֹת", trans:"“In those days also saw I the Jews that had married women of Ashdod, of Ammon, and of Moab.”", where:"Nehemiah 13:23 (c. 430 BCE). Hebrew (Miqra according to the Masorah, qere) and JPS 1917, via Sefaria" }
       ],
-      views:[
-        { who:"Rabbi Joshua (Mishnah Yadayim 4:4)", says:"“Sanheriv, the king of Assyria, has long since come up and mingled all the nations.”", status:"anchor" },
-        { who:"Rabban Gamaliel (same passage)", says:"Jeremiah 49:6 promised “the captivity of the children of Ammon” would return, and “they have already returned”.", status:"anchor" }
-      ] }
+      views:[] }
   },
   events:[
     { y:-853, label:"Ammon against Assyria", kind:"event", status:"anchor", text:"Shalmaneser III's Kurkh Monolith: troops of Ammon at Qarqar." },
     { y:-734, label:"Assyrian tribute", kind:"event", status:"anchor", text:"Sanipu of Bit-Ammon pays tribute to Tiglath-pileser III." },
     { y:-445, label:"Tobiah the Ammonite", kind:"event", status:"anchor", text:"Nehemiah's rival (Nehemiah 2:19)." },
-    { y:-259, label:"Ammanitis under the Ptolemies", kind:"event", status:"anchor", text:"Zenon papyri: Toubias' cavalry settlers in the Ammanitis." },
-    { y:100, label:"An Ammonite convert", kind:"event", status:"anchor", text:"Mishnah Yadayim 4:4: are Ammonites still a people?" }
+    { y:-259, label:"Ammanitis under the Ptolemies", kind:"event", status:"anchor", text:"Zenon papyri: Toubias' cavalry settlers in the Ammanitis." }
   ],
   places:[
     { label:"c. 734 BCE", y:-734, status:"anchor", note:"The kingdom around Rabbah (Amman).",
@@ -331,7 +321,7 @@ window.PEOPLES = [
       towns:[["Philadelphia (Amman)",[35.934,31.954]],["ʿIraq al-Amir",[35.752,31.913]]] }
   ],
   related:[{ t:"Main map: Ammon in the Iron Age", href:"../merged/#iron" }],
-  todo:["Their own name on Ammonite seals and the Tell Siran bottle: quote from an edition.","1 Maccabees 5:6–8 (Judas against the sons of Ammon): quote.","Justin Martyr, Dialogue 119, on Ammonites in his own day: check.","A population estimate."] },
+  todo:["The last dated mention of Ammonites as a people after Nehemiah (e.g. 1 Maccabees 5:6, if it counts as evidence for its own time).","Their own name on Ammonite seals and the Tell Siran bottle: quote from an edition.","1 Maccabees 5:6–8 (Judas against the sons of Ammon): quote.","Justin Martyr, Dialogue 119, on Ammonites in his own day: check.","A population estimate."] },
 
 /* ======================================================================= */
 { id:"phoenicians", name:"Phoenicians", era:"Ancient", color:"#7d6f9a",
