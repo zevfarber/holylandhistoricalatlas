@@ -5669,17 +5669,16 @@ window.BORDERS = { eras:[
       year:"29 Nov 1947",
       title:"The UN partition plan",
       symposium:true,
-      note:"On 29 November 1947 the UN General Assembly recommended ending the British Mandate and dividing Palestine into an Arab state, a Jewish state and an international regime for Jerusalem, joined in an economic union. It was never carried out: the Jewish Agency accepted it, the Arab Higher Committee and the Arab states rejected it, and war followed. The coloured areas are the plan's proposal, not anyone's control on the ground; the real lines came with the 1949 armistice. Each side's own words on the plan are being gathered.",
-      era_anchor:{ orig:"Independent Arab and Jewish States and the Special International Regime for the City of Jerusalem … shall come into existence in Palestine two months after the evacuation of the armed forces of the mandatory Power has been completed but in any case not later than 1 October 1948.",
-        where:"UN General Assembly Resolution 181 (II), 29 November 1947, Part I.A.3",
-        check:"to check" },
+      note:"On 29 November 1947 the UN General Assembly recommended ending the British Mandate and dividing Palestine into an Arab state, a Jewish state and an international regime for Jerusalem, joined in an economic union. It was never carried out: the Jewish Agency accepted it, the Arab Higher Committee and the Arab states rejected it, and war followed. The coloured areas are the plan's proposal, not anyone's control on the ground; the real lines came with the 1949 armistice. Each side's own words on the plan are in the card below.",
+      era_anchor:{ orig:"Independent Arab and Jewish States and the Special International Regime for the City of Jerusalem, set forth in part III of this plan, shall come into existence in Palestine two months after the evacuation of the armed forces of the mandatory Power has been completed but in any case not later than 1 October 1948.",
+        where:"UN General Assembly Resolution 181 (II), 29 November 1947, Part I.A.3 (A/519, p. 133). Adopted by 33 votes to 13, with 10 abstentions" },
       arrows:[],
       features:[
         { id:"pp-j-east",
           kind:"unit",
           color:"#4d78a6",
           edge:"plan",
-          ring:[[35.5,33.09],[35.55,33.25],[35.58,33.28],[35.62,33.25],[35.63,33.1],[35.64,32.95],[35.64,32.88],[35.65,32.82],[35.63,32.72],[35.58,32.68],[35.57,32.62],[35.56,32.42],[35.5,32.4],[35.45,32.48],[35.38,32.52],[35.3,32.6],[35.36,32.66],[35.42,32.72],[35.44,32.82],[35.43,32.95],[35.46,33.05]],
+          ring:[[35.5,33.09],[35.55,33.25],[35.58,33.28],[35.62,33.25],[35.63,33.1],[35.64,32.95],[35.64,32.88],[35.65,32.82],[35.63,32.72],[35.58,32.68],[35.57,32.62],[35.56,32.42],[35.5,32.4],[35.45,32.48],[35.38,32.52],[35.26,32.67],[35.36,32.66],[35.42,32.72],[35.44,32.82],[35.43,32.95],[35.46,33.05]],
           label:{ at:[35.58,32.78] },
           title:"Jewish State (proposed): eastern Galilee and the Jordan valley",
           names:[
@@ -5688,15 +5687,18 @@ window.BORDERS = { eras:[
               by:"UN General Assembly Resolution 181 (II)" }
           ],
           status:"consensus",
-          shape:"One of three parts of the Jewish state proposed by the plan; the parts met the Arab state's parts only at corner points. Drawn by hand after the resolution's map, so the line is approximate. This part held the Hula valley, Safed, Tiberias and the Sea of Galilee, and the Beisan valley.",
-          anchors:[],
+          shape:"One of three parts of the Jewish state proposed by the plan; the three parts touched one another only at two crossing points (near Afula and near Yasur), where the Arab state's parts also touched. Drawn by hand after the resolution's map (Annex A), so the line is approximate. This part held the Hula valley, Safed, Tiberias and the Sea of Galilee, and the Beisan valley up to the crest of the Gilboa.",
+          anchors:[
+            { orig:"The north-eastern sector of the Jewish State (Eastern Galilee) is bounded on the north and west by the Lebanese frontier and on the east by the frontiers of Syria and Transjordan. It includes the whole of the Hula Basin, Lake Tiberias, the whole of the Beisan sub-district, the boundary line being extended to the crest of the Gilboa mountains and the Wadi Malih.",
+              where:"UN General Assembly Resolution 181 (II), 29 November 1947, Part II, B (A/519, p. 146)" }
+          ],
           symposium:true,
           future:"Replace the hand-drawn lines with a trace of the resolution's own map; anchor each side's response in its own words (Jewish Agency; Arab Higher Committee; Arab League cablegram to the UN, 15 May 1948)." },
         { id:"pp-j-coast",
           kind:"unit",
           color:"#4d78a6",
           edge:"plan",
-          ring:[[35.07,32.9],[35.12,32.82],[35.2,32.72],[35.24,32.66],[35.3,32.6],[35.2,32.55],[35.1,32.5],[35.05,32.42],[35.02,32.32],[34.98,32.2],[34.95,32.08],[34.87,32],[34.83,31.9],[34.8,31.78],[34.78,31.72],[34.7,31.76],[34.62,31.82],[34.75,32.15],[34.85,32.45],[34.9,32.65],[34.95,32.82],[35,32.85]],
+          ring:[[35.07,32.9],[35.12,32.82],[35.2,32.72],[35.24,32.66],[35.26,32.67],[35.2,32.55],[35.1,32.5],[35.05,32.42],[35.02,32.32],[34.98,32.2],[34.95,32.08],[34.87,32],[34.83,31.9],[34.8,31.78],[34.74,31.75],[34.7,31.76],[34.62,31.82],[34.75,32.15],[34.85,32.45],[34.9,32.65],[34.95,32.82],[35,32.85]],
           label:{ at:[34.88,32.35] },
           title:"Jewish State (proposed): the coastal plain",
           names:[
@@ -5705,14 +5707,17 @@ window.BORDERS = { eras:[
               by:"UN General Assembly Resolution 181 (II)" }
           ],
           status:"consensus",
-          shape:"One of three parts of the Jewish state proposed by the plan; the parts met the Arab state's parts only at corner points. Drawn by hand after the resolution's map, so the line is approximate. This part ran from Haifa through the western Jezreel valley and down the coast past Tel Aviv, with Jaffa left out as an Arab enclave.",
-          anchors:[],
+          shape:"One of three parts of the Jewish state proposed by the plan; the three parts touched one another only at two crossing points (near Afula and near Yasur), where the Arab state's parts also touched. Drawn by hand after the resolution's map (Annex A), so the line is approximate. This part ran from Haifa through the western Jezreel valley and down the coast past Tel Aviv to between Minat el-Qila and Nabi Yunis, near Isdud, with Jaffa left out as an Arab enclave.",
+          anchors:[
+            { orig:"The Jewish section of the coastal plain extends from a point between Minat el Qila and Nabi Yunis in the Gaza sub-district and includes the towns of Haifa and Tel-Aviv, leaving Jaffa as an enclave of the Arab State.",
+              where:"UN General Assembly Resolution 181 (II), 29 November 1947, Part II, B (A/519, p. 146)" }
+          ],
           symposium:true },
         { id:"pp-j-negev",
           kind:"unit",
           color:"#4d78a6",
           edge:"plan",
-          ring:[[34.78,31.72],[34.82,31.55],[34.88,31.4],[35,31.3],[35.2,31.3],[35.4,31.35],[35.45,31.3],[35.5,31],[35.4,30.85],[35.3,30.6],[35.2,30.35],[35.12,30.1],[35.06,29.9],[34.99,29.55],[34.91,29.49],[34.86,29.65],[34.75,29.95],[34.62,30.25],[34.52,30.5],[34.58,30.6],[34.5,30.9],[34.55,31.05],[34.7,31.2],[34.82,31.18],[34.85,31.25],[34.8,31.35],[34.72,31.45],[34.75,31.6]],
+          ring:[[34.74,31.75],[34.75,31.62],[34.78,31.52],[34.86,31.44],[34.765,31.26],[34.78,31.235],[34.81,31.26],[34.83,31.28],[35.09,31.24],[35.3,31.22],[35.38,31.24],[35.32,31.3],[35.33,31.46],[35.48,31.46],[35.5,31],[35.4,30.85],[35.3,30.6],[35.2,30.35],[35.12,30.1],[35.06,29.9],[34.99,29.55],[34.91,29.49],[34.86,29.65],[34.75,29.95],[34.62,30.25],[34.52,30.5],[34.51,30.55],[34.65,30.6],[34.78,30.7],[34.8,30.8],[34.68,30.9],[34.61,30.89],[34.66,30.95],[34.7,30.98],[34.72,31.03],[34.55,31.12],[34.36,31.23],[34.36,31.31],[34.4,31.34],[34.47,31.47],[34.54,31.54],[34.6,31.62],[34.66,31.7]],
           label:{ at:[34.95,30.65] },
           title:"Jewish State (proposed): the Negev",
           names:[
@@ -5721,14 +5726,17 @@ window.BORDERS = { eras:[
               by:"UN General Assembly Resolution 181 (II)" }
           ],
           status:"consensus",
-          shape:"One of three parts of the Jewish state proposed by the plan; the parts met the Arab state's parts only at corner points. Drawn by hand after the resolution's map, so the line is approximate. Mostly desert, down to the Gulf of Aqaba.",
-          anchors:[],
+          shape:"One of three parts of the Jewish state proposed by the plan; the three parts touched one another only at two crossing points (near Afula and near Yasur), where the Arab state's parts also touched. Drawn by hand after the resolution's map (Annex A), so the line is approximate. The Beersheba sub-district without the town of Beersheba and the Arab strip along the Egyptian border, with the Dead Sea shore up to Ein Gedi; mostly desert, down to the Gulf of Aqaba.",
+          anchors:[
+            { orig:"The Beersheba area comprises the whole of the Beersheba sub-district, including the Negeb and the eastern part of the Gaza sub-district, but excluding the town of Beersheba and those areas described in respect of the Arab State.",
+              where:"UN General Assembly Resolution 181 (II), 29 November 1947, Part II, B (A/519, p. 146)" }
+          ],
           symposium:true },
         { id:"pp-a-galilee",
           kind:"unit",
           color:"#a8743f",
           edge:"plan",
-          ring:[[35.1,33.09],[35.2,33.08],[35.33,33.07],[35.42,33.06],[35.5,33.09],[35.46,33.05],[35.43,32.95],[35.44,32.82],[35.42,32.72],[35.36,32.66],[35.3,32.6],[35.24,32.66],[35.2,32.72],[35.12,32.82],[35.07,32.9],[35,32.92],[35.05,33.09]],
+          ring:[[35.1,33.09],[35.2,33.08],[35.33,33.07],[35.42,33.06],[35.5,33.09],[35.46,33.05],[35.43,32.95],[35.44,32.82],[35.42,32.72],[35.36,32.66],[35.26,32.67],[35.24,32.66],[35.2,32.72],[35.12,32.82],[35.07,32.9],[35,32.92],[35.05,33.09]],
           label:{ at:[35.2,32.97] },
           title:"Arab State (proposed): western Galilee",
           names:[
@@ -5737,14 +5745,17 @@ window.BORDERS = { eras:[
               by:"UN General Assembly Resolution 181 (II)" }
           ],
           status:"consensus",
-          shape:"One of the parts of the Arab state proposed by the plan. Drawn by hand after the resolution's map, so the line is approximate. With Acre and Nazareth.",
-          anchors:[],
+          shape:"One of the parts of the Arab state proposed by the plan; its parts touched one another only at the two crossing points (near Afula and near Yasur). Drawn by hand after the resolution's map (Annex A), so the line is approximate. With Acre and Nazareth.",
+          anchors:[
+            { orig:"The area of the Arab State in Western Galilee is bounded on the west by the Mediterranean and on the north by the frontier of the Lebanon from Ras en Naqura to a point north of Saliha.",
+              where:"UN General Assembly Resolution 181 (II), 29 November 1947, Part II, A (A/519, p. 142)" }
+          ],
           symposium:true },
         { id:"pp-a-hills",
           kind:"unit",
           color:"#a8743f",
           edge:"plan",
-          ring:[[35.3,32.6],[35.38,32.52],[35.45,32.48],[35.5,32.4],[35.56,32.42],[35.57,32.3],[35.55,32],[35.53,31.75],[35.45,31.5],[35.4,31.35],[35.2,31.3],[35,31.3],[34.88,31.4],[34.82,31.55],[34.78,31.72],[34.8,31.78],[34.83,31.9],[34.87,32],[34.95,32.08],[34.98,32.2],[35.02,32.32],[35.05,32.42],[35.1,32.5],[35.2,32.55]],
+          ring:[[35.26,32.67],[35.38,32.52],[35.45,32.48],[35.5,32.4],[35.56,32.42],[35.57,32.3],[35.55,32],[35.53,31.75],[35.48,31.46],[35.33,31.46],[35.32,31.3],[35.38,31.24],[35.3,31.22],[35.09,31.24],[34.83,31.28],[34.81,31.26],[34.78,31.235],[34.765,31.26],[34.86,31.44],[34.78,31.52],[34.75,31.62],[34.74,31.75],[34.8,31.78],[34.83,31.9],[34.87,32],[34.95,32.08],[34.98,32.2],[35.02,32.32],[35.05,32.42],[35.1,32.5],[35.2,32.55]],
           label:{ at:[35.25,32.05] },
           title:"Arab State (proposed): the central hills",
           names:[
@@ -5753,24 +5764,32 @@ window.BORDERS = { eras:[
               by:"UN General Assembly Resolution 181 (II)" }
           ],
           status:"consensus",
-          shape:"One of the parts of the Arab state proposed by the plan. Drawn by hand after the resolution's map, so the line is approximate. The hill country from Jenin to Hebron, with Lydda and Ramla in the plain below.",
-          anchors:[],
+          shape:"One of the parts of the Arab state proposed by the plan; its parts touched one another only at the two crossing points (near Afula and near Yasur). Drawn by hand after the resolution's map (Annex A), so the line is approximate. The hill country from Jenin to Hebron, with Lydda and Ramla in the plain below, and the town of Beersheba, held by a narrow tongue reaching south from the Hebron hills.",
+          anchors:[
+            { orig:"The boundary of the hill country of Samaria and Judea starts on the Jordan River at the Wadi Malih south-east of Beisan … whence it proceeds in a south-westerly direction to a point on the Beersheba-Gaza main road two kilometres to the north-west of the town.",
+              trans:"(The line runs round the town of Beersheba and back to the Beersheba–Hebron road.)",
+              where:"UN General Assembly Resolution 181 (II), 29 November 1947, Part II, A (A/519, pp. 143–145)" }
+          ],
           symposium:true },
         { id:"pp-a-south",
           kind:"unit",
           color:"#a8743f",
           edge:"plan",
-          ring:[[34.62,31.82],[34.7,31.76],[34.78,31.72],[34.75,31.6],[34.72,31.45],[34.8,31.35],[34.85,31.25],[34.82,31.18],[34.7,31.2],[34.55,31.05],[34.5,30.9],[34.58,30.6],[34.52,30.5],[34.43,30.88],[34.33,31.08],[34.27,31.22],[34.22,31.32],[34.37,31.45],[34.5,31.65]],
+          ring:[[34.62,31.82],[34.74,31.75],[34.66,31.7],[34.6,31.62],[34.54,31.54],[34.47,31.47],[34.4,31.34],[34.36,31.31],[34.36,31.23],[34.55,31.12],[34.72,31.03],[34.7,30.98],[34.66,30.95],[34.61,30.89],[34.68,30.9],[34.8,30.8],[34.78,30.7],[34.65,30.6],[34.51,30.55],[34.43,30.88],[34.33,31.08],[34.27,31.22],[34.22,31.32],[34.37,31.45],[34.5,31.65]],
           label:{ at:[34.52,31.3] },
-          title:"Arab State (proposed): the southern coast and Beersheba",
+          title:"Arab State (proposed): the southern coast",
           names:[
             { n:"Arab State",
               t:"the resolution's term",
               by:"UN General Assembly Resolution 181 (II)" }
           ],
           status:"consensus",
-          shape:"One of the parts of the Arab state proposed by the plan. Drawn by hand after the resolution's map, so the line is approximate. The coast from Isdud to Rafah with Gaza, Beersheba, and a strip along the Egyptian border.",
-          anchors:[],
+          shape:"One of the parts of the Arab state proposed by the plan; its parts touched one another only at the two crossing points (near Afula and near Yasur). Drawn by hand after the resolution's map (Annex A), so the line is approximate. The coast from Isdud to Rafah with Gaza, and a strip inland along the Egyptian border as far south as Wadi Lassan, with Subeita (Shivta) and ʿAbda (Avdat).",
+          anchors:[
+            { orig:"…to the point where Wadi Lassan crosses the Egyptian frontier.",
+              trans:"(The end of the Arab coastal section's eastern line, which runs from Beit Hanun south past El Subeita and east of ʿAbda.)",
+              where:"UN General Assembly Resolution 181 (II), 29 November 1947, Part II, A (A/519, p. 145)" }
+          ],
           symposium:true },
         { id:"pp-a-jaffa",
           kind:"unit",
@@ -5786,8 +5805,11 @@ window.BORDERS = { eras:[
               by:"UN General Assembly Resolution 181 (II)" }
           ],
           status:"consensus",
-          shape:"One of the parts of the Arab state proposed by the plan. Drawn by hand after the resolution's map, so the line is approximate. Jaffa, an Arab enclave inside the Jewish state's coastal part.",
-          anchors:[],
+          shape:"One of the parts of the Arab state proposed by the plan; Drawn by hand after the resolution's map (Annex A), so the line is approximate. Jaffa, an Arab enclave inside the Jewish state's coastal part.",
+          anchors:[
+            { orig:"The area of the Arab enclave of Jaffa consists of that part of the town-planning area of Jaffa which lies to the west of the Jewish quarters lying south of Tel-Aviv…",
+              where:"UN General Assembly Resolution 181 (II), 29 November 1947, Part II, A (A/519, pp. 145–146)" }
+          ],
           symposium:true },
         { id:"pp-jlm",
           kind:"unit",
@@ -5803,8 +5825,11 @@ window.BORDERS = { eras:[
               by:"UN General Assembly Resolution 181 (II)" }
           ],
           status:"consensus",
-          shape:"Jerusalem with Bethlehem, Ein Karem, Abu Dis and Shuafat, to be run by the UN Trusteeship Council, belonging to neither state. Drawn by hand, approximate.",
-          anchors:[],
+          shape:"Jerusalem with Bethlehem, Ein Karem and Motsa, Abu Dis and Shuafat, to be run by the UN Trusteeship Council, belonging to neither state. Drawn by hand after the resolution's sketch map (Annex B), approximate.",
+          anchors:[
+            { orig:"The City of Jerusalem shall be established as a corpus separatum under a special international regime and shall be administered by the United Nations. … The City of Jerusalem shall include the present municipality of Jerusalem plus the surrounding villages and towns, the most eastern of which shall be Abu Dis; the most southern, Bethlehem; the most western, Ein Karim (including also the built-up area of Motsa); and the most northern Shu'fat, as indicated on the attached sketch-map (annex B).",
+              where:"UN General Assembly Resolution 181 (II), Part III.A–B (A/519, p. 146)" }
+          ],
           symposium:true },
         { id:"pp-lebanon",
           kind:"neighbor",
@@ -5822,9 +5847,10 @@ window.BORDERS = { eras:[
           status:"anchor",
           shape:"North of the 1923 Mandate line, which the Israel–Lebanon armistice kept.",
           anchors:[
+            { orig:"…the frontier of the Lebanon from Ras en Naqura…",
+              where:"UN General Assembly Resolution 181 (II), 29 November 1947, Part II, A (A/519, p. 142)" },
             { orig:"The Armistice Demarcation Line should follow the international boundary between Lebanon and Palestine.",
-              trans:"",
-              where:"Israel–Lebanon General Armistice Agreement, 23 March 1949, Art. V.1. UN document S/1296" }
+              where:"Israel–Lebanon General Armistice Agreement, 23 March 1949, Art. V.1. UN document S/1296 (later confirmation of the same line)" }
           ] },
         { id:"pp-syria",
           kind:"neighbor",
@@ -5840,11 +5866,12 @@ window.BORDERS = { eras:[
               by:"itself" }
           ],
           status:"anchor",
-          shape:"Including the Golan Heights, held by Syria until June 1967. Along the line with Israel were demilitarised zones (not drawn).",
+          shape:"Including the Golan Heights, held by Syria until June 1967. The line was the Mandate border of 1923.",
           anchors:[
+            { orig:"…the frontiers of Syria and Transjordan.",
+              where:"UN General Assembly Resolution 181 (II), 29 November 1947, Part II, B (A/519, p. 146)" },
             { orig:"…shall follow a line midway between the existing truce lines…",
-              trans:"",
-              where:"Israel–Syria General Armistice Agreement, 20 July 1949, Art. V.3. UN Treaty Series vol. 42, no. 657, p. 332" }
+              where:"Israel–Syria General Armistice Agreement, 20 July 1949, Art. V.3. UN Treaty Series vol. 42, no. 657, p. 332 (later confirmation of the same line)" }
           ] },
         { id:"pp-jordan",
           kind:"neighbor",
@@ -5856,12 +5883,23 @@ window.BORDERS = { eras:[
           title:"Transjordan",
           names:[
             { n:"Hashemite Kingdom of Transjordan",
+              t:"English usage",
+              by:"the UN and Britain, 1947" },
+            { n:"the Hashemite Jordanian Kingdom",
+              t:"its own name",
               orig:"المملكة الأردنية الهاشمية",
-              by:"itself (independent from 1946; “Jordan” came into general use in 1949)" }
+              by:"itself (constitution of 1947)" }
           ],
           status:"anchor",
           shape:"East of the Jordan, the Dead Sea and the Arava, with its port at Aqaba.",
-          anchors:[] },
+          anchors:[
+            { orig:"…the Transjordan frontier in the Dead Sea.",
+              where:"UN General Assembly Resolution 181 (II), 29 November 1947, Part II, A (A/519, p. 145)" },
+            { orig:"المملكة الاردنية الهاشمية دولة مستقلة ذات سيادة، دينها الاسلام",
+              trans:"“The Hashemite Jordanian Kingdom is an independent sovereign state, its religion Islam.”",
+              where:"Constitution of 1947, Art. 2",
+              check:"seen only in a public excerpt of the text" }
+          ] },
         { id:"pp-egypt",
           kind:"neighbor",
           color:"#a6a089",
@@ -5878,9 +5916,10 @@ window.BORDERS = { eras:[
           status:"anchor",
           shape:"The Sinai. The armistice speaks of the “Egypt–Palestine frontier”: the line from Rafah to Taba agreed between the Ottoman Empire and British-run Egypt in 1906.",
           anchors:[
+            { orig:"…the Egyptian frontier…",
+              where:"UN General Assembly Resolution 181 (II), 29 November 1947, Part II, A (A/519, p. 145)" },
             { orig:"The administrative separating line … begins at the point of Ras Taba on the western shore of the Gulf of Akaba … to the Mediterranean Sea, passing over hill of ruins on the sea-shore.",
-              trans:"",
-              where:"Ottoman–Egyptian agreement, Rafah, 1 October 1906, Art. 1 (English version), as quoted in the Taba arbitration award, 1988 (RIAA vol. XX, pp. 18–19)",
+              where:"Ottoman–Egyptian agreement, Rafah, 1 October 1906, Art. 1 (English version), as quoted in the Taba arbitration award, 1988 (RIAA vol. XX, pp. 18–19) (later confirmation of the same line)",
               check:"Ottoman Turkish original not yet seen" }
           ] },
         { id:"pp-saudi",
@@ -5897,13 +5936,48 @@ window.BORDERS = { eras:[
               by:"itself" }
           ],
           status:"anchor",
-          shape:"South-east of Aqaba. Until 1965 the line reached the gulf about two miles south of Aqaba town; a 1965 agreement gave Jordan a longer coast.",
+          shape:"South-east of Aqaba. In 1947 the line reached the gulf about two miles south of Aqaba town; a 1965 agreement later gave Jordan a longer coast.",
           anchors:[
+            { orig:"…a point on the Gulf of Aquaba two miles south of the town of Aquaba.",
+              where:"The line in force before 1965, as described in the US State Department's International Boundary Study no. 60 (Jordan – Saudi Arabia), p. 4",
+              check:"exact treaty wording not seen; the study's description" },
             { orig:"…300 meters to the north of the north-eastern corner of the Durrah Police Post, and thence continues to the sea waters.",
               trans:"The 1965 line, which ended the 1949–65 one drawn here.",
-              where:"Jordan–Saudi Arabia boundary agreement, Amman, 9 August 1965, Art. 1(a). UN Treaty Series vol. 3017, no. 52457 (UN English translation)" }
+              where:"Jordan–Saudi Arabia boundary agreement, Amman, 9 August 1965, Art. 1(a). UN Treaty Series vol. 3017, no. 52457 (UN English translation) (later line, 1965)" }
           ] }
-      ] },
+      ],
+      debate:{ title:"The plan in each side's own words",
+        intro:"How each side answered the plan, in its own words at the time. The autumn 1947 statements of the Jewish Agency and the Arab Higher Committee survive in UN summary records, written in the third person; the 1948 texts are verbatim. The atlas takes no position.",
+        views:[
+          { name:"The Jewish Agency: accepted",
+            holds:"The Jewish Agency said it would recommend accepting partition, while objecting to the territory and constitutional terms; Israel's declaration of independence later invoked the resolution.",
+            quote:[
+              { q:"If that heavy sacrifice was the inescapable condition of a final solution, if it made possible the immediate re-establishment of the Jewish State … then the Jewish Agency was prepared to recommend the acceptance of the partition solution to the supreme organs of the movement, subject to further discussion of constitutional and territorial provisions.",
+                where:"Abba Hillel Silver, UN Ad Hoc Committee on the Palestinian Question, 2 October 1947 (summary record A/AC.14/SR.4, pp. 16–17)" },
+              { q:"ב־29 בנובמבר 1947 קיבלה עצרת האומות המאוחדות החלטה המחייבת הקמת מדינה יהודית בארץ־ישראל … הכרה זו של האומות המאוחדות בזכות העם היהודי להקים את מדינתו אינה ניתנת להפקעה.",
+                where:"Declaration of the Establishment of the State of Israel, 14 May 1948 (Iton Rishmi no. 1, p. 1): “On 29 November 1947 the United Nations Assembly adopted a resolution requiring the establishment of a Jewish state in the Land of Israel; … This recognition by the United Nations of the right of the Jewish people to establish its state is irrevocable.” (translation by our researcher)" }
+            ] },
+          { name:"The Arab Higher Committee: rejected",
+            holds:"The Arab Higher Committee, speaking for the Arabs of Palestine, rejected any partition and refused to recognise the resolution.",
+            quote:[
+              { q:"The Arabs of Palestine were solidly determined to oppose with all the means at their command any scheme which provided for the dissection, segregation or partition of their country or which gave to a minority special and preferential rights or status.",
+                where:"Jamal al-Husseini, UN Ad Hoc Committee, 29 September 1947 (summary record A/AC.14/SR.3, p. 11)" },
+              { q:"ARAB HIGHER COMMITTEE IS DETERMINED PERSIST IN REJECTION PARTITION AND IN REFUSAL RECOGNIZE UNO RESOLUTION THIS RESPECT AND ANYTHING DERIVING THEREFROM.",
+                where:"Telegram of the Arab Higher Committee to the UN Palestine Commission, received 19 January 1948 (A/AC.21/7, p. 3)" }
+            ] },
+          { name:"The Arab states: rejected",
+            holds:"The Arab states voted against the plan and declared they would not be bound by it. On 15 May 1948 the Arab League told the UN why its states were entering Palestine.",
+            quote:[
+              { q:"the Government of Saudi Arabia registers, on this historic occasion, the fact that it does not consider itself bound by the resolution adopted today by the General Assembly.",
+                where:"Amir Faisal (Saudi Arabia), UN General Assembly, 29 November 1947 (A/PV.128, p. 1425)" },
+              { q:"Iraq does not recognize the validity of this decision, will reserve freedom of action towards its implementation",
+                where:"Jamali (Iraq), same meeting (A/PV.128, p. 1427)" },
+              { q:"The Arabs then rejected such a scheme declaring that it was not susceptible of execution by peaceful means and that its imposition by force constituted a threat to peace and security in this area.",
+                where:"Cablegram of the Secretary-General of the Arab League to the UN, 15 May 1948 (S/745, p. 3, para. 9)" }
+            ] }
+        ],
+        evidence:[],
+        hint:"Anchors: each quote is that side's own text, with its UN document number and page. The summaries above the quotes are ours." } },
     { id:"dep1948a",
       kind:"event",
       same:"y1949",
@@ -5911,13 +5985,32 @@ window.BORDERS = { eras:[
       year:"1947–1949",
       symposium:true,
       title:"Arabs of the areas that became Israel leave their homes",
-      note:"During the fighting of 1947–49, Arab inhabitants of the towns and villages in the areas that became Israel left or were driven from their homes, and were not allowed to return after the war. What the events are called, and what those names meant at the time and later, differ from side to side and have changed over time; that history is being researched and will appear here, anchored, in each side's own words. The map shows the lines that followed.",
+      note:"During the fighting of 1947–49, Arab inhabitants of the towns and villages in the areas that became Israel left or were driven from their homes, and were not allowed to return after the war. How and why they left is one of the most argued questions of the conflict: below, each side's account at the time, in its own words and with its own numbers. What the events are called, and what those names meant at the time and later, is being researched and will appear here, anchored. The map shows the lines that followed.",
       removal:{ who:"Arab inhabitants of the areas that became Israel",
-        by:"Contested: accounts are being gathered",
+        by:"Contested: each side's account below",
         to:"The West Bank, the Gaza Strip, Jordan, Lebanon, Syria and beyond",
-        text:"This stop shows only the bare frame for now. How and why it happened is contested, and the accounts differ. Each account will appear here in its own words once it is anchored.",
-        anchors:[] },
-      symposium_topics:["the term Nakba, then and now","Palestine / Palestinian"] },
+        text:"The accounts below are given by who gave them, each with its own numbers; the atlas does not judge between them. The Arab League (May 1948) and the Arab Higher Committee (1949) speak of people compelled to leave, uprooted and thrown out by Jewish forces. Israel's government (August 1948) speaks of a mass flight, “mostly spontaneous”, caused by the war the Arab states began, and refused return while the war lasted. An internal Israeli army intelligence report (June 1948) attributed most of the departures until then to Jewish military action. The UN Mediator named panic, rumours of terror, and expulsion, and asked that refugees be allowed to return; the General Assembly resolved so in December 1948. Numbers given: over a quarter of a million (Arab League, May 1948); 391,000 (Israeli army intelligence, to 1 June 1948); more than 300,000 and then about 330,000 (UN Mediator, Sept. 1948); 751,000 (UN Economic Survey Mission, 1949); over 950,000 registered (UNRWA, 1950). Not yet found: individual testimony by Palestinian refugees written at the time.",
+        anchors:[
+          { orig:"Peace and order have been completely upset in Palestine, and, in consequence of Jewish aggression, approximately over a quarter of a million of the Arab population have been compelled to leave their homes and emigrate to neighbouring Arab countries.",
+            where:"Arab League: cablegram of its Secretary-General to the UN, 15 May 1948 (S/745, p. 4, para. 10(B))" },
+          { orig:"They attacked the Arab people with the force of arms, occupied many parts of Palestine, uprooted their Arab inhabitants, and threw them out of their lands and homes, after killing many of them and robbing their wealth. … The foremost catastrophe resulting from the partition scheme and from Jewish terrorism, has been the problem of refugees.",
+            where:"Arab Higher Committee: statement to the UN Conciliation Commission, 4 May 1949 (A/AC.25/Org/9, pp. 4–5; English text as issued)" },
+          { orig:"Arab mass flight from within Israel and Israel-occupied areas is a direct effect of Arab aggression from outside. … If the war has brought in its wake a mass exodus, mostly spontaneous and the exodus has resulted in great suffering, the responsibility for it rests on those who fomented and have carried on the war, as well as on those who aided and abetted them.",
+            trans:"(The same letter: Israel was “not in a position, as long as a state of war exists, to re-admit the Arabs who fled from their homes, on any substantial scale.”)",
+            where:"Israel, Provisional Government: Moshe Shertok to the UN Mediator, 1 August 1948 (S/949; printed in A/648, Annex II, pp. 27–28)" },
+          { orig:"The number of displaced Arabs is 391,000. … the impact of ‘Jewish military action’ (Haganah and Dissidents) on the migration was decisive, as some 70% of the residents left their communities and migrated as a result of these actions.",
+            trans:"(The report credits the Irgun and Lehi with about 15% direct impact, and orders by Arab bodies with some 5% of villages evacuated.)",
+            where:"Israeli army, Intelligence Branch, internal report “Migration of Eretz Yisrael Arabs between Dec 1, 1947 and June 1, 1948”, 30 June 1948 (Yad Yaari Archive 95-35.27(3)), in Akevot's English translation",
+            check:"the Hebrew original not yet seen; an internal report, not the government's public position" },
+          { orig:"The exodus of Palestinian Arabs resulted from panic created by fighting in their communities, by rumours concerning real or alleged acts of terrorism, or expulsion. It would be an offence against the principles of elemental justice if these innocent victims of the conflict were denied the right to return to their homes while Jewish immigrants flow into Palestine…",
+            where:"UN Mediator Folke Bernadotte, Progress Report, 16 September 1948 (A/648, p. 14)" },
+          { orig:"Resolves that the refugees wishing to return to their homes and live at peace with their neighbours should be permitted to do so at the earliest practicable date, and that compensation should be paid for the property of those choosing not to return…",
+            where:"UN General Assembly Resolution 194 (III), 11 December 1948, para. 11" },
+          { orig:"the numbers classed as refugees (over 950,000) vastly exceeded the numbers estimated by the Economic Survey Mission (751,000).",
+            where:"UNRWA, Interim Report, 1950 (A/1451/Rev.1, p. 2, para. 7)" }
+        ] },
+      symposium_topics:["the term Nakba, then and now","Palestine / Palestinian"],
+      future:"Testimony of Palestinian refugees from 1948–50; the Hebrew of the IDF intelligence report; the Clapp (Economic Survey Mission) report A/AC.25/6. Read more: B. Morris, The Birth of the Palestinian Refugee Problem Revisited (2004); W. Khalidi, “Plan Dalet” (1988); E. Karsh, Palestine Betrayed (2010)." },
     { id:"dep1948b",
       kind:"event",
       same:"y1949",
@@ -6133,19 +6226,33 @@ window.BORDERS = { eras:[
       title:"Flight from the West Bank and the Golan",
       note:"During and after the June 1967 war, inhabitants of the West Bank crossed east to Jordan, many of them refugees of 1948 for a second time, and most of the Golan's Syrian inhabitants left for Syria. The map shows the lines after the war.",
       removal:{ who:"Inhabitants of the West Bank who crossed to Jordan; Syrian inhabitants of the Golan Heights",
-        by:"Contested: accounts are being gathered",
+        by:"Contested: each side's account below",
         to:"Jordan (east bank); Syria",
-        text:"This stop shows only the bare frame for now. How and why it happened is contested, and the accounts differ. Each account will appear here in its own words once it is anchored.",
-        anchors:[] } },
+        text:"The UN's Special Representative reported that an estimated 200,000 people left the West Bank for the East Bank. He received no specific reports of people physically forced across, but persistent reports of intimidation; the displaced told him they left under pressure; Israel said “no encouragement” was given; he wrote that “the truth seems to lie somewhere between”. Jordan registered 177,165 refugees and displaced, about 70 per cent of the total in its estimate. On the Golan, the original population was some 115,000 by Syrian figures and some 90,000 by Israeli figures; all but about 6,000 Druze and some 250 others had left. Syria's complaints of expulsions and demolished villages appear here only as the UN summarised them; Israel rejected them. Not yet found: Syria's own letters, and accounts by the Golan's inhabitants.",
+        anchors:[
+          { orig:"Calls upon the Government of Israel to ensure the safety, welfare and security of the inhabitants of the areas where military operations have taken place and to facilitate the return of those inhabitants who have fled the areas since the outbreak of hostilities",
+            where:"UN Security Council Resolution 237, 14 June 1967" },
+          { orig:"The truth seems to lie somewhere between an Israel statement that ‘no encouragement’ was given to the population to flee, and the allegations about the use of brutal force and intimidation made by refugees.",
+            trans:"(Earlier: “an estimated 200,000 persons left for the East Bank”; no “specific reports indicating that persons had been physically forced to cross”, but “persistent reports of acts of intimidation by Israel armed forces”.)",
+            where:"UN Secretary-General's Special Representative N.-G. Gussing, report of 2 October 1967 (S/8158, pp. 12–14)" },
+          { orig:"The Government of Jordan has consistently maintained that the West Bank of Jordan, which was under temporary and forcible military occupation by the Israeli army, was an inseparable part of the territory of the Hashemite Kingdom of Jordan, and that the right of those who have been displaced … to return thereto … was an established and inalienable right.",
+            trans:"(Registration showed “a total of 177,165 refugees”, about 70 per cent of the total in Jordan's estimate.)",
+            where:"Jordan: aide-memoire to the UN Special Representative, 1967 (S/8158, Annex II, pp. 66–67)" },
+          { orig:"During the fighting, considerable numbers of inhabitants crossed the Jordan River eastwards. In many cases they were motivated by fear; but the main impulse was economic: the desire to ensure the continued receipt of money transfers from relatives in other Arab States or of salary payments by the Jordanian Government.",
+            where:"Israel: aide-memoire “on the situation on the West Bank”, 1967 (S/8158, annexes, pp. 82–83)" },
+          { orig:"Efforts to expel the population from certain villages; deportation of all civilians who had once served in the army and of all able-bodied Syrian young men … Destruction of several villages with dynamite and bulldozers after the hostilities had ended.",
+            trans:"(Syria's complaints as the UN summarised them; “officials of the Israel Government have rejected these allegations”. Israeli sources said the population “started moving out en masse” and that Syria had told it to leave; the UN noted no proof of this was given.)",
+            where:"UN Special Representative's report (S/8158, pp. 7–8, paras. 19–23)",
+            check:"Syria's own letters not yet seen" }
+        ] } },
     { id:"y1967",
       tick:"After 1967",
       year:"1967–1973",
       title:"After the Six-Day War",
       symposium:true,
-      note:"In the war of 5–10 June 1967 Israel took the Sinai and the Gaza Strip from Egypt, the West Bank with east Jerusalem from Jordan, and the Golan Heights from Syria. The map shows who held what on the ground after the ceasefire lines settled. Israel's view, the Arab states' view and the Palestinians' view of these lines differ; they will appear in each side's own words. Security Council Resolution 242 (November 1967), read differently by each side, is the anchor for the period.",
+      note:"In the war of 5–10 June 1967 Israel took the Sinai and the Gaza Strip from Egypt, the West Bank with east Jerusalem from Jordan, and the Golan Heights from Syria. The map shows who held what on the ground after the ceasefire lines settled. Israel's view, the Arab states' view and the Palestinians' view of these lines differ; each is given in its own words in the card below. Security Council Resolution 242 (November 1967), read differently by each side, is the anchor for the period.",
       era_anchor:{ orig:"Withdrawal of Israel armed forces from territories occupied in the recent conflict;",
-        where:"UN Security Council Resolution 242, 22 November 1967, para. 1 (i)",
-        check:"to check" },
+        where:"UN Security Council Resolution 242, 22 November 1967, para. 1 (i). The French text reads “des territoires occupés” (from the territories); the English has no article, the root of the different readings" },
       arrows:[],
       features:[
         { id:"y67-israel",
@@ -6161,7 +6268,7 @@ window.BORDERS = { eras:[
               by:"the State of Israel" }
           ],
           status:"anchor",
-          shape:"Inside the 1949 armistice lines (the “Green Line”).",
+          shape:"Inside the 1949 armistice lines, drawn in green (and red) on the armistice maps, the origin of the name “Green Line”.",
           anchors:[
             { orig:"The Armistice Demarcation Line is not to be construed in any sense as a political or territorial boundary, and is delineated without prejudice to rights, claims and positions of either Party…",
               trans:"The agreements say themselves that the lines are not borders.",
@@ -6170,11 +6277,11 @@ window.BORDERS = { eras:[
               trans:"Its maps fix the line around the West Bank and through Jerusalem (Art. V).",
               where:"Israel–Jordan General Armistice Agreement, Rhodes, 3 April 1949, Art. II.2. UN Treaty Series vol. 42, no. 656, p. 306" },
             { orig:"The Armistice Demarcation Line should follow the international boundary between Lebanon and Palestine.",
-              trans:"",
               where:"Israel–Lebanon General Armistice Agreement, Ras en-Naqura, 23 March 1949, Art. V.1. UN document S/1296" },
             { orig:"…shall follow a line midway between the existing truce lines… Where the existing truce lines run along the international boundary between Syria and Palestine, the Armistice Demarcation Line shall follow the boundary line.",
-              trans:"",
-              where:"Israel–Syria General Armistice Agreement, Hill 232 near Mahanayim, 20 July 1949, Art. V.3. UN Treaty Series vol. 42, no. 657, p. 332" }
+              where:"Israel–Syria General Armistice Agreement, Hill 232 near Mahanayim, 20 July 1949, Art. V.3. UN Treaty Series vol. 42, no. 657, p. 332" },
+            { orig:"The truce lines referred to in sub-paragraph (a) of article V are the red and green lines on the latter map.",
+              where:"Israel–Jordan General Armistice Agreement, 1949, Annex I (UN Treaty Series vol. 42, no. 656, p. 322)" }
           ],
           more:"The agreements say the lines are not political borders and do not settle anyone's claims. That is why the same line is called a border by some and an armistice or ceasefire line by others. Each name should be shown with who uses it.",
           future:"Where the name “Green Line” comes from (the colour of the line on the armistice maps) is not yet anchored." },
@@ -6194,16 +6301,21 @@ window.BORDERS = { eras:[
               t:"Israel's official term",
               orig:"יהודה ושומרון",
               by:"Israel" },
-            { n:"occupied territories",
-              t:"UN usage",
-              by:"UN Security Council resolutions" }
+            { n:"territories occupied in the recent conflict",
+              t:"UN",
+              by:"Security Council Resolution 242 (1967)" },
+            { n:"Arab territories occupied since 1967, including Jerusalem",
+              t:"UN",
+              by:"Security Council Resolution 446 (1979)" },
+            { n:"the West Bank of the Hashemite Kingdom of Jordan",
+              t:"Jordan",
+              by:"Jordan, 1967" }
           ],
           status:"consensus",
           shape:"The area Jordan held from 1948 to 1967, including east Jerusalem, held by Israel from June 1967.",
           anchors:[
-            { orig:"Termination of all claims or states of belligerency and respect for and acknowledgment of the sovereignty, territorial integrity and political independence of every State in the area and their right to live in peace within secure and recognized boundaries free from threats or acts of force;",
-              where:"UN Security Council Resolution 242, 22 November 1967, para. 1 (ii)",
-              check:"to check" }
+            { orig:"Termination of all claims or states of belligerency and respect for and acknowledgement of the sovereignty, territorial integrity and political independence of every State in the area and their right to live in peace within secure and recognized boundaries free from threats or acts of force;",
+              where:"UN Security Council Resolution 242, 22 November 1967, para. 1 (ii)" }
           ],
           symposium:true,
           more:"Israel applied its law to an enlarged east Jerusalem on 28 June 1967; the UN and most states did not recognise the step. How to describe Israel's hold on these areas (occupied, administered, disputed, liberated) is itself contested, and each side's words will appear here in its own terms." },
@@ -6221,7 +6333,10 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The strip Egypt held from 1948 to 1967, held by Israel from June 1967.",
-          anchors:[],
+          anchors:[
+            { orig:"the United Arab Republic-administered Gaza strip and Sinai. The Gaza strip … pre-war population estimated at about 455,000, of whom 315,000 or about 70 per cent, were UNRWA registered refugees.",
+              where:"UN Special Representative's report, 2 October 1967 (S/8158, p. 33)" }
+          ],
           symposium:true },
         { id:"y67-sinai",
           kind:"unit",
@@ -6253,7 +6368,7 @@ window.BORDERS = { eras:[
             { n:"al-Jawlān",
               t:"Syria",
               orig:"الجولان",
-              by:"Syria" },
+              by:"Syria (a Syrian text of 1967–73 not yet quoted)" },
             { n:"Ramat HaGolan",
               t:"Israel",
               orig:"רמת הגולן",
@@ -6261,7 +6376,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The plateau Syria held until June 1967, held by Israel up to the ceasefire line (the “Purple Line”). Most of its Syrian inhabitants left or were driven out in the war; see the 1967 stop.",
-          anchors:[],
+          anchors:[
+            { orig:"Trade will be permitted between the West Bank, the Gaza Strip and the Golan Plateau",
+              trans:"(Israel's term in 1967: “the Golan Heights” and “the Golan Plateau”.)",
+              where:"Israel: aide-memoire, 1967 (S/8158, annexes, p. 78)" }
+          ],
           symposium:true },
         { id:"y67-lebanon",
           kind:"neighbor",
@@ -6280,7 +6399,6 @@ window.BORDERS = { eras:[
           shape:"North of the 1923 Mandate line, which the Israel–Lebanon armistice kept.",
           anchors:[
             { orig:"The Armistice Demarcation Line should follow the international boundary between Lebanon and Palestine.",
-              trans:"",
               where:"Israel–Lebanon General Armistice Agreement, 23 March 1949, Art. V.1. UN document S/1296" }
           ] },
         { id:"y67-syria",
@@ -6314,7 +6432,10 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"East of the Jordan river, the Dead Sea and the Arava. Its coast south of Aqaba follows the 1965 agreement with Saudi Arabia.",
-          anchors:[] },
+          anchors:[
+            { orig:"the West Bank of the Hashemite Kingdom of Jordan",
+              where:"Jordan: aide-memoires of August 1967 (S/8158, annexes, pp. 70, 74)" }
+          ] },
         { id:"y67-egypt",
           kind:"neighbor",
           color:"#a6a089",
@@ -6326,7 +6447,11 @@ window.BORDERS = { eras:[
           names:[
             { n:"Egypt",
               orig:"مصر",
-              by:"itself" }
+              by:"itself" },
+            { n:"United Arab Republic",
+              t:"its own name, 1958–1971",
+              orig:"الجمهورية العربية المتحدة",
+              by:"itself (e.g. at the UN, 1967)" }
           ],
           status:"consensus",
           shape:"West of the line along the Suez Canal.",
@@ -6347,7 +6472,49 @@ window.BORDERS = { eras:[
           status:"consensus",
           shape:"South-east of the Gulf of Aqaba.",
           anchors:[] }
-      ] },
+      ],
+      debate:{ title:"Resolution 242 in each side's own words",
+        intro:"The Security Council adopted Resolution 242 unanimously on 22 November 1967. Each side read it differently. Their words at the time:",
+        views:[
+          { name:"Israel",
+            quote:[
+              { q:"we shall respect and fully maintain the situation embodied in the cease-fire agreements until it is succeeded by peace treaties between Israel and the Arab States ending the state of war, establishing agreed, recognized and secure territorial boundaries",
+                where:"Abba Eban, Security Council, 22 November 1967 (S/PV.1382, p. 9, para. 85)" }
+            ],
+            holds:"Withdrawal only within a peace that sets agreed, secure boundaries." },
+          { name:"United Arab Republic (Egypt)",
+            quote:[
+              { q:"the first step towards peace lies in the full withdrawal of Israel forces from all territories they have occupied as a result of their aggression on 5 June.",
+                where:"Mahmoud Riad, same meeting (S/PV.1382, p. 15, para. 148)" }
+            ],
+            holds:"Full withdrawal first." },
+          { name:"Jordan",
+            quote:[
+              { q:"the basic issue … is the immediate and complete withdrawal of Israel armed forces from all the territories they occupied in the recent conflict … military aggression and occupation should neither pay nor stay.",
+                where:"Rifaʿi (Jordan), same meeting (S/PV.1382, p. 15, para. 153)" }
+            ],
+            holds:"Immediate and complete withdrawal." },
+          { name:"Syria",
+            quote:[
+              { q:"the withdrawal of the Israel aggressive forces from occupied territories is at this stage the central point of the problem",
+                where:"Tomeh (Syria), same meeting (S/PV.1382, p. 2, para. 10)" }
+            ],
+            holds:"Did not accept the draft resolution." },
+          { name:"The PLO",
+            quote:[
+              { q:"تأكيد موقف منظمة التحرير السابق من قرار 242 الذي يطمس الحقوق الوطنية والقومية لشعبنا، ويتعامل مع قضية شعبنا كمشكلة لاجئين",
+                where:"Palestine National Council, 12th session, Ten-Point Programme, June 1974, point 1: “Affirmation of the PLO's previous position on Resolution 242, which obliterates the national and pan-Arab rights of our people and treats our people's cause as a refugee problem.” (translation by our researcher)" }
+            ],
+            holds:"Rejected the resolution as treating the Palestinians only as refugees." },
+          { name:"The Arab summit at Khartoum (before 242)",
+            quote:[
+              { q:"عدم الصلح مع إسرائيل أو الاعتراف بها وعدم التفاوض معها والتمسك بحق الشعب الفلسطيني في وطنه",
+                where:"Khartoum resolutions, 1 September 1967, clause 3: “no peace with Israel, no recognition of it, no negotiation with it, and insistence on the right of the Palestinian people in their homeland.” (translation by our researcher)" }
+            ],
+            holds:"Three noes, two months before the resolution." }
+        ],
+        evidence:[],
+        hint:"Anchors: each quote is that side's own words, with document and page. The one-line summaries are ours." } },
     { id:"y1973",
       tick:"Ceasefire 1973",
       year:"Oct 1973",
@@ -6648,7 +6815,7 @@ window.BORDERS = { eras:[
               by:"the State of Israel" }
           ],
           status:"anchor",
-          shape:"Inside the 1949 armistice lines (the “Green Line”).",
+          shape:"Inside the 1949 armistice lines, drawn in green (and red) on the armistice maps, the origin of the name “Green Line”.",
           anchors:[
             { orig:"The Armistice Demarcation Line is not to be construed in any sense as a political or territorial boundary, and is delineated without prejudice to rights, claims and positions of either Party…",
               trans:"The agreements say themselves that the lines are not borders.",
@@ -6657,11 +6824,11 @@ window.BORDERS = { eras:[
               trans:"Its maps fix the line around the West Bank and through Jerusalem (Art. V).",
               where:"Israel–Jordan General Armistice Agreement, Rhodes, 3 April 1949, Art. II.2. UN Treaty Series vol. 42, no. 656, p. 306" },
             { orig:"The Armistice Demarcation Line should follow the international boundary between Lebanon and Palestine.",
-              trans:"",
               where:"Israel–Lebanon General Armistice Agreement, Ras en-Naqura, 23 March 1949, Art. V.1. UN document S/1296" },
             { orig:"…shall follow a line midway between the existing truce lines… Where the existing truce lines run along the international boundary between Syria and Palestine, the Armistice Demarcation Line shall follow the boundary line.",
-              trans:"",
-              where:"Israel–Syria General Armistice Agreement, Hill 232 near Mahanayim, 20 July 1949, Art. V.3. UN Treaty Series vol. 42, no. 657, p. 332" }
+              where:"Israel–Syria General Armistice Agreement, Hill 232 near Mahanayim, 20 July 1949, Art. V.3. UN Treaty Series vol. 42, no. 657, p. 332" },
+            { orig:"The truce lines referred to in sub-paragraph (a) of article V are the red and green lines on the latter map.",
+              where:"Israel–Jordan General Armistice Agreement, 1949, Annex I (UN Treaty Series vol. 42, no. 656, p. 322)" }
           ],
           more:"The agreements say the lines are not political borders and do not settle anyone's claims. That is why the same line is called a border by some and an armistice or ceasefire line by others. Each name should be shown with who uses it.",
           future:"Where the name “Green Line” comes from (the colour of the line on the armistice maps) is not yet anchored." },
@@ -6681,13 +6848,23 @@ window.BORDERS = { eras:[
               t:"Israel's official term",
               orig:"יהודה ושומרון",
               by:"Israel" },
-            { n:"occupied territories",
-              t:"UN usage",
-              by:"UN Security Council resolutions" }
+            { n:"territories occupied in the recent conflict",
+              t:"UN",
+              by:"Security Council Resolution 242 (1967)" },
+            { n:"Arab territories occupied since 1967, including Jerusalem",
+              t:"UN",
+              by:"Security Council Resolution 446 (1979)" },
+            { n:"the West Bank of the Hashemite Kingdom of Jordan",
+              t:"Jordan",
+              by:"Jordan, 1967" }
           ],
           status:"consensus",
           shape:"As after 1967.",
-          anchors:[],
+          anchors:[
+            { orig:"West Bank and Gaza 1. Egypt, Israel, Jordan and the representatives of the Palestinian people should participate in negotiations on the resolution of the Palestinian problem in all its aspects.",
+              trans:"(A US letter of 22 September 1978 records that “‘West Bank’ … will be understood by the Government of Israel as Judea and Samaria”.)",
+              where:"Camp David Framework for Peace in the Middle East, 17 September 1978, part A" }
+          ],
           symposium:true,
           more:"Israel applied its law to an enlarged east Jerusalem on 28 June 1967; the UN and most states did not recognise the step. How to describe Israel's hold on these areas (occupied, administered, disputed, liberated) is itself contested, and each side's words will appear here in its own terms." },
         { id:"y74-gaza",
@@ -6720,7 +6897,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Israel's side of the 1975 Sinai Interim Agreement line, east of the Mitla and Gidi passes. Approximate.",
-          anchors:[],
+          anchors:[
+            { orig:"All Israeli forces shall be deployed east of the lines designated as lines J and M on the attached map.",
+              where:"Egypt–Israel Sinai Interim Agreement, Geneva, 4 September 1975, Art. IV.A(1) (S/11818/Add.1, Annex, p. 2)",
+              check:"the agreement's map not yet found, so the line is drawn approximately" }
+          ],
           symposium:true,
           future:"Anchor: Egypt–Israel Sinai Interim Agreement, 4 September 1975, and its map." },
         { id:"y74-golan",
@@ -6744,8 +6925,13 @@ window.BORDERS = { eras:[
               by:"Israel" }
           ],
           status:"consensus",
-          shape:"West of the 1974 line (the “Alpha” line). Quneitra, held by Israel 1967–74, lies just east of it.",
-          anchors:[],
+          shape:"West of Line A of the 1974 agreement (often called the “Alpha line”); in the Quneitra area west of Line A-1. Quneitra, held by Israel 1967–74, lies just east of it.",
+          anchors:[
+            { orig:"All Israeli military forces will be west of the line designated as Line A on the Map attached hereto, except in the Qneitra area, where they will be west of Line A-1.",
+              trans:"(B.2: “All territory east of Line A will be under Syrian administration, and Syrian civilians will return to this territory.” H: “This Agreement is not a Peace Agreement.”)",
+              where:"Israel–Syria Agreement on Disengagement, 31 May 1974, B.1 (S/11302/Add.1)",
+              check:"the agreement's map not yet seen" }
+          ],
           symposium:true,
           future:"Anchor: Israel–Syria Agreement on Disengagement, 31 May 1974, and its map (UN document S/11302/Add.1)." },
         { id:"y74-undof",
@@ -6763,7 +6949,10 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The strip between the two lines, patrolled by UN observers (UNDOF) from 1974, with Quneitra inside it.",
-          anchors:[] },
+          anchors:[
+            { orig:"The area between Line A and the line designated as Line B on the attached Map will be an area of separation. In this area will be stationed the United Nations Disengagement Observer Force",
+              where:"Israel–Syria Agreement on Disengagement, 1974, B.3 (S/11302/Add.1)" }
+          ] },
         { id:"y74-egeast",
           kind:"unit",
           color:"#a6a089",
@@ -6779,7 +6968,10 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Held by Egypt's army after crossing the canal in October 1973, confirmed in the 1974 and 1975 agreements. Approximate.",
-          anchors:[] },
+          anchors:[
+            { orig:"All Egyptian forces on the east side of the canal will be deployed west of the line designated as line A on the attached map. All Israeli forces, including those west of the Suez Canal and the Bitter Lakes, will be deployed east of the line designated as line B",
+              where:"Egypt–Israel disengagement agreement, Kilometre 101, 18 January 1974, B.1 (S/11198, p. 2)" }
+          ] },
         { id:"y74-unsinai",
           kind:"unit",
           color:"#c9c9c9",
@@ -6789,13 +6981,20 @@ window.BORDERS = { eras:[
             text:"UN zones" },
           title:"UN buffer zones in Sinai (UNEF II)",
           names:[
+            { n:"Zone of disengagement",
+              t:"the agreement's term",
+              by:"Egypt–Israel agreement, 1974" },
             { n:"Buffer zone",
-              t:"the agreements' term",
-              by:"Egypt–Israel agreements, 1974–75" }
+              t:"the agreement's term",
+              by:"Sinai Interim Agreement, 1975" }
           ],
           status:"consensus",
-          shape:"The zones between the armies, with the strip along the Gulf of Suez to Abu Rudeis returned to Egyptian civil rule in 1975. Approximate.",
-          anchors:[] },
+          shape:"The zones between the armies, patrolled by UN forces (UNEF II), with the strip along the Gulf of Suez to Abu Rudeis opened to Egyptian civilians and oil workers in 1975, with no military forces. Approximate.",
+          anchors:[
+            { orig:"The zone between the lines designated on the attached map as lines E and J will be a buffer zone. In this zone the United Nations Emergency Force will continue to perform its functions as under the Egyptian-Israeli Agreement of 18 January 1974.",
+              trans:"(1974: “The area between the Egyptian and Israeli lines will be a zone of disengagement in which the United Nations Emergency Force (UNEF) will be stationed.”)",
+              where:"Sinai Interim Agreement, 1975, Art. IV.A(5) (S/11818/Add.1, Annex, p. 2); 1974 agreement, B.2 (S/11198)" }
+          ] },
         { id:"y74-lebanon",
           kind:"neighbor",
           color:"#8f93a3",
@@ -6813,7 +7012,6 @@ window.BORDERS = { eras:[
           shape:"North of the 1923 Mandate line, which the Israel–Lebanon armistice kept.",
           anchors:[
             { orig:"The Armistice Demarcation Line should follow the international boundary between Lebanon and Palestine.",
-              trans:"",
               where:"Israel–Lebanon General Armistice Agreement, 23 March 1949, Art. V.1. UN document S/1296" }
           ] },
         { id:"y74-syria",
@@ -6831,7 +7029,10 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"East of the ceasefire line on the Golan.",
-          anchors:[] },
+          anchors:[
+            { orig:"All territory east of Line A will be under Syrian administration, and Syrian civilians will return to this territory.",
+              where:"Israel–Syria Agreement on Disengagement, 1974, B.2 (S/11302/Add.1)" }
+          ] },
         { id:"y74-jordan",
           kind:"neighbor",
           color:"#a69d80",
@@ -6859,6 +7060,10 @@ window.BORDERS = { eras:[
           names:[
             { n:"Egypt",
               orig:"مصر",
+              by:"itself" },
+            { n:"Arab Republic of Egypt",
+              t:"its own name from 1971",
+              orig:"جمهورية مصر العربية",
               by:"itself" }
           ],
           status:"consensus",

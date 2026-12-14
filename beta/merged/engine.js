@@ -63,14 +63,14 @@ function anchorHtml(a, lbl){
   return `<div class="anchor"><p class="label">${esc(lbl || "Anchor")}</p><p class="quote">${esc(a.orig)}</p>${a.trans ? `<div class="trans">${esc(a.trans)}</div>` : ""}${a.img ? `<a class="aimg" href="${esc(a.page || a.img)}" target="_blank" rel="noopener"><img src="${esc(a.img)}" alt="" loading="lazy" style="max-width:100%;margin:4px 0;border-radius:4px"></a>` : ""}<div class="where">${esc(a.where)}</div>${a.check ? `<div class="chk">${a.check === "to check" ? "Quoted from memory, to check" : "Not yet seen in full: " + esc(a.check)}</div>` : ""}</div>`;
 }
 // MERGED: holders' own words on the debate card (view.quote = [{q, where}])
-function vq(v){ return (v.quote || []).map(x => `<blockquote style="margin:6px 0 6px 0;padding-left:8px;border-left:3px solid #ccc;font-style:italic">“${esc(x.q)}”<br><span style="font-style:normal;font-size:.85em;color:#666">${esc(x.where)}</span></blockquote>`).join(""); }
+function vq(v){ return (v.quote || []).map(x => `<blockquote dir="auto" style="margin:6px 0 6px 0;padding-left:8px;border-left:3px solid #ccc;font-style:italic">“${esc(x.q)}”<br><span style="font-style:normal;font-size:.85em;color:#666">${esc(x.where)}</span></blockquote>`).join(""); }
 function showDebate(e){
   const d = e.debate;
   let h = `<button class="back" type="button" id="back">← ${esc(e.year)}: the whole map</button><h3>${esc(d.title)}</h3><p>${esc(d.intro)}</p>`;
-  d.views.forEach(v => h += `<div class="view"><h4>${esc(v.name)}</h4><p class="who">${esc(v.who)}</p><p>${esc(v.holds)}</p>${vq(v)}<p class="works">${esc(v.works)}</p></div>`);
+  d.views.forEach(v => h += `<div class="view"><h4>${esc(v.name)}</h4>${v.who ? `<p class="who">${esc(v.who)}</p>` : ""}<p>${esc(v.holds)}</p>${vq(v)}${v.works ? `<p class="works">${esc(v.works)}</p>` : ""}</div>`);
   if (d.notes) d.notes.forEach(n => h += `<div class="view"><h4>${esc(n.name)}</h4>${n.who ? `<p class="who">${esc(n.who)}</p>` : ""}<p>${esc(n.text)}</p>${vq(n)}${n.works ? `<p class="works">${esc(n.works)}</p>` : ""}${n.toggle ? `<button class="debatebtn" type="button" id="wideBtn">${wide ? "Hide" : "Show"} this picture on the map</button>` : ""}</div>`);
-  h += `<h4>The evidence, and how each side reads it</h4><ul class="ev">` + d.evidence.map(x => `<li><b>${esc(x.item)}.</b> ${esc(x.reads)}</li>`).join("") + `</ul>`;
-  h += `<p class="hint">Scholarship, not anchors: each view summarised in our words, with a short quote in its holders' own words and works to read.</p>`;
+  if (d.evidence && d.evidence.length) h += `<h4>${esc(d.evHead || "The evidence, and how each side reads it")}</h4><ul class="ev">` + d.evidence.map(x => `<li><b>${esc(x.item)}.</b> ${esc(x.reads)}</li>`).join("") + `</ul>`;
+  h += `<p class="hint">${esc(d.hint || "Scholarship, not anchors: each view summarised in our words, with a short quote in its holders' own words and works to read.")}</p>`;
   selected = null; const det = $("detail"); det.innerHTML = h; det.hidden = false; $("era").hidden = true;
   $("back").addEventListener("click", () => showDetail(null)); det.parentElement.scrollTop = 0;
   const wb = $("wideBtn");
