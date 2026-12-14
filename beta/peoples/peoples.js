@@ -358,6 +358,7 @@ window.PEOPLES = [
   },
   events:[
     { y:-800, label:"Tyre and Sidon named by Assyria", kind:"event", status:"anchor", text:"Adad-nirari III's list of western lands." },
+    { y:-800, label:"Tyrians found Carthage (outside the land)", kind:"outside", status:"consensus", text:"Settlers from Tyre found Carthage in North Africa, later the great rival of the Greeks and of Rome, and a large part of why Greek and Roman writers treat “Phoenicians” as a people of their own. Rounded to c. 800 BCE: the exact year in the books (814 BCE) comes from Greek writers centuries later, so it is not used here; the earliest finds at Carthage are still to cite." },
     { y:-450, label:"Dor and Jaffa given to Sidon", kind:"event", status:"anchor", text:"Eshmunazar II: “the lord of kings gave to us Dor and Jaffa”." },
     { y:-332, label:"Alexander takes Tyre", kind:"event", status:"consensus", text:"The start of Greek rule; the slow change to Greek begins." }
   ],
@@ -370,7 +371,7 @@ window.PEOPLES = [
       towns:[["Tyre",[35.195,33.271]],["Sidon",[35.371,33.563]],["Akko",[35.069,32.921]],["Dor",[34.915,32.617]],["Jaffa",[34.752,32.054]]] }
   ],
   related:[{ t:"Main map: the Persian period (the Phoenician coast)", href:"../merged/#persian" }],
-  todo:["Phoenician or Canaanite? Quote each scholarly view in its own words (e.g. J. Quinn, In Search of the Phoenicians, 2018, and her critics).","Maresha's “Sidonians” (Hellenistic tomb inscription): quote.","Did they call themselves Canaanites? (coins of Laodicea; Augustine): check.","The last Phoenician inscriptions on the coast of the land.","A population estimate for the coastal towns."] },
+  todo:["Carthage: cite the earliest archaeological dates, and the Carthaginians' own name for themselves (it bears on the Canaanite question).","Phoenician or Canaanite? Quote each scholarly view in its own words (e.g. J. Quinn, In Search of the Phoenicians, 2018, and her critics).","Maresha's “Sidonians” (Hellenistic tomb inscription): quote.","Did they call themselves Canaanites? (coins of Laodicea; Augustine): check.","The last Phoenician inscriptions on the coast of the land.","A population estimate for the coastal towns."] },
 
 /* ======================================================================= */
 { id:"circassians", name:"Circassians", era:"Modern", color:"#3f7a6a",
