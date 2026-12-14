@@ -113,7 +113,7 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 
 <div class="panel">
   <p><b>Beta, and on its own for now.</b> This page tries out how the atlas will trace a people through time. It is not on the map yet: once the shape is right, it will be joined to the map the way the cities and the borders were.</p>
-  <p>Three examples from different eras are worked through below: the <b>Philistines</b> and the <b>Edomites / Idumeans</b> (ancient) and the <b>Circassians</b> (modern). The rest of the list follows once the method is settled.</p>
+  <p>Worked through so far: the <b>Philistines</b>, <b>Edomites / Idumeans</b>, <b>Moabites</b>, <b>Ammonites</b> and <b>Phoenicians</b> (ancient), and the <b>Circassians</b> (modern). Moabites, Ammonites and Phoenicians are a first pass from sources already on the atlas; deeper research on them, the Greeks and the Druze is under way.</p>
   <p><b>How to read the bands.</b> A band shows how clearly our sources show a people as a <i>distinct group</i> in the land, not how many they were. Short of an expulsion, peoples rarely end on a date: they thin out, mix and change names, so the band fades. A dotted line after a band means the <i>name</i> lived on after the people.</p>
 </div>
 
@@ -143,7 +143,7 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 </footer>
 </div>
 
-<script src="peoples.js?v=1"></script>
+<script src="peoples.js?v=2"></script>
 <script>
 (function(){
 "use strict";
@@ -209,7 +209,8 @@ function axis(svg, X, d0, d1, y, step, top){
   const first = Math.ceil(d0 / step) * step;
   for (let t = first; t <= d1; t += step){
     el("line", {x1:X(t), x2:X(t), y1:top, y2:y, stroke:"#2c2924", "stroke-opacity":.07}, svg);
-    const tx = el("text", {x:X(t), y:y + 14, "text-anchor":"middle", "font-size":11, fill:"#6b6253"}, svg); tx.textContent = t === 0 ? "1 CE" : yr(t);
+    const xa = X(t) - X(d0) < 24 ? "start" : X(d1) - X(t) < 24 ? "end" : "middle";
+    const tx = el("text", {x:X(t), y:y + 14, "text-anchor":xa, "font-size":11, fill:"#6b6253"}, svg); tx.textContent = t === 0 ? "1 CE" : yr(t);
   }
 }
 function marker(svg, ev, x, y, r){

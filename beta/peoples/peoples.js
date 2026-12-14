@@ -227,6 +227,158 @@ window.PEOPLES = [
   ] },
 
 /* ======================================================================= */
+{ id:"moabites", name:"Moabites", era:"Ancient", color:"#9a8a4e",
+  lede:"The people of the plateau east of the Dead Sea, one of the few who name themselves in a long text of their own, the Mesha stele. Named as a people until the Persian period; by about 100 CE rabbis already argued whether Moabites still existed at all. First pass, from sources already on the atlas; more research is under way.",
+  domain:[-1300, 400],
+  presence:[[-1150,0],[-1000,0.35],[-850,1],[-600,0.9],[-500,0.6],[-430,0.45],[-200,0.15],[100,0.05],[150,0]],
+  nameLives:{ from:150, to:400, label:"“Moabitis” lives on as a district name" },
+  phases:[{from:-1000, to:-200, label:"Moab · Ma'ab · Muʾaba"}],
+  ending:{ type:"merged", label:"Merged into the peoples around them; the date is argued even in antiquity" },
+  q:{
+    came:{ status:"consensus",
+      text:"Not a people who came from elsewhere in our sources. A kingdom of Moab appears in the 9th century BCE, in its own king's inscription and in the Bible; earlier Egyptian mentions are still to check. Settled villages spread across the plateau in the Iron Age.",
+      anchors:[] },
+    names:{
+      own:{ status:"anchor", text:"Moab (mʾb), in their own language. King Mesha calls himself “king of Moab, the Dibonite”: both a people's name and a town's.",
+        anchors:[{ orig:"אנך·משע·בן·כמש[ית]·מלך·מאב·הדיבני", trans:"“I am Mesha, son of Kemosh[-yat], king of Moab, the Dibonite.”", where:"Mesha Stele, line 1 (Louvre AO 5066), c. 840 BCE. Cooke (1903), no. 1. Brackets = restored" }] },
+      others:[
+        { n:"Moab, Moabites", orig:"מוֹאָב", by:"the Bible", status:"anchor",
+          anchor:{ orig:"וַתְּהִי מוֹאָב לְדָוִד לַעֲבָדִים נֹשְׂאֵי מִנְחָה", trans:"“And the Moabites became servants to David, and brought presents.”", where:"2 Samuel 8:2. Hebrew (Miqra according to the Masorah) and JPS 1917, via Sefaria" } },
+        { n:"Maʾaba", orig:"KUR.ma-ʾa-ba-a-a", by:"Assyrian kings", status:"anchor",
+          anchor:{ orig:"msa-ni-pu URU.É-am-ma-na-a-a msa-la-ma-nu KUR.ma-ʾa-ba-a-a … mqa-uš-ma-la-ka KUR.ú-du-mu-a-a", trans:"“Sanīpu of the land Bīt-Ammon, Salāmānu of the land Moab, … Qauš-malaka of the land Edom”, among the tribute-payers.", where:"Tiglath-pileser III 47, rev. 10′–11′ (RINAP 1)" } }
+      ] },
+    where:{ status:"anchor",
+      text:"The plateau east of the Dead Sea, between the Zered (Wadi al-Hasa) in the south and, after Mesha's wars, north past the Arnon (Wadi al-Mujib) to Medeba. Towns: Dibon, Kerak (Kir-hareseth), Medeba, Ataroth." },
+    population:[
+      { y:-800, label:"Iron Age", value:"No estimate found yet", status:"none", how:"Surveys of the Kerak plateau counted sites; a population figure from them is still to find.", source:"To research (asked of our researcher)" }
+    ],
+    ending:{ status:"anchor",
+      text:"A fade with no event. Moab stops being a kingdom under Babylon in the 6th century BCE. In the 5th century Moabites are still named as a people, among the foreign wives of Judah's men. By about 100 CE, when a convert asked whether the old ban on Ammonites and Moabites still applied, the rabbis themselves argued whether those peoples still existed, and the majority said they had long been mixed. In their land, Arabs and Nabataeans followed.",
+      anchors:[
+        { orig:"גַּם בַּיָּמִים הָהֵם רָאִיתִי אֶת־הַיְּהוּדִים הֹשִׁיבוּ נָשִׁים אַשְׁדֳּדִיּוֹת עַמֳּנִיּוֹת מוֹאֲבִיּוֹת", trans:"“In those days also saw I the Jews that had married women of Ashdod, of Ammon, and of Moab.”", where:"Nehemiah 13:23 (c. 430 BCE). Hebrew (Miqra according to the Masorah, qere) and JPS 1917, via Sefaria" },
+        { orig:"בּוֹ בַיּוֹם בָּא יְהוּדָה גֵּר עַמּוֹנִי … אָמַר לוֹ רַבִּי יְהוֹשֻׁעַ: וְכִי עַמּוֹנִים וּמוֹאָבִים בִּמְקוֹמָן הֵן? כְּבָר עָלָה סַנְחֵרִיב מֶלֶךְ אַשּׁוּר וּבִלְבֵּל אֶת כָּל הָאֻמּוֹת", trans:"“On that day Judah, an Ammonite convert, came … R. Joshua said to him: But are the Ammonites and Moabites still in their own territory? Sanheriv, the king of Assyria, has long since come up and mingled all the nations.” Rabban Gamaliel answered with Jeremiah 49:6: “they have already returned.” The sages sided with R. Joshua.", where:"Mishnah Yadayim 4:4 (compiled c. 200 CE; the debate is set c. 100 CE). Hebrew: Kehati edition; translation J. Kulp (Mishnah Yomit), via Sefaria" }
+      ],
+      views:[
+        { who:"Rabbi Joshua (Mishnah Yadayim 4:4)", says:"“Sanheriv, the king of Assyria, has long since come up and mingled all the nations.”", status:"anchor" },
+        { who:"Rabban Gamaliel (same passage)", says:"Jeremiah promised the Ammonites' return: “they have already returned.”", status:"anchor" }
+      ] }
+  },
+  events:[
+    { y:-840, label:"Mesha's stele", kind:"event", status:"anchor", text:"Mesha, king of Moab, tells his wars with Israel in his own words." },
+    { y:-734, label:"Assyrian tribute", kind:"event", status:"anchor", text:"Salamanu of Moab pays tribute to Tiglath-pileser III." },
+    { y:-430, label:"Moabite wives", kind:"event", status:"anchor", text:"Nehemiah 13:23 still names Moabites as a people." },
+    { y:100, label:"“Are they still in their place?”", kind:"event", status:"anchor", text:"Mishnah Yadayim 4:4: the rabbis argue whether Moabites and Ammonites still exist." }
+  ],
+  places:[
+    { label:"c. 840 BCE", y:-840, status:"anchor", note:"Mesha's Moab, from the Zered north past the Arnon to Medeba.",
+      areas:[[[35.55,31.76],[35.95,31.8],[36.12,31.5],[36.02,31.0],[35.62,31.02],[35.52,31.3]]],
+      towns:[["Dibon",[35.776,31.499]],["Kerak",[35.702,31.181]],["Medeba",[35.794,31.717]]] }
+  ],
+  related:[{ t:"Main map: Moab in the Iron Age", href:"../merged/#iron" }],
+  todo:["Egyptian mentions of Moab before Mesha (Ramesses II): check.","Josephus on Nebuchadnezzar subduing Moab (Antiquities 10.181–182): quote.","A population estimate from the Kerak plateau survey.","When Moabitis stops being used as a district name."] },
+
+/* ======================================================================= */
+{ id:"ammonites", name:"Ammonites", era:"Ancient", color:"#7f8a5a",
+  lede:"The people of Rabbah, today's Amman, at the desert's edge. A kingdom under Assyria and Babylon, then a district run by the Tobiad family, Ammanitis, into Greek times. Like the Moabites they fade out without an event. First pass, from sources already on the atlas; more research is under way.",
+  domain:[-1100, 400],
+  presence:[[-1050,0],[-950,0.4],[-853,0.9],[-734,1],[-580,0.85],[-445,0.7],[-259,0.5],[-160,0.35],[100,0.1],[180,0]],
+  nameLives:{ from:180, to:400, label:"Ammon lives on in Amman's name; Philadelphia is the city's Greek name" },
+  phases:[{from:-950, to:-300, label:"bn ʿmn · Bīt-Ammon"},{from:-300, to:100, label:"Ammanitis"}],
+  ending:{ type:"merged", label:"Merged into the peoples around them" },
+  q:{
+    came:{ status:"consensus",
+      text:"Not a people who came from elsewhere in our sources. Ammon first appears as a kingdom fighting Assyria in 853 BCE; the Bible places it earlier, in the time of Saul and David.",
+      anchors:[{ orig:"šá ᵐba-aʾ-sa DUMU ru-ḫu-bi KUR.a-ma-na-a-a", trans:"“…troops of Baʾsa of Bīt-Ruḫubi, of the land Ammon.”", where:"Kurkh Monolith of Shalmaneser III, col. ii 94–95, 853 BCE. RIMA 3 A.0.102.2 (Grayson)" }] },
+    names:{
+      own:{ status:"consensus", text:"“The sons of Ammon” (bn ʿmn), on their own seals and inscriptions. The texts are still to be quoted here.", anchors:[] },
+      others:[
+        { n:"the sons of Ammon", orig:"בְּנֵי עַמּוֹן", by:"the Bible", status:"anchor",
+          anchor:{ orig:"וְטֹבִיָּה הָעֶבֶד הָעַמּוֹנִי וְגֶשֶׁם הָעַרְבִי", trans:"“…Tobiah the servant, the Ammonite, and Geshem the Arabian.”", where:"Nehemiah 2:19. JPS 1917" } },
+        { n:"Bīt-Ammon", orig:"URU.É-am-ma-na-a-a", by:"Assyrian kings", status:"anchor",
+          anchor:{ orig:"msa-ni-pu URU.É-am-ma-na-a-a msa-la-ma-nu KUR.ma-ʾa-ba-a-a … mqa-uš-ma-la-ka KUR.ú-du-mu-a-a", trans:"“Sanīpu of the land Bīt-Ammon, Salāmānu of the land Moab, … Qauš-malaka of the land Edom”, among the tribute-payers.", where:"Tiglath-pileser III 47, rev. 10′–11′ (RINAP 1)" } },
+        { n:"Ammanitis", orig:"Ἀμμανῖτις", by:"Greek documents", status:"anchor",
+          anchor:{ orig:"ἐν Βίρται τῆς Ἀμμανίτιδος … τῶν Τουβίου ἱππέων κληροῦχος", trans:"“at Birta of the Ammanitis … a cleruch of Toubias' cavalry” (259 BCE) (translation by our researcher)", where:"Zenon archive: P.Cair.Zen. 1 59003, line 13" } }
+      ] },
+    where:{ status:"anchor",
+      text:"Rabbah (Amman) and the upper Jabbok valley, at the edge of the desert. In Persian and Greek times the Tobiad family's estate west of Amman, with its fortress at ʿIraq al-Amir." },
+    population:[
+      { y:-700, label:"Iron Age", value:"No estimate found yet", status:"none", how:"", source:"To research (asked of our researcher)" }
+    ],
+    ending:{ status:"anchor",
+      text:"No end event. The kingdom passes under Babylon; Tobiah “the Ammonite” is a power in Nehemiah's day, and his family still holds the Ammanitis under the Ptolemies. By about 100 CE an “Ammonite convert” stands before the rabbis, and they argue whether Ammonites still exist as a people; the majority say Assyria long ago mixed all the nations. The city becomes Greek Philadelphia, but the old name survives: Amman.",
+      anchors:[
+        { orig:"בּוֹ בַיּוֹם בָּא יְהוּדָה גֵּר עַמּוֹנִי … אָמַר לוֹ רַבִּי יְהוֹשֻׁעַ: וְכִי עַמּוֹנִים וּמוֹאָבִים בִּמְקוֹמָן הֵן? כְּבָר עָלָה סַנְחֵרִיב מֶלֶךְ אַשּׁוּר וּבִלְבֵּל אֶת כָּל הָאֻמּוֹת", trans:"“On that day Judah, an Ammonite convert, came … R. Joshua said to him: But are the Ammonites and Moabites still in their own territory? Sanheriv, the king of Assyria, has long since come up and mingled all the nations.” Rabban Gamaliel answered with Jeremiah 49:6: “they have already returned.” The sages sided with R. Joshua.", where:"Mishnah Yadayim 4:4 (compiled c. 200 CE; the debate is set c. 100 CE). Hebrew: Kehati edition; translation J. Kulp (Mishnah Yomit), via Sefaria" },
+        { orig:"גַּם בַּיָּמִים הָהֵם רָאִיתִי אֶת־הַיְּהוּדִים הֹשִׁיבוּ נָשִׁים אַשְׁדֳּדִיּוֹת עַמֳּנִיּוֹת מוֹאֲבִיּוֹת", trans:"“In those days also saw I the Jews that had married women of Ashdod, of Ammon, and of Moab.”", where:"Nehemiah 13:23 (c. 430 BCE). Hebrew (Miqra according to the Masorah, qere) and JPS 1917, via Sefaria" }
+      ],
+      views:[
+        { who:"Rabbi Joshua (Mishnah Yadayim 4:4)", says:"“Sanheriv, the king of Assyria, has long since come up and mingled all the nations.”", status:"anchor" },
+        { who:"Rabban Gamaliel (same passage)", says:"Jeremiah 49:6 promised “the captivity of the children of Ammon” would return, and “they have already returned”.", status:"anchor" }
+      ] }
+  },
+  events:[
+    { y:-853, label:"Ammon against Assyria", kind:"event", status:"anchor", text:"Shalmaneser III's Kurkh Monolith: troops of Ammon at Qarqar." },
+    { y:-734, label:"Assyrian tribute", kind:"event", status:"anchor", text:"Sanipu of Bit-Ammon pays tribute to Tiglath-pileser III." },
+    { y:-445, label:"Tobiah the Ammonite", kind:"event", status:"anchor", text:"Nehemiah's rival (Nehemiah 2:19)." },
+    { y:-259, label:"Ammanitis under the Ptolemies", kind:"event", status:"anchor", text:"Zenon papyri: Toubias' cavalry settlers in the Ammanitis." },
+    { y:100, label:"An Ammonite convert", kind:"event", status:"anchor", text:"Mishnah Yadayim 4:4: are Ammonites still a people?" }
+  ],
+  places:[
+    { label:"c. 734 BCE", y:-734, status:"anchor", note:"The kingdom around Rabbah (Amman).",
+      areas:[[[35.75,32.18],[36.1,32.22],[36.22,31.95],[36.05,31.76],[35.78,31.8]]],
+      towns:[["Rabbah (Amman)",[35.934,31.954]]] },
+    { label:"c. 259 BCE", y:-259, status:"anchor", note:"The Ammanitis: the Tobiad estate, with Birta (likely ʿIraq al-Amir) and Rabbath-Ammon, soon Philadelphia.",
+      areas:[[[35.68,32.1],[36.05,32.15],[36.15,31.9],[35.95,31.78],[35.7,31.82]]],
+      towns:[["Philadelphia (Amman)",[35.934,31.954]],["ʿIraq al-Amir",[35.752,31.913]]] }
+  ],
+  related:[{ t:"Main map: Ammon in the Iron Age", href:"../merged/#iron" }],
+  todo:["Their own name on Ammonite seals and the Tell Siran bottle: quote from an edition.","1 Maccabees 5:6–8 (Judas against the sons of Ammon): quote.","Justin Martyr, Dialogue 119, on Ammonites in his own day: check.","A population estimate."] },
+
+/* ======================================================================= */
+{ id:"phoenicians", name:"Phoenicians", era:"Ancient", color:"#7d6f9a",
+  lede:"The port peoples of Tyre and Sidon, who also lived along the coast of this land: at Akhziv and Akko in the Iron Age, and from Dor to Jaffa when the Persian king gave that coast to Sidon. They never called themselves Phoenicians: that is the Greeks' word. First pass, from sources already on the atlas; more research is under way.",
+  domain:[-1200, 400],
+  presence:[[-1150,0],[-1000,0.45],[-800,0.8],[-450,1],[-250,0.75],[-50,0.35],[150,0.1],[250,0]],
+  nameLives:{ from:250, to:400, label:"“Phoenice” lives on as a Roman province name" },
+  phases:[{from:-1100, to:-330, label:"Sidonians · Tyrians"},{from:-330, to:150, label:"Phoinikes"}],
+  ending:{ type:"merged", label:"Merged into the Greek-speaking city populations" },
+  q:{
+    came:{ status:"consensus",
+      text:"Native to the coast north of the land; in the land itself their towns and trade spread south along the coast from the Iron Age (Akhziv, Akko, Dor), and most of all in the Persian period (5th–4th centuries BCE).",
+      anchors:[{ orig:"KUR.ṣur-ru KUR.ṣi-du-nu", trans:"“Tyre, Sidon…”", where:"Calah slab of Adad-nirari III, line 12, c. 800 BCE. RIMA 3 A.0.104.8" }] },
+    names:{
+      own:{ status:"anchor", text:"By their city: Sidonians, Tyrians. The Sidonian king's own coffin speaks of land given “to the Sidonians”. Whether they also called themselves “Canaanites” is still to check.",
+        anchors:[{ orig:"ועד יתן לן אדן מלכם אית דאר ויפי ארצת דגן האדרת אש בשד שרן … לצדנם לעלם", trans:"“And further, the lord of kings gave to us Dor and Jaffa, the glorious corn-lands which are in the field of Sharon … that they might belong to the Sidonians for ever.”", where:"Sarcophagus of Eshmunazar II, king of Sidon, lines 18–20 (Louvre AO 4806), 5th century BCE. Cooke (1903), no. 5" }] },
+      others:[
+        { n:"Phoinikes", orig:"Φοίνικες", by:"Greek writers", status:"consensus" },
+        { n:"Sidonians", orig:"צִידֹנִים", by:"the Bible", status:"consensus" },
+        { n:"Tyre and Sidon", orig:"KUR.ṣur-ru KUR.ṣi-du-nu", by:"Assyrian kings", status:"anchor", see:"came" }
+      ] },
+    where:{ status:"anchor",
+      text:"Tyre and Sidon, in today's Lebanon, and down the coast of the land: Akhziv, Akko, Shiqmona, Dor, Jaffa. In the Persian period the Sidonians held the Sharon plain with Dor and Jaffa. In Greek times a community of Sidonians lived as far inland as Maresha." },
+    population:[
+      { y:-450, label:"Persian period", value:"No estimate found yet", status:"none", how:"", source:"To research (asked of our researcher)" }
+    ],
+    ending:{ status:"consensus",
+      text:"No end event. After Alexander the Phoenician cities and their people became Greek-speaking, by stages: Greek names, Greek on coins and gravestones, Phoenician fading from use by the Roman period. The people did not leave; they became part of the Greek-speaking population of the coastal cities. Dated points for the fade are still to gather.",
+      anchors:[], views:[] }
+  },
+  events:[
+    { y:-800, label:"Tyre and Sidon named by Assyria", kind:"event", status:"anchor", text:"Adad-nirari III's list of western lands." },
+    { y:-450, label:"Dor and Jaffa given to Sidon", kind:"event", status:"anchor", text:"Eshmunazar II: “the lord of kings gave to us Dor and Jaffa”." },
+    { y:-332, label:"Alexander takes Tyre", kind:"event", status:"consensus", text:"The start of Greek rule; the slow change to Greek begins." }
+  ],
+  places:[
+    { label:"c. 800 BCE", y:-800, status:"consensus", note:"The port cities of the northern coast and their outposts down to Akko.",
+      areas:[[[35.08,32.9],[35.2,32.92],[35.32,33.3],[35.45,33.6],[35.4,33.65],[35.2,33.35],[35.07,33.0]]],
+      towns:[["Tyre",[35.195,33.271]],["Sidon",[35.371,33.563]],["Akhziv",[35.102,33.048]],["Akko",[35.069,32.921]]] },
+    { label:"c. 450 BCE", y:-450, status:"anchor", note:"Persian period: the Sidonians also hold the Sharon coast with Dor and Jaffa.",
+      areas:[[[35.08,32.9],[35.2,32.92],[35.32,33.3],[35.45,33.6],[35.4,33.65],[35.2,33.35],[35.07,33.0]],[[34.73,32.03],[34.84,32.03],[34.98,32.6],[35.0,32.75],[34.94,32.75],[34.86,32.5],[34.74,32.15]]],
+      towns:[["Tyre",[35.195,33.271]],["Sidon",[35.371,33.563]],["Akko",[35.069,32.921]],["Dor",[34.915,32.617]],["Jaffa",[34.752,32.054]]] }
+  ],
+  related:[{ t:"Main map: the Persian period (the Phoenician coast)", href:"../merged/#persian" }],
+  todo:["Maresha's “Sidonians” (Hellenistic tomb inscription): quote.","Did they call themselves Canaanites? (coins of Laodicea; Augustine): check.","The last Phoenician inscriptions on the coast of the land.","A population estimate for the coastal towns."] },
+
+/* ======================================================================= */
 { id:"circassians", name:"Circassians", era:"Modern", color:"#3f7a6a",
   lede:"Muslim refugees from the north-west Caucasus, driven out by Russia in the 1860s and resettled by the Ottoman government in 1878. Two villages remain in Israel, larger communities in Jordan; most Circassians of the Golan left in the 1967 war.",
   domain:[1850, 2026],
@@ -312,9 +464,6 @@ window.PEOPLES = [
 
 // Peoples on Zev's list not yet worked through. Shown as rows with no band, so nothing is drawn before it is researched.
 window.PEOPLES_NEXT = [
-  { name:"Moabites", era:"Ancient", hint:"One of the few peoples who name themselves in their own long inscription (the Mesha stele, c. 840 BCE)." },
-  { name:"Ammonites", era:"Ancient", hint:"Rabbat-Ammon (Amman); their own inscriptions, then Tobiads and Ammanitis in Greek times." },
-  { name:"Phoenicians", era:"Ancient", hint:"Called themselves by their cities (Sidonians, Tyrians) or Canaanites; “Phoenicians” is the Greeks' name. Also settled on our coast (Dor, Akko, Maresha's Sidonians)." },
-  { name:"Greeks of the classical period", era:"Classical", hint:"Settlers and soldiers versus local people who took up Greek ways: who counts as a Greek?" },
-  { name:"Druze", era:"Medieval → today", hint:"A closed community since c. 1043 CE; call themselves al-Muwaḥḥidūn. When they reached the Carmel and Galilee villages." }
+  { name:"Greeks of the classical period", era:"Classical", hint:"Settlers and soldiers versus local people who took up Greek ways: who counts as a Greek? Research under way." },
+  { name:"Druze", era:"Medieval → today", hint:"A closed community since c. 1043 CE; call themselves al-Muwaḥḥidūn. When they reached Galilee, the Carmel and the Golan. Research under way (the Carmel villages are already on the main map at Daliyat al-Karmil)." }
 ];
