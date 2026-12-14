@@ -201,6 +201,7 @@ function setEra(i, quiet){
   });
   zoomLabels();
   if (window.CITIES) CITIES.onEra(quiet);
+  if (window.GEO) GEO.onEra();
   if (map && ready && !quiet) frameEra(ERAS[i]);
 }
 
@@ -305,6 +306,7 @@ function zoomLabels(){
     placed.push(d.getBoundingClientRect());
   });
   if (window.CITIES) CITIES.labels();   // MERGED: city names go after the area names
+  if (window.GEO) GEO.labels();   // MERGED: geographic feature names (geo.js) go last
 }
 
 function startMap(){
