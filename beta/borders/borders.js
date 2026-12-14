@@ -4001,7 +4001,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"Εἰσὶν αἱ πᾶσαι ἐπαρχίαι καὶ πόλεις αἱ ὑπὸ τὸν βασιλέα τῶν Ῥωμαίων διοικούμεναι τὸν ἐν Κωνσταντινουπόλει",
               trans:"“These are all the provinces and cities governed under the emperor of the Romans who is in Constantinople.”",
-              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE), Burckhardt ed. (1893), 631.3" }
+              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE, almost a century before these events), Burckhardt ed. (1893), 631.3" }
           ],
           more:"“Byzantine” is a modern scholars' name. The empire called itself Roman until its end in 1453." },
         { id:"byz-p1",
@@ -4025,8 +4025,8 @@ window.BORDERS = { eras:[
           shape:"The heart of the land: the coast from Raphia, Gaza and Ascalon up to Caesarea and Dor, and the hills of Judea and Samaria (Jerusalem, Neapolis, Sebaste). Its city list has no town east of the Jordan. Capital: Caesarea.",
           anchors:[
             { orig:"Ἐπαρχία Παλαιστίνης, ὑπὸ κονσουλάριον, πόλεις κβ΄. Καισάρεια μητρόπολις.",
-              trans:"“Province of Palestine, under a consularis, 22 cities. Caesarea, metropolis.” (The list calls this one simply “Palestine.”)",
-              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE), Burckhardt ed. (1893), 717.8–718.1" }
+              trans:"“Province of Palestine, under a consularis, 22 cities. Caesarea, metropolis.” (The list calls this one simply “Palestine”. The manuscripts in fact list 21 names, from Caesarea and Dora to Gaza, Raphia and Ascalon, with Jerusalem as “Aelia and Hierosolyma”; none east of the Jordan.)",
+              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE, almost a century before these events), Burckhardt ed. (1893), 717.8–719.11" }
           ],
           more:"For Jews in these centuries, the land is “the Land of Israel” (in rabbinic writing). The Christian name is the Holy Land. See the names page." },
         { id:"byz-p2",
@@ -4047,11 +4047,11 @@ window.BORDERS = { eras:[
               by:"Greek writers and lists" }
           ],
           status:"anchor",
-          shape:"Galilee, the Golan and the Jordan valley around the Sea of Galilee, with Gadara and Abila across the Jordan. Scythopolis (Beth-Shean) heads its list. Most of the land's Jews live here.",
+          shape:"Galilee, the Golan and the Jordan valley around the Sea of Galilee, with Pella, Gadara, Abila and Capitolias across the Jordan. Scythopolis (Beth-Shean) heads its list. Most of the land's Jews live here.",
           anchors:[
             { orig:"Ἐπαρχία Παλαιστίνης β΄, ὑπὸ ἡγεμόνα, πόλεις ια΄. Σκυθόπολις.",
-              trans:"“Province of Second Palestine, under a governor, 11 cities. Scythopolis…” (then Gadara, Abila, Capitolias, Hippos, Tiberias…)",
-              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE), Burckhardt ed. (1893), 719.12–720.11" }
+              trans:"“Province of Second Palestine, under a governor, 11 cities. Scythopolis…” (then Sella, i.e. Pella, Gadara, Abila, Capitolias, Hippos, Tiberias, Helenopolis, Diocaesarea, Maximianopolis, Gabai)",
+              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE, almost a century before these events), Burckhardt ed. (1893), 719.12–720.11" }
           ] },
         { id:"byz-p3",
           kind:"unit",
@@ -4074,8 +4074,8 @@ window.BORDERS = { eras:[
           shape:"The dry south: the Negev (Elusa, Mampsis), southern Moab (Areopolis and Kerak), Edom, the Arava and Sinai. Capital: Petra. Its desert edge was not a line at all.",
           anchors:[
             { orig:"Ἐπαρχία Παλαιστίνης, ὑπὸ ἡγεμόνα, πόλεις ι΄. Πέτρα.",
-              trans:"“Province of Palestine, under a governor, 10 cities. Petra…” (then Charachmoba (Kerak), Areopolis, Zoora, Mampsis, Elusa…)",
-              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE), Burckhardt ed. (1893), 721.1–10" }
+              trans:"“Province of Palestine, under a governor, 10 cities. Petra…” (then Augustopolis, Arindela, Charagmouba (Kerak), Areopolis, Zoora, Mampsis, Bitarous, Elousa, Salton). It names no town in Sinai, and not Aila.",
+              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE, almost a century before these events), Burckhardt ed. (1893), 721.1–11" }
           ],
           future:"Also wanted: the Beersheba edict (a tax list of Third Palestine) or the Petra papyri." },
         { id:"byz-arabia",
@@ -4097,7 +4097,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"Ἐπαρχία Ἀραβίας, ὑπὸ κονσουλάριον, πόλεις ιζ΄. Βόστρα.",
               trans:"“Province of Arabia, under a consularis, 17 cities. Bostra…” (with Medaba, Gerasa, Philadelphia)",
-              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE), Burckhardt ed. (1893), 721.12–722.9" }
+              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE, almost a century before these events), Burckhardt ed. (1893), 721.12–723.5" }
           ] },
         { id:"byz-phoenice",
           kind:"neighbor",
@@ -4114,11 +4114,11 @@ window.BORDERS = { eras:[
               by:"Roman administration" }
           ],
           status:"anchor",
-          shape:"The coast north of Carmel and the land around Damascus.",
+          shape:"The coast north of Carmel, with Paneas (Banias) at the foot of Hermon, and the land around Damascus.",
           anchors:[
             { orig:"Ἐπαρχία Φοινίκης, ὑπὸ κονσουλάριον, πόλεις ιδ΄. Τύρος.",
-              trans:"“Province of Phoenice, under a consularis, 14 cities. Tyre…” (with Ptolemais, Sidon, Berytus). Phoenice Libanensis follows, headed by Emesa, with Damascus fourth.",
-              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE), Burckhardt ed. (1893), 715.5–717.4" }
+              trans:"“Province of Phoenice, under a consularis, 14 cities. Tyre…” (with Ptolemais, Sidon, Berytus, and last Paneas, at the foot of Hermon). Phoenice Libanensis follows, with 6 cities, headed by Emesa, with Damascus third.",
+              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE, almost a century before these events), Burckhardt ed. (1893), 715.5–717.4" }
           ] }
       ],
       arrows:[
@@ -4138,8 +4138,37 @@ window.BORDERS = { eras:[
       removal:{ who:"People of Jerusalem",
         by:"The Sasanian Persian army; accounts differ on who else took part",
         to:"Captives taken to Persia",
-        text:"This stop shows only the bare frame for now. The accounts from each side, and the archaeology, will appear here in their own words once anchored.",
-        anchors:[] } },
+        text:"Three Christian writers give the fullest accounts; no Persian account and no Jewish text of 614 has yet been found and checked. Antiochus Strategos, a monk of Mar Saba who lived through it, tells that the Persians picked out skilled builders to take to Persia, shut the rest of the people in the Mamilla reservoir, and that Jews bought Christian captives and killed them. Sebeos (Armenian, c. 660s) says Jews had joined the Persians, and that inside the city Christians had first killed many Jews. Theophanes (c. 813) says many were killed “through the hand of the Jews”, 90,000 “as some say”. The numbers of the dead, each as its source gives it: 66,509 (Antiochus); 57,000, or 17,000 in another edition (Sebeos); 90,000 “as some say” (Theophanes). Captives: 35,000 (Sebeos).",
+        anchors:[
+          { orig:"bade those be picked out on one side who were skilled in architecture, that they might be carried captive to Persia; but he seized the remainder of the people and shut them up in the reservoir of Mamel",
+            trans:"(The total of the dead in this account: “66,509 souls”.)",
+            where:"Antiochus Strategos (monk of Mar Saba, eyewitness), Georgian version, in Conybeare's English, English Historical Review 25 (1910), pp. 507–508, 516",
+            check:"the Georgian text not yet seen" },
+          { orig:"ce nombre s'élevait à 57,000; ceux qu'ils firent captifs, vivants, étaient de 35,000 hommes. Ils prirent aussi le patriarche Zacharie et le gardien de la croix",
+            trans:"“This number came to 57,000; those whom they took captive, alive, were 35,000 men. They also took the patriarch Zacharias and the keeper of the Cross.” (Another edition gives 17,000 dead.) (translation by our researcher)",
+            where:"Sebeos (Armenian bishop, c. 660s), History, ch. 24, in Macler's French (1904), pp. 68–69",
+            check:"the Armenian text not yet seen" },
+          { orig:"παρέλαβον οἱ Πέρσαι τὸν Ἰορδάνην καὶ Παλαιστίνην καὶ τὴν ἁγίαν πόλιν πολέμῳ καὶ πολλοὺς ἀπέκτειναν ἐν αὐτῇ διὰ χειρὸς τῶν Ἰουδαίων, ὥς φασί τινες, μυριάδας ἐννέα",
+            trans:"“The Persians took the Jordan, Palestine and the holy city by war, and killed many in it through the hand of the Jews, as some say, 90,000.” He adds that the patriarch and the Cross were taken to Persia “with many captives”. (translation by our researcher)",
+            where:"Theophanes (Byzantine chronicler, c. 813), Chronographia, A.M. 6106, de Boor p. 300.29–301.5" }
+        ] } },
+    { id:"dep617",
+      kind:"event",
+      same:"sas620",
+      tick:"Jews driven out",
+      year:"after 614",
+      title:"The Persian king orders the Jews out of Jerusalem",
+      note:"After taking Jerusalem, the Persian king, by Sebeos' account, ordered the captives treated with pity and the city rebuilt, and then ordered the Jews driven out of the city. Sebeos gives no date; it fell some time after 614, under Persian rule.",
+      removal:{ who:"Jews of Jerusalem",
+        by:"The Persian king (Khosrow II), by Sebeos' account",
+        to:"Out of the city",
+        text:"Only one source has been found for this so far, the Armenian bishop Sebeos (c. 660s), read in French translation. No Persian or Jewish account of it has yet been checked.",
+        anchors:[
+          { orig:"ordonna ensuite de chasser de la ville les Juifs; et l'on accomplit immédiatement l'ordre royal",
+            trans:"“He then ordered that the Jews be driven out of the city; and the royal order was carried out at once.” (translation by our researcher)",
+            where:"Sebeos, History, ch. 24, in Macler's French (1904), p. 69",
+            check:"the Armenian text not yet seen" }
+        ] } },
     { id:"sas620",
       tick:"Persian rule",
       year:"614–628",
@@ -4160,7 +4189,12 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The Persian empire's hold over the whole region in these years.",
-          anchors:[],
+          anchors:[
+            { orig:"toute la Palestine se soumit volontairement à la domination du roi des Perses",
+              trans:"“All Palestine submitted willingly to the rule of the king of the Persians.” Antiochus tells of the Cross returned to Jerusalem by Heraclius “in the 21st year after the accession of Heraclius”. (translation by our researcher)",
+              where:"Sebeos, History, in Macler's French (1904), p. 68; Antiochus Strategos, Conybeare p. 516",
+              check:"the name Ērānšahr in a document of these years not yet found" }
+          ],
           lasted:"614–628/630" },
         { id:"sa-p1",
           kind:"unit",
@@ -4183,8 +4217,8 @@ window.BORDERS = { eras:[
           shape:"The Byzantine province, under Persian occupation. ",
           anchors:[
             { orig:"Ἐπαρχία Παλαιστίνης, ὑπὸ κονσουλάριον, πόλεις κβ΄. Καισάρεια μητρόπολις.",
-              trans:"“Province of Palestine, under a consularis, 22 cities. Caesarea, metropolis.” (The list calls this one simply “Palestine.”)",
-              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE), Burckhardt ed. (1893), 717.8–718.1" }
+              trans:"“Province of Palestine, under a consularis, 22 cities. Caesarea, metropolis.” (The list calls this one simply “Palestine”. The manuscripts in fact list 21 names, from Caesarea and Dora to Gaza, Raphia and Ascalon, with Jerusalem as “Aelia and Hierosolyma”; none east of the Jordan.)",
+              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE, almost a century before these events), Burckhardt ed. (1893), 717.8–719.11" }
           ],
           more:"For Jews in these centuries, the land is “the Land of Israel” (in rabbinic writing). The Christian name is the Holy Land. See the names page." },
         { id:"sa-p2",
@@ -4208,8 +4242,8 @@ window.BORDERS = { eras:[
           shape:"The Byzantine province, under Persian occupation. ",
           anchors:[
             { orig:"Ἐπαρχία Παλαιστίνης β΄, ὑπὸ ἡγεμόνα, πόλεις ια΄. Σκυθόπολις.",
-              trans:"“Province of Second Palestine, under a governor, 11 cities. Scythopolis…” (then Gadara, Abila, Capitolias, Hippos, Tiberias…)",
-              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE), Burckhardt ed. (1893), 719.12–720.11" }
+              trans:"“Province of Second Palestine, under a governor, 11 cities. Scythopolis…” (then Sella, i.e. Pella, Gadara, Abila, Capitolias, Hippos, Tiberias, Helenopolis, Diocaesarea, Maximianopolis, Gabai)",
+              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE, almost a century before these events), Burckhardt ed. (1893), 719.12–720.11" }
           ] },
         { id:"sa-p3",
           kind:"unit",
@@ -4232,8 +4266,8 @@ window.BORDERS = { eras:[
           shape:"The Byzantine province, under Persian occupation. ",
           anchors:[
             { orig:"Ἐπαρχία Παλαιστίνης, ὑπὸ ἡγεμόνα, πόλεις ι΄. Πέτρα.",
-              trans:"“Province of Palestine, under a governor, 10 cities. Petra…” (then Charachmoba (Kerak), Areopolis, Zoora, Mampsis, Elusa…)",
-              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE), Burckhardt ed. (1893), 721.1–10" }
+              trans:"“Province of Palestine, under a governor, 10 cities. Petra…” (then Augustopolis, Arindela, Charagmouba (Kerak), Areopolis, Zoora, Mampsis, Bitarous, Elousa, Salton). It names no town in Sinai, and not Aila.",
+              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE, almost a century before these events), Burckhardt ed. (1893), 721.1–11" }
           ],
           future:"Also wanted: the Beersheba edict (a tax list of Third Palestine) or the Petra papyri." },
         { id:"sa-arabia",
@@ -4255,7 +4289,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"Ἐπαρχία Ἀραβίας, ὑπὸ κονσουλάριον, πόλεις ιζ΄. Βόστρα.",
               trans:"“Province of Arabia, under a consularis, 17 cities. Bostra…” (with Medaba, Gerasa, Philadelphia)",
-              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE), Burckhardt ed. (1893), 721.12–722.9" }
+              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE, almost a century before these events), Burckhardt ed. (1893), 721.12–723.5" }
           ] },
         { id:"sa-phoenice",
           kind:"neighbor",
@@ -4272,11 +4306,11 @@ window.BORDERS = { eras:[
               by:"Roman administration" }
           ],
           status:"anchor",
-          shape:"The coast north of Carmel and the land around Damascus.",
+          shape:"The coast north of Carmel, with Paneas (Banias) at the foot of Hermon, and the land around Damascus.",
           anchors:[
             { orig:"Ἐπαρχία Φοινίκης, ὑπὸ κονσουλάριον, πόλεις ιδ΄. Τύρος.",
-              trans:"“Province of Phoenice, under a consularis, 14 cities. Tyre…” (with Ptolemais, Sidon, Berytus). Phoenice Libanensis follows, headed by Emesa, with Damascus fourth.",
-              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE), Burckhardt ed. (1893), 715.5–717.4" }
+              trans:"“Province of Phoenice, under a consularis, 14 cities. Tyre…” (with Ptolemais, Sidon, Berytus, and last Paneas, at the foot of Hermon). Phoenice Libanensis follows, with 6 cities, headed by Emesa, with Damascus third.",
+              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE, almost a century before these events), Burckhardt ed. (1893), 715.5–717.4" }
           ] }
       ] },
     { id:"dep630",
@@ -4289,14 +4323,18 @@ window.BORDERS = { eras:[
       removal:{ who:"Jews of Jerusalem and its surroundings",
         by:"Emperor Heraclius",
         to:"Accounts differ",
-        text:"This stop shows only the bare frame for now. The accounts from each side, and the archaeology, will appear here in their own words once anchored.",
-        anchors:[] } },
+        text:"Theophanes, writing about 813, tells that Heraclius, on restoring the Cross and the patriarch, drove the Jews out of Jerusalem and forbade them to come within three miles of it. He gives no number and names no killing here. Other Christian accounts (Eutychius, Fredegar, the Doctrina Jacobi on forced baptism) and any Jewish text of the time have not yet been checked. Theophanes dates it to his year 6120; scholars usually place the visit in 630.",
+        anchors:[
+          { orig:"ἀπήλασε τοὺς Ἑβραίους ἀπὸ τῆς ἁγίας πόλεως, κελεύσας μὴ ἔχειν αὐτοὺς ἐξουσίαν ἀπὸ τριῶν μιλίων τῆς ἁγίας πόλεως πλησιάζειν",
+            trans:"The emperor entered Jerusalem, restored the patriarch and the Cross, “and drove the Hebrews out of the holy city, ordering that they should not have leave to come nearer the holy city than three miles”. (translation by our researcher)",
+            where:"Theophanes, Chronographia, A.M. 6120, de Boor p. 328.23–28" }
+        ] } },
     { id:"conq634",
       tick:"Arab armies arrive",
       year:"634",
       title:"The Arab armies arrive",
       span:"The conquest of the land took about seven years, 634 to 640/641",
-      note:"Soon after the death of Muhammad (632), armies of the new Muslim state in Arabia under the first caliph, Abu Bakr, moved north into Byzantine Syria and Palestine. They defeated a Byzantine force near Gaza (the battle of Dathin) and a larger army at Ajnadayn, south-west of Jerusalem. The Byzantine provinces still stood; the map shows where the first battles were fought.",
+      note:"Soon after the death of Muhammad (632), armies of the new Muslim state in Arabia under the first caliph, Abu Bakr, moved north into Byzantine Syria and Palestine. They defeated a Byzantine force near Gaza (the battle of Dathin) and a larger army at Ajnadayn, south-west of Jerusalem. The Byzantine provinces still stood; the map shows where the first battles were fought. The Greek chronicler Theophanes says the first generals “took Hera and all the land of Gaza”.",
       arrows:[
         { at:[34,30.4],
           text:"↑ armies from Arabia" },
@@ -4323,7 +4361,10 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"Εἰσὶν αἱ πᾶσαι ἐπαρχίαι καὶ πόλεις αἱ ὑπὸ τὸν βασιλέα τῶν Ῥωμαίων διοικούμεναι τὸν ἐν Κωνσταντινουπόλει",
               trans:"“These are all the provinces and cities governed under the emperor of the Romans who is in Constantinople.”",
-              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE), Burckhardt ed. (1893), 631.3" }
+              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE, almost a century before these events), Burckhardt ed. (1893), 631.3" },
+            { orig:"Εἰσὶν αἱ πᾶσαι ἐπαρχίαι καὶ πόλεις αἱ ὑπὸ τὸν βασιλέα τῶν Ῥωμαίων διοικούμεναι τὸν ἐν Κωνσταντινουπόλει, ἐπαρχίαι ξδ΄, πόλεις ϡλε΄, ὡς ὑποτέτακται.",
+              trans:"“These are all the provinces and cities governed under the emperor of the Romans in Constantinople: 64 provinces, 935 cities, as listed below.” (translation by our researcher)",
+              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE, almost a century before these events), Burckhardt ed. (1893), 631.3" }
           ],
           more:"“Byzantine” is a modern scholars' name. The empire called itself Roman until its end in 1453.",
           lasted:"Byzantine rule here, from the 4th century to 634–640" },
@@ -4348,8 +4389,8 @@ window.BORDERS = { eras:[
           shape:"The heart of the land: the coast from Raphia, Gaza and Ascalon up to Caesarea and Dor, and the hills of Judea and Samaria (Jerusalem, Neapolis, Sebaste). Its city list has no town east of the Jordan. Capital: Caesarea.",
           anchors:[
             { orig:"Ἐπαρχία Παλαιστίνης, ὑπὸ κονσουλάριον, πόλεις κβ΄. Καισάρεια μητρόπολις.",
-              trans:"“Province of Palestine, under a consularis, 22 cities. Caesarea, metropolis.” (The list calls this one simply “Palestine.”)",
-              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE), Burckhardt ed. (1893), 717.8–718.1" }
+              trans:"“Province of Palestine, under a consularis, 22 cities. Caesarea, metropolis.” (The list calls this one simply “Palestine”. The manuscripts in fact list 21 names, from Caesarea and Dora to Gaza, Raphia and Ascalon, with Jerusalem as “Aelia and Hierosolyma”; none east of the Jordan.)",
+              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE, almost a century before these events), Burckhardt ed. (1893), 717.8–719.11" }
           ],
           more:"For Jews in these centuries, the land is “the Land of Israel” (in rabbinic writing). The Christian name is the Holy Land. See the names page." },
         { id:"c1-p2",
@@ -4370,11 +4411,11 @@ window.BORDERS = { eras:[
               by:"Greek writers and lists" }
           ],
           status:"anchor",
-          shape:"Galilee, the Golan and the Jordan valley around the Sea of Galilee, with Gadara and Abila across the Jordan. Scythopolis (Beth-Shean) heads its list. Most of the land's Jews live here.",
+          shape:"Galilee, the Golan and the Jordan valley around the Sea of Galilee, with Pella, Gadara, Abila and Capitolias across the Jordan. Scythopolis (Beth-Shean) heads its list. Most of the land's Jews live here.",
           anchors:[
             { orig:"Ἐπαρχία Παλαιστίνης β΄, ὑπὸ ἡγεμόνα, πόλεις ια΄. Σκυθόπολις.",
-              trans:"“Province of Second Palestine, under a governor, 11 cities. Scythopolis…” (then Gadara, Abila, Capitolias, Hippos, Tiberias…)",
-              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE), Burckhardt ed. (1893), 719.12–720.11" }
+              trans:"“Province of Second Palestine, under a governor, 11 cities. Scythopolis…” (then Sella, i.e. Pella, Gadara, Abila, Capitolias, Hippos, Tiberias, Helenopolis, Diocaesarea, Maximianopolis, Gabai)",
+              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE, almost a century before these events), Burckhardt ed. (1893), 719.12–720.11" }
           ] },
         { id:"c1-p3",
           kind:"unit",
@@ -4397,8 +4438,8 @@ window.BORDERS = { eras:[
           shape:"The dry south: the Negev (Elusa, Mampsis), southern Moab (Areopolis and Kerak), Edom, the Arava and Sinai. Capital: Petra. Its desert edge was not a line at all.",
           anchors:[
             { orig:"Ἐπαρχία Παλαιστίνης, ὑπὸ ἡγεμόνα, πόλεις ι΄. Πέτρα.",
-              trans:"“Province of Palestine, under a governor, 10 cities. Petra…” (then Charachmoba (Kerak), Areopolis, Zoora, Mampsis, Elusa…)",
-              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE), Burckhardt ed. (1893), 721.1–10" }
+              trans:"“Province of Palestine, under a governor, 10 cities. Petra…” (then Augustopolis, Arindela, Charagmouba (Kerak), Areopolis, Zoora, Mampsis, Bitarous, Elousa, Salton). It names no town in Sinai, and not Aila.",
+              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE, almost a century before these events), Burckhardt ed. (1893), 721.1–11" }
           ],
           future:"Also wanted: the Beersheba edict (a tax list of Third Palestine) or the Petra papyri." },
         { id:"c1-arabia",
@@ -4420,7 +4461,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"Ἐπαρχία Ἀραβίας, ὑπὸ κονσουλάριον, πόλεις ιζ΄. Βόστρα.",
               trans:"“Province of Arabia, under a consularis, 17 cities. Bostra…” (with Medaba, Gerasa, Philadelphia)",
-              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE), Burckhardt ed. (1893), 721.12–722.9" }
+              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE, almost a century before these events), Burckhardt ed. (1893), 721.12–723.5" }
           ] },
         { id:"c1-phoenice",
           kind:"neighbor",
@@ -4437,11 +4478,11 @@ window.BORDERS = { eras:[
               by:"Roman administration" }
           ],
           status:"anchor",
-          shape:"The coast north of Carmel and the land around Damascus.",
+          shape:"The coast north of Carmel, with Paneas (Banias) at the foot of Hermon, and the land around Damascus.",
           anchors:[
             { orig:"Ἐπαρχία Φοινίκης, ὑπὸ κονσουλάριον, πόλεις ιδ΄. Τύρος.",
-              trans:"“Province of Phoenice, under a consularis, 14 cities. Tyre…” (with Ptolemais, Sidon, Berytus). Phoenice Libanensis follows, headed by Emesa, with Damascus fourth.",
-              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE), Burckhardt ed. (1893), 715.5–717.4" }
+              trans:"“Province of Phoenice, under a consularis, 14 cities. Tyre…” (with Ptolemais, Sidon, Berytus, and last Paneas, at the foot of Hermon). Phoenice Libanensis follows, with 6 cities, headed by Emesa, with Damascus third.",
+              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE, almost a century before these events), Burckhardt ed. (1893), 715.5–717.4" }
           ] },
         { id:"c1-dathin",
           kind:"city",
@@ -4453,12 +4494,24 @@ window.BORDERS = { eras:[
             text:"Dathin, 634" },
           title:"Dathin: the first battle (early 634)",
           names:[
-            { n:"Dathin, 634",
-              by:"Arabic and Greek sources" }
+            { n:"Dāthin",
+              orig:"داثن",
+              by:"Arabic sources (al-Balādhurī)" },
+            { n:"Dathesmos",
+              orig:"Δάθεσμος",
+              by:"Theophanes" }
           ],
           status:"consensus",
           shape:"A Byzantine force from Gaza was defeated by Muslim troops near here early in 634; the site's exact place is not known.",
-          anchors:[] },
+          anchors:[
+            { orig:"قالوا وأوّل وقعة كانت بين المسلمين وعدوّهم بقرية من قرى غزّة يقال لها داثن",
+              trans:"“The first conflict between the Moslems and the enemy took place in Dathin, one of the villages of Ghazzah.”",
+              where:"al-Balādhurī (9th century), Futūḥ al-Buldān, ed. de Goeje, p. 109.9–12; translation Hitti" },
+            { orig:"fuit pugna Romanorum cum Arabibus Moḥamedi in Palestina ad orientem Gazae duodecim miliaribus: aufugerunt Romani et dereliquerunt Patricium filium Iardan, et hunc occiderunt Arabes. Ibi occisi sunt quasi quadraginta milia rusticorum pauperum e Palaestina: christiani, iudaei et samaritani.",
+              trans:"“There was a battle of the Romans with the Arabs of Muḥammad in Palestine, twelve miles east of Gaza” on Friday 4 February 634. “The Romans fled … About forty thousand poor villagers of Palestine were killed: Christians, Jews and Samaritans.” (The editor thought the number misunderstood; many translators read 4,000. That this battle is Dathin is a modern identification.) (translation by our researcher)",
+              where:"Chronicle of 640 (Thomas the Presbyter, Syriac), in Chabot's Latin, CSCO Scr. Syri III.4, p. 114",
+              check:"the Syriac text not yet seen" }
+          ] },
         { id:"c1-ajnadayn",
           kind:"city",
           color:"#7a3f2a",
@@ -4469,12 +4522,17 @@ window.BORDERS = { eras:[
             text:"Ajnadayn, 634" },
           title:"Ajnadayn: the first great battle (634)",
           names:[
-            { n:"Ajnadayn, 634",
-              by:"Arabic and Greek sources" }
+            { n:"Ajnādayn",
+              orig:"أجنادين",
+              by:"Arabic sources" }
           ],
           status:"consensus",
           shape:"The Muslim armies defeated a large Byzantine army here in the summer of 634. The site is debated; it is usually placed in the hills south-west of Jerusalem.",
-          anchors:[] }
+          anchors:[
+            { orig:"ثمّ كانت وقعة أجنادين وشهدها من الروم زهاء مائة ألف",
+              trans:"“In this battle about 100,000 Greeks took part.” It was fought “on Monday twelve days before the end of Jumada I, year 13” (634); others give dates in Jumada II.",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, pp. 113.13–114.14; translation Hitti" }
+          ] }
       ],
       cityHead:"Places" },
     { id:"conq636",
@@ -4482,7 +4540,7 @@ window.BORDERS = { eras:[
       year:"636",
       title:"After the Yarmuk: the country falls, the cities hold out",
       span:"Rashidun caliphs 632–661 (Abu Bakr, then Umar from 634)",
-      note:"In August 636 the Muslim armies destroyed the main Byzantine field army at the Yarmuk river. After that, Byzantium no longer tried to hold the region in the open. Fortified cities, above all Jerusalem and Caesarea, held out under siege; Damascus had already surrendered.",
+      note:"In August 636 the Muslim armies destroyed the main Byzantine field army at the Yarmuk river. After that, Byzantium no longer tried to hold the region in the open. Fortified cities, above all Jerusalem and Caesarea, held out under siege. Damascus had surrendered (by the Arabic accounts; Theophanes puts it after the Yarmuk); Gaza, by the Arabic accounts, had been taken in the first campaign.",
       features:[
         { id:"c2-muslim",
           kind:"unit",
@@ -4497,8 +4555,15 @@ window.BORDERS = { eras:[
               orig:"بلاد الشام" }
           ],
           status:"consensus",
-          shape:"Approximate. After the battles of Fahl (Pella, 635) and the Yarmuk (636) the open country, the Jordan valley, Galilee, the Golan and Transjordan were in Muslim hands, and Damascus had surrendered. Walled cities on the coast and Jerusalem still held out.",
-          anchors:[] },
+          shape:"Approximate. After the battles of Fahl (Pella, 635) and the Yarmuk (636) the open country, the Jordan valley, Galilee, the Golan and Transjordan were in Muslim hands, and Damascus had surrendered (by the Arabic accounts; Theophanes puts it after the Yarmuk). Gaza had been taken early. Walled cities on the coast and Jerusalem still held out.",
+          anchors:[
+            { orig:"فكان عمرو بن العاصى يقصد لفلسطين وكان شرحبيل يقصد للاردنّ وكان يزيد بن ابى سفين يقصد لارض دمشق",
+              trans:"“ʿAmr b. al-ʿĀṣ made for Filasṭīn, Shuraḥbīl for al-Urdunn, Yazīd b. Abī Sufyān for the land of Damascus.” (Abū Bakr ordered Khālid “to march to al-Shām”, p. 109.) (translation by our researcher)",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 116.4–6" },
+            { orig:"ثمّ انّ عمرو بن العاصى فتح غزّة فى خلافة ابى بكر",
+              trans:"“Later on in the caliphate of abu-Bakr, ʿAmr ibn-al-ʿAsi effected the conquest of Ghazzah” (before August 634).",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 138; translation Hitti, p. 213" }
+          ] },
         { id:"c2-byz",
           kind:"neighbor",
           color:"#8b3a3a",
@@ -4513,7 +4578,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"North of the conquered land, for now; the conquest of northern Syria followed in 637–638.",
-          anchors:[] },
+          anchors:[
+            { orig:"Ἡράκλειος δὲ τὴν Συρίαν καταλιπὼν ὡς ἀπελπίσας, ἄρας καὶ τὰ τίμια ξύλα ἀπὸ Ἱερουσαλὴμ ἐπὶ τὴν Κωνσταντινούπολιν ἀπῄει",
+              trans:"“Heraclius, leaving Syria as one who had given up hope, took the precious wood from Jerusalem too and went off to Constantinople.” (al-Balādhurī: after the Yarmuk he “fled from Antioch to Constantinople”.) (translation by our researcher)",
+              where:"Theophanes, Chronographia, A.M. 6125, de Boor p. 337.8–10" }
+          ] },
         { id:"c2-jerusalem",
           kind:"city",
           color:"#8b3a3a",
@@ -4525,11 +4594,15 @@ window.BORDERS = { eras:[
           title:"Jerusalem: still Byzantine",
           names:[
             { n:"Jerusalem",
-              by:"Arabic and Greek sources" }
+              by:"Arabic sources" }
           ],
           status:"consensus",
           shape:"A walled city still held by the Byzantines in 636.",
-          anchors:[] },
+          anchors:[
+            { orig:"وقدم ابو عبيدة … وذلك فى سنة ١٦ وهو محاصر ايلياء وايلياء مدينة بيت المقدس",
+              trans:"Abū ʿUbayda came “in the year 16 while he [ʿAmr] was besieging Īliyāʾ, and Īliyāʾ is the city of Bayt al-Maqdis”. Theophanes: Umar “besieged the holy city for two years”. (translation by our researcher)",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 138.13–15; Theophanes, de Boor p. 339.15–16" }
+          ] },
         { id:"c2-caesarea",
           kind:"city",
           color:"#8b3a3a",
@@ -4541,11 +4614,16 @@ window.BORDERS = { eras:[
           title:"Caesarea: still Byzantine",
           names:[
             { n:"Caesarea",
-              by:"Arabic and Greek sources" }
+              by:"Arabic sources" }
           ],
           status:"consensus",
           shape:"A walled city still held by the Byzantines in 636.",
-          anchors:[] },
+          anchors:[
+            { orig:"the first to lay siege to the city was ʿAmr ibn-al-ʿAsi who made his descent on it in Jumada I, year 13",
+              trans:"Theophanes: Caesarea fell “after a seven-year siege”.",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 140; translation Hitti, p. 216",
+              check:"the Arabic of this line not yet seen" }
+          ] },
         { id:"c2-ascalon",
           kind:"city",
           color:"#8b3a3a",
@@ -4557,27 +4635,15 @@ window.BORDERS = { eras:[
           title:"Ascalon: still Byzantine",
           names:[
             { n:"Ascalon",
-              by:"Arabic and Greek sources" }
+              by:"Arabic sources" }
           ],
           status:"consensus",
-          shape:"A walled city still held by the Byzantines in 636.",
-          anchors:[] },
-        { id:"c2-gaza",
-          kind:"city",
-          color:"#8b3a3a",
-          edge:"soft",
-          blob:[34.45,31.5,6,5],
-          label:{ at:[34.45,31.43],
-            cls:"city",
-            text:"Gaza" },
-          title:"Gaza: still Byzantine",
-          names:[
-            { n:"Gaza",
-              by:"Arabic and Greek sources" }
-          ],
-          status:"consensus",
-          shape:"A walled city still held by the Byzantines in 636.",
-          anchors:[] },
+          shape:"By one account still held by the Byzantines until after Caesarea; by another taken early by ʿAmr, then lost again.",
+          anchors:[
+            { orig:"ففتح عسقلان صلحا بعد كيد ويقال انّ عمرو بن العاصى كان فتحها ثمّ نقض اهلها وامدّهم الروم ففتحها معوية",
+              trans:"After Caesarea, “Muʿawiyah conquered ʿAskalan which capitulated after some resistance. According to others, however, it was ʿAmr ibn-al-ʿAsi who first conquered the city. Later, its inhabitants violated the covenant and were reinforced by the Greeks.”",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 142; translation Hitti, p. 219" }
+          ] },
         { id:"c2-fahl",
           kind:"city",
           color:"#7a3f2a",
@@ -4588,12 +4654,17 @@ window.BORDERS = { eras:[
             text:"Fahl, 635" },
           title:"Fahl (Pella): battle, 635",
           names:[
-            { n:"Fahl, 635",
-              by:"Arabic and Greek sources" }
+            { n:"Faḥl, 635",
+              orig:"فحل",
+              by:"Arabic sources (Pella, “Sella” in the Greek list)" }
           ],
           status:"consensus",
           shape:"Muslim victory over a Byzantine army near Pella in the Jordan valley, 635.",
-          anchors:[] },
+          anchors:[
+            { orig:"قالوا وكانت وقعة فحل من الاردنّ لليلتين بقيتا من ذى القعدة بعد خلافة عمر بن الخطّاب رضه بخمسة اشهر",
+              trans:"“The battle of Fihl in the province of the Jordan was fought two days before the end of dhu-l-Kaʿdah and five months after the proclamation of ʿUmar ibn-al-Khattab as caliph” (January 635; al-Ṭabarī says six months). “The Greek patrician with about 10,000 men was slaughtered.”",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 115.3–4; translation Hitti, pp. 176–177" }
+          ] },
         { id:"c2-yarmuk",
           kind:"city",
           color:"#7a3f2a",
@@ -4604,12 +4675,23 @@ window.BORDERS = { eras:[
             text:"Yarmuk, 636" },
           title:"The Yarmuk: battle, August 636",
           names:[
-            { n:"Yarmuk, 636",
-              by:"Arabic and Greek sources" }
+            { n:"al-Yarmūk",
+              orig:"اليرموك",
+              by:"Arabic sources" },
+            { n:"Hiermouchthas",
+              orig:"Ἱερμουχθᾶς",
+              by:"Theophanes" }
           ],
           status:"consensus",
           shape:"The decisive battle, fought over several days in the Yarmuk valley. The exact field and the numbers are debated.",
-          anchors:[] }
+          anchors:[
+            { orig:"قالوا جمع هرقل جموعا كثيرة من الروم واهل الشام واهل الجزيرة وارمينية تكون زهاء مائتى الف",
+              trans:"“Heraclius gathered large bodies of Greeks, Syrians, Mesopotamians and Armenians numbering about 200,000 … In this battle 24,000 Moslems took part … some 70,000 of them were put to death, and their remnants took to flight.” Fought “in Rajab, year 15” (August 636).",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, pp. 135, 137; translation Hitti, pp. 207, 210" },
+            { orig:"ἀνέμου δὲ πνεύσαντος κατὰ Ῥωμαίων νότου, μὴ δυνηθέντες ἀντωπῆσαι τοῖς ἐχθροῖς διὰ τὸν κονιορτὸν ἡττῶνται … ἦσαν δὲ ἀμφοτέρων τῶν στρατηγῶν χιλιάδες μ΄",
+              trans:"On Tuesday 23 Loos “a south wind blew against the Romans; unable to face the enemy because of the dust, they were beaten” and perished in the river's narrows; the two generals' armies “numbered 40,000”. (translation by our researcher)",
+              where:"Theophanes, Chronographia, A.M. 6126, de Boor p. 338.1–9" }
+          ] }
       ],
       cityHead:"Places" },
     { id:"depFlight",
@@ -4622,13 +4704,23 @@ window.BORDERS = { eras:[
       removal:{ who:"Byzantine officials and troops; some townspeople",
         by:"The conquest; terms differed from city to city",
         to:"Byzantine lands (Anatolia, Constantinople) by land and sea",
-        text:"This stop shows only the bare frame for now. The accounts from each side, and the archaeology, will appear here in their own words once anchored.",
-        anchors:[] } },
+        text:"Al-Balādhurī, writing in the 9th century from earlier reports, tells city by city: at Damascus “a great number of its inhabitants fled to Heraclius”, leaving houses the Muslims took over; on the coast many of the people of Sidon, ʿIrqa, Jubayl and Beirut left or were expelled (the Arabic can be read either way); at Tripoli the besieged were taken off by Byzantine ships at night; after Fahl and the Yarmuk the beaten troops scattered. Al-Ṭabarī's text of the assurance for Jerusalem lets the Byzantines (“the Rūm”) and any townspeople who wish leave in safety with their property. No source gives a total. Captives are counted separately on the Caesarea map.",
+        anchors:[
+          { orig:"ولكنّ دمشق لمّا فُتحت لحق بشر كثير من اهلها بهرقل وهو بانطاكية فكثرت فضول منازلها فنزلها المسلمون",
+            trans:"“When Damascus was taken possession of, a great number of its inhabitants fled to Heraclius who was then at Antioch, leaving many vacant dwellings behind that were later occupied by the Moslems.”",
+            where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 123.4–6 (citing al-Wāqidī); translation Hitti" },
+          { orig:"ففتحها فتحا يسيرا وجلا كثيرا من اهلها",
+            trans:"Of Sidon, ʿIrqa, Jubayl and Beirut: “These cities he conquered with great facility, expelling many of their inhabitants” (Hitti); the Arabic can also be read “and many of their people left”.",
+            where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 126" },
+          { orig:"وعليهم ان يُخرجوا منها الروم واللصوت فمن خرج منهم فانّه آمن على نفسه وماله حتّى يبلغوا مأمنهم ومن اقام منهم فهو آمن",
+            trans:"“And they must expel from it the Rūm and the robbers. Whoever of them leaves is safe in his person and property until they reach their place of safety; whoever of them stays is safe…” and townspeople who wish may go with the Rūm. (translation by our researcher)",
+            where:"The assurance to the people of Īliyāʾ (Jerusalem), in al-Ṭabarī, Taʾrīkh, ed. de Goeje, I, 2406.1–5" }
+        ] } },
     { id:"jer638",
       tick:"Jerusalem surrenders",
       year:"c. 637/638",
       title:"Jerusalem surrenders to the caliph Umar",
-      note:"After a long siege, Jerusalem surrendered, by most accounts to the caliph Umar in person, through the Patriarch Sophronius. Later Arabic sources preserve an assurance of safety for the city's Christians; its exact wording and date are debated. Jewish and Muslim sources also tell of Jews being allowed back into the city; the details are debated too.",
+      note:"After a long siege, Jerusalem surrendered on terms, by most accounts to the caliph Umar in person, through the Patriarch Sophronius; the sources date it from 636 to 638. Al-Ṭabarī preserves an assurance of safety for the city's Christians, with a clause that no Jews shall live with them; how much of its wording is authentic is debated. The Christian writer Sebeos tells that Jews, for a time with the conquerors' help, set up a place of prayer on the Temple site and were then pushed out of it; later Jewish sources tell of Jewish families allowed back into the city. The details are debated.",
       features:[
         { id:"c3-muslim",
           kind:"unit",
@@ -4643,8 +4735,12 @@ window.BORDERS = { eras:[
               orig:"بلاد الشام" }
           ],
           status:"consensus",
-          shape:"Approximate. After the battles of Fahl (Pella, 635) and the Yarmuk (636) the open country, the Jordan valley, Galilee, the Golan and Transjordan were in Muslim hands, and Damascus had surrendered. Walled cities on the coast and Jerusalem still held out.",
-          anchors:[] },
+          shape:"Approximate. Jerusalem has surrendered; Caesarea and Ascalon still hold out. The open country, Galilee, the Golan, Transjordan and Damascus are in Muslim hands.",
+          anchors:[
+            { orig:"فكان عمرو بن العاصى يقصد لفلسطين وكان شرحبيل يقصد للاردنّ وكان يزيد بن ابى سفين يقصد لارض دمشق",
+              trans:"“ʿAmr b. al-ʿĀṣ made for Filasṭīn, Shuraḥbīl for al-Urdunn, Yazīd b. Abī Sufyān for the land of Damascus.” (Abū Bakr ordered Khālid “to march to al-Shām”, p. 109.) (translation by our researcher)",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 116.4–6" }
+          ] },
         { id:"c3-caesarea",
           kind:"city",
           color:"#8b3a3a",
@@ -4660,7 +4756,12 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Still held by the Byzantines.",
-          anchors:[] },
+          anchors:[
+            { orig:"the first to lay siege to the city was ʿAmr ibn-al-ʿAsi who made his descent on it in Jumada I, year 13",
+              trans:"Theophanes: Caesarea fell “after a seven-year siege”.",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 140; translation Hitti, p. 216",
+              check:"the Arabic of this line not yet seen" }
+          ] },
         { id:"c3-ascalon",
           kind:"city",
           color:"#8b3a3a",
@@ -4675,24 +4776,12 @@ window.BORDERS = { eras:[
               by:"Arabic and Greek sources" }
           ],
           status:"consensus",
-          shape:"Still held by the Byzantines.",
-          anchors:[] },
-        { id:"c3-gaza",
-          kind:"city",
-          color:"#8b3a3a",
-          edge:"soft",
-          blob:[34.45,31.5,6,5],
-          label:{ at:[34.45,31.43],
-            cls:"city",
-            text:"Gaza" },
-          title:"Gaza: still Byzantine",
-          names:[
-            { n:"Gaza",
-              by:"Arabic and Greek sources" }
-          ],
-          status:"consensus",
-          shape:"Still held by the Byzantines.",
-          anchors:[] },
+          shape:"By one account still held by the Byzantines until after Caesarea; by another taken early by ʿAmr, then lost again.",
+          anchors:[
+            { orig:"ففتح عسقلان صلحا بعد كيد ويقال انّ عمرو بن العاصى كان فتحها ثمّ نقض اهلها وامدّهم الروم ففتحها معوية",
+              trans:"After Caesarea, “Muʿawiyah conquered ʿAskalan which capitulated after some resistance. According to others, however, it was ʿAmr ibn-al-ʿAsi who first conquered the city. Later, its inhabitants violated the covenant and were reinforced by the Greeks.”",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 142; translation Hitti, p. 219" }
+          ] },
         { id:"c3-jerusalem",
           kind:"city",
           color:"#2f6b4f",
@@ -4701,7 +4790,7 @@ window.BORDERS = { eras:[
           label:{ at:[35.23,31.71],
             cls:"city",
             text:"Jerusalem, c. 638" },
-          title:"Jerusalem (Īliyāʾ): surrendered c. 637/638",
+          title:"Jerusalem (Īliyāʾ): surrendered c. 636–638",
           names:[
             { n:"Īliyāʾ",
               t:"early Arabic",
@@ -4712,8 +4801,18 @@ window.BORDERS = { eras:[
               by:"Arabic sources" }
           ],
           status:"consensus",
-          shape:"Called Īliyāʾ in early Arabic, from Aelia. It surrendered on terms; Umar is said to have prayed near the Temple Mount, where a simple mosque was later built.",
-          anchors:[],
+          shape:"Called Īliyāʾ in early Arabic, from Aelia. It surrendered on terms. The sources date it differently: the assurance in al-Ṭabarī AH 15 (636), al-Yaʿqūbī AH 16 (637), al-Balādhurī AH 17 (638). Umar is said to have prayed near the Temple Mount, where a simple mosque was later built.",
+          anchors:[
+            { orig:"بسم الله الرحمن الرحيم هذا ما اعطى عبد الله عمر امير المؤمنين اهل ايلياء من الامان اعطاهم امانا لانفسهم واموالهم ولكنائسهم وصلبانهم … ولا يُكرهون على دينهم ولا يُضارّ احد منهم ولا يَسكن بايلياء معهم احد من اليهود",
+              trans:"“In the name of God, the Merciful, the Compassionate. This is what the servant of God ʿUmar, Commander of the Faithful, has granted to the people of Īliyāʾ of safety. He granted them safety for their persons and their property, for their churches and their crosses … they shall not be forced in their religion, and none of them shall be harmed; and none of the Jews shall live with them in Īliyāʾ.” Dated “the year 15”. (Preserved two and a half centuries later, through Sayf b. ʿUmar; its editor thought one passage spurious, and scholars debate how much is authentic.) (translation by our researcher)",
+              where:"al-Ṭabarī (d. 923), Taʾrīkh, ed. de Goeje, I, 2405–2406" },
+            { orig:"فانفذ صلح اهلها وكتب لهم به وكان فتح ايلياء فى سنة ١٧",
+              trans:"“He made the terms of capitulation with the people of Jerusalem to take effect and gave them a written statement. The conquest of Jerusalem took place in the year 17.” (al-Balādhurī gives no text of the document.)",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 139.1–4; translation Hitti, p. 214" },
+            { orig:"παρακαθίσας τὴν ἁγίαν πόλιν διετῆ χρόνον παρέλαβεν αὐτὴν λόγῳ· Σωφρόνιος γάρ, ὁ Ἱεροσολύμων ἀρχιερεύς, λόγον ἔλαβε πάσης Παλαιστίνης ἀσφαλείας",
+              trans:"Umar “besieged the holy city for two years and took it by agreement; for Sophronius, the high priest of Jerusalem, received a guarantee of safety for all Palestine”. (translation by our researcher)",
+              where:"Theophanes, Chronographia, A.M. 6127, de Boor p. 339.15–18" }
+          ],
           symposium:true,
           future:"Anchors: the text of the assurance (al-Tabari's version) with the debate over it; Sophronius' own writings; Jewish sources on the return." },
         { id:"c3-byz",
@@ -4729,14 +4828,18 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Northern Syria was taken in 637–638.",
-          anchors:[] }
+          anchors:[
+            { orig:"بعد ان فتح قنّسرين ونواحيها وذلك فى سنة ١٦",
+              trans:"Abū ʿUbayda came to Jerusalem “after he had conquered Qinnasrīn and its region, in the year 16”. Theophanes: ʿIyāḍ “subjected all Syria to the Saracens”. (translation by our researcher)",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 138.13–14; Theophanes, de Boor p. 339.32–33" }
+          ] }
       ],
       cityHead:"Places" },
     { id:"cae640",
       tick:"Caesarea falls",
       year:"640/641",
       title:"The last Byzantine stronghold falls",
-      note:"Caesarea, the Byzantine capital of Palaestina Prima, fell after a long siege in 640 or 641; Arabic sources say many captives were sent to the caliph in Medina. With its fall the conquest of the land was all but complete; Ascalon and other coastal towns fell in the same years, and Byzantine fleets raided the coast for decades after. The Christian majority stayed, under Muslim rule; Arabic only slowly became the common language, and Islam the majority faith over centuries.",
+      note:"Caesarea, the Byzantine capital of Palaestina Prima, fell after a siege of some seven years; the sources range from 639 to 641 (al-Balādhurī prefers Shawwāl AH 19, autumn 640). Al-Balādhurī reports 4,000 captives sent to the caliph Umar, who settled them at al-Jurf and gave them to orphans of the Ansar or set them to work as clerks and labourers; Theophanes says 7,000 Romans were killed in the city. Ascalon and other coastal towns fell in the same years, and Byzantine fleets raided the coast for decades after. The Christian majority stayed, under Muslim rule; Arabic only slowly became the common language, and Islam the majority faith over centuries.",
       features:[
         { id:"c4-cal",
           kind:"wash",
@@ -4752,7 +4855,12 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Muslim rule over the whole region, from Medina, and from 661 Damascus.",
-          anchors:[],
+          anchors:[
+            { orig:"ΕΠΙ ΑΒΔΑΛΛΑ ΜΑΑΥΙΑ ΑΜΗΡΑ ΑΛΜΥΜΕΝΗΝ",
+              trans:"“In the time of ʿAbd Allāh Muʿāwiya, amīr al-muʾminīn (Commander of the Faithful)”: a Greek inscription in the baths of Ḥammat Gader, dated 662/663.",
+              where:"Ḥammat Gader inscription, lines 1–2, as read on a photograph (edition: Hirschfeld and Solar, IEJ 31, 1981, not yet seen)",
+              check:"only the first two lines read" }
+          ],
           tag:"Caliphate",
           lasted:"Rashidun caliphs 632–661; Umayyads 661–750" },
         { id:"c4-caesarea",
@@ -4765,12 +4873,26 @@ window.BORDERS = { eras:[
             text:"Caesarea, 640/641" },
           title:"Caesarea (Qaysāriyya): fell 640/641",
           names:[
-            { n:"Caesarea, 640/641",
-              by:"Arabic and Greek sources" }
+            { n:"Qaysāriyya",
+              orig:"قيسارية",
+              by:"Arabic sources" },
+            { n:"Kaisareia of Palestine",
+              orig:"Καισάρεια τῆς Παλαιστίνης",
+              by:"Theophanes" }
           ],
           status:"consensus",
-          shape:"The last major Byzantine city in the land to fall.",
-          anchors:[] },
+          shape:"The last major Byzantine city in the land to fall (sources range 639–641). Al-Balādhurī's figures for what was found in it: 700,000 paid soldiers, 30,000 Samaritans, and 200,000 Jews in the Arabic as printed (20,000 in Hitti's translation), and 300 markets; a Jew named Yūsuf showed the besiegers a tunnel.",
+          anchors:[
+            { orig:"وكان فتحها فى شوّال سنة ١٩",
+              trans:"“…the city having been under siege for seven years. Its conquest took place in Shauwal, year 19” (other reports: end of AH 18, or early AH 20). Then 4,000 captives were sent to ʿUmar (p. 142).",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, pp. 141–142 (citing al-Wāqidī); translation Hitti, pp. 217–219" },
+            { orig:"παραλαμβάνει Μαυΐας Καισάρειαν τῆς Παλαιστίνης μετὰ ἑπταετίαν τῆς πολιορκίας αὐτῆς· καὶ κτέννει ἐν αὐτῇ Ῥωμαίους χιλιάδας ἑπτά",
+              trans:"“Muʿāwiya took Caesarea of Palestine after a seven-year siege, and killed 7,000 Romans in it.” (translation by our researcher)",
+              where:"Theophanes, Chronographia, A.M. 6133, de Boor p. 341.21–23" },
+            { orig:"وقيسارية … وهى آخر ما افتتح من مدن البلد افتتحها معوية بن ابى سفيان فى خلافة عمر بن الخطّاب",
+              trans:"Caesarea was “the last of the cities of the land to be conquered; Muʿāwiya b. Abī Sufyān conquered it in the caliphate of ʿUmar” (AH 18, p. 329.15–17). (translation by our researcher)",
+              where:"al-Yaʿqūbī (c. 891), Kitāb al-Buldān, ed. de Goeje, p. 329.2–4" }
+          ] },
         { id:"c4-p1",
           kind:"unit",
           color:"#b0623a",
@@ -4792,8 +4914,8 @@ window.BORDERS = { eras:[
           shape:"The old Byzantine province, now under Muslim rule; its lines were soon redrawn as the junds.",
           anchors:[
             { orig:"Ἐπαρχία Παλαιστίνης, ὑπὸ κονσουλάριον, πόλεις κβ΄. Καισάρεια μητρόπολις.",
-              trans:"“Province of Palestine, under a consularis, 22 cities. Caesarea, metropolis.” (The list calls this one simply “Palestine.”)",
-              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE), Burckhardt ed. (1893), 717.8–718.1" }
+              trans:"“Province of Palestine, under a consularis, 22 cities. Caesarea, metropolis.” (The list calls this one simply “Palestine”. The manuscripts in fact list 21 names, from Caesarea and Dora to Gaza, Raphia and Ascalon, with Jerusalem as “Aelia and Hierosolyma”; none east of the Jordan.)",
+              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE, almost a century before these events), Burckhardt ed. (1893), 717.8–719.11" }
           ],
           more:"For Jews in these centuries, the land is “the Land of Israel” (in rabbinic writing). The Christian name is the Holy Land. See the names page." },
         { id:"c4-p2",
@@ -4817,8 +4939,8 @@ window.BORDERS = { eras:[
           shape:"The old Byzantine province, now under Muslim rule; its lines were soon redrawn as the junds.",
           anchors:[
             { orig:"Ἐπαρχία Παλαιστίνης β΄, ὑπὸ ἡγεμόνα, πόλεις ια΄. Σκυθόπολις.",
-              trans:"“Province of Second Palestine, under a governor, 11 cities. Scythopolis…” (then Gadara, Abila, Capitolias, Hippos, Tiberias…)",
-              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE), Burckhardt ed. (1893), 719.12–720.11" }
+              trans:"“Province of Second Palestine, under a governor, 11 cities. Scythopolis…” (then Sella, i.e. Pella, Gadara, Abila, Capitolias, Hippos, Tiberias, Helenopolis, Diocaesarea, Maximianopolis, Gabai)",
+              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE, almost a century before these events), Burckhardt ed. (1893), 719.12–720.11" }
           ] },
         { id:"c4-p3",
           kind:"unit",
@@ -4841,8 +4963,8 @@ window.BORDERS = { eras:[
           shape:"The old Byzantine province, now under Muslim rule; its lines were soon redrawn as the junds.",
           anchors:[
             { orig:"Ἐπαρχία Παλαιστίνης, ὑπὸ ἡγεμόνα, πόλεις ι΄. Πέτρα.",
-              trans:"“Province of Palestine, under a governor, 10 cities. Petra…” (then Charachmoba (Kerak), Areopolis, Zoora, Mampsis, Elusa…)",
-              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE), Burckhardt ed. (1893), 721.1–10" }
+              trans:"“Province of Palestine, under a governor, 10 cities. Petra…” (then Augustopolis, Arindela, Charagmouba (Kerak), Areopolis, Zoora, Mampsis, Bitarous, Elousa, Salton). It names no town in Sinai, and not Aila.",
+              where:"Hierocles, Synecdemus (list of the empire's provinces and cities, c. 527 CE, almost a century before these events), Burckhardt ed. (1893), 721.1–11" }
           ],
           future:"Also wanted: the Beersheba edict (a tax list of Third Palestine) or the Petra papyri." }
       ],
@@ -4852,7 +4974,7 @@ window.BORDERS = { eras:[
       year:"c. 720",
       title:"Early Islamic provinces: the junds",
       span:"The Umayyad caliphate, 661–750 (89 years), ruled from Damascus",
-      note:"Under the Umayyad caliphs the region was divided into military provinces, the junds. Jund Filasṭīn, with its new capital at Ramla (founded c. 715 by the future caliph Sulayman), took in most of Palaestina Prima and Tertia; Jund al-Urdunn, with its capital at Tiberias, the north. The Dome of the Rock (691/692) stood in Jerusalem.",
+      note:"Under the Umayyad caliphs the region was divided into military provinces, the junds. Jund Filasṭīn, with its new capital at Ramla (founded c. 705–717 by Sulaymān, as governor or as caliph: the sources differ), took in most of Palaestina Prima and Tertia; Jund al-Urdunn, with its capital at Tiberias, the north. The Dome of the Rock (691/692) stood in Jerusalem.",
       features:[
         { id:"j-wash",
           kind:"wash",
@@ -4867,7 +4989,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Ruled from Damascus.",
-          anchors:[],
+          anchors:[
+            { orig:"ومنازل بنى اميّة وقصورهم اكثر منازلها وبها خضراء معوية وهى دار الامارة",
+              trans:"Of Damascus: “the houses and palaces of the Banū Umayya are most of its houses, and in it is the Khaḍrāʾ of Muʿāwiya, which is the seat of government”. (translation by our researcher)",
+              where:"al-Yaʿqūbī (c. 891), Kitāb al-Buldān, ed. de Goeje, p. 326.2–3" }
+          ],
           tag:"Caliphate",
           lasted:"661–750" },
         { id:"j-filastin",
@@ -4884,7 +5010,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The southern province: Ramla, Lydda, Jerusalem, Gaza, Ascalon, Caesarea, Nablus and the south. Its exact lines are approximate.",
-          anchors:[],
+          anchors:[
+            { orig:"ولّى الوليد بن عبد الملك سليمن بن عبد الملك جند فلسطين",
+              trans:"“Al-Walid ibn-ʿAbd-al-Malik made Sulaiman ibn-ʿAbd-al-Malik governor of the province of Palestine [Jund Filasṭīn].” Al-Yaʿqūbī lists its districts: Īliyāʾ (Bayt al-Maqdis), Lydda, ʿAmwās, Nablus, Sebastia, Caesarea, Yubnā, Jaffa, Bayt Jibrīn, Ascalon and Gaza.",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 143.9–10, translation Hitti; al-Yaʿqūbī, Kitāb al-Buldān, pp. 328–329" }
+          ],
           symposium:true,
           future:"Anchor: Umayyad coins struck at Ramla or Īliyāʾ naming Filasṭīn; al-Muqaddasi's description (10th c.)." },
         { id:"j-urdunn",
@@ -4900,8 +5030,12 @@ window.BORDERS = { eras:[
               orig:"الأردن" }
           ],
           status:"consensus",
-          shape:"The northern province, with Tiberias as its capital: Galilee, Acre, Tyre, Beisan, the Jordan valley and lands east of it. Approximate.",
-          anchors:[] },
+          shape:"The northern province, with Tiberias as its capital: Galilee, Tyre and Acre on the coast, Qadas, Beisan, Fahl (Pella), Jarash and lands east of the Jordan. Approximate.",
+          anchors:[
+            { orig:"جند الاردنّ … ومنها الى مدينة طبريّة وهى مدينة الاردنّ",
+              trans:"“Jund al-Urdunn … then to the city of Tiberias, which is the city [capital] of al-Urdunn.” Its districts: “Tyre, the city of the coasts …, the city of Acre …, Qadas …, Baysān, Faḥl, Jarash and al-Sawād”. (translation by our researcher)",
+              where:"al-Yaʿqūbī (c. 891), Kitāb al-Buldān, ed. de Goeje, p. 327.11–21" }
+          ] },
         { id:"j-dimashq",
           kind:"neighbor",
           color:"#a69d80",
@@ -4914,8 +5048,12 @@ window.BORDERS = { eras:[
               by:"Arabic sources" }
           ],
           status:"consensus",
-          shape:"The province of Damascus, which included the Balqa (around Amman) and Moab east of the Jordan.",
-          anchors:[] },
+          shape:"The province of Damascus. By al-Yaʿqūbī's 9th-century list it took in the Hauran, the Balqa (around Amman), the Jordan valley at Jericho, Moab and the Sharāt (Edom), and the Golan; whether all this held c. 720 is likely, not certain.",
+          anchors:[
+            { orig:"ولجند دمشق من الكور الغوطة",
+              trans:"“Jund Dimashq has as districts al-Ghūṭa …”, then Ḥawrān, al-Bathaniyya, “al-Ẓāhir, whose city is ʿAmmān”, “al-Ghawr, whose city is Rīḥā [Jericho]”, al-Jibāl, Maʾāb, Zughar, “al-Sharāt, whose city is Adhruḥ”, al-Jawlān. (translation by our researcher)",
+              where:"al-Yaʿqūbī (c. 891), Kitāb al-Buldān, ed. de Goeje, p. 326.5–16" }
+          ] },
         { id:"j-north",
           kind:"neighbor",
           color:"#8f93a3",
@@ -4928,8 +5066,12 @@ window.BORDERS = { eras:[
               by:"Arabic sources" }
           ],
           status:"consensus",
-          shape:"Sidon and Beirut belonged to Jund Dimashq.",
-          anchors:[] },
+          shape:"ʿIrqa, Tripoli, Jubayl, Sidon and Beirut belonged to Jund Dimashq; Tyre, further south, to Jund al-Urdunn.",
+          anchors:[
+            { orig:"ولجند دمشق من الكور على الساحل كورة عرقة",
+              trans:"“And Jund Dimashq has, of the districts on the coast, the district of ʿIrqa”, then Tripoli, “Jubayl, Sidon and Beirut”. (translation by our researcher)",
+              where:"al-Yaʿqūbī, Kitāb al-Buldān, ed. de Goeje, p. 327.3–8" }
+          ] },
         { id:"j-ramla",
           kind:"city",
           color:"#7a3f2a",
@@ -4940,12 +5082,20 @@ window.BORDERS = { eras:[
             text:"Ramla" },
           title:"Ramla: the new capital",
           names:[
-            { n:"Ramla",
-              by:"Arabic and Greek sources" }
+            { n:"al-Ramla",
+              orig:"الرملة",
+              by:"Arabic sources (“the sand”)" }
           ],
           status:"consensus",
-          shape:"Founded about 715 as the capital of Jund Filasṭīn, the only town in the land founded by the Arabs.",
-          anchors:[] }
+          shape:"Founded as the capital of Jund Filasṭīn by Sulaymān b. ʿAbd al-Malik: as governor under al-Walīd (705–715) by al-Balādhurī's account, as caliph (715–717) by al-Yaʿqūbī's. “There was no city of Ramla before Sulaymān; its site was sand.”",
+          anchors:[
+            { orig:"ولم تكن مدينة الرملة قبل سليمن وكان موضعها رملة",
+              trans:"“There was no city of Ramla before Sulaymān; its site was sand.” Sulaymān “took up his abode in Ludd and then founded the city of ar-Ramlah and fortified it” (Hitti). (translation by our researcher)",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 143.9–11" },
+            { orig:"فلمّا ولى سليمان بن عبد الملك الخلافة ابتنى مدينة الرملة وخرّب مدينة لدّ ونقل اهل لدّ الى الرملة",
+              trans:"“When Sulaymān b. ʿAbd al-Malik became caliph he built the city of al-Ramla, ruined Ludd and moved the people of Ludd to al-Ramla.” (translation by our researcher)",
+              where:"al-Yaʿqūbī, Kitāb al-Buldān, ed. de Goeje, p. 328.7–10" }
+          ] }
       ],
       cityHead:"Places" },
     { id:"crusader",
@@ -6386,10 +6536,8 @@ window.BORDERS = { eras:[
               trans:"Its maps fix the line around the West Bank and through Jerusalem (Art. V).",
               where:"Israel–Jordan General Armistice Agreement, Rhodes, 3 April 1949, Art. II.2. UN Treaty Series vol. 42, no. 656, p. 306" },
             { orig:"The Armistice Demarcation Line should follow the international boundary between Lebanon and Palestine.",
-              trans:"",
               where:"Israel–Lebanon General Armistice Agreement, Ras en-Naqura, 23 March 1949, Art. V.1. UN document S/1296" },
             { orig:"…shall follow a line midway between the existing truce lines… Where the existing truce lines run along the international boundary between Syria and Palestine, the Armistice Demarcation Line shall follow the boundary line.",
-              trans:"",
               where:"Israel–Syria General Armistice Agreement, Hill 232 near Mahanayim, 20 July 1949, Art. V.3. UN Treaty Series vol. 42, no. 657, p. 332" }
           ],
           more:"The agreements say the lines are not political borders and do not settle anyone's claims. That is why the same line is called a border by some and an armistice or ceasefire line by others. Each name should be shown with who uses it.",
@@ -6484,7 +6632,6 @@ window.BORDERS = { eras:[
           shape:"The Sinai. The armistice speaks of the “Egypt–Palestine frontier”: the line from Rafah to Taba agreed between the Ottoman Empire and British-run Egypt in 1906.",
           anchors:[
             { orig:"The administrative separating line … begins at the point of Ras Taba on the western shore of the Gulf of Akaba … to the Mediterranean Sea, passing over hill of ruins on the sea-shore.",
-              trans:"",
               where:"Ottoman–Egyptian agreement, Rafah, 1 October 1906, Art. 1 (English version), as quoted in the Taba arbitration award, 1988 (RIAA vol. XX, pp. 18–19)",
               check:"Ottoman Turkish original not yet seen" }
           ] },
@@ -6505,7 +6652,6 @@ window.BORDERS = { eras:[
           shape:"North of the 1923 Mandate line, which the Israel–Lebanon armistice kept.",
           anchors:[
             { orig:"The Armistice Demarcation Line should follow the international boundary between Lebanon and Palestine.",
-              trans:"",
               where:"Israel–Lebanon General Armistice Agreement, 23 March 1949, Art. V.1. UN document S/1296" }
           ] },
         { id:"y-syria",
@@ -6525,7 +6671,6 @@ window.BORDERS = { eras:[
           shape:"Including the Golan Heights, held by Syria until June 1967. Along the line with Israel were demilitarised zones (not drawn).",
           anchors:[
             { orig:"…shall follow a line midway between the existing truce lines…",
-              trans:"",
               where:"Israel–Syria General Armistice Agreement, 20 July 1949, Art. V.3. UN Treaty Series vol. 42, no. 657, p. 332" }
           ] },
         { id:"y-saudi",
@@ -6881,10 +7026,8 @@ window.BORDERS = { eras:[
               trans:"Its maps fix the line around the West Bank and through Jerusalem (Art. V).",
               where:"Israel–Jordan General Armistice Agreement, Rhodes, 3 April 1949, Art. II.2. UN Treaty Series vol. 42, no. 656, p. 306" },
             { orig:"The Armistice Demarcation Line should follow the international boundary between Lebanon and Palestine.",
-              trans:"",
               where:"Israel–Lebanon General Armistice Agreement, Ras en-Naqura, 23 March 1949, Art. V.1. UN document S/1296" },
             { orig:"…shall follow a line midway between the existing truce lines… Where the existing truce lines run along the international boundary between Syria and Palestine, the Armistice Demarcation Line shall follow the boundary line.",
-              trans:"",
               where:"Israel–Syria General Armistice Agreement, Hill 232 near Mahanayim, 20 July 1949, Art. V.3. UN Treaty Series vol. 42, no. 657, p. 332" }
           ],
           more:"The agreements say the lines are not political borders and do not settle anyone's claims. That is why the same line is called a border by some and an armistice or ceasefire line by others. Each name should be shown with who uses it.",
@@ -6991,7 +7134,6 @@ window.BORDERS = { eras:[
           shape:"North of the 1923 Mandate line, which the Israel–Lebanon armistice kept.",
           anchors:[
             { orig:"The Armistice Demarcation Line should follow the international boundary between Lebanon and Palestine.",
-              trans:"",
               where:"Israel–Lebanon General Armistice Agreement, 23 March 1949, Art. V.1. UN document S/1296" }
           ] },
         { id:"y73-syria",
