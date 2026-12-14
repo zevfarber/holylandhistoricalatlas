@@ -16,7 +16,7 @@ window.MAIN_CITIES = {
   has140:    ["jerusalem", "jaffa", "gaza", "akko", "nablus", "hebron", "damascus"],
   pompey:    ["jerusalem", "gaza", "akko", "jaffa", "beth-shean", "sepphoris", "damascus"],
   herod:     ["jerusalem", "caesarea", "jericho", "sepphoris", "gaza", "akko", "damascus"],
-  roman:     ["jerusalem", "caesarea", "tiberias", "sepphoris", "beth-shean", "gaza", "akko", "damascus"],
+  roman:     ["jerusalem", "caesarea", "tiberias", "sepphoris", "beth-shean", "gaza", "akko", "damascus", "beirut"],
   dep70:     ["jerusalem", "caesarea", "sepphoris", "tiberias", "jaffa", "lod"],
   dep135:    ["jerusalem", "caesarea", "bethlehem", "sepphoris", "tiberias", "lod", "beth-shean"],
   byz:       ["jerusalem", "caesarea", "bethlehem", "gaza", "beth-shean", "tiberias", "akko", "damascus"],
@@ -25,7 +25,7 @@ window.MAIN_CITIES = {
   crusader:  ["jerusalem", "akko", "tyre", "jaffa", "ashkelon", "caesarea", "tiberias", "damascus"],
   mam1260:   ["akko", "safed", "jerusalem", "gaza", "hebron", "caesarea", "jaffa", "damascus"],
   ott1516:   ["jerusalem", "damascus", "gaza", "safed", "hebron", "nablus", "ramla", "akko"],
-  ottoman:   ["jerusalem", "jaffa", "haifa", "akko", "nablus", "hebron", "gaza", "safed", "damascus"],
+  ottoman:   ["jerusalem", "jaffa", "haifa", "akko", "nablus", "hebron", "gaza", "safed", "damascus", "beirut"],
   pp1947:    ["jerusalem", "tel-aviv", "haifa", "jaffa", "gaza", "akko", "nablus", "hebron", "beersheba", "lod", "ramla"],
   y1949:     ["jerusalem", "tel-aviv", "haifa", "gaza", "nablus", "hebron", "beersheba", "akko", "amman", "damascus"],
   dep1967:   ["jerusalem", "tel-aviv", "haifa", "gaza", "nablus", "hebron", "jericho", "beersheba", "eilat", "amman", "damascus"]
