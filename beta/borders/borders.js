@@ -2419,7 +2419,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The Ptolemies held the land up to about the Eleutherus river in Lebanon; Damascus changed hands. A rough wash.",
-          anchors:[],
+          anchors:[
+            { orig:"εἴ τινες τῶν κατὰ Συρίαν καὶ Φοι[νίκην] ἀγοράκασιν σῶμα λαικ[ὸ]ν ἐλεύθερον … τὰς κατὰ Συρίαν καὶ Φοινίκην προσόδους",
+              trans:"“if any of those in Syria and Phoenicia have bought a free native person … the revenues of Syria and Phoenicia” (translation by our researcher)",
+              where:"Royal ordinance of Ptolemy II, April 260 BCE: SB 5 8008 (Vienna papyrus G 24552), lines 33–34, 56" }
+          ],
           lasted:"301–200 BCE" },
         { id:"pt-judea",
           kind:"unit",
@@ -2435,7 +2439,14 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The small temple state around Jerusalem, led by the high priest, about the size of the Persian province of Yehud.",
-          anchors:[] },
+          anchors:[
+            { orig:"Ἱεροσολύμ[οις] ϛ",
+              trans:"“at Jerusalem, 6 [artabas of grain]”, on the tour of a Ptolemaic official in 259 BCE.",
+              where:"Zenon archive: P.Cair.Zen. 1 59004, line 3" },
+            { orig:"κατεστρέψατο ἐν τῷ χειμῶνι τὸ Ἰουδαίων ἔθνος",
+              trans:"Scopas “subdued the nation of the Jews in the winter” (201/200 BCE) (translation by our researcher)",
+              where:"Polybius 16.39.1, preserved in Josephus, Jewish Antiquities 12.135 (Niese)" }
+          ] },
         { id:"pt-samaria",
           kind:"unit",
           color:"#4d78a6",
@@ -2450,7 +2461,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The hill country around Shechem and Samaria; the Samaritans' temple stood on Mount Gerizim.",
-          anchors:[] },
+          anchors:[
+            { orig:"ἀπό τε τῆς ὀρεινῆς Ἰουδαίας καὶ τῶν περὶ Ἱεροσόλυμα τόπων καὶ τῆς Σαμαρείτιδος καὶ τῶν ἐν Γαριζείν",
+              trans:"Ptolemy I took captives “from the hill country of Judea and the places around Jerusalem, and from Samaritis and those on Gerizim”. (translation by our researcher)",
+              where:"Josephus, Jewish Antiquities 12.7 (Niese); written c. 93 CE" }
+          ] },
         { id:"pt-galilee",
           kind:"unit",
           color:"#6f9a54",
@@ -2465,7 +2480,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The northern hills; little is known of who lived there in this century.",
-          anchors:[] },
+          anchors:[
+            { orig:"Βαιτιανάτοις ιδ / Κυδίσωι β",
+              trans:"“at Baitianata 14, at Kydisos 2”: places that modern editors identify as Beth-Anath and Kedesh in Upper Galilee (the papyrus does not say so). No text of this century yet found names Galilee itself.",
+              where:"Zenon archive: P.Cair.Zen. 1 59004, lines 10–11" }
+          ] },
         { id:"pt-idumea",
           kind:"unit",
           color:"#a8743f",
@@ -2480,7 +2499,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The southern hills around Hebron and Maresha, settled by Edomites (Idumeans).",
-          anchors:[] },
+          anchors:[
+            { orig:"κεῖται γὰρ κατὰ μέσην τὴν σατραπείαν τῆς Ἰδουμαίας",
+              trans:"Of the Dead Sea: “for it lies in the middle of the satrapy of Idumea” (312 BCE). (translation by our researcher)",
+              where:"Diodorus 19.98.1; also 19.95.2, “the province of Idumea”" }
+          ] },
         { id:"pt-coast",
           kind:"unit",
           color:"#8a6fa8",
@@ -2494,7 +2517,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Self-governing port cities under the king: Gaza, Ascalon, Joppa, Strato's Tower, Dor, and Akko renamed Ptolemais.",
-          anchors:[] },
+          anchors:[
+            { orig:"ἐν Στράτων[ο]ς πυροῦ ἀρτάβαι ε … ἐν Πτολεμαίδι δ",
+              trans:"“at Strato's [Tower], 5 artabas of wheat … at Ptolemais 4” (translation by our researcher)",
+              where:"Zenon archive: P.Cair.Zen. 1 59004, lines 2, 12" }
+          ] },
         { id:"pt-ammanitis",
           kind:"unit",
           color:"#c9a227",
@@ -2508,7 +2535,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Across the Jordan, the estate of the Tobiad family, with Rabbath-Ammon renamed Philadelphia.",
-          anchors:[] },
+          anchors:[
+            { orig:"ἐν Βίρται τῆς Ἀμμανίτιδος … τῶν Τουβίου ἱππέων κληροῦχος",
+              trans:"“at Birta of the Ammanitis … a cleruch of Toubias' cavalry” (259 BCE) (translation by our researcher)",
+              where:"Zenon archive: P.Cair.Zen. 1 59003, line 13; Toubias' own letter: P.Cair.Zen. 1 59075" }
+          ] },
         { id:"pt-nabataea",
           kind:"neighbor",
           color:"#a69d80",
@@ -2522,7 +2553,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Arab traders and herders of the Negev, Edom and the desert east, with Petra as their centre. A kingdom by the 2nd century BCE.",
-          anchors:[] },
+          anchors:[
+            { orig:"τὴν χώραν τῶν Ἀράβων τῶν καλουμένων Ναβαταίων",
+              trans:"“the land of the Arabs called Nabataeans” (312 BCE) (translation by our researcher)",
+              where:"Diodorus 19.94.1" }
+          ] },
         { id:"pt-seleucid",
           kind:"neighbor",
           color:"#8f93a3",
@@ -2536,7 +2571,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"To the north, the rival Greek kingdom ruled from Antioch.",
-          anchors:[] }
+          anchors:[
+            { orig:"εἰς τὰ Ῥαββατάμανα τῆς Ἀραβίας",
+              trans:"Antiochus III went “to Rabbatamana of Arabia” (218 BCE); after Raphia (217 BCE) his gains “in the places of Syria and Phoenicia” were lost. (translation by our researcher)",
+              where:"Polybius 5.71.4; 5.87.6" }
+          ] }
       ] },
     { id:"sel",
       tick:"Seleucid",
@@ -2559,7 +2598,14 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The small temple state around Jerusalem, led by the high priest, about the size of the Persian province of Yehud.",
-          anchors:[] },
+          anchors:[
+            { orig:"πολιτευέσθωσαν δὲ πάντες οἱ ἐκ τοῦ ἔθνους κατὰ τοὺς πατρίους νόμους",
+              trans:"“Let all of the nation live as citizens by their ancestral laws.” (Letter of Antiochus III, as Josephus gives it; its authenticity is argued.) (translation by our researcher)",
+              where:"Josephus, Jewish Antiquities 12.142 (Niese)" },
+            { orig:"τῶν Ἰουδαίων οἱ περὶ τὸ ἱερὸν τὸ προσαγορευόμενον Ἱεροσόλυμα κατοικοῦντες",
+              trans:"“those of the Jews who live around the temple called Jerusalem” (translation by our researcher)",
+              where:"Polybius 16.39.4, preserved in Josephus, Jewish Antiquities 12.136 (Niese)" }
+          ] },
         { id:"se-samaria",
           kind:"unit",
           color:"#4d78a6",
@@ -2574,7 +2620,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The hill country around Shechem and Samaria; the Samaritans' temple stood on Mount Gerizim.",
-          anchors:[] },
+          anchors:[
+            { orig:"τὴν μὲν Βατανέαν καὶ Σαμάρειαν καὶ Ἄβιλα καὶ Γάδαρα",
+              trans:"Antiochus III took “Batanea and Samaria and Abila and Gadara”. (translation by our researcher)",
+              where:"Polybius 16.39.3, preserved in Josephus, Jewish Antiquities 12.136 (Niese)" }
+          ] },
         { id:"se-galilee",
           kind:"unit",
           color:"#6f9a54",
@@ -2589,7 +2639,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The northern hills; little is known of who lived there in this century.",
-          anchors:[] },
+          anchors:[
+            { orig:"εἰς τὴν Ἰουδαίαν",
+              trans:"Simon brought the Jews of Galilee, with their families, “into Judea” (163 BCE). (translation by our researcher)",
+              where:"1 Maccabees 5:15, 5:21, 5:23 (Greek, Swete)" }
+          ] },
         { id:"se-idumea",
           kind:"unit",
           color:"#a8743f",
@@ -2604,7 +2658,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The southern hills around Hebron and Maresha, settled by Edomites (Idumeans).",
-          anchors:[] },
+          anchors:[
+            { orig:"ἦλθον εἰς τὴν Ἰδουμαίαν, καὶ παρενέβαλον ἐν Βεθσούροις",
+              trans:"Lysias' army “came into Idumea and camped at Bethsura”. Judas later fought “the sons of Esau in the land to the south, and struck Hebron” (5:65). (translation by our researcher)",
+              where:"1 Maccabees 4:29; 5:65 (Greek, Swete)" }
+          ] },
         { id:"se-coast",
           kind:"unit",
           color:"#8a6fa8",
@@ -2618,7 +2676,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Self-governing port cities under the king: Gaza, Ascalon, Joppa, Strato's Tower, Dor, and Akko renamed Ptolemais.",
-          anchors:[] },
+          anchors:[
+            { orig:"ἐξῆλθον οἱ ἐκ τῆς πόλεως εἰς συνάντησιν αὐτῷ ἐν δόξῃ μεγάλῃ",
+              trans:"At Ascalon “the people of the city came out to meet him [Jonathan] with great honour”; Antiochus IV came to Joppa (2 Macc 4:21). (translation by our researcher)",
+              where:"1 Maccabees 10:86 (Greek, Swete)" }
+          ] },
         { id:"se-ammanitis",
           kind:"unit",
           color:"#c9a227",
@@ -2632,7 +2694,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Across the Jordan, the estate of the Tobiad family, with Rabbath-Ammon renamed Philadelphia.",
-          anchors:[] },
+          anchors:[
+            { orig:"μεταξὺ τῆς Ἀραβίας καὶ τῆς Ἰουδαίας πέραν τοῦ Ἰορδάνου οὐ πόρρω τῆς Ἐσσεβωνίτιδος",
+              trans:"Hyrcanus the Tobiad's fortress lay “between Arabia and Judea, beyond the Jordan, not far from the Essebonitis”. (translation by our researcher)",
+              where:"Josephus, Jewish Antiquities 12.233 (Niese)" }
+          ] },
         { id:"se-nabataea",
           kind:"neighbor",
           color:"#a69d80",
@@ -2646,7 +2712,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Arab traders and herders of the Negev, Edom and the desert east, with Petra as their centre. A kingdom by the 2nd century BCE.",
-          anchors:[] },
+          anchors:[
+            { orig:"Ἀρέταν τὸν τῶν Ἀράβων τύραννον",
+              trans:"“Aretas, the tyrant of the Arabs” (c. 169 BCE); 1 Maccabees 5:25 names “the Nabataeans”. (translation by our researcher)",
+              where:"2 Maccabees 5:8 (Greek, Swete)" }
+          ] },
         { id:"se-wash",
           kind:"wash",
           color:"#8b3a3a",
@@ -2660,7 +2730,12 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The whole land, now ruled from Antioch.",
-          anchors:[],
+          anchors:[
+            { orig:"Ἀπολλώνιον Θρασαίου, τὸν … Κοίλης Συρίας καὶ Φοινίκης στρατηγόν",
+              trans:"“Apollonius son of Thrasaeus, the governor of Coele-Syria and Phoenicia” (2 Maccabees 4:4 has the words the other way round). (translation by our researcher)",
+              where:"2 Maccabees 3:5; also 8:8 (Greek, Swete)",
+              check:"the Heliodorus stele (178 BCE), the documentary anchor, not yet seen" }
+          ],
           lasted:"over this land, 200 BCE to the 140s BCE" },
         { id:"se-egypt",
           kind:"neighbor",
@@ -2675,7 +2750,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The Ptolemies, pushed back to Egypt.",
-          anchors:[] }
+          anchors:[
+            { orig:"ἀπʼ ἐκείνων τῶν χρόνων ἐπείθοντο πάντες οἱ προειρημένοι τόποι τοῖς ἐν Συρίᾳ βασιλεῦσιν",
+              trans:"From the battle of Panium (200 BCE), “all these places obeyed the kings in Syria”. (translation by our researcher)",
+              where:"Polybius 28.1.3" }
+          ] }
       ] },
     { id:"has140",
       tick:"Hasmoneans",
@@ -2697,7 +2776,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Still the overlords on paper, but divided by civil wars.",
-          anchors:[] },
+          anchors:[
+            { orig:"Ὑμεῖς κατακρατεῖτε τῆς Ἰόππης καὶ Γαζαρηνῶν καὶ τῆς ἄκρας ἐν Ἰερουσαλήμ, πόλεις τῆς βασιλείας μου",
+              trans:"Antiochus VII to Simon: “You hold Joppa and Gazara and the citadel in Jerusalem, cities of my kingdom.” (translation by our researcher)",
+              where:"1 Maccabees 15:28 (Greek, Swete)" }
+          ] },
         { id:"h1-judea",
           kind:"unit",
           color:"#b0623a",
@@ -2711,7 +2794,14 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Judea with the three districts of Lydda, Ramathaim and Aphairema (granted 145 BCE), the fortress of Gezer and the port of Joppa.",
-          anchors:[],
+          anchors:[
+            { orig:"Ἔτους ἑκατοστοῦ ἑβδομηκοστοῦ ἤρθη ὁ ζυγὸς τῶν ἐθνῶν ἀπὸ τοῦ Ἰσραήλ",
+              trans:"“In the year 170 [143/2 BCE] the yoke of the gentiles was lifted from Israel.” The next verse dates documents “in the first year of Simon, great high priest and commander and leader of the Jews”. (translation by our researcher)",
+              where:"1 Maccabees 13:41–42 (Greek, Swete)" },
+            { orig:"τὴν Γαζάραν τὴν ἐπὶ τῶν ὁρίων Ἀζώτου",
+              trans:"“Gazara, on the borders of Azotus”. (At 13:43 Swete's text reads “Gaza”, but the story that follows, 13:53, 14:7, 14:34, has Gazara, Gezer.) (translation by our researcher)",
+              where:"1 Maccabees 14:34 (Greek, Swete)" }
+          ],
           lasted:"the Hasmonean state, c. 142–63 BCE" },
         { id:"h1-samaria",
           kind:"unit",
@@ -2726,7 +2816,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Still outside Judea, with the Samaritan temple on Mount Gerizim.",
-          anchors:[] },
+          anchors:[
+            { orig:"ἀπὸ τῆς Σαμαρίτιδος καὶ Γαλιλαίας",
+              trans:"Three districts added to Judea “from Samaritis and Galilee” (152 BCE); 11:28: “the three toparchies and Samaritis”. (translation by our researcher)",
+              where:"1 Maccabees 10:30; 11:28 (Greek, Swete)" }
+          ] },
         { id:"h1-galilee",
           kind:"unit",
           color:"#6f9a54",
@@ -2740,7 +2834,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Outside Judea; the Maccabees had led Jews out of Galilee in 163 BCE.",
-          anchors:[] },
+          anchors:[
+            { orig:"ἀπὸ τῆς Σαμαρίτιδος καὶ Γαλιλαίας",
+              trans:"Galilee named as a district apart from Judea (152 BCE). (translation by our researcher)",
+              where:"1 Maccabees 10:30 (Greek, Swete)" }
+          ] },
         { id:"h1-idumea",
           kind:"unit",
           color:"#a8743f",
@@ -2754,7 +2852,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Outside Judea; Hebron and Maresha.",
-          anchors:[] },
+          anchors:[
+            { orig:"τὴν Βεθσούραν τὴν ἐπὶ τῶν ὁρίων τῆς Ἰουδαίας",
+              trans:"Simon fortified “Bethsura, on the borders of Judea”: Idumea began south of it. (translation by our researcher)",
+              where:"1 Maccabees 14:33; cf. 4:61 (Greek, Swete)" }
+          ] },
         { id:"h1-coast",
           kind:"unit",
           color:"#8a6fa8",
@@ -2768,7 +2870,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Greek cities, still independent of Judea.",
-          anchors:[] },
+          anchors:[
+            { orig:"καὶ ἦλθεν εἰς Ἀσκάλωνα, καὶ ἀπήντησαν αὐτῷ … ἀπέκλεισαν οἱ ἀπὸ Γάζης",
+              trans:"Jonathan “came to Ascalon, and they met him … the people of Gaza shut him out”. (translation by our researcher)",
+              where:"1 Maccabees 11:60–61 (Greek, Swete)" }
+          ] },
         { id:"h1-ammanitis",
           kind:"unit",
           color:"#c9a227",
@@ -2782,7 +2888,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Across the Jordan, outside Judea.",
-          anchors:[] },
+          anchors:[
+            { orig:"ἐπὶ τοὺς υἱοὺς Ἀμμών, καὶ εὗρεν χεῖρα κραταιὰν καὶ λαὸν πολύν, καὶ Τιμόθεον ἡγούμενον αὐτῶν",
+              trans:"Judas crossed “against the sons of Ammon, and found a strong force and many people, and Timotheus their leader” (163 BCE). (translation by our researcher)",
+              where:"1 Maccabees 5:6 (Greek, Swete)" }
+          ] },
         { id:"h1-nabataea",
           kind:"neighbor",
           color:"#a69d80",
@@ -2796,7 +2906,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Arab traders and herders of the Negev, Edom and the desert east, with Petra as their centre. A kingdom by the 2nd century BCE.",
-          anchors:[] }
+          anchors:[
+            { orig:"τοὺς Ναβαταίους",
+              trans:"Jonathan sent his brother to ask “the Nabataeans” to keep their baggage (c. 160 BCE). (translation by our researcher)",
+              where:"1 Maccabees 9:35 (Greek, Swete)" }
+          ] }
       ] },
     { id:"depIdumea",
       kind:"event",
@@ -2807,8 +2921,18 @@ window.BORDERS = { eras:[
       removal:{ who:"The Idumeans of the southern hills",
         by:"John Hyrcanus, Hasmonean ruler of Judea",
         to:"Those who would not convert: unknown",
-        text:"This stop shows only the bare frame for now. The ancient accounts and the archaeology will appear here, each in its own words, once anchored.",
-        anchors:[] },
+        text:"The ancient accounts differ. Josephus' Antiquities says Hyrcanus let the Idumeans stay in their land if they were circumcised and kept the Jews' laws, and that they accepted out of love for their land. A writer named Ptolemy says they were “compelled”. Strabo says they joined the Jews of their own accord, as exiles. Josephus' War says only that Hyrcanus took Adora and Marisa. No source gives numbers. Amphora stamps and weights date the conquest to about 112/111 BCE (Finkielsztejn).",
+        anchors:[
+          { orig:"ἐπέτρεψεν αὐτοῖς μένειν ἐν τῇ χώρᾳ, εἰ περιτέμνοιντο τὰ αἰδοῖα καὶ τοῖς Ἰουδαίων νόμοις χρήσασθαι θέλοιεν. οἱ δὲ πόθῳ τῆς πατρίου γῆς καὶ τὴν περιτομὴν καὶ τὴν ἄλλην τοῦ βίου δίαιταν ὑπέμειναν τὴν αὐτὴν Ἰουδαίοις ποιήσασθαι",
+            trans:"Hyrcanus “permitted them to stay in that country, if they would circumcise their genitals, and make use of the laws of the Jews; and they were so desirous of living in the country of their forefathers, that they submitted to the use of circumcision, and of the rest of the Jewish ways of living”.",
+            where:"Josephus (Jewish historian, c. 93 CE), Jewish Antiquities 13.257–258; translation Whiston" },
+          { orig:"κρατηθέντες δὲ ὑπ' αὐτῶν, καὶ ἀναγκασθέντες περιτέμνεσθαι, καὶ συντελεῖν εἰς τὸ ἔθος, καὶ τὰ αὐτὰ νόμιμα ἡγεῖσθαι, ἐκλήθησαν Ἰουδαῖοι",
+            trans:"The Idumeans, “originally not Jews but Phoenicians and Syrians, having been conquered by them and compelled to be circumcised and to join the nation and keep the same laws, were called Jews”. (translation by our researcher)",
+            where:"Ptolemy, “On King Herod”, book 1, quoted by Ammonius s.v. Ἰδουμαῖοι (ed. Valckenaer 1822, p. 73)" },
+          { orig:"Ναβαταῖοι δʼ εἰσὶν οἱ Ἰδουμαῖοι, κατὰ στάσιν δʼ ἐκπεσόντες ἐκεῖθεν προσεχώρησαν τοῖς Ἰουδαίοις καὶ τῶν νομίμων τῶν αὐτῶν ἐκείνοις ἐκοινώνησαν",
+            trans:"“The Idumaeans are Nabataeans. When driven from their country by sedition, they passed over to the Jews, and adopted their customs.”",
+            where:"Strabo (Greek geographer, c. 20 CE), Geography 16.2.34; translation Hamilton and Falconer" }
+        ] },
       same:"has104" },
     { id:"depSamaria",
       kind:"event",
@@ -2819,14 +2943,27 @@ window.BORDERS = { eras:[
       removal:{ who:"The people of Samaria city; the Samaritan centre at Gerizim",
         by:"John Hyrcanus",
         to:"Accounts are being gathered",
-        text:"This stop shows only the bare frame for now. The ancient accounts and the archaeology will appear here, each in its own words, once anchored.",
-        anchors:[] },
+        text:"Josephus tells that Hyrcanus took Shechem and Gerizim, where the Samaritans' temple, built two hundred years before, was left deserted; and that after a year's siege he took Samaria city and wiped it out. His War adds that its people were enslaved; his Antiquities does not. A Jewish calendar of festive days, Megillat Taanit, marks the taking of Samaria's wall and the day of Mount Gerizim, and says the people of Beth-Shean and the Valley went into exile. No account by the Samaritans themselves from the time is known; their later chronicles are being looked for. No source gives numbers. The date of Gerizim is argued: Josephus' order suggests c. 128 BCE; the excavator's coins c. 112/111 BCE or a little later (Magen). Samaria city fell c. 108/107 BCE.",
+        anchors:[
+          { orig:"συνέβη δὲ τὸν ναὸν τοῦτον ἔρημον γενέσθαι μετὰ ἔτη διακόσια",
+            trans:"“…which temple was now deserted two hundred years after it was built.” (Josephus calls the Samaritans “Cutheans”, his term, not theirs.)",
+            where:"Josephus, Jewish Antiquities 13.256; translation Whiston" },
+          { orig:"Ὑρκανὸς μὲν οὖν τὴν πόλιν ἑλὼν ἐνιαυτῷ πολιορκήσας οὐκ ἠρκέσθη μόνῳ τούτῳ, ἀλλὰ καὶ πᾶσαν αὐτὴν ἠφάνισεν ἐπίκλυστον τοῖς χειμάρροις ποιήσας",
+            trans:"After a year's siege Hyrcanus took the city, and “demolished it entirely, and brought rivulets to it to drown it”.",
+            where:"Josephus, Jewish Antiquities 13.281; translation Whiston" },
+          { orig:"τὴν πόλιν ἑλόντες αὐτήν τε κατασκάπτουσιν καὶ τοὺς ἐνοικοῦντας ἐξηνδραποδίσαντο",
+            trans:"They “demolished it, and made slaves of its inhabitants”.",
+            where:"Josephus, Jewish War 1.65; translation Whiston" },
+          { orig:"גָלוּ אַנְשֵׁי בֵית שְׁאָן וְאַנְשֵׁי בִּקְעַתָא",
+            trans:"“The people of Beth-Shean and the Valley went into exile.” The same list: “on the 25th [of Marheshvan] the wall of Samaria was taken”; “on the 21st [of Kislev], the day of Mount Gerizim, no mourning”.",
+            where:"Megillat Taanit, 15–16 Sivan; 25 Marheshvan; 21 Kislev (Warsaw 1874, via Sefaria)" }
+        ] },
       same:"has104" },
     { id:"has104",
       tick:"Hyrcanus",
       year:"c. 104 BCE",
       title:"After John Hyrcanus: Idumea and Samaria joined to Judea",
-      span:"John Hyrcanus ruled 134–104 BCE (30 years)",
+      span:"John Hyrcanus ruled 135/4–104 BCE (Josephus: “thirty-one years”)",
       note:"John Hyrcanus, son of Simon, used the Seleucids' collapse to expand: Idumea in the south and Samaria in the north came under Judea. His son Aristobulus I (104–103 BCE) is said to have taken part of Galilee from the Itureans.",
       features:[
         { id:"h2-judea",
@@ -2842,7 +2979,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Judea with Idumea and Samaria added.",
-          anchors:[],
+          anchors:[
+            { orig:"Ὑρκανὸς δὲ καὶ τῆς Ἰδουμαίας αἱρεῖ πόλεις Ἄδωρα καὶ Μάρισαν",
+              trans:"“Hyrcanus took also Adora and Marissa, cities of Idumea” (and later Samaria, Ant. 13.275–281: see the stops before this map).",
+              where:"Josephus, Jewish Antiquities 13.257 (Niese); translation after Whiston" }
+          ],
           lasted:"the Hasmonean state, c. 142–63 BCE" },
         { id:"h2-galilee",
           kind:"unit",
@@ -2856,8 +2997,12 @@ window.BORDERS = { eras:[
               by:"Greek writers" }
           ],
           status:"consensus",
-          shape:"Taken, at least in part, by Aristobulus I around 104–103 BCE.",
-          anchors:[] },
+          shape:"Taken, at least in part, by Aristobulus I around 104–103 BCE. Aristobulus I (104–103 BCE) took land from the Itureans (Josephus); many scholars place this in Galilee.",
+          anchors:[
+            { orig:"πολεμήσας Ἰτουραίους καὶ πολλὴν αὐτῶν τῆς χώρας τῇ Ἰουδαίᾳ προσκτησάμενος ἀναγκάσας τε τοὺς ἐνοικοῦντας, εἰ βούλονται μένειν ἐν τῇ χώρᾳ, περιτέμνεσθαι καὶ κατὰ τοὺς Ἰουδαίων νόμους ζῆν",
+              trans:"Aristobulus, “having fought the Itureans and added much of their land to Judea, compelling the inhabitants, if they wished to remain in the land, to be circumcised and to live by the laws of the Jews”. (Galilee is not named.) (translation by our researcher)",
+              where:"Josephus, Jewish Antiquities 13.318 (Niese)" }
+          ] },
         { id:"h2-coast",
           kind:"unit",
           color:"#8a6fa8",
@@ -2871,7 +3016,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Still independent Greek cities.",
-          anchors:[] },
+          anchors:[
+            { orig:"τῶν γὰρ ἐν τῇ παραλίᾳ Πτολεμαῒς αὐτῷ καὶ Γάζα μόναι χειρωθῆναι ὑπελείποντο",
+              trans:"At Jannaeus' accession (103 BCE), “of the cities on the coast only Ptolemais and Gaza were left to be subdued” (besides Strato's Tower and Dora, held by Zoilus). (translation by our researcher)",
+              where:"Josephus, Jewish Antiquities 13.324 (Niese)" }
+          ] },
         { id:"h2-north",
           kind:"neighbor",
           color:"#8f93a3",
@@ -2885,7 +3034,12 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"North and north-east: the Iturean Arabs of the Lebanon and the last Seleucids.",
-          anchors:[] },
+          anchors:[
+            { orig:"τὸ μέρος τοῦ τῶν Ἰτουραίων ἔθνους ᾠκειώσατο δεσμῷ συνάψας τῇ τῶν αἰδοίων περιτομῇ",
+              trans:"“He won over part of the Iturean nation, binding them with the bond of circumcision.” (translation by our researcher)",
+              where:"Timagenes, quoted by Strabo, in Josephus, Jewish Antiquities 13.319 (Niese)",
+              check:"the Seleucid remnant not yet anchored" }
+          ] },
         { id:"h2-deca",
           kind:"neighbor",
           color:"#a3958a",
@@ -2899,7 +3053,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Not yet under Judea.",
-          anchors:[] },
+          anchors:[
+            { orig:"αἱρεῖ δὲ Γάδαρα πολιορκήσας δέκα μησίν, αἱρεῖ δὲ καὶ Ἀμαθοῦντα",
+              trans:"Jannaeus “took Gadara, after a siege of ten months, and took Amathus too”: so in 104 BCE Gadara was still outside Judea.",
+              where:"Josephus, Jewish Antiquities 13.356 (Niese); translation after Whiston" }
+          ] },
         { id:"h2-nabataea",
           kind:"neighbor",
           color:"#a69d80",
@@ -2913,7 +3071,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Arab traders and herders of the Negev, Edom and the desert east, with Petra as their centre. A kingdom by the 2nd century BCE.",
-          anchors:[] }
+          anchors:[
+            { orig:"Ἀρέτας ὁ Ἀράβων βασιλεὺς",
+              trans:"“Aretas, king of the Arabs”, on whom Gaza pinned its hopes (c. 96 BCE). (translation by our researcher)",
+              where:"Josephus, Jewish Antiquities 13.360 (Niese)" }
+          ] }
       ] },
     { id:"dep96",
       kind:"event",
@@ -2924,14 +3086,24 @@ window.BORDERS = { eras:[
       removal:{ who:"The people of Gaza",
         by:"Alexander Jannaeus",
         to:"Accounts are being gathered",
-        text:"This stop shows only the bare frame for now. The ancient accounts and the archaeology will appear here, each in its own words, once anchored.",
-        anchors:[] },
+        text:"Josephus tells that Gaza, after a year's siege, was betrayed to Alexander Jannaeus; some of its people killed their own families rather than be enslaved; the 500 members of its council, who fled to the temple of Apollo, were killed; and he razed the city. Strabo calls Gaza “razed by Alexander, and remains uninhabited” (which Alexander, he does not say). In 57 BCE Gaza was among the cities rebuilt after being “long deserted”. No account from Gaza's side survives. The numbers are Josephus' only.",
+        anchors:[
+          { orig:"τῶν δὲ βουλευτῶν ἦσαν οἱ πάντες πεντακόσιοι συμφυγόντες εἰς τὸ τοῦ Ἀπόλλωνος ἱερόν … ὁ δὲ Ἀλέξανδρος τούτους τε ἀναιρεῖ καὶ τὴν πόλιν αὐτοῖς ἐπικατασκάψας ὑπέστρεψεν εἰς Ἱεροσόλυμα ἐνιαυτῷ πολιορκήσας",
+            trans:"“…the senators, who were in all five hundred, fled to Apollo's temple … whom Alexander slew; and when he had utterly overthrown their city, he returned to Jerusalem, having spent a year in that siege.”",
+            where:"Josephus, Jewish Antiquities 13.364; translation Whiston" },
+          { orig:"κατεσπασμένη δʼ ὑπὸ Ἀλεξάνδρου καὶ μένουσα ἔρημος",
+            trans:"Gaza, “razed by Alexander, and remains uninhabited”.",
+            where:"Strabo 16.2.30; translation Hamilton and Falconer" },
+          { orig:"ἀνεκτίσθησαν Σαμάρεια καὶ Ἄζωτος καὶ Σκυθόπολις καὶ Ἀνθηδὼν καὶ Ῥάφεια καὶ Ἄδωρα Μάρισά τε καὶ Γάζα",
+            trans:"Under Gabinius (57 BCE) “Samaria, Azotus, Scythopolis, Anthedon, Raphia, Adora, Marisa and Gaza were rebuilt”, cities “that had long been deserted”. (translation by our researcher)",
+            where:"Josephus, Jewish Antiquities 14.88" }
+        ] },
       same:"has76" },
     { id:"has76",
       tick:"Jannaeus",
       year:"c. 76 BCE",
       title:"The Hasmonean kingdom at its height",
-      span:"Alexander Jannaeus ruled 103–76 BCE (27 years)",
+      span:"Alexander Jannaeus ruled 103–76 BCE (Josephus: “twenty-seven years”)",
       note:"Alexander Jannaeus, who took the title king, fought almost his whole reign. By his death the kingdom held most of the coast from Gaza to Mount Carmel (Ascalon stayed free), Galilee, the Golan, and towns across the Jordan in Gilead and Moab.",
       features:[
         { id:"h3-kingdom",
@@ -2947,7 +3119,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Approximate: Josephus lists the towns held at Jannaeus' death. Some Greek cities inside it (e.g. Scythopolis, Gadara) were taken and their people treated harshly; others kept free.",
-          anchors:[],
+          anchors:[
+            { orig:"πρὸς θαλάσσῃ μὲν Στράτωνος πύργον Ἀπολλωνίαν Ἰόππην Ἰάμνειαν Ἄζωτον Γάζαν Ἀνθηδόνα Ῥάφειαν Ῥινοκόρουρα, ἐν δὲ τῇ μεσογαίᾳ κατὰ τὴν Ἰδουμαίαν Ἄδωρα καὶ Μάρισαν καὶ ὅλην Ἰδουμαίαν, Σαμάρειαν Καρμήλιον ὄρος καὶ τὸ Ἰταβύριον ὄρος Σκυθόπολιν Γάδαρα, Γαυλανίτιδας Σελεύκειαν Γάβαλα",
+              trans:"The towns the Jews held at Jannaeus' death: “by the sea, Strato's Tower, Apollonia, Joppa, Jamnia, Azotus, Gaza, Anthedon, Raphia, Rhinocorura; inland, towards Idumea, Adora and Marisa and all Idumea; Samaria, Mount Carmel and Mount Tabor, Scythopolis, Gadara; the Gaulanitis, Seleucia, Gabala”, and in Moab Heshbon, Medaba and Zoara, and Pella, which they destroyed. (translation by our researcher)",
+              where:"Josephus, Jewish Antiquities 13.395–397 (Niese)" }
+          ],
           lasted:"the Hasmonean state, c. 142–63 BCE" },
         { id:"h3-ascalon",
           kind:"neighbor",
@@ -2962,7 +3138,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Stayed an independent city.",
-          anchors:[] },
+          anchors:[
+            { orig:"oppidum Ascalo liberum",
+              trans:"“the free town of Ascalon” (Ascalon is missing from Josephus' list of Jannaeus' towns).",
+              where:"Pliny, Natural History 5.68" }
+          ] },
         { id:"h3-north",
           kind:"neighbor",
           color:"#8f93a3",
@@ -2976,7 +3156,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"North: the Itureans; the Nabataean king held Damascus for a time in the 80s BCE.",
-          anchors:[] },
+          anchors:[
+            { orig:"Βασιλεύει δὲ μετʼ αὐτὸν τῆς κοίλης Συρίας Ἀρέτας κληθεὶς εἰς τὴν ἀρχὴν ὑπὸ τῶν τὴν Δαμασκὸν ἐχόντων διὰ τὸ πρὸς Πτολεμαῖον τὸν Μενναίου μῖσος",
+              trans:"“Aretas became king of Coele-Syria, called to rule by those who held Damascus, through hatred of Ptolemy son of Mennaeus” (the Iturean ruler). (translation by our researcher)",
+              where:"Josephus, Jewish Antiquities 13.392 (Niese)" }
+          ] },
         { id:"h3-nab",
           kind:"neighbor",
           color:"#a69d80",
@@ -2990,7 +3174,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The rival power to the south and east.",
-          anchors:[] }
+          anchors:[
+            { orig:"καταστρεψάμενος δὲ τῶν Ἀράβων Μωαβίτας καὶ Γαλααδίτας εἰς φόρου ἀπαγωγήν",
+              trans:"Jannaeus “subdued, of the Arabs, the Moabites and Gileadites, making them pay tribute”; later Aretas defeated him at Adida (13.392). (translation by our researcher)",
+              where:"Josephus, Jewish Antiquities 13.374 (Niese)" }
+          ] }
       ] },
     { id:"pompey",
       tick:"Pompey",
@@ -3012,7 +3200,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Rome's power over the whole region, from the new province of Syria.",
-          anchors:[],
+          anchors:[
+            { orig:"κατέταξεν εἰς τὴν Συριακὴν ἐπαρχίαν",
+              trans:"Pompey “assigned [the freed cities] to the province of Syria”. (translation by our researcher)",
+              where:"Josephus, Jewish War 1.157 (Niese)" }
+          ],
           lasted:"Roman rule here, 63 BCE to the 7th century CE (with Byzantium)" },
         { id:"p-judea",
           kind:"unit",
@@ -3027,7 +3219,12 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"What Pompey left the Hasmoneans in the south.",
-          anchors:[] },
+          anchors:[
+            { orig:"καὶ τὰ μὲν Ἱεροσόλυμα ὑποτελῆ φόρου Ῥωμαίοις ἐποίησεν … καὶ τὸ σύμπαν ἔθνος ἐπὶ μέγα πρότερον αἰρόμενον ἐντὸς τῶν ἰδίων ὅρων συνέστειλεν",
+              trans:"“He made Jerusalem tributary to the Romans … and confined the whole nation, which had earlier risen so high, within its own borders.” (translation by our researcher)",
+              where:"Josephus, Jewish Antiquities 14.74 (Niese)",
+              check:"“with Idumea” not yet anchored; Pompey freed Marisa (14.75)" }
+          ] },
         { id:"p-galilee",
           kind:"unit",
           color:"#6f9a54",
@@ -3041,7 +3238,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Left to Judea.",
-          anchors:[] },
+          anchors:[
+            { orig:"καὶ τὸ πέμπτον ἐν Σαπφώροις τῆς Γαλιλαίας",
+              trans:"Gabinius (57 BCE) set up five councils: at Jerusalem, Gadara (or Gazara), Amathus, Jericho, “and the fifth at Sepphoris of Galilee”. (translation by our researcher)",
+              where:"Josephus, Jewish Antiquities 14.91 (Niese)" }
+          ] },
         { id:"p-perea",
           kind:"unit",
           color:"#6f9a54",
@@ -3055,7 +3256,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The Jewish districts east of the Jordan, left to Judea.",
-          anchors:[] },
+          anchors:[
+            { orig:"ἐν Ἀμαθοῦντι",
+              trans:"A council “at Amathus”, east of the Jordan (57 BCE). The name Perea and its bounds come from Josephus' War 3.44–47. (translation by our researcher)",
+              where:"Josephus, Jewish Antiquities 14.91 (Niese)" }
+          ] },
         { id:"p-samaria",
           kind:"neighbor",
           color:"#4d78a6",
@@ -3069,7 +3274,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Taken from Judea and freed.",
-          anchors:[] },
+          anchors:[
+            { orig:"Ἵππον καὶ Σκυθόπολιν καὶ Πέλλαν καὶ Δῖον καὶ Σαμάρειαν ἔτι τε Μάρισαν καὶ Ἄζωτον καὶ Ἰάμνειαν καὶ Ἀρέθουσαν τοῖς οἰκήτορσιν",
+              trans:"Pompey restored “Hippos, Scythopolis, Pella, Dion and Samaria, and Marisa, Azotus, Jamnia and Arethusa to their inhabitants”. (translation by our researcher)",
+              where:"Josephus, Jewish Antiquities 14.75 (Niese)" }
+          ] },
         { id:"p-coast",
           kind:"neighbor",
           color:"#8a6fa8",
@@ -3083,7 +3292,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Taken from Judea and made free cities under Syria.",
-          anchors:[] },
+          anchors:[
+            { orig:"Γάζαν δὲ πρὸς τῇ θαλάττῃ καὶ Ἰόππην καὶ Δῶρα καὶ Στράτωνος πύργον … πάσας ὁ Πομπήιος ἀφῆκεν ἐλευθέρας καὶ προσένειμεν τῇ ἐπαρχίᾳ",
+              trans:"“Gaza by the sea, Joppa, Dora and Strato's Tower … all these Pompey left free and attached to the province.” (translation by our researcher)",
+              where:"Josephus, Jewish Antiquities 14.76 (Niese)" }
+          ] },
         { id:"p-deca",
           kind:"neighbor",
           color:"#c9a227",
@@ -3097,7 +3310,12 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Greek cities across the Jordan freed by Pompey; many dated their years from 63 BCE.",
-          anchors:[] },
+          anchors:[
+            { orig:"Iungitur ei latere Syriae Decapolitana regio, a numero oppidorum, in quo non omnes eadem observant",
+              trans:"“Joined to it on the Syrian side is the Decapolitan region, named from the number of its towns, in which not all keep the same list.” (The cities themselves were freed by Pompey, Ant. 14.75.) (translation by our researcher)",
+              where:"Pliny, Natural History 5.74 (1st century CE)",
+              check:"“many dated their years from 63 BCE” not yet anchored" }
+          ] },
         { id:"p-nabataea",
           kind:"neighbor",
           color:"#a69d80",
@@ -3111,13 +3329,17 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Arab traders and herders of the Negev, Edom and the desert east, with Petra as their centre. A kingdom by the 2nd century BCE.",
-          anchors:[] }
+          anchors:[
+            { orig:"Σκαύρου δʼ ἐπὶ Πέτραν τῆς Ἀραβίας στρατεύσαντος",
+              trans:"“Scaurus having marched on Petra of Arabia”; Antipater stood surety to Aretas for 300 talents (14.81). (translation by our researcher)",
+              where:"Josephus, Jewish Antiquities 14.80 (Niese)" }
+          ] }
       ] },
     { id:"herod",
       tick:"Herod",
       year:"c. 10 BCE",
       title:"Herod's kingdom, a client of Rome",
-      span:"Herod reigned 37–4 BCE (33 years)",
+      span:"Herod reigned 37–4 BCE: made king by Rome in 40 BCE, he took Jerusalem in 37 (Josephus: 34 years from then, 37 from his appointment). Most date his death to 4 BCE; some to 1 BCE",
       note:"Herod, made king by the Roman Senate in 40 BCE, took Jerusalem in 37 BCE. Augustus enlarged his kingdom: the coast (but not Ascalon), Samaria, and in 23–20 BCE the lands north-east of the Sea of Galilee. He built Caesarea, Sebaste and the Temple's great platform.",
       features:[
         { id:"hd-wash",
@@ -3133,7 +3355,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Herod ruled as Rome's client king.",
-          anchors:[] },
+          anchors:[
+            { orig:"ἐπὶ τῆς ἑκατοστῆς καὶ ὀγδοηκοστῆς καὶ τετάρτης ὀλυμπιάδος ὑπατεύοντος Γναίου Δομετίου Καλβίνου τὸ δεύτερον καὶ Γαΐου Ἀσινίου Πωλίωνος",
+              trans:"Rome's Senate made Herod king “in the 184th Olympiad, when Gnaeus Domitius Calvinus was consul the second time and Gaius Asinius Pollio” (40 BCE). (translation by our researcher)",
+              where:"Josephus, Jewish Antiquities 14.389 (Niese)" }
+          ] },
         { id:"hd-kingdom",
           kind:"unit",
           color:"#b0623a",
@@ -3147,7 +3373,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Judea, Idumea, Samaria, Galilee, Perea, the coast from Gaza to Caesarea, and Gaulanitis, Batanea, Trachonitis and Auranitis in the north-east. Approximate.",
-          anchors:[],
+          anchors:[
+            { orig:"προσέθηκεν δὲ καὶ τῇ βασιλείᾳ Γάδαρα καὶ Ἵππον καὶ Σαμάρειαν ἔτι δὲ τῆς παραλίου Γάζαν καὶ Ἀνθηδόνα καὶ Ἰόπην καὶ Στράτωνος πύργον",
+              trans:"Augustus “added to the kingdom Gadara, Hippos and Samaria, and on the coast Gaza, Anthedon, Joppa and Strato's Tower” (not Ascalon, and Dor is not named). Trachon, Batanea and Auranitis were added later (15.343), then Ulatha and Paneas (15.360). (translation by our researcher)",
+              where:"Josephus, Jewish Antiquities 15.217 (Niese)" }
+          ],
           lasted:"37–4 BCE" },
         { id:"hd-ascalon",
           kind:"neighbor",
@@ -3162,7 +3392,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"A free city, outside Herod's kingdom.",
-          anchors:[] },
+          anchors:[
+            { orig:"oppidum Ascalo liberum",
+              trans:"“the free town of Ascalon”; it is missing from the list of towns Augustus gave Herod.",
+              where:"Pliny, Natural History 5.68" }
+          ] },
         { id:"hd-deca",
           kind:"neighbor",
           color:"#c9a227",
@@ -3176,7 +3410,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Greek cities outside Herod's kingdom (Augustus gave him Gadara and Hippos for a time).",
-          anchors:[] },
+          anchors:[
+            { orig:"Γάζαν γὰρ καὶ Γάδαρα καὶ Ἵππον, Ἑλληνίδες εἰσὶν πόλεις, ἀπορρήξας αὐτοῦ τῆς ἀκροάσεως Συρίας προσθήκην ποιεῖται",
+              trans:"After Herod's death, Augustus took “Gaza, Gadara and Hippos, being Greek cities”, from Archelaus' rule “and made them an addition to Syria”. (translation by our researcher)",
+              where:"Josephus, Jewish Antiquities 17.320 (Niese)" }
+          ] },
         { id:"hd-syria",
           kind:"neighbor",
           color:"#8f93a3",
@@ -3190,7 +3428,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"North: Roman Syria, with the Iturean principalities.",
-          anchors:[] },
+          anchors:[
+            { orig:"τοῖς ἐπιτροπεύουσιν τῆς Συρίας",
+              trans:"Herod was joined with “those who govern Syria” (over Zenodorus' former land around Ulatha and Paneas). (translation by our researcher)",
+              where:"Josephus, Jewish Antiquities 15.360 (Niese)" }
+          ] },
         { id:"hd-nabataea",
           kind:"neighbor",
           color:"#a69d80",
@@ -3204,7 +3446,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Arab traders and herders of the Negev, Edom and the desert east, with Petra as their centre. A kingdom by the 2nd century BCE.",
-          anchors:[] }
+          anchors:[
+            { orig:"μητρόπολις δὲ τῶν Ναβαταίων ἐστὶν ἡ Πέτρα καλουμένη",
+              trans:"“The capital of the Nabataeans is called Petra.” (Aretas the Arab joined Varus in 4 BCE: War 2.68.)",
+              where:"Strabo 16.4.21 (Meineke); translation Hamilton and Falconer" }
+          ] }
       ] },
     { id:"dep4",
       kind:"event",
@@ -3215,8 +3461,15 @@ window.BORDERS = { eras:[
       removal:{ who:"The people of Sepphoris",
         by:"Varus, Roman governor of Syria",
         to:"Sold as slaves (Josephus)",
-        text:"This stop shows only the bare frame for now. The ancient accounts and the archaeology will appear here, each in its own words, once anchored.",
-        anchors:[] },
+        text:"After Herod's death a revolt broke out; Judas son of Ezekias seized the armoury at Sepphoris. Josephus tells that Varus' force took the city, burned it and enslaved its people, and that about 2,000 rebels were crucified. No number is given for the people of Sepphoris, and no other ancient account names the town. Whether the excavations show a destruction of 4 BCE has not yet been checked.",
+        anchors:[
+          { orig:"Σέπφωριν ἑλὼν τοὺς μὲν οἰκήτορας ἠνδραποδίσατο, τὴν δὲ πόλιν ἐνέπρησεν",
+            trans:"He took Sepphoris, “made its inhabitants slaves, and burnt the city”.",
+            where:"Josephus, Jewish Antiquities 17.289; translation Whiston; also Jewish War 2.68" },
+          { orig:"ἀνεσταύρωσεν περὶ δισχιλίους",
+            trans:"“He crucified about two thousand.” (translation by our researcher)",
+            where:"Josephus, Jewish War 2.75; Antiquities 17.295" }
+        ] },
       same:"roman" },
     { id:"roman",
       tick:"Roman",
@@ -3446,14 +3699,27 @@ window.BORDERS = { eras:[
       removal:{ who:"The Jews of Jerusalem and Judea",
         by:"Rome, under Vespasian and Titus",
         to:"Captives sold as slaves across the empire; survivors to the countryside and abroad",
-        text:"This stop shows only the bare frame for now. The ancient accounts and the archaeology will appear here, each in its own words, once anchored.",
-        anchors:[] },
+        text:"Josephus, who was with Titus' staff, tells that the Temple burned on the 10th of Loos (Ab); the city was razed but for three towers and part of the west wall; those over 17 were sent in chains to the works in Egypt or to the arenas, the younger sold; and that the land of the Jews was to be sold off. Numbers, each as its source gives it: Josephus, 97,000 captives in the whole war and 1,100,000 dead in the siege; Tacitus, 600,000 besieged (different measures, not to be reconciled). The Mishnah remembers the Ninth of Av as the day the Temple was destroyed both times. Rome struck coins reading IVDAEA CAPTA.",
+        anchors:[
+          { orig:"Τῶν μὲν οὖν αἰχμαλώτων πάντων, ὅσα καθʼ ὅλον ἐλήφθη τὸν πόλεμον, ἀριθμὸς ἐννέα μυριάδες καὶ ἑπτακισχίλιοι συνήχθη, τῶν δὲ ἀπολομένων κατὰ πᾶσαν τὴν πολιορκίαν μυριάδες ἑκατὸν καὶ δέκα",
+            trans:"“The number of captives taken in the whole war was 97,000; of those who perished in the whole siege, 1,100,000.”",
+            where:"Josephus (eyewitness, with Titus' staff), Jewish War 6.420; translation after Whiston" },
+          { orig:"multitudinem obsessorum omnis aetatis, virile ac muliebre secus, sexcenta milia fuisse accepimus",
+            trans:"“We have heard that the besieged, of every age and both sexes, numbered six hundred thousand.” (translation by our researcher)",
+            where:"Tacitus (Roman historian, c. 105 CE), Histories 5.13" },
+          { orig:"בְּתִשְׁעָה בְאָב … וְחָרַב הַבַּיִת בָּרִאשׁוֹנָה וּבַשְּׁנִיָּה",
+            trans:"“On the Ninth of Av … the Temple was destroyed the first time … and the second time.”",
+            where:"Mishnah Taanit 4:6 (c. 200 CE); translation William Davidson edition (Sefaria)" },
+          { orig:"κελεύων πᾶσαν γῆν ἀποδόσθαι τῶν Ἰουδαίων",
+            trans:"Vespasian ordered “that all the land of the Jews be sold off”; 800 veterans were settled at Emmaus. (translation by our researcher)",
+            where:"Josephus, Jewish War 7.216–217" }
+        ] },
       same:"y70" },
     { id:"y70",
       tick:"After 70",
       year:"c. 75 CE",
       title:"After the revolt: a Roman province with a legion",
-      span:"The first Jewish revolt, 66–70 CE (Masada 73 or 74)",
+      span:"The first Jewish revolt, 66–70 CE; the Temple burned on 10 Loos (Ab) 70; Masada fell in 73 or 74",
       note:"After the revolt Judaea became a province of its own under a senior governor, with the Tenth Legion camped in ruined Jerusalem. Agrippa II, the last Herodian king, kept a realm in the north-east. Nabataea stayed a separate kingdom until Rome annexed it in 106 CE.",
       features:[
         { id:"s70-wash",
@@ -3469,7 +3735,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The whole region under Rome.",
-          anchors:[] },
+          anchors:[
+            { orig:"κελεύων πᾶσαν γῆν ἀποδόσθαι τῶν Ἰουδαίων",
+              trans:"Vespasian wrote “ordering that all the land of the Jews be sold off”. (translation by our researcher)",
+              where:"Josephus, Jewish War 7.216 (Niese)" }
+          ] },
         { id:"s70-judaea",
           kind:"unit",
           color:"#b0623a",
@@ -3483,7 +3753,15 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Judea, Samaria, Idumea, most of Galilee, Perea and the coast, with Caesarea as the capital. Approximate.",
-          anchors:[],
+          anchors:[
+            { orig:"IVDAEA CAPTA",
+              trans:"“Judaea taken”: Judaea, veiled, mourning under a palm tree, beside a bound captive. Sestertius of Vespasian, Rome, 71 CE.",
+              where:"Roman Imperial Coinage II.1² Vespasian 159 (OCRE)" },
+            { orig:"Supra Idumaeam et Samariam Iudaea longe lateque funditur. pars eius Syriae iuncta Galilaea vocatur, Arabiae vero et Aegypto proxima Peraea",
+              trans:"“Beyond Idumea and Samaria, Judaea spreads far and wide. The part of it joined to Syria is called Galilee; the part nearest Arabia and Egypt, Peraea.” (translation by our researcher)",
+              where:"Pliny, Natural History 5.70",
+              check:"Caesarea as the capital not yet anchored" }
+          ],
           lasted:"as a province called Judaea, until c. 135 CE" },
         { id:"s70-agrippa",
           kind:"unit",
@@ -3498,7 +3776,12 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The Golan and the lands to the north-east, with parts of eastern Galilee and Perea (not drawn), until his death c. 92–100 CE.",
-          anchors:[],
+          anchors:[
+            { orig:"Ἄβελα μὲν καὶ Ἰουλιάδα κατὰ τὴν Περαίαν, Ταριχέας δὲ καὶ Τιβεριάδα τῆς Γαλιλαίας",
+              trans:"Nero added to Agrippa's kingdom “Abila and Julias in Perea, and Tarichaeae and Tiberias in Galilee”. (translation by our researcher)",
+              where:"Josephus, Jewish War 2.252 (Niese)",
+              check:"the date of his death (c. 92–100) not yet anchored" }
+          ],
           lasted:"c. 53 to c. 92–100 CE" },
         { id:"s70-deca",
           kind:"neighbor",
@@ -3513,7 +3796,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Greek cities, attached to the province of Syria.",
-          anchors:[] },
+          anchors:[
+            { orig:"Σκυθόπολις … μεγίστη τῆς δεκαπόλεως",
+              trans:"Scythopolis, “the largest of the Decapolis”. (translation by our researcher)",
+              where:"Josephus, Jewish War 3.446 (Niese)" }
+          ] },
         { id:"s70-syria",
           kind:"neighbor",
           color:"#8f93a3",
@@ -3527,7 +3814,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"North.",
-          anchors:[] },
+          anchors:[
+            { orig:"εἰς τὴν Ἰουδαίαν προσθήκην τῆς Συρίας γενομένην",
+              trans:"Quirinius came “to Judea, which had become an addition to Syria” (6 CE). (translation by our researcher)",
+              where:"Josephus, Jewish Antiquities 18.2 (Niese)" }
+          ] },
         { id:"s70-nabataea",
           kind:"neighbor",
           color:"#a69d80",
@@ -3541,7 +3832,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Arab traders and herders of the Negev, Edom and the desert east, with Petra as their centre. A kingdom by the 2nd century BCE.",
-          anchors:[] }
+          anchors:[
+            { orig:"Nabataei oppidum incolunt, Petram nomine",
+              trans:"“The Nabataeans live in a town named Petra.” (Malchus the Arab sent troops to Vespasian in 67 CE: War 3.68.) (translation by our researcher)",
+              where:"Pliny, Natural History 6.144" }
+          ] }
       ] },
     { id:"dep135",
       kind:"event",
@@ -3552,14 +3847,27 @@ window.BORDERS = { eras:[
       removal:{ who:"The Jews of Judea",
         by:"Rome, under Hadrian",
         to:"Galilee, the diaspora; captives sold as slaves",
-        text:"This stop shows only the bare frame for now. The ancient accounts and the archaeology will appear here, each in its own words, once anchored.",
-        anchors:[] },
+        text:"Cassius Dio tells that the war began when Hadrian founded Aelia Capitolina at Jerusalem with a temple to Zeus on the site of God's temple, and that 50 forts and 985 villages were razed and 580,000 men killed, with the dead from famine, disease and fire past counting, “so that nearly all Judaea was made desolate”. Eusebius, citing Ariston of Pella, says Hadrian's decree barred the whole nation from even setting foot in the country around Jerusalem, which was resettled by foreigners as Aelia. Jerome reports many thousands sold and others taken to Egypt. The Talmud remembers the fall of Bettar in plainly hyperbolic numbers. Only Eusebius gives the ban; Dio does not mention it.",
+        anchors:[
+          { orig:"φρούρια μὲν αὐτῶν πεντήκοντα τά γε ἀξιολογώτατα, κῶμαι δὲ ἐνακόσιαι καὶ ὀγδοήκοντα καὶ πέντε ὀνομαστόταται κατεσκάφησαν, ἄνδρες δὲ ὀκτὼ καὶ πεντήκοντα μυριάδες ἐσφάγησαν … ὥστε πᾶσαν ὀλίγου δεῖν τὴν Ἰουδαίαν ἐρημωθῆναι",
+            trans:"“Fifty of their most important outposts and nine hundred and eighty-five of their most famous villages were razed to the ground. Five hundred and eighty thousand men were slain…” (Cary); the passage ends “so that nearly all Judaea was made desolate” (translation by our researcher).",
+            where:"Cassius Dio (Roman senator, c. 230 CE) 69.12.1–14.2, in Xiphilinus' epitome (Boissevain III, pp. 232–234); translation Cary (Loeb)" },
+          { orig:"τὸ πᾶν ἔθνος ἐξ ἐκείνου καὶ τῆς περὶ τὰ Ἱεροσόλυμα γῆς πάμπαν ἐπιβαίνειν εἴργεται νόμου δόγματι καὶ διατάξεσιν Ἁδριανοῦ, ὡς ἂν μηδ’ ἐξ ἀπόπτου θεωροῖεν τὸ πατρῷον ἔδαφος",
+            trans:"“The whole nation was prohibited from this time on by a decree, and by the commands of Adrian, from ever going up to the country about Jerusalem. For the emperor gave orders that they should not even see from a distance the land of their fathers.” (“Such is the account of Aristo of Pella.”)",
+            where:"Eusebius (Christian bishop, c. 313 CE), Church History 4.6.3; translation McGiffert" },
+          { orig:"post ultimam eversionem, quam sustinuerunt ab Adriano, multa hominum millia venundata sint, et quae vendi non potuerint, translata in Aegyptum",
+            trans:"“After the last overthrow, which they suffered from Hadrian, many thousands of people were sold, and those who could not be sold were taken to Egypt.” (translation by our researcher)",
+            where:"Jerome, Commentary on Zechariah 3 (on Zech. 11:4–5), citing old histories and the traditions of the Jews" },
+          { orig:"וְנִלְכְּדָה בֵיתָר, וְנֶחְרְשָׁה הָעִיר",
+            trans:"“…and Beitar was captured; and the city was plowed.”",
+            where:"Mishnah Taanit 4:6; translation William Davidson edition (Sefaria)" }
+        ] },
       same:"y140" },
     { id:"y140",
       tick:"Syria Palaestina",
       year:"c. 140 CE",
       title:"Syria Palaestina and Aelia Capitolina",
-      span:"The Bar Kokhba revolt, 132–135 CE (some date its end to 136)",
+      span:"The Bar Kokhba revolt, 132–135 CE (Eusebius: Hadrian's 18th year; some date its end to 136). The province is first attested as Syria Palaestina in 139",
       note:"After the revolt the province's name was changed from Judaea to Syria Palaestina, and Jerusalem was rebuilt as the Roman colony of Aelia Capitolina. Why the name was changed is debated; see the names page. South and east, Rome had annexed the Nabataean kingdom in 106 CE as the province of Arabia.",
       features:[
         { id:"s140-wash",
@@ -3575,7 +3883,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The whole region under Rome.",
-          anchors:[] },
+          anchors:[
+            { orig:"ET SVNT IN SYRIA PALAEST SVB CALP",
+              trans:"“…and they are in Syria Palaest(ina) under Calp(urnius) Atilianus”: a soldier's discharge diploma of Antoninus Pius, dated 22 November 139 CE, the earliest dated text naming the province.",
+              where:"Military diploma, Louvre Br 4088: CIL XVI 87 (AE 1897, 106), outer face, line 8" }
+          ] },
         { id:"s140-pal",
           kind:"unit",
           color:"#b0623a",
@@ -3585,12 +3897,16 @@ window.BORDERS = { eras:[
           title:"Syria Palaestina",
           names:[
             { n:"Syria Palaestina",
-              by:"Roman inscriptions and documents",
+              by:"Greek form; a Greek document of c. 140 using it not yet found",
               orig:"Συρία Παλαιστίνη" }
           ],
           status:"consensus",
-          shape:"The old province of Judaea under its new name, with the Golan added after Agrippa II's realm lapsed. Approximate.",
-          anchors:[],
+          shape:"The old province of Judaea under its new name, with the Golan added after Agrippa II's realm lapsed. Approximate. The name Palaestina was old (Herodotus already wrote of “the Syria called Palestinian”); what was new, by 139 CE, was its use as the province's name. Hadrian's coins of c. 130–133 still say IVDAEA, and no ancient text says who renamed it or why: scholars read it as a punishment erasing Judaea's name (e.g. Eck, Feldman) or as the adoption of an existing geographical name (e.g. Jacobson).",
+          anchors:[
+            { orig:"ET SVNT IN SYRIA PALAEST SVB CALP",
+              trans:"“…and they are in Syria Palaest(ina) under Calp(urnius) Atilianus”: a soldier's discharge diploma of Antoninus Pius, dated 22 November 139 CE, the earliest dated text naming the province.",
+              where:"Military diploma, Louvre Br 4088: CIL XVI 87 (AE 1897, 106), outer face, line 8" }
+          ],
           lasted:"as one province, c. 135 to c. 400 CE, when it was split into the Palaestinae",
           symposium:true },
         { id:"s140-aelia",
@@ -3607,7 +3923,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"Jerusalem refounded as a Roman colony by Hadrian.",
-          anchors:[],
+          anchors:[
+            { orig:"ἣν καὶ Αἰλίαν Καπιτωλῖναν ὠνόμασε",
+              trans:"Hadrian founded at Jerusalem a city of his own, “which he named Aelia Capitolina”; Eusebius: “it is called Aelia” (Church History 4.6.4). (translation by our researcher)",
+              where:"Cassius Dio 69.12.1 (Boissevain III, p. 232)" }
+          ],
           blob:[35.23,31.78,7,6] },
         { id:"s140-arabia",
           kind:"neighbor",
@@ -3622,7 +3942,15 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"The former Nabataean kingdom, annexed in 106 CE, with Bostra as its capital.",
-          anchors:[],
+          anchors:[
+            { orig:"κατὰ δὲ τὸν τῆς νέας ἐπαρχείας Ἀραβίας ἀριθμὸν ἔτους δευτέρου εἰκοστοῦ",
+              trans:"“by the reckoning of the new province of Arabia, year twenty-two” (127 CE), in Babatha's census return from Rabbath-Moab. (translation by our researcher)",
+              where:"P.Yadin 16, lines 9–12" },
+            { orig:"S P Q R OPTIMO PRINCIPI S C ARAB ADQ",
+              trans:"“Arabia acquired”, on Trajan's coins; Dio: Palma, governor of Syria, “subdued the Arabia by Petra and made it subject to the Romans” (68.14.5).",
+              where:"Roman Imperial Coinage II Trajan 465 (sestertius); Cassius Dio 68.14.5",
+              check:"Bostra as capital not yet anchored" }
+          ],
           lasted:"from 106 CE" },
         { id:"s140-syria",
           kind:"neighbor",
@@ -3637,7 +3965,12 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"North.",
-          anchors:[] }
+          anchors:[
+            { orig:"εἰς τὴν Ἰουδαίαν προσθήκην τῆς Συρίας γενομένην",
+              trans:"Judea “had become an addition to Syria” in 6 CE; by 139 the diploma names Syria Palaestina as a province of its own. (translation by our researcher)",
+              where:"Josephus, Jewish Antiquities 18.2 (Niese)",
+              check:"no text of c. 140 naming Syria itself yet checked" }
+          ] }
       ],
       cityHead:"Places" },
     { id:"byz",
