@@ -56,7 +56,7 @@ const PERIOD_ANCHORS = [
   {site:"gaza", status:"draft",
    claim:"In the Iron Age Gaza was a Philistine city, one of the five cities of the Philistines on the southern coast, the land the Hebrew Bible calls Peleshet (Philistia). In the 730s BCE its king, Hanunu, fled to Egypt before Tiglath-pileser III of Assyria, who took the city.",
    quote:"חֲמֵשֶׁת סַרְנֵי פְלִשְׁתִּים הָעַזָּתִי וְהָאַשְׁדּוֹדִי הָאֶשְׁקְלוֹנִי הַגִּתִּי וְהָעֶקְרוֹנִי", rtl:"he", trans:"the five lords of the Philistines: the Gazite, and the Ashdodite, the Ashkelonite, the Gittite, and the Ekronite",
-   where:"Joshua 13:3. Hebrew: Miqra according to the Masorah (via Sefaria), cantillation marks omitted; English: JPS 1917.",
+   role:"tradition", where:"Joshua 13:3. Hebrew: Miqra according to the Masorah (via Sefaria), cantillation marks omitted; English: JPS 1917.",
    also:[{quote:"mḫa-a-nu-ú-nu URU.ḫa-az-za-at-a-a [šá la-pa-an GIŠ].TUKUL.MEŠ-ia ip-par-ši-[du-ma a-na KUR].mu-uṣ-ri in-nab-tú URU.ḫa-az-zu-tu [URU LUGAL-ti-šú ak-šud]",
      trans:"(As for) Ḫanūnu of the city Gaza, [who] fle[d before] my weapons [and] escaped [to] Egypt — [I conquered] the city Gaza, [his royal city]",
      where:"Tiglath-pileser III, inscription 42, lines 8′–10′ (a summary inscription from Nimrud). H. Tadmor and S. Yamada, RINAP 1 (2011); text and translation on ORACC (Q003455). Square brackets mark restored text."}],

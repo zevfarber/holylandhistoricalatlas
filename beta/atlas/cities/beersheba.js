@@ -48,7 +48,7 @@ const PERIOD_ANCHORS = [
    claim:"In the Iron Age a small walled town on the mound of Tel Beer Sheva, 4 km east of the modern city, was the southern outpost of the Kingdom of Judah. The Bible uses ‘from Dan to Beersheba’ for the whole land. The town was destroyed about 700 BCE.",
    quote:"וַיֵּדַע כָּל־יִשְׂרָאֵל מִדָּן וְעַד־בְּאֵר שָׁבַע", rtl:"he",
    trans:"all Israel, from Dan to Beer-sheba, knew", transNote:"1 Samuel 3:20; Hebrew and English from Sefaria",
-   where:"1 Samuel 3:20. The phrase also in Judges 20:1, 2 Samuel 3:10 and 17:11, 1 Kings 5:5. The altar: excavations of Y. Aharoni (1969–76), found taken apart and built into a later wall.",
+   role:"tradition", where:"1 Samuel 3:20. The phrase also in Judges 20:1, 2 Samuel 3:10 and 17:11, 1 Kings 5:5. The altar: excavations of Y. Aharoni (1969–76), found taken apart and built into a later wall.",
    also:[{quote:"וַיְטַמֵּא אֶת־הַבָּמוֹת … מִגֶּבַע עַד־בְּאֵר שָׁבַע", rtl:"he", trans:"and he defiled the shrines … from Geba to Beer-sheba",
      where:"2 Kings 23:8 (King Josiah of Judah, late 7th century BCE): Beersheba as the southern end of Judah."},
     {photo:{src:FP+"Sandstone_Sacrificial_Altar,_Tel_Beersheba,_8th_C._BC_(29343946728).jpg?width=960", caption:"The original blocks of the horned altar, 8th century BCE, as rebuilt in the Israel Museum, Jerusalem.", credit:"Gary Todd, CC0, via Wikimedia Commons", href:C+"Sandstone_Sacrificial_Altar,_Tel_Beersheba,_8th_C._BC_(29343946728).jpg"},

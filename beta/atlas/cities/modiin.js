@@ -45,7 +45,7 @@ const PERIOD_ANCHORS = [
    more:["The excavation: S. Weksler-Bdolah, ‘Khirbat Umm el-ʿUmdan’, Hadashot Arkheologiyot 126 (2014): an early hall with benches of the ‘late second century or early first century BCE’, which the excavators interpret as a synagogue, under the larger hall of Herod's time.", "The excavators' case that this is Modiʿin: S. Weksler-Bdolah, A. Onn and Y. Rapuano, Cathedra 109 (2003), pp. 69–86.", "Marcus's note to Josephus (p. 137) places Modiʿin at ‘Ras Medieh or el-Medieh’, that is at al-Midya."],
    alt:"Where ancient Modiʿin stood: at or by al-Midya, which keeps the name (the 19th-century identification, followed by Marcus), or at Umm el-ʿUmdan (its excavators). Neither is proven."},
   {site:"umdan", status:"draft",
-   claim:"Jews lived at Umm el-ʿUmdan until the Bar Kokhba revolt, and the rabbis of the time used Modiʿim as a landmark on the road from Jerusalem.",
+   claim:"Jews lived at Umm el-ʿUmdan until the Bar Kokhba revolt, and the Mishnah (c. 200 CE) uses Modiʿim as a landmark on the road from Jerusalem.",
    quote:"איזו היא דרך רחוקה? מן המודיעים ולחוץ, וכמידתה לכל רוח, דברי רבי עקיבא.", rtl:"he",
    trans:"What constitutes a distant journey? From Modiʿim outward, and the equivalent distance in every direction, according to Rabbi Akiva.", transNote:"the researcher's own translation",
    where:"Mishnah Pesaḥim 9:2. Other manuscripts read מודיעית or מודעית (Safrai and Safrai, Mishnat Eretz Yisrael, on the passage).",

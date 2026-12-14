@@ -77,7 +77,7 @@ const PERIOD_ANCHORS = [
    claim:"Under Rome Jaffa (Joppa) was a harbour town of Judaea. The Acts of the Apostles, written in the late 1st century, sets Peter's stay there; in 67 CE, in the Jewish revolt, Vespasian's troops took the town and razed it.",
    quote:"Ἐν Ἰόππῃ δέ τις ἦν μαθήτρια ὀνόματι Ταβειθά, ἣ διερμηνευομένη λέγεται Δορκάς",
    trans:"Now there was at Joppa a certain disciple named Tabitha, which by interpretation is called Dorcas",
-   where:"Acts 9:36. Greek: Westcott and Hort (1885), via the Perseus Digital Library (critical editions spell Ταβιθά); English: King James Version.",
+   role:"tradition", where:"Acts 9:36. Greek: Westcott and Hort (1885), via the Perseus Digital Library (critical editions spell Ταβιθά); English: King James Version.",
    also:[{quote:"Ῥωμαῖοι δὲ λαβόντες ἀμαχητὶ τὴν πόλιν κατασκάπτουσιν",
      trans:"the Romans took the city without a fight and razed it", transNote:"literal translation",
      where:"Josephus, Jewish War 3.427 (written in the 70s CE), Greek ed. B. Niese, via Perseus. The rebels had rebuilt Joppa as a base after Cestius laid it waste in 66 CE (3.414; 2.507–509)."}],

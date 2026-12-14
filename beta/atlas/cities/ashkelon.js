@@ -58,7 +58,7 @@ const PERIOD_ANCHORS = [
    trans:"Moreover, (as for) Ṣidqâ, the king of the city Ashkelon who had not bowed down to my yoke, I forcibly removed the gods of his father's house, himself, his wife, his sons, his daughters, his brothers, (and other) offspring of his father's house and took him to Assyria", transNote:"English of Grayson and Novotny, RINAP 3",
    where:"Sennacherib, Chicago Prism, ii 60–68: RINAP 3/1 (2012), no. 22 (ORACC Q003496).",
    also:[{quote:"וַיֵּרֶד אַשְׁקְלוֹן וַיַּךְ מֵהֶם שְׁלֹשִׁים אִישׁ", rtl:"he", trans:"and he went down to Ashkelon, and smote thirty men of them",
-     where:"Judges 14:19 (JPS 1917, from Sefaria); 1 Samuel 6:17 counts Ashkelon among the five Philistine cities."}],
+     role:"tradition", where:"Judges 14:19 (JPS 1917, from Sefaria); 1 Samuel 6:17 counts Ashkelon among the five Philistine cities."}],
    more:["Tiglath-pileser III names Mitinti of Ashkelon (RINAP 1 nos. 21, 22, 47)."],
    alt:""},
   {site:"tel", status:"draft",

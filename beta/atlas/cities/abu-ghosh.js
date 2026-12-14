@@ -9,7 +9,7 @@
 const STOPS = [
   {name:"Iron Age", from:-1100, to:-586, ruler:"Israel, then Judah", tint:"#cba3b3", note:"Kiryat Yeʿarim, on the hill of Deir el-ʿAzar, is a town on the border of Judah and Benjamin. The Bible says the Ark of the Covenant stayed here for twenty years. Excavations found a great Iron Age platform on the hilltop."},
   {name:"Persian to Roman", from:-586, to:330, ruler:"Persia, the Hellenistic kingdoms, the Hasmoneans, then Rome", tint:"#b9c79c", note:"Men of Kiryat Yeʿarim return from Babylon. In Roman times a detachment of the Tenth Legion holds a post at the spring below the hill and leaves an inscription."},
-  {name:"Byzantine", from:330, to:640, ruler:"The Byzantine Empire", tint:"#c5b1d8", note:"A church with a mosaic floor is built on the hilltop, at the place of the Ark."},
+  {name:"Byzantine", from:330, to:640, ruler:"The Byzantine Empire", tint:"#c5b1d8", note:"A church with a mosaic floor is built on the hilltop, at the place that tradition linked with the Ark."},
   {name:"Early Islamic", from:640, to:1099, ruler:"The caliphates", tint:"#c9d6a6", note:"The place is a station on the road from Ramla to Jerusalem, with a milestone of the caliph ʿAbd al-Malik and, in the 9th century, a caravanserai by the spring. It is called Qaryat al-ʿInab, ‘village of grapes’."},
   {name:"Crusader", from:1099, to:1187, ruler:"The Kingdom of Jerusalem", tint:"#d6b8a8", note:"The land of ‘Emaus’ is given to the Hospitallers in 1141, and they build a church over the spring, taking the place for Emmaus of the Gospel. Its wall paintings survive."},
   {name:"Mamluk and Ottoman", from:1187, to:1917, ruler:"The Ayyubids, Mamluks, then the Ottoman Empire", tint:"#cdb8a2", note:"The village is the seat of the Abu Ghosh family, who in the 18th–19th centuries levy tolls on pilgrims to Jerusalem; the village takes their name."},
@@ -35,7 +35,7 @@ const PERIOD_ANCHORS = [
    claim:"Kiryat Yeʿarim stood on the hill of Deir el-ʿAzar. The Bible says the Ark of the Covenant stayed here for twenty years. Excavations in 2017 found that the hilltop was built up as a walled platform of about 150 × 110 m in the first half of the 8th century BCE.",
    quote:"וַיָּבֹאוּ אַנְשֵׁי קִרְיַת יְעָרִים וַיַּעֲלוּ אֶת־אֲרוֹן יְהֹוָה וַיָּבִאוּ אֹתוֹ אֶל־בֵּית אֲבִינָדָב בַּגִּבְעָה", rtl:"he",
    trans:"And the men of Kiriath-jearim came, and fetched up the ark of the LORD, and brought it into the house of Abinadab in the hill", transNote:"1 Samuel 7:1; Hebrew and English (JPS 1917) from Sefaria. Verse 2: ‘the time was long; for it was twenty years’",
-   where:"1 Samuel 7:1–2. Also Joshua 15:9 (‘Baalah, which is Kiriath-jearim’), 18:14, and Jeremiah 26:20.",
+   role:"tradition", where:"1 Samuel 7:1–2. Also Joshua 15:9 (‘Baalah, which is Kiriath-jearim’), 18:14, and Jeremiah 26:20.",
    more:["The platform: I. Finkelstein, T. Römer, C. Nicolle et al., ‘Excavations at Kiriath-jearim near Jerusalem, 2017’, Semitica 60 (2018), p. 42 (‘a rectangular, elevated, flat platform, ca. 150 × 110 m’) and p. 57 (‘Iron IIB (in the first half of the 8th century BCE): construction of the walls’, from OSL dates).", "The excavators (pp. 58–60) weigh an Assyrian builder after 720 BCE against a north Israelite one, and prefer Jeroboam II (788–747 BCE). This is their proposal."],
    alt:"Where Kiryat Yeʿarim was: Eusebius (see the Byzantine card) and the excavators place it here; C. R. Conder (Survey of Western Palestine, 1883) put it at Khirbet ʿErma (as cited on Wikipedia; to check)."},
   {site:"spring", status:"draft",
@@ -118,7 +118,7 @@ const SITES = [
   {id:"hill", at:[35.1040, 31.8094], side:"left", phases:[
     {from:-1100, to:-586, name:"Kiryat Yeʿarim (Deir el-ʿAzar)", state:"active", blurb:"An Iron Age town; a walled platform on the hilltop from the 8th century BCE."},
     {from:-586, to:330, name:"Kiryat Yeʿarim", state:"active", blurb:"A small town on the hill.", known:"consensus", basis:"Ezra 2:25 (to quote); the excavations."},
-    {from:330, to:640, name:"Church at the place of the Ark", state:"active", blurb:"A large Byzantine church, found in 1906–07.", known:"consensus", basis:"L.-H. Vincent, Revue biblique 16 (1907), pp. 414–417."},
+    {from:330, to:640, name:"Church at the Ark's traditional place", state:"active", blurb:"A large Byzantine church, found in 1906–07.", known:"consensus", basis:"L.-H. Vincent, Revue biblique 16 (1907), pp. 414–417."},
     ...perPeriod(640, 1924, {name:"Deir el-ʿAzar (ruin)", state:"ruin", blurb:"The ruined church on the hilltop.", known:"consensus", basis:"Survey of Western Palestine (to quote)."}),
     ...perPeriod(1924, 2027, {name:"Our Lady of the Ark of the Covenant", state:"active", blurb:"The French church of 1924 on the hilltop.", basis:"General knowledge."})
   ]},

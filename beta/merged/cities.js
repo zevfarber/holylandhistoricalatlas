@@ -499,7 +499,15 @@ function renderNames(box){
   box.append(wrap);
 }
 
+// Source-criticism rule (Zev, 14 Dec 2026): a late, legendary or traditional text is evidence only of what its own
+// writers believed. Such a piece carries role:"tradition" (written long after; legend or later tradition) or
+// role:"later" (an account written long after the events), and the card says so above it.
+const ROLES = {
+  tradition: "Later tradition · shows what its writers believed, not proof of the event",
+  later: "Written long after the events · an account, not proof"
+};
 function evidence(wrap, a){
+  if (a.role) wrap.append(mk("div", "role", ROLES[a.role] || a.role));
   if (a.photo){
     const f = mk("figure", "photo"), im = document.createElement("img");
     im.src = /^https?:|^\//.test(a.photo.src) ? a.photo.src : "../atlas/" + a.photo.src;
