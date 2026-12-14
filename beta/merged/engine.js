@@ -27,6 +27,33 @@ ERAS.forEach(e => e.features.forEach(f => {
   const r = f.ring; if (r[0][0] !== r[r.length-1][0] || r[0][1] !== r[r.length-1][1]) r.push(r[0]);
 }));
 
+// An approximate (soft) area has no surveyed edge, so it must not end in a ruler-straight line
+// out in the desert. Long inland segments are cut into short steps and nudged by one smooth field
+// that depends only on position, so two areas that share an edge still share it.
+const WOB = ([x, y]) => [x + .16 * Math.sin(2.3 * y + 1.1 * x) + .07 * Math.sin(5.1 * y - 2.0 * x),
+                         y + .13 * Math.sin(2.1 * x - 1.3 * y) + .06 * Math.cos(4.7 * x + 1.9 * y)];
+// roughly the Levant and north Sinai coastline: west of it (and north of Sinai) is the sea
+const COAST = [[31.15, 34.22], [31.6, 34.5], [32.0, 34.73], [32.5, 34.86], [33.0, 35.08], [33.5, 35.3], [34.0, 35.48], [34.5, 35.8], [35.5, 35.9], [36.6, 35.9]];
+function atSea([x, y]){
+  if (y < 31.15) return false;
+  for (let i = 1; i < COAST.length; i++) if (y <= COAST[i][0]){ const [y0, x0] = COAST[i-1], [y1, x1] = COAST[i];
+    return x < x0 + (x1 - x0) * (y - y0) / (y1 - y0) + .05; }
+  return x < 35.9;
+}
+function wobble(r){
+  const out = [];
+  for (let i = 0; i < r.length; i++){
+    const a = r[i]; out.push(a);
+    if (i === r.length - 1) break;
+    const b = r[i + 1], len = Math.hypot(b[0] - a[0], b[1] - a[1]);
+    if (len < .5 || atSea([(a[0] + b[0]) / 2, (a[1] + b[1]) / 2])) continue;   // leave the coast (drawn out at sea) and short edges as drawn
+    const n = Math.ceil(len / .15);
+    for (let k = 1; k < n; k++) out.push(WOB([a[0] + (b[0] - a[0]) * k / n, a[1] + (b[1] - a[1]) * k / n]));
+  }
+  return out;
+}
+ERAS.forEach(e => e.features.forEach(f => { if (f.edge === "soft" && f.ring && !f.blob) f.ring = wobble(f.ring); }));
+
 // A name belongs inside its area. If a unit's name was placed outside it, move it to the roomiest
 // point inside; if the area is too thin to hold a name (a strip, a small zone), leave the name
 // where it was and draw a thin leader line from it into the area.
