@@ -1,22 +1,26 @@
 // Lod / Lydda / Diospolis / al-Ludd: city data for the shared beta atlas map. Started 11 Dec 2026 (first lean pass).
 // Bar for each period (Zev, 7 Dec): anchor that the place existed then, where it stood, and who ruled it.
-// First pass: periods and spots from scholarly consensus and general knowledge, no anchors yet. Anchors come from Grok's report
-// (brief: holylandatlas-research/briefs/lod.md). Never fill quotes in from memory.
-// The town has stayed in one place; the ancient mound lies under its north-east. The expulsion of July 1948 has its own contested stop.
+// 15 Dec 2026: anchors applied from Grok's report (holylandatlas-research/reports/lod/), written through the xAI API as a test:
+// no page scans, so quotes are as Grok saw them on the web pages named and are still to check on the printed page.
+// Never fill quotes in from memory. Ottoman stop: nothing quotable found yet (left unanchored).
+// The town has stayed in one place; the ancient mound (Tel Lod) lies under its north-east. July 1948 has its own contested stop.
 (function(){
 
+const FP = "https://commons.wikimedia.org/wiki/Special:FilePath/";
+const C = "https://commons.wikimedia.org/wiki/File:";
+
 const STOPS = [
-  {name:"Canaanite", from:-1500, to:-1000, ruler:"Canaanite towns under Egyptian rule", tint:"#e6d3b0", note:"A settlement on the mound (Tel Lod) from early times. Lod is named in the list of towns of Pharaoh Thutmose III (15th century BCE)."},
-  {name:"Iron Age and Persian", from:-1000, to:-332, ruler:"Israel and Judah, then Assyria, Babylon and the Persian Empire", tint:"#cba3b3", note:"The Bible counts Lod among the towns of Benjamin, and among the towns resettled by Jews returning from Babylon."},
-  {name:"Hellenistic", from:-332, to:-63, ruler:"The Ptolemies and Seleucids, then the Hasmoneans (from 145 BCE)", tint:"#b7c8c0", note:"Lydda is in Samaria until the Seleucid king hands it to Judea in 145 BCE; it becomes a Jewish town under the Hasmoneans."},
-  {name:"Roman", from:-63, to:330, ruler:"Rome (Herod, then the province of Judaea / Syria Palaestina)", tint:"#c5b1d8", note:"Lydda is a district capital and, after 70 CE, a centre of rabbinic learning. About 200 CE it becomes a Roman city named Diospolis. A large mosaic floor of a villa of about 300 CE was found here."},
-  {name:"Byzantine", from:330, to:636, ruler:"The Eastern Roman (Byzantine) Empire", tint:"#d4bfd8", note:"Diospolis is a bishop's seat and the city of Saint George, whose tomb is venerated here. A church council meets here in 415."},
-  {name:"Early Islamic", from:636, to:1099, ruler:"The caliphates (Rashidun, Umayyad, Abbasid, Fatimid)", tint:"#c9d6a6", note:"Al-Ludd is briefly the capital of the district of Filastin, until the new city of Ramla is founded nearby about 715; Lydda then declines."},
-  {name:"Crusader to Mamluk", from:1099, to:1516, ruler:"The Kingdom of Jerusalem, then the Ayyubids and Mamluks", tint:"#d6b8a8", note:"The Crusaders rebuild the church of Saint George as a cathedral. Under the Mamluks Baybars builds a bridge (Jisr Jindas) on the road north of the town in 1273."},
-  {name:"Ottoman", from:1516, to:1917, ruler:"The Ottoman Empire", tint:"#cdb8a2", note:"Al-Ludd is a market town of farmers and soap makers. The Greek Orthodox church of Saint George is rebuilt in 1870–74 beside the town's great mosque."},
-  {name:"British", from:1917, to:1948, ruler:"British military rule, then the British Mandate", tint:"#d8b4b4", note:"Lydda is the country's railway junction and, from 1936, the site of its main airport. It has some 17,000 people in 1945, Muslims and Christians."},
-  {name:"1948", from:1948, to:1949, exact:true, ruler:"War: the end of the Mandate and the 1948 war", tint:"#d6c2a0", note:"Israeli forces take Lydda on 11–12 July 1948 in Operation Dani. After fighting in the town, most of its people and the refugees in it, tens of thousands, leave on foot toward the Arab Legion's lines in great heat; about 1,000 remain. How and why they left is told differently."},
-  {name:"Lod", from:1949, to:2026, ruler:"Israel", tint:"#b4c6e0", note:"The remaining Arabs live under military rule; Jewish immigrants are settled in the town, renamed Lod. It grows to some 85,000 people, about a third of them Arab."}
+  {name:"Canaanite", from:-1500, to:-1000, ruler:"Canaanite towns under Egyptian rule", tint:"#e6d3b0", note:"A settlement stands on the mound of Tel Lod in the Late Bronze Age: its pottery, of about 1300 BCE, has been found there. Lod is usually recognised in the list of towns of Pharaoh Thutmose III (15th century BCE), though the reading is not certain."},
+  {name:"Iron Age and Persian", from:-1000, to:-332, ruler:"Israel and Judah, then Assyria, Babylon and the Persian Empire", tint:"#cba3b3", note:"The Bible counts Lod among the towns of Benjamin, and ‘the children of Lod, Hadid, and Ono’ among those who returned from Babylon."},
+  {name:"Hellenistic", from:-332, to:-63, ruler:"The Ptolemies and Seleucids, then the Hasmoneans (from 145 BCE)", tint:"#b7c8c0", note:"Lydda is a district of Samaria until the Seleucid king Demetrius II adds it to Judea in 145 BCE."},
+  {name:"Roman", from:-63, to:330, ruler:"Rome (Herod, then the province of Judaea / Syria Palaestina)", tint:"#c5b1d8", note:"Lydda is the head of one of Judea's districts and, after 70 CE, a seat of rabbinic learning. By 207/8 CE it is a Roman city, striking coins as Diospolis. A large mosaic floor of about 300 CE was found here."},
+  {name:"Byzantine", from:330, to:636, ruler:"The Eastern Roman (Byzantine) Empire", tint:"#d4bfd8", note:"Diospolis is the city of Saint George: about 530 a pilgrim's guide says he was martyred here and that his body lies here. A synod of bishops meets here in the early 5th century and clears the monk Pelagius."},
+  {name:"Early Islamic", from:636, to:1099, ruler:"The caliphates (Rashidun, Umayyad, Abbasid, Fatimid)", tint:"#c9d6a6", note:"Al-Ludd is overshadowed by the new capital, Ramla, founded a mile away in the early 8th century. About 985 al-Muqaddasi finds a great mosque here and the ‘wonderful church’ of Saint George."},
+  {name:"Crusader to Mamluk", from:1099, to:1516, ruler:"The Kingdom of Jerusalem, then the Ayyubids and Mamluks", tint:"#d6b8a8", note:"The Crusaders make Lydda, the town of Saint George, a bishop's seat. Under the Mamluks, Sultan Baybars builds the bridge of Jisr Jindas north of the town in 1273; its inscription still stands."},
+  {name:"Ottoman", from:1516, to:1917, ruler:"The Ottoman Empire", tint:"#cdb8a2", note:"Al-Ludd is a market town of Muslims and Christians. The Greek Orthodox church of Saint George is rebuilt in the 1870s beside the town's great mosque."},
+  {name:"British", from:1917, to:1948, ruler:"British military rule, then the British Mandate", tint:"#d8b4b4", note:"Lydda is the country's railway junction and, from the 1930s, the site of its main airport. It is a town of Muslims and Christians: about 8,000 people in 1922 and about 17,000 in 1945 (figures to check on the page)."},
+  {name:"1948", from:1948, to:1949, exact:true, ruler:"War: the end of the Mandate and the 1948 war", tint:"#d6c2a0", note:"Israeli forces take Lydda in Operation Dani, 10–14 July 1948. Within days nearly all its people and the refugees sheltering in it, some 50,000, go east on foot in great heat toward the Arab Legion's lines; about 1,000 remain. Yitzhak Rabin wrote that they were driven out on Ben-Gurion's signal; Yigal Allon called that account false. The card gives the words."},
+  {name:"Lod", from:1949, to:2026, ruler:"Israel", tint:"#b4c6e0", note:"The Arabs who remain live behind fences under military rule until 1949; Jewish immigrants are settled in the town, now called by its Hebrew name Lod. It has some 94,000 people today, over a quarter of them Arabs."}
 ];
 
 function perPeriod(from, to, f){
@@ -29,30 +33,115 @@ function perPeriod(from, to, f){
   });
 }
 
-const PERIOD_ANCHORS = STOPS.map(() => null);
+const PERIOD_ANCHORS = [
+  {site:"tel", status:"draft",
+   claim:"A Late Bronze Age settlement stood on Tel Lod, the mound under the north-east of today's city.",
+   quote:"They indicate that a Late Bronze Age settlement existed at Lod; however, the finds show that the settlement was west of Area A.", rtl:"",
+   where:"E. Yannai, ‘Archaeological Finds from the Biblical Periods at Lod (Bronze Age, Iron Age, and Persian Period)’, Lod, Lydda, Diospolis 2 (2024), of Late Bronze sherds, among them a Cypriot bowl with ‘parallels in various thirteenth-century BCE assemblages’; a tomb of ‘ca. 1300 BCE’ was dug nearby in 1991.",
+   more:["Thutmose III's list of towns (15th century BCE): no. 64, Rṯn, is usually read as Lod. Seen only in a web transcription; the hieroglyphs are still to check, and the list numbers differ between editions.", "E. van den Brink et al., ‘Excavations at Tel Lod’, ʿAtiqot 82 (2015), pp. 141–218: the older layers of the mound."],
+   alt:""},
+  {site:"tel", status:"draft",
+   claim:"The Bible knows Lod as a town of Benjamin, grouped with Ono and Hadid, and as a home of those who came back from Babylon.",
+   quote:"בְּנֵי-לֹד חָדִיד וְאוֹנוֹ, שְׁבַע מֵאוֹת עֶשְׂרִים וַחֲמִשָּׁה.", rtl:"he",
+   trans:"The children of Lod, Hadid, and Ono, seven hundred twenty and five.", transNote:"JPS 1917, from Mechon-Mamre",
+   where:"Ezra 2:33.",
+   also:[{quote:"וּבְנֵי אֶלְפַּעַל, עֵבֶר וּמִשְׁעָם וָשָׁמֶד; הוּא בָּנָה אֶת-אוֹנוֹ, וְאֶת-לֹד וּבְנֹתֶיהָ.", rtl:"he",
+     trans:"And the sons of Elpaal: Eber, and Misham, and Shemed, who built Ono, and Lod, with the towns thereof.",
+     where:"1 Chronicles 8:12 (JPS 1917). Also Nehemiah 11:35: ‘Lod, and Ono, Ge-harashim’."}],
+   more:["Yannai (2024) reports Iron Age and Persian-period sherds in place at the bottom of a section on the mound, under Roman floors."],
+   alt:""},
+  {site:"town", status:"draft",
+   claim:"In 145 BCE the Seleucid king confirmed the district of Lydda, until then part of Samaria, as belonging to Judea.",
+   quote:"ἑστάκαμεν οὖν αὐτοῖς τά τε ὅρια τῆς Ἰουδαίας καὶ τοὺς τρεῖς νομοὺς, Ἀφαίρεμα καὶ Λύδδαν καὶ Ραμαθέμ, οἵτινες προσετέθησαν τῇ Ἰουδαίᾳ ἀπὸ τῆς Σαμαρείτιδος", rtl:"",
+   trans:"We have confirmed as their possession both the territory of Judea and the three districts of Aphairema and Lydda and Rathamin; the latter … were added to Judea from Samaria.", transNote:"NRSV",
+   where:"1 Maccabees 11:34: a letter of King Demetrius II, dated in the chapter to year 167 of the Seleucid era (145 BCE).",
+   more:[], alt:""},
+  {site:"town", status:"draft",
+   photo:{src:FP+"Lod_Mosaic_19.jpg?width=960", caption:"The Lod mosaic, a Roman floor of about 300 CE found in 1996.", credit:"Talmoryair, CC BY-SA 4.0, via Wikimedia Commons", href:C+"Lod_Mosaic_19.jpg"},
+   claim:"Lydda headed one of the districts of Judea on the eve of the revolt of 66 CE, and by 207/8 was a Roman city named Diospolis.",
+   quote:"αἱ λοιπαὶ δὲ μετ’ αὐτὴν διῄρηνται τὰς τοπαρχίας, Γόφνα δευτέρα καὶ μετὰ ταύτην Ἀκράβετα, Θάμνα πρὸς ταύταις καὶ Λύδδα, Ἀμμαοῦς καὶ Πέλλη καὶ Ἰδουμαία καὶ Ἐνγαδδαὶ καὶ Ἡρώδειον καὶ Ἱεριχοῦς", rtl:"",
+   trans:"in the case of the other minor districts the divisions coincide with the toparchies. Gophna is the second, then come Acrabeta, Thamna, Lydda, Emmaus, Pella, Idumaea, Engaddi, Herodion, and Jericho.", transNote:"H. St. J. Thackeray, Loeb Josephus II (1927), p. 21",
+   where:"Josephus, Jewish War 3.54–55.",
+   also:[{quote:"Λ Ϲ Ε Π Ϲ Ε ΟΥΗΡΙ ΔΙΟϹΠΟΛΙ, Ε Τ Θ", rtl:"",
+     trans:"Lucia Septimia Severiana Diospolis, year 9",
+     where:"Coin of the city under Septimius Severus, dated 207/8 CE: Roman Provincial Coinage V.3, type 68517. The earliest dated use of the name Diospolis found so far."}],
+   more:["The sages of Lod (Rabbi Eliezer, Rabbi Tarfon) are well known from the Mishnah and Talmud, but no passage has been quoted from the page yet.", "The mosaic's date (about 300 CE) is as given on its captions; the Israel Antiquities Authority's publication is still to read."],
+   alt:""},
+  {site:"town", status:"draft",
+   claim:"In Byzantine times Diospolis was the city of Saint George, where pilgrims were shown his tomb.",
+   quote:"De Emmau usque in Diospolim milia XII, ubi sanctus Georgius martyrizatus est; ibi et corpus eius est et multa mirabilia fiunt.", rtl:"",
+   trans:"From Emmaus to Diospolis, 12 miles, where St George was martyred; his body is there too, and many wonders happen.",
+   where:"Theodosius, De situ Terrae Sanctae 4 (about 530 CE). Read in a web transcription; the critical edition (P. Geyer, CCSL 175, p. 116) is still to check.",
+   more:["The synod: Augustine, De gestis Pelagii (opening): ‘Pelagius ab episcopis quatuordecim provinciae Palaestinae catholicus est pronuntiatus’, ‘fourteen bishops of the province of Palestine pronounced Pelagius a catholic’. Jerome (Letter 143) calls it ‘the wretched synod of Diospolis’. The usual date, December 415, is not yet anchored.", "Whether Lydda survives on the Madaba mosaic map is not checked; no picture of it has been seen."],
+   alt:""},
+  {site:"town", status:"draft",
+   claim:"About 985 al-Ludd was a town a mile from the capital Ramla, with a great mosque and the church of Saint George.",
+   quote:"Ludd lies about a mile from Ar Ramlah. There is here a great mosque, in which are wont to assemble large numbers of the people from the capital (Ar Ramlah), and from the villages round. In Lydda, too, is that wonderful church (of St. George) at the gate of which Christ will slay the Antichrist.", rtl:"",
+   where:"al-Muqaddasī (c. 985), in the English of G. Le Strange, Palestine under the Moslems (1890), pp. 493–494, from de Goeje's edition p. 176. The Arabic is still to read.",
+   more:["That Sulaymān ibn ʿAbd al-Malik founded Ramla and Ludd then declined is the usual reading of al-Balādhurī; his words are still to read."],
+   alt:""},
+  {site:"bridge", status:"draft",
+   photo:{src:FP+"135824_lod_bridge_jinds_beabers_PikiWiki_Israel.jpg?width=960", caption:"Jisr Jindas, Baybars' bridge north of Lod, with its Arabic inscription and lions.", credit:"Israel Preker, PikiWiki Israel, CC BY 2.5, via Wikimedia Commons", href:C+"135824_lod_bridge_jinds_beabers_PikiWiki_Israel.jpg"},
+   claim:"In 1273 the Mamluk sultan Baybars built the bridge north of the town; a century and a half earlier the Crusaders knew the place as Diospolis, ‘which is Lydda’.",
+   quote:"أمر بعمارة هذا الجسر المبارك مولانا السلطان الأعظم الملك الظاهر ركن الدين بيبرس بن عبد الله فى أيّام ولده مولانا السلطان الملك السعيد ناصر الدين بركة خان … فى شهر رمضان سنة أحد وسبعين وستمائة", rtl:"ar",
+   trans:"Ordered to build this blessed bridge our Lord, the most August Sultan al-Malik al-Ẓāhir, Rukn al-dunyā wa-l-dīn, Baybars son of ʿAbdallāh, in the name of his son, our Lord the Sultan al-Malik al-Saʿīd Nāṣir al-dīn Baraka Khān … in the month of Ramaḍān 671 (began 22nd March 1273).", transNote:"Mamluk Emblems Online Corpus",
+   where:"The building inscription of Jisr Jindas, as transcribed in the Mamluk Emblems Online Corpus. To check against the stone and against M. Sharon, Corpus Inscriptionum Arabicarum Palaestinae. The year is 671 AH, not 672 as sometimes given.",
+   also:[{quote:"et Dispolim, quae est Lidda, ubi Petrus Aeneam virum paralyticum ab annis octo in grabato jacentem saluti restituit.", rtl:"",
+     trans:"and Diospolis, which is Lydda, where Peter restored to health Aeneas, a paralytic who had lain on a bed for eight years.",
+     where:"William of Tyre, Historia 8.1 (12th century)."}],
+   more:["William of Tyre 7.22 tells that the church of Saint George was thrown down just before the First Crusade arrived, for fear its beams would serve as siege engines (seen only as retold by D. Pringle, The Churches of the Crusader Kingdom of Jerusalem II, 1998; the Latin is still to read)."],
+   alt:""},
+  null,
+  {site:"airport", status:"draft",
+   photo:{src:FP+"Lydda_Air_Port._Palestine_Airways_plane_in_front_of_building_LOC_matpc.18487.tif?width=960", caption:"‘Lydda Air Port. Palestine Airways plane in front of building’, between 1934 and 1939.", credit:"Matson Collection, Library of Congress, no known restrictions, via Wikimedia Commons", href:C+"Lydda_Air_Port._Palestine_Airways_plane_in_front_of_building_LOC_matpc.18487.tif"},
+   claim:"Under the Mandate Lydda was a town of Muslims and Christians, with the country's main airport built beside it in the 1930s.",
+   quote:"Lydda: 921 … 4 … 926", rtl:"",
+   where:"J. B. Barron, Palestine: Report and General Abstracts of the Census of 1922, table of Christians by church (Orthodox 921, Roman Catholic 4; total 926), as far as the scan's text could be read.",
+   more:["Figures as usually cited, still to check on the page: 1922 census, 8,103 people (7,166 Muslims, 926 Christians, 11 Jews); 1931 census, 11,250; Village Statistics 1945, 16,780 (14,910 Muslims, 1,840 Christians, 20 Jews).", "The airport's opening (usually dated 1936) is not yet anchored."],
+   alt:""},
+  {site:"town", status:"draft", contested:true,
+   claim:"In mid-July 1948 nearly all the people of Lydda, with the refugees in the town, went east on foot. Whether they were driven out by order is told in opposite ways, even on the Israeli side.",
+   quote:"Allon repeated his questions: ‘What is to be done with the population?’ B.G. waved his hand in a gesture which said, ‘Drive them out!’ … The population of Lod did not leave willingly. There was no way of avoiding the use of force and warning shots in order to make the inhabitants march the 10 to 15 miles to the point where they met up with the legion.", rtl:"",
+   where:"Yitzhak Rabin, a passage cut by the Israeli censor from his memoirs (1979), as published in English by D. K. Shipler, New York Times, 23 October 1979 (read in a reprint; the newspaper page and the Hebrew are still to check).",
+   also:[{quote:"Allon Brands As Totally False Account of Expulsion of Arabs in 1948 War", rtl:"",
+     where:"Jewish Telegraphic Agency, 25 October 1979 (headline): Yigal Allon, the commander of the operation, rejecting Rabin's account. Allon's own sentences are still to read."},
+    {quote:"the cataclysmic four days of Lydda's conquest by the Israeli army (10-14 July 1948) during which 49,000 of Lydda's 50,000 inhabitants (“swollen” with refugees) were forcefully expelled, the author himself being one of those few allowed to remain in his hometown.", rtl:"",
+     where:"Walid Khalidi's summary introducing Spiro Munayyer, ‘The Fall of Lydda’, Journal of Palestine Studies 27/4 (1998), pp. 80–98. This is the editor's summary; the words of Munayyer, a townsman who stayed, are still to read."}],
+   more:["Still to read on the page: Munayyer's own account (Arabic: al-Lidd fī ʿahd al-intidāb wa-l-iḥtilāl, 1997); the order of 12 July 1948 from Operation Dani headquarters (said to be in the IDF Archive, 922/1975, file 1182); J. B. Glubb, A Soldier with the Arabs (1957), on why the Arab Legion did not hold the town.", "Khalidi's introduction cites ʿĀrif al-ʿĀrif for about 350 dead of thirst and exhaustion on the march; al-ʿĀrif's own text is still to read.", "Rabin also wrote of ‘the civilian population of Lod and Ramle, numbering some 50,000’.", "Scholarship, pages still to check: B. Morris, The Birth of the Palestinian Refugee Problem Revisited (2004); A. Shavit, My Promised Land (2013), ch. 5; replies to both by M. Kramer and E. Karsh."],
+   alt:"Rabin: Ben-Gurion signalled ‘drive them out’, and force and warning shots were used. Allon, in 1979: that account is ‘totally false’. The Palestinian account (Munayyer, as summed up by Khalidi): 49,000 of 50,000 were forcefully expelled. The sources agree that the people left eastward in those days; they do not agree on whether it was an ordered expulsion, a flight after the Arab Legion withdrew, or both."},
+  {site:"town", status:"draft",
+   claim:"After July 1948 the Arabs who remained in Lod were held in fenced quarters under military rule, into 1949. Today Lod is a city of Jews and Arabs.",
+   quote:"thinks it is no longer justified to hold the Arab residents in fenced concentration camps", rtl:"",
+   where:"The view of Gad Machnes, director general of Israel's Ministry of Minority Affairs, as reported from the ministry's files by Adam Raz in Haaretz. This is a journalist's rendering of the file, not the document itself, which is still to find. Raz also reports that in January 1949 the ministry ‘demanded that the military authorities destroy the barbed-wire fence’ and that ‘freedom of movement was not restored until July’.",
+   more:["Population, as reported from the Central Bureau of Statistics' localities file for 2024 (the file itself still to check): 94,189 people, of whom 26,827 Arabs.", "No order renaming the town has been found: Lod is the biblical Hebrew name, used by the new administration.", "An account by the Arab residents themselves of 1948–49 is still to find."],
+   alt:""}
+];
 
 const SITES = [
-  {id:"town", at:[34.8960, 31.9510], side:"left", phases:[
-    {from:-1500, to:-1000, name:"Lod (Canaanite town)", state:"active", blurb:"A town on the mound under today's city.", known:"consensus", basis:"Thutmose III's list at Karnak (to quote); excavations on Tel Lod (to cite)."},
-    {from:-1000, to:-332, name:"Lod", state:"active", blurb:"A town of Benjamin, resettled after the return from Babylon.", known:"consensus", basis:"1 Chronicles 8:12; Ezra 2:33 (to quote)."},
-    {from:-332, to:-63, name:"Lydda", state:"active", blurb:"Handed to Judea in 145 BCE.", known:"consensus", basis:"1 Maccabees 11:34 (to quote)."},
-    {from:-63, to:330, name:"Lydda / Diospolis", state:"active", blurb:"A Jewish town and rabbinic centre, a Roman city from about 200 CE.", known:"consensus", basis:"Josephus; coins of Diospolis; the Lod mosaic (to cite)."},
-    {from:330, to:636, name:"Diospolis (Lydda)", state:"active", blurb:"A bishop's seat; the tomb of Saint George.", known:"consensus", basis:"The acts of the Council of Diospolis (415); the Madaba Map (to picture)."},
-    {from:636, to:1099, name:"al-Ludd", state:"active", blurb:"Briefly the district capital, then overshadowed by Ramla.", known:"consensus", basis:"Arab geographers (al-Muqaddasi; to quote)."},
-    {from:1099, to:1516, name:"Lydda / al-Ludd", state:"active", blurb:"A Crusader cathedral town, then a Mamluk town.", known:"consensus", basis:"Crusader charters; the cathedral's remains (to cite)."},
-    {from:1516, to:1917, name:"al-Ludd (market town)", state:"active", blurb:"A market town of farmers and soap makers.", known:"consensus", basis:"Ottoman registers; Survey of Western Palestine (to quote)."},
-    {from:1917, to:1948, name:"Lydda (town)", state:"active", blurb:"A town of about 17,000, Muslims and Christians.", basis:"Village Statistics 1945 (to quote)."},
-    {from:1948, to:1949, exact:true, name:"Lydda (July 1948)", state:"active", blurb:"Taken by Israel; most of its people leave or are driven out on foot eastward. Contested: see the 1948 stop.", basis:"To anchor (Israeli and Palestinian primary accounts)."},
+  {id:"tel", at:[34.9058, 31.9571], side:"right", phases:[
+    {from:-1500, to:-1000, name:"Tel Lod (Canaanite town)", state:"active", blurb:"The ancient mound, north of the old town: Late Bronze pottery of about 1300 BCE.", basis:"Yannai, Lod, Lydda, Diospolis 2 (2024)."},
+    {from:-1000, to:-332, name:"Lod", state:"active", blurb:"A town of Benjamin, lived in again after the return from Babylon; Iron Age and Persian sherds on the mound.", basis:"Ezra 2:33; 1 Chronicles 8:12; Yannai (2024)."},
+    ...perPeriod(-332, 2027, {name:"Tel Lod (mound)", state:"ruin", blurb:"The ancient mound, under the north-east of the modern city.", known:"consensus", basis:"ʿAtiqot 82 (2015)."})
+  ]},
+  {id:"town", at:[34.8995, 31.9530], side:"left", phases:[
+    {from:-332, to:-63, name:"Lydda", state:"active", blurb:"A district town, added to Judea in 145 BCE. Position: the old town around the church of Saint George.", basis:"1 Maccabees 11:34."},
+    {from:-63, to:330, name:"Lydda / Diospolis", state:"active", blurb:"Head of a Jewish district and a seat of the sages; a Roman city, Diospolis, by 207/8 CE.", basis:"Josephus, War 3.54–55; coin RPC V.3 68517."},
+    {from:330, to:636, name:"Diospolis (Lydda)", state:"active", blurb:"The city of Saint George's tomb.", basis:"Theodosius, De situ Terrae Sanctae 4."},
+    {from:636, to:1099, name:"al-Ludd", state:"active", blurb:"A town with a great mosque and the church of Saint George, a mile from Ramla.", basis:"al-Muqaddasī (c. 985), in Le Strange (1890), pp. 493–494."},
+    {from:1099, to:1516, name:"Lydda / al-Ludd", state:"active", blurb:"A Crusader bishop's town, then a Mamluk town.", basis:"William of Tyre 8.1; the Jisr Jindas inscription."},
+    {from:1516, to:1917, name:"al-Ludd (market town)", state:"active", blurb:"A market town of Muslims and Christians.", known:"consensus", basis:"Ottoman register of 1596 and the Survey of Western Palestine (both still to read)."},
+    {from:1917, to:1948, name:"Lydda (town)", state:"active", blurb:"A town of Muslims and Christians, about 17,000 people in 1945.", basis:"Census of 1922; Village Statistics 1945 (to check)."},
+    {from:1948, to:1949, exactFrom:true, exactTo:true, name:"Lydda (July 1948)", state:"active", blurb:"Taken by Israel on 10–14 July; nearly all its people go east on foot. Contested: see the 1948 stop.", basis:"Rabin (1979, via the New York Times); Munayyer (1998)."},
     {from:1949, to:2027, name:"Lod", state:"active", blurb:"The Israeli city; the old town with the church of Saint George and the great mosque.", basis:"General knowledge."}
   ]},
-  {id:"bridge", at:[34.9020, 31.9680], side:"right", phases:[
-    {from:1273, to:1516, name:"Jisr Jindās (Baybars' bridge)", state:"active", blurb:"A Mamluk bridge built in 1273, with an inscription and Baybars' lions.", known:"consensus", basis:"The bridge's building inscription (to quote)."},
-    ...perPeriod(1516, 2027, {name:"Jisr Jindās (Baybars' bridge)", state:"active", blurb:"The Mamluk bridge, still standing.", known:"consensus", basis:"The bridge itself."})
+  {id:"bridge", at:[34.9002, 31.9688], side:"right", phases:[
+    {from:1273, to:1516, name:"Jisr Jindās (Baybars' bridge)", state:"active", blurb:"A Mamluk bridge built in Ramadan 671 (1273), with an inscription and Baybars' lions.", basis:"The bridge's building inscription."},
+    ...perPeriod(1516, 2027, {name:"Jisr Jindās (Baybars' bridge)", state:"active", blurb:"The Mamluk bridge, still standing.", basis:"The bridge itself."})
   ]},
   {id:"airport", at:[34.8850, 32.0050], side:"right", phases:[
-    {from:1936, to:1948, name:"Lydda Airport", state:"active", blurb:"The Mandate's main airport, opened in 1936.", basis:"General knowledge; to anchor."},
-    {from:1948, to:1949, exact:true, name:"Lydda Airport (taken)", state:"active", blurb:"Taken by Israeli forces on 10 July 1948.", basis:"To anchor."},
-    {from:1949, to:2027, name:"Ben Gurion Airport", state:"active", blurb:"Israel's main airport, renamed in 1973.", basis:"General knowledge."}
+    {from:1936, to:1948, name:"Lydda Airport", state:"active", blurb:"The Mandate's main airport, built in the 1930s. Position approximate.", basis:"Matson photograph, Library of Congress (1934–39)."},
+    {from:1948, to:1949, exactFrom:true, exactTo:true, name:"Lydda Airport (taken)", state:"active", blurb:"Taken by Israeli forces in Operation Dani, July 1948.", basis:"To anchor."},
+    {from:1949, to:2027, name:"Lod Airport (Ben Gurion Airport)", state:"active", blurb:"Israel's main airport, later named for Ben-Gurion.", basis:"GPO photograph, 5 July 1950 (‘International Lod Airport’); general knowledge."}
   ]}
 ];
 
@@ -66,18 +155,19 @@ const CITY_NAMES = [
 
 // Rough ovals, to replace with proper outlines.
 const EXTENTS = [
-  {cls:"town",   from:-63,  to:636,  ring:oval(34.8960, 31.9510, 0.0060, 0.0050)},
-  {cls:"town",   from:1700, to:1948, ring:oval(34.8960, 31.9510, 0.0050, 0.0040)},
+  {cls:"town",   from:-63,  to:636,  ring:oval(34.8995, 31.9530, 0.0060, 0.0050)},
+  {cls:"town",   from:1700, to:1948, ring:oval(34.8995, 31.9530, 0.0050, 0.0040)},
   {cls:"sprawl", from:1949, to:2027, ring:oval(34.8920, 31.9500, 0.0180, 0.0140)}
 ];
 
 const NAMES = [
-  {form:"Rtn (Lod)", lang:"Egyptian", when:"15th c. BCE", anchor:"Thutmose III's list of Canaanite towns at Karnak (number to quote)."},
-  {form:"לֹד Lod", lang:"Hebrew (Bible, Mishnah)", when:"Biblical", anchor:"1 Chronicles 8:12; Ezra 2:33 (to quote)."},
-  {form:"Λύδδα Lydda", lang:"Greek", when:"Hellenistic", anchor:"1 Maccabees 11:34; Acts 9:32 (to quote)."},
-  {form:"Διόσπολις Diospolis", lang:"Greek", when:"From c. 200 CE", anchor:"Coins of the city (to picture)."},
-  {form:"اللد al-Ludd", lang:"Arabic", when:"From the 7th c.", anchor:"Arab geographers (to quote)."},
-  {form:"לוד Lod", lang:"Hebrew", when:"From 1948", anchor:"The Israeli city's official name (general knowledge)."}
+  {form:"Rṯn (Lod?)", lang:"Egyptian", when:"15th c. BCE", anchor:"Thutmose III's list of towns, no. 64 in one counting (seen in a web transcription only; hieroglyphs to check)."},
+  {form:"לֹד Lod", lang:"Hebrew (Bible)", when:"Biblical", quote:"בְּנֵי-לֹד חָדִיד וְאוֹנוֹ", rtl:"he", trans:"The children of Lod, Hadid, and Ono", where:"Ezra 2:33; also 1 Chronicles 8:12 and Nehemiah 11:35."},
+  {form:"Λύδδα Lydda", lang:"Greek", when:"Hellenistic and Roman", quote:"Ἀφαίρεμα καὶ Λύδδαν καὶ Ραμαθέμ", rtl:"", trans:"Aphairema and Lydda and Rathamin", where:"1 Maccabees 11:34; Josephus, War 3.55."},
+  {form:"Διόσπολις Diospolis", lang:"Greek", when:"By 207/8 CE", quote:"ΔΙΟϹΠΟΛΙ, Ε Τ Θ", rtl:"", trans:"Diospolis, year 9", where:"Coin of Septimius Severus, RPC V.3 type 68517."},
+  {form:"اللد al-Ludd", lang:"Arabic", when:"From the 7th c.", anchor:"‘Ludd’ in Le Strange's English of al-Muqaddasī (c. 985); the Arabic page is still to read."},
+  {form:"Lidda · Dispolis", lang:"Latin", when:"Crusader", quote:"Dispolim, quae est Lidda", rtl:"", trans:"Diospolis, which is Lydda", where:"William of Tyre 8.1."},
+  {form:"לוד Lod", lang:"Hebrew", when:"From 1948", anchor:"‘International Lod Airport’ in a Government Press Office caption of 5 July 1950; no renaming order found."}
 ];
 const NAME_MORE = ["The Crusaders also called it Saint George (Saint-Georges de Lydde)."];
 const NAME_ALT = "The meaning of the name is not known.";
