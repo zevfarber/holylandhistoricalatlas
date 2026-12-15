@@ -46,7 +46,9 @@ function wobble(r){
     const a = r[i]; out.push(a);
     if (i === r.length - 1) break;
     const b = r[i + 1], len = Math.hypot(b[0] - a[0], b[1] - a[1]);
-    if (len < .5 || atSea([(a[0] + b[0]) / 2, (a[1] + b[1]) / 2])) continue;   // leave the coast (drawn out at sea) and short edges as drawn
+    // leave short edges as drawn, and the coast (drawn out at sea): only when the whole edge is at sea,
+    // so a long edge that runs along or across the coast is still broken up
+    if (len < .5 || [0, .25, .5, .75, 1].every(t => atSea([a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]))) continue;
     const n = Math.ceil(len / .15);
     for (let k = 1; k < n; k++) out.push(WOB([a[0] + (b[0] - a[0]) * k / n, a[1] + (b[1] - a[1]) * k / n]));
   }
