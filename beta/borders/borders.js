@@ -32,7 +32,7 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"By far the largest town of the land at this time, with a lower city of some 80 hectares. Letters from Mari mention its king and its trade. The patch is a guess at the land it ruled, around the Hula valley and upper Galilee.",
-          future:"Wanted: a Mari letter naming Hazor or its king (e.g. Ibni-Addu), with edition and page." },
+          future:"Wanted, in an open edition: Posener 1940, E 15 (“the prince of Ḥḏwiꜣi”), and the Mari tin text (Dossin, RA 64, 1970 = ARM 23 556) naming Ibni-Adad, king of Hazor. Both seen so far only in unauthorised copies." },
         { id:"mb-laish",
           kind:"city",
           color:"#b5653b",
@@ -49,7 +49,7 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"A walled town at the springs of the Jordan, with a mud-brick gate still standing.",
-          future:"Wanted: the Mari text naming Laish." },
+          future:"Wanted, in an open edition: the Mari tin text naming Laish (La-yi-ši-im). Seen so far only in an unauthorised copy." },
         { id:"mb-akko",
           kind:"city",
           color:"#b5653b",
@@ -62,7 +62,7 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"A port town on a high rampart north of the bay.",
-          future:"Wanted: the execration-text entry for Akko." },
+          future:"Possibly Posener 1940, E 49 (ʿkj), but Posener himself calls the reading uncertain. Not yet seen in an open copy." },
         { id:"mb-megiddo",
           kind:"city",
           color:"#b5653b",
@@ -74,7 +74,8 @@ window.BORDERS = { eras:[
               by:"later Egyptian and Canaanite texts" }
           ],
           status:"consensus",
-          shape:"Guards the pass from the coast into the Jezreel valley." },
+          shape:"Guards the pass from the coast into the Jezreel valley.",
+          future:"No Middle Bronze text naming this town has been found; its name first appears in New Kingdom lists and the Amarna letters." },
         { id:"mb-shechem",
           kind:"city",
           color:"#b5653b",
@@ -82,13 +83,18 @@ window.BORDERS = { eras:[
           blob:[35.26,32.18,22,26],
           title:"Shechem",
           names:[
-            { n:"Shechem",
+            { n:"Sekmem (Shechem?)",
               orig:"Skmm",
-              by:"an Egyptian stele (Khu-Sebek), as scholars read it" }
+              by:"the stela of Sebek-khu (Khu-Sebek), Manchester Museum 3306, as read by Peet" }
           ],
-          status:"consensus",
-          shape:"The leading town of the central hills, with a great rampart and gate. An Egyptian officer's stele tells of a campaign against “a foreign land called Sekmem”.",
-          future:"Wanted: the Khu-Sebek stele (Manchester Museum) passage, with edition." },
+          status:"anchor",
+          shape:"The leading town of the central hills, with a great rampart and gate. An Egyptian officer's stele tells of a campaign against a region “whose name is Sekmem”.",
+          future:"Wanted: the Khu-Sebek stele (Manchester Museum) passage, with edition.",
+          anchors:[
+            { orig:"His majesty arrived at a region whose name is Sekmem. … Then Sekmem fell (upon him?) together with the vile land of Retenu, while I was acting as rear-guard.",
+              trans:"Whether Sekmem is Shechem is disputed: W. Max Müller and Posener say yes; Peet called it “purely arbitrary” (p. 21) and Breasted “exceedingly doubtful”.",
+              where:"T. E. Peet, The Stela of Sebek-khu (Manchester 1914), p. 4; Breasted, Ancient Records I (1906) §680" }
+          ] },
         { id:"mb-jerusalem",
           kind:"city",
           color:"#b5653b",
@@ -96,13 +102,19 @@ window.BORDERS = { eras:[
           blob:[35.2,31.72,13,16],
           title:"Jerusalem",
           names:[
-            { n:"Jerusalem",
-              orig:"Rušalimum",
-              by:"Egyptian execration texts, as scholars read them" }
+            { n:"Jerusalem (?)",
+              orig:"3wš3mm",
+              by:"Egyptian execration texts (Sethe's Berlin bowls, f 18), as printed by Albright 1928; the identification with Jerusalem is Sethe's" }
           ],
-          status:"consensus",
+          status:"anchor",
           shape:"A small walled hill town over the Gihon spring; its rulers are cursed by name in Egyptian execration texts.",
-          future:"Wanted: the execration-text entry for Jerusalem (Berlin bowls or the Saqqara figurines), with edition." },
+          future:"Wanted: the execration-text entry for Jerusalem (Berlin bowls or the Saqqara figurines), with edition.",
+          anchors:[
+            { orig:"Sethe's identification of the following place-name, 3wš3mm (f 18), with Jerusalem is one of those brilliant ideas which repel at first, but finally convince. It has been fully accepted by Dussaud, but regarded with suspicion by Alt and Mallon",
+              trans:"In 1928 the reading was disputed: Sethe, Dussaud and Albright for; Alt and Mallon doubtful (Mallon gives Awšamm).",
+              where:"W. F. Albright, JPOS 8 (1928), p. 247; A. Mallon, JPOS 8 (1928), pp. 4–5" }
+          ],
+          more:"Posener's Saqqara figurines (1940, E 45) have the same name; not yet checked in an open copy." },
         { id:"mb-gezer",
           kind:"city",
           color:"#b5653b",
@@ -114,7 +126,8 @@ window.BORDERS = { eras:[
               by:"later Egyptian and Canaanite texts" }
           ],
           status:"consensus",
-          shape:"A walled town at the edge of the hills, between the coast and Jerusalem." },
+          shape:"A walled town at the edge of the hills, between the coast and Jerusalem.",
+          future:"No Middle Bronze text naming this town has been found; its name first appears in New Kingdom lists and the Amarna letters." },
         { id:"mb-ashkelon",
           kind:"city",
           color:"#b5653b",
@@ -123,12 +136,17 @@ window.BORDERS = { eras:[
           title:"Ashkelon",
           names:[
             { n:"Ashkelon",
-              orig:"Asqanu",
-              by:"Egyptian execration texts, as scholars read them" }
+              orig:"ʾsq3nw",
+              by:"Egyptian execration texts (Sethe's Berlin bowls, f 15), as printed by Albright 1928" }
           ],
-          status:"consensus",
+          status:"anchor",
           shape:"A great port town behind an earth rampart some 50 hectares around; its mud-brick gate is among the oldest arched gates known.",
-          future:"Wanted: the execration-text entry for Ashkelon." },
+          future:"Wanted: the execration-text entry for Ashkelon.",
+          anchors:[
+            { orig:"F 15 brings us to the familiar name ʾAšqelôn, written ʾsq3nw.",
+              trans:"Albright on the Berlin execration bowls; Mallon reads it ʾIskanw, “qui est évidemment Askalon”.",
+              where:"W. F. Albright, JPOS 8 (1928), p. 246; A. Mallon, JPOS 8 (1928), p. 4" }
+          ] },
         { id:"mb-jericho",
           kind:"city",
           color:"#b5653b",
@@ -140,7 +158,8 @@ window.BORDERS = { eras:[
               by:"later texts" }
           ],
           status:"consensus",
-          shape:"A walled oasis town by the Jordan." },
+          shape:"A walled oasis town by the Jordan.",
+          future:"No Middle Bronze text naming this town has been found; its name first appears in New Kingdom lists and the Amarna letters." },
         { id:"mb-pella",
           kind:"city",
           color:"#b5653b",
@@ -152,7 +171,8 @@ window.BORDERS = { eras:[
               by:"later Egyptian texts" }
           ],
           status:"consensus",
-          shape:"A town on the east side of the Jordan valley." },
+          shape:"A town on the east side of the Jordan valley.",
+          future:"No Middle Bronze text naming this town has been found; its name first appears in New Kingdom lists and the Amarna letters." },
         { id:"mb-tyre",
           kind:"city",
           color:"#b5653b",
@@ -160,11 +180,18 @@ window.BORDERS = { eras:[
           blob:[35.22,33.27,11,13],
           title:"Tyre",
           names:[
-            { n:"Tyre",
-              by:"later Egyptian and Canaanite texts" }
+            { n:"Usu (mainland Tyre)",
+              orig:"ʾIwaṭʾa",
+              by:"Egyptian execration texts, as Sethe identified it (Mallon 1928)" }
           ],
-          status:"consensus",
-          shape:"An island port on the northern coast." }
+          status:"anchor",
+          shape:"Mainland Tyre (Usu, later Palaetyrus), opposite the island port; the execration texts name the mainland town.",
+          anchors:[
+            { orig:"ʾIwaṭʾa qui est Usu des listes assyriennes … Palaityros des Grecs ou Tyr continentale",
+              trans:"Sethe's identification, as Mallon reports it.",
+              where:"A. Mallon, JPOS 8 (1928), p. 4",
+              check:"Sethe's own edition not seen" }
+          ] }
       ],
       arrows:[
         { at:[32.95,30.55],
@@ -6518,10 +6545,18 @@ window.BORDERS = { eras:[
       title:"Gaza and Jaffa emptied in the war",
       note:"In 1917, as the British army advanced from Sinai, the Ottoman authorities ordered civilians out of Gaza, on the front line, and in April out of Jaffa, among them the Jews of Jaffa and Tel Aviv. The map shows the late Ottoman districts.",
       removal:{ who:"Civilians of Gaza; civilians of Jaffa, among them the Jews of Jaffa and Tel Aviv",
-        by:"Accounts are being gathered",
+        by:"The Ottoman authorities (orders as told below)",
         to:"Inland towns and villages; for Jaffa's Jews, Petah Tikva, Galilee and elsewhere",
-        text:"This stop shows only the bare frame for now. How and why it happened is told differently in different accounts. Each account will appear here in its own words once it is anchored.",
-        anchors:[] } },
+        text:"Gaza: al-ʿĀrif, Gaza's historian, says the district governor told the town's notables of a compulsory order to leave; 28,000 people left, and only 18,000 came back. When British patrols entered Gaza on 7 November 1917 they “found not a living soul in its streets”. Jaffa: no account from any side has yet been checked in an open copy (Arab, Jewish or Ottoman), so the Jaffa part stays a bare frame until it is.",
+        anchors:[
+          { orig:"فجمع القائمقام معين بك المرعي كبار المدينة وزعماءها ، وبلغهم أمر الرحيل ، وكان ذلك إجبارياً ؛ فرحل على اثر ذلك ثمانية وعشرون ألف شخص ، لم يرجع منهم إلى غزة … سوى ثمانية عشر ألفاً",
+            trans:"“The qaimmaqam Muʿīn Bey al-Marʿī gathered the city's notables and leaders and informed them of the order to depart, and it was compulsory; following that, twenty-eight thousand persons departed, of whom only eighteen thousand returned to Gaza.” (translation by our researcher)",
+            where:"ʿĀrif al-ʿĀrif, Tārīkh Ghazza (Jerusalem 1943), p. 251",
+            check:"seen only in an unauthorised copy; page not checked in an open edition" },
+          { orig:"Patrols entered Gaza and found not a living soul in its streets.",
+            trans:"7 November 1917.",
+            where:"C. Falls, Military Operations: Egypt and Palestine II.1 (HMSO 1930), p. 75" }
+        ] } },
     { id:"mandate",
       tick:"British Mandate",
       year:"1923–1948",
@@ -6560,11 +6595,20 @@ window.BORDERS = { eras:[
           shape:"The Mandate's borders: the 1923 line with French Syria and Lebanon in the north (the whole Sea of Galilee and the al-Hamma corner inside Palestine), the Jordan, the Dead Sea and the Arava in the east, and the 1906 line from Rafah to Taba with Egypt. Drawn with the same points as the later lines, so it is only as accurate as they are.",
           anchors:[
             { orig:"English, Arabic and Hebrew shall be the official languages of Palestine.",
-              where:"Mandate for Palestine, League of Nations, 24 July 1922, Art. 22",
-              check:"to check" }
+              where:"Mandate for Palestine, League of Nations C.529.M.314.1922.VI, Art. 22 (British printing: Cmd. 1785, p. 8)",
+              trans:"It goes on: “Any statement or inscription in Arabic on stamps or money in Palestine shall be repeated in Hebrew and any statement or inscription in Hebrew shall be repeated in Arabic.”" },
+            { orig:"as far as Tel-el-Kadi, which remains in Palestine … a line on the shore parallel to and at 10 metres from the edge of Lake Tiberias",
+              trans:"The 1923 boundary with French Syria: Tel el-Qadi (Dan) and the whole lake in Palestine, Banias in Syria, and al-Hamma inside Palestine.",
+              where:"Franco-British boundary agreement (Paulet–Newcombe report, Beirut, 3 Feb 1922; exchange of notes, Paris, 7 March 1923), League of Nations Treaty Series 22 (1924), no. 565, pp. 368–372" },
+            { orig:"As regards the Draft Mandate for Palestine on which the policy of the Jewish National Home depends for its execution … the Arabs of Palestine do not accept it but protest, and have always protested, against it.",
+              trans:"The Palestine Arab Delegation (Musa Kazim al-Husseini, president), in English as submitted. In June it called the policy one “which the Arab cannot accept because it means his extinction sooner or later”.",
+              where:"Palestine Arab Delegation to the Colonial Office, 16 March 1922, Cmd. 1700 (1922), p. 13; and 17 June 1922, p. 28" },
+            { orig:"nothing is further from its purpose than to prejudice in the smallest degree the civil or religious rights or the material interests of the non-Jewish population",
+              trans:"The Zionist Organisation (Chaim Weizmann) accepting the 1922 White Paper, which says the Jewish people is in Palestine “as of right”.",
+              where:"Zionist Organisation to the Colonial Office, 18 June 1922, Cmd. 1700 (1922), pp. 28–29" }
           ],
-          more:"The Mandate's preamble and articles took in the Balfour Declaration's promise of a “national home for the Jewish people”, with the proviso that nothing should prejudice the “civil and religious rights of existing non-Jewish communities in Palestine”. How each side saw the Mandate itself belongs in each side's own words, which are not yet gathered here.",
-          future:"Wanted: the Mandate text itself (League of Nations, C.529.M.314.1922.VI); the 1923 boundary agreement text; and, in their own words, the Arab Executive / Palestine Arab Congress and the Zionist Organization on the Mandate." },
+          more:"The Mandate's preamble and articles took in the Balfour Declaration's promise of a “national home for the Jewish people”, with the proviso that nothing should prejudice the “civil and religious rights of existing non-Jewish communities in Palestine”. How each side saw the Mandate is in the anchors, each in its own words (the Arab Delegation and the Zionist Organisation, 1922).",
+          future:"Wanted: the Arabic original of the Arab Delegation's letters." },
         { id:"man-transjordan",
           kind:"neighbor",
           color:"#a69d80",
@@ -6586,9 +6630,11 @@ window.BORDERS = { eras:[
           status:"anchor",
           shape:"East of the Jordan, under the same mandate but exempted from its Jewish national home articles and run apart by Emir Abdullah from 1921. Maʿan and Aqaba, held by the Hejaz until 1925, are drawn inside it.",
           anchors:[
-            { orig:"In the territories lying between the Jordan and the eastern boundary of Palestine as ultimately determined, the Mandatory shall be entitled… to postpone or withhold application of such provisions of this mandate as he may consider inapplicable to the existing local conditions",
-              where:"Mandate for Palestine, Art. 25",
-              check:"to check" }
+            { orig:"In the territories lying between the Jordan and the eastern boundary of Palestine as ultimately determined, the Mandatory shall be entitled, with the consent of the Council of the League of Nations, to postpone or withhold application of such provisions of this mandate as he may consider inapplicable to the existing local conditions",
+              where:"Mandate for Palestine, Art. 25 (C.529.M.314.1922.VI; Cmd. 1785, p. 8)" },
+            { orig:"from a point two miles west of the town of Akaba … up the centre of the Wady Araba, Dead Sea and River Jordan to its junction with the River Yarmuk; thence up the centre of that river to the Syrian Frontier",
+              trans:"The line east of which the Jewish national home articles, and Art. 22 on the three official languages, were declared not to apply.",
+              where:"Transjordan memorandum, approved by the League Council 16 September 1922, Cmd. 1785, pp. 10–11" }
           ] },
         { id:"man-syria",
           kind:"neighbor",
@@ -6604,8 +6650,13 @@ window.BORDERS = { eras:[
               orig:"Syrie · سوريا",
               by:"the French mandate" }
           ],
-          status:"consensus",
-          shape:"Under a French mandate, including the Golan." },
+          status:"anchor",
+          shape:"Under a French mandate, including the Golan.",
+          anchors:[
+            { orig:"The whole of the path from the col of Odeissa to Banias is entirely in Syrian territory.",
+              trans:"The same 1923 agreement, from the Syrian side; it also gives Syrians water and fishing rights in the lake.",
+              where:"League of Nations Treaty Series 22 (1924), no. 565, pp. 368, 372" }
+          ] },
         { id:"man-lebanon",
           kind:"neighbor",
           color:"#8f93a3",
@@ -6620,8 +6671,13 @@ window.BORDERS = { eras:[
               orig:"Grand Liban · لبنان الكبير",
               by:"the French mandate (proclaimed 1920)" }
           ],
-          status:"consensus",
-          shape:"North of the 1923 line, under a French mandate." },
+          status:"anchor",
+          shape:"North of the 1923 line, under a French mandate.",
+          anchors:[
+            { orig:"Il est formé sous le nom d'Etat du Grand Liban un territoire comprenant : … Au Sud, la frontière Palestinienne telle qu'elle sera déterminée par les accords internationaux.",
+              trans:"“There is formed, under the name of the State of Greater Lebanon, a territory comprising: … In the south, the Palestinian frontier as it shall be fixed by international agreements.” In force 1 September 1920.",
+              where:"General Gouraud, Arrêté no. 318, 31 August 1920, Arts. 1–2, Recueil des actes administratifs du Haut-commissariat, pp. 132–133" }
+          ] },
         { id:"man-egypt",
           kind:"neighbor",
           color:"#a6a089",
@@ -6636,8 +6692,14 @@ window.BORDERS = { eras:[
               orig:"المملكة المصرية",
               by:"itself" }
           ],
-          status:"consensus",
-          shape:"Egypt, nominally independent from 1922 with British troops still on its soil. The Sinai line is the 1906 line from Rafah to Taba." },
+          status:"anchor",
+          shape:"Egypt, nominally independent from 1922 with British troops still on its soil. The Sinai line is the 1906 line from Rafah to Taba.",
+          anchors:[
+            { orig:"مصر دولة ذات سيادة وهي حرة مستقلة ملكها لا يجزأ ولا ينزل عن شيء منه",
+              trans:"“Egypt is a sovereign State, free and independent; its realm is indivisible and no part of it may be ceded.” (translation by our researcher)",
+              where:"Egyptian Constitution of 19 April 1923, Art. 1",
+              check:"text from Arabic Wikisource; page image not seen" }
+          ] },
         { id:"man-saudi",
           kind:"neighbor",
           color:"#b5ae9c",
@@ -6652,8 +6714,13 @@ window.BORDERS = { eras:[
               orig:"المملكة العربية السعودية",
               by:"itself" }
           ],
-          status:"consensus",
-          shape:"South-east of Aqaba." }
+          status:"anchor",
+          shape:"South-east of Aqaba.",
+          anchors:[
+            { orig:"يحول اسم «المملكة الحجازية النجدية وملحقاتها» الى «اسم المملكة العربية السعودية»",
+              trans:"“The name ‘Kingdom of the Hejaz and Nejd and its Dependencies’ is changed to ‘the Kingdom of Saudi Arabia’.” (translation by our researcher)",
+              where:"Royal Order no. 2716, Umm al-Qurā no. 406, 23 September 1932, p. 1" }
+          ] }
       ],
       arrows:[
         { at:[30.95,33.9],
@@ -6666,12 +6733,35 @@ window.BORDERS = { eras:[
       year:"August 1929",
       symposium:true,
       title:"Jews leave Hebron and Gaza",
-      note:"After the violence of August 1929, the Jewish communities of Hebron and Gaza left their towns, and the British authorities moved Hebron's survivors to Jerusalem. What happened and why is told differently in different accounts.",
+      note:"After the violence of August 1929, the Jews of Hebron and of Gaza left their towns. The British, Arab and Jewish accounts below differ on what happened and who was to blame; each is given in its own words.",
       removal:{ who:"Jews of Hebron and of Gaza",
-        by:"Accounts are being gathered",
+        by:"Contested: the accounts are below",
         to:"Jerusalem and elsewhere",
-        text:"This stop shows only the bare frame for now. How and why it happened is told differently in different accounts. Each account will appear here in its own words once it is anchored.",
-        anchors:[] } },
+        text:"Hebron: the British inquiry (the Shaw Commission) counted more than 60 Jews murdered there on 24 August; in all of Palestine that week, 133 Jews and (as amended) 116 Arabs were killed. Hebron's Jewish survivors wrote that for the first time in its history Hebron was “without Jews”. The Palestine Arab Executive denied the reports of mutilation and contested the government's account. A Jewish paper reported that Arab villagers near Hebron sheltered seven Jews who escaped. Gaza: al-ʿĀrif, Gaza's historian, says its sixty Jewish families left under guard of the soldiers, and that by one account the government made them leave. Not yet found: a Jewish account of Gaza, and the Arab Executive's own memorandum.",
+        anchors:[
+          { orig:"More than 60 Jews—including many women and children—were murdered and more than 50 were wounded.",
+            trans:"Hebron, 24 August 1929. In all: “133 Jews were killed and 339 were wounded … 87 Arabs were killed” (amended to 116 Arabs killed, 232 injured). Conclusions: the outbreak was “an attack by Arabs on Jews for which no excuse in the form of earlier murders by Jews has been established”; “the charges of premeditation and of organization … are not proved against the Palestine Arab Executive”. (One member, Snell, dissented on the Mufti's share of responsibility.)",
+            where:"Report of the Commission on the Palestine Disturbances of August 1929 (Shaw), Cmd. 3530 (1930), pp. 64–65, 158–159, 172" },
+          { orig:"On inquiry into the truth of such reports, Government assured us and we were satisfied that they are altogether unfounded … in order to spare bloodshed and protect life, we call upon you, O Arabs…",
+            trans:"Manifesto of the Mufti of Jerusalem and other Arab notables, 24 August 1929 (English as printed by the Commission).",
+            where:"Cmd. 3530, pp. 66–67",
+            check:"the Arabic original not seen" },
+          { orig:"denied that mutilations occurred",
+            trans:"The Palestine Arab Executive's reply to the High Commissioner's proclamation, which had spoken of acts “of unspeakable savagery” at Hebron.",
+            where:"Jewish Telegraphic Agency, 8 September 1929 (a report of the statement); Cmd. 3530, p. 68",
+            check:"the Executive's own text not seen" },
+          { orig:"For the first time in its history, Hebron, the city of patriarchs, is without Jews",
+            trans:"Hebron's surviving Jews (Rabbis Frankel, Slonim, Dworitz and others), memorandum to the High Commissioner.",
+            where:"Jewish Telegraphic Agency, 14 January 1930 (its wording of the memorandum)",
+            check:"the original not seen" },
+          { orig:"Arab villagers of Bectomar, near Hebron, sheltered and fed seven Jews who managed to escape the Hebron massacre.",
+            trans:"As reported by the Hebrew paper Davar.",
+            where:"Jewish Telegraphic Agency, 3 October 1929" },
+          { orig:"وكان فيها يومئذ ستون عائلة يهودية ، فغادروها فعلا وبحراسة الجند",
+            trans:"Gaza: “There were then sixty Jewish families there; they did leave, under guard of the soldiers.” He adds that by one account the government compelled them to leave. (translation by our researcher)",
+            where:"ʿĀrif al-ʿĀrif, Tārīkh Ghazza (Jerusalem 1943), p. 44",
+            check:"seen only in an unauthorised copy; page not checked in an open edition" }
+        ] } },
     { id:"dep1936",
       kind:"event",
       same:"mandate",
@@ -7552,8 +7642,7 @@ window.BORDERS = { eras:[
       title:"The October 1973 ceasefire lines",
       note:"On 6 October 1973 Egypt and Syria attacked Israeli positions along the Suez Canal and on the Golan. Israel calls it the Yom Kippur War; Egypt and Syria call it the October War (also the Ramadan War). By the ceasefire of 22–24 October, Egyptian armies held bridgeheads east of the canal, Israeli forces held a pocket west of it, and on the Golan Israel held a salient beyond the 1967 line. These lines lasted only until the disengagement agreements of 1974. Drawn approximately.",
       era_anchor:{ orig:"Calls upon all parties to the present fighting to cease all firing and terminate all military activity immediately, no later than 12 hours after the moment of the adoption of this decision, in the positions they now occupy;",
-        where:"UN Security Council Resolution 338, 22 October 1973, para. 1",
-        check:"to check" },
+        where:"UN Security Council Resolution 338, 22 October 1973, para. 1: Resolutions and Decisions of the Security Council 1973 (S/INF/29), p. 10 (adopted 14–0; China did not take part)" },
       arrows:[],
       features:[
         { id:"y73-israel",
