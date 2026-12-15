@@ -1,7 +1,7 @@
 // Kadesh-barnea at ʿAyn el-Qudeirat (the mainstream identification), with a second, contested Kadesh "in the wilderness
 // of Zin" at ʿAyn Mūsā by Petra, and Beer-lahai-roi. Started 15 Dec 2026 (automatic pipeline); reworked the same day at
 // Zev's request: Qudeirat = Kadesh-barnea, not shown as contested; the two-Kadesh view of David Ben-Gad HaCohen (Dudu
-// Cohen), Israel Knohl and others (TheTorah.com) gets its own contested dot, credited to them, with the main competing
+// Cohen), Israel Knohl (TheTorah.com) gets its own contested dot, credited to them, with the main competing
 // view beside it; Beer-lahai-roi at ʿAyn el-Ḥai gets its own contested dot. Consensus labels, no anchors yet.
 (function(){
 
@@ -40,7 +40,7 @@ const SITES = [
     ...perPeriod(-1500, 2027, {name:"ʿAyn Qadeis (older proposal)", state:"active", blurb:"A smaller spring whose name echoes Kadesh. Proposed for Kadesh-barnea in the 19th century, before ʿAyn el-Qudeirat won out (who, to cite). Position approximate.", known:"consensus", basis:"The spring and its name (to anchor)."})
   ]},
   {id:"kadesh-zin", at:[35.4990, 30.3200], side:"right", phases:[
-    ...perPeriod(-1500, 2027, {name:"Kadesh in the wilderness of Zin? (ʿAyn Mūsā) · contested", state:"active", blurb:"A second Kadesh, on Edom's border (Numbers 20), placed at ʿAyn Mūsā by Petra by David Ben-Gad HaCohen (Dudu Cohen), Israel Knohl and others (TheTorah.com). The main competing view: Kadesh of Zin and Kadesh-barnea are one place, at ʿAyn el-Qudeirat. Position approximate.", known:"consensus", basis:"Numbers 13:26 (Paran) and 20:1, 20:16 (Zin, Edom's border) (to quote); Ben-Gad HaCohen, TheTorah.com (to cite). An early Christian tradition also put Kadesh near Petra (Eusebius, to quote)."})
+    ...perPeriod(-1500, 2027, {name:"Kadesh in the wilderness of Zin? (ʿAyn Mūsā) · contested", state:"active", blurb:"A second Kadesh, on Edom's border (Numbers 20), placed at ʿAyn Mūsā by Petra by David Ben-Gad HaCohen (Dudu Cohen) and Israel Knohl (TheTorah.com). The main competing view: Kadesh of Zin and Kadesh-barnea are one place, at ʿAyn el-Qudeirat. Position approximate.", known:"consensus", basis:"Numbers 13:26 (Paran) and 20:1, 20:16 (Zin, Edom's border) (to quote); Ben-Gad HaCohen, TheTorah.com (to cite). An early Christian tradition also put Kadesh near Petra (Eusebius, to quote)."})
   ]},
   {id:"lahai-roi", at:[35.5060, 30.3240], side:"left", phases:[
     ...perPeriod(-1500, 2027, {name:"Beer-lahai-roi? (ʿAyn el-Ḥai) · contested", state:"active", blurb:"Hagar's well ‘between Kadesh and Bered’ (Genesis 16:14), placed at ʿAyn el-Ḥai beside ʿAyn Mūsā by David Ben-Gad HaCohen (TheTorah.com). The other main candidate is in north-east Sinai near ʿAyn el-Qudeirat (who, and the spot, to cite). Position approximate, to fix.", known:"consensus", basis:"Genesis 16:14, 24:62, 25:11 (to quote); Ben-Gad HaCohen, ‘Locating Beer-lahai-roi’, TheTorah.com (to cite)."})
@@ -62,7 +62,7 @@ const NAMES = [
   {form:"عين قديس ʿAyn Qadays", lang:"Arabic", when:"Modern", anchor:"Survey maps (to anchor)."}
 ];
 const NAME_MORE = ["Kadesh-barnea is widely placed at ʿAyn el-Qudeirat; ʿAyn Qadeis, whose name echoes it, was an older proposal.",
-  "Two Kadeshes? David Ben-Gad HaCohen (Dudu Cohen), Israel Knohl and others (TheTorah.com) read the Torah as naming two places: Kadesh-barnea in the wilderness of Paran, and Kadesh in the wilderness of Zin on Edom's border, at ʿAyn Mūsā by Petra. Most others take them as one place. Each view will be given with who holds it.",
+  "Two Kadeshes? David Ben-Gad HaCohen (Dudu Cohen) and Israel Knohl (TheTorah.com) read the Torah as naming two places: Kadesh-barnea in the wilderness of Paran, and Kadesh in the wilderness of Zin on Edom's border, at ʿAyn Mūsā by Petra. Most others take them as one place. Each view will be given with who holds it.",
   "Reqem (Rekem) is the common Aramaic name, in the Targums, of at least one of these Kadeshes; it is also the old name of Petra. Which Kadesh each Targum passage means is to anchor from the texts.",
   "Beer-lahai-roi depends on where Kadesh is: at ʿAyn el-Ḥai by ʿAyn Mūsā (Ben-Gad HaCohen), or in north-east Sinai near ʿAyn el-Qudeirat (the other main candidate)."];
 const NAME_ALT = "Qadesh means ‘holy’; Barneaʿ is unexplained.";
