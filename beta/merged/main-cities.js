@@ -16,7 +16,7 @@ window.MAIN_CITIES = {
   has140:    ["jerusalem", "jaffa", "gaza", "akko", "nablus", "hebron", "damascus"],
   pompey:    ["jerusalem", "gaza", "akko", "jaffa", "beth-shean", "sepphoris", "damascus"],
   herod:     ["jerusalem", "caesarea", "jericho", "sepphoris", "gaza", "akko", "damascus"],
-  roman:     ["jerusalem", "caesarea", "tiberias", "sepphoris", "beth-shean", "gaza", "akko", "damascus", "beirut"],
+  roman:     ["jerusalem", "caesarea", "tiberias", "sepphoris", "beth-shean", "gaza", "akko", "damascus", "beirut", "petra"],
   dep70:     ["jerusalem", "caesarea", "sepphoris", "tiberias", "jaffa", "lod"],
   dep135:    ["jerusalem", "caesarea", "bethlehem", "sepphoris", "tiberias", "lod", "beth-shean"],
   byz:       ["jerusalem", "caesarea", "bethlehem", "gaza", "beth-shean", "tiberias", "akko", "damascus"],
