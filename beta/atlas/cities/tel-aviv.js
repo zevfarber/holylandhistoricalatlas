@@ -9,8 +9,8 @@
 (function(){
 
 const STOPS = [
-  {name:"Philistine town", from:-1150, to:-980, ruler:"The Philistines", tint:"#d9c9a8", note:"On a low hill on the north bank of the Yarkon, near its mouth, the Philistines found a port town, Tell Qasile, with a temple rebuilt three times. It is burnt about 980 BCE."},
-  {name:"Later settlements", from:-980, to:1400, ruler:"Israel, Assyria, Persia, the Hellenistic kingdoms, Rome, Byzantium, the caliphates, Crusaders and Mamluks", tint:"#cdb8a2", note:"The hill on the Yarkon is settled again and again on a small scale, from the Iron Age to the Mamluk period."},
+  {name:"Philistine town", from:-1150, to:-980, ruler:"The Philistines", tint:"#d9c9a8", note:"On a low hill on the north bank of the Yarkon, near its mouth, the Philistines found a port town, Tell Qasile, with a temple rebuilt three times. In the early 10th century BCE the town is destroyed in a fire; who destroyed it is debated."},
+  {name:"Later settlements", from:-980, to:1400, ruler:"Israel, Assyria, Persia, the Hellenistic kingdoms, Rome, Byzantium, the caliphates, Crusaders and Mamluks", tint:"#cdb8a2", note:"The hill is used again and again, with gaps: an Iron Age town, Persian buildings, a Byzantine bathhouse, an early Islamic courtyard building (perhaps a caravanserai), and medieval sugar works. No settlement is known after them."},
   {name:"Dunes and fields", from:1400, to:1909, ruler:"The Mamluks, then the Ottoman Empire (from 1516)", tint:"#cdb8a2", note:"North of Jaffa lie sand dunes, orchards and the fields of Arab villages along the Yarkon."},
   {name:"Founding", from:1909, to:1917, ruler:"The Ottoman Empire", tint:"#cdb8a2", note:"In 1909 a group of Jewish families from Jaffa draw lots for plots on the sand dunes to its north and build a garden suburb, Ahuzat Bayit, soon named Tel Aviv. Older Jewish quarters such as Neve Tzedek (1887) stand between it and Jaffa."},
   {name:"1917", from:1917, to:1918, exact:true, ruler:"The Ottoman Empire, then British military rule (from November 1917)", tint:"#d6c2a0", note:"In the spring of 1917, as the British front nears, the Ottoman authorities order the Jews of Jaffa and Tel Aviv to leave. Most go north to Galilee and Samaria; many return after the British take Jaffa in November 1917."},
@@ -29,13 +29,28 @@ function perPeriod(from, to, f){
   });
 }
 
-const PERIOD_ANCHORS = STOPS.map(() => null);
+const FP = "https://commons.wikimedia.org/wiki/Special:FilePath/", C = "https://commons.wikimedia.org/wiki/File:";
+const PERIOD_ANCHORS = [
+  {site:"qasile", status:"draft",
+   photo:{src:FP+"Tel_Qasile_temples_complex%2C_Eretz_Israel_Museum_in_Tel_Aviv.jpg?width=960", caption:"The Philistine temple complex at Tell Qasile, in the grounds of the Eretz Israel Museum: three temples built one above another (strata XII–X).", credit:"Talmoryair (2006), public domain, via Wikimedia Commons (licence as reported; to check)", link:C+"Tel_Qasile_temples_complex%2C_Eretz_Israel_Museum_in_Tel_Aviv.jpg"},
+   claim:"A Philistine town stood on Tell Qasile from the 12th century BCE. Its temple was rebuilt three times on the same spot (Buildings 319, 200 and 131). In the early 10th century BCE the town was destroyed in a fierce fire.",
+   where:"The excavated temples, Area C. Plan: A. Mazar, ‘Qasile, Tell’, NEAEHL 4 (1993), p. 1208 (‘Area C: plan of the temples in strata XII-X’); A. Mazar, Excavations at Tell Qasile I (Qedem 12, 1980), pp. 33–47.",
+   more:["Date of the fire: Mazar and Bronk Ramsey, Radiocarbon 50 (2008), p. 167 (‘The severe destruction layer at Tell Qasile Stratum X yielded several concentrations of seeds found in bins’); the radiocarbon range is about 1000–920 BCE (C. Fiaccavento 2014, pp. 238–239). The map's 980 BCE is a rounded marker, not a known date.", "Source: ChatGPT research report, 15 Dec 2026 (reports/tel-aviv-2); several quotes were read in reproductions, not the original volumes."],
+   alt:"Who destroyed the town. B. Mazar (1951; 1964) linked it to David. A. Mazar (1980, pp. 46–47): ‘A violent conquest of this site at such a time may be attributed to King David’, while weighing an earthquake. A. Kempinski (1989, pp. 89–90) and C. Fiaccavento (2014) argue for an earthquake. A. Mazar, Qedem 66 (2026), pp. 594–595, rejects the earthquake (plundered, deliberately broken cult objects), thinks an attack from the highlands plausible, and ends: ‘However, this cannot be determined with any certainty.’ He cites, among others, A. Faust and Z. I. Farber, The Bible's First Kings (2025)."},
+  {site:"qasile", status:"draft",
+   claim:"The hill was used again after the fire, with gaps. A Hebrew ostracon of the 8th or early 7th century BCE, found on the surface, records gold of Ophir. Later finds include Persian buildings, a Byzantine bathhouse, an early Islamic courtyard building (perhaps a caravanserai) and Crusader or early Mamluk sugar works.",
+   quote:"[ז]הב אפר לבית חרן ש 30", rtl:"he",
+   trans:"Gold of Ophir for (or: to) Beth-Horon: 30 shekels", transNote:"Square script from the published transliteration ‘[z]hb ʾpr lbyt ḥrn š 30’ (Andrews University Seminary Studies 17, 1979, p. 61); first letter restored. The Posen Library translates ‘to/of Beth Horon’.",
+   where:"Ostracon from the surface of Tell Qasile, published by B. Maisler (Mazar), ‘Two Hebrew Ostraca from Tell Qasîle’, Journal of Near Eastern Studies 10/4 (1951), pp. 265–267. Museum number not found.",
+   more:["Later periods: A. Mazar, NEAEHL 4 (1993), p. 1207 (‘A small quantity of Attic pottery from the fifth and fourth centuries BCE was found’; Hellenistic remains ‘do not form an identifiable pattern’) and p. 1212 (Herodian pit, Late Roman finds near the mound, Byzantine bathhouse with a coin of Khosrow II, early Islamic courtyard building, sugar installations).", "Beth-Horon may be the town or a temple of the god Horon (A. Mazar, NEAEHL 4, p. 1212).", "Source: ChatGPT research report, 15 Dec 2026 (reports/tel-aviv-2)."]},
+  null, null, null, null, null, null
+];
 
 const SITES = [
   {id:"qasile", at:[34.7975, 32.1015], side:"right", phases:[
-    ...perPeriod(-1150, -980, {name:"Tell Qasile (Philistine town)", state:"active", blurb:"Port town with a Philistine temple, on the Yarkon. Position approximate.", known:"consensus", basis:"Excavations of Benjamin Mazar (1948–50) and Amihai Mazar (1971–74; to cite)."}),
-    ...perPeriod(-980, 1400, {name:"Tell Qasile (later settlements)", state:"active", blurb:"Small settlements on the hill over many periods.", known:"consensus", basis:"Excavation reports (to cite)."}),
-    ...perPeriod(1400, 1949, {name:"Tell Qasile (mound)", state:"ruin", blurb:"A low mound on the north bank of the Yarkon.", known:"consensus", basis:"Survey of Palestine map (to cite)."}),
+    ...perPeriod(-1150, -980, {name:"Tell Qasile (Philistine town)", state:"active", blurb:"Port town with a Philistine temple, on the Yarkon. Position approximate.", known:"consensus", basis:"Excavations of Benjamin Mazar (1948–50; the first excavation licence issued by the State of Israel) and Amihai Mazar (1971–74, 1982–92); A. Mazar, NEAEHL 4 (1993), pp. 1204–1212."}),
+    ...perPeriod(-980, 1400, {name:"Tell Qasile (later settlements)", state:"active", blurb:"Settlements and works on the hill in many periods, with gaps.", known:"consensus", basis:"A. Mazar, NEAEHL 4 (1993), pp. 1206–1207, 1212."}),
+    ...perPeriod(1400, 1949, {name:"Tell Qasile (mound)", state:"ruin", blurb:"A low mound on the north bank of the Yarkon.", known:"consensus", basis:"On the land of al-Shaykh Muwannis on 19th-century maps (Survey of Western Palestine, Sheet XIII, 1880; to check the label)."}),
     ...perPeriod(1949, 2027, {name:"Tel Qasile (Eretz Israel Museum)", state:"ruin", blurb:"Excavated from 1948; now inside the grounds of the Eretz Israel Museum.", known:"general", basis:"The site itself."})
   ]},
   {id:"ahuzat", at:[34.7720, 32.0636], side:"left", phases:[
