@@ -328,7 +328,7 @@ window.PEOPLES = [
   todo:["The last dated mention of Ammonites as a people after Nehemiah (e.g. 1 Maccabees 5:6, if it counts as evidence for its own time).","Their own name on Ammonite seals and the Tell Siran bottle: quote from an edition.","1 Maccabees 5:6–8 (Judas against the sons of Ammon): quote.","Justin Martyr, Dialogue 119, on Ammonites in his own day: check.","A population estimate."] },
 
 /* ======================================================================= */
-{ id:"phoenicians", name:"Coastal Canaanites (“Phoenicians”)", era:"Ancient", color:"#7d6f9a",
+{ id:"phoenicians", name:"Phoenicians (Coastal Canaanites)", era:"Ancient", color:"#7d6f9a",
   lede:"The port peoples of Tyre and Sidon, who also lived along the coast of this land: at Akhziv and Akko in the Iron Age, and from Dor to Jaffa when the Persian king gave that coast to Sidon. “Phoenicians” is the Greeks' word for them; in their own writing they are Sidonians and Tyrians, and the Bible calls them the same. Whether they were a people apart, or the coastal part of one continuous Canaanite population that Greek traders gave a name of its own, is an open question shown here as such. This entry will become part of a single Canaanite line once that is researched. First pass, from sources already on the atlas; more research is under way.",
   domain:[-1200, 400],
   presence:[[-1150,0],[-1000,0.45],[-800,0.8],[-450,1],[-250,0.75],[-50,0.35],[150,0.1],[250,0]],
@@ -363,15 +363,16 @@ window.PEOPLES = [
     { y:-332, label:"Alexander takes Tyre", kind:"event", status:"consensus", text:"The start of Greek rule; the slow change to Greek begins." }
   ],
   places:[
-    { label:"c. 800 BCE", y:-800, status:"consensus", note:"The port cities of the northern coast and their outposts down to Akko.",
-      areas:[[[35.08,32.9],[35.2,32.92],[35.32,33.3],[35.45,33.6],[35.4,33.65],[35.2,33.35],[35.07,33.0]]],
-      towns:[["Tyre",[35.195,33.271]],["Sidon",[35.371,33.563]],["Akhziv",[35.102,33.048]],["Akko",[35.069,32.921]]] },
-    { label:"c. 450 BCE", y:-450, status:"anchor", note:"Persian period: the Sidonians also hold the Sharon coast with Dor and Jaffa.",
+    { label:"c. 800 BCE", y:-800, status:"consensus", note:"Strong colour: the coast ruled by Tyre and Sidon, down to Akko. Faint colour: the coast further south, with Dor and Jaffa. Its townspeople shared the same coastal Canaanite culture, but their rulers were others (Israel and then Assyria at Dor; Ashkelon at Jaffa). The map so far separates the two by who ruled, which is what the texts tell us; it does not mean the people were different.",
+      areas:[[[35.08,32.9],[35.2,32.92],[35.32,33.3],[35.45,33.6],[35.4,33.65],[35.2,33.35],[35.07,33.0]],[[34.73,32.03],[34.84,32.03],[34.98,32.6],[35.0,32.75],[34.94,32.75],[34.86,32.5],[34.74,32.15]]],
+      faintAreas:[1],
+      towns:[["Tyre",[35.195,33.271]],["Sidon",[35.371,33.563]],["Akhziv",[35.102,33.048]],["Akko",[35.069,32.921]],["Dor",[34.915,32.617]],["Jaffa",[34.752,32.054]]] },
+    { label:"c. 450 BCE", y:-450, status:"anchor", note:"Persian period: the king gives the Sharon coast, with Dor and Jaffa, to the Sidonians, so the whole coast is now under Tyre and Sidon. This is a change of ruler; the townspeople of Dor and Jaffa were coastal Canaanites before it too.",
       areas:[[[35.08,32.9],[35.2,32.92],[35.32,33.3],[35.45,33.6],[35.4,33.65],[35.2,33.35],[35.07,33.0]],[[34.73,32.03],[34.84,32.03],[34.98,32.6],[35.0,32.75],[34.94,32.75],[34.86,32.5],[34.74,32.15]]],
       towns:[["Tyre",[35.195,33.271]],["Sidon",[35.371,33.563]],["Akko",[35.069,32.921]],["Dor",[34.915,32.617]],["Jaffa",[34.752,32.054]]] }
   ],
   related:[{ t:"Main map: the Persian period (the Phoenician coast)", href:"../merged/#persian" }],
-  todo:["Carthage: cite the earliest archaeological dates, and the Carthaginians' own name for themselves (it bears on the Canaanite question).","Phoenician or Canaanite? Quote each scholarly view in its own words (e.g. J. Quinn, In Search of the Phoenicians, 2018, and her critics).","Maresha's “Sidonians” (Hellenistic tomb inscription): quote.","Did they call themselves Canaanites? (coins of Laodicea; Augustine): check.","The last Phoenician inscriptions on the coast of the land.","A population estimate for the coastal towns."] },
+  todo:["Who lived at Dor and Jaffa before the Persian period: cite the excavations (Dor: Sikil, then Phoenician-style finds; Jaffa) rather than rest on consensus.","Carthage: cite the earliest archaeological dates, and the Carthaginians' own name for themselves (it bears on the Canaanite question).","Phoenician or Canaanite? Quote each scholarly view in its own words (e.g. J. Quinn, In Search of the Phoenicians, 2018, and her critics).","Maresha's “Sidonians” (Hellenistic tomb inscription): quote.","Did they call themselves Canaanites? (coins of Laodicea; Augustine): check.","The last Phoenician inscriptions on the coast of the land.","A population estimate for the coastal towns."] },
 
 /* ======================================================================= */
 { id:"circassians", name:"Circassians", era:"Modern", color:"#3f7a6a",
