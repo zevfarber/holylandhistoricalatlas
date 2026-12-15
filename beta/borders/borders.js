@@ -3124,10 +3124,10 @@ window.BORDERS = { eras:[
       same:"has104" },
     { id:"depSamaria",
       kind:"event",
-      tick:"Samaria",
+      tick:"Gerizim and Samaria",
       year:"c. 111–107 BCE",
       title:"John Hyrcanus destroys Gerizim and Samaria",
-      note:"John Hyrcanus destroyed the Samaritan temple on Mount Gerizim and later took and razed the city of Samaria after a long siege. What happened to the people of the city is told by Josephus and read from the archaeology; the accounts are being gathered.",
+      note:"John Hyrcanus destroyed the Samaritan temple on Mount Gerizim, the Samaritans' central sanctuary, and later took and razed the city of Samaria after a long siege. What happened to the people of the city is told by Josephus and read from the archaeology; the accounts are being gathered.",
       removal:{ who:"The people of Samaria city; the Samaritan centre at Gerizim",
         by:"John Hyrcanus",
         to:"Accounts are being gathered",
@@ -3152,7 +3152,7 @@ window.BORDERS = { eras:[
       year:"c. 104 BCE",
       title:"After John Hyrcanus: Idumea and Samaria joined to Judea",
       span:"John Hyrcanus ruled 135/4–104 BCE (Josephus: “thirty-one years”)",
-      note:"John Hyrcanus, son of Simon, used the Seleucids' collapse to expand: Idumea in the south and Samaria in the north came under Judea. His son Aristobulus I (104–103 BCE) is said to have taken part of Galilee from the Itureans.",
+      note:"John Hyrcanus, son of Simon, used the Seleucids' collapse to expand: Idumea in the south and Samaria in the north came under Judea. The Samaritan temple on Mount Gerizim now lay in ruins (see the stop before this map). His son Aristobulus I (104–103 BCE) is said to have taken part of Galilee from the Itureans.",
       features:[
         { id:"h2-judea",
           kind:"unit",
@@ -3166,7 +3166,7 @@ window.BORDERS = { eras:[
               by:"Josephus" }
           ],
           status:"consensus",
-          shape:"Judea with Idumea and Samaria added.",
+          shape:"Judea with Idumea and Samaria added. The Samaritans' temple on Mount Gerizim, above Shechem, had been destroyed by Hyrcanus.",
           anchors:[
             { orig:"Ὑρκανὸς δὲ καὶ τῆς Ἰδουμαίας αἱρεῖ πόλεις Ἄδωρα καὶ Μάρισαν",
               trans:"“Hyrcanus took also Adora and Marissa, cities of Idumea” (and later Samaria, Ant. 13.275–281: see the stops before this map).",
