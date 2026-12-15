@@ -49,7 +49,7 @@ const SITES = [
     ...perPeriod(1189, 2027, {name:"al-Wuʿayra (ruins)", state:"ruin", blurb:"The ruined Crusader fort.", known:"consensus", basis:"The site itself."})
   ]},
   {id:"ain-musa", at:[35.4965, 30.3175], side:"right", phases:[
-    ...perPeriod(-312, 2027, {name:"ʿAyn Mūsā (Moses' spring)", state:"active", blurb:"The spring at the head of Wadi Musa that fed Petra; local tradition ties it to Moses. Position approximate.", known:"consensus", basis:"The spring itself. Some identify Kadesh or Beer-lahai-roi near here (David Ben-Gad HaCohen, TheTorah.com); others place them in Sinai or the Negev (see the Kadesh entry)."})
+    ...perPeriod(-312, 2027, {name:"ʿAyn Mūsā (Moses' spring)", state:"active", blurb:"The spring at the head of Wadi Musa that fed Petra; local tradition ties it to Moses. Position approximate.", known:"consensus", basis:"The spring itself. David Ben-Gad HaCohen, Israel Knohl and others (TheTorah.com) place a second Kadesh, in the wilderness of Zin, here, and Beer-lahai-roi at ʿAyn el-Ḥai beside it; most place Kadesh-barnea at ʿAyn el-Qudeirat in Sinai (see the Kadesh-barnea entry)."})
   ]},
   {id:"umm-sayhoun", at:[35.4550, 30.3420], side:"left", phases:[
     ...perPeriod(1985, 2027, {name:"Umm Sayhoun", state:"active", blurb:"The village built for the Bdul when they left the caves. Position approximate.", known:"general", basis:"General knowledge; to anchor."})

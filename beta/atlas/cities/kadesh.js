@@ -1,13 +1,12 @@
-// Kadesh (Kadesh-barnea) and Beer-lahai-roi: biblical places whose location is contested. Started 15 Dec 2026 (first lean
-// pass, automatic pipeline; Zev, 13 Dec: one entry that shows every candidate location evenly, each with who holds it).
-// Time stops follow the best-known candidate, Tell el-Qudeirat in north-east Sinai, because that is where the material
-// record is; the candidates themselves are spots on the map. Consensus / general-knowledge labels, no anchors yet
-// (briefs/kadesh.md). No removal stop is known; the brief asks. Zev (13 Dec): David Ben-Gad HaCohen's identification near
-// Petra (TheTorah.com) is one view among others, given evenly.
+// Kadesh-barnea at ʿAyn el-Qudeirat (the mainstream identification), with a second, contested Kadesh "in the wilderness
+// of Zin" at ʿAyn Mūsā by Petra, and Beer-lahai-roi. Started 15 Dec 2026 (automatic pipeline); reworked the same day at
+// Zev's request: Qudeirat = Kadesh-barnea, not shown as contested; the two-Kadesh view of David Ben-Gad HaCohen (Dudu
+// Cohen), Israel Knohl and others (TheTorah.com) gets its own contested dot, credited to them, with the main competing
+// view beside it; Beer-lahai-roi at ʿAyn el-Ḥai gets its own contested dot. Consensus labels, no anchors yet.
 (function(){
 
 const STOPS = [
-  {name:"The biblical Kadesh", from:-1500, to:-1000, ruler:"Egypt's reach in the south; desert tribes", tint:"#e0c9a0", note:"The Torah sets Israel's long stay in the wilderness at Kadesh. Where Kadesh was is debated, and so is whether the stories reflect any one time. At ʿAyn el-Qudeirat, the best-known candidate, no settlement of the Late Bronze Age has been found; this is part of the debate."},
+  {name:"The biblical Kadesh", from:-1500, to:-1000, ruler:"Egypt's reach in the south; desert tribes", tint:"#e0c9a0", note:"The Torah sets Israel's long stay in the wilderness at Kadesh-barnea, widely identified with ʿAyn el-Qudeirat, the richest spring of north-east Sinai; no Late Bronze Age settlement has been found there. Some scholars read the texts as speaking of two places: Kadesh-barnea in the wilderness of Paran, and a second Kadesh in the wilderness of Zin, on Edom's border (see the dot at ʿAyn Mūsā)."},
   {name:"Iron Age fortresses", from:-1000, to:-586, ruler:"Judah's southern frontier (to anchor)", tint:"#cba3b3", note:"A series of fortresses stands at Tell el-Qudeirat, by the richest spring of north-east Sinai. Their dates (from the 10th or the 8th century BCE to the 6th) and who built them are debated."},
   {name:"Persian to Nabataean", from:-586, to:106, ruler:"Babylon, Persia, then the Nabataeans", tint:"#d9b38c", note:"The fortress is left; later occupation at the spring is small (to anchor). The Nabataeans control the routes between Petra and Gaza."},
   {name:"Roman and Byzantine", from:106, to:640, exactFrom:true, ruler:"Rome, then Byzantium (province of Arabia; Palaestina Tertia)", tint:"#c5b1d8", note:"Christian writers place Kadesh near Petra and show a tomb of Miriam there (to anchor). This is the earliest known identification."},
@@ -33,20 +32,23 @@ const PERIOD_ANCHORS = STOPS.map(() => null);
 
 const SITES = [
   {id:"qudeirat", at:[34.4230, 30.6470], side:"left", phases:[
-    ...perPeriod(-1500, -1000, {name:"ʿAyn el-Qudeirat (candidate for Kadesh)", state:"active", blurb:"The richest spring of north-east Sinai. Candidate for Kadesh-barnea held by many archaeologists (who, to cite). No Late Bronze settlement found. Position approximate.", known:"consensus", basis:"Survey and excavation reports (to cite)."}),
-    ...perPeriod(-1000, -586, {name:"Tell el-Qudeirat (fortress)", state:"active", blurb:"The Iron Age fortresses by the spring. Candidate for Kadesh-barnea. Position approximate.", known:"consensus", basis:"Excavations of M. Dothan (1956) and R. Cohen (1976–82) (to cite)."}),
-    ...perPeriod(-586, 2027, {name:"Tell el-Qudeirat (ruin) and the spring", state:"ruin", blurb:"The fortress mound by the spring; candidate for Kadesh-barnea.", known:"consensus", basis:"The site itself."})
+    ...perPeriod(-1500, -1000, {name:"Kadesh-barnea (ʿAyn el-Qudeirat)", state:"active", blurb:"The richest spring of north-east Sinai, the mainstream identification of Kadesh-barnea. No Late Bronze settlement found. Position approximate.", known:"consensus", basis:"Survey and excavation reports (to cite)."}),
+    ...perPeriod(-1000, -586, {name:"Kadesh-barnea: Tell el-Qudeirat fortress", state:"active", blurb:"The Iron Age fortresses by the spring. Position approximate.", known:"consensus", basis:"Excavations of M. Dothan (1956) and R. Cohen (1976–82) (to cite)."}),
+    ...perPeriod(-586, 2027, {name:"Kadesh-barnea: Tell el-Qudeirat (ruin)", state:"ruin", blurb:"The fortress mound by the spring of ʿAyn el-Qudeirat.", known:"consensus", basis:"The site itself."})
   ]},
   {id:"qadeis", at:[34.4900, 30.5550], side:"right", phases:[
-    ...perPeriod(-1500, 2027, {name:"ʿAyn Qadeis (candidate for Kadesh)", state:"active", blurb:"A smaller spring whose name echoes Kadesh; proposed in the 19th century and still held by some (who, to cite). Position approximate.", known:"consensus", basis:"The spring and its name (to anchor)."})
+    ...perPeriod(-1500, 2027, {name:"ʿAyn Qadeis (older proposal)", state:"active", blurb:"A smaller spring whose name echoes Kadesh. Proposed for Kadesh-barnea in the 19th century, before ʿAyn el-Qudeirat won out (who, to cite). Position approximate.", known:"consensus", basis:"The spring and its name (to anchor)."})
   ]},
-  {id:"near-petra", at:[35.4700, 30.3200], side:"right", phases:[
-    ...perPeriod(-1500, 2027, {name:"Near Petra (candidate for Kadesh)", state:"active", blurb:"Some place Kadesh in Edom near Petra and ʿAyn Mūsā: an early Christian tradition, and today e.g. David Ben-Gad HaCohen (TheTorah.com), who also discusses Beer-lahai-roi. Area only, no exact spot.", known:"consensus", basis:"Eusebius' Onomasticon (to quote); Ben-Gad HaCohen, TheTorah.com (to cite)."})
+  {id:"kadesh-zin", at:[35.4990, 30.3200], side:"right", phases:[
+    ...perPeriod(-1500, 2027, {name:"Kadesh in the wilderness of Zin? (ʿAyn Mūsā) · contested", state:"active", blurb:"A second Kadesh, on Edom's border (Numbers 20), placed at ʿAyn Mūsā by Petra by David Ben-Gad HaCohen (Dudu Cohen), Israel Knohl and others (TheTorah.com). The main competing view: Kadesh of Zin and Kadesh-barnea are one place, at ʿAyn el-Qudeirat. Position approximate.", known:"consensus", basis:"Numbers 13:26 (Paran) and 20:1, 20:16 (Zin, Edom's border) (to quote); Ben-Gad HaCohen, TheTorah.com (to cite). An early Christian tradition also put Kadesh near Petra (Eusebius, to quote)."})
+  ]},
+  {id:"lahai-roi", at:[35.5060, 30.3240], side:"left", phases:[
+    ...perPeriod(-1500, 2027, {name:"Beer-lahai-roi? (ʿAyn el-Ḥai) · contested", state:"active", blurb:"Hagar's well ‘between Kadesh and Bered’ (Genesis 16:14), placed at ʿAyn el-Ḥai beside ʿAyn Mūsā by David Ben-Gad HaCohen (TheTorah.com). The other main candidate is in north-east Sinai near ʿAyn el-Qudeirat (who, and the spot, to cite). Position approximate, to fix.", known:"consensus", basis:"Genesis 16:14, 24:62, 25:11 (to quote); Ben-Gad HaCohen, ‘Locating Beer-lahai-roi’, TheTorah.com (to cite)."})
   ]}
 ];
 
 const CITY_NAMES = [
-  {from:-1500, to:2027, name:"Kadesh (contested)"}
+  {from:-1500, to:2027, name:"Kadesh-barnea"}
 ];
 
 const EXTENTS = [];
@@ -54,21 +56,24 @@ const EXTENTS = [];
 const NAMES = [
   {form:"קָדֵשׁ בַּרְנֵעַ Qadesh Barneaʿ", lang:"Biblical Hebrew", when:"Iron Age texts", anchor:"Numbers 32:8; Deuteronomy 1:2, 1:19 (to quote)."},
   {form:"קָדֵשׁ Qadesh", lang:"Biblical Hebrew", when:"Iron Age texts", anchor:"Numbers 20:1, 20:16 (to quote)."},
+  {form:"רְקַם Reqem", lang:"Aramaic (Targums)", when:"Roman to late antique", anchor:"Targum Onqelos and the Palestinian Targums on Kadesh (to quote)."},
   {form:"Καδης Βαρνη Kadēs Barnē", lang:"Greek", when:"Roman", anchor:"Eusebius, Onomasticon (to quote)."},
   {form:"عين القديرات ʿAyn al-Qudayrāt", lang:"Arabic", when:"Modern", anchor:"Survey maps (to anchor)."},
   {form:"عين قديس ʿAyn Qadays", lang:"Arabic", when:"Modern", anchor:"Survey maps (to anchor)."}
 ];
-const NAME_MORE = ["Where was Kadesh? Candidates: ʿAyn el-Qudeirat and ʿAyn Qadeis in north-east Sinai; a place in Edom near Petra; and others in the Negev or the ʿArava. Each view will be given with who holds it and why.",
-  "Beer-lahai-roi (Genesis 16:14, ‘between Kadesh and Bered’) depends on where Kadesh is. Its candidates, among them David Ben-Gad HaCohen's (TheTorah.com), will be shown the same way."];
+const NAME_MORE = ["Kadesh-barnea is widely placed at ʿAyn el-Qudeirat; ʿAyn Qadeis, whose name echoes it, was an older proposal.",
+  "Two Kadeshes? David Ben-Gad HaCohen (Dudu Cohen), Israel Knohl and others (TheTorah.com) read the Torah as naming two places: Kadesh-barnea in the wilderness of Paran, and Kadesh in the wilderness of Zin on Edom's border, at ʿAyn Mūsā by Petra. Most others take them as one place. Each view will be given with who holds it.",
+  "Reqem (Rekem) is the common Aramaic name, in the Targums, of at least one of these Kadeshes; it is also the old name of Petra. Which Kadesh each Targum passage means is to anchor from the texts.",
+  "Beer-lahai-roi depends on where Kadesh is: at ʿAyn el-Ḥai by ʿAyn Mūsā (Ben-Gad HaCohen), or in north-east Sinai near ʿAyn el-Qudeirat (the other main candidate)."];
 const NAME_ALT = "Qadesh means ‘holy’; Barneaʿ is unexplained.";
 
 ATLAS.addCity({
-  id: "kadesh", name: "Kadesh (contested)", title: "Kadesh: a contested location",
+  id: "kadesh", name: "Kadesh-barnea", title: "Kadesh-barnea and the other Kadesh",
   tri: [{t:"קדש ברנע", lang:"he"}, {t:"قادش برنيع", lang:"ar"}, {t:"Kadesh-barnea"}],
   center: [34.9300, 30.4800], zoom: 8.6, start: 0.1,
   labelAt: [34.4230, 30.6800], stops: STOPS, anchors: PERIOD_ANCHORS, cityNames: CITY_NAMES,
   extents: EXTENTS, sites: SITES,
   names: NAMES, nameMore: NAME_MORE, nameAlt: NAME_ALT,
-  namesLine: "Qadesh Barneaʿ · Kadēs · ʿAyn el-Qudeirat · ʿAyn Qadeis"
+  namesLine: "Qadesh Barneaʿ · Reqem · ʿAyn el-Qudeirat"
 });
 })();
