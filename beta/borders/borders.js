@@ -568,7 +568,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וַיִּלְכֹּד דָּוִד אֵת מְצֻדַת צִיּוֹן הִיא עִיר דָּוִד",
               trans:"“Nevertheless David took the stronghold of Zion; the same is the city of David.” (No text written in the 10th century names Jerusalem; this is the Bible's account.)",
-              where:"2 Samuel 5:7" }
+              role:"later", where:"2 Samuel 5:7" }
           ] },
         { id:"um-bible1",
           kind:"unit",
@@ -589,10 +589,10 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וַיֵּשֶׁב יְהוּדָה וְיִשְׂרָאֵל לָבֶטַח אִישׁ תַּחַת גַּפְנוֹ וְתַחַת תְּאֵנָתוֹ מִדָּן וְעַד־בְּאֵר שָׁבַע כֹּל יְמֵי שְׁלֹמֹה",
               trans:"“And Judah and Israel dwelt safely, every man under his vine and under his fig-tree, from Dan even to Beer-sheba, all the days of Solomon.”",
-              where:"1 Kings 5:5 (4:25 in English Bibles)" },
+              role:"later", where:"1 Kings 5:5 (4:25 in English Bibles)" },
             { orig:"מִדָּן וְעַד־בְּאֵר שָׁבַע",
               trans:"“from Dan even to Beer-sheba”",
-              where:"2 Samuel 3:10" }
+              role:"later", where:"2 Samuel 3:10" }
           ] },
         { id:"um-philistia",
           kind:"neighbor",
@@ -616,7 +616,7 @@ window.BORDERS = { eras:[
               where:"Calah (Nimrud) slab of Adad-nirari III, lines 12–13, c. 800 BCE. RIMA 3 A.0.104.8 (Grayson)" },
             { orig:"אָכִישׁ בֶּן־מַעֲכָה מֶלֶךְ גַּת",
               trans:"“Achish, son of Maacah, king of Gath”, in Solomon's reign.",
-              where:"1 Kings 2:39" }
+              role:"later", where:"1 Kings 2:39" }
           ],
           more:"This is the root of the later name Palestine. In this period it means only the southern coast; see the names page before reading it back." },
         { id:"um-tyre",
@@ -638,7 +638,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וַיִּשְׁלַח חִירָם מֶלֶךְ־צוֹר אֶת־עֲבָדָיו אֶל־שְׁלֹמֹה … וַיִּכְרְתוּ בְרִית שְׁנֵיהֶם",
               trans:"“And Hiram king of Tyre sent his servants unto Solomon … and they two made a league together.” (The Bible's account; 1 Kings 9:11 adds that Solomon gave Hiram twenty cities in Galilee.)",
-              where:"1 Kings 5:15, 5:26" }
+              role:"later", where:"1 Kings 5:15, 5:26" }
           ],
           future:"Anchor: 1 Kings 5:15 (5:1 in English Bibles), Hiram king of Tyre." },
         { id:"um-aram",
@@ -660,7 +660,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וַיָּשֶׂם דָּוִד נְצִבִים בַּאֲרַם דַּמֶּשֶׂק וַתְּהִי אֲרָם לְדָוִד לַעֲבָדִים נוֹשְׂאֵי מִנְחָה",
               trans:"“Then David put garrisons in Syria of Damascus: and the Syrians became servants to David, and brought gifts.”",
-              where:"2 Samuel 8:6",
+              role:"later", where:"2 Samuel 8:6",
               check:"to check" }
           ],
           more:"Outside the Bible, Aram-Damascus first appears in Assyrian records of the 9th century BCE, as a strong kingdom of its own." },
@@ -683,7 +683,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וַיִּקַּח אֶת־עֲטֶרֶת־מַלְכָּם מֵעַל רֹאשׁוֹ … וַתְּהִי עַל־רֹאשׁ דָּוִד",
               trans:"“And he took their king's crown from off his head … and it was set on David's head.”",
-              where:"2 Samuel 12:30",
+              role:"later", where:"2 Samuel 12:30",
               check:"to check" }
           ] },
         { id:"um-moab",
@@ -705,7 +705,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וַתְּהִי מוֹאָב לְדָוִד לַעֲבָדִים נֹשְׂאֵי מִנְחָה",
               trans:"“And so the Moabites became David's servants, and brought gifts.”",
-              where:"2 Samuel 8:2",
+              role:"later", where:"2 Samuel 8:2",
               check:"to check" }
           ] },
         { id:"um-edom",
@@ -727,7 +727,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וַיָּשֶׂם בֶּאֱדוֹם נְצִבִים … וַיְהִי כָל־אֱדוֹם עֲבָדִים לְדָוִד",
               trans:"“And he put garrisons in Edom … and all they of Edom became David's servants.”",
-              where:"2 Samuel 8:14",
+              role:"later", where:"2 Samuel 8:14",
               check:"to check" }
           ] },
         { id:"um-negev",
@@ -769,7 +769,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"בְּעֶצְיוֹן־גֶּבֶר אֲשֶׁר אֶת־אֵלוֹת עַל־שְׂפַת יַם־סוּף בְּאֶרֶץ אֱדוֹם",
               trans:"“in Ezion-geber, which is beside Eloth, on the shore of the Red Sea, in the land of Edom.”",
-              where:"1 Kings 9:26" }
+              role:"later", where:"1 Kings 9:26" }
           ],
           more:"Tell el-Kheleifeh: dug by Nelson Glueck in 1938–40; re-assessed by Gary Pratico (1985, 1993). Some propose other locations for Ezion-geber, such as the island of Jezirat Faraun. On the city map, under Eilat: holylandhistoricalatlas.org/beta/atlas/#eilat",
           future:"Anchor: Pratico's re-assessment; Glueck's report; any newer finds." },
@@ -1035,7 +1035,7 @@ window.BORDERS = { eras:[
         anchors:[
           { orig:"וַיִּקַּח אֶת־עִיּוֹן וְאֶת־אָבֵל בֵּית־מַעֲכָה וְאֶת־יָנוֹחַ וְאֶת־קֶדֶשׁ וְאֶת־חָצוֹר וְאֶת־הַגִּלְעָד וְאֶת־הַגָּלִילָה כֹּל אֶרֶץ נַפְתָּלִי וַיַּגְלֵם אַשּׁוּרָה",
             trans:"“…and took Ijon, and Abel-beth-maacah, and Janoah, and Kedesh, and Hazor, and Gilead, and Galilee, all the land of Naphtali; and he carried them captive to Assyria.”",
-            where:"2 Kings 15:29" },
+            role:"later", where:"2 Kings 15:29" },
           { orig:"KUR.É-ḫu-um-ri-a … [... ti]-il-lut LÚ.[ERIM.ḪI.A-šu ...] ⸢pu⸣-ḫur UN.MEŠ-šu [... a-na] KUR aš-šur ú-ra-a",
             trans:"“(As for) the land Bīt-Ḫumrî (Israel), I brought [to] Assyria [..., its “au]xiliary [army” ...] (and) all of its people, [...].” (Tadmor and Yamada's translation; brackets = broken or restored)",
             where:"Summary inscription of Tiglath-pileser III (RINAP 1, Tiglath-pileser III 42), lines 15′–17′" },
@@ -1044,7 +1044,7 @@ window.BORDERS = { eras:[
             where:"Tiglath-pileser III 21, lines 3′–9′ (RINAP 1). The name of Israel is restored, so that the list is Israel's is likely, not certain" },
           { orig:"וַיַּגְלֵם לָראוּבֵנִי וְלַגָּדִי וְלַחֲצִי שֵׁבֶט מְנַשֶּׁה וַיְבִיאֵם לַחְלַח וְחָבוֹר וְהָרָא וּנְהַר גּוֹזָן",
             trans:"“…he carried them away, even the Reubenites, and the Gadites, and the half-tribe of Manasseh, and brought them unto Halah, and Habor, and Hara, and to the river of Gozan.” (Gilead; no number)",
-            where:"1 Chronicles 5:26" }
+            role:"tradition", where:"1 Chronicles 5:26" }
         ] },
       arrows:[
         { at:[35.98,33.2],
@@ -1371,7 +1371,7 @@ window.BORDERS = { eras:[
       tick:"Deportation",
       year:"c. 720 BCE",
       title:"Samaria falls; Israel deported, others brought in",
-      note:"After Samaria fell, its people were deported to Assyria and Media, and people from other conquered lands were settled in their place. Both movements were forced.",
+      note:"After Samaria fell, its people were deported to Assyria and, by the Bible's account, to Media, and people from other conquered lands were settled in their place. Both movements were forced.",
       removal:{ who:"Israelites of Samaria",
         by:"Shalmaneser V and Sargon II of Assyria",
         to:"Assyria and the cities of the Medes",
@@ -1379,7 +1379,7 @@ window.BORDERS = { eras:[
         anchors:[
           { orig:"בִּשְׁנַת הַתְּשִׁעִית לְהוֹשֵׁעַ לָכַד מֶלֶךְ־אַשּׁוּר אֶת־שֹׁמְרוֹן וַיֶּגֶל אֶת־יִשְׂרָאֵל אַשּׁוּרָה וַיֹּשֶׁב אוֹתָם בַּחְלַח וּבְחָבוֹר נְהַר גּוֹזָן וְעָרֵי מָדָי",
             trans:"“In the ninth year of Hoshea, the king of Assyria took Samaria, and carried Israel away unto Assyria, and placed them in Halah, and in Habor, on the river of Gozan, and in the cities of the Medes.”",
-            where:"2 Kings 17:6" },
+            role:"later", where:"2 Kings 17:6" },
           { orig:"URU.sa-me-ri-na al-me ak-šud … 27 LIM 2 ME 90 UN.MEŠ a-šib ŠÀ-šú áš-lu-la",
             trans:"“I surrounded (and) conquered the city Samaria. I carried off as booty 27,290 of its inhabitants, conscripted fifty chariots from among them, and allowed the remainder to practice their (normal) occupations. I set a eunuch of mine over them.” (Frame's translation)",
             where:"Sargon II 7 (Khorsabad), lines 23–24 (RINAP 2). Copies differ: 27,290, 27,280, apparently 24,280" },
@@ -1391,7 +1391,7 @@ window.BORDERS = { eras:[
             where:"Sargon II 1 (Khorsabad Annals), lines 120–123 (RINAP 2)" },
           { orig:"וַיָּבֵא מֶלֶךְ־אַשּׁוּר מִבָּבֶל וּמִכּוּתָה וּמֵעַוָּא וּמֵחֲמָת וּסְפַרְוַיִם וַיֹּשֶׁב בְּעָרֵי שֹׁמְרוֹן תַּחַת בְּנֵי יִשְׂרָאֵל",
             trans:"“And the king of Assyria brought men from Babylon, and from Cuthah, and from Avva, and from Hamath and Sepharvaim, and placed them in the cities of Samaria instead of the children of Israel.”",
-            where:"2 Kings 17:24" }
+            role:"later", where:"2 Kings 17:24" }
         ] },
       arrows:[
         { at:[35.98,33.2],
@@ -1743,7 +1743,7 @@ window.BORDERS = { eras:[
             where:"2 Kings 18:13" },
           { orig:"וַיַּךְ בְּמַחֲנֵה אַשּׁוּר מֵאָה שְׁמוֹנִים וַחֲמִשָּׁה אָלֶף … וַיָּשׇׁב … וַיֵּשֶׁב בְּנִינְוֵה",
             trans:"“…and smote in the camp of the Assyrians a hundred fourscore and five thousand … So Sennacherib king of Assyria departed, and went and returned, and dwelt at Nineveh.”",
-            where:"2 Kings 19:35–36" },
+            role:"tradition", where:"2 Kings 19:35–36" },
           { orig:"Lachish reliefs",
             trans:"Wall reliefs from Sennacherib's palace at Nineveh: families leaving Lachish with carts and belongings.",
             where:"British Museum, Room 10. Photo: Zunkir, CC BY-SA 4.0 (Wikimedia Commons)",
@@ -2087,7 +2087,7 @@ window.BORDERS = { eras:[
             where:"Jeremiah 52:28–30" },
           { orig:"ἦσαν δὲ οὗτοι πάντες εἰς μυρίους ὀκτακοσίους τριακονταδύο",
             trans:"“…and these were in all 10,832.” (597 BCE)",
-            where:"Josephus, Jewish Antiquities 10.101 (Niese); translation by our researcher" },
+            role:"later", where:"Josephus, Jewish Antiquities 10.101 (Niese); translation by our researcher" },
           { orig:"וַיָּקֻמוּ כׇל־הָעָם מִקָּטֹן וְעַד־גָּדוֹל … וַיָּבֹאוּ מִצְרָיִם כִּי יָרְאוּ מִפְּנֵי כַשְׂדִּים",
             trans:"“And all the people, both small and great … arose, and came to Egypt; for they were afraid of the Chaldeans.” (Jeremiah 43:7: “and they came even to Tahpanhes”.)",
             where:"2 Kings 25:26" }
@@ -2319,7 +2319,7 @@ window.BORDERS = { eras:[
               where:"Jeremiah 27:3" },
             { orig:"ἐπολέμησε καὶ Μωαβίταις καὶ Ἀμμανίταις",
               trans:"“He made war on both the Moabites and the Ammonites” (Nebuchadnezzar's 23rd year).",
-              where:"Josephus, Jewish Antiquities 10.181 (Niese); translation by our researcher" },
+              role:"later", where:"Josephus, Jewish Antiquities 10.181 (Niese); translation by our researcher" },
             { orig:"šá ᵐba-aʾ-sa DUMU ru-ḫu-bi KUR.a-ma-na-a-a",
               trans:"“…troops of Baʾsa of Bīt-Ruḫubi, of the land Ammon.”",
               where:"Kurkh Monolith of Shalmaneser III, col. ii 94–95, 853 BCE. RIMA 3 A.0.102.2 (Grayson)" }
@@ -2345,7 +2345,7 @@ window.BORDERS = { eras:[
               where:"Jeremiah 27:3" },
             { orig:"ἐπολέμησε καὶ Μωαβίταις καὶ Ἀμμανίταις",
               trans:"“He made war on both the Moabites and the Ammonites” (Nebuchadnezzar's 23rd year).",
-              where:"Josephus, Jewish Antiquities 10.181 (Niese); translation by our researcher" },
+              role:"later", where:"Josephus, Jewish Antiquities 10.181 (Niese); translation by our researcher" },
             { orig:"אנך·משע·בן·כמש[ית]·מלך·מאב·הדיבני",
               trans:"“I am Mesha, son of Kemosh[-yat], king of Moab, the Dibonite.”",
               where:"Mesha Stele, line 1 (Louvre AO 5066), c. 840 BCE. Cooke (1903), no. 1. Brackets = restored" }
@@ -2652,7 +2652,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"ἀπό τε τῆς ὀρεινῆς Ἰουδαίας καὶ τῶν περὶ Ἱεροσόλυμα τόπων καὶ τῆς Σαμαρείτιδος καὶ τῶν ἐν Γαριζείν",
               trans:"Ptolemy I took captives “from the hill country of Judea and the places around Jerusalem, and from Samaritis and those on Gerizim”. (translation by our researcher)",
-              where:"Josephus, Jewish Antiquities 12.7 (Niese); written c. 93 CE" }
+              role:"later", where:"Josephus, Jewish Antiquities 12.7 (Niese); written c. 93 CE" }
           ] },
         { id:"pt-galilee",
           kind:"unit",
@@ -3897,7 +3897,7 @@ window.BORDERS = { eras:[
             where:"Tacitus (Roman historian, c. 105 CE), Histories 5.13" },
           { orig:"בְּתִשְׁעָה בְאָב … וְחָרַב הַבַּיִת בָּרִאשׁוֹנָה וּבַשְּׁנִיָּה",
             trans:"“On the Ninth of Av … the Temple was destroyed the first time … and the second time.”",
-            where:"Mishnah Taanit 4:6 (c. 200 CE); translation William Davidson edition (Sefaria)" },
+            role:"tradition", where:"Mishnah Taanit 4:6 (c. 200 CE); translation William Davidson edition (Sefaria)" },
           { orig:"κελεύων πᾶσαν γῆν ἀποδόσθαι τῶν Ἰουδαίων",
             trans:"Vespasian ordered “that all the land of the Jews be sold off”; 800 veterans were settled at Emmaus. (translation by our researcher)",
             where:"Josephus, Jewish War 7.216–217" }
@@ -4045,10 +4045,10 @@ window.BORDERS = { eras:[
             where:"Eusebius (Christian bishop, c. 313 CE), Church History 4.6.3; translation McGiffert" },
           { orig:"post ultimam eversionem, quam sustinuerunt ab Adriano, multa hominum millia venundata sint, et quae vendi non potuerint, translata in Aegyptum",
             trans:"“After the last overthrow, which they suffered from Hadrian, many thousands of people were sold, and those who could not be sold were taken to Egypt.” (translation by our researcher)",
-            where:"Jerome, Commentary on Zechariah 3 (on Zech. 11:4–5), citing old histories and the traditions of the Jews" },
+            role:"later", where:"Jerome, Commentary on Zechariah 3 (on Zech. 11:4–5), citing old histories and the traditions of the Jews" },
           { orig:"וְנִלְכְּדָה בֵיתָר, וְנֶחְרְשָׁה הָעִיר",
             trans:"“…and Beitar was captured; and the city was plowed.”",
-            where:"Mishnah Taanit 4:6; translation William Davidson edition (Sefaria)" }
+            role:"tradition", where:"Mishnah Taanit 4:6; translation William Davidson edition (Sefaria)" }
         ] },
       same:"y140" },
     { id:"y140",
@@ -4351,7 +4351,7 @@ window.BORDERS = { eras:[
             check:"the Armenian text not yet seen" },
           { orig:"παρέλαβον οἱ Πέρσαι τὸν Ἰορδάνην καὶ Παλαιστίνην καὶ τὴν ἁγίαν πόλιν πολέμῳ καὶ πολλοὺς ἀπέκτειναν ἐν αὐτῇ διὰ χειρὸς τῶν Ἰουδαίων, ὥς φασί τινες, μυριάδας ἐννέα",
             trans:"“The Persians took the Jordan, Palestine and the holy city by war, and killed many in it through the hand of the Jews, as some say, 90,000.” He adds that the patriarch and the Cross were taken to Persia “with many captives”. (translation by our researcher)",
-            where:"Theophanes (Byzantine chronicler, c. 813), Chronographia, A.M. 6106, de Boor p. 300.29–301.5" }
+            role:"later", where:"Theophanes (Byzantine chronicler, c. 813), Chronographia, A.M. 6106, de Boor p. 300.29–301.5" }
         ] } },
     { id:"dep617",
       kind:"event",
@@ -4528,7 +4528,7 @@ window.BORDERS = { eras:[
         anchors:[
           { orig:"ἀπήλασε τοὺς Ἑβραίους ἀπὸ τῆς ἁγίας πόλεως, κελεύσας μὴ ἔχειν αὐτοὺς ἐξουσίαν ἀπὸ τριῶν μιλίων τῆς ἁγίας πόλεως πλησιάζειν",
             trans:"The emperor entered Jerusalem, restored the patriarch and the Cross, “and drove the Hebrews out of the holy city, ordering that they should not have leave to come nearer the holy city than three miles”. (translation by our researcher)",
-            where:"Theophanes, Chronographia, A.M. 6120, de Boor p. 328.23–28" }
+            role:"later", where:"Theophanes, Chronographia, A.M. 6120, de Boor p. 328.23–28" }
         ] } },
     { id:"conq634",
       tick:"Arab armies arrive",
@@ -4707,7 +4707,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"قالوا وأوّل وقعة كانت بين المسلمين وعدوّهم بقرية من قرى غزّة يقال لها داثن",
               trans:"“The first conflict between the Moslems and the enemy took place in Dathin, one of the villages of Ghazzah.”",
-              where:"al-Balādhurī (9th century), Futūḥ al-Buldān, ed. de Goeje, p. 109.9–12; translation Hitti" },
+              role:"later", where:"al-Balādhurī (9th century), Futūḥ al-Buldān, ed. de Goeje, p. 109.9–12; translation Hitti" },
             { orig:"fuit pugna Romanorum cum Arabibus Moḥamedi in Palestina ad orientem Gazae duodecim miliaribus: aufugerunt Romani et dereliquerunt Patricium filium Iardan, et hunc occiderunt Arabes. Ibi occisi sunt quasi quadraginta milia rusticorum pauperum e Palaestina: christiani, iudaei et samaritani.",
               trans:"“There was a battle of the Romans with the Arabs of Muḥammad in Palestine, twelve miles east of Gaza” on Friday 4 February 634. “The Romans fled … About forty thousand poor villagers of Palestine were killed: Christians, Jews and Samaritans.” (The editor thought the number misunderstood; many translators read 4,000. That this battle is Dathin is a modern identification.) (translation by our researcher)",
               where:"Chronicle of 640 (Thomas the Presbyter, Syriac), in Chabot's Latin, CSCO Scr. Syri III.4, p. 114",
@@ -4732,7 +4732,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"ثمّ كانت وقعة أجنادين وشهدها من الروم زهاء مائة ألف",
               trans:"“In this battle about 100,000 Greeks took part.” It was fought “on Monday twelve days before the end of Jumada I, year 13” (634); others give dates in Jumada II.",
-              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, pp. 113.13–114.14; translation Hitti" }
+              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, pp. 113.13–114.14; translation Hitti" }
           ] }
       ],
       cityHead:"Places" },
@@ -4760,10 +4760,10 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"فكان عمرو بن العاصى يقصد لفلسطين وكان شرحبيل يقصد للاردنّ وكان يزيد بن ابى سفين يقصد لارض دمشق",
               trans:"“ʿAmr b. al-ʿĀṣ made for Filasṭīn, Shuraḥbīl for al-Urdunn, Yazīd b. Abī Sufyān for the land of Damascus.” (Abū Bakr ordered Khālid “to march to al-Shām”, p. 109.) (translation by our researcher)",
-              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 116.4–6" },
+              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 116.4–6" },
             { orig:"ثمّ انّ عمرو بن العاصى فتح غزّة فى خلافة ابى بكر",
               trans:"“Later on in the caliphate of abu-Bakr, ʿAmr ibn-al-ʿAsi effected the conquest of Ghazzah” (before August 634).",
-              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 138; translation Hitti, p. 213" }
+              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 138; translation Hitti, p. 213" }
           ] },
         { id:"c2-byz",
           kind:"neighbor",
@@ -4782,7 +4782,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"Ἡράκλειος δὲ τὴν Συρίαν καταλιπὼν ὡς ἀπελπίσας, ἄρας καὶ τὰ τίμια ξύλα ἀπὸ Ἱερουσαλὴμ ἐπὶ τὴν Κωνσταντινούπολιν ἀπῄει",
               trans:"“Heraclius, leaving Syria as one who had given up hope, took the precious wood from Jerusalem too and went off to Constantinople.” (al-Balādhurī: after the Yarmuk he “fled from Antioch to Constantinople”.) (translation by our researcher)",
-              where:"Theophanes, Chronographia, A.M. 6125, de Boor p. 337.8–10" }
+              role:"later", where:"Theophanes, Chronographia, A.M. 6125, de Boor p. 337.8–10" }
           ] },
         { id:"c2-jerusalem",
           kind:"city",
@@ -4802,7 +4802,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"وقدم ابو عبيدة … وذلك فى سنة ١٦ وهو محاصر ايلياء وايلياء مدينة بيت المقدس",
               trans:"Abū ʿUbayda came “in the year 16 while he [ʿAmr] was besieging Īliyāʾ, and Īliyāʾ is the city of Bayt al-Maqdis”. Theophanes: Umar “besieged the holy city for two years”. (translation by our researcher)",
-              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 138.13–15; Theophanes, de Boor p. 339.15–16" }
+              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 138.13–15; Theophanes, de Boor p. 339.15–16" }
           ] },
         { id:"c2-caesarea",
           kind:"city",
@@ -4822,7 +4822,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"the first to lay siege to the city was ʿAmr ibn-al-ʿAsi who made his descent on it in Jumada I, year 13",
               trans:"Theophanes: Caesarea fell “after a seven-year siege”.",
-              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 140; translation Hitti, p. 216",
+              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 140; translation Hitti, p. 216",
               check:"the Arabic of this line not yet seen" }
           ] },
         { id:"c2-ascalon",
@@ -4843,7 +4843,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"ففتح عسقلان صلحا بعد كيد ويقال انّ عمرو بن العاصى كان فتحها ثمّ نقض اهلها وامدّهم الروم ففتحها معوية",
               trans:"After Caesarea, “Muʿawiyah conquered ʿAskalan which capitulated after some resistance. According to others, however, it was ʿAmr ibn-al-ʿAsi who first conquered the city. Later, its inhabitants violated the covenant and were reinforced by the Greeks.”",
-              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 142; translation Hitti, p. 219" }
+              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 142; translation Hitti, p. 219" }
           ] },
         { id:"c2-fahl",
           kind:"city",
@@ -4864,7 +4864,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"قالوا وكانت وقعة فحل من الاردنّ لليلتين بقيتا من ذى القعدة بعد خلافة عمر بن الخطّاب رضه بخمسة اشهر",
               trans:"“The battle of Fihl in the province of the Jordan was fought two days before the end of dhu-l-Kaʿdah and five months after the proclamation of ʿUmar ibn-al-Khattab as caliph” (January 635; al-Ṭabarī says six months). “The Greek patrician with about 10,000 men was slaughtered.”",
-              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 115.3–4; translation Hitti, pp. 176–177" }
+              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 115.3–4; translation Hitti, pp. 176–177" }
           ] },
         { id:"c2-yarmuk",
           kind:"city",
@@ -4888,10 +4888,10 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"قالوا جمع هرقل جموعا كثيرة من الروم واهل الشام واهل الجزيرة وارمينية تكون زهاء مائتى الف",
               trans:"“Heraclius gathered large bodies of Greeks, Syrians, Mesopotamians and Armenians numbering about 200,000 … In this battle 24,000 Moslems took part … some 70,000 of them were put to death, and their remnants took to flight.” Fought “in Rajab, year 15” (August 636).",
-              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, pp. 135, 137; translation Hitti, pp. 207, 210" },
+              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, pp. 135, 137; translation Hitti, pp. 207, 210" },
             { orig:"ἀνέμου δὲ πνεύσαντος κατὰ Ῥωμαίων νότου, μὴ δυνηθέντες ἀντωπῆσαι τοῖς ἐχθροῖς διὰ τὸν κονιορτὸν ἡττῶνται … ἦσαν δὲ ἀμφοτέρων τῶν στρατηγῶν χιλιάδες μ΄",
               trans:"On Tuesday 23 Loos “a south wind blew against the Romans; unable to face the enemy because of the dust, they were beaten” and perished in the river's narrows; the two generals' armies “numbered 40,000”. (translation by our researcher)",
-              where:"Theophanes, Chronographia, A.M. 6126, de Boor p. 338.1–9" }
+              role:"later", where:"Theophanes, Chronographia, A.M. 6126, de Boor p. 338.1–9" }
           ] }
       ],
       cityHead:"Places" },
@@ -4909,13 +4909,13 @@ window.BORDERS = { eras:[
         anchors:[
           { orig:"ولكنّ دمشق لمّا فُتحت لحق بشر كثير من اهلها بهرقل وهو بانطاكية فكثرت فضول منازلها فنزلها المسلمون",
             trans:"“When Damascus was taken possession of, a great number of its inhabitants fled to Heraclius who was then at Antioch, leaving many vacant dwellings behind that were later occupied by the Moslems.”",
-            where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 123.4–6 (citing al-Wāqidī); translation Hitti" },
+            role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 123.4–6 (citing al-Wāqidī); translation Hitti" },
           { orig:"ففتحها فتحا يسيرا وجلا كثيرا من اهلها",
             trans:"Of Sidon, ʿIrqa, Jubayl and Beirut: “These cities he conquered with great facility, expelling many of their inhabitants” (Hitti); the Arabic can also be read “and many of their people left”.",
-            where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 126" },
+            role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 126" },
           { orig:"وعليهم ان يُخرجوا منها الروم واللصوت فمن خرج منهم فانّه آمن على نفسه وماله حتّى يبلغوا مأمنهم ومن اقام منهم فهو آمن",
             trans:"“And they must expel from it the Rūm and the robbers. Whoever of them leaves is safe in his person and property until they reach their place of safety; whoever of them stays is safe…” and townspeople who wish may go with the Rūm. (translation by our researcher)",
-            where:"The assurance to the people of Īliyāʾ (Jerusalem), in al-Ṭabarī, Taʾrīkh, ed. de Goeje, I, 2406.1–5" }
+            role:"later", where:"The assurance to the people of Īliyāʾ (Jerusalem), in al-Ṭabarī, Taʾrīkh, ed. de Goeje, I, 2406.1–5" }
         ] } },
     { id:"jer638",
       tick:"Jerusalem surrenders",
@@ -4940,7 +4940,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"فكان عمرو بن العاصى يقصد لفلسطين وكان شرحبيل يقصد للاردنّ وكان يزيد بن ابى سفين يقصد لارض دمشق",
               trans:"“ʿAmr b. al-ʿĀṣ made for Filasṭīn, Shuraḥbīl for al-Urdunn, Yazīd b. Abī Sufyān for the land of Damascus.” (Abū Bakr ordered Khālid “to march to al-Shām”, p. 109.) (translation by our researcher)",
-              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 116.4–6" }
+              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 116.4–6" }
           ] },
         { id:"c3-caesarea",
           kind:"city",
@@ -4960,7 +4960,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"the first to lay siege to the city was ʿAmr ibn-al-ʿAsi who made his descent on it in Jumada I, year 13",
               trans:"Theophanes: Caesarea fell “after a seven-year siege”.",
-              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 140; translation Hitti, p. 216",
+              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 140; translation Hitti, p. 216",
               check:"the Arabic of this line not yet seen" }
           ] },
         { id:"c3-ascalon",
@@ -4981,7 +4981,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"ففتح عسقلان صلحا بعد كيد ويقال انّ عمرو بن العاصى كان فتحها ثمّ نقض اهلها وامدّهم الروم ففتحها معوية",
               trans:"After Caesarea, “Muʿawiyah conquered ʿAskalan which capitulated after some resistance. According to others, however, it was ʿAmr ibn-al-ʿAsi who first conquered the city. Later, its inhabitants violated the covenant and were reinforced by the Greeks.”",
-              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 142; translation Hitti, p. 219" }
+              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 142; translation Hitti, p. 219" }
           ] },
         { id:"c3-jerusalem",
           kind:"city",
@@ -5006,13 +5006,13 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"بسم الله الرحمن الرحيم هذا ما اعطى عبد الله عمر امير المؤمنين اهل ايلياء من الامان اعطاهم امانا لانفسهم واموالهم ولكنائسهم وصلبانهم … ولا يُكرهون على دينهم ولا يُضارّ احد منهم ولا يَسكن بايلياء معهم احد من اليهود",
               trans:"“In the name of God, the Merciful, the Compassionate. This is what the servant of God ʿUmar, Commander of the Faithful, has granted to the people of Īliyāʾ of safety. He granted them safety for their persons and their property, for their churches and their crosses … they shall not be forced in their religion, and none of them shall be harmed; and none of the Jews shall live with them in Īliyāʾ.” Dated “the year 15”. (Preserved two and a half centuries later, through Sayf b. ʿUmar; its editor thought one passage spurious, and scholars debate how much is authentic.) (translation by our researcher)",
-              where:"al-Ṭabarī (d. 923), Taʾrīkh, ed. de Goeje, I, 2405–2406" },
+              role:"later", where:"al-Ṭabarī (d. 923), Taʾrīkh, ed. de Goeje, I, 2405–2406" },
             { orig:"فانفذ صلح اهلها وكتب لهم به وكان فتح ايلياء فى سنة ١٧",
               trans:"“He made the terms of capitulation with the people of Jerusalem to take effect and gave them a written statement. The conquest of Jerusalem took place in the year 17.” (al-Balādhurī gives no text of the document.)",
-              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 139.1–4; translation Hitti, p. 214" },
+              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 139.1–4; translation Hitti, p. 214" },
             { orig:"παρακαθίσας τὴν ἁγίαν πόλιν διετῆ χρόνον παρέλαβεν αὐτὴν λόγῳ· Σωφρόνιος γάρ, ὁ Ἱεροσολύμων ἀρχιερεύς, λόγον ἔλαβε πάσης Παλαιστίνης ἀσφαλείας",
               trans:"Umar “besieged the holy city for two years and took it by agreement; for Sophronius, the high priest of Jerusalem, received a guarantee of safety for all Palestine”. (translation by our researcher)",
-              where:"Theophanes, Chronographia, A.M. 6127, de Boor p. 339.15–18" }
+              role:"later", where:"Theophanes, Chronographia, A.M. 6127, de Boor p. 339.15–18" }
           ],
           symposium:true,
           future:"Anchors: the text of the assurance (al-Tabari's version) with the debate over it; Sophronius' own writings; Jewish sources on the return." },
@@ -5032,7 +5032,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"بعد ان فتح قنّسرين ونواحيها وذلك فى سنة ١٦",
               trans:"Abū ʿUbayda came to Jerusalem “after he had conquered Qinnasrīn and its region, in the year 16”. Theophanes: ʿIyāḍ “subjected all Syria to the Saracens”. (translation by our researcher)",
-              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 138.13–14; Theophanes, de Boor p. 339.32–33" }
+              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 138.13–14; Theophanes, de Boor p. 339.32–33" }
           ] }
       ],
       cityHead:"Places",
@@ -5087,10 +5087,10 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"وكان فتحها فى شوّال سنة ١٩",
               trans:"“…the city having been under siege for seven years. Its conquest took place in Shauwal, year 19” (other reports: end of AH 18, or early AH 20). Then 4,000 captives were sent to ʿUmar (p. 142).",
-              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, pp. 141–142 (citing al-Wāqidī); translation Hitti, pp. 217–219" },
+              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, pp. 141–142 (citing al-Wāqidī); translation Hitti, pp. 217–219" },
             { orig:"παραλαμβάνει Μαυΐας Καισάρειαν τῆς Παλαιστίνης μετὰ ἑπταετίαν τῆς πολιορκίας αὐτῆς· καὶ κτέννει ἐν αὐτῇ Ῥωμαίους χιλιάδας ἑπτά",
               trans:"“Muʿāwiya took Caesarea of Palestine after a seven-year siege, and killed 7,000 Romans in it.” (translation by our researcher)",
-              where:"Theophanes, Chronographia, A.M. 6133, de Boor p. 341.21–23" },
+              role:"later", where:"Theophanes, Chronographia, A.M. 6133, de Boor p. 341.21–23" },
             { orig:"وقيسارية … وهى آخر ما افتتح من مدن البلد افتتحها معوية بن ابى سفيان فى خلافة عمر بن الخطّاب",
               trans:"Caesarea was “the last of the cities of the land to be conquered; Muʿāwiya b. Abī Sufyān conquered it in the caliphate of ʿUmar” (AH 18, p. 329.15–17). (translation by our researcher)",
               where:"al-Yaʿqūbī (c. 891), Kitāb al-Buldān, ed. de Goeje, p. 329.2–4" }
@@ -5215,7 +5215,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"ولّى الوليد بن عبد الملك سليمن بن عبد الملك جند فلسطين",
               trans:"“Al-Walid ibn-ʿAbd-al-Malik made Sulaiman ibn-ʿAbd-al-Malik governor of the province of Palestine [Jund Filasṭīn].” Al-Yaʿqūbī lists its districts: Īliyāʾ (Bayt al-Maqdis), Lydda, ʿAmwās, Nablus, Sebastia, Caesarea, Yubnā, Jaffa, Bayt Jibrīn, Ascalon and Gaza.",
-              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 143.9–10, translation Hitti; al-Yaʿqūbī, Kitāb al-Buldān, pp. 328–329" }
+              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 143.9–10, translation Hitti; al-Yaʿqūbī, Kitāb al-Buldān, pp. 328–329" }
           ],
           symposium:true,
           future:"Anchor: Umayyad coins struck at Ramla or Īliyāʾ naming Filasṭīn; al-Muqaddasi's description (10th c.)." },
@@ -5293,7 +5293,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"ولم تكن مدينة الرملة قبل سليمن وكان موضعها رملة",
               trans:"“There was no city of Ramla before Sulaymān; its site was sand.” Sulaymān “took up his abode in Ludd and then founded the city of ar-Ramlah and fortified it” (Hitti). (translation by our researcher)",
-              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 143.9–11" },
+              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 143.9–11" },
             { orig:"فلمّا ولى سليمان بن عبد الملك الخلافة ابتنى مدينة الرملة وخرّب مدينة لدّ ونقل اهل لدّ الى الرملة",
               trans:"“When Sulaymān b. ʿAbd al-Malik became caliph he built the city of al-Ramla, ruined Ludd and moved the people of Ludd to al-Ramla.” (translation by our researcher)",
               where:"al-Yaʿqūbī, Kitāb al-Buldān, ed. de Goeje, p. 328.7–10" }

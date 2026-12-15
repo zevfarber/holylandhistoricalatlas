@@ -120,8 +120,13 @@ function eraCard(){
   if (e.debate) $("debatebtn").addEventListener("click", () => showDebate(e));
   $("era").querySelectorAll(".abtn").forEach(b => b.addEventListener("click", () => showDetail(e.features.find(f => f.id === b.dataset.id))));
 }
+// Source-criticism rule (Zev, 14 Dec 2026): a late or legendary text is evidence only of what its writers believed.
+const ROLES = {
+  tradition: "Later tradition · shows what its writers believed, not proof of the event",
+  later: "Written long after the events · an account, not proof"
+};
 function anchorHtml(a, lbl){
-  return `<div class="anchor"><p class="label">${esc(lbl || "Anchor")}</p><p class="quote">${esc(a.orig)}</p>${a.trans ? `<div class="trans">${esc(a.trans)}</div>` : ""}${a.img ? `<a class="aimg" href="${esc(a.page || a.img)}" target="_blank" rel="noopener"><img src="${esc(a.img)}" alt="" loading="lazy" style="max-width:100%;margin:4px 0;border-radius:4px"></a>` : ""}<div class="where">${esc(a.where)}</div>${a.check ? `<div class="chk">${a.check === "to check" ? "Quoted from memory, to check" : "Not yet seen in full: " + esc(a.check)}</div>` : ""}</div>`;
+  return `<div class="anchor"><p class="label">${esc(lbl || "Anchor")}</p>${a.role ? `<p class="role">${esc(ROLES[a.role] || a.role)}</p>` : ""}<p class="quote">${esc(a.orig)}</p>${a.trans ? `<div class="trans">${esc(a.trans)}</div>` : ""}${a.img ? `<a class="aimg" href="${esc(a.page || a.img)}" target="_blank" rel="noopener"><img src="${esc(a.img)}" alt="" loading="lazy" style="max-width:100%;margin:4px 0;border-radius:4px"></a>` : ""}<div class="where">${esc(a.where)}</div>${a.check ? `<div class="chk">${a.check === "to check" ? "Quoted from memory, to check" : "Not yet seen in full: " + esc(a.check)}</div>` : ""}</div>`;
 }
 // MERGED: holders' own words on the debate card (view.quote = [{q, where}])
 function vq(v){ return (v.quote || []).map(x => `<blockquote dir="auto" style="margin:6px 0 6px 0;padding-left:8px;border-left:3px solid #ccc;font-style:italic">“${esc(x.q)}”<br><span style="font-style:normal;font-size:.85em;color:#666">${esc(x.where)}</span></blockquote>`).join(""); }

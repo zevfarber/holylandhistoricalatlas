@@ -73,9 +73,9 @@ window.LANDNAMES = [
       where:"Hebrew Bible, Exodus 15:14", check:"to check" } ],
   hard:"Philistia and Palestine. The later name “Palestine” grows out of “Philistia.” But Philistia was only the southern coast. When and how the name came to cover the whole land is the next step (Herodotus, below), and it should not be read back into the Iron Age." },
 
-{ era:"Iron Age", dates:"c. 1000–500 BCE (as a written idea)", name:"Land of Israel", orig:"אֶרֶץ יִשְׂרָאֵל",
+{ era:"Iron Age", dates:"by c. 600–400 BCE (when the texts were written)", name:"Land of Israel", orig:"אֶרֶץ יִשְׂרָאֵל",
   usedBy:"The Hebrew Bible",
-  note:"A name for the whole land as the land of the people Israel, not of one kingdom. The Bible uses it alongside “the land of Canaan.”",
+  note:"A name for the whole land as the land of the people Israel, not of one kingdom. The Bible uses it alongside “the land of Canaan.” The texts set the name in earlier times (Moses, Saul); that setting is their story, not a date for the name. The dates here are those of the writing, which are themselves debated.",
   label:"anchor",
   anchors:[
     { orig:"וְחָרָשׁ לֹא יִמָּצֵא בְּכֹל אֶרֶץ יִשְׂרָאֵל", trans:"“Now no smith was to be found in all the land of Israel.”",
