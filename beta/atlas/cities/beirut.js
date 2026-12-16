@@ -2,7 +2,7 @@
 // pipeline; added from the borders map, Zev 13 Dec: cities important on that map belong on this one). Bar for each period (Zev, 7 Dec):
 // the place existed then, where it stood, and who ruled it. Anchors from Grok's report (reports/beirut, applied 15 Dec 2026);
 // the civil-war stop stays a bare frame (not every side anchored). Removals, each its own stop (Zev, 10, 12, 13 Dec): 1110 (Crusader storm), 1291 (the Franks leave), the civil war
-// 1975–1990 and 2024 (frame only: nothing claimed about who did what until each side is anchored, Zev 11 Dec).
+// 1975–1990 and 2024 (frame only: beirut-2 applied 16 Dec, still no 1976/1982 words of the Phalange/LF found, so the civil war stays a bare frame; nothing claimed about who did what until each side is anchored, Zev 11 Dec).
 (function(){
 const FP = "https://commons.wikimedia.org/wiki/Special:FilePath/", C = "https://commons.wikimedia.org/wiki/File:";
 
@@ -71,7 +71,7 @@ const SITES = [
     ...perPeriod(1291, 2027, {name:"Great ʿUmarī Mosque", state:"active", blurb:"The Crusader cathedral, made a mosque under the Mamluks.", known:"consensus", basis:"The building itself."})
   ]},
   {id:"synagogue", at:[35.5001, 33.8974], side:"left", phases:[
-    ...perPeriod(1918, 2027, {name:"Wadi Abu Jamil (Jewish quarter)", state:"active", blurb:"The old Jewish quarter and the Maghen Abraham synagogue (1920s). Position approximate.", known:"general", basis:"General knowledge; to anchor."})
+    ...perPeriod(1918, 2027, {name:"Wadi Abu Jamil (Jewish quarter)", state:"active", blurb:"The old Jewish quarter and the Maghen Abraham synagogue (1920s). Its Jews left gradually: the community grew after 1948, then most left after 1967 and when the quarter fell on the civil war's front line in 1975–76. No expulsion order or single mass flight is reported; why they left is told differently. Position approximate.", known:"general", basis:"Justice for Jews from Arab Countries, Report on the Jews of Lebanon (2026), pp. iii, 48–52 (an advocacy body: ‘forced expulsion, flight under duress, or systemic marginalization’; its numbers disagree between p. iii and pp. 50–51), citing K. E. Schulze, The Jews of Lebanon (2001). Nada Abdelsamad, Wadi Abu Jamil (2010; 2025), as reported by Al Jadid: ‘Lebanon did not witness official decisions to expel Jews … their departure was a quiet seepage’ (Arabic original not yet seen). Eleven Jews were kidnapped and killed in 1984–87 (JJAC p. 52, after Schulze p. 143)."})
   ]},
   {id:"shatila", at:[35.4983, 33.8628], side:"left", phases:[
     ...perPeriod(1949, 2027, {name:"Shatila refugee camp", state:"active", blurb:"Palestinian refugee camp in the southern part of the city. Position approximate.", known:"general", basis:"UNRWA camp profile: established in 1949 (see the 1943–1975 card)."})
