@@ -3,6 +3,7 @@
 // 15 Dec 2026: anchors applied from the research report holylandatlas-research/reports/ramallah/report.md: a ChatGPT report
 // (second researcher), no scans saved, so every quote is as that researcher gave it and is still to check on the page.
 // Never fill quotes in from memory.
+// 16 Dec 2026 (Zev): the Crusader stop (al-Burj / "Ramalie?") is taken off until al-Burj is anchored; the timeline starts c. 1300.
 // A farming village of the Hebron endowment by 1307, empty in the 1520s, a mainly Christian village from the 16th century,
 // a Mandate town, and today the seat of the Palestinian Authority. Its own people were not removed in 1948; it took in
 // refugees (al-Amari camp, 1949, in al-Bireh). June 1967 has its own stop: the capture and the departures that followed.
@@ -12,8 +13,7 @@ const FP = "https://commons.wikimedia.org/wiki/Special:FilePath/";
 const C = "https://commons.wikimedia.org/wiki/File:";
 
 const STOPS = [
-  {name:"Crusader", from:1100, to:1187, ruler:"The Kingdom of Jerusalem", tint:"#d6b8a8", note:"Remains of a medieval tower, al-Burj, stand in the old town. Whether the Crusader name ‘Ramalie’ means this place is doubted, and the charter of 1186 often quoted for it speaks of the road to Ramla. Nothing written in the 12th century names Ramallah for certain."},
-  {name:"Ayyubid and Mamluk", from:1187, to:1516, ruler:"The Ayyubids, then the Mamluks", tint:"#cfc59e", note:"Ramallah is a farming village on land endowed to the sanctuary of Hebron: in 1307 twelve of its farmers sign for a debt of 950 dirhams to the endowment, growing olives, apples and cotton. A deed of 1330 names Ramallah as the eastern border of ʿAyn Qinya."},
+  {name:"Mamluk", from:1300, to:1516, ruler:"The Mamluks", tint:"#cfc59e", note:"The first firm record of Ramallah. It is a farming village on land endowed to the sanctuary of Hebron: in 1307 twelve of its farmers sign for a debt of 950 dirhams to the endowment, growing olives, apples and cotton. A deed of 1330 names Ramallah as the eastern border of ʿAyn Qinya."},
   {name:"Ottoman", from:1516, to:1917, ruler:"The Ottoman Empire (district of Jerusalem)", tint:"#cdb8a2", note:"In the 1520s the Ottoman registers list Ramallah as farmland with no one living on it; by the 1530s it is a village again, with four Muslim households. Christian families settle from the 1550s, by tradition the Haddadin from Karak, and by 1596 there are 71 Christian and 9 Muslim households. It grows into a large Christian village; American Quakers begin a girls' school in 1869."},
   {name:"British", from:1917, to:1948, ruler:"British military rule, then the British Mandate", tint:"#d8b4b4", note:"Ramallah is a mostly Christian town: 3,104 people in 1922, 4,286 in 1931 and about 5,080 at the end of 1944. The Palestine Broadcasting Service opens its station here on 30 March 1936, and the British build a police fort in 1940."},
   {name:"Jordanian", from:1948, to:1967, ruler:"Jordan (the West Bank, annexed in 1950)", tint:"#c8b9a8", note:"The Arab Legion holds Ramallah from May 1948. Refugees from Lydda, Ramla, Jaffa and their villages arrive; the al-Amari camp is set up in 1949 next door in al-Bireh. In 1961 Ramallah has 14,759 people, and its twin town al-Bireh 14,510."},
@@ -33,7 +33,6 @@ function perPeriod(from, to, f){
 }
 
 const PERIOD_ANCHORS = [
-  null,
   {site:"old", status:"draft",
    what:"Jerusalem Ḥaram document no. 110 (1307): the Arabic text is still to obtain.",
    claim:"In 1307 Ramallah was a village of farmers on land of the Hebron endowment.",
@@ -97,8 +96,7 @@ const PERIOD_ANCHORS = [
 
 const SITES = [
   {id:"old", at:[35.19709, 31.90426], side:"left", phases:[
-    {from:1100, to:1187, name:"al-Burj (medieval tower)", state:"active", blurb:"Medieval masonry and an arched doorway in the old town. Whether this was the Crusaders' ‘Ramalie’ is queried.", known:"consensus", basis:"D. Pringle, Secular Buildings in the Crusader Kingdom of Jerusalem (1997), no. 183: ‘Ramallah (Ramalie?; including al-Burj)’."},
-    {from:1187, to:1516, name:"Rām Allāh (village of the Hebron endowment)", state:"active", blurb:"A farming village in 1307 and 1330; empty by the 1520s.", basis:"Ḥaram document 110 (1307), via Rapoport (2025)."},
+    {from:1300, to:1516, name:"Rām Allāh (village of the Hebron endowment)", state:"active", blurb:"A farming village in 1307 and 1330; empty by the 1520s.", basis:"Ḥaram document 110 (1307), via Rapoport (2025)."},
     {from:1516, to:1917, name:"Rām Allāh (village)", state:"active", blurb:"Empty farmland in the 1520s, a small Muslim village in the 1530s, a mainly Christian village from the later 16th century.", basis:"Hammoudeh, Jerusalem Quarterly 59 (2014); Survey of Western Palestine, Memoirs III, p. 13."},
     ...perPeriod(1917, 2027, {name:"Old town of Ramallah (Rām Allāh al-Taḥtā)", state:"active", blurb:"The old village core of stone houses.", basis:"General knowledge."})
   ]},
@@ -120,8 +118,7 @@ const SITES = [
 ];
 
 const CITY_NAMES = [
-  {from:1100, to:1187, name:"(Ramalie?)"},
-  {from:1187, to:2027, name:"Ramallah · Rām Allāh"}
+  {from:1300, to:2027, name:"Ramallah · Rām Allāh"}
 ];
 
 // Rough ovals, to replace with proper outlines.
@@ -136,7 +133,7 @@ const NAMES = [
   {form:"Râm-Allah", lang:"English", when:"1883", quote:"Râm-Allah (M g).—A large Christian village", rtl:"", where:"Survey of Western Palestine, Memoirs III, p. 13."},
   {form:"רמאללה Ramallah", lang:"Hebrew", when:"Modern", anchor:"Hebrew usage of the Arabic name: ‘רמאללה’ in the title of Boris Carmi's photograph of June 1967 (National Library of Israel)."}
 ];
-const NAME_MORE = ["Al-Bireh, the town joined to Ramallah on the east, is the older place.", "A charter of 7 March 1186 is often quoted for Crusader Ramallah, but it speaks of a village ‘prope viam regalem, qua vaditur Ramelie’, ‘near the royal road by which one travels to Ramleh’: the village is not named, and Ramelie is Ramla."];
+const NAME_MORE = ["Al-Bireh, the town joined to Ramallah on the east, is the older place.", "A medieval building called al-Burj in the old town is listed by D. Pringle (Secular Buildings in the Crusader Kingdom of Jerusalem, 1997, no. 183, p. 90). It is left off the map until his page has been read and the building placed and pictured (Zev, 16 Dec 2026).", "A charter of 7 March 1186 is often quoted for Crusader Ramallah, but it speaks of a village ‘prope viam regalem, qua vaditur Ramelie’, ‘near the royal road by which one travels to Ramleh’: the village is not named, and Ramelie is Ramla."];
 const NAME_ALT = "No certain meaning. Rām is a word for a height, so ‘the height of God’ is the usual explanation; some link the place to biblical Ramah, but this is not accepted.";
 
 ATLAS.addCity({
