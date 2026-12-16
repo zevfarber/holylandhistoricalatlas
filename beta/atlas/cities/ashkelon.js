@@ -4,6 +4,7 @@
 // The place moved: ancient Ashkelon is the great mound on the shore (now a national park). After its destruction in 1270
 // the people of the area lived in al-Majdal, 4 km inland, and in al-Jura beside the ruins. Both were emptied in 1948–50
 // (two stops: "1948" for al-Jura and the war, "1950" for the transfer of al-Majdal's remaining people to Gaza).
+// 16 Dec removal audit: new stops 1153 (Muslims leave for Egypt under the surrender terms) and 1191 (Saladin razes the city). Brief ashkelon-2.
 // Modern Ashkelon grew from Majdal (renamed Migdal Gad, then Ashkelon) and the new quarters toward the sea.
 (function(){
 
@@ -16,7 +17,10 @@ const STOPS = [
   {name:"Hellenistic and Roman", from:-332, to:390, ruler:"The Ptolemies and Seleucids, a free city from 104 BCE, then Rome", tint:"#b7c8c0", note:"A Greek-speaking city that keeps its independence from the Hasmonean kingdom and becomes a free city in 104 BCE. Herod, by some accounts born here, builds in it. Under Rome it is a rich city with a council house and theatre."},
   {name:"Byzantine", from:390, to:640, ruler:"The Eastern Roman (Byzantine) Empire", tint:"#c5b1d8", note:"A Christian city with a bishop, churches and a large Jewish and Samaritan community; Ashkelon wine is shipped across the Mediterranean."},
   {name:"Early Islamic and Fatimid", from:640, to:1153, ruler:"The caliphates (Rashidun, Umayyad, Abbasid), then the Fatimids", tint:"#c9d6a6", note:"ʿAsqalān comes under Muslim rule in the 640s. Under the Fatimids it is a walled frontier fortress, the last one on the coast to hold out against the Crusaders, and a shrine holds the head of al-Husayn."},
-  {name:"Crusader and Ayyubid", from:1153, to:1270, ruler:"The Kingdom of Jerusalem, Saladin, Richard I, then the Ayyubids and Mamluks", tint:"#d6b8a8", note:"The Crusaders take the city in 1153. Saladin retakes it in 1187 and pulls down its walls in 1191; Richard I rebuilds them and they are razed again by treaty. In 1270 (or 1269) the Mamluk sultan Baybars has what is left of the walls destroyed so no army can use them."},
+  {name:"1153", from:1153, to:1154, exact:true, ruler:"The Kingdom of Jerusalem", tint:"#d6c2a0", note:"After a long siege the Crusaders take Ascalon on 12 August 1153. Its Muslim people are allowed to leave with their families and go to Egypt."},
+  {name:"Crusader and Ayyubid", from:1154, to:1191, ruler:"The Kingdom of Jerusalem, then Saladin (from 1187)", tint:"#d6b8a8", note:"A Crusader city until Saladin retakes it in 1187."},
+  {name:"1191", from:1191, to:1192, exact:true, ruler:"Saladin (the Ayyubids)", tint:"#d6c2a0", note:"Unable to hold Ascalon against Richard I, Saladin has the city torn down in September 1191, and its people leave. How many left, and where they went, is to anchor."},
+  {name:"Ruined walls", from:1192, to:1270, ruler:"Richard I, the Ayyubids, the Crusaders again (1240s), then the Mamluks", tint:"#d6b8a8", note:"Richard I rebuilds the walls and they are razed again by treaty (1192). In 1270 (or 1269) the Mamluk sultan Baybars has what is left of the walls destroyed so no army can use them."},
   {name:"Ruins, villages around", from:1270, to:1917, ruler:"The Mamluks, then the Ottoman Empire (from 1516)", tint:"#cdb8a2", note:"The walled city is never rebuilt. Life moves to al-Majdal, a market town of weavers 4 km inland, and to al-Jura, a fishing and farming village at the edge of the ruins. Stone from the ruins is taken for building."},
   {name:"British", from:1917, to:1948, ruler:"British military rule, then the British Mandate (Gaza district)", tint:"#d8b4b4", note:"Al-Majdal is a district town of some 10,000 people, known for its weaving; al-Jura has about 2,400. The British dig at Ashkelon in 1920–22."},
   {name:"1948", from:1948, to:1949, exact:true, ruler:"War: Egyptian forces, then Israel", tint:"#d6c2a0", note:"The Egyptian army holds al-Majdal from May 1948. When it withdraws, Israeli forces take al-Jura and al-Majdal on 4–5 November 1948. The people of al-Jura and most of al-Majdal's are gone, to Gaza; some 2,000–3,000 remain in Majdal. How and why they left is told differently."},
@@ -96,6 +100,7 @@ const PERIOD_ANCHORS = [
    where:"Al-Muqaddasī, Aḥsan al-taqāsīm (about 985), ed. de Goeje (1877), p. 174.",
    more:["An inscription of the caliph al-Mahdi of 155 AH (772) from Ashkelon (Clermont-Ganneau 1887; not yet read)."],
    alt:""},
+  null,
   {site:"tel", status:"draft",
    claim:"The Crusaders took Ascalon on 12 August 1153 and let its people leave with their families. Saladin retook it in 1187 and in 1191, unable to hold it against Richard I, had it torn down; the walls were rebuilt and razed again, and in 1270 Baybars demolished what was left.",
    quote:"Capta est ergo praedicta civitas, anno ab incarnatione Domini millesimo centesimo quinquagesimo [tertio] … mense Augusto, die mensis duodecima",
@@ -106,6 +111,8 @@ const PERIOD_ANCHORS = [
      where:"Al-Dhahabī, Tārīkh al-Islām, ed. Tadmurī, vol. 49, p. 52, under 669 AH (1270; another source puts it under 668, i.e. 1269)."}],
    more:["Saladin on dismantling it in 1191: ‘I take God to witness I would rather lose all my children than cast down a single stone from the walls, but God wills it’ (Bahāʾ al-Dīn, trans. Conder, 1897, p. 296).", "Al-Maqrīzī (al-Sulūk I, p. 219): ‘There was an outcry and weeping among the people … It had been one of the best-built of cities, with the strongest walls’."],
    alt:""},
+  null,
+  null,
   {site:"majdal", status:"draft",
    claim:"The walled city was never rebuilt. Life moved to al-Majdal, a market town inland that became the district's capital, and to al-Jūra, a village beside the ruins, whose people farmed the orchards inside the old walls.",
    quote:"Mejdel … This is the most important modern place in the district, of which it is the capital. It is a market town, and said to contain 1,500 inhabitants. There is a small mosque, with a minaret, and a bazaar in the town.",
