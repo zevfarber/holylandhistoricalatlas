@@ -3,6 +3,7 @@
 // 15 Dec 2026: anchors applied from Grok's report (holylandatlas-research/reports/lod/), written through the xAI API as a test:
 // no page scans, so quotes are as Grok saw them on the web pages named and are still to check on the printed page.
 // Never fill quotes in from memory. Ottoman stop: nothing quotable found yet (left unanchored).
+// 16 Dec removal audit: new stop 43 BCE (Cassius sells the people of Lydda; Antony frees them). Cestius 66 CE burning and Vespasian 68 CE stay on the Roman card. Brief lod-2.
 // The town has stayed in one place; the ancient mound (Tel Lod) lies under its north-east. July 1948 has its own contested stop.
 (function(){
 
@@ -13,7 +14,9 @@ const STOPS = [
   {name:"Canaanite", from:-1500, to:-1000, ruler:"Canaanite towns under Egyptian rule", tint:"#e6d3b0", note:"A settlement stands on the mound of Tel Lod in the Late Bronze Age: its pottery, of about 1300 BCE, has been found there. Lod is usually recognised in the list of towns of Pharaoh Thutmose III (15th century BCE), though the reading is not certain."},
   {name:"Iron Age and Persian", from:-1000, to:-332, ruler:"Israel and Judah, then Assyria, Babylon and the Persian Empire", tint:"#cba3b3", note:"The Bible counts Lod among the towns of Benjamin, and ‘the children of Lod, Hadid, and Ono’ among those who returned from Babylon."},
   {name:"Hellenistic", from:-332, to:-63, ruler:"The Ptolemies and Seleucids, then the Hasmoneans (from 145 BCE)", tint:"#b7c8c0", note:"Lydda is a district of Samaria until the Seleucid king Demetrius II adds it to Judea in 145 BCE."},
-  {name:"Roman", from:-63, to:330, ruler:"Rome (Herod, then the province of Judaea / Syria Palaestina)", tint:"#c5b1d8", note:"Lydda is the head of one of Judea's districts and, after 70 CE, a seat of rabbinic learning. By 207/8 CE it is a Roman city, striking coins as Diospolis. A large mosaic floor of about 300 CE was found here."},
+  {name:"Roman (Hyrcanus II)", from:-63, to:-43, ruler:"Rome, through the high priest Hyrcanus II", tint:"#c5b1d8", note:"After Pompey's conquest Lydda stays a Jewish district town under Rome's client, the high priest Hyrcanus II."},
+  {name:"43 BCE", from:-43, to:-42, ruler:"Rome (Cassius)", tint:"#d6c2a0", note:"The Roman general Cassius, raising money for the civil war, has the people of Lydda and of three other Judean towns sold as slaves when the tribute is not paid in full. After Cassius' defeat Mark Antony orders them set free and returned. Josephus tells it; the wording is to anchor."},
+  {name:"Roman", from:-42, to:330, ruler:"Rome (Herod, then the province of Judaea / Syria Palaestina)", tint:"#c5b1d8", note:"Lydda is the head of one of Judea's districts and, after 70 CE, a seat of rabbinic learning. By 207/8 CE it is a Roman city, striking coins as Diospolis. A large mosaic floor of about 300 CE was found here."},
   {name:"Byzantine", from:330, to:636, ruler:"The Eastern Roman (Byzantine) Empire", tint:"#d4bfd8", note:"Diospolis is the city of Saint George: about 530 a pilgrim's guide says he was martyred here and that his body lies here. A synod of bishops meets here in the early 5th century and clears the monk Pelagius."},
   {name:"Early Islamic", from:636, to:1099, ruler:"The caliphates (Rashidun, Umayyad, Abbasid, Fatimid)", tint:"#c9d6a6", note:"Al-Ludd is overshadowed by the new capital, Ramla, founded a mile away in the early 8th century. About 985 al-Muqaddasi finds a great mosque here and the ‘wonderful church’ of Saint George."},
   {name:"Crusader to Mamluk", from:1099, to:1516, ruler:"The Kingdom of Jerusalem, then the Ayyubids and Mamluks", tint:"#d6b8a8", note:"The Crusaders make Lydda, the town of Saint George, a bishop's seat. Under the Mamluks, Sultan Baybars builds the bridge of Jisr Jindas north of the town in 1273; its inscription still stands."},
@@ -56,6 +59,8 @@ const PERIOD_ANCHORS = [
    trans:"We have confirmed as their possession both the territory of Judea and the three districts of Aphairema and Lydda and Rathamin; the latter … were added to Judea from Samaria.", transNote:"NRSV",
    where:"1 Maccabees 11:34: a letter of King Demetrius II, dated in the chapter to year 167 of the Seleucid era (145 BCE).",
    more:[], alt:""},
+  null,
+  null,
   {site:"town", status:"draft",
    photo:{src:FP+"Lod_Mosaic_19.jpg?width=960", caption:"The Lod mosaic, a Roman floor of about 300 CE found in 1996.", credit:"Talmoryair, CC BY-SA 4.0, via Wikimedia Commons", href:C+"Lod_Mosaic_19.jpg"},
    claim:"Lydda headed one of the districts of Judea on the eve of the revolt of 66 CE, and by 207/8 was a Roman city named Diospolis.",
