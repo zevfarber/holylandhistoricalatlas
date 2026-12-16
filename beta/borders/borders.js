@@ -6302,7 +6302,7 @@ window.BORDERS = { eras:[
           kind:"unit",
           color:"#6f9a54",
           edge:"soft",
-          ring:[[34.88,32.6],[35.05,32.75],[35.35,32.62],[35.4,32.45],[35.1,32.4],[34.9,32.3]],
+          ring:[[34.88,32.6],[35.05,32.75],[35.35,32.62],[35.62,32.65],[35.55,32.35],[35.4,32.45],[35.1,32.4],[34.9,32.3]],
           label:{ at:[35.15,32.55],
             text:"Sanjak of Lajjun" },
           title:"Sanjak of Lajjun",
@@ -6311,7 +6311,7 @@ window.BORDERS = { eras:[
               by:"name as used in modern scholarship (the register's own wording not yet seen)" }
           ],
           status:"consensus",
-          shape:"The Jezreel valley and Carmel, named for its seat at al-Lajjūn (Legio). Approximate.",
+          shape:"The Jezreel valley, Carmel and the Baysān (Beisan) valley down to the Jordan, named for its seat at al-Lajjūn (Legio). Approximate. The register of 1596 puts villages of the Baysān area (e.g. Kawkab al-Hawa) in the nahiya of Shafa of this district (Hütteroth and Abdulfattah 1977, p. 157); Baysān's own entry is still to check.",
           anchors:[],
           more:"Read more: W.-D. Hütteroth & K. Abdulfattah, Historical Geography of Palestine, Transjordan and Southern Syria in the Late 16th Century (1977); A. Cohen & B. Lewis, Population and Revenue in the Towns of Palestine in the Sixteenth Century (1978).",
           future:"Wanted: the Ottoman tax registers (tahrir defterleri) or a kanunname naming this sanjak, in an open copy." },
