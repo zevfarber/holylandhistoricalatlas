@@ -2,17 +2,19 @@
 // pass, automatic pipeline; from the borders map, twinning, 13 Dec). Bar for each period (Zev, 7 Dec): the place was in
 // use then, where, and under whom. Consensus / general-knowledge labels, no anchors yet (briefs/timna.md). Contested: who
 // ran the 11th–10th-century BCE copper industry (an Edomite or nomadic polity vs ties to Israel/Judah); each view with who
-// holds it. No removal stop is known; the brief asks.
+// holds it. No removal stop is known; the brief asks. 16 Dec: anchors applied from the ChatGPT report reports/timna-routine
+// (6/7; quotes as reported, to check). Mine 1958–1984 (closed 1976–80), park 1982/84.
 (function(){
+const FP = "https://commons.wikimedia.org/wiki/Special:FilePath/", C = "https://commons.wikimedia.org/wiki/File:";
 
 const STOPS = [
-  {name:"Early mining", from:-4500, to:-1300, ruler:"Local desert peoples", tint:"#e0c9a0", note:"Copper is mined and smelted in the Timna valley on a small scale from the Chalcolithic period on (dates to anchor)."},
+  {name:"Early mining", from:-4500, to:-1300, ruler:"Local desert peoples", tint:"#e0c9a0", note:"Copper is probably smelted at Timna in the 5th millennium BCE, and mined from shafts by the 4th. Work goes on, on a small scale, through the Bronze Age."},
   {name:"Egyptian mines", from:-1300, to:-1150, ruler:"New Kingdom Egypt, with local workers", tint:"#e5c686", note:"Egyptian expeditions work the mines with local people. A small shrine of the goddess Hathor stands at the foot of the great sandstone pillars. Later, local people reuse the shrine; a copper snake is found in it (to anchor)."},
   {name:"Iron Age copper industry", from:-1150, to:-850, ruler:"Contested: an Edomite or nomadic polity, or ties to Israel and Judah", tint:"#cba3b3", note:"Large-scale smelting at sites such as ‘Slaves' Hill’, dated by radiocarbon mainly to the 11th–10th centuries BCE. Who ran it is debated: an early Edomite or nomadic polity, or a link with the kingdom of David and Solomon. Each view will be given with who holds it."},
-  {name:"Later use", from:-850, to:1949, ruler:"Edom, Nabataeans, Rome, Byzantium, the caliphates, Mamluks, Ottomans, then the British Mandate", tint:"#cdb8a2", note:"Little activity for long stretches. Roman and early Islamic copper working in the area is reported (to anchor). Bedouin graze the ʿArava."},
-  {name:"Israel", from:1949, to:1955, exactFrom:true, ruler:"Israel", tint:"#b4c6e0", note:"Israeli forces reach the southern ʿArava in March 1949. The valley becomes part of Israel."},
-  {name:"Timna copper mine", from:1955, to:1980, ruler:"Israel", tint:"#b4c6e0", note:"A modern copper mine works the valley from the 1950s (dates of opening and closing to anchor). Beno Rothenberg's surveys and digs (from 1959) uncover the ancient mines and the Hathor shrine."},
-  {name:"Timna Park", from:1980, to:2026, ruler:"Israel", tint:"#a9c4b0", note:"The valley is a park around the ancient mines, the pillars and the shrine. Excavations of the Iron Age smelting sites go on (Central Timna Valley Project, from 2013)."}
+  {name:"Later use", from:-850, to:1949, ruler:"Edom, Nabataeans, Rome, Byzantium, the caliphates, Mamluks, Ottomans, then the British Mandate", tint:"#cdb8a2", note:"Little activity for long stretches. Roman-period camps; copper is smelted again in the early Islamic period, mainly at Beʾer Ora just south. Bedouin graze the ʿArava."},
+  {name:"Israel", from:1949, to:1958, exactFrom:true, ruler:"Israel", tint:"#b4c6e0", note:"Israeli forces reach the southern ʿArava in March 1949. The valley becomes part of Israel."},
+  {name:"Timna copper mine", from:1958, to:1984, ruler:"Israel", tint:"#b4c6e0", note:"The state copper mine works the valley from 1958; it stops in April 1976, restarts in October 1980 and mostly closes in February 1984. Beno Rothenberg's surveys and digs (from 1959) uncover the ancient mines and the Hathor shrine."},
+  {name:"Timna Park", from:1984, to:2026, ruler:"Israel", tint:"#a9c4b0", note:"The park, founded in 1982 and dedicated in 1984, surrounds the ancient mines, the pillars and the shrine. Excavations of the Iron Age smelting sites go on (Central Timna Valley Project, from 2012; first dig 2013)."}
 ];
 
 function perPeriod(from, to, f){
@@ -25,7 +27,54 @@ function perPeriod(from, to, f){
   });
 }
 
-const PERIOD_ANCHORS = STOPS.map(() => null);
+const PERIOD_ANCHORS = [
+  {site:"valley", status:"draft",
+   claim:"Copper was probably worked at Timna in the 5th millennium BCE. By the first half of the 4th millennium miners were digging shafts for ore.",
+   quote:"OxA-7632 originates from this stove.",
+   where:"B. Rothenberg, comment on sample OxA-7632 (charcoal, 5485 ± 45 BP, calibrated 4430–4250 BCE) from a cooking installation at Site 39a, beside a workshop with ‘crushing tools, copper ore and crushed smelting slag’; a smelting furnace stood on the hilltop above (39b). C. Bronk Ramsey et al., Archaeometry 44 (2002), Datelist 31; calibration in U. Avner, ‘Egyptian Timna – Reconsidered’, p. 145, table 1 no. 4.",
+   also:[{quote:"during the first half of the fourth millennium BCE at the latest",
+     where:"E. Ben-Yosef, ‘The Central Timna Valley Project: Research Design and Preliminary Results’, in Mining for Ancient Copper (2018), pp. 28–63 (figs. 3.30–3.33): the shaft at Merkavot 2, dated by optically stimulated luminescence."}],
+   more:["Rothenberg (Arx 2–3, 1996–97, p. 10) dated Site F2 to the Late Pottery Neolithic. Archaeomagnetic dating puts it at ‘not older than the second millennium and most probably between the 13th and 11th centuries BCE’ (Ben-Yosef et al., Archaeometry 52, 2010, pp. 1110–1121): F2 is not Neolithic.", "Site 39b: archaeomagnetic results ‘provide additional support for Rothenberg's early Chalcolithic dating, although they do not decisively prove it’ (Ben-Yosef et al., J. Archaeological Science 2008, §6.1).", "A 7th-millennium date from a mine (Bonn-2538) rests on a personal communication and is not used here (Avner, p. 145 and p. 134 n. 168)."],
+   alt:""},
+  {site:"pillars", status:"draft",
+   photo:{src:FP+"Timna_Timna-Tal_Hathor-Tempel_1.JPG?width=960", caption:"The Hathor shrine at the foot of the pillars, as conserved today.", credit:"Zairon, 2014, CC BY-SA 4.0, via Wikimedia Commons (as reported; to check)", href:C+"Timna_Timna-Tal_Hathor-Tempel_1.JPG"},
+   claim:"In the 13th and 12th centuries BCE Egyptian expeditions worked Timna's copper with local people. Their shrine of Hathor at the foot of the pillars held objects naming pharaohs from Seti I to Ramesses V, painted ‘Midianite’ pottery from north-west Arabia, and a small copper snake.",
+   quote:"The name of Ramesses V occurs on three bracelet fragments at Timna",
+   where:"Journal of the Society for the Study of Egyptian Antiquities 33 (2006), pp. 183–185, nn. 94–103, 112, citing B. Rothenberg (ed.), The Egyptian Mining Temple at Timna (1988), p. 122, figs. 35:2–3, 36:3. Others: Ramesses II (relief, pp. 115–116), Merneptah, Twosret, Ramesses III (also a rock relief above the shrine), Ramesses IV; Seti I on a faience ring-base (U. Avner, pp. 113–116). Rothenberg's volumes themselves not yet read.",
+   more:["‘Midianite’ pottery, better ‘Qurayyah Painted Ware’, is about a fifth of the shrine's pottery (Avner, pp. 135–136, citing Rothenberg 1988, p. 92). The ‘small, beautiful copper serpent’: Rothenberg 1972, pp. 127, 152; 1988, p. 147; its exact findspot is given two ways (Avner, p. 109).", "Much of the smelting once dated to the Egyptian period is later: Site 30 dates mainly to the 11th–9th centuries BCE (Avner, p. 134; Central Timna Valley Project)."],
+   alt:"Who began the Egyptian works: Rothenberg's reading suggests Seti I; Avner prefers Ramesses II, doubts the Seti II reading, and gives about 1280–1145 BCE with a possible break about 1200–1180 (U. Avner, ‘Egyptian Timna – Reconsidered’, pp. 108–134)."},
+  null,
+  {site:"valley", status:"draft",
+   claim:"After the Iron Age the valley saw little work for long stretches. Roman-period camps are known, and copper was smelted again in the early Islamic period, especially at Beʾer Ora just to the south. Bedouin grazed the ʿArava; a local legend made Timna an ancient seaport.",
+   quote:"These furnaces were C14-dated, calibrated date AD 640 (Vogel CSIR Pretoria Pta4117), the Early Islamic period",
+   where:"B. Rothenberg, Arx 2–3 (1996–97), p. 33, §8, on the smelting furnaces of Beʾer Ora (Site 28). Other dates: Pta-6158, 648–672 CE; in Timna itself, Site 2, GrN-4381, 640–720 CE (Avner, pp. 145–146, table 1).",
+   also:[{quote:"At Mene'iyeh, so the tale ran, was an ancient seaport",
+     where:"N. Glueck, The Other Side of the Jordan (1940), p. 90: a local tradition about the valley's ruins, not evidence that the sea reached Timna. A. Musil recorded the same name and tradition in 1902 (Arabia Petraea, 1908, p. 187, as cited by E. Ben-Yosef, 2010, p. 130)."}],
+   more:["Rothenberg, Arx 2–3, p. 30: ‘camping sites and temporary structures accompanied by Roman as well as Early Islamic pottery’. Large Roman copper production is not shown.", "The Aheiwat, ʿUmran and Saʿidiyin had grazing grounds in the ʿArava (University of Manchester, Wadi Arabah Project). Which tribe used Timna itself is not documented."],
+   alt:""},
+  {site:"valley", status:"draft",
+   claim:"In Operation Uvda Israeli forces crossed the southern ʿArava; on 10 March 1949 they reached the Gulf at Umm Rashrash (Eilat), and the Timna valley came under Israel.",
+   quote:"מגישות חטיבת הנגב – פלמ\"ח וחטיבת גולני את מפרץ אילת למדינת ישראל.", rtl:"he",
+   trans:"The Negev (Palmach) Brigade and the Golani Brigade present the Gulf of Eilat to the State of Israel", transNote:"translation from the research pass",
+   where:"Telegram from Golani's 12th battalion signal office to Southern Front, 10 March 1949, 16:00: ‘אילת (אום-רשרש). ט' באדר תש\"ט. 10 במרץ 1949’, as transcribed in the Signal Corps commemoration association's historical compilation (March 2014), p. 22. The day troops passed Timna itself is not recorded.",
+   alt:""},
+  {site:"valley", status:"draft",
+   claim:"The state mining company built a mine and plant from 1956. Mining began in 1958, and the plant ran from April 1959. Work stopped in April 1976, resumed on 6 October 1980, and mostly ended in February 1984.",
+   quote:"המפעל חידש את פעילותו ב-6.10.80 ומרביתה הופסקה בפברואר 1984.", rtl:"he",
+   trans:"The plant resumed its operations on 6 October 1980, and most of them were stopped in February 1984", transNote:"translation from the research pass",
+   where:"Israel State Comptroller, report on Timna Copper Mines Ltd. (מכרות נחושת תמנע בע\"מ), 1 July 1985, §§1–3; also ‘העבודה במפעל נפסקה באפריל 1976’ (‘work at the plant stopped in April 1976’).",
+   also:[{quote:"Open pit and underground mining began in 1958.",
+     where:"Y. Bartura and U. Würzburger, ‘The Timna Copper Deposit’, in Gisements stratiformes et provinces cuprifères (Liège, 1974), p. 277."}],
+   more:["Beno Rothenberg's surveys of the ancient mines began in 1959.", "Later plans to mine again (Arava Mines, from about 2013) had not reached production: in 2023 the Ministry of Energy said the company held a certificate of discovery and its request for a mining right would be examined after all approvals."],
+   alt:""},
+  {site:"valley", status:"draft",
+   claim:"Timna Park was founded in 1982 by the Hevel Eilot Regional Council, the Jewish National Fund and the Eilat Foreshore Development Company, and dedicated in 1984. Tel Aviv University's Central Timna Valley Project began in 2012 and first dug in February 2013.",
+   quote:"On Saturday, standing with the other members of the mission, Chudnow dedicated the Timna Mines Park.",
+   where:"Jewish Telegraphic Agency, ‘No Desert Mirage: Timna Mines Park Dedicated’, 31 May 1984. Founding in 1982: Israeli Institute of Archaeology, Timna (Hebrew), p. 1.",
+   also:[{quote:"The first season of the Central Timna Valley Project (CTV), directed by Dr. Erez Ben-Yosef, was carried out in February 2013.",
+     where:"C. Smitheram et al., ‘The Central Timna Valley Project (CTV) 2013’, poster, p. 1 (Tel Aviv University)."}],
+   alt:""}
+];
 
 const SITES = [
   {id:"pillars", at:[34.9620, 29.7740], side:"right", phases:[
@@ -38,8 +87,8 @@ const SITES = [
   ]},
   {id:"valley", at:[34.9450, 29.7980], side:"right", phases:[
     ...perPeriod(-4500, -1300, {name:"Early mines", state:"active", blurb:"Shafts and smelting sites across the valley. Area only.", known:"consensus", basis:"B. Rothenberg's surveys (to cite)."}),
-    ...perPeriod(1955, 1980, {name:"Timna copper mine", state:"active", blurb:"The modern mine and its works. Position approximate.", known:"general", basis:"General knowledge; to anchor."}),
-    ...perPeriod(1980, 2027, {name:"Timna Park", state:"active", blurb:"The park around the ancient mines.", known:"general", basis:"General knowledge; to anchor."})
+    ...perPeriod(1958, 1984, {name:"Timna copper mine", state:"active", blurb:"The modern mine and its works (1958–1976, 1980–1984). Position approximate."}),
+    ...perPeriod(1984, 2027, {name:"Timna Park", state:"active", blurb:"The park around the ancient mines (founded 1982)."})
   ]}
 ];
 
@@ -50,10 +99,10 @@ const CITY_NAMES = [
 const EXTENTS = [];
 
 const NAMES = [
-  {form:"תִּמְנָע Timnaʿ", lang:"Biblical Hebrew (a chief of Edom)", when:"Iron Age texts", anchor:"Genesis 36:40 (to quote). The valley's modern Hebrew name is taken from it."},
-  {form:"وادي منيعية Wādī Manaʿiyya", lang:"Arabic", when:"Modern", anchor:"Survey maps (to anchor)."}
+  {form:"תמנע Timnaʿ", lang:"Biblical Hebrew (a chief of Edom)", when:"Iron Age texts", anchor:"Genesis 36:40: ‘אַלּוּף תִּמְנָע אַלּוּף עַלְוָה, אַלּוּף יְתֵת’ (‘Chief Timna, Chief Alvah, Chief Jetheth’), among the chiefs of Esau (Edom, 36:43). In 36:12 Timna is the concubine of Eliphaz. The valley's Hebrew name was given about 1950 by Israel's Negev names committee (the decision itself not yet read)."},
+  {form:"Wadi Mene'iyeh (Arabic script to check)", lang:"Arabic", when:"Ottoman to 1950", anchor:"‘al-Meneijje’ (A. Musil, 1902); ‘Mene'iyeh’ (N. Glueck, The Other Side of the Jordan, 1940, p. 90). The Arabic spelling and the British survey map's label not yet seen."}
 ];
-const NAME_MORE = ["The Hebrew name Timna was given to the valley in modern times after Timna, an Edomite chief and clan in Genesis 36. The ancient name of the mines is not known (to check)."];
+const NAME_MORE = ["The Hebrew name Timna was given about 1950, when Israel's names committee renamed the Negev (the Hebrew 1:250,000 map of the Negev was printed in August 1950: M. Azaryahu and A. Golan, pp. 186–187). Whether it meant the chief (Gen 36:40) or Eliphaz's concubine (Gen 36:12) is not known; Kibbutz Elifaz stands at the park's entrance. The ancient name of the mines is not known."];
 const NAME_ALT = "‘King Solomon's Mines’ and ‘Solomon's Pillars’ are modern popular names.";
 
 ATLAS.addCity({
