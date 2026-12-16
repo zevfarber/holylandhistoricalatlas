@@ -46,7 +46,7 @@ function cityAt(c, y){
 // Regions for the side list, from where the city lies.
 const REGIONS = ["Galilee and the north", "Coast and lowlands", "Hill country", "Jordan valley", "South and Negev", "East of the Jordan", "Lebanon and Syria"];
 function regionOf(c){
-  const [x, y] = c.center;
+  const [x, y] = (c.mapAt || c.center);
   if (y >= 33.1 && (x < 35.45 || x > 35.8)) return REGIONS[6];
   if (x > 35.8) return REGIONS[5];
   if (y < 31.45) return REGIONS[4];
@@ -76,7 +76,7 @@ function compute(){
   now = CITY.map(c => {
     const at = cityAt(c, y); if (!at) return null;
     at.main = main.includes(c.id) || at.event;
-    at.dup = named.some(([x, yy]) => Math.abs(x - c.center[0]) < 0.12 && Math.abs(yy - c.center[1]) < 0.12);
+    at.dup = named.some(([x, yy]) => Math.abs(x - (c.mapAt || c.center)[0]) < 0.12 && Math.abs(yy - (c.mapAt || c.center)[1]) < 0.12);
     return {c, at};
   }).filter(Boolean);
 }
@@ -90,7 +90,7 @@ function makeMarkers(){
     d.addEventListener("click", go);
     d.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " "){ ev.preventDefault(); go(ev); } });
     const w = mk("div"); w.appendChild(d);
-    new maplibregl.Marker({element: w, anchor: "center"}).setLngLat(c.center).addTo(map);
+    new maplibregl.Marker({element: w, anchor: "center"}).setLngLat((c.mapAt || c.center)).addTo(map);
     marks[c.id] = d;
   });
 }
@@ -147,7 +147,7 @@ function sideList(){
       b.append(mk("span", "d"), mk("span", null, at.name));
       if (at.name !== c.name && !c.name.includes(at.name)) b.append(mk("small", null, "(" + c.name + ")"));
       b.addEventListener("click", () => {
-        map.flyTo({center: c.center, zoom: Math.max(map.getZoom(), at.ruin ? 9.4 : 8.6), speed: 0.9, essential: true});
+        map.flyTo({center: (c.mapAt || c.center), zoom: Math.max(map.getZoom(), at.ruin ? 9.4 : 8.6), speed: 0.9, essential: true});
         map.once("moveend", () => openCard(c));
       });
       li.append(b); ul.append(li);
@@ -171,7 +171,7 @@ function openCard(c){
   const b = mk("button", "enter", "Enter " + c.name + " →"); b.type = "button";
   b.addEventListener("click", () => enter(c, y));
   d.append(b);
-  popup = new maplibregl.Popup({className: "cpop", offset: 12, maxWidth: "280px", focusAfterOpen: true}).setLngLat(c.center).setDOMContent(d).addTo(map);
+  popup = new maplibregl.Popup({className: "cpop", offset: 12, maxWidth: "280px", focusAfterOpen: true}).setLngLat((c.mapAt || c.center)).setDOMContent(d).addTo(map);
 }
 
 // ---------- hooks called by engine.js ----------
@@ -197,7 +197,7 @@ function mapReady(){
 }
 function areaHook(f, d){
   if (f.kind !== "city" || !f.label) return;
-  const [x, y] = f.label.at, hit = now.find(n => Math.abs(x - n.c.center[0]) < 0.12 && Math.abs(y - n.c.center[1]) < 0.12);
+  const [x, y] = f.label.at, hit = now.find(n => Math.abs(x - (n.c.mapAt || n.c.center)[0]) < 0.12 && Math.abs(y - (n.c.mapAt || n.c.center)[1]) < 0.12);
   if (!hit) return;
   const b = mk("button", "debatebtn", "Enter " + hit.c.name + " in this period →"); b.type = "button";
   b.addEventListener("click", () => enter(hit.c, ERAS[eraIx]._y));
