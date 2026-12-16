@@ -7,6 +7,7 @@
 // from Roman times the city of Scythopolis spread over the valley below it; after the earthquake of 749 the town
 // shrank to the south, where the Crusader fort, the Ottoman saraya and the town of Baysān stood.
 // 1948 has its own contested stop, as for every community displaced in 1948 (Zev, 10 Dec).
+// 16 Dec removal audit: new stops c. 732 BCE (Assyrian conquest and deportations), c. 107 BCE (Hasmonean capture), 66 CE (Jews of Scythopolis killed). Brief beth-shean-3.
 (function(){
 const FP = "https://commons.wikimedia.org/wiki/Special:FilePath/", C = "https://commons.wikimedia.org/wiki/File:";
 
@@ -14,9 +15,14 @@ const STOPS = [
   {name:"Early towns",   from:-4500, to:-1450, ruler:"Villages and Canaanite towns, before Egypt", tint:"#e6d3b0", note:"People live on the mound from the Chalcolithic period on, with long gaps. In the Middle Bronze Age a Canaanite town stands on it, at the meeting of the Jezreel and Jordan valleys."},
   {name:"Egyptian rule", from:-1450, to:-1130, ruler:"New Kingdom Egypt", tint:"#d9c38f", note:"After Thutmose III's campaigns Beth-shean becomes a base of Egyptian rule in Canaan: a garrison, a governor's house, temples, and stelae of the pharaohs Seti I and Ramesses II."},
   {name:"Iron Age",      from:-1130, to:-732,  ruler:"Canaanite town, then the Kingdom of Israel", tint:"#cba3b3", note:"After the Egyptians leave, a Canaanite town, then a town of the northern Kingdom of Israel. The Bible tells that the Philistines hung Saul's body on its wall. The Assyrians burn it in 732 BCE."},
-  {name:"Assyrian–Persian", from:-732, to:-330, ruler:"Assyria, Babylon, then the Persian Empire", tint:"#c9c7a8", note:"After the Assyrian destruction the mound is almost empty for some four hundred years."},
-  {name:"Hellenistic",   from:-330,  to:-63,   ruler:"The Ptolemies, then the Seleucids; the Hasmoneans from about 107 BCE", tint:"#b9c79c", note:"A Greek city is founded here with a new name, Scythopolis (also called Nysa), fought over by the Ptolemaic and Seleucid kings."},
-  {name:"Roman",         from:-63,   to:324,   ruler:"Rome", tint:"#d8a898", note:"Rome rebuilds Scythopolis as the leading city of the Decapolis, the only one west of the Jordan. The city moves down from the mound into the valley: theatre, baths, colonnaded streets."},
+  {name:"c. 732 BCE", from:-732, to:-731, ruler:"Assyria", tint:"#d6c2a0", note:"Tiglath-pileser III of Assyria conquers the north of the kingdom of Israel, the Jezreel Valley and Galilee among it, and deports many of its people. Beth-shean is burned. How far its own people were taken is to anchor."},
+  {name:"Assyrian–Persian", from:-731, to:-330, ruler:"Assyria, Babylon, then the Persian Empire", tint:"#c9c7a8", note:"After the Assyrian destruction the mound is almost empty for some four hundred years."},
+  {name:"Hellenistic",   from:-330,  to:-107,  ruler:"The Ptolemies, then the Seleucids", tint:"#b9c79c", note:"A Greek city is founded here with a new name, Scythopolis (also called Nysa), fought over by the Ptolemaic and Seleucid kings."},
+  {name:"c. 107 BCE", from:-107, to:-106, ruler:"The Hasmoneans", tint:"#d6c2a0", note:"The Hasmonean princes take Scythopolis. The Greek city on Tel Iztabba is abandoned. A list of Jewish feast days written over a century later (Megillat Taanit) says the people of Beth-shean were exiled; how many left or were driven out is to anchor."},
+  {name:"Hasmonean",     from:-106,  to:-63,   ruler:"The Hasmonean kingdom", tint:"#b9c79c", note:"Scythopolis is a town of the Hasmonean kingdom until Pompey takes the region from the Hasmoneans in 63 BCE."},
+  {name:"Roman",         from:-63,   to:66,    ruler:"Rome", tint:"#d8a898", note:"Rome rebuilds Scythopolis as the leading city of the Decapolis, the only one west of the Jordan. The city moves down from the mound into the valley: theatre, baths, colonnaded streets."},
+  {name:"66 CE", from:66, to:67, exact:true, ruler:"Rome", tint:"#d6c2a0", note:"When the Jewish revolt breaks out, the Jews of Scythopolis are killed by their Gentile neighbours, as Josephus tells. The Jewish community of the city ends for a time. Numbers and wording are to anchor."},
+  {name:"Roman (after 66)", from:67, to:324, ruler:"Rome", tint:"#d8a898", note:"Scythopolis goes on as a Roman city of the Decapolis: theatre, baths, colonnaded streets."},
   {name:"Byzantine",     from:324,   to:635,   ruler:"Eastern Roman Empire (capital of Palaestina Secunda)", tint:"#c5b1d8", note:"Scythopolis is the capital of a province and one of the largest cities in the land: Christian, with Jewish and Samaritan communities and many churches."},
   {name:"Early Islamic", from:635,   to:749,   ruler:"The caliphs (Rashidun, then Umayyad), district of al-Urdunn", tint:"#b8cda8", note:"After the Arab conquest the city is Baysān. The Umayyad caliph Hishām rebuilds its market street. In 749 a great earthquake throws down the city."},
   {name:"Baysān",        from:749,   to:1517,  ruler:"The Abbasids and Fatimids, the Crusaders (1099–1187), the Ayyubids and the Mamluks", tint:"#cdb8a2", note:"The ruined city is not rebuilt. A smaller town of Baysān grows to the south of it, among palms and rice fields; the Crusaders build a small fort there."},
@@ -69,6 +75,7 @@ const PERIOD_ANCHORS = [
    more:["Pharaoh Shoshenq I (biblical Shishak) lists Beth-shean among the towns of his campaign of about 925 BCE (Karnak, Bubastite Portal; number to check).", "The Assyrian destruction of 732 BCE is the excavators' dating of the burnt layer (Mazar, to cite); no Assyrian text names Beth-shean.", "No Philistine remains have been found at Beth-shean; the excavators see a Canaanite town in the 11th century (to cite)."],
    alt:"How much of the story of Saul and of Solomon's district list is history is debated; some date the lists to the 8th century or later (to cite). The anchor here is that the Bible knows Beth-shean as a walled town of the north."},
   null,
+  null,
   {site:"iztabba", status:"draft",
    claim:"In the Hellenistic period a Greek city was founded here, called Scythopolis, ‘city of the Scythians’, and also Nysa. It changed hands in the wars of the Ptolemaic and Seleucid kings; the historian Polybius names it in the campaign of Antiochus III in 218 BCE. The Hasmoneans took it about 107 BCE.",
    quote:"ἡ δὲ Φιλοτερία κεῖται παρʼ αὐτὴν τὴν λίμνην, εἰς ἣν ὁ καλούμενος Ἰορδάνης ποταμὸς εἰσβάλλων ἐξίησι πάλιν εἰς τὰ πεδία τὰ περὶ τὴν Σκυθῶν πόλιν προσαγορευομένην.",
@@ -80,6 +87,8 @@ const PERIOD_ANCHORS = [
      where:"2 Maccabees 12:29–31 (Judah the Maccabee's campaign, about 163 BCE): a Jewish community living in Scythopolis."}],
    more:["The excavators place the Hellenistic city on Tel Iztabba, the hill north of the stream, and a temple on the old mound (N. Tsori; G. Mazor and R. Bar-Nathan; to cite with pages).", "Josephus: ‘Ἐπικράτης δὲ ὑπὸ φιλοχρηματίας τήν τε Σκυθόπολιν καὶ τὰ ἄλλα πρὸς ταύτῃ χωρία προύδωκε φανερῶς τοῖς Ἰουδαίοις’, ‘Epicrates, such a lover of money, openly betrayed Scythopolis and other places near it to the Jews’ (Antiquities 13.280, Whiston's English), in the war of John Hyrcanus' sons.", "The Seleucid town on Tel Iztabba was destroyed by the Hasmoneans ‘in spring/early summer 107 BC’ (O. Lichtenberger et al., Antiquity 96, 2022, pp. 1316–1323, open access).", "Why ‘Scythians’ is not known: Scythian soldiers settled here, or a memory of the Scythian raid of the 7th century BCE told by Herodotus (1.105), or a Greek form of the old name (to cite)."],
    alt:""},
+  null,
+  null,
   {site:"centre", status:"draft",
    photo:{src:FP+"Roman_theatre,_built_at_the_end_of_the_2nd_century_on_the_remains_of_a_1st_century_AD_theatre,_which_could_seat_about_7,000_spectators,_Scythopolis_(Beth-She'an),_Israel_(15769227562).jpg?width=960", caption:"The Roman theatre of Scythopolis, built at the end of the 2nd century CE over a theatre of the 1st century.", credit:"Carole Raddato, CC BY-SA 2.0, via Wikimedia Commons", href:C+"Roman_theatre,_built_at_the_end_of_the_2nd_century_on_the_remains_of_a_1st_century_AD_theatre,_which_could_seat_about_7,000_spectators,_Scythopolis_(Beth-She'an),_Israel_(15769227562).jpg"},
    claim:"After Pompey's conquest in 63 BCE Scythopolis was rebuilt as a free Greek city under Rome and became the leading city of the Decapolis, the league of ten cities, and the only one west of the Jordan. The city moved down from the mound into the valley below: theatre, baths, temples and colonnaded streets.",
@@ -88,6 +97,8 @@ const PERIOD_ANCHORS = [
    where:"Pliny the Elder, Natural History 5.74 (about 77 CE).",
    more:["The refounding under Gabinius (57–55 BCE): ‘καὶ ἀνεκτίσθησαν Σαμάρεια καὶ Ἄζωτος καὶ Σκυθόπολις’, ‘at which time were rebuilt Samaria, Ashdod, Scythopolis …’ (Josephus, Antiquities 14.88, Whiston).", "In 66 CE the Jews of Scythopolis sided with the city against the rebels and were then killed by their neighbours: ‘The number that was slain was above thirteen thousand, and then they plundered them of all that they had’ (Josephus, War 2.468, Whiston; Greek ‘ὑπὲρ μυρίους καὶ τρισχιλίους’).", "Coins name the city Nysa: a bronze of Nero, ‘ΝΕΡΩΝ ΚΛΑΥΔΙΟΣ ΚΑΙΣΑΡ ΣΕΒ’ / ‘ΝΥΣΑ, L ΡΛ’ (year 130 of the city's era, 66/67 CE): Bibliothèque nationale de France, RPC I 4834 (legend from the BnF record)."],
    alt:""},
+  null,
+  null,
   {site:"centre", status:"draft",
    photo:{src:FP+"Rehov_Synagogue_Mosaic.jpg?width=960", caption:"The mosaic inscription from the synagogue at Rehov, 5 km south of Beth-shean, 6th–7th century: the longest Hebrew inscription found in the land. It lists which fruits are forbidden in Beth-shean in the Sabbatical year, and where the city's bounds lie.", credit:"Talmoryair, CC BY-SA 3.0, via Wikimedia Commons (Israel Museum, Jerusalem)", href:C+"Rehov_Synagogue_Mosaic.jpg"},
    claim:"In the Byzantine period Scythopolis was the capital of the province of Palaestina Secunda and one of the largest cities of the land, mostly Christian, with Jewish and Samaritan communities. A Jewish legal inscription of the period names the city's gates and its bounds.",
@@ -188,8 +199,8 @@ const SITES = [
     ...perPeriod(1949, 2027, {name:"Tel Beth Shean (national park)", state:"ruin", blurb:"The excavated mound, part of Beit She'an National Park.", basis:"General knowledge."})
   ]},
   {id:"iztabba", at:IZTABBA, side:"right", phases:[
-    {from:-330, to:-63, name:"Nysa-Scythopolis (Tel Iztabba)", state:"active", blurb:"The Hellenistic city on the hill north of the stream; abandoned when the Hasmoneans took it, about 107 BCE. Position: Tel Iztabba.", known:"consensus", basis:"Excavations on Tel Iztabba (to cite)."},
-    ...perPeriod(-63, 2027, {name:"Tel Iztabba", state:"ruin", blurb:"The hill north of the stream: the Hellenistic city, then a cemetery and a monastery (Lady Mary, to check).", basis:"Excavation reports (to cite)."})
+    {from:-330, to:-106, name:"Nysa-Scythopolis (Tel Iztabba)", state:"active", blurb:"The Hellenistic city on the hill north of the stream; abandoned when the Hasmoneans took it, about 107 BCE. Position: Tel Iztabba.", known:"consensus", basis:"Excavations on Tel Iztabba (to cite)."},
+    ...perPeriod(-106, 2027, {name:"Tel Iztabba", state:"ruin", blurb:"The hill north of the stream: the Hellenistic city, then a cemetery and a monastery (Lady Mary, to check).", basis:"Excavation reports (to cite)."})
   ]},
   {id:"centre", at:CENTRE, side:"left", phases:[
     {from:-63, to:324, name:"Scythopolis", state:"active", blurb:"The Roman city in the valley below the mound: theatre, baths, temples, colonnaded streets. Position: the city centre in the national park."},
