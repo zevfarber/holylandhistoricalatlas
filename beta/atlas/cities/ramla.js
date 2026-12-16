@@ -4,11 +4,13 @@
 // (brief: holylandatlas-research/briefs/ramla.md). Never fill quotes in from memory.
 // Ramla is the one city in the land founded by the early Muslim rulers (c. 715), on sand 4 km south-west of Lydda.
 // The expulsion of July 1948 has its own contested stop.
+// 16 Dec removal audit: new exact stop 1099 (Muslim population flees before the First Crusade). Brief ramla-2 also asks about 1187 and Saladin's razing of 1191.
 (function(){
 
 const STOPS = [
   {name:"Umayyad to Fatimid", from:715, to:1099, ruler:"The Umayyad, Abbasid, then Fatimid caliphates (capital of the district of Filastin)", tint:"#c9d6a6", note:"About 715 the Umayyad prince Sulayman ibn ʿAbd al-Malik founds al-Ramla, ‘the sand’, as the capital of the district of Filastin, with a palace, the White Mosque and cisterns. It becomes the largest city in the land, until earthquakes (1033, 1068) and war weaken it."},
-  {name:"Crusader", from:1099, to:1187, ruler:"The Kingdom of Jerusalem (lordship of Ramla)", tint:"#d6b8a8", note:"The Crusaders take Ramla in 1099 without a fight; it is the seat of a lordship and a bishop. Their church of Saint John later becomes the town's Great Mosque."},
+  {name:"1099", from:1099, to:1100, exact:true, ruler:"The Fatimid caliphate, then the First Crusade", tint:"#d6c2a0", note:"As the army of the First Crusade comes up from the coast in June 1099, Ramla's Muslim people flee; the Crusaders find the town empty and take it without a fight. The chroniclers' words are to anchor."},
+  {name:"Crusader", from:1100, to:1187, ruler:"The Kingdom of Jerusalem (lordship of Ramla)", tint:"#d6b8a8", note:"Taken by the Crusaders in 1099, it is the seat of a lordship and a bishop. Their church of Saint John later becomes the town's Great Mosque."},
   {name:"Ayyubid and Mamluk", from:1187, to:1516, ruler:"The Ayyubids, then the Mamluks", tint:"#cfc59e", note:"Saladin retakes Ramla in 1187. Under the Mamluks it is a town on the post road from Cairo to Damascus; the White Tower, the minaret of the White Mosque, is built in 1318."},
   {name:"Ottoman", from:1516, to:1917, ruler:"The Ottoman Empire", tint:"#cdb8a2", note:"Ramla is a country town on the road from Jaffa to Jerusalem, with a Franciscan hospice for pilgrims, soap works and olive groves."},
   {name:"British", from:1917, to:1948, ruler:"British military rule, then the British Mandate", tint:"#d8b4b4", note:"Ramla is a district town of some 15,000 people in 1945, Muslims and Christians. A British war cemetery holds the dead of the First World War."},
@@ -26,7 +28,7 @@ function perPeriod(from, to, f){
   });
 }
 
-const PERIOD_ANCHORS = STOPS.map(() => null);
+const PERIOD_ANCHORS = STOPS.map(() => null, null);
 
 const SITES = [
   {id:"white", at:[34.8660, 31.9270], side:"left", phases:[
