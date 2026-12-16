@@ -282,6 +282,10 @@ ul.ev{margin:4px 0 0;padding-left:18px;font-size:13.5px;display:flex;flex-direct
 .cstops button:first-child{border-left-color:transparent}
 .cstops button.on{color:var(--ink);font-weight:600;border-top-color:var(--accent);overflow:visible}
 .cstops button.ev{color:#8a2f2f}
+.cstops button .rg{display:block;font-size:10px;font-weight:400;overflow:hidden;text-overflow:ellipsis}
+.cstops button.map{background:rgba(120,110,90,.08)}
+.cstops button.map.on{background:rgba(120,110,90,.2)}
+.cstops button.ev::before{content:"";display:block;width:8px;height:8px;border-radius:50%;background:#8a2f2f;margin:0 auto 2px}
 .cstops button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 [hidden]{display:none !important}
 .leavebtn{all:unset;cursor:pointer;position:absolute;z-index:4;top:16px;left:50%;transform:translateX(-50%);background:var(--accent);color:#fff;font-weight:600;font-size:14.5px;padding:9px 20px;border-radius:999px;box-shadow:0 4px 16px rgba(44,41,36,.3);white-space:nowrap}
@@ -289,7 +293,7 @@ ul.ev{margin:4px 0 0;padding-left:18px;font-size:13.5px;display:flex;flex-direct
 .leavebtn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .leavebtn .k{font-weight:400;font-size:12px;opacity:.8;margin-left:8px}
 @media (max-width:760px){ .leavebtn{position:fixed;top:auto;bottom:16px} }
-@media (max-width:760px){ .title{max-height:none} .cstops{margin-left:0} .cstops button{font-size:0} .cstops button.on{font-size:11px;flex:0 0 auto;padding:5px 8px} }
+@media (max-width:760px){ .title{max-height:none} .cstops{margin-left:0} .cstops button{font-size:0} .cstops button.on{font-size:11px;flex:0 0 auto;padding:5px 8px} .cstops button:not(.on) .rg{display:none} }
 </style>
 </head>
 <body>
@@ -356,7 +360,7 @@ function oval(cx, cy, rx, ry){
     const cities = [...ai.matchAll(/<script src="(cities\/[^"]+)"/g)].map(m => "../atlas/" + m[1]);
     // All files download at once; async=false keeps them running in this order.
     const data = ["../borders/" + bv, ...cities].map(s => load(s).catch(err => console.error("not loaded:", err.message)));
-    const own = ["main-cities.js?v=5", "engine.js?v=12", "cities.js?v=7", "geo-shapes.js?v=1", "geo-data.js?v=1", "geo.js?v=1"].map(load);
+    const own = ["main-cities.js?v=5", "engine.js?v=12", "cities.js?v=8", "geo-shapes.js?v=1", "geo-data.js?v=1", "geo.js?v=1"].map(load);
     await Promise.all(data);
     if (!window.BORDERS) throw new Error("borders.js");
     await Promise.all(own);

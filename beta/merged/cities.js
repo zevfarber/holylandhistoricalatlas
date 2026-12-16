@@ -12,9 +12,12 @@
 const CITY = ATLAS.cities;
 const mk = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const fmtY = y => y < 0 ? (-y) + " BCE" : y + " CE";
-const approx = y => { const step = y < 1500 ? 50 : 10; const r = Math.round(y / step) * step; return r === 0 ? 1 : r; };
+// Round only ancient years; a year after 1000 CE is shown as the data gives it (rounding 2023 to "c. 2020" misleads),
+// and from 1800 on the dates are known, so no "c.".
+const approx = y => { if (y >= 1000) return y; const r = Math.round(y / 50) * 50; return r === 0 ? 1 : r; };
 function rangeText(a, b, exA, exB){
   if (exB === undefined) exB = exA;
+  if (a >= 1800) exA = true; if (b >= 1800) exB = true;
   const A = exA ? a : approx(a), B = b >= 2026 ? null : (exB ? b : approx(b));
   const cA = exA ? "" : "c. ", cB = exB ? "" : "c. ";
   if (B === null) return cA + fmtY(A) + " to today";
@@ -22,7 +25,7 @@ function rangeText(a, b, exA, exB){
   if (A > 0 && B > 0) return cA + A + "–" + (exA === exB ? "" : cB) + B + " CE";
   return cA + fmtY(A) + "–" + cB + fmtY(B);
 }
-const spanOf = o => rangeText(o.from, o.to, !!(o.exact || o.exactFrom), !!(o.exact || o.exactTo));
+const spanOf = o => o.exact && o.to - o.from === 1 ? (o.from < 0 ? -o.from + " BCE" : o.from >= 1000 ? String(o.from) : o.from + " CE") : rangeText(o.from, o.to, !!(o.exact || o.exactFrom), !!(o.exact || o.exactTo));
 const phaseAt = (site, y) => site.phases.find(p => y >= p.from && y < p.to);
 const isEvent = s => !!s.exact && s.to - s.from <= 3;
 
@@ -269,7 +272,8 @@ function enter(c, year){
   $("ctname").textContent = c.name;
   const stops = $("cstops"); stops.textContent = "";
   c.stops.forEach((s, i) => {
-    const b = mk("button", isEvent(s) ? "ev" : null, s.name); b.type = "button"; b.title = s.name + ", " + spanOf(s);
+    const b = mk("button", isEvent(s) ? "ev" : "map", s.name); b.type = "button"; b.title = s.name + ", " + spanOf(s);
+    b.append(mk("span", "rg", spanOf(s)));
     b.addEventListener("click", () => { cs.value = i + 0.5; update(); });
     stops.append(b);
   });
@@ -352,7 +356,7 @@ function update(){
       return `<span style="display:inline-block;width:14px;height:10px;margin-right:6px;vertical-align:-1px;border-radius:2px;${st}"></span>`;
     };
     const keyFs = e.features.filter(f => f.kind === "unit" || f.kind === "wash" || /dashed|dotted|plan/.test(f.edge)).slice(0, 10);
-    $("bgera").innerHTML = "Borders underneath: " + esc(e.tick) + " (" + esc(e.year) + ")." +
+    $("bgera").innerHTML = "Borders underneath: " + esc(e.tick) + " (" + esc(e.kind === "event" ? e.year : (e.range || e.year)) + ")." +
       (keyFs.length ? `<div style="margin-top:6px;line-height:1.55">` + keyFs.map(f => `<div>${sw(f)}${esc(f.title)}</div>`).join("") + `</div>` : "") +
       (e.debate ? `<div style="margin-top:6px">Debated by historians: “${esc(e.debate.title || "The debate")}” on the whole map gives each view.</div>` : "");
     try { history.replaceState({city: cur.id}, "", "#" + e.id + "/" + cur.id); } catch(err){}
@@ -379,11 +383,13 @@ function update(){
   if (sig === lastSig) return;
   lastSig = sig;
   box.textContent = "";
-  box.append(mk("div", "year", shownYear(year, stop)));
-  box.append(mk("div", "period", ((cn && cn.name) || cur.name) + " · " + stop.name + ", " + spanOf(stop)));
+  // A period shows its range, an event its date (Zev, 16 Dec 2026): a single year picked off the slider means nothing.
+  box.append(mk("p", "kindl" + (isEvent(stop) ? " ev" : ""), isEvent(stop) ? "Event" : "Period"));
+  box.append(mk("div", "year", spanOf(stop)));
+  box.append(mk("div", "period", ((cn && cn.name) || cur.name) + " · " + stop.name));
   const r = mk("div", "ruler"), sw = mk("span", "swatch"); sw.style.background = stop.tint; r.append(sw, mk("span", null, stop.ruler)); box.append(r);
   box.append(mk("p", "note", stop.note));
-  box.append(mk("h2", null, "On the map in this year"));
+  box.append(mk("h2", null, isEvent(stop) ? "On the map at this time" : "On the map in this period"));
   const ul = mk("ul", "sites"), pa = cur.anchors[i], mainId = pa && pa.site;
   visible.sort((a, b) => (b.s.id === mainId) - (a.s.id === mainId));
   visible.forEach(({s, p}) => {
