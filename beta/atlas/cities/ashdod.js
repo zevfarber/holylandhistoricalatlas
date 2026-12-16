@@ -1,6 +1,7 @@
 // Ashdod / Azotus / Isdud: city data for the shared beta atlas map. Started 11 Dec 2026 (first lean pass).
 // Bar for each period (Zev, 7 Dec): anchor that the place existed then, where it stood, and who ruled it.
 // Anchors from Grok's report (holylandatlas-research/reports/ashdod), applied 12 Dec 2026. Never fill quotes in from memory.
+// 16 Dec removal audit: new stop c. 711 BCE (Sargon II: conquest, resettlement). Hasmonean burning c. 147 BCE stays on the Hellenistic card (killing, not removal). Brief ashdod-2.
 // Three places: Tel Ashdod (the ancient city, inland) with the Arab village of Isdud beside it, emptied in 1948 ("1948" stop);
 // Ashdod-Yam / Azotus Paralios / Minat al-Qalʿa, the harbour on the coast; and modern Ashdod, settled from November 1956 to the north-west.
 (function(){
@@ -8,7 +9,8 @@
 const STOPS = [
   {name:"Canaanite", from:-1650, to:-1175, ruler:"A Canaanite city under Egyptian rule (from c. 1550 BCE)", tint:"#e6d3b0", note:"A fortified town on the mound from the end of the Middle Bronze Age. In the Late Bronze Age it is a Canaanite town under Egypt; Ugaritic texts may name its merchants (debated)."},
   {name:"Philistine", from:-1175, to:-711, ruler:"The Philistines (one of their five cities)", tint:"#cba3b3", note:"Philistines settle on the mound early in the 12th century BCE; Ashdod becomes one of their five chief cities and grows into a lower city. The Bible places the temple of Dagon here."},
-  {name:"Assyrian", from:-711, to:-604, ruler:"The Assyrian Empire (a province from 711 BCE)", tint:"#c9b59e", note:"Ashdod rebels and Sargon II takes it in 711 BCE; pieces of his victory stele were found on the mound. A fortress is built on the coast at Ashdod-Yam."},
+  {name:"c. 711 BCE", from:-711, to:-710, ruler:"Assyria", tint:"#d6c2a0", note:"Sargon II of Assyria takes Ashdod after its revolt. His inscriptions say he settled people from other lands there. Whether, and how many of, Ashdod's own people were deported is to anchor; the year is given as 712 or 711 BCE."},
+  {name:"Assyrian", from:-710, to:-604, ruler:"The Assyrian Empire (a province from 711 BCE)", tint:"#c9b59e", note:"Ashdod rebels and Sargon II takes it in 711 BCE; pieces of his victory stele were found on the mound. A fortress is built on the coast at Ashdod-Yam."},
   {name:"Babylonian and Persian", from:-604, to:-332, ruler:"The Neo-Babylonian, then the Persian Empire (the province of Ashdod)", tint:"#b9c79c", note:"Ashdod is the seat of a province. Nehemiah complains that children of Judah speak ‘the language of Ashdod’."},
   {name:"Hellenistic", from:-332, to:-63, ruler:"The Ptolemies and Seleucids, then the Hasmoneans (from c. 147 BCE)", tint:"#b7c8c0", note:"Greek Azotus. The Hasmonean Jonathan burns its temple of Dagon about 147 BCE, and the city comes under Hasmonean rule."},
   {name:"Roman and Byzantine", from:-63, to:640, ruler:"Rome, then the Eastern Roman (Byzantine) Empire", tint:"#c5b1d8", note:"Inland Azotus declines while the harbour town on the coast, Azotus Paralios, grows. Both appear on the Madaba Map of the 6th century: ‘Ashdod, which is also Azotus’ and ‘Azotus by the sea’."},
@@ -41,6 +43,7 @@ const PERIOD_ANCHORS = [
    role:"tradition", where:"1 Samuel 5:1–2 (‘they brought it into the house of Dagon’). Joshua 13:3 lists ‘the five lords of the Philistines: the Gazite, and the Ashdodite, the Ashkelonite, the Gittite, and the Ekronite’.",
    more:["The excavations of M. Dothan (1962–72), published in Ashdod I–V (ʿAtiqot), are still to cite with pages."],
    alt:""},
+  null,
   {site:"tel", status:"draft",
    claim:"When Ashdod's king Azuri stopped paying tribute, Sargon II of Assyria conquered Ashdod, Gath and Ashdod-Yam (711 BCE), settled people from other lands there and made it an Assyrian province. Pieces of a victory stele of Sargon were found on the mound.",
    quote:"URU.as-du-du URU.gi-im-tu URU.as-du-di-im-mu al-me ak-šud",
