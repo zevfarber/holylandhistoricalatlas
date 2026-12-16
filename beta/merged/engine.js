@@ -101,7 +101,17 @@ ERAS.forEach(e => e._y = eraYear(e));
 let eraIx = 0, selected = null;
 function eraCard(){
   const e = ERAS[eraIx];
-  let h = `<div class="year">${esc(e.year)}</div><div class="etitle">${esc(e.title)}</div>${e.span ? `<p class="span">How long: ${esc(e.span)}</p>` : ""}<p class="note">${esc(e.note)}</p>`;
+  // Two kinds of stop (Zev, 16 Dec 2026): a border map holds from one year to another (range);
+  // an event is one pivotal moment (year), shown on its period's map with its places marked.
+  const isEv = e.kind === "event";
+  let h = `<p class="kindl${isEv ? " ev" : ""}">${isEv ? "Event" : "Border map"}</p><div class="year">${esc(isEv ? e.year : (e.range || e.year))}</div><div class="etitle">${esc(e.title)}</div>${e.span ? `<p class="span">How long: ${esc(e.span)}</p>` : ""}<p class="note">${esc(e.note)}</p>`;
+  if (isEv){
+    const b = mapBefore(eraIx), a = mapAfter(eraIx);
+    h += `<div class="evnav">${b >= 0 ? `<button type="button" class="evgo" data-k="${b}">← Map before: ${esc(ERAS[b].tick)}, ${esc(ERAS[b].range || ERAS[b].year)}</button>` : ""}${a >= 0 ? `<button type="button" class="evgo" data-k="${a}">Map after: ${esc(ERAS[a].tick)}, ${esc(ERAS[a].range || ERAS[a].year)} →</button>` : ""}</div>`;
+  } else {
+    const evs = eventsOf(eraIx);
+    if (evs.length) h += `<div class="evnav"><span class="evh">Events in this period:</span>${evs.map(k => `<button type="button" class="evgo pin" data-k="${k}">${esc(ERAS[k].tick)}, ${esc(ERAS[k].year)}</button>`).join("")}</div>`;
+  }
   if (e.removal){
     const r = e.removal;
     h += `<div class="removal"><p class="rl">Removal of a people</p><p><b>Who:</b> ${esc(r.who)}<br><b>By:</b> ${esc(r.by)}<br><b>To:</b> ${esc(r.to)}</p><p>${esc(r.text)}</p></div>`;
@@ -119,8 +129,22 @@ function eraCard(){
   });
   h += `</div></div><p class="hint">Or click an area or a name on the map.</p>`;
   $("era").innerHTML = h;
+  $("era").querySelectorAll(".evgo").forEach(b => b.addEventListener("click", () => { slider.value = +b.dataset.k; setEra(+b.dataset.k); }));
   if (e.debate) $("debatebtn").addEventListener("click", () => showDebate(e));
   $("era").querySelectorAll(".abtn").forEach(b => b.addEventListener("click", () => showDetail(e.features.find(f => f.id === b.dataset.id))));
+}
+// The border map an event sits in: the one before it on the slider, and the one it leads to (its "same", or the next map).
+const isMap = k => ERAS[k] && ERAS[k].kind !== "event";
+function mapBefore(i){ for (let k = i - 1; k >= 0; k--) if (isMap(k)) return k; return -1; }
+function mapAfter(i){
+  const s = ERAS[i].same && ERAS.findIndex(x => x.id === ERAS[i].same);
+  if (s > i && isMap(s)) return s;
+  for (let k = i + 1; k < ERAS.length; k++) if (isMap(k)) return k; return -1;
+}
+function eventsOf(i){
+  const out = [];
+  ERAS.forEach((x, k) => { if (x.kind === "event" && (x.same === ERAS[i].id || (!x.same && mapBefore(k) === i))) out.push(k); });
+  return out;
 }
 // Source-criticism rule (Zev, 14 Dec 2026): a late or legendary text is evidence only of what its writers believed.
 const ROLES = {
@@ -212,8 +236,8 @@ $("textbtn").addEventListener("click", () => {
 const slider = $("t");
 ERAS.forEach((e, i) => {
   const b = document.createElement("button"); b.type = "button";
-  b.innerHTML = `${esc(e.tick)}<span>${esc(e.year)}</span>`;
-  if (e.kind === "event") b.classList.add("ev");
+  b.innerHTML = `${esc(e.tick)}<span>${esc(e.kind === "event" ? e.year : (e.range || e.year))}</span>`;
+  b.classList.add(e.kind === "event" ? "ev" : "map");
   b.addEventListener("click", () => { slider.value = i; setEra(i); });
   $("stops").appendChild(b);
 });
@@ -460,10 +484,12 @@ function startMap(){
       const w = document.createElement("div"); w.appendChild(d);   // MapLibre sets the wrapper's opacity; ours fades the inner element
       new maplibregl.Marker({element: w, anchor: "center"}).setLngLat(f.label.at).addTo(map);
     });
+    // an event's places: a red ring with the place's name
+    (e.at || []).forEach(a => (e.arrows = e.arrows || []).push({at: a.ll, text: a.n, cls: "evpin"}));
     e._arrows = (e.arrows || []).map(a => {
       const d = document.createElement("div"); d.className = "arrow" + (a.cls ? " " + a.cls : ""); d.textContent = a.text;
       const w = document.createElement("div"); w.appendChild(d);
-      new maplibregl.Marker({element: w, anchor: "center"}).setLngLat(a.at).addTo(map);
+      new maplibregl.Marker({element: w, anchor: a.cls === "evpin" ? "left" : "center"}).setLngLat(a.at).addTo(map);
       return d;
     });
   });
