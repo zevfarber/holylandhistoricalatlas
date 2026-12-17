@@ -113,7 +113,7 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 
 <div class="panel">
   <p><b>Beta, and on its own for now.</b> This page tries out how the atlas will trace a people through time. It is not on the map yet: once the shape is right, it will be joined to the map the way the cities and the borders were.</p>
-  <p>Worked through so far: the <b>Philistines</b>, <b>Edomites / Idumeans</b>, <b>Moabites</b>, <b>Ammonites</b> and the <b>Phoenicians (coastal Canaanites)</b> (ancient), and the <b>Circassians</b> (modern). Moabites, Ammonites and Phoenicians are a first pass from sources already on the atlas; deeper research on them, the Greeks and the Druze is under way.</p>
+  <p>Worked through so far: the <b>Canaanites / Amorites</b>, <b>Hurrians</b>, <b>Philistines</b>, <b>Edomites / Idumeans</b>, <b>Moabites</b>, <b>Ammonites</b>, <b>Phoenicians (coastal Canaanites)</b> and <b>Nabataeans</b> (ancient), and the <b>Circassians</b> (modern). Most are a first pass from sources already on the atlas and from published editions; every open point is listed under “still to do” for that people. The Greeks and the Druze are being researched.</p>
   <p><b>How to read the bands.</b> A band shows how clearly our sources show a people as a <i>distinct group</i> in the land, not how many they were. Short of an expulsion, peoples rarely end on a date: they thin out, mix and change names, so the band fades. A dotted line after a band means the <i>name</i> lived on after the people.</p>
 </div>
 
@@ -143,7 +143,7 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 </footer>
 </div>
 
-<script src="peoples.js?v=9"></script>
+<script src="peoples.js?v=10"></script>
 <script>
 (function(){
 "use strict";
@@ -222,7 +222,7 @@ function marker(svg, ev, x, y, r){
 /* ---------- overview ---------- */
 (function overview(){
   const svg = $("ov"), defs = el("defs", {}, svg);
-  const D0 = -1400, D1 = 2030, L = 190, R = 985, rows = P.length + NEXT.length, RH = 30, top = 8;
+  const D0 = -2000, D1 = 2030, L = 190, R = 985, rows = P.length + NEXT.length, RH = 30, top = 8;
   const H = top + rows * RH + 28; svg.setAttribute("viewBox", `0 0 1000 ${H}`);
   const X = t => L + (t - D0) / (D1 - D0) * (R - L);
   axis(svg, X, D0, D1, top + rows * RH + 4, 500, top);
@@ -230,7 +230,7 @@ function marker(svg, ev, x, y, r){
     const y = top + i * RH, g = el("g", {class:"row"}, svg);
     g.addEventListener("click", () => document.getElementById(p.id).scrollIntoView({behavior:"smooth"}));
     el("rect", {x:0, y, width:1000, height:RH, fill:"transparent"}, g);
-    const t = el("text", {x:L - 10, y:y + RH/2 + 4, "text-anchor":"end", "font-size":13.5, "font-weight":600, fill:"#2c2924", class:"rlab"}, g); t.textContent = p.name;
+    const t = el("text", {x:L - 10, y:y + RH/2 + 4, "text-anchor":"end", "font-size":p.name.length > 24 ? 11 : 13.5, "font-weight":600, fill:"#2c2924", class:"rlab"}, g); t.textContent = p.name;
     drawBand(g, defs, p, X, D0, D1, y + 7, RH - 14);
     (p.events || []).filter(e => e.kind === "removal").forEach(e => marker(g, e, X(e.y), y + RH/2, 4));
     const tt = el("title", {}, g); tt.textContent = p.name + ": " + p.ending.label;

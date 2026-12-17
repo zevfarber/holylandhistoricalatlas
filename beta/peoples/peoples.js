@@ -17,6 +17,110 @@
 window.PEOPLES = [
 
 /* ======================================================================= */
+{ id:"canaanites", name:"Canaanites / Amorites", era:"Bronze Age → Iron Age", color:"#b0623a",
+  lede:"The people of the land's towns and villages in the Bronze Age, writ large. “Canaan” and “Amorite” are names we mostly have from others: the kings who wrote to Pharaoh, the scribes of Mesopotamia, and later the Bible. No text has been found yet in which they name themselves as one people. They did not arrive at a date and did not leave at one: ancient DNA shows a population long settled here, taking in newcomers from the north-east over many centuries, and still the main root of the peoples of the region today. On the coast their line runs on into the people the Greeks called Phoenicians. First pass, from sources already on the atlas and two ancient-DNA studies.",
+  domain:[-2000, -200],
+  presence:[[-2000,0.45],[-1600,0.7],[-1350,1],[-1150,0.8],[-1000,0.5],[-700,0.25],[-450,0.1],[-300,0]],
+  phases:[{from:-1500, to:-1150, label:"Kinaḫḫi (Canaan)"},{from:-1150, to:-500, label:"“Canaanite”, “Amorite” in the Bible"}],
+  ending:{ type:"merged", label:"No end: became the later peoples of the land (on the coast, the “Phoenicians”)" },
+  q:{
+    came:{ status:"anchor",
+      text:"They did not come at one time. Genome data from 73 people buried at five sites across the Bronze and Iron Ages fit a mix of two sources: the older local (Neolithic) population, and people related to those of the Zagros mountains or the Caucasus. The second share grew over time, and three of the people studied look like descendants of recent migrants. So “the Canaanites” are the long-settled population of the land plus a slow inflow from the north-east, not a people who arrived. (See also the Hurrians.)",
+      anchors:[
+        { orig:"“…populations related to the Chalcolithic Zagros or the Bronze Age Caucasus.”",
+          trans:"The second of the two sources from which the people who shared “Canaanite” material culture descend; the first is the earlier local Neolithic population. The non-local share rose over time.",
+          where:"L. Agranat-Tamir et al., “The Genomic History of the Bronze Age Southern Levant”, Cell 181/5 (2020), pp. 1146–1157 (abstract)", kind:"science" },
+        { orig:"“…shared among urban populations inhabiting the coast (Sidon) and inland populations (Jordan)…”",
+          trans:"Five people buried at Sidon about 3,700 years ago: the same “Canaanite-related” ancestry on the coast and inland.",
+          where:"M. Haber et al., “Continuity and Admixture in the Last Five Millennia of Levantine History from Ancient Canaanite and Present-Day Lebanese Genome Sequences”, American Journal of Human Genetics 101/2 (2017), pp. 274–282 (abstract)", kind:"science" }
+      ] },
+    names:{
+      own:{ status:"none", text:"Nothing found yet. In their own letters the kings of the land name themselves by their town (“the man of Hazor”, “the man of Lachish”), not by a people. “Canaan” is the name of the land in letters between the great kings and Pharaoh; the example below is from the king of Babylon. Letters in which a king of the land itself uses the name (Tyre, for one) are still to check, as are much later coins of a coastal city said to read “in Canaan”.",
+        anchors:[{ orig:"[KUR K]i-na-aḫ-ḫi KUR-ka ù LUGAL.[MEŠ-ša ÌR.MEŠ-ka]", trans:"“Canaan is your land, and [its] king[s are your servants].”", where:"Amarna letter EA 8, line 25, Burna-Buriash of Babylon to Pharaoh, c. 1350 BCE. Knudtzon, Die El-Amarna-Tafeln I (1915), p. 86. Brackets = restored" }] },
+      others:[
+        { n:"Canaan (the land)", orig:"Kinaḫḫi", by:"kings writing to Pharaoh, c. 1350 BCE", status:"anchor", see:"names" },
+        { n:"Canaanite; Amorite", orig:"הַכְּנַעֲנִי · הָאֱמֹרִי", by:"the Bible", status:"anchor",
+          anchor:{ orig:"וְהַחִתִּי וְהַיְבוּסִי וְהָאֱמֹרִי יוֹשֵׁב בָּהָר וְהַכְּנַעֲנִי יוֹשֵׁב עַל־הַיָּם וְעַל יַד הַיַּרְדֵּן", trans:"“…and the Hittite, and the Jebusite, and the Amorite, dwell in the mountains; and the Canaanite dwelleth by the sea, and along by the side of the Jordan.”", where:"Numbers 13:29 (JPS 1917). Shown for how a Hebrew writer used the two names (Amorite for the hills, Canaanite for the coast and the valley), not as a record of events" } },
+        { n:"Canaan, father of Sidon", orig:"וּכְנַעַן יָלַד אֶת־צִידֹן בְּכֹרוֹ", by:"the Bible", status:"anchor",
+          anchor:{ orig:"וּכְנַעַן יָלַד אֶת־צִידֹן בְּכֹרוֹ וְאֶת־חֵת", trans:"“And Canaan begot Zidon his first-born, and Heth.”", where:"Genesis 10:15 (JPS 1917). The Bible counts Sidon, the city the Greeks called Phoenician, as Canaan's first-born: evidence of how its writers saw the coast, not of descent" } },
+        { n:"Amurru (“the west”, “westerners”)", orig:"Amurru · MAR.TU", by:"scribes of Mesopotamia; in the Amarna letters also a kingdom in the Lebanon", status:"consensus" },
+        { n:"Ḫurru", orig:"Ḫꜣrw", by:"Egyptian scribes, for the land and its people", status:"anchor", see:"hurrians" }
+      ] },
+    where:{ status:"consensus",
+      text:"Town-kingdoms across the land and up the coast: Hazor, Megiddo, Shechem, Jerusalem, Gezer, Lachish, Ashkelon, Gaza, Akko, Tyre, Sidon, each with its own king and its own fields. There was no one Canaanite state. The map shows where the towns stood, not a border." },
+    population:[
+      { y:-1350, label:"Late Bronze Age", value:"No estimate checked yet", status:"none", how:"", source:"Estimates from the built-up area of excavated towns exist in print; none has been read against its source yet" }
+    ],
+    ending:{ status:"anchor",
+      text:"There is no end. After about 1150 BCE the same population appears under new names: Israel and Judah in the hills, Philistines (newcomers who married in) on the south coast, Tyrians and Sidonians on the north coast, Ammon, Moab and Edom east of the Jordan. “Canaanite” fades as a living name in the land, while the people stay. The DNA says the same thing from the other end: people of the region today draw much of their ancestry from the Bronze Age population. Ancestry is not identity, though: it shows who descends from whom, not what anyone called themselves.",
+      anchors:[
+        { orig:"“…substantial genetic continuity in the Levant since at least the Bronze Age.”", trans:"Present-day Lebanese draw most of their ancestry from a Canaanite-related population.", where:"Haber et al., American Journal of Human Genetics 101/2 (2017) (abstract)", kind:"science" },
+        { orig:"“…the critical role of post-Bronze-Age migrations into the region over the past 3,000 years.”", trans:"The same study that finds the continuity also finds later ancestry it cannot fully model: continuity, with newcomers.", where:"Agranat-Tamir et al., Cell 181/5 (2020) (abstract)", kind:"science" }
+      ],
+      views:[
+        { who:"One view (J. Quinn, In Search of the Phoenicians, 2018)", says:"The “Phoenicians” were not a people in their own eyes: the name is the Greeks'; the coast's people named themselves by city or family.", status:"to quote" },
+        { who:"The other view (holders still to name, each in their own words)", says:"From the Iron Age the coastal cities share a script, a style and a sea trade distinct enough to speak of a Phoenician culture of its own.", status:"to quote" }
+      ] }
+  },
+  events:[
+    { y:-1350, label:"“Canaan is your land”", kind:"event", status:"anchor", text:"The king of Babylon to Pharaoh, in the Amarna letters: the clearest dated use of the name for the land and its kings." },
+    { y:-1150, label:"New names in the land", kind:"event", status:"consensus", text:"Egypt's rule ends; over the next two centuries the sources begin to speak of Israel, Philistines, Tyre and Sidon, Ammon, Moab and Edom. No removal of the earlier people is recorded; this is a change of names and rulers. The Bible's conquest stories were written long after and are not used here as a record of events." }
+  ],
+  places:[
+    { label:"c. 1350 BCE", y:-1350, status:"anchor", note:"The towns whose kings wrote to Pharaoh (each is anchored on the main map from its own Amarna letter). The colour marks the settled land between them; its edge is a guess, and nothing is known of a border.",
+      areas:[[[34.4,31.4],[34.75,31.3],[35.1,31.35],[35.3,31.6],[35.45,32.0],[35.6,32.5],[35.7,33.1],[35.6,33.6],[35.38,33.65],[35.2,33.3],[35.05,32.95],[34.9,32.6],[34.72,32.05],[34.5,31.65]]],
+      towns:[["Hazor",[35.567,33.017]],["Megiddo",[35.184,32.585]],["Shechem",[35.282,32.213]],["Jerusalem",[35.235,31.775]],["Gezer",[34.919,31.859]],["Lachish",[34.848,31.565]],["Tyre",[35.195,33.271]],["Sidon",[35.371,33.563]]] }
+  ],
+  related:[{ t:"Main map: Egypt's province in Asia, c. 1350 BCE", href:"../merged/#lb" },{ t:"Phoenicians (Coastal Canaanites), on this page", href:"#phoenicians" }],
+  todo:["A text in which people of the land call themselves Canaanites: check the Amarna letters from Tyre and Byblos, and the Hellenistic coins of Laodicea/Beirut said to read “in Canaan” (legend not yet read).","Augustine's “Chanani” is NOT usable: Quinn, McLynn, Kerr and Hadas (Papers of the British School at Rome 82, 2014) show the line rests on an editorial error.","Amorites: quote a Mesopotamian text for Amurru, and one Amarna letter of the kingdom of Amurru.","Quote each side of the Phoenician question in its own words, and name the holders of the second view.","Idrimi's “land of Canaan” and Merneptah's stele: wording to check before use.","A population estimate with its method, read at the source.","Fold the Phoenician entry into this line once both are checked."] },
+
+/* ======================================================================= */
+{ id:"hurrians", name:"Hurrians", era:"Bronze Age", color:"#5d7f8f",
+  lede:"A people of the north (upper Mesopotamia and beyond) whose names turn up among the rulers of the land's towns in the Late Bronze Age, and after whom Egypt called the whole land Ḫurru. What we have is a name, some personal names, and a genetic trail that points the same way; we do not have a Hurrian community that can be put on the map. So the band is drawn faint on purpose.",
+  domain:[-1800, -900],
+  presence:[[-1700,0],[-1500,0.2],[-1350,0.35],[-1200,0.3],[-1100,0.1],[-1000,0]],
+  nameLives:{ from:-1000, to:-900, label:"“Horites” in the Bible: the same name? (disputed)" },
+  phases:[{from:-1500, to:-1150, label:"Ḫurru (Egypt's name)"}],
+  ending:{ type:"merged", label:"Merged into the people of the land" },
+  q:{
+    came:{ status:"anchor",
+      text:"Not at a date. The genetic study of Bronze and Iron Age burials in the land finds a share of ancestry related to people of the Zagros or the Caucasus that grows over time, with three individuals who look like descendants of recent migrants. That fits a slow movement of people from the north-east. It does not tell us that those people were Hurrians, or what language they spoke: that link is an inference from the Hurrian names in the texts of the same centuries.",
+      anchors:[
+        { orig:"“The non-local contribution increased over time…”", trans:"Ancestry related to the Chalcolithic Zagros or the Bronze Age Caucasus, in burials from five sites across the Bronze and Iron Ages; three outliers can be modelled as descendants of recent migrants.", where:"L. Agranat-Tamir et al., “The Genomic History of the Bronze Age Southern Levant”, Cell 181/5 (2020), pp. 1146–1157 (abstract)", kind:"science" }
+      ] },
+    names:{
+      own:{ status:"none", text:"Nothing found in the land. What survives are personal names. The king of Jerusalem in the Amarna letters is Abdi-Ḫeba, “servant of Ḫeba(t)”, a goddess of the Hurrians; scholars count other rulers' names in the letters as Hurrian or Indo-Aryan too (list and references still to quote). A name shows a family's tradition, not what a town's people were.",
+        anchors:[{ orig:"àl mât ú-ru-sa-limᵏⁱ", trans:"“…a town of the land of Jerusalem…” From a letter of Abdi-Ḫeba, king of Jerusalem.", where:"Amarna letter EA 290, line 15 (Berlin), c. 1350 BCE. Knudtzon, Die El-Amarna-Tafeln I (1915)" }] },
+      others:[
+        { n:"Ḫurru (Kharu)", orig:"Ḫꜣrw", by:"Egyptian scribes, for the land and its people", status:"anchor",
+          anchor:{ orig:"Ḫ-rw", trans:"“Ḫurru has become a widow for Egypt.”", where:"Merneptah (“Israel”) stele, Cairo JE 34025, near the end, c. 1208 BCE. Breasted, Ancient Records III §617, p. 264", check:"Egyptian wording not yet seen; translation only" } },
+        { n:"Horites", orig:"הַחֹרִי", by:"the Bible, for the people of Seir before Edom", status:"anchor",
+          anchor:{ orig:"וּבְשֵׂעִיר יָשְׁבוּ הַחֹרִים לְפָנִים וּבְנֵי עֵשָׂו יִירָשׁוּם", trans:"“And in Seir dwelt the Horites aforetime, but the children of Esau succeeded them…”", where:"Deuteronomy 2:12 (JPS 1917). Evidence only that the writer knew a name “Horites” for an earlier people of Seir. Whether that name is “Hurrian” is disputed, and the verse is not used as a record of events" } }
+      ] },
+    where:{ status:"thin",
+      text:"Cannot be drawn. Hurrian names are found among rulers of towns from Jerusalem northwards; there is no area that can be called Hurrian land inside this country. The map marks only the one town where a ruler's Hurrian name is anchored here so far." },
+    population:[
+      { y:-1350, label:"Late Bronze Age", value:"Nothing found", status:"none", how:"", source:"No count or estimate exists; names in letters cannot be turned into numbers" }
+    ],
+    ending:{ status:"consensus",
+      text:"No end event. The names stop appearing after the Bronze Age, and Egypt's name Ḫurru goes out of use with Egypt's rule. The genetic study includes Iron Age burials and sees no break, so the people carrying that north-eastern ancestry were by then simply part of the land's population. Whether any group still thought of itself as Hurrian in the Iron Age, nothing found so far can say.",
+      anchors:[], views:[
+        { who:"One reading (holders still to name)", says:"The Bible's “Horites”, and perhaps “Hivites” and “Jebusites”, keep a memory of Hurrian families in the land.", status:"to quote" },
+        { who:"The other reading (holders still to name)", says:"“Horite” is a Semitic word tied to Seir and has nothing to do with Hurrians; the likeness of the names is chance.", status:"to quote" }
+      ] }
+  },
+  events:[
+    { y:-1350, label:"A Hurrian-named king in Jerusalem", kind:"event", status:"anchor", text:"Abdi-Ḫeba writes to Pharaoh from Jerusalem. His name honours the Hurrian goddess Ḫebat." },
+    { y:-1208, label:"Egypt calls the land Ḫurru", kind:"event", status:"anchor", text:"Merneptah's stele: “Ḫurru has become a widow for Egypt.” By now the name means the land as a whole." }
+  ],
+  places:[
+    { label:"c. 1350 BCE", y:-1350, status:"thin", note:"No area is drawn: there is no known Hurrian territory in the land. Marked: Jerusalem, whose king bears a Hurrian name. More towns will be added as each ruler's name is checked.",
+      areas:[], towns:[["Jerusalem",[35.235,31.775]]] }
+  ],
+  related:[{ t:"Main map: Egypt's province in Asia (Canaan / Ḫurru), c. 1350 BCE", href:"../merged/#lb" },{ t:"Canaanites / Amorites, on this page", href:"#canaanites" }],
+  todo:["The other Hurrian and Indo-Aryan ruler names in the Amarna letters, each with its reference.","The full Cell 2020 study: which sites and which centuries carry the rising north-eastern share, and what the Iron Age samples show.","Other ancient-DNA studies of the land's Bronze Age (for example the Megiddo burials) and of the Iron Age.","Finds counted as Hurrian or northern in the land (pottery, seals, the Taanach and Shechem tablets' names).","Horites: quote each reading in its holders' own words.","Egyptian wording of Ḫurru in Merneptah's stele; Papyrus Anastasi I."] },
+
+/* ======================================================================= */
 { id:"philistines", name:"Philistines", era:"Ancient", color:"#8a6fa8",
   lede:"Newcomers from the Aegean world who settled the southern coast early in the 12th century BCE, became five city-kingdoms, and faded into the coastal population after Babylon's conquest. Their name outlived them: Philistia became Palaistinē, Palestine.",
   domain:[-1300, 0],
@@ -329,7 +433,7 @@ window.PEOPLES = [
 
 /* ======================================================================= */
 { id:"phoenicians", name:"Phoenicians (Coastal Canaanites)", era:"Ancient", color:"#7d6f9a",
-  lede:"The port peoples of Tyre and Sidon, who also lived along the coast of this land: at Akhziv and Akko in the Iron Age, and from Dor to Jaffa when the Persian king gave that coast to Sidon. “Phoenicians” is the Greeks' word for them; in their own writing they are Sidonians and Tyrians, and the Bible calls them the same. Whether they were a people apart, or the coastal part of one continuous Canaanite population that Greek traders gave a name of its own, is an open question shown here as such. This entry will become part of a single Canaanite line once that is researched. First pass, from sources already on the atlas; more research is under way.",
+  lede:"The port peoples of Tyre and Sidon, who also lived along the coast of this land: at Akhziv and Akko in the Iron Age, and from Dor to Jaffa when the Persian king gave that coast to Sidon. “Phoenicians” is the Greeks' word for them; in their own writing they are Sidonians and Tyrians, and the Bible calls them the same. Whether they were a people apart, or the coastal part of one continuous Canaanite population that Greek traders gave a name of its own, is an open question shown here as such. The longer line they belong to is in the Canaanites entry on this page; the two will be joined once both are checked. First pass, from sources already on the atlas; more research is under way.",
   domain:[-1200, 400],
   presence:[[-1150,0],[-1000,0.45],[-800,0.8],[-450,1],[-250,0.75],[-50,0.35],[150,0.1],[250,0]],
   nameLives:{ from:250, to:400, label:"“Phoenice” lives on as a Roman province name" },
@@ -373,6 +477,58 @@ window.PEOPLES = [
   ],
   related:[{ t:"Main map: the Persian period (the Phoenician coast)", href:"../merged/#persian" }],
   todo:["Who lived at Dor and Jaffa before the Persian period: cite the excavations (Dor: Sikil, then Phoenician-style finds; Jaffa) rather than rest on consensus.","Carthage: cite the earliest archaeological dates, and the Carthaginians' own name for themselves (it bears on the Canaanite question).","Phoenician or Canaanite? Quote each scholarly view in its own words (e.g. J. Quinn, In Search of the Phoenicians, 2018, and her critics).","Maresha's “Sidonians” (Hellenistic tomb inscription): quote.","Did they call themselves Canaanites? (coins of Laodicea; Augustine): check.","The last Phoenician inscriptions on the coast of the land.","A population estimate for the coastal towns."] },
+
+/* ======================================================================= */
+{ id:"nabataeans", name:"Nabataeans", era:"Classical", color:"#b5566b",
+  lede:"Herders and caravan traders of the desert south and east of the Dead Sea, who built a kingdom with its capital at Petra and towns across the Negev. In their own inscriptions they are Nabaṭu; Greek and Jewish writers call them Arabs. Rome took the kingdom in 106 CE. The people were not removed. Whether they are a people apart from the later Arabs of the land, or the same people under an older name, is the open question of this entry.",
+  domain:[-400, 500],
+  presence:[[-350,0],[-312,0.5],[-100,0.9],[1,1],[106,0.9],[250,0.45],[400,0.12],[450,0]],
+  phases:[{from:-312, to:106, label:"Nabaṭu · “the Arabs called Nabataeans”"},{from:106, to:400, label:"people of Provincia Arabia"}],
+  ending:{ type:"merged", label:"Kingdom annexed 106 CE; the people stayed and the name faded" },
+  q:{
+    came:{ status:"anchor",
+      text:"First heard of in 312 BCE, already in the land of Edom's old south, when a general of Antigonus raided them. Where they were before that is not known; the account, written about 250 years later from an older report, describes tent-dwelling herders who also carried incense to the sea. How they relate to the Edomites who lived there before them (see Edomites → Idumeans) is still to research.",
+      anchors:[{ orig:"τὴν χώραν τῶν Ἀράβων τῶν καλουμένων Ναβαταίων", trans:"“…the land of the Arabs who are called Nabataeans.”", where:"Diodorus Siculus 19.94.1, on the year 312 BCE (written in the 1st century BCE). Translation: R. M. Geer, Loeb (1954)" }] },
+    names:{
+      own:{ status:"anchor", text:"Nabaṭu (nbṭw). Their king's title on a tomb at Hegra: “king of the Nabataeans, lover of his people”. They wrote in Aramaic; many of their personal names are Arabic (to quote).",
+        anchors:[{ orig:"חרתת מלך נבטו רחם עמה", trans:"“Aretas, king of the Nabataeans, lover of his people.”", where:"Tomb inscription at Hegra (Madāʾin Ṣāliḥ), line 3, c. 1 BCE. Cooke, A Text-Book of North-Semitic Inscriptions (1903), no. 80. Nabataean script, shown here in Hebrew letters" }] },
+      others:[
+        { n:"Arabs called Nabataeans", orig:"Ἄραβες οἱ καλούμενοι Ναβαταῖοι", by:"Diodorus (Greek)", status:"anchor", see:"came" },
+        { n:"Nabataeans", orig:"τοὺς Ναβαταίους", by:"1 Maccabees 9:35 (Jewish, 2nd century BCE)", status:"anchor", see:"main map, Petra" },
+        { n:"Arabs", orig:"Ἀρέτας ὁ Ἀράβων βασιλεὺς", by:"Josephus, Antiquities 13.360: “Aretas, king of the Arabs”", status:"anchor", see:"main map, Petra" },
+        { n:"Arabs", orig:"Ἀρέταν τὸν τῶν Ἀράβων τύραννον", by:"2 Maccabees 5:8: “Aretas, ruler of the Arabs”", status:"anchor", see:"main map, Petra" },
+        { n:"Nabataei", orig:"Nabataei oppidum incolunt, Petram nomine", by:"Pliny, Natural History 6.144 (Latin)", status:"anchor", see:"main map, Petra" }
+      ] },
+    where:{ status:"consensus",
+      text:"Petra and the hills east of the Arabah; the Negev, along the road from Petra to Gaza (Oboda/Avdat, Mampsis, Elusa, Sobata, Nessana); the port of Aila on the Red Sea; and, beyond this map, south to Hegra in Arabia and north to Bostra and the Hauran. The Negev towns are counted as Nabataean foundations by excavators; their anchors are still to gather." },
+    population:[
+      { y:-312, label:"312 BCE", value:"“not much more than ten thousand”", status:"ancient", how:"A Greek writer's figure for the whole people, taken from an older report of the campaign. Evidence, not an estimate.", source:"Diodorus Siculus 19.94.4 (Geer, Loeb)", check:"Greek wording not yet seen; translation only" },
+      { y:50, label:"1st century CE", value:"No estimate checked yet", status:"none", how:"", source:"To research (Petra and the Negev towns)" }
+    ],
+    ending:{ status:"consensus",
+      text:"No removal. In 106 CE Rome made the kingdom the province of Arabia. The people stayed where they were: Petra went on as a city for centuries, and the Negev towns grew. What ends is the kingdom and, by stages, the name, the script and the gods: people of the province became Greek-writing and later Christian townspeople and farmers, and the sources stop calling anyone a Nabataean. The stages are still to date from inscriptions and papyri.",
+      anchors:[{ orig:"S P Q R OPTIMO PRINCIPI · ARAB ADQ", trans:"“The Senate and People of Rome, to the best prince. Arabia acquired.”", where:"Silver denarius of Trajan, Rome, 112–114 CE: RIC II Trajan 244. Struck some years after the annexation of 106" }],
+      views:[
+        { who:"Greek and Jewish writers of their own time (Diodorus, 2 Maccabees, Josephus)", says:"They are Arabs: “the Arabs who are called Nabataeans”, “Aretas, king of the Arabs”.", status:"anchor" },
+        { who:"Their own inscriptions", says:"“Nabaṭu”; the word “Arab” as a name for themselves has not been found in them so far (to check).", status:"thin" },
+        { who:"Are they the same people as the later Arabs of the land? (scholars, still to quote on each side)", says:"One reading: yes, an early Arab people whose descendants simply stayed, with the Arabic script itself growing out of the Nabataean one. The other: “Arab” was an outsiders' label for desert peoples, and the Nabataeans dissolved into the Aramaic- and Greek-speaking provincials well before the Arab conquest.", status:"to quote" }
+      ] }
+  },
+  events:[
+    { y:-312, label:"First heard of: Antigonus' raid", kind:"arrive", status:"anchor", text:"Diodorus: Antigonus “desired to make a campaign against the land of the Arabs who are called Nabataeans.” The first dated mention, not an arrival." },
+    { y:-1, label:"“King of the Nabataeans, lover of his people”", kind:"event", status:"anchor", text:"Aretas IV's title on a tomb at Hegra: the people's own name in their own script." },
+    { y:106, label:"Rome annexes the kingdom", kind:"event", status:"anchor", text:"The kingdom becomes the province of Arabia (“Arabia acquired” on Trajan's coins). A change of ruler: no expulsion or flight is recorded, so this is not a removal stop." }
+  ],
+  places:[
+    { label:"c. 312 BCE", y:-312, status:"consensus", note:"Where Diodorus' account is usually placed: the desert and rock strongholds east of the Arabah. He names no town; “the rock” they fled to is placed by some at Petra (Umm el-Biyara) and by A. B. Bosworth at es-Sela.",
+      areas:[[[35.3,29.9],[35.75,29.9],[35.9,30.5],[35.85,31.0],[35.5,31.0],[35.35,30.5]]],
+      towns:[["Petra",[35.444,30.329]],["es-Sela",[35.582,30.772]]] },
+    { label:"c. 1 CE", y:1, status:"consensus", note:"The kingdom at its height: Petra, the Negev road to the sea at Gaza, and Aila. The colour marks where Nabataean towns and stations stood; the kingdom also reached north to the Hauran and south into Arabia, beyond this map. Gaza itself was not a Nabataean town.",
+      areas:[[[35.3,29.5],[35.8,29.6],[35.95,30.5],[35.9,31.2],[35.5,31.1],[35.2,31.1],[34.6,31.2],[34.35,30.9],[34.7,30.6],[35.0,30.0],[34.95,29.5]]],
+      towns:[["Petra",[35.444,30.329]],["Oboda (Avdat)",[34.774,30.794]],["Mampsis",[35.064,31.026]],["Elusa",[34.652,31.097]],["Nessana",[34.433,30.876]],["Aila",[35.0,29.53]]] }
+  ],
+  related:[{ t:"Main map: Petra", href:"../merged/#petra" },{ t:"Edomites → Idumeans, on this page", href:"#edomites" }],
+  todo:["Nabataeans and later Arabs: quote scholars on each side in their own words, with the evidence each uses (personal names, language of the inscriptions, the script).","Do the Nabataeans ever call themselves Arabs? Check the inscriptions.","The last dated Nabataean inscriptions and the last use of the name: these set the taper of the band.","What became of the Edomites who lived there before them.","Negev towns: an anchor for each as a Nabataean foundation (Oboda's inscriptions first).","Greek text of Diodorus 19.94.4; Strabo 16.4.21 and 16.4.26 on their way of life three centuries later.","A population estimate for Petra, read at its source."] },
 
 /* ======================================================================= */
 { id:"circassians", name:"Circassians", era:"Modern", color:"#3f7a6a",
@@ -460,13 +616,10 @@ window.PEOPLES = [
 
 // Peoples on Zev's list not yet worked through. Shown as rows with no band, so nothing is drawn before it is researched.
 window.PEOPLES_NEXT = [
-  { name:"Canaanites / Amorites", era:"Bronze Age → Iron Age", hint:"The peoples of the land writ large. Names used by outsiders (Mesopotamia, Egypt) and in the Bible; what they called themselves is the open question. Planned as one line running on into the Iron Age coast, where the Greeks called them Phoenicians; scholars who see the Phoenicians as a culture of their own will be quoted beside those who do not." },
-  { name:"Hurrians", era:"Bronze Age", hint:"Hurrian names among the land's rulers in the Amarna letters, and Egypt's name Ḫurru for the land. To check: the archaeological and genetic evidence for people of Caucasus-related ancestry in the Bronze Age, and whether it continues into the Iron Age." },
   { name:"Israelites", era:"Iron Age", hint:"Held for careful work. An identity that more than one later people claims: both Judeans and Samaritans consider themselves Israel." },
   { name:"Judeans / Jews", era:"Iron Age → today", hint:"Held for careful work. Overlaps with Israelites; when “Judean” becomes “Jew” is argued among scholars." },
   { name:"Samaritans", era:"Persian period → today", hint:"Held for careful work. They call themselves Israelites and “keepers” (Shamerim); others named them after Samaria. Still here." },
   { name:"Greeks of the classical period", era:"Classical", hint:"Settlers and soldiers versus local people who took up Greek ways: who counts as a Greek? Research under way." },
-  { name:"Nabataeans", era:"Classical", hint:"Arab traders and herders with a kingdom at Petra; nbṭw in their own inscriptions. The question: are they distinct from the later Arabs of the land, or the same people under an older name?" },
   { name:"Arabs", era:"Antiquity → today", hint:"Held for careful work. What they have called themselves in each period, and when “Palestinian” comes to mark them off from other Arabs. That last question has its own research track, and nothing on it appears here before it is reviewed." },
   { name:"Druze", era:"Medieval → today", hint:"A closed community since c. 1043 CE; call themselves al-Muwaḥḥidūn. When they reached Galilee, the Carmel and the Golan. Research under way (the Carmel villages are already on the main map at Daliyat al-Karmil)." }
 ];
