@@ -650,5 +650,10 @@ window.PEOPLES_NEXT = [
   { name:"German Templers", era:"1868 → 1940s", hint:"Colonies at Haifa, Jaffa, Sarona and Jerusalem; deported by the British. A likely removal stop." },
   { name:"Bahá'ís", era:"1868 → today", hint:"Centred on Akko and Haifa. To research." },
   { name:"Ahmadiyya", era:"1920s → today", hint:"The community of Kababir on the Carmel. To research." },
-  { name:"Christian churches", era:"Late antiquity → today", hint:"Copts, Ethiopians, Maronites, Syriac Christians. Religious communities cut across peoples, so how they are shown waits for the two-level design." }
+  { name:"Christian churches", era:"Late antiquity → today", hint:"Copts, Ethiopians, Maronites, Syriac Christians. Religious communities cut across peoples, so how they are shown waits for the two-level design." },
+  { name:"Yemenite Jews", era:"1880s → today", hint:"Arrivals from the 1880s and the airlift of 1949–50. A group within the Jews, to be shown at the finer level of the two-level design." },
+  { name:"Jews from the former Soviet Union", era:"1970s → today", hint:"The large immigration of the 1970s and after 1989, including family members who are not Jewish by religious law. Numbers and how people name themselves to research." },
+  { name:"Ethiopian Jews (Beta Israel)", era:"1980s → today", hint:"The airlifts of 1984 and 1991 and later arrivals. Their own name and others' names for them to research." },
+  { name:"Asylum seekers from Eritrea and Sudan", era:"2000s → today", hint:"People who crossed from Sinai, mostly between 2006 and 2012, living largely in south Tel Aviv. Numbers, religion by country of origin, legal status and departures all to check at the source before anything is written." },
+  { name:"Migrant workers (Thai, Filipino)", era:"1990s → today", hint:"Farm workers and carers on work visas. Whether they are a people of the land or a turning workforce is itself the question; numbers and sources to check." }
 ];
