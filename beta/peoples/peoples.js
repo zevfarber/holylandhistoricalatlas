@@ -655,5 +655,5 @@ window.PEOPLES_NEXT = [
   { name:"Jews from the former Soviet Union", era:"1970s → today", hint:"The large immigration of the 1970s and after 1989, including family members who are not Jewish by religious law. Numbers and how people name themselves to research." },
   { name:"Ethiopian Jews (Beta Israel)", era:"1980s → today", hint:"The airlifts of 1984 and 1991 and later arrivals. Their own name and others' names for them to research." },
   { name:"Asylum seekers from Eritrea and Sudan", era:"2000s → today", hint:"People who crossed from Sinai, mostly between 2006 and 2012, living largely in south Tel Aviv. Numbers, religion by country of origin, legal status and departures all to check at the source before anything is written." },
-  { name:"Migrant workers (Thai, Filipino)", era:"1990s → today", hint:"Farm workers and carers on work visas. Whether they are a people of the land or a turning workforce is itself the question; numbers and sources to check." }
+  { name:"Migrant workers (Thai, Filipino)", era:"1990s → today", hint:"Farm workers and carers on work visas. People living and working here today, shown so that small communities are not left out; individuals come and go on visas, the communities stay. Numbers and sources to check." }
 ];
