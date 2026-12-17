@@ -571,7 +571,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וַיִּלְכֹּד דָּוִד אֵת מְצֻדַת צִיּוֹן הִיא עִיר דָּוִד",
               trans:"“Nevertheless David took the stronghold of Zion; the same is the city of David.” (No text written in the 10th century names Jerusalem; this is the Bible's account.)",
-              role:"later", where:"2 Samuel 5:7" }
+              role:"later",
+              where:"2 Samuel 5:7" }
           ] },
         { id:"um-bible1",
           kind:"unit",
@@ -592,10 +593,12 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וַיֵּשֶׁב יְהוּדָה וְיִשְׂרָאֵל לָבֶטַח אִישׁ תַּחַת גַּפְנוֹ וְתַחַת תְּאֵנָתוֹ מִדָּן וְעַד־בְּאֵר שָׁבַע כֹּל יְמֵי שְׁלֹמֹה",
               trans:"“And Judah and Israel dwelt safely, every man under his vine and under his fig-tree, from Dan even to Beer-sheba, all the days of Solomon.”",
-              role:"later", where:"1 Kings 5:5 (4:25 in English Bibles)" },
+              role:"later",
+              where:"1 Kings 5:5 (4:25 in English Bibles)" },
             { orig:"מִדָּן וְעַד־בְּאֵר שָׁבַע",
               trans:"“from Dan even to Beer-sheba”",
-              role:"later", where:"2 Samuel 3:10" }
+              role:"later",
+              where:"2 Samuel 3:10" }
           ] },
         { id:"um-philistia",
           kind:"neighbor",
@@ -619,14 +622,15 @@ window.BORDERS = { eras:[
               where:"Calah (Nimrud) slab of Adad-nirari III, lines 12–13, c. 800 BCE. RIMA 3 A.0.104.8 (Grayson)" },
             { orig:"אָכִישׁ בֶּן־מַעֲכָה מֶלֶךְ גַּת",
               trans:"“Achish, son of Maacah, king of Gath”, in Solomon's reign.",
-              role:"later", where:"1 Kings 2:39" }
+              role:"later",
+              where:"1 Kings 2:39" }
           ],
           more:"This is the root of the later name Palestine. In this period it means only the southern coast; see the names page before reading it back." },
         { id:"um-tyre",
           kind:"neighbor",
           color:"#8f93a3",
           edge:"soft",
-          ring:[[34.85,32.9],[35.12,33.05],[35.4,33.15],[35.62,33.3],[35.78,33.7],[35.95,34.2],[35.7,34.42],[35.45,34.35],[35.2,34.0],[35.0,33.5],[34.95,33.15]],
+          ring:[[34.85,32.9],[35.12,33.05],[35.4,33.15],[35.62,33.3],[35.78,33.7],[35.95,34.2],[35.7,34.42],[35.45,34.35],[35.2,34],[35,33.5],[34.95,33.15]],
           label:{ at:[35.42,33.62],
             cls:"nb" },
           title:"Tyre",
@@ -641,7 +645,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וַיִּשְׁלַח חִירָם מֶלֶךְ־צוֹר אֶת־עֲבָדָיו אֶל־שְׁלֹמֹה … וַיִּכְרְתוּ בְרִית שְׁנֵיהֶם",
               trans:"“And Hiram king of Tyre sent his servants unto Solomon … and they two made a league together.” (The Bible's account; 1 Kings 9:11 adds that Solomon gave Hiram twenty cities in Galilee.)",
-              role:"later", where:"1 Kings 5:15, 5:26" }
+              role:"later",
+              where:"1 Kings 5:15, 5:26" }
           ],
           future:"Anchor: 1 Kings 5:15 (5:1 in English Bibles), Hiram king of Tyre." },
         { id:"um-aram",
@@ -663,7 +668,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וַיָּשֶׂם דָּוִד נְצִבִים בַּאֲרַם דַּמֶּשֶׂק וַתְּהִי אֲרָם לְדָוִד לַעֲבָדִים נוֹשְׂאֵי מִנְחָה",
               trans:"“Then David put garrisons in Syria of Damascus: and the Syrians became servants to David, and brought gifts.”",
-              role:"later", where:"2 Samuel 8:6",
+              role:"later",
+              where:"2 Samuel 8:6",
               check:"to check" }
           ],
           more:"Outside the Bible, Aram-Damascus first appears in Assyrian records of the 9th century BCE, as a strong kingdom of its own." },
@@ -686,7 +692,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וַיִּקַּח אֶת־עֲטֶרֶת־מַלְכָּם מֵעַל רֹאשׁוֹ … וַתְּהִי עַל־רֹאשׁ דָּוִד",
               trans:"“And he took their king's crown from off his head … and it was set on David's head.”",
-              role:"later", where:"2 Samuel 12:30",
+              role:"later",
+              where:"2 Samuel 12:30",
               check:"to check" }
           ] },
         { id:"um-moab",
@@ -708,7 +715,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וַתְּהִי מוֹאָב לְדָוִד לַעֲבָדִים נֹשְׂאֵי מִנְחָה",
               trans:"“And so the Moabites became David's servants, and brought gifts.”",
-              role:"later", where:"2 Samuel 8:2",
+              role:"later",
+              where:"2 Samuel 8:2",
               check:"to check" }
           ] },
         { id:"um-edom",
@@ -730,7 +738,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וַיָּשֶׂם בֶּאֱדוֹם נְצִבִים … וַיְהִי כָל־אֱדוֹם עֲבָדִים לְדָוִד",
               trans:"“And he put garrisons in Edom … and all they of Edom became David's servants.”",
-              role:"later", where:"2 Samuel 8:14",
+              role:"later",
+              where:"2 Samuel 8:14",
               check:"to check" }
           ] },
         { id:"um-negev",
@@ -772,7 +781,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"בְּעֶצְיוֹן־גֶּבֶר אֲשֶׁר אֶת־אֵלוֹת עַל־שְׂפַת יַם־סוּף בְּאֶרֶץ אֱדוֹם",
               trans:"“in Ezion-geber, which is beside Eloth, on the shore of the Red Sea, in the land of Edom.”",
-              role:"later", where:"1 Kings 9:26" }
+              role:"later",
+              where:"1 Kings 9:26" }
           ],
           more:"Tell el-Kheleifeh: dug by Nelson Glueck in 1938–40; re-assessed by Gary Pratico (1985, 1993). Some propose other locations for Ezion-geber, such as the island of Jezirat Faraun. On the city map, under Eilat: holylandhistoricalatlas.org/beta/atlas/#eilat",
           future:"Anchor: Pratico's re-assessment; Glueck's report; any newer finds." },
@@ -907,7 +917,7 @@ window.BORDERS = { eras:[
           kind:"neighbor",
           color:"#8f93a3",
           edge:"soft",
-          ring:[[34.85,32.9],[35.12,33.05],[35.4,33.15],[35.62,33.3],[35.78,33.7],[35.95,34.2],[35.7,34.42],[35.45,34.35],[35.2,34.0],[35.0,33.5],[34.95,33.15]],
+          ring:[[34.85,32.9],[35.12,33.05],[35.4,33.15],[35.62,33.3],[35.78,33.7],[35.95,34.2],[35.7,34.42],[35.45,34.35],[35.2,34],[35,33.5],[34.95,33.15]],
           label:{ at:[35.42,33.62],
             cls:"nb" },
           title:"Phoenicia: Tyre and Sidon",
@@ -1039,7 +1049,8 @@ window.BORDERS = { eras:[
         anchors:[
           { orig:"וַיִּקַּח אֶת־עִיּוֹן וְאֶת־אָבֵל בֵּית־מַעֲכָה וְאֶת־יָנוֹחַ וְאֶת־קֶדֶשׁ וְאֶת־חָצוֹר וְאֶת־הַגִּלְעָד וְאֶת־הַגָּלִילָה כֹּל אֶרֶץ נַפְתָּלִי וַיַּגְלֵם אַשּׁוּרָה",
             trans:"“…and took Ijon, and Abel-beth-maacah, and Janoah, and Kedesh, and Hazor, and Gilead, and Galilee, all the land of Naphtali; and he carried them captive to Assyria.”",
-            role:"later", where:"2 Kings 15:29" },
+            role:"later",
+            where:"2 Kings 15:29" },
           { orig:"KUR.É-ḫu-um-ri-a … [... ti]-il-lut LÚ.[ERIM.ḪI.A-šu ...] ⸢pu⸣-ḫur UN.MEŠ-šu [... a-na] KUR aš-šur ú-ra-a",
             trans:"“(As for) the land Bīt-Ḫumrî (Israel), I brought [to] Assyria [..., its “au]xiliary [army” ...] (and) all of its people, [...].” (Tadmor and Yamada's translation; brackets = broken or restored)",
             where:"Summary inscription of Tiglath-pileser III (RINAP 1, Tiglath-pileser III 42), lines 15′–17′" },
@@ -1048,7 +1059,8 @@ window.BORDERS = { eras:[
             where:"Tiglath-pileser III 21, lines 3′–9′ (RINAP 1). The name of Israel is restored, so that the list is Israel's is likely, not certain" },
           { orig:"וַיַּגְלֵם לָראוּבֵנִי וְלַגָּדִי וְלַחֲצִי שֵׁבֶט מְנַשֶּׁה וַיְבִיאֵם לַחְלַח וְחָבוֹר וְהָרָא וּנְהַר גּוֹזָן",
             trans:"“…he carried them away, even the Reubenites, and the Gadites, and the half-tribe of Manasseh, and brought them unto Halah, and Habor, and Hara, and to the river of Gozan.” (Gilead; no number)",
-            role:"tradition", where:"1 Chronicles 5:26" }
+            role:"tradition",
+            where:"1 Chronicles 5:26" }
         ] },
       arrows:[
         { at:[35.98,33.2],
@@ -1265,7 +1277,7 @@ window.BORDERS = { eras:[
           kind:"neighbor",
           color:"#8f93a3",
           edge:"soft",
-          ring:[[34.85,32.9],[35.12,33.05],[35.4,33.15],[35.62,33.3],[35.78,33.7],[35.95,34.2],[35.7,34.42],[35.45,34.35],[35.2,34.0],[35.0,33.5],[34.95,33.15]],
+          ring:[[34.85,32.9],[35.12,33.05],[35.4,33.15],[35.62,33.3],[35.78,33.7],[35.95,34.2],[35.7,34.42],[35.45,34.35],[35.2,34],[35,33.5],[34.95,33.15]],
           label:{ at:[35.42,33.62],
             cls:"nb" },
           title:"Phoenicia: Tyre and Sidon",
@@ -1371,7 +1383,10 @@ window.BORDERS = { eras:[
           text:"Nineveh and Calah →" }
       ] },
     { id:"dep720",
-      at:[{"ll":[35.19,32.28],"n":"Samaria"}],
+      at:[
+        { ll:[35.19,32.28],
+          n:"Samaria" }
+      ],
       kind:"event",
       same:"as720",
       tick:"Deportation",
@@ -1385,7 +1400,8 @@ window.BORDERS = { eras:[
         anchors:[
           { orig:"בִּשְׁנַת הַתְּשִׁעִית לְהוֹשֵׁעַ לָכַד מֶלֶךְ־אַשּׁוּר אֶת־שֹׁמְרוֹן וַיֶּגֶל אֶת־יִשְׂרָאֵל אַשּׁוּרָה וַיֹּשֶׁב אוֹתָם בַּחְלַח וּבְחָבוֹר נְהַר גּוֹזָן וְעָרֵי מָדָי",
             trans:"“In the ninth year of Hoshea, the king of Assyria took Samaria, and carried Israel away unto Assyria, and placed them in Halah, and in Habor, on the river of Gozan, and in the cities of the Medes.”",
-            role:"later", where:"2 Kings 17:6" },
+            role:"later",
+            where:"2 Kings 17:6" },
           { orig:"URU.sa-me-ri-na al-me ak-šud … 27 LIM 2 ME 90 UN.MEŠ a-šib ŠÀ-šú áš-lu-la",
             trans:"“I surrounded (and) conquered the city Samaria. I carried off as booty 27,290 of its inhabitants, conscripted fifty chariots from among them, and allowed the remainder to practice their (normal) occupations. I set a eunuch of mine over them.” (Frame's translation)",
             where:"Sargon II 7 (Khorsabad), lines 23–24 (RINAP 2). Copies differ: 27,290, 27,280, apparently 24,280" },
@@ -1397,7 +1413,8 @@ window.BORDERS = { eras:[
             where:"Sargon II 1 (Khorsabad Annals), lines 120–123 (RINAP 2)" },
           { orig:"וַיָּבֵא מֶלֶךְ־אַשּׁוּר מִבָּבֶל וּמִכּוּתָה וּמֵעַוָּא וּמֵחֲמָת וּסְפַרְוַיִם וַיֹּשֶׁב בְּעָרֵי שֹׁמְרוֹן תַּחַת בְּנֵי יִשְׂרָאֵל",
             trans:"“And the king of Assyria brought men from Babylon, and from Cuthah, and from Avva, and from Hamath and Sepharvaim, and placed them in the cities of Samaria instead of the children of Israel.”",
-            role:"later", where:"2 Kings 17:24" }
+            role:"later",
+            where:"2 Kings 17:24" }
         ] },
       arrows:[
         { at:[35.98,33.2],
@@ -1621,7 +1638,7 @@ window.BORDERS = { eras:[
           kind:"neighbor",
           color:"#8f93a3",
           edge:"soft",
-          ring:[[34.85,32.9],[35.12,33.05],[35.4,33.15],[35.62,33.3],[35.78,33.7],[35.95,34.2],[35.7,34.42],[35.45,34.35],[35.2,34.0],[35.0,33.5],[34.95,33.15]],
+          ring:[[34.85,32.9],[35.12,33.05],[35.4,33.15],[35.62,33.3],[35.78,33.7],[35.95,34.2],[35.7,34.42],[35.45,34.35],[35.2,34],[35,33.5],[34.95,33.15]],
           label:{ at:[35.42,33.62],
             cls:"nb" },
           title:"Phoenicia: Tyre and Sidon",
@@ -1729,7 +1746,12 @@ window.BORDERS = { eras:[
           text:"Nineveh and Dur-Sharrukin →" }
       ] },
     { id:"sen701",
-      at:[{"ll":[34.85,31.565],"n":"Lachish"},{"ll":[35.235,31.777],"n":"Jerusalem"}],
+      at:[
+        { ll:[34.85,31.565],
+          n:"Lachish" },
+        { ll:[35.235,31.777],
+          n:"Jerusalem" }
+      ],
       kind:"event",
       tick:"Sennacherib",
       year:"701 BCE",
@@ -1751,7 +1773,8 @@ window.BORDERS = { eras:[
             where:"2 Kings 18:13" },
           { orig:"וַיַּךְ בְּמַחֲנֵה אַשּׁוּר מֵאָה שְׁמוֹנִים וַחֲמִשָּׁה אָלֶף … וַיָּשׇׁב … וַיֵּשֶׁב בְּנִינְוֵה",
             trans:"“…and smote in the camp of the Assyrians a hundred fourscore and five thousand … So Sennacherib king of Assyria departed, and went and returned, and dwelt at Nineveh.”",
-            role:"tradition", where:"2 Kings 19:35–36" },
+            role:"tradition",
+            where:"2 Kings 19:35–36" },
           { orig:"Lachish reliefs",
             trans:"Wall reliefs from Sennacherib's palace at Nineveh: families leaving Lachish with carts and belongings.",
             where:"British Museum, Room 10. Photo: Zunkir, CC BY-SA 4.0 (Wikimedia Commons)",
@@ -1963,7 +1986,7 @@ window.BORDERS = { eras:[
           kind:"neighbor",
           color:"#8f93a3",
           edge:"soft",
-          ring:[[34.85,32.9],[35.12,33.05],[35.4,33.15],[35.62,33.3],[35.78,33.7],[35.95,34.2],[35.7,34.42],[35.45,34.35],[35.2,34.0],[35.0,33.5],[34.95,33.15]],
+          ring:[[34.85,32.9],[35.12,33.05],[35.4,33.15],[35.62,33.3],[35.78,33.7],[35.95,34.2],[35.7,34.42],[35.45,34.35],[35.2,34],[35,33.5],[34.95,33.15]],
           label:{ at:[35.42,33.62],
             cls:"nb" },
           title:"Phoenicia: Tyre and Sidon",
@@ -2068,7 +2091,10 @@ window.BORDERS = { eras:[
           cls:"rem" }
       ] },
     { id:"bab586",
-      at:[{"ll":[35.235,31.777],"n":"Jerusalem"}],
+      at:[
+        { ll:[35.235,31.777],
+          n:"Jerusalem" }
+      ],
       kind:"event",
       tick:"Babylon",
       year:"597–586 BCE",
@@ -2096,7 +2122,8 @@ window.BORDERS = { eras:[
             where:"Jeremiah 52:28–30" },
           { orig:"ἦσαν δὲ οὗτοι πάντες εἰς μυρίους ὀκτακοσίους τριακονταδύο",
             trans:"“…and these were in all 10,832.” (597 BCE)",
-            role:"later", where:"Josephus, Jewish Antiquities 10.101 (Niese); translation by our researcher" },
+            role:"later",
+            where:"Josephus, Jewish Antiquities 10.101 (Niese); translation by our researcher" },
           { orig:"וַיָּקֻמוּ כׇל־הָעָם מִקָּטֹן וְעַד־גָּדוֹל … וַיָּבֹאוּ מִצְרָיִם כִּי יָרְאוּ מִפְּנֵי כַשְׂדִּים",
             trans:"“And all the people, both small and great … arose, and came to Egypt; for they were afraid of the Chaldeans.” (Jeremiah 43:7: “and they came even to Tahpanhes”.)",
             where:"2 Kings 25:26" }
@@ -2280,7 +2307,7 @@ window.BORDERS = { eras:[
           kind:"neighbor",
           color:"#8f93a3",
           edge:"soft",
-          ring:[[34.85,32.9],[35.12,33.05],[35.4,33.15],[35.62,33.3],[35.78,33.7],[35.95,34.2],[35.7,34.42],[35.45,34.35],[35.2,34.0],[35.0,33.5],[34.95,33.15]],
+          ring:[[34.85,32.9],[35.12,33.05],[35.4,33.15],[35.62,33.3],[35.78,33.7],[35.95,34.2],[35.7,34.42],[35.45,34.35],[35.2,34],[35,33.5],[34.95,33.15]],
           label:{ at:[35.42,33.62],
             cls:"nb" },
           title:"Phoenicia: Tyre and Sidon",
@@ -2328,7 +2355,8 @@ window.BORDERS = { eras:[
               where:"Jeremiah 27:3" },
             { orig:"ἐπολέμησε καὶ Μωαβίταις καὶ Ἀμμανίταις",
               trans:"“He made war on both the Moabites and the Ammonites” (Nebuchadnezzar's 23rd year).",
-              role:"later", where:"Josephus, Jewish Antiquities 10.181 (Niese); translation by our researcher" },
+              role:"later",
+              where:"Josephus, Jewish Antiquities 10.181 (Niese); translation by our researcher" },
             { orig:"šá ᵐba-aʾ-sa DUMU ru-ḫu-bi KUR.a-ma-na-a-a",
               trans:"“…troops of Baʾsa of Bīt-Ruḫubi, of the land Ammon.”",
               where:"Kurkh Monolith of Shalmaneser III, col. ii 94–95, 853 BCE. RIMA 3 A.0.102.2 (Grayson)" }
@@ -2354,7 +2382,8 @@ window.BORDERS = { eras:[
               where:"Jeremiah 27:3" },
             { orig:"ἐπολέμησε καὶ Μωαβίταις καὶ Ἀμμανίταις",
               trans:"“He made war on both the Moabites and the Ammonites” (Nebuchadnezzar's 23rd year).",
-              role:"later", where:"Josephus, Jewish Antiquities 10.181 (Niese); translation by our researcher" },
+              role:"later",
+              where:"Josephus, Jewish Antiquities 10.181 (Niese); translation by our researcher" },
             { orig:"אנך·משע·בן·כמש[ית]·מלך·מאב·הדיבני",
               trans:"“I am Mesha, son of Kemosh[-yat], king of Moab, the Dibonite.”",
               where:"Mesha Stele, line 1 (Louvre AO 5066), c. 840 BCE. Cooke (1903), no. 1. Brackets = restored" }
@@ -2663,7 +2692,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"ἀπό τε τῆς ὀρεινῆς Ἰουδαίας καὶ τῶν περὶ Ἱεροσόλυμα τόπων καὶ τῆς Σαμαρείτιδος καὶ τῶν ἐν Γαριζείν",
               trans:"Ptolemy I took captives “from the hill country of Judea and the places around Jerusalem, and from Samaritis and those on Gerizim”. (translation by our researcher)",
-              role:"later", where:"Josephus, Jewish Antiquities 12.7 (Niese); written c. 93 CE" }
+              role:"later",
+              where:"Josephus, Jewish Antiquities 12.7 (Niese); written c. 93 CE" }
           ] },
         { id:"pt-galilee",
           kind:"unit",
@@ -3114,7 +3144,12 @@ window.BORDERS = { eras:[
           ] }
       ] },
     { id:"depIdumea",
-      at:[{"ll":[34.9,31.59],"n":"Marisa"},{"ll":[35.03,31.5],"n":"Adora"}],
+      at:[
+        { ll:[34.9,31.59],
+          n:"Marisa" },
+        { ll:[35.03,31.5],
+          n:"Adora" }
+      ],
       kind:"event",
       tick:"Idumeans",
       year:"c. 112–107 BCE",
@@ -3137,7 +3172,12 @@ window.BORDERS = { eras:[
         ] },
       same:"has104" },
     { id:"depSamaria",
-      at:[{"ll":[35.272,32.2],"n":"Mount Gerizim"},{"ll":[35.19,32.28],"n":"Samaria"}],
+      at:[
+        { ll:[35.272,32.2],
+          n:"Mount Gerizim" },
+        { ll:[35.19,32.28],
+          n:"Samaria" }
+      ],
       kind:"event",
       tick:"Gerizim and Samaria",
       year:"c. 111–107 BCE",
@@ -3282,7 +3322,10 @@ window.BORDERS = { eras:[
           ] }
       ] },
     { id:"dep96",
-      at:[{"ll":[34.46,31.51],"n":"Gaza"}],
+      at:[
+        { ll:[34.46,31.51],
+          n:"Gaza" }
+      ],
       kind:"event",
       tick:"Gaza destroyed",
       year:"c. 96 BCE",
@@ -3661,7 +3704,10 @@ window.BORDERS = { eras:[
           ] }
       ] },
     { id:"dep4",
-      at:[{"ll":[35.28,32.753],"n":"Sepphoris"}],
+      at:[
+        { ll:[35.28,32.753],
+          n:"Sepphoris" }
+      ],
       kind:"event",
       tick:"Sepphoris",
       year:"4 BCE",
@@ -3901,7 +3947,10 @@ window.BORDERS = { eras:[
       ],
       span:"Herod's sons: Archelaus 4 BCE–6 CE; Antipas 4 BCE–39 CE; Philip 4 BCE–34 CE. Roman governors in Judea from 6 CE" },
     { id:"dep70",
-      at:[{"ll":[35.235,31.777],"n":"Jerusalem"}],
+      at:[
+        { ll:[35.235,31.777],
+          n:"Jerusalem" }
+      ],
       kind:"event",
       tick:"Jerusalem destroyed",
       year:"70 CE",
@@ -3920,7 +3969,8 @@ window.BORDERS = { eras:[
             where:"Tacitus (Roman historian, c. 105 CE), Histories 5.13" },
           { orig:"בְּתִשְׁעָה בְאָב … וְחָרַב הַבַּיִת בָּרִאשׁוֹנָה וּבַשְּׁנִיָּה",
             trans:"“On the Ninth of Av … the Temple was destroyed the first time … and the second time.”",
-            role:"tradition", where:"Mishnah Taanit 4:6 (c. 200 CE); translation William Davidson edition (Sefaria)" },
+            role:"tradition",
+            where:"Mishnah Taanit 4:6 (c. 200 CE); translation William Davidson edition (Sefaria)" },
           { orig:"κελεύων πᾶσαν γῆν ἀποδόσθαι τῶν Ἰουδαίων",
             trans:"Vespasian ordered “that all the land of the Jews be sold off”; 800 veterans were settled at Emmaus. (translation by our researcher)",
             where:"Josephus, Jewish War 7.216–217" }
@@ -4051,7 +4101,12 @@ window.BORDERS = { eras:[
           ] }
       ] },
     { id:"dep135",
-      at:[{"ll":[35.235,31.777],"n":"Jerusalem"},{"ll":[35.135,31.73],"n":"Betar"}],
+      at:[
+        { ll:[35.235,31.777],
+          n:"Jerusalem" },
+        { ll:[35.135,31.73],
+          n:"Betar" }
+      ],
       kind:"event",
       tick:"After Bar Kokhba",
       year:"135 CE",
@@ -4070,10 +4125,12 @@ window.BORDERS = { eras:[
             where:"Eusebius (Christian bishop, c. 313 CE), Church History 4.6.3; translation McGiffert" },
           { orig:"post ultimam eversionem, quam sustinuerunt ab Adriano, multa hominum millia venundata sint, et quae vendi non potuerint, translata in Aegyptum",
             trans:"“After the last overthrow, which they suffered from Hadrian, many thousands of people were sold, and those who could not be sold were taken to Egypt.” (translation by our researcher)",
-            role:"later", where:"Jerome, Commentary on Zechariah 3 (on Zech. 11:4–5), citing old histories and the traditions of the Jews" },
+            role:"later",
+            where:"Jerome, Commentary on Zechariah 3 (on Zech. 11:4–5), citing old histories and the traditions of the Jews" },
           { orig:"וְנִלְכְּדָה בֵיתָר, וְנֶחְרְשָׁה הָעִיר",
             trans:"“…and Beitar was captured; and the city was plowed.”",
-            role:"tradition", where:"Mishnah Taanit 4:6; translation William Davidson edition (Sefaria)" }
+            role:"tradition",
+            where:"Mishnah Taanit 4:6; translation William Davidson edition (Sefaria)" }
         ] },
       same:"y140" },
     { id:"y140",
@@ -4188,7 +4245,10 @@ window.BORDERS = { eras:[
       ],
       cityHead:"Places" },
     { id:"dep484",
-      at:[{"ll":[35.272,32.2],"n":"Mount Gerizim"}],
+      at:[
+        { ll:[35.272,32.2],
+          n:"Mount Gerizim" }
+      ],
       kind:"event",
       same:"byz",
       tick:"Gerizim taken",
@@ -4200,9 +4260,25 @@ window.BORDERS = { eras:[
         by:"The emperor Zeno",
         to:"Barred from the summit; they stayed in Neapolis below",
         text:"The Christian writers tell of a Samaritan attack and its punishment; the Samaritan chronicle tells of persecution under Zeno. Each is quoted in its own words.",
-        anchors:[{"orig": "He drove out the Samaritans from Mt. Garizin and straightway handed it over to the Christians, and building a church on the summit he dedicated it to the Mother of God", "trans": "Said of the emperor Zeno. Procopius adds (5.7.8) that Zeno placed a large garrison “in the city below”.", "where": "Procopius, Buildings 5.7.7 (written c. 550s, about seventy years later); English of H. B. Dewing (Loeb, 1940)", "role": "later", "check": "the Greek is still to transcribe; the English is Dewing's"}, {"orig": "ἐποίησε τὴν συναγωγὴν αὐτῶν τὴν οὖσαν εἰς τὸ Γαργαζὶ ὄρος εὐκτήριον οἶκον τῆς ἁγίας Θεοτόκου Μαρίας … ποιήσας διάταξιν μὴ στρατεύεσθαι Σαμαρείτην, δημεύσας καὶ τοὺς εὐπόρους αὐτῶν", "trans": "“He made their synagogue on Mount Gargazi (Gerizim) a house of prayer of the holy Theotokos Mary … made an ordinance that no Samaritan serve in the army, confiscating the property of their wealthy.” (translation by our researcher)", "where": "John Malalas, Chronographia 15.8 (6th century; Dindorf, Bonn 1831, pp. 382–383)"}, {"orig": "فمن لم يسجد يقتله بالسيف او يصلبه او يحرقه بالنار واما اكثر بيوت خلت وضياع خربت من جور زينون", "trans": "“Whoever did not prostrate himself he would kill by the sword, or crucify, or burn with fire; and most houses were emptied and estates ruined through the injustice of Zeno.” The Samaritan side. (translation by our researcher; the sentence before, saying what was to be bowed to, is not yet read)", "where": "Abu'l-Fath, Kitāb al-Taʾrīkh (Samaritan chronicle, 14th century), ed. E. Vilmar (1865), p. 172", "role": "later"}] } },
+        anchors:[
+          { orig:"He drove out the Samaritans from Mt. Garizin and straightway handed it over to the Christians, and building a church on the summit he dedicated it to the Mother of God",
+            trans:"Said of the emperor Zeno. Procopius adds (5.7.8) that Zeno placed a large garrison “in the city below”.",
+            where:"Procopius, Buildings 5.7.7 (written c. 550s, about seventy years later); English of H. B. Dewing (Loeb, 1940)",
+            role:"later",
+            check:"the Greek is still to transcribe; the English is Dewing's" },
+          { orig:"ἐποίησε τὴν συναγωγὴν αὐτῶν τὴν οὖσαν εἰς τὸ Γαργαζὶ ὄρος εὐκτήριον οἶκον τῆς ἁγίας Θεοτόκου Μαρίας … ποιήσας διάταξιν μὴ στρατεύεσθαι Σαμαρείτην, δημεύσας καὶ τοὺς εὐπόρους αὐτῶν",
+            trans:"“He made their synagogue on Mount Gargazi (Gerizim) a house of prayer of the holy Theotokos Mary … made an ordinance that no Samaritan serve in the army, confiscating the property of their wealthy.” (translation by our researcher)",
+            where:"John Malalas, Chronographia 15.8 (6th century; Dindorf, Bonn 1831, pp. 382–383)" },
+          { orig:"فمن لم يسجد يقتله بالسيف او يصلبه او يحرقه بالنار واما اكثر بيوت خلت وضياع خربت من جور زينون",
+            trans:"“Whoever did not prostrate himself he would kill by the sword, or crucify, or burn with fire; and most houses were emptied and estates ruined through the injustice of Zeno.” The Samaritan side. (translation by our researcher; the sentence before, saying what was to be bowed to, is not yet read)",
+            where:"Abu'l-Fath, Kitāb al-Taʾrīkh (Samaritan chronicle, 14th century), ed. E. Vilmar (1865), p. 172",
+            role:"later" }
+        ] } },
     { id:"dep529",
-      at:[{"ll":[35.272,32.2],"n":"Mount Gerizim"}],
+      at:[
+        { ll:[35.272,32.2],
+          n:"Mount Gerizim" }
+      ],
       kind:"event",
       same:"byz",
       tick:"Samaritan revolt",
@@ -4214,7 +4290,17 @@ window.BORDERS = { eras:[
         by:"The Byzantine army, under Justinian",
         to:"Killed, enslaved, or fled",
         text:"The accounts we have are both Christian, and their numbers cannot both be right: Procopius gives 100,000 dead, Malalas 20,000 dead, with others fleeing to Gerizim and to the Trachon and 20,000 children sold abroad. Justinian's laws ordered Samaritan synagogues pulled down. The Samaritan chronicle of Abu'l-Fath, as printed, has no account of 529.",
-        anchors:[{"orig": "καὶ λέγονται μυριάδες ἀνθρώπων δέκα ἐν τῷ πόνῳ τούτῳ ἀπολωλέναι, καὶ χώρα ἡ πάσης γῆς ἀγαθὴ μάλιστα ἔρημος γεωργῶν ἀπ᾽ αὐτοῦ γέγονε.", "trans": "“And it is said that one hundred thousand men perished in this struggle, and the land, which is the finest in the world, became in consequence destitute of farmers.” (Dewing, Loeb 1935)", "where": "Procopius, Secret History 11.29 (c. 550), a contemporary hostile to Justinian; Greek ed. J. Haury"}, {"orig": "ἔπεσον δὲ ἐκ τῶν Σαμαρειτῶν ἐν τῷ πολέμῳ χιλιάδες εἴκοσι· καὶ οἱ μὲν ἔφυγον εἰς τὸ ὄρος τὸ λεγόμενον Ἀργαρίζιν, ἄλλοι δὲ εἰς τὸν Τραχῶνα εἰς τὸ λεγόμενον σιδηροῦν ὄρος. ἔλαβε δὲ καὶ ὁ φύλαρχος Σαρακηνὸς ὁ τῶν Ῥωμαίων προῖδαν ἐξ αὐτῶν χιλιάδας εἴκοσι παίδων καὶ κορασίων, οὕστινας λαβὼν αἰχμαλώτους ἐπώλησεν ἐν τοῖς Περσικοῖς καὶ Ἰνδικοῖς μέρεσιν.", "trans": "“Twenty thousand of the Samaritans fell in the war; some fled to the mountain called Argarizin, others into the Trachon to the so-called Iron Mountain. And the Saracen phylarch of the Romans took as booty twenty thousand boys and girls of theirs, and sold them as captives in the Persian and Indian parts.” (translation by our researcher)", "where": "John Malalas, Chronographia 18.35 (6th century; Dindorf, Bonn 1831, p. 447)"}, {"orig": "Αἱ τῶν Σαμαρειτῶν συναγωγαὶ καθαιροῦνται καί, ἐὰν ἄλλας ἐπιχειρήσωσι ποιῆσαι, τιμωροῦνται.", "trans": "“The synagogues of the Samaritans are to be demolished, and if they try to build others, they are punished.” No law found bans them from living anywhere. (translation by our researcher)", "where": "Codex Justinianus 1.5.17 (ed. P. Krueger, 1877, p. 82); exact year not yet fixed"}] } },
+        anchors:[
+          { orig:"καὶ λέγονται μυριάδες ἀνθρώπων δέκα ἐν τῷ πόνῳ τούτῳ ἀπολωλέναι, καὶ χώρα ἡ πάσης γῆς ἀγαθὴ μάλιστα ἔρημος γεωργῶν ἀπ᾽ αὐτοῦ γέγονε.",
+            trans:"“And it is said that one hundred thousand men perished in this struggle, and the land, which is the finest in the world, became in consequence destitute of farmers.” (Dewing, Loeb 1935)",
+            where:"Procopius, Secret History 11.29 (c. 550), a contemporary hostile to Justinian; Greek ed. J. Haury" },
+          { orig:"ἔπεσον δὲ ἐκ τῶν Σαμαρειτῶν ἐν τῷ πολέμῳ χιλιάδες εἴκοσι· καὶ οἱ μὲν ἔφυγον εἰς τὸ ὄρος τὸ λεγόμενον Ἀργαρίζιν, ἄλλοι δὲ εἰς τὸν Τραχῶνα εἰς τὸ λεγόμενον σιδηροῦν ὄρος. ἔλαβε δὲ καὶ ὁ φύλαρχος Σαρακηνὸς ὁ τῶν Ῥωμαίων προῖδαν ἐξ αὐτῶν χιλιάδας εἴκοσι παίδων καὶ κορασίων, οὕστινας λαβὼν αἰχμαλώτους ἐπώλησεν ἐν τοῖς Περσικοῖς καὶ Ἰνδικοῖς μέρεσιν.",
+            trans:"“Twenty thousand of the Samaritans fell in the war; some fled to the mountain called Argarizin, others into the Trachon to the so-called Iron Mountain. And the Saracen phylarch of the Romans took as booty twenty thousand boys and girls of theirs, and sold them as captives in the Persian and Indian parts.” (translation by our researcher)",
+            where:"John Malalas, Chronographia 18.35 (6th century; Dindorf, Bonn 1831, p. 447)" },
+          { orig:"Αἱ τῶν Σαμαρειτῶν συναγωγαὶ καθαιροῦνται καί, ἐὰν ἄλλας ἐπιχειρήσωσι ποιῆσαι, τιμωροῦνται.",
+            trans:"“The synagogues of the Samaritans are to be demolished, and if they try to build others, they are punished.” No law found bans them from living anywhere. (translation by our researcher)",
+            where:"Codex Justinianus 1.5.17 (ed. P. Krueger, 1877, p. 82); exact year not yet fixed" }
+        ] } },
     { id:"byz",
       range:"c. 400–614 CE",
       tick:"Byzantine",
@@ -4372,7 +4458,10 @@ window.BORDERS = { eras:[
       ],
       span:"Byzantine rule here: from the 4th century to the Arab conquest, 634–640" },
     { id:"dep614",
-      at:[{"ll":[35.235,31.777],"n":"Jerusalem"}],
+      at:[
+        { ll:[35.235,31.777],
+          n:"Jerusalem" }
+      ],
       kind:"event",
       same:"sas620",
       tick:"Persians take Jerusalem",
@@ -4394,10 +4483,14 @@ window.BORDERS = { eras:[
             check:"the Armenian text not yet seen" },
           { orig:"παρέλαβον οἱ Πέρσαι τὸν Ἰορδάνην καὶ Παλαιστίνην καὶ τὴν ἁγίαν πόλιν πολέμῳ καὶ πολλοὺς ἀπέκτειναν ἐν αὐτῇ διὰ χειρὸς τῶν Ἰουδαίων, ὥς φασί τινες, μυριάδας ἐννέα",
             trans:"“The Persians took the Jordan, Palestine and the holy city by war, and killed many in it through the hand of the Jews, as some say, 90,000.” He adds that the patriarch and the Cross were taken to Persia “with many captives”. (translation by our researcher)",
-            role:"later", where:"Theophanes (Byzantine chronicler, c. 813), Chronographia, A.M. 6106, de Boor p. 300.29–301.5" }
+            role:"later",
+            where:"Theophanes (Byzantine chronicler, c. 813), Chronographia, A.M. 6106, de Boor p. 300.29–301.5" }
         ] } },
     { id:"dep617",
-      at:[{"ll":[35.235,31.777],"n":"Jerusalem"}],
+      at:[
+        { ll:[35.235,31.777],
+          n:"Jerusalem" }
+      ],
       kind:"event",
       same:"sas620",
       tick:"Jews driven out",
@@ -4560,7 +4653,10 @@ window.BORDERS = { eras:[
           ] }
       ] },
     { id:"dep630",
-      at:[{"ll":[35.235,31.777],"n":"Jerusalem"}],
+      at:[
+        { ll:[35.235,31.777],
+          n:"Jerusalem" }
+      ],
       kind:"event",
       same:"byz",
       tick:"Jews expelled",
@@ -4574,7 +4670,8 @@ window.BORDERS = { eras:[
         anchors:[
           { orig:"ἀπήλασε τοὺς Ἑβραίους ἀπὸ τῆς ἁγίας πόλεως, κελεύσας μὴ ἔχειν αὐτοὺς ἐξουσίαν ἀπὸ τριῶν μιλίων τῆς ἁγίας πόλεως πλησιάζειν",
             trans:"The emperor entered Jerusalem, restored the patriarch and the Cross, “and drove the Hebrews out of the holy city, ordering that they should not have leave to come nearer the holy city than three miles”. (translation by our researcher)",
-            role:"later", where:"Theophanes, Chronographia, A.M. 6120, de Boor p. 328.23–28" }
+            role:"later",
+            where:"Theophanes, Chronographia, A.M. 6120, de Boor p. 328.23–28" }
         ] } },
     { id:"conq634",
       range:"634–636",
@@ -4754,7 +4851,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"قالوا وأوّل وقعة كانت بين المسلمين وعدوّهم بقرية من قرى غزّة يقال لها داثن",
               trans:"“The first conflict between the Moslems and the enemy took place in Dathin, one of the villages of Ghazzah.”",
-              role:"later", where:"al-Balādhurī (9th century), Futūḥ al-Buldān, ed. de Goeje, p. 109.9–12; translation Hitti" },
+              role:"later",
+              where:"al-Balādhurī (9th century), Futūḥ al-Buldān, ed. de Goeje, p. 109.9–12; translation Hitti" },
             { orig:"fuit pugna Romanorum cum Arabibus Moḥamedi in Palestina ad orientem Gazae duodecim miliaribus: aufugerunt Romani et dereliquerunt Patricium filium Iardan, et hunc occiderunt Arabes. Ibi occisi sunt quasi quadraginta milia rusticorum pauperum e Palaestina: christiani, iudaei et samaritani.",
               trans:"“There was a battle of the Romans with the Arabs of Muḥammad in Palestine, twelve miles east of Gaza” on Friday 4 February 634. “The Romans fled … About forty thousand poor villagers of Palestine were killed: Christians, Jews and Samaritans.” (The editor thought the number misunderstood; many translators read 4,000. That this battle is Dathin is a modern identification.) (translation by our researcher)",
               where:"Chronicle of 640 (Thomas the Presbyter, Syriac), in Chabot's Latin, CSCO Scr. Syri III.4, p. 114",
@@ -4779,7 +4877,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"ثمّ كانت وقعة أجنادين وشهدها من الروم زهاء مائة ألف",
               trans:"“In this battle about 100,000 Greeks took part.” It was fought “on Monday twelve days before the end of Jumada I, year 13” (634); others give dates in Jumada II.",
-              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, pp. 113.13–114.14; translation Hitti" }
+              role:"later",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, pp. 113.13–114.14; translation Hitti" }
           ] }
       ],
       cityHead:"Places" },
@@ -4808,10 +4907,12 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"فكان عمرو بن العاصى يقصد لفلسطين وكان شرحبيل يقصد للاردنّ وكان يزيد بن ابى سفين يقصد لارض دمشق",
               trans:"“ʿAmr b. al-ʿĀṣ made for Filasṭīn, Shuraḥbīl for al-Urdunn, Yazīd b. Abī Sufyān for the land of Damascus.” (Abū Bakr ordered Khālid “to march to al-Shām”, p. 109.) (translation by our researcher)",
-              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 116.4–6" },
+              role:"later",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 116.4–6" },
             { orig:"ثمّ انّ عمرو بن العاصى فتح غزّة فى خلافة ابى بكر",
               trans:"“Later on in the caliphate of abu-Bakr, ʿAmr ibn-al-ʿAsi effected the conquest of Ghazzah” (before August 634).",
-              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 138; translation Hitti, p. 213" }
+              role:"later",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 138; translation Hitti, p. 213" }
           ] },
         { id:"c2-byz",
           kind:"neighbor",
@@ -4830,7 +4931,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"Ἡράκλειος δὲ τὴν Συρίαν καταλιπὼν ὡς ἀπελπίσας, ἄρας καὶ τὰ τίμια ξύλα ἀπὸ Ἱερουσαλὴμ ἐπὶ τὴν Κωνσταντινούπολιν ἀπῄει",
               trans:"“Heraclius, leaving Syria as one who had given up hope, took the precious wood from Jerusalem too and went off to Constantinople.” (al-Balādhurī: after the Yarmuk he “fled from Antioch to Constantinople”.) (translation by our researcher)",
-              role:"later", where:"Theophanes, Chronographia, A.M. 6125, de Boor p. 337.8–10" }
+              role:"later",
+              where:"Theophanes, Chronographia, A.M. 6125, de Boor p. 337.8–10" }
           ] },
         { id:"c2-jerusalem",
           kind:"city",
@@ -4850,7 +4952,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"وقدم ابو عبيدة … وذلك فى سنة ١٦ وهو محاصر ايلياء وايلياء مدينة بيت المقدس",
               trans:"Abū ʿUbayda came “in the year 16 while he [ʿAmr] was besieging Īliyāʾ, and Īliyāʾ is the city of Bayt al-Maqdis”. Theophanes: Umar “besieged the holy city for two years”. (translation by our researcher)",
-              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 138.13–15; Theophanes, de Boor p. 339.15–16" }
+              role:"later",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 138.13–15; Theophanes, de Boor p. 339.15–16" }
           ] },
         { id:"c2-caesarea",
           kind:"city",
@@ -4870,7 +4973,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"the first to lay siege to the city was ʿAmr ibn-al-ʿAsi who made his descent on it in Jumada I, year 13",
               trans:"Theophanes: Caesarea fell “after a seven-year siege”.",
-              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 140; translation Hitti, p. 216",
+              role:"later",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 140; translation Hitti, p. 216",
               check:"the Arabic of this line not yet seen" }
           ] },
         { id:"c2-ascalon",
@@ -4891,7 +4995,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"ففتح عسقلان صلحا بعد كيد ويقال انّ عمرو بن العاصى كان فتحها ثمّ نقض اهلها وامدّهم الروم ففتحها معوية",
               trans:"After Caesarea, “Muʿawiyah conquered ʿAskalan which capitulated after some resistance. According to others, however, it was ʿAmr ibn-al-ʿAsi who first conquered the city. Later, its inhabitants violated the covenant and were reinforced by the Greeks.”",
-              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 142; translation Hitti, p. 219" }
+              role:"later",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 142; translation Hitti, p. 219" }
           ] },
         { id:"c2-fahl",
           kind:"city",
@@ -4912,7 +5017,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"قالوا وكانت وقعة فحل من الاردنّ لليلتين بقيتا من ذى القعدة بعد خلافة عمر بن الخطّاب رضه بخمسة اشهر",
               trans:"“The battle of Fihl in the province of the Jordan was fought two days before the end of dhu-l-Kaʿdah and five months after the proclamation of ʿUmar ibn-al-Khattab as caliph” (January 635; al-Ṭabarī says six months). “The Greek patrician with about 10,000 men was slaughtered.”",
-              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 115.3–4; translation Hitti, pp. 176–177" }
+              role:"later",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 115.3–4; translation Hitti, pp. 176–177" }
           ] },
         { id:"c2-yarmuk",
           kind:"city",
@@ -4936,10 +5042,12 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"قالوا جمع هرقل جموعا كثيرة من الروم واهل الشام واهل الجزيرة وارمينية تكون زهاء مائتى الف",
               trans:"“Heraclius gathered large bodies of Greeks, Syrians, Mesopotamians and Armenians numbering about 200,000 … In this battle 24,000 Moslems took part … some 70,000 of them were put to death, and their remnants took to flight.” Fought “in Rajab, year 15” (August 636).",
-              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, pp. 135, 137; translation Hitti, pp. 207, 210" },
+              role:"later",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, pp. 135, 137; translation Hitti, pp. 207, 210" },
             { orig:"ἀνέμου δὲ πνεύσαντος κατὰ Ῥωμαίων νότου, μὴ δυνηθέντες ἀντωπῆσαι τοῖς ἐχθροῖς διὰ τὸν κονιορτὸν ἡττῶνται … ἦσαν δὲ ἀμφοτέρων τῶν στρατηγῶν χιλιάδες μ΄",
               trans:"On Tuesday 23 Loos “a south wind blew against the Romans; unable to face the enemy because of the dust, they were beaten” and perished in the river's narrows; the two generals' armies “numbered 40,000”. (translation by our researcher)",
-              role:"later", where:"Theophanes, Chronographia, A.M. 6126, de Boor p. 338.1–9" }
+              role:"later",
+              where:"Theophanes, Chronographia, A.M. 6126, de Boor p. 338.1–9" }
           ] }
       ],
       cityHead:"Places" },
@@ -4957,13 +5065,16 @@ window.BORDERS = { eras:[
         anchors:[
           { orig:"ولكنّ دمشق لمّا فُتحت لحق بشر كثير من اهلها بهرقل وهو بانطاكية فكثرت فضول منازلها فنزلها المسلمون",
             trans:"“When Damascus was taken possession of, a great number of its inhabitants fled to Heraclius who was then at Antioch, leaving many vacant dwellings behind that were later occupied by the Moslems.”",
-            role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 123.4–6 (citing al-Wāqidī); translation Hitti" },
+            role:"later",
+            where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 123.4–6 (citing al-Wāqidī); translation Hitti" },
           { orig:"ففتحها فتحا يسيرا وجلا كثيرا من اهلها",
             trans:"Of Sidon, ʿIrqa, Jubayl and Beirut: “These cities he conquered with great facility, expelling many of their inhabitants” (Hitti); the Arabic can also be read “and many of their people left”.",
-            role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 126" },
+            role:"later",
+            where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 126" },
           { orig:"وعليهم ان يُخرجوا منها الروم واللصوت فمن خرج منهم فانّه آمن على نفسه وماله حتّى يبلغوا مأمنهم ومن اقام منهم فهو آمن",
             trans:"“And they must expel from it the Rūm and the robbers. Whoever of them leaves is safe in his person and property until they reach their place of safety; whoever of them stays is safe…” and townspeople who wish may go with the Rūm. (translation by our researcher)",
-            role:"later", where:"The assurance to the people of Īliyāʾ (Jerusalem), in al-Ṭabarī, Taʾrīkh, ed. de Goeje, I, 2406.1–5" }
+            role:"later",
+            where:"The assurance to the people of Īliyāʾ (Jerusalem), in al-Ṭabarī, Taʾrīkh, ed. de Goeje, I, 2406.1–5" }
         ] } },
     { id:"jer638",
       range:"c. 637–640",
@@ -4989,7 +5100,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"فكان عمرو بن العاصى يقصد لفلسطين وكان شرحبيل يقصد للاردنّ وكان يزيد بن ابى سفين يقصد لارض دمشق",
               trans:"“ʿAmr b. al-ʿĀṣ made for Filasṭīn, Shuraḥbīl for al-Urdunn, Yazīd b. Abī Sufyān for the land of Damascus.” (Abū Bakr ordered Khālid “to march to al-Shām”, p. 109.) (translation by our researcher)",
-              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 116.4–6" }
+              role:"later",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 116.4–6" }
           ] },
         { id:"c3-caesarea",
           kind:"city",
@@ -5009,7 +5121,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"the first to lay siege to the city was ʿAmr ibn-al-ʿAsi who made his descent on it in Jumada I, year 13",
               trans:"Theophanes: Caesarea fell “after a seven-year siege”.",
-              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 140; translation Hitti, p. 216",
+              role:"later",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 140; translation Hitti, p. 216",
               check:"the Arabic of this line not yet seen" }
           ] },
         { id:"c3-ascalon",
@@ -5030,7 +5143,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"ففتح عسقلان صلحا بعد كيد ويقال انّ عمرو بن العاصى كان فتحها ثمّ نقض اهلها وامدّهم الروم ففتحها معوية",
               trans:"After Caesarea, “Muʿawiyah conquered ʿAskalan which capitulated after some resistance. According to others, however, it was ʿAmr ibn-al-ʿAsi who first conquered the city. Later, its inhabitants violated the covenant and were reinforced by the Greeks.”",
-              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 142; translation Hitti, p. 219" }
+              role:"later",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 142; translation Hitti, p. 219" }
           ] },
         { id:"c3-jerusalem",
           kind:"city",
@@ -5055,13 +5169,16 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"بسم الله الرحمن الرحيم هذا ما اعطى عبد الله عمر امير المؤمنين اهل ايلياء من الامان اعطاهم امانا لانفسهم واموالهم ولكنائسهم وصلبانهم … ولا يُكرهون على دينهم ولا يُضارّ احد منهم ولا يَسكن بايلياء معهم احد من اليهود",
               trans:"“In the name of God, the Merciful, the Compassionate. This is what the servant of God ʿUmar, Commander of the Faithful, has granted to the people of Īliyāʾ of safety. He granted them safety for their persons and their property, for their churches and their crosses … they shall not be forced in their religion, and none of them shall be harmed; and none of the Jews shall live with them in Īliyāʾ.” Dated “the year 15”. (Preserved two and a half centuries later, through Sayf b. ʿUmar; its editor thought one passage spurious, and scholars debate how much is authentic.) (translation by our researcher)",
-              role:"later", where:"al-Ṭabarī (d. 923), Taʾrīkh, ed. de Goeje, I, 2405–2406" },
+              role:"later",
+              where:"al-Ṭabarī (d. 923), Taʾrīkh, ed. de Goeje, I, 2405–2406" },
             { orig:"فانفذ صلح اهلها وكتب لهم به وكان فتح ايلياء فى سنة ١٧",
               trans:"“He made the terms of capitulation with the people of Jerusalem to take effect and gave them a written statement. The conquest of Jerusalem took place in the year 17.” (al-Balādhurī gives no text of the document.)",
-              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 139.1–4; translation Hitti, p. 214" },
+              role:"later",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 139.1–4; translation Hitti, p. 214" },
             { orig:"παρακαθίσας τὴν ἁγίαν πόλιν διετῆ χρόνον παρέλαβεν αὐτὴν λόγῳ· Σωφρόνιος γάρ, ὁ Ἱεροσολύμων ἀρχιερεύς, λόγον ἔλαβε πάσης Παλαιστίνης ἀσφαλείας",
               trans:"Umar “besieged the holy city for two years and took it by agreement; for Sophronius, the high priest of Jerusalem, received a guarantee of safety for all Palestine”. (translation by our researcher)",
-              role:"later", where:"Theophanes, Chronographia, A.M. 6127, de Boor p. 339.15–18" }
+              role:"later",
+              where:"Theophanes, Chronographia, A.M. 6127, de Boor p. 339.15–18" }
           ],
           symposium:true,
           future:"Anchors: the text of the assurance (al-Tabari's version) with the debate over it; Sophronius' own writings; Jewish sources on the return." },
@@ -5081,7 +5198,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"بعد ان فتح قنّسرين ونواحيها وذلك فى سنة ١٦",
               trans:"Abū ʿUbayda came to Jerusalem “after he had conquered Qinnasrīn and its region, in the year 16”. Theophanes: ʿIyāḍ “subjected all Syria to the Saracens”. (translation by our researcher)",
-              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 138.13–14; Theophanes, de Boor p. 339.32–33" }
+              role:"later",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 138.13–14; Theophanes, de Boor p. 339.32–33" }
           ] }
       ],
       cityHead:"Places",
@@ -5137,10 +5255,12 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"وكان فتحها فى شوّال سنة ١٩",
               trans:"“…the city having been under siege for seven years. Its conquest took place in Shauwal, year 19” (other reports: end of AH 18, or early AH 20). Then 4,000 captives were sent to ʿUmar (p. 142).",
-              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, pp. 141–142 (citing al-Wāqidī); translation Hitti, pp. 217–219" },
+              role:"later",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, pp. 141–142 (citing al-Wāqidī); translation Hitti, pp. 217–219" },
             { orig:"παραλαμβάνει Μαυΐας Καισάρειαν τῆς Παλαιστίνης μετὰ ἑπταετίαν τῆς πολιορκίας αὐτῆς· καὶ κτέννει ἐν αὐτῇ Ῥωμαίους χιλιάδας ἑπτά",
               trans:"“Muʿāwiya took Caesarea of Palestine after a seven-year siege, and killed 7,000 Romans in it.” (translation by our researcher)",
-              role:"later", where:"Theophanes, Chronographia, A.M. 6133, de Boor p. 341.21–23" },
+              role:"later",
+              where:"Theophanes, Chronographia, A.M. 6133, de Boor p. 341.21–23" },
             { orig:"وقيسارية … وهى آخر ما افتتح من مدن البلد افتتحها معوية بن ابى سفيان فى خلافة عمر بن الخطّاب",
               trans:"Caesarea was “the last of the cities of the land to be conquered; Muʿāwiya b. Abī Sufyān conquered it in the caliphate of ʿUmar” (AH 18, p. 329.15–17). (translation by our researcher)",
               where:"al-Yaʿqūbī (c. 891), Kitāb al-Buldān, ed. de Goeje, p. 329.2–4" }
@@ -5266,7 +5386,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"ولّى الوليد بن عبد الملك سليمن بن عبد الملك جند فلسطين",
               trans:"“Al-Walid ibn-ʿAbd-al-Malik made Sulaiman ibn-ʿAbd-al-Malik governor of the province of Palestine [Jund Filasṭīn].” Al-Yaʿqūbī lists its districts: Īliyāʾ (Bayt al-Maqdis), Lydda, ʿAmwās, Nablus, Sebastia, Caesarea, Yubnā, Jaffa, Bayt Jibrīn, Ascalon and Gaza.",
-              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 143.9–10, translation Hitti; al-Yaʿqūbī, Kitāb al-Buldān, pp. 328–329" }
+              role:"later",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 143.9–10, translation Hitti; al-Yaʿqūbī, Kitāb al-Buldān, pp. 328–329" }
           ],
           symposium:true,
           future:"Anchor: Umayyad coins struck at Ramla or Īliyāʾ naming Filasṭīn; al-Muqaddasi's description (10th c.)." },
@@ -5344,7 +5465,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"ولم تكن مدينة الرملة قبل سليمن وكان موضعها رملة",
               trans:"“There was no city of Ramla before Sulaymān; its site was sand.” Sulaymān “took up his abode in Ludd and then founded the city of ar-Ramlah and fortified it” (Hitti). (translation by our researcher)",
-              role:"later", where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 143.9–11" },
+              role:"later",
+              where:"al-Balādhurī, Futūḥ al-Buldān, ed. de Goeje, p. 143.9–11" },
             { orig:"فلمّا ولى سليمان بن عبد الملك الخلافة ابتنى مدينة الرملة وخرّب مدينة لدّ ونقل اهل لدّ الى الرملة",
               trans:"“When Sulaymān b. ʿAbd al-Malik became caliph he built the city of al-Ramla, ruined Ludd and moved the people of Ludd to al-Ramla.” (translation by our researcher)",
               where:"al-Yaʿqūbī, Kitāb al-Buldān, ed. de Goeje, p. 328.7–10" }
@@ -5633,7 +5755,10 @@ window.BORDERS = { eras:[
       arrows:[],
       span:"The first Kingdom of Jerusalem, 1099–1187 (88 years)" },
     { id:"dep1187",
-      at:[{"ll":[35.235,31.777],"n":"Jerusalem"}],
+      at:[
+        { ll:[35.235,31.777],
+          n:"Jerusalem" }
+      ],
       kind:"event",
       same:"ayy1192",
       tick:"Franks leave Jerusalem",
@@ -5659,7 +5784,12 @@ window.BORDERS = { eras:[
             where:"Chronique d'Ernoul (Frankish), ed. Mas Latrie (1871), pp. 222, 228" }
         ] } },
     { id:"dep1191",
-      at:[{"ll":[34.872,31.927],"n":"Ramla"},{"ll":[34.895,31.951],"n":"Lydda"}],
+      at:[
+        { ll:[34.872,31.927],
+          n:"Ramla" },
+        { ll:[34.895,31.951],
+          n:"Lydda" }
+      ],
       kind:"event",
       same:"ayy1192",
       tick:"Ramla and Lydda emptied",
@@ -5671,7 +5801,15 @@ window.BORDERS = { eras:[
         by:"Saladin, ahead of the Third Crusade",
         to:"“The inhabited places” (not named); a few stayed",
         text:"The order is told by Saladin's own secretary, Bahāʾ al-Dīn; Ibn al-Athīr gives only the razing.",
-        anchors:[{"orig": "وامر من كان فيهما من المقيمين بالانتقال الى المواضع العامرة وما كان بقي في المكانين الا نفرا يسيرا", "trans": "“And he ordered those who were residing in them [the two places, Lydda and Ramla] to move to the inhabited places; and only a few people remained in the two places.” (translation by our researcher; the 1897 PEF English, p. 300: “The inhabitants were obliged to emigrate to other centres of population”)", "where": "Bahāʾ al-Dīn Ibn Shaddād (Saladin's secretary, an eyewitness), al-Nawādir al-sulṭāniyya, year 587: RHC Historiens orientaux III (1884), p. 268"}, {"orig": "فلمّا خربت عسقلان رحل صلاح الدين عنها ثاني شهر رمضان ومضى الى الرملة فخرّب حصنها وخرب كنيسة لدّ", "trans": "“When Ascalon had been destroyed, Saladin left it on 2 Ramadan and went to al-Ramla, and destroyed its fortress and destroyed the church of Lydda.” He does not mention the inhabitants. (translation by our researcher)", "where": "Ibn al-Athīr, al-Kāmil, year 587: RHC Historiens orientaux II/1 (1887), p. 52", "check": "translation to check"}] } },
+        anchors:[
+          { orig:"وامر من كان فيهما من المقيمين بالانتقال الى المواضع العامرة وما كان بقي في المكانين الا نفرا يسيرا",
+            trans:"“And he ordered those who were residing in them [the two places, Lydda and Ramla] to move to the inhabited places; and only a few people remained in the two places.” (translation by our researcher; the 1897 PEF English, p. 300: “The inhabitants were obliged to emigrate to other centres of population”)",
+            where:"Bahāʾ al-Dīn Ibn Shaddād (Saladin's secretary, an eyewitness), al-Nawādir al-sulṭāniyya, year 587: RHC Historiens orientaux III (1884), p. 268" },
+          { orig:"فلمّا خربت عسقلان رحل صلاح الدين عنها ثاني شهر رمضان ومضى الى الرملة فخرّب حصنها وخرب كنيسة لدّ",
+            trans:"“When Ascalon had been destroyed, Saladin left it on 2 Ramadan and went to al-Ramla, and destroyed its fortress and destroyed the church of Lydda.” He does not mention the inhabitants. (translation by our researcher)",
+            where:"Ibn al-Athīr, al-Kāmil, year 587: RHC Historiens orientaux II/1 (1887), p. 52",
+            check:"translation to check" }
+        ] } },
     { id:"ayy1192",
       range:"1192–1229",
       tick:"After Saladin",
@@ -5845,7 +5983,10 @@ window.BORDERS = { eras:[
       ],
       cityHead:"Places" },
     { id:"dep1244",
-      at:[{"ll":[35.235,31.777],"n":"Jerusalem"}],
+      at:[
+        { ll:[35.235,31.777],
+          n:"Jerusalem" }
+      ],
       kind:"event",
       same:"fr1229",
       tick:"Jerusalem sacked",
@@ -5966,7 +6107,14 @@ window.BORDERS = { eras:[
       ],
       cityHead:"Places" },
     { id:"dep1265",
-      at:[{"ll":[34.89,32.5],"n":"Caesarea"},{"ll":[34.815,32.195],"n":"Arsuf"},{"ll":[35.5,32.965],"n":"Safed"}],
+      at:[
+        { ll:[34.89,32.5],
+          n:"Caesarea" },
+        { ll:[34.815,32.195],
+          n:"Arsuf" },
+        { ll:[35.5,32.965],
+          n:"Safed" }
+      ],
       kind:"event",
       same:"mam1271",
       tick:"Baybars' campaigns",
@@ -6085,7 +6233,10 @@ window.BORDERS = { eras:[
       ],
       cityHead:"Places" },
     { id:"dep1291",
-      at:[{"ll":[35.069,32.921],"n":"Akko"}],
+      at:[
+        { ll:[35.069,32.921],
+          n:"Akko" }
+      ],
       kind:"event",
       same:"mam1350",
       tick:"Akko falls",
@@ -6231,7 +6382,7 @@ window.BORDERS = { eras:[
           kind:"neighbor",
           color:"#9a8f7e",
           edge:"soft",
-          ring:[[35.4,34.06],[35.62,34.06],[35.9,34.12],[36.2,34.25],[36.5,34.45],[34.6,34.45],[35.0,34.06]],
+          ring:[[35.4,34.06],[35.62,34.06],[35.9,34.12],[36.2,34.25],[36.5,34.45],[34.6,34.45],[35,34.06]],
           label:{ at:[35.95,34.3],
             text:"Province of Tripoli" },
           title:"Province of Tripoli",
@@ -6629,7 +6780,12 @@ window.BORDERS = { eras:[
           text:"Istanbul ↑" }
       ] },
     { id:"dep1917",
-      at:[{"ll":[34.752,32.054],"n":"Jaffa"},{"ll":[34.46,31.51],"n":"Gaza"}],
+      at:[
+        { ll:[34.752,32.054],
+          n:"Jaffa" },
+        { ll:[34.46,31.51],
+          n:"Gaza" }
+      ],
       kind:"event",
       same:"ottoman",
       tick:"1917 evacuations",
@@ -6650,8 +6806,245 @@ window.BORDERS = { eras:[
             trans:"7 November 1917.",
             where:"C. Falls, Military Operations: Egypt and Palestine II.1 (HMSO 1930), p. 75" }
         ] } },
+    { id:"y1920",
+      range:"1918–1923",
+      tick:"First lines",
+      year:"1920–1923",
+      firm:true,
+      symposium:true,
+      title:"Military rule, then the first Mandate lines",
+      note:"British military rule from 1917–18. In 1920 the San Remo conference gave Britain the mandate for Palestine and France that for Syria and Lebanon, and on 23 December 1920 the two drew the first border between them. It left the Upper Galilee villages north of Safed (Malkiya, Qadas, Hunin, Saliha and others), al-Hamma and the north-east of the Sea of Galilee on the French side; the 1923 agreement (in force 1924) moved them to Palestine. Before December 1920 the Upper Galilee was a no man's land between French forces and the Arab government in Damascus (see Tel Hai, 1920). East of the Jordan, the Emirate of Transjordan was set up in 1921.",
+      features:[
+        { id:"y20-palestine",
+          kind:"unit",
+          color:"#4d78a6",
+          edge:"firm",
+          ring:[[35.1,33.09],[35.2,33.06],[35.3,33.03],[35.45,33.02],[35.53,33.06],[35.58,33.18],[35.57,33.25],[35.58,33.28],[35.62,33.25],[35.63,33.1],[35.64,32.95],[35.64,32.88],[35.59,32.705],[35.58,32.68],[35.57,32.62],[35.56,32.42],[35.57,32.3],[35.55,32],[35.53,31.75],[35.45,31.5],[35.5,31.3],[35.5,31],[35.4,30.85],[35.3,30.6],[35.2,30.35],[35.12,30.1],[35.06,29.9],[34.99,29.55],[34.91,29.49],[34.86,29.65],[34.75,29.95],[34.62,30.25],[34.52,30.5],[34.43,30.88],[34.33,31.08],[34.27,31.22],[34.22,31.32],[34.1,31.4],[34.45,31.66],[34.5,32],[34.75,32.9],[35,33.12]],
+          label:{ at:[34.92,30.9],
+            text:"Palestine (British)" },
+          title:"Palestine under British rule",
+          names:[
+            { n:"Palestine",
+              t:"British",
+              orig:"Palestine",
+              by:"the Mandate and the British government" },
+            { n:"Filasṭīn",
+              t:"Arabic",
+              orig:"فلسطين",
+              by:"official Arabic, and the land's Arab inhabitants" },
+            { n:"Palestina (E.Y.)",
+              t:"Hebrew, official",
+              orig:"פלשתינה (א״י)",
+              by:"official Hebrew on stamps and coins, with the initials of Eretz Yisrael" },
+            { n:"Eretz Yisrael",
+              t:"Jewish usage",
+              orig:"ארץ ישראל",
+              by:"the land's Jews, in Hebrew" }
+          ],
+          status:"anchor",
+          shape:"British-held Palestine inside the 1920 lines. The north follows the convention's watershed line, traced approximately; east of the Jordan north of the lake the line is drawn as in 1923 (the 1920 text ran by Banias and Skek to the Wadi Massadyie, still to trace).",
+          anchors:[
+            { orig:"English, Arabic and Hebrew shall be the official languages of Palestine.",
+              where:"Mandate for Palestine, League of Nations C.529.M.314.1922.VI, Art. 22 (British printing: Cmd. 1785, p. 8)",
+              trans:"It goes on: “Any statement or inscription in Arabic on stamps or money in Palestine shall be repeated in Hebrew and any statement or inscription in Hebrew shall be repeated in Arabic.”" },
+            { orig:"as far as Tel-el-Kadi, which remains in Palestine … a line on the shore parallel to and at 10 metres from the edge of Lake Tiberias",
+              trans:"The 1923 boundary with French Syria: Tel el-Qadi (Dan) and the whole lake in Palestine, Banias in Syria, and al-Hamma inside Palestine.",
+              where:"Franco-British boundary agreement (Paulet–Newcombe report, Beirut, 3 Feb 1922; exchange of notes, Paris, 7 March 1923), League of Nations Treaty Series 22 (1924), no. 565, pp. 368–372" },
+            { orig:"As regards the Draft Mandate for Palestine on which the policy of the Jewish National Home depends for its execution … the Arabs of Palestine do not accept it but protest, and have always protested, against it.",
+              trans:"The Palestine Arab Delegation (Musa Kazim al-Husseini, president), in English as submitted. In June it called the policy one “which the Arab cannot accept because it means his extinction sooner or later”.",
+              where:"Palestine Arab Delegation to the Colonial Office, 16 March 1922, Cmd. 1700 (1922), p. 13; and 17 June 1922, p. 28" },
+            { orig:"nothing is further from its purpose than to prejudice in the smallest degree the civil or religious rights or the material interests of the non-Jewish population",
+              trans:"The Zionist Organisation (Chaim Weizmann) accepting the 1922 White Paper, which says the Jewish people is in Palestine “as of right”.",
+              where:"Zionist Organisation to the Colonial Office, 18 June 1922, Cmd. 1700 (1922), pp. 28–29" }
+          ],
+          more:"The Mandate's preamble and articles took in the Balfour Declaration's promise of a “national home for the Jewish people”, with the proviso that nothing should prejudice the “civil and religious rights of existing non-Jewish communities in Palestine”. How each side saw the Mandate is in the anchors, each in its own words (the Arab Delegation and the Zionist Organisation, 1922).",
+          future:"Wanted: the Arabic original of the Arab Delegation's letters." },
+        { id:"y20-transjordan",
+          kind:"neighbor",
+          color:"#a69d80",
+          edge:"firm",
+          ring:[[35,29.49],[34.99,29.55],[35.06,29.9],[35.12,30.1],[35.2,30.35],[35.3,30.6],[35.4,30.85],[35.5,31],[35.5,31.3],[35.45,31.5],[35.53,31.75],[35.55,32],[35.57,32.3],[35.56,32.42],[35.57,32.62],[35.58,32.66],[35.79,32.73],[35.89,32.71],[35.96,32.67],[36.06,32.53],[36.22,32.5],[36.28,32.46],[36.37,32.39],[36.48,32.36],[36.82,32.32],[37.09,32.47],[37.32,32.59],[37.58,32.73],[37.75,32.83],[38.06,32.99],[38.25,33.1],[38.52,33.24],[38.77,33.37],[38.85,33.15],[38.91,32.93],[38.99,32.71],[39.06,32.49],[38.98,32.47],[39.04,32.31],[39.14,32.33],[39.25,32.35],[39.29,32.24],[39.15,32.12],[39,32.01],[38.77,31.95],[38.38,31.85],[38.11,31.78],[37.77,31.7],[37.49,31.63],[37.22,31.56],[36.96,31.49],[37.11,31.36],[37.33,31.15],[37.48,31.01],[37.66,30.83],[37.81,30.67],[37.98,30.5],[37.86,30.44],[37.67,30.35],[37.55,30.14],[37.47,30],[37.2,29.95],[36.93,29.9],[36.76,29.87],[36.7,29.83],[36.59,29.67],[36.48,29.5],[36.28,29.36],[36.07,29.19]],
+          label:{ at:[36.25,31.25],
+            cls:"nb",
+            text:"Transjordan" },
+          title:"Transjordan (emirate from 1921)",
+          names:[
+            { n:"Transjordan",
+              t:"British",
+              orig:"Trans-Jordan",
+              by:"the British government" },
+            { n:"Emirate of East Jordan",
+              t:"itself",
+              orig:"إمارة شرق الأردن",
+              by:"the Emirate itself, under Emir Abdullah" }
+          ],
+          status:"anchor",
+          shape:"East of the Jordan, under the same mandate but exempted from its Jewish national home articles and run apart by Emir Abdullah from 1921. Maʿan and Aqaba, held by the Hejaz until 1925, are drawn inside it.",
+          anchors:[
+            { orig:"In the territories lying between the Jordan and the eastern boundary of Palestine as ultimately determined, the Mandatory shall be entitled, with the consent of the Council of the League of Nations, to postpone or withhold application of such provisions of this mandate as he may consider inapplicable to the existing local conditions",
+              where:"Mandate for Palestine, Art. 25 (C.529.M.314.1922.VI; Cmd. 1785, p. 8)" },
+            { orig:"from a point two miles west of the town of Akaba … up the centre of the Wady Araba, Dead Sea and River Jordan to its junction with the River Yarmuk; thence up the centre of that river to the Syrian Frontier",
+              trans:"The line east of which the Jewish national home articles, and Art. 22 on the three official languages, were declared not to apply.",
+              where:"Transjordan memorandum, approved by the League Council 16 September 1922, Cmd. 1785, pp. 10–11" }
+          ] },
+        { id:"y20-syria",
+          kind:"neighbor",
+          color:"#a3958a",
+          edge:"firm",
+          ring:[[35.58,33.28],[35.62,33.25],[35.63,33.1],[35.64,32.95],[35.64,32.88],[35.65,32.82],[35.63,32.72],[35.58,32.66],[35.75,32.73],[35.89,32.71],[35.96,32.67],[36.06,32.53],[36.22,32.5],[36.28,32.46],[36.37,32.39],[36.48,32.36],[36.82,32.32],[37.09,32.47],[37.32,32.59],[37.58,32.73],[37.75,32.83],[38.06,32.99],[38.25,33.1],[38.52,33.24],[38.77,33.37],[39.06,33.51],[39.27,33.62],[39.56,33.77],[39.85,33.91],[40.12,34.05],[40.42,34.2],[40.69,34.33],[40.94,34.39],[40.99,34.43],[41.1,34.61],[41.19,34.77],[41.2,34.81],[41.2,35.03],[41.22,35.29],[41.25,35.43],[41.3,35.55],[41.35,35.64],[41.36,35.72],[41.35,35.81],[41.3,35.94],[41.25,36.07],[41.25,36.2],[41.26,36.27],[41.3,36.38],[41.35,36.46],[41.42,36.51],[41.65,36.57],[41.79,36.6],[41.97,36.74],[42.08,36.83],[42.24,36.96],[42.35,37.06],[42.36,37.1],[42.36,37.11],[42.31,37.23],[42.27,37.28],[42.25,37.28],[42.2,37.3],[42.17,37.29],[42.06,37.21],[41.89,37.16],[41.74,37.13],[41.52,37.09],[41.34,37.07],[41.26,37.07],[41.1,37.09],[40.96,37.11],[40.82,37.11],[40.71,37.1],[40.45,37.01],[40.02,36.83],[39.69,36.74],[39.5,36.7],[39.36,36.68],[39.11,36.68],[38.91,36.69],[38.77,36.69],[38.69,36.72],[38.58,36.79],[38.44,36.86],[38.38,36.88],[38.31,36.89],[38.19,36.9],[37.91,36.79],[37.82,36.77],[37.72,36.74],[37.52,36.68],[37.44,36.64],[37.33,36.65],[37.19,36.66],[37.07,36.65],[36.99,36.7],[36.94,36.76],[36.78,36.79],[36.66,36.8],[36.63,36.78],[36.6,36.7],[36.55,36.51],[36.54,36.46],[36.64,36.26],[36.64,36.23],[36.56,36.22],[36.48,36.22],[36.42,36.2],[36.38,36.17],[36.35,36],[36.25,35.97],[36.2,35.94],[36.15,35.83],[36.13,35.83],[35.97,35.91],[35.89,35.92],[35.84,35.85],[35.76,35.57],[35.9,35.42],[35.92,35.35],[35.92,35.3],[35.94,35.22],[35.89,35.06],[35.89,34.95],[35.9,34.85],[35.98,34.63],[36.15,34.63],[36.26,34.63],[36.3,34.68],[36.38,34.66],[36.43,34.61],[36.39,34.57],[36.33,34.51],[36.33,34.5],[36.38,34.5],[36.46,34.47],[36.5,34.43],[36.58,34.22],[36.54,34.13],[36.46,34.06],[36.42,34.05],[36.35,34.01],[36.3,33.96],[36.28,33.93],[36.28,33.89],[36.36,33.86],[36.37,33.84],[36.35,33.83],[36.28,33.84],[36.2,33.84],[36.15,33.84],[36.09,33.83],[36.02,33.78],[35.99,33.75],[35.97,33.73],[35.94,33.67],[35.97,33.62],[36.03,33.6],[36.03,33.59],[36.02,33.56],[35.97,33.53],[35.93,33.5],[35.91,33.47],[35.87,33.43],[35.7,33.3]],
+          label:{ at:[36.5,33.2],
+            cls:"nb" },
+          title:"Syria (French mandate)",
+          names:[
+            { n:"Syria",
+              t:"French",
+              orig:"Syrie · سوريا",
+              by:"the French mandate" }
+          ],
+          status:"anchor",
+          shape:"Under a French mandate, including the Golan.",
+          anchors:[
+            { orig:"The whole of the path from the col of Odeissa to Banias is entirely in Syrian territory.",
+              trans:"The same 1923 agreement, from the Syrian side; it also gives Syrians water and fishing rights in the lake.",
+              where:"League of Nations Treaty Series 22 (1924), no. 565, pp. 368, 372" }
+          ] },
+        { id:"y20-lebanon",
+          kind:"neighbor",
+          color:"#8f93a3",
+          edge:"firm",
+          ring:[[34.8,33.12],[35.1,33.09],[35.2,33.08],[35.33,33.07],[35.42,33.06],[35.5,33.09],[35.55,33.25],[35.58,33.28],[35.7,33.3],[35.87,33.43],[35.91,33.47],[35.93,33.5],[35.97,33.53],[36.02,33.56],[36.03,33.59],[36.03,33.6],[35.97,33.62],[35.94,33.67],[35.97,33.73],[35.99,33.75],[36.02,33.78],[36.09,33.83],[36.15,33.84],[36.2,33.84],[36.28,33.84],[36.35,33.83],[36.37,33.84],[36.36,33.86],[36.28,33.89],[36.28,33.93],[36.3,33.96],[36.35,34.01],[36.42,34.05],[36.46,34.06],[36.54,34.13],[36.58,34.22],[36.5,34.43],[36.46,34.47],[36.38,34.5],[36.33,34.5],[36.33,34.51],[36.39,34.57],[36.43,34.61],[36.38,34.66],[36.3,34.68],[36.26,34.63],[36.15,34.63],[35.98,34.63],[35.98,34.55],[35.92,34.49],[35.8,34.44],[35.65,34.25],[35.61,34.03],[35.51,33.88],[35.34,33.5],[35.25,33.39],[35.2,33.26],[35.16,33.16]],
+          label:{ at:[35.6,33.75],
+            cls:"nb" },
+          title:"Greater Lebanon (French mandate)",
+          names:[
+            { n:"Greater Lebanon",
+              t:"French",
+              orig:"Grand Liban · لبنان الكبير",
+              by:"the French mandate (proclaimed 1920)" }
+          ],
+          status:"anchor",
+          shape:"North of the 1923 line, under a French mandate.",
+          anchors:[
+            { orig:"Il est formé sous le nom d'Etat du Grand Liban un territoire comprenant : … Au Sud, la frontière Palestinienne telle qu'elle sera déterminée par les accords internationaux.",
+              trans:"“There is formed, under the name of the State of Greater Lebanon, a territory comprising: … In the south, the Palestinian frontier as it shall be fixed by international agreements.” In force 1 September 1920.",
+              where:"General Gouraud, Arrêté no. 318, 31 August 1920, Arts. 1–2, Recueil des actes administratifs du Haut-commissariat, pp. 132–133" }
+          ] },
+        { id:"y20-egypt",
+          kind:"neighbor",
+          color:"#a6a089",
+          edge:"firm",
+          ring:[[32.6,31.5],[34.1,31.4],[34.22,31.32],[34.27,31.22],[34.33,31.08],[34.43,30.88],[34.52,30.5],[34.62,30.25],[34.75,29.95],[34.86,29.65],[34.91,29.49],[34.7,28.85],[32.6,28.85]],
+          label:{ at:[33.7,30.2],
+            cls:"nb" },
+          title:"Egypt (Sinai)",
+          names:[
+            { n:"Kingdom of Egypt",
+              t:"from 1922",
+              orig:"المملكة المصرية",
+              by:"itself" }
+          ],
+          status:"anchor",
+          shape:"Egypt, nominally independent from 1922 with British troops still on its soil. The Sinai line is the 1906 line from Rafah to Taba.",
+          anchors:[
+            { orig:"مصر دولة ذات سيادة وهي حرة مستقلة ملكها لا يجزأ ولا ينزل عن شيء منه",
+              trans:"“Egypt is a sovereign State, free and independent; its realm is indivisible and no part of it may be ceded.” (translation by our researcher)",
+              where:"Egyptian Constitution of 19 April 1923, Art. 1",
+              check:"text from Arabic Wikisource; page image not seen" }
+          ] },
+        { id:"y20-saudi",
+          kind:"neighbor",
+          color:"#b5ae9c",
+          edge:"firm",
+          ring:[[35,29.49],[36.07,29.19],[36.28,29.36],[36.48,29.5],[36.59,29.67],[36.7,29.83],[36.76,29.87],[36.93,29.9],[37.2,29.95],[37.47,30],[37.55,30.14],[37.67,30.35],[37.86,30.44],[37.98,30.5],[37.81,30.67],[37.66,30.83],[37.48,31.01],[37.33,31.15],[37.11,31.36],[36.96,31.49],[37.22,31.56],[37.49,31.63],[37.77,31.7],[38.11,31.78],[38.38,31.85],[38.77,31.95],[39,32.01],[39.15,32.12],[39.29,32.24],[37.45,31.9],[37.45,28.85],[34.95,28.85]],
+          label:{ at:[36.6,29.15],
+            cls:"nb" },
+          title:"Hejaz and Nejd (Saudi Arabia from 1932)",
+          names:[
+            { n:"Saudi Arabia",
+              t:"from 1932",
+              orig:"المملكة العربية السعودية",
+              by:"itself" }
+          ],
+          status:"anchor",
+          shape:"South-east of Aqaba.",
+          anchors:[
+            { orig:"يحول اسم «المملكة الحجازية النجدية وملحقاتها» الى «اسم المملكة العربية السعودية»",
+              trans:"“The name ‘Kingdom of the Hejaz and Nejd and its Dependencies’ is changed to ‘the Kingdom of Saudi Arabia’.” (translation by our researcher)",
+              where:"Royal Order no. 2716, Umm al-Qurā no. 406, 23 September 1932, p. 1" }
+          ] },
+        { kind:"neighbor",
+          color:"#8f93a3",
+          edge:"dashed",
+          status:"anchor",
+          title:"French until 1923–24, then Palestine",
+          names:[
+            { n:"Under the French mandate",
+              by:"the 1920 convention" }
+          ],
+          id:"y20-north",
+          ring:[[35.1,33.09],[35.2,33.08],[35.33,33.07],[35.42,33.06],[35.5,33.09],[35.55,33.25],[35.57,33.25],[35.58,33.18],[35.53,33.06],[35.45,33.02],[35.3,33.03],[35.2,33.06]],
+          label:{ at:[35.42,33.045],
+            text:"French until 1923" },
+          shape:"The Upper Galilee villages north of Safed (among them Malkiya, Qadas, Hunin and Saliha): on the French side of the 1920 line, moved to Palestine by the 1923 agreement. Approximate." },
+        { kind:"neighbor",
+          color:"#8f93a3",
+          edge:"dashed",
+          status:"anchor",
+          title:"French until 1923–24, then Palestine",
+          names:[
+            { n:"Under the French mandate",
+              by:"the 1920 convention" }
+          ],
+          id:"y20-lake",
+          ring:[[35.64,32.88],[35.65,32.82],[35.63,32.72],[35.66,32.7],[35.68,32.68],[35.62,32.66],[35.58,32.68],[35.59,32.705]],
+          label:{ at:[35.67,32.76],
+            text:"French until 1923" },
+          shape:"The north-east of the Sea of Galilee and al-Hamma: on the French side of the 1920 line, which crossed the lake from the Wadi Massadyie to Semakh; given to Palestine in 1923. Approximate." }
+      ],
+      era_anchor:{ orig:"From Metullah the frontier will follow the watershed of the Jordan valley and the basin of the Litani … The frontier will reach the Mediterranean Sea at the port of Ras-el-Nakura, which will remain in French territory.",
+        trans:"The 1920 line in the north, as given in the convention (quoted in part). In the east it ran from Semakh “across the Lake of Tiberias to the mouth of the Wadi Massadyie”, and by Banias to Metulla, “which will remain in Palestine”.",
+        where:"Franco-British Convention, Paris, 23 December 1920, Article 1 (English text, American Journal of International Law 16, 1922, Supplement)",
+        check:"wording read through a summary of the printed text; to check word for word" } },
+    { id:"dep1920",
+      at:[
+        { ll:[35.585,33.243],
+          n:"Tel Hai" },
+        { ll:[35.573,33.235],
+          n:"Kfar Giladi" },
+        { ll:[35.578,33.277],
+          n:"Metula" }
+      ],
+      kind:"event",
+      same:"y1920",
+      tick:"Tel Hai 1920",
+      year:"March 1920",
+      symposium:true,
+      title:"Tel Hai falls; the Jews of the Upper Galilee leave",
+      note:"In early 1920 the Upper Galilee lay in the French-held zone, between French forces and the Arab government in Damascus. After the fighting at Tel Hai on 1 March 1920, the Jewish settlers left Tel Hai and Kfar Giladi, and Metula was emptied too. The border was still unsettled: the area came under British rule only with the 1923 border agreement (handed over in 1924), so this map's line is later than the event.",
+      removal:{ who:"The Jewish settlers of Tel Hai, Kfar Giladi and Metula",
+        by:"Contested: the accounts are being gathered",
+        to:"South, into the British zone; they came back later",
+        text:"This stop shows only the bare frame for now. What happened at Tel Hai, and who the attackers were, is told differently in the Jewish and Arab accounts; each will appear here in its own words once anchored.",
+        anchors:[] } },
+    { id:"dep1921",
+      at:[
+        { ll:[34.752,32.054],
+          n:"Jaffa" }
+      ],
+      kind:"event",
+      same:"y1920",
+      tick:"Jaffa 1921",
+      year:"May 1921",
+      symposium:true,
+      title:"The Jaffa riots; Jews leave Jaffa for Tel Aviv",
+      note:"Violence broke out in Jaffa on 1 May 1921 and spread to nearby settlements; Jews and Arabs were killed. Many of Jaffa's Jews then left the town for Tel Aviv. The British set up an inquiry (the Haycraft Commission). The same year the British made Transjordan a separate emirate under the Mandate (Cairo, March 1921).",
+      removal:{ who:"Jews of Jaffa",
+        by:"Contested: the accounts are being gathered",
+        to:"Tel Aviv",
+        text:"This stop shows only the bare frame for now. The British inquiry, and the Jewish and Arab accounts, will appear here in their own words once anchored.",
+        anchors:[] } },
     { id:"mandate",
-      range:"1917–1948",
+      range:"1923–1948",
       tick:"British Mandate",
       year:"1923–1948",
       firm:true,
@@ -6820,36 +7213,13 @@ window.BORDERS = { eras:[
         { at:[30.95,33.9],
           text:"League of Nations mandates: Britain (Palestine, Transjordan), France (Syria, Lebanon)" }
       ] },
-    { id:"dep1920",
-      at:[{"ll":[35.585,33.243],"n":"Tel Hai"},{"ll":[35.573,33.235],"n":"Kfar Giladi"},{"ll":[35.578,33.277],"n":"Metula"}],
-      kind:"event",
-      same:"mandate",
-      tick:"Tel Hai 1920",
-      year:"March 1920",
-      symposium:true,
-      title:"Tel Hai falls; the Jews of the Upper Galilee leave",
-      note:"In early 1920 the Upper Galilee lay in the French-held zone, between French forces and the Arab government in Damascus. After the fighting at Tel Hai on 1 March 1920, the Jewish settlers left Tel Hai and Kfar Giladi, and Metula was emptied too. The border was still unsettled: the area came under British rule only with the 1923 border agreement (handed over in 1924), so this map's line is later than the event.",
-      removal:{ who:"The Jewish settlers of Tel Hai, Kfar Giladi and Metula",
-        by:"Contested: the accounts are being gathered",
-        to:"South, into the British zone; they came back later",
-        text:"This stop shows only the bare frame for now. What happened at Tel Hai, and who the attackers were, is told differently in the Jewish and Arab accounts; each will appear here in its own words once anchored.",
-        anchors:[] } },
-    { id:"dep1921",
-      at:[{"ll":[34.752,32.054],"n":"Jaffa"}],
-      kind:"event",
-      same:"mandate",
-      tick:"Jaffa 1921",
-      year:"May 1921",
-      symposium:true,
-      title:"The Jaffa riots; Jews leave Jaffa for Tel Aviv",
-      note:"Violence broke out in Jaffa on 1 May 1921 and spread to nearby settlements; Jews and Arabs were killed. Many of Jaffa's Jews then left the town for Tel Aviv. The British set up an inquiry (the Haycraft Commission). The same year the British made Transjordan a separate emirate under the Mandate (Cairo, March 1921).",
-      removal:{ who:"Jews of Jaffa",
-        by:"Contested: the accounts are being gathered",
-        to:"Tel Aviv",
-        text:"This stop shows only the bare frame for now. The British inquiry, and the Jewish and Arab accounts, will appear here in their own words once anchored.",
-        anchors:[] } },
     { id:"dep1929",
-      at:[{"ll":[35.105,31.525],"n":"Hebron"},{"ll":[34.46,31.51],"n":"Gaza"}],
+      at:[
+        { ll:[35.105,31.525],
+          n:"Hebron" },
+        { ll:[34.46,31.51],
+          n:"Gaza" }
+      ],
       kind:"event",
       same:"mandate",
       tick:"1929: Hebron, Gaza",
@@ -6886,7 +7256,10 @@ window.BORDERS = { eras:[
             check:"seen only in an unauthorised copy; page not checked in an open edition" }
         ] } },
     { id:"dep1936",
-      at:[{"ll":[34.752,32.054],"n":"Jaffa"}],
+      at:[
+        { ll:[34.752,32.054],
+          n:"Jaffa" }
+      ],
       kind:"event",
       same:"mandate",
       tick:"Jaffa 1936",
@@ -8504,7 +8877,10 @@ window.BORDERS = { eras:[
       ],
       arrows:[] },
     { id:"dep1982",
-      at:[{"ll":[34.16,31.14],"n":"Yamit"}],
+      at:[
+        { ll:[34.16,31.14],
+          n:"Yamit" }
+      ],
       kind:"event",
       same:"y1982",
       tick:"Yamit evacuated",
@@ -9539,7 +9915,10 @@ window.BORDERS = { eras:[
       arrows:[],
       future:"Each side's own words on this stop are wanted: Israeli government, Palestinian Authority/PLO, and the UN (and for Syria and Lebanon, their governments)." },
     { id:"dep2005",
-      at:[{"ll":[34.28,31.35],"n":"Gush Katif"}],
+      at:[
+        { ll:[34.28,31.35],
+          n:"Gush Katif" }
+      ],
       kind:"event",
       same:"y2005",
       tick:"Gaza disengagement",
