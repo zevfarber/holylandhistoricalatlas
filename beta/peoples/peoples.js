@@ -76,7 +76,7 @@ window.PEOPLES = [
 
 /* ======================================================================= */
 { id:"hurrians", name:"Hurrians", era:"Bronze Age", color:"#5d7f8f",
-  lede:"A people of the north (upper Mesopotamia and beyond) whose names turn up among the rulers of the land's towns in the Late Bronze Age, and after whom Egypt called the whole land Ḫurru. What we have is a name, some personal names, and a genetic trail that points the same way; we do not have a Hurrian community that can be put on the map. So the band is drawn faint on purpose.",
+  lede:"A people of the north (upper Mesopotamia and beyond) whose names turn up among the rulers of the land's towns in the Late Bronze Age, and after whom Egypt called the whole land Ḫurru. What we have is a name, some personal names, and a genetic trail that points the same way; we do not have a Hurrian community that can be put on the map. They lived mixed in among the Semitic-speaking Canaanites, and the two cannot be told apart in the ground. How that mixing worked is a reconstruction from clues (names, rites, ancestry, and peoples named in the Bible), held by many scholars and shown here with what it rests on. So the band is drawn faint on purpose.",
   domain:[-1800, -900],
   presence:[[-1700,0],[-1500,0.2],[-1350,0.35],[-1200,0.3],[-1100,0.1],[-1000,0]],
   nameLives:{ from:-1000, to:-900, label:"“Horites” in the Bible: the same name? (disputed)" },
