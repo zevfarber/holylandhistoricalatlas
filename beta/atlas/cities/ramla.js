@@ -9,9 +9,11 @@
 
 const STOPS = [
   {name:"Umayyad to Fatimid", from:715, to:1099, ruler:"The Umayyad, Abbasid, then Fatimid caliphates (capital of the district of Filastin)", tint:"#c9d6a6", note:"About 715 the Umayyad prince Sulayman ibn ʿAbd al-Malik founds al-Ramla, ‘the sand’, as the capital of the district of Filastin, with a palace, the White Mosque and cisterns. It becomes the largest city in the land, until earthquakes (1033, 1068) and war weaken it."},
-  {name:"1099", from:1099, to:1100, exact:true, ruler:"The Fatimid caliphate, then the First Crusade", tint:"#d6c2a0", note:"As the army of the First Crusade comes up from the coast in June 1099, Ramla's Muslim people flee; the Crusaders find the town empty and take it without a fight. The chroniclers' words are to anchor."},
+  {name:"1099", from:1099, to:1100, exact:true, ruler:"The Fatimid caliphate, then the First Crusade", tint:"#d6c2a0", note:"As the army of the First Crusade comes up from the coast in June 1099, Ramla's Muslim people flee; the Crusaders find the town empty and take it without a fight."},
   {name:"Crusader", from:1100, to:1187, ruler:"The Kingdom of Jerusalem (lordship of Ramla)", tint:"#d6b8a8", note:"Taken by the Crusaders in 1099, it is the seat of a lordship and a bishop. Their church of Saint John later becomes the town's Great Mosque."},
-  {name:"Ayyubid and Mamluk", from:1187, to:1516, ruler:"The Ayyubids, then the Mamluks", tint:"#cfc59e", note:"Saladin retakes Ramla in 1187. Under the Mamluks it is a town on the post road from Cairo to Damascus; the White Tower, the minaret of the White Mosque, is built in 1318."},
+  {name:"Ayyubid", from:1187, to:1191, ruler:"The Ayyubids (Saladin)", tint:"#cfc59e", note:"Saladin retakes Ramla in 1187."},
+  {name:"1191", from:1191, to:1192, exact:true, ruler:"The Ayyubids (Saladin), at war with the Third Crusade", tint:"#d6c2a0", note:"As the Third Crusade advances from Jaffa, Saladin has Ramla's citadel and Lydda's church torn down, and orders the people of both places to move to inhabited places; few remain."},
+  {name:"Ayyubid and Mamluk", from:1192, to:1516, ruler:"The Ayyubids, then the Mamluks", tint:"#cfc59e", note:"By the treaty of 1192 the Ramla–Lydda area is shared, then Ayyubid. Under the Mamluks it is a town on the post road from Cairo to Damascus; the White Tower, the minaret of the White Mosque, is built in 1318."},
   {name:"Ottoman", from:1516, to:1917, ruler:"The Ottoman Empire", tint:"#cdb8a2", note:"Ramla is a country town on the road from Jaffa to Jerusalem, with a Franciscan hospice for pilgrims, soap works and olive groves."},
   {name:"British", from:1917, to:1948, ruler:"British military rule, then the British Mandate", tint:"#d8b4b4", note:"Ramla is a district town of some 15,000 people in 1945, Muslims and Christians. A British war cemetery holds the dead of the First World War."},
   {name:"1948", from:1948, to:1949, exact:true, ruler:"War: the end of the Mandate and the 1948 war", tint:"#d6c2a0", note:"Ramla surrenders to Israeli forces on 12 July 1948, in Operation Dani. In the days after, most of its people are taken by bus and truck or go on foot to the Arab lines; a few hundred remain. How and why they left is told differently."},
@@ -28,7 +30,43 @@ function perPeriod(from, to, f){
   });
 }
 
-const PERIOD_ANCHORS = STOPS.map(() => null, null);
+const PERIOD_ANCHORS = [
+  null,
+  {site:"town", status:"draft",
+   claim:"As the First Crusade came up in early June 1099 (about 2–3 June), Ramla's Muslim inhabitants fled; the Crusaders found the town empty.",
+   quote:"Denique venimus ad urbem Ramola, quam Sarraceni dimiserant vacuam, propter metum Francorum", rtl:"",
+   trans:"Then we came to Ramlah, which through fear of the Franks the Saracens had left empty.", transNote:"A. C. Krey, The First Crusade (1921), p. 243 (RHC prints ‘ab urbem’)",
+   where:"Gesta Francorum: RHC Historiens occidentaux III (1866), p. 158.",
+   also:[
+    {quote:"Quum vero audissent Sarraceni qui habitabant in Ramulis, quia transieramus fluvium qui prope erat, deseruerunt munitionem et arma, et frumentum multum in areis, et messes quas collegerant.", rtl:"",
+     trans:"But when the Saracens who lived in Ramlah heard that we had crossed the river near by, they left their fortifications and arms, and much grain in the fields, and crops which they had gathered.", transNote:"Krey (1921), p. 248, adjusted to the Latin (‘quas collegerant’)",
+     where:"Raymond of Aguilers, Historia Francorum: RHC Occ. III, p. 291."},
+    {quote:"de qua Sarraceni incolæ aufugerant pridie quam illuc pervenissent Franci", rtl:"",
+     trans:"from which the Saracen inhabitants had fled the day before the Franks arrived there", transNote:"Translation from the research report (Grok); to check",
+     where:"Fulcher of Chartres, Historia Iherosolymitana I: RHC Occ. III, p. 354."},
+    {quote:"واجفل الناس منهم من اماكنهم ونزلوا اولًا على الرملة فملكوها عند ادراك الغلّة", rtl:"rtl",
+     trans:"and the people fled in panic from their abodes before them. They descended first upon al-Ramla, and captured it after the ripening of the crops.", transNote:"H. A. R. Gibb, The Damascus Chronicle of the Crusades (1932), p. 47",
+     where:"Ibn al-Qalānisī, Dhayl taʾrīkh Dimashq, year 492, ed. Amedroz (1908), p. 136. The flight is of ‘the people’ along the route, not of Ramla by name."}],
+   more:["Where they went: only Albert of Aachen (not an eyewitness) says that ‘all the citizens fled before the Christians into the mountains and deserted places, with their children, wives, herds and treasure’ (Historia V.42, RHC Occ. IV pp. 460–461; translation from the research report). He adds that the Crusaders left ‘Christian inhabitants’ there to work the land; whether local Christians who stayed or newcomers, the Latin does not say.", "Date: Pentecost (29 May) was kept at Caesarea (Gesta); Albert's army camped at the river of Ramla on a Thursday, which the RHC editors give as 2 June 1099. The Franks stayed three (Albert) or four (Fulcher) days.", "1187: Bahāʾ al-Dīn and Ibn al-Athīr say only that Saladin's forces took Ramla; no source seen speaks of its people leaving."],
+   alt:""},
+  null,
+  null,
+  {site:"town", status:"draft",
+   claim:"On 3 Ramadan 587 (about 24 September 1191), as Richard's army stood at Jaffa, Saladin had the citadel of Ramla and the church of Lydda torn down and ordered the residents of both places to move to inhabited places; only a few people remained.",
+   quote:"وامر من كان فيهما من المقيمين بالانتقال الى المواضع العامرة وما كان بقي في المكانين الا نفرا يسيرا", rtl:"rtl",
+   trans:"and he ordered those who were residing in them [the two places] to move to the inhabited places; and only a few people remained in the two places.", transNote:"Translation from the research report (Grok); the 1897 PEF version (p. 300) reads ‘The inhabitants were obliged to emigrate to other centres of population, and very few people remained in the place.’",
+   where:"Bahāʾ al-Dīn Ibn Shaddād, al-Nawādir al-sulṭāniyya, year 587: RHC Historiens orientaux III (1884), p. 268; English in The Life of Saladin (PPTS, 1897), p. 300. The Arabic dual (‘the two places’) covers Lydda and Ramla.",
+   also:[{quote:"فلمّا خربت عسقلان رحل صلاح الدين عنها ثاني شهر رمضان ومضى الى الرملة فخرّب حصنها وخرب كنيسة لدّ", rtl:"rtl",
+     trans:"When Ascalon had been destroyed, Saladin left it on 2 Ramadan and went to al-Ramla, and destroyed its fortress and destroyed the church of Lydda", transNote:"Translation from the research report (Grok); to check",
+     where:"Ibn al-Athīr, al-Kāmil, year 587: RHC Historiens orientaux II/1 (1887), p. 52. He does not mention the inhabitants."}],
+   more:["The Crusader chronicle Itinerarium peregrinorum (ed. Stubbs 1864, IV.23 p. 280 and IV.32 p. 298) tells of Saladin ordering Ramla and St George (Lydda) destroyed, and in November 1191 Ramla ‘razed to the ground’; it says nothing about the inhabitants.", "Date: the RHC editors put 2 Ramadan 587 at 23 September 1191; Stubbs (p. 298 n. 1) dates the order to dismantle Ramla to 25 September."],
+   alt:""},
+  null,
+  null,
+  null,
+  null,
+  null
+];
 
 const SITES = [
   {id:"white", at:[34.8660, 31.9270], side:"left", phases:[
