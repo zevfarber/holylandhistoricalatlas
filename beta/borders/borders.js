@@ -6209,7 +6209,7 @@ window.BORDERS = { eras:[
           kind:"neighbor",
           color:"#a69d80",
           edge:"soft",
-          ring:[[35.05,32.5],[35,31.95],[35.3,31.95],[35.45,31.8],[35.42,31.45],[35.6,31.5],[36,31.6],[37.45,31.6],[37.45,34.45],[36.4,34.45],[35.9,33.2],[35.85,32.85],[35.62,32.55],[35.4,32.45]],
+          ring:[[35.05,32.5],[35,31.95],[35.3,31.95],[35.45,31.8],[35.42,31.45],[35.6,31.5],[36,31.6],[37.45,31.6],[37.45,34.45],[36.5,34.45],[36.2,34.25],[35.9,34.12],[35.62,34.06],[35.4,34.06],[35.2,33.8],[35.05,33.45],[35.1,33.32],[35.15,33.3],[35.3,33.45],[35.6,33.4],[35.9,33.2],[35.85,32.85],[35.62,32.55],[35.4,32.45]],
           label:{ at:[36.5,32.8],
             text:"Province of Damascus" },
           title:"Province of Damascus",
@@ -6218,7 +6218,7 @@ window.BORDERS = { eras:[
               by:"Mamluk administration" }
           ],
           status:"consensus",
-          shape:"Damascus held Nablus, ʿAjlūn and the Balqāʾ directly, and the governors of the south answered to it.",
+          shape:"Damascus held Nablus, ʿAjlūn and the Balqāʾ directly, and the governors of the south answered to it. Its coastal district ran from the Litani north past Sidon and Beirut to the Nahr Ibrāhīm, where the province of Tripoli began. Approximate; the coastal district's own listing (al-Qalqashandī) still to quote.",
           anchors:[
             { orig:"النيابة الأولى (نيابة دمشق؛ وفيها جملتان)",
               trans:"“The first niyāba [province]: the niyāba of Damascus.” The next heading: “the second niyāba (of the niyābas of the sultanate in the Syrian lands): the niyāba of Aleppo”.",
@@ -6227,6 +6227,20 @@ window.BORDERS = { eras:[
               trans:"“The wilāya of Nablus, which remains as it was, a wilāya on its own.” Listed with ʿAjlūn and the Balqāʾ (Ḥisbān and al-Salt) under Damascus.",
               where:"al-Qalqashandī, Ṣubḥ al-aʿshā IV, pp. 200–201" }
           ] },
+        { id:"m3-tripoli",
+          kind:"neighbor",
+          color:"#9a8f7e",
+          edge:"soft",
+          ring:[[35.4,34.06],[35.62,34.06],[35.9,34.12],[36.2,34.25],[36.5,34.45],[34.6,34.45],[35.0,34.06]],
+          label:{ at:[35.95,34.3],
+            text:"Province of Tripoli" },
+          title:"Province of Tripoli",
+          names:[
+            { n:"Niyābat Ṭarābulus",
+              by:"name as used in modern scholarship (the Mamluk sources' own wording not yet quoted)" }
+          ],
+          status:"consensus",
+          shape:"A Mamluk province of its own after the sultan Qalāwūn took Frankish Tripoli in 1289: the coast from the Nahr Ibrāhīm (with Jubayl/Byblos) north. Approximate; to anchor." },
         { id:"m3-karak",
           kind:"neighbor",
           color:"#a3958a",
@@ -6424,7 +6438,7 @@ window.BORDERS = { eras:[
               by:"name as used in modern scholarship (the register's own wording not yet seen)" }
           ],
           status:"consensus",
-          shape:"The provincial capital to which these districts answered.",
+          shape:"The provincial capital to which these districts answered. Around 1550 its coast ran from Sidon and Beirut north; later the coast was split off: a province (eyalet) of Tripoli from 1579 and of Sidon from 1660, which this map, drawn for c. 1550, does not show. Approximate.",
           anchors:[],
           more:"Read more: W.-D. Hütteroth & K. Abdulfattah, Historical Geography of Palestine, Transjordan and Southern Syria in the Late 16th Century (1977); A. Cohen & B. Lewis, Population and Revenue in the Towns of Palestine in the Sixteenth Century (1978).",
           future:"Wanted: the Ottoman tax registers (tahrir defterleri) or a kanunname naming this sanjak, in an open copy." }
