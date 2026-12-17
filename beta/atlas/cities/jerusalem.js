@@ -6,7 +6,7 @@
 // Strictly neutral: for the modern periods and the holy places, each side's position is given with who holds it.
 // The city starts on the south-eastern ridge (the "City of David") above the Gihon spring, spreads to the Temple Mount and the western hill,
 // and from Roman Aelia Capitolina on is roughly today's walled Old City; modern Jerusalem grows outside the walls from the 1860s.
-// 17 Dec 2026: jerusalem-2 (Grok) applied: anchors for 586 BCE, 70, 135, c. 630, 1099, 1187, 1244 and 1967 (each side at the UN). 1948 stays a bare frame: the Jordanian side of the Jewish Quarter surrender and a 1948 Haganah text for Qatamon not found; asked Zev.
+// 17 Dec 2026: jerusalem-2 (Grok) applied: anchors for 586 BCE, 70, 135, c. 630, 1099, 1187, 1244 and 1967 (each side at the UN). 1948 went live 17 Dec on Zev's choice (both parts, gaps said on the card).
 (function(){
 const FP = "https://commons.wikimedia.org/wiki/Special:FilePath/", C = "https://commons.wikimedia.org/wiki/File:";
 
@@ -34,7 +34,7 @@ const STOPS = [
   {name:"Ayyubid–Mamluk",  from:1245,  to:1516,  ruler:"Ayyubids (with a crusader interval, 1229–1244), then the Mamluk Sultanate", tint:"#cdb8a2", note:"Saladin retakes the city in October 1187. Under the Mamluks it is a city of religious schools and pilgrims, without walls."},
   {name:"Ottoman",         from:1516,  to:1917,  ruler:"Ottoman Empire", tint:"#b5d0c1", note:"Süleyman the Magnificent rebuilds the walls (1537–1541) that still stand. From the 1860s new neighbourhoods grow outside them."},
   {name:"British",         from:1917,  to:1948,  ruler:"British military rule, then the British Mandate", tint:"#d8b4b4", note:"The city surrenders to the British in December 1917; it is the capital of Mandate Palestine."},
-  {name:"1948", from:1948, to:1949, exact:true, ruler:"War: Israel and Jordan", tint:"#d6c2a0", note:"In the war the city is divided. The Jewish Quarter of the Old City surrenders and its Jews leave; Arab residents of the western neighbourhoods flee or are driven out. How each is told differs; each account will be shown once anchored."},
+  {name:"1948", from:1948, to:1949, exact:true, ruler:"War: Israel and Jordan", tint:"#d6c2a0", note:"In the war the city is divided. The Jewish Quarter of the Old City surrenders and its Jews leave; Arab residents of the western neighbourhoods, Qatamon and the south, leave as Jewish forces take them. On 28 May the Jewish Quarter of the Old City surrenders to the Arab Legion: its fighters are taken prisoner and its residents are sent to the New City. Each side's words are on the card."},
   {name:"Divided city",    from:1949,  to:1967,  ruler:"West: Israel; East and the Old City: Jordan (both contested)", tint:"#d4c9a8", note:"The 1948 war divides the city: the west is held by Israel, which makes it its capital; the east, with the Old City, is held by Jordan. The UN plan of 1947 had proposed an international city."},
   {name:"1967", from:1967, to:1968, exact:true, ruler:"Israel (contested)", tint:"#d6c2a0", note:"On the night of 10–11 June 1967 the Mughrabi (Moroccan) Quarter by the Western Wall is demolished and its residents removed: some 135 houses and 650 people by the Arab count. Israel calls it a slum clearance with new housing for the residents; Jordan, an expulsion from Waqf land. Each side's words are on the card."},
   {name:"Since 1967",      from:1968,  to:2026,  ruler:"Israel (contested)", tint:"#b4c6e0", note:"Israel takes East Jerusalem in June 1967 and applies its law there. Israel holds the whole city as its capital; Palestinians claim East Jerusalem as the capital of a Palestinian state; most states do not recognize the annexation. The terms are contested."}
@@ -233,7 +233,25 @@ const PERIOD_ANCHORS = [
      where:"Census of Palestine 1922, ed. J. B. Barron, Table III, p. 6. In 1931: 90,503 persons (New City 65,320; Old City 25,183), of them Moslems 19,894, Jews 51,222, Christians 19,335 (Census of Palestine 1931, ed. E. Mills, p. 40)."}],
    more:["Allenby's proclamation in Jerusalem, 11 December 1917, and the Ottoman governor Izzet Bey's surrender letter (texts to quote)."],
    alt:"December 1917 marks the British military occupation. Civil government began in 1920, and the Mandate formally took effect in 1923."},
-  null,
+  {site:"city", status:"draft", contested:true,
+   claim:"Two removals of 1948, each told in the words of those involved. In the west, Qatamon and the Arab neighbourhoods to its south were emptied of their people as Jewish forces took them (April–May). In the Old City, the Jewish Quarter surrendered to the Arab Legion on 28 May; its fighters became prisoners and its residents were sent to the New City.",
+   quote:"أما السكان فقد جلوا عن مساكنهم منذ نشب القتال", rtl:"ar",
+   trans:"As for the inhabitants, they had left their homes since the fighting broke out", transNote:"read from the handwritten manuscript in the research report; to check on the scan",
+   where:"Qatamon, the Arab side: Khalil al-Sakakini, lecture ‘Lest we forget’ (لئلا ننسى), Orthodox Club, Heliopolis, 11 October 1948, manuscript p. 1 (Palestinian Museum Digital Archive 0261.03.0083). He gives reasons such as not to hamper the fighters. The archive describes him leaving behind ‘the house, the clothes, the furniture, the library, the piano and the electric refrigerator’.",
+   also:[{quote:"אחר כך פונתה כל שכונת קטמון מתושביה. … המפלה בקטמון גרמה לתושבים הערבים של השכונות לנטוש את בתיהם ולפנות את העיר.", rtl:"he",
+     trans:"Afterwards the whole Qatamon neighbourhood was emptied of its inhabitants. … The defeat in Qatamon led the Arab inhabitants of the neighbourhoods to abandon their homes and leave the city.", transNote:"literal translation from the research report",
+     where:"Qatamon, the Jewish fighters' side: the Palmach veterans' association, ‘The second attack and the capture of the monastery’ (30 April–2 May 1948), palmach.org.il (a modern text, not a document of 1948). It also tells of a ‘panicked evacuation’ and of Jewish soldiers and civilians looting the abandoned houses."},
+     {quote:"Jews shall evacuate the Arab quarters of Qatamon now occupied by them.",
+     transNote:"original English",
+     where:"British: the High Commissioner's proposed truce terms, clause 7, in Consul-General Wasson to the Secretary of State, 10 May 1948, FRUS 1948, vol. V pt 2, doc. 242."},
+     {quote:"COMBATANTS TO BE PRISONERS OF WAR WOMEN CHILDREN AND OLD PEOPLE TO BE EVACUATED UNDER THE AUSPICES OF THE RED CROSS",
+     transNote:"original English",
+     where:"Jewish Quarter, the Arab side's terms as cabled by the UN Truce Commission, 20 May 1948 (S/761). On 19 May the Commission reported ‘300 combatants and 200 non combatants’ besieged in the synagogue."},
+     {quote:"That evening, the residents… together with the severely wounded fighters, were taken through Zion Gate to the New City. The prisoners of war were conveyed to the Kishle prison, and the following day transported to Jordan.",
+     transNote:"original English",
+     where:"Jewish Quarter, the defenders' side: Yehuda Lapidot (an Irgun fighter in Jerusalem in 1948), Besieged: Jerusalem 1948, pp. 254–255 (a memoir written decades later). The surrender was signed by Moshe Rosenak and Weingarten for the Quarter, Abdullah al-Tall for the Arab Legion and Pablo de Azcárate for the UN."}],
+   more:["The Jordanian side in its own words is still missing: Abdullah al-Tall's memoir, Kārithat Filasṭīn (Cairo 1959), and the signed surrender document have not been found. A 1999 essay by the al-Tall family (jerusalemites.org) gives about 1,300 residents leaving and 340 Jews taken prisoner; later Israeli press accounts say about 350.", "No Haganah or IDF document of 1948 on Qatamon has been found in an open source yet."],
+   alt:"Who says what. For Qatamon, Sakakini, a resident, tells of leaving under fire; the Palmach veterans tell of a neighbourhood emptied after the battle, and of looting. For the Jewish Quarter, the defenders' memoir and the UN record agree on surrender, prisoners and the residents' removal; the Jordanian commander's own account is still to add."},
   {site:"city", status:"draft", contested:true,
    claim:"The 1948 war divided Jerusalem. Israel held the west and declared it its capital; Jordan held the east, with the Old City and its holy places. The 1949 armistice fixed the line, without deciding anyone's claims. Jews were not able to reach the Western Wall in these years.",
    quote:"In the Jerusalem sector, the Armistice Demarcation Lines shall correspond to the lines defined in the 30 November 1948 Cease-Fire Agreement for the Jerusalem area",
