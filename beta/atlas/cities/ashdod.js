@@ -1,7 +1,7 @@
 // Ashdod / Azotus / Isdud: city data for the shared beta atlas map. Started 11 Dec 2026 (first lean pass).
 // Bar for each period (Zev, 7 Dec): anchor that the place existed then, where it stood, and who ruled it.
 // Anchors from Grok's report (holylandatlas-research/reports/ashdod), applied 12 Dec 2026. Never fill quotes in from memory.
-// 16 Dec removal audit: new stop c. 711 BCE (Sargon II: conquest, resettlement). Hasmonean burning c. 147 BCE stays on the Hellenistic card (killing, not removal). Brief ashdod-2.
+// 16 Dec removal audit: new stop c. 711 BCE (Sargon II: conquest, resettlement). Hasmonean burning c. 147 BCE stays on the Hellenistic card (killing, not removal). Brief ashdod-2, applied 17 Dec (Sargon texts nos. 7, 1, 8).
 // Three places: Tel Ashdod (the ancient city, inland) with the Arab village of Isdud beside it, emptied in 1948 ("1948" stop);
 // Ashdod-Yam / Azotus Paralios / Minat al-Qalʿa, the harbour on the coast; and modern Ashdod, settled from November 1956 to the north-west.
 (function(){
@@ -9,7 +9,7 @@
 const STOPS = [
   {name:"Canaanite", from:-1650, to:-1175, ruler:"A Canaanite city under Egyptian rule (from c. 1550 BCE)", tint:"#e6d3b0", note:"A fortified town on the mound from the end of the Middle Bronze Age. In the Late Bronze Age it is a Canaanite town under Egypt; Ugaritic texts may name its merchants (debated)."},
   {name:"Philistine", from:-1175, to:-711, ruler:"The Philistines (one of their five cities)", tint:"#cba3b3", note:"Philistines settle on the mound early in the 12th century BCE; Ashdod becomes one of their five chief cities and grows into a lower city. The Bible places the temple of Dagon here."},
-  {name:"c. 711 BCE", from:-711, to:-710, ruler:"Assyria", tint:"#d6c2a0", note:"Sargon II of Assyria takes Ashdod after its revolt. His inscriptions say he settled people from other lands there. Whether, and how many of, Ashdod's own people were deported is to anchor; the year is given as 712 or 711 BCE."},
+  {name:"c. 711 BCE", from:-711, to:-710, ruler:"Assyria", tint:"#d6c2a0", note:"Sargon II of Assyria takes Ashdod after its revolt. His inscriptions say he counted ‘the people of his land’ as booty and settled people from other conquered lands in their place, but give no number. Whether the mound then lay empty is debated. The year is 711 BCE in the standard edition (712 in older work)."},
   {name:"Assyrian", from:-710, to:-604, ruler:"The Assyrian Empire (a province from 711 BCE)", tint:"#c9b59e", note:"Ashdod rebels and Sargon II takes it in 711 BCE; pieces of his victory stele were found on the mound. A fortress is built on the coast at Ashdod-Yam."},
   {name:"Babylonian and Persian", from:-604, to:-332, ruler:"The Neo-Babylonian, then the Persian Empire (the province of Ashdod)", tint:"#b9c79c", note:"Ashdod is the seat of a province. Nehemiah complains that children of Judah speak ‘the language of Ashdod’."},
   {name:"Hellenistic", from:-332, to:-63, ruler:"The Ptolemies and Seleucids, then the Hasmoneans (from c. 147 BCE)", tint:"#b7c8c0", note:"Greek Azotus. The Hasmonean Jonathan burns its temple of Dagon about 147 BCE, and the city comes under Hasmonean rule."},
@@ -43,7 +43,16 @@ const PERIOD_ANCHORS = [
    role:"tradition", where:"1 Samuel 5:1–2 (‘they brought it into the house of Dagon’). Joshua 13:3 lists ‘the five lords of the Philistines: the Gazite, and the Ashdodite, the Ashkelonite, the Gittite, and the Ekronite’.",
    more:["The excavations of M. Dothan (1962–72), published in Ashdod I–V (ʿAtiqot), are still to cite with pages."],
    alt:""},
-  null,
+  {site:"tel", status:"draft",
+   claim:"Sargon II says that after taking Ashdod he counted its king's family and ‘the people of his land’ as booty, and settled people from other lands he had conquered there. No Assyrian text gives a number for Ashdod.",
+   quote:"DINGIR.MEŠ-šú DAM-su DUMU.MEŠ-šú DUMU.MUNUS.MEŠ-šú NÍG.ŠU NÍG.GA ni-ṣir-ti É.GAL-šú it-ti UN.MEŠ KUR-šú a-na šal-la-ti am-nu",
+   trans:"I counted as booty his gods, his wife, his sons, his daughters, (his) property (and) possessions, the treasure of his palace, (along) with the people of his land.", transNote:"Akkadian and English of G. Frame, RINAP 2 (2021), via ORACC (CC BY-SA 3.0)",
+   where:"Sargon II, Display Inscription from Khorsabad: Frame, RINAP 2, no. 7, ll. 105–107, p. 147 (ORACC Q006488). The Annals (no. 1, l. 261, p. 72) add: ‘(I) settled there people from the lands that I had conquered’ (UN.MEŠ KUR.KUR ki-šit-ti ŠU.II-ia i-na lìb-bi ú-še-šib).",
+   also:[{quote:"ᵐia-ma-ni URU.as-du-da-a-a GIŠ.TUKUL.MEŠ-ia e-dúr-ma DAM-su DUMU.MEŠ-šú DUMU.MUNUS.MEŠ-šú e-zib-ma",
+     trans:"Iāmānī of the city Ashdod took fright at my weapons, abandoned his wife, his sons, (and) his daughters", transNote:"Frame, RINAP 2",
+     where:"Sargon II, small display inscription: RINAP 2, no. 8, ll. 11–12, p. 157. This text names no deportation: a governor is set ‘over all of his wide land and his prosperous people’."}],
+   more:["I. Finkelstein and L. Singer-Avitz, Tel Aviv 28 (2001): Sargon ‘deported its population’ and the tell was not inhabited in the 7th century. D. Ben-Shlomo, Tel Aviv 30 (2003): ‘a continuous occupation without any gaps’; A. Shavit and A. Fantalkin agree (as summed up by S. Z. Aster, JNES 80, 2021, pp. 332–333).", "Archaeology: Stratum VIII (the lower city, Area D, and the gate, Area M), with mass burials, is attributed to Sargon (Aster p. 332, citing Dothan, Ashdod II–III, pl. 39, and Ashdod IV, pp. 28–33, 56–57; not yet read).", "The year: 711 BCE (Frame 2021; Fuchs 1998); 712 (Tadmor 1958). The Annals put it in Sargon's 11th year, the Nineveh Prism in his 9th.", "A letter of c. 710–709 (SAA 17 82) may speak of people from Babylonia deported to Ashdod (the verbs are restored)."],
+   alt:"Sargon's own texts differ: the long ones claim the people were taken as booty, the short one names only the king's flight. How empty the town then was is debated."},
   {site:"tel", status:"draft",
    claim:"When Ashdod's king Azuri stopped paying tribute, Sargon II of Assyria conquered Ashdod, Gath and Ashdod-Yam (711 BCE), settled people from other lands there and made it an Assyrian province. Pieces of a victory stele of Sargon were found on the mound.",
    quote:"URU.as-du-du URU.gi-im-tu URU.as-du-di-im-mu al-me ak-šud",
