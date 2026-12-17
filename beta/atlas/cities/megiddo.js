@@ -5,6 +5,7 @@
 // Each map spot has one phase per period, so a card never shows a date from another period.
 // Megiddo is a mound (Tel Megiddo, Tell el-Mutesellim) with some twenty-five cities one above the other, abandoned in the 4th century BCE.
 // After that the settlement moved south: Kefar Othnai and the Roman legionary camp (Legio), then the Arab town and village of al-Lajjun, depopulated in 1948.
+// 17 Dec 2026: megiddo-2 (Grok) applied: c. 732 BCE anchored (RINAP 1 no. 42; 2 Kgs 15:29; SAA 11 2). 1457 BCE: no mass removal (340 prisoners, chiefs reappointed).
 (function(){
 const FP = "https://commons.wikimedia.org/wiki/Special:FilePath/", C = "https://commons.wikimedia.org/wiki/File:";
 
@@ -13,7 +14,7 @@ const STOPS = [
   {name:"Middle Bronze",   from:-2000, to:-1550, ruler:"Canaanite city-states", tint:"#d9b38c", note:"A fortified Canaanite city with a palace and city gate, guarding the pass from the coast into the Jezreel Valley."},
   {name:"Late Bronze",     from:-1550, to:-1150, ruler:"Canaanite city-states under Egypt", tint:"#e2b684", note:"Thutmose III defeats a coalition of Canaanite rulers here and takes the city after a siege; in the Amarna letters its ruler Biridiya writes to Pharaoh."},
   {name:"Iron Age",        from:-1150, to:-732,  ruler:"Kingdom of Israel", tint:"#cba3b3", note:"An Israelite royal city with gates, palaces and large pillared buildings; after 732 BCE the seat of the Assyrian province of Magidu. King Josiah of Judah falls here in 609 BCE."},
-  {name:"c. 732 BCE", from:-732, to:-731, ruler:"Assyria", tint:"#d6c2a0", note:"Tiglath-pileser III of Assyria conquers the north of the kingdom of Israel, the Jezreel Valley and Galilee among it, and deports many of its people. How far Megiddo's own people were taken is to anchor."},
+  {name:"c. 732 BCE", from:-732, to:-731, ruler:"Assyria", tint:"#d6c2a0", note:"Tiglath-pileser III of Assyria conquers the north of the kingdom of Israel, the Jezreel Valley and Galilee among it, and says he carried off ‘all of its people’ to Assyria. No text names Megiddo among the places deported from; the town is rebuilt on a new plan as Magiddû, seat of an Assyrian province. Whether its own people were taken is not known."},
   {name:"Assyrian–Babylonian", from:-731, to:-586, ruler:"Assyria, then Egypt and Babylon", tint:"#cba3b3", note:"Megiddo is the seat of the Assyrian province of Magiddû, rebuilt with new buildings. In 609 BCE King Josiah of Judah dies at Megiddo facing Pharaoh Necho (2 Kings 23:29)."},
   {name:"Persian–Hellenistic", from:-586, to:-63, ruler:"Babylon, the Persian Empire, then the Hellenistic kingdoms", tint:"#b9c79c", note:"The last small settlement on the mound is given up in the 4th century BCE; the hill has been a ruin since."},
   {name:"Roman",           from:-63,   to:324,   ruler:"Rome", tint:"#d8a898", note:"South of the mound lies the village of Kefar Othnai and, from the early 2nd century CE, the camp of a Roman legion: Legio. A Christian prayer hall of the 3rd century has been found there."},
@@ -69,7 +70,20 @@ const PERIOD_ANCHORS = [
      where:"G. Schumacher, Tell el-Mutesellim I (1908), p. 100; drawing of the original and a plaster cast, Abb. 147, p. 99. Found in the palace court. He adds that the seal went not to the Imperial Ottoman Museum but to the Sultan's private treasury; it is lost. Usually dated to Jeroboam II (8th century BCE)."}],
    more:["The list of Shoshenq I (biblical Shishak) at Karnak: ‘No. 27, Megiddo (M-k-d-yw, מגדו)’ (Breasted, Ancient Records IV, §§712–713, pp. 350–351). A fragment of a stela of Shoshenq was found on the mound, ‘which must be dated to about 930 B.C.’ (R. S. Lamon and G. M. Shipton, Megiddo I, 1939, p. 61).", "The Assyrian province of Magidu (Megiddo) after 732 BCE: a governor of Magidu is eponym for 679 BCE (text to quote).", "Judges 1:27 lists Megiddo among the Canaanite cities Manasseh did not take; 1 Kings 9:15 has Solomon build ‘Hazor, and Megiddo, and Gezer’ (Sefaria; JPS 1917)."],
    alt:"Who built the great gate and the ‘stables’ is one of the best-known debates in biblical archaeology. The Chicago excavators dated the stables ‘to about the time of Solomon’ (Lamon and Shipton 1939, p. 61). Y. Yadin dated the six-chambered gate to Solomon (10th century BCE); I. Finkelstein's ‘low chronology’ dates these buildings to the Omride kings of Israel (9th century). Whether the pillared buildings were stables or storehouses (J. B. Pritchard) is also debated. These views are still to quote with pages."},
-  null, null,
+  {site:"tel", status:"draft",
+   claim:"Tiglath-pileser III says he brought ‘all of its people’ from the land of Israel to Assyria, and lists 13,520 captives from Galilee towns. No text names Megiddo among them; afterwards Megiddo (Magiddû) appears as the seat of an Assyrian province.",
+   quote:"[... am]-ḫur KUR.É-ḫu-um-ri-a [... ti]-il-lut LÚ.[ERIM.ḪI.A-šu ...] ⸢pu⸣-ḫur UN.MEŠ-šu [... a-na] KUR aš-šur ú-ra-a",
+   trans:"(As for) the land Bīt-Ḫumria (Israel), I brought [to] Assyria [..., its ‘au]xiliary [army’ ...] (and) all of its people", transNote:"Akkadian and English of H. Tadmor and S. Yamada, RINAP 1 (2011), via ORACC (CC BY-SA 3.0)",
+   where:"Tiglath-pileser III, summary inscription from Calah: RINAP 1, no. 42, ll. 15′–17′, p. 106 (ORACC Q003455). The annals (nos. 21–22, pp. 60–63) list captives from Galilee towns, 13,520 in all, from ‘sixteen districts’ of a land whose name is restored as Israel.",
+   also:[{quote:"וַיִּקַּח אֶת עִיּוֹן וְאֶת אָבֵל בֵּית מַעֲכָה וְאֶת יָנוֹחַ וְאֶת קֶדֶשׁ וְאֶת חָצוֹר וְאֶת הַגִּלְעָד וְאֶת הַגָּלִילָה כֹּל אֶרֶץ נַפְתָּלִי וַיַּגְלֵם אַשּׁוּרָה", rtl:"he",
+     trans:"and took Ijon, and Abel-beth-maacah, and Janoah, and Kedesh, and Hazor, and Gilead, and Galilee, all the land of Naphtali; and he carried them captive to Assyria", transNote:"JPS 1917, via Sefaria",
+     role:"later", where:"2 Kings 15:29 (finished after 560 BCE). Megiddo is not named."},
+     {quote:"URU.sa-me-ri-na / URU.di-maš-qa / URU.du-uʾ-ri* / URU.ma-gi-du-ú",
+     trans:"Samaria / Damascus / Dor / Megiddo", transNote:"ORACC (CC BY-SA 3.0)",
+     where:"Assyrian list of provinces, SAA 11 2, obv. ii 1–4 (undated). The eponym list for 679 BCE names a governor of Megiddo (KAV 20, title partly restored)."}],
+   more:["I. Finkelstein, The Forgotten Kingdom (2013), p. 153: after 732 ‘groups of its elite population were deported to Mesopotamia, and foreign groups were settled’ (for the kingdom as a whole). Most scholars tie the end of Stratum IVA to this conquest; the planned Stratum III is the Assyrian town.", "The 1939 excavators (Lamon and Shipton, Megiddo I, pp. 61–62, 74) put a gap of ‘two or three decades’ before c. 780 BCE, a dating no longer used. Who lived in Assyrian Megiddo is still debated (Kleiman et al., Ägypten und Levante 34, 2024)."],
+   alt:"The deportation is stated for Israel and Galilee as a whole; for Megiddo itself there is only the change from an Israelite town to an Assyrian provincial seat."},
+  null,
   {site:"tel", status:"draft",
    claim:"After the Assyrians a small settlement remained on the mound under Babylon and Persia. It was given up in the 4th century BCE, and Megiddo has been a ruin since. No text of these periods names it.",
    quote:"The presence of MI forms in Stratum I inevitably places its beginning close to 600 B.C. … with no true Hellenistic culture, we are forced to the conclusion that Megiddo ceased to be occupied as a town site shortly after the middle of the 4th century B.C.",
