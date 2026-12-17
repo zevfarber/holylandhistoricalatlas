@@ -105,7 +105,7 @@ window.PEOPLES = [
     ending:{ status:"consensus",
       text:"No end event. The names stop appearing after the Bronze Age, and Egypt's name Ḫurru goes out of use with Egypt's rule. The genetic study includes Iron Age burials and sees no break, so the people carrying that north-eastern ancestry were by then simply part of the land's population. Whether any group still thought of itself as Hurrian in the Iron Age, nothing found so far can say.",
       anchors:[], views:[
-        { who:"One reading (holders still to name)", says:"The Bible's “Horites”, and perhaps “Hivites” and “Jebusites”, keep a memory of Hurrian families in the land.", status:"to quote" },
+        { who:"One reading (holders still to name)", says:"Some of the Bible's peoples of the land (“Horites”, “Hivites”, “Jebusites”, and the “Hittites” of the hill country) keep a memory of Hurrian families. The chain is: Hurrian names and rites in the texts, north-eastern ancestry in the burials, and peoples named in the Bible in the same places, so perhaps these are the same. Each link is an inference.", status:"to quote" },
         { who:"The other reading (holders still to name)", says:"“Horite” is a Semitic word tied to Seir and has nothing to do with Hurrians; the likeness of the names is chance.", status:"to quote" }
       ] }
   },
