@@ -43,6 +43,8 @@ window.PEOPLES = [
           anchor:{ orig:"וְהַחִתִּי וְהַיְבוּסִי וְהָאֱמֹרִי יוֹשֵׁב בָּהָר וְהַכְּנַעֲנִי יוֹשֵׁב עַל־הַיָּם וְעַל יַד הַיַּרְדֵּן", trans:"“…and the Hittite, and the Jebusite, and the Amorite, dwell in the mountains; and the Canaanite dwelleth by the sea, and along by the side of the Jordan.”", where:"Numbers 13:29 (JPS 1917). Shown for how a Hebrew writer used the two names (Amorite for the hills, Canaanite for the coast and the valley), not as a record of events" } },
         { n:"Canaan, father of Sidon", orig:"וּכְנַעַן יָלַד אֶת־צִידֹן בְּכֹרוֹ", by:"the Bible", status:"anchor",
           anchor:{ orig:"וּכְנַעַן יָלַד אֶת־צִידֹן בְּכֹרוֹ וְאֶת־חֵת", trans:"“And Canaan begot Zidon his first-born, and Heth.”", where:"Genesis 10:15 (JPS 1917). The Bible counts Sidon, the city the Greeks called Phoenician, as Canaan's first-born: evidence of how its writers saw the coast, not of descent" } },
+        { n:"Avvim (the locals of the south coast)", orig:"הָעַוִּים", by:"the Bible", status:"anchor",
+          anchor:{ orig:"חֲמֵשֶׁת סַרְנֵי פְלִשְׁתִּים הָעַזָּתִי וְהָאַשְׁדּוֹדִי הָאֶשְׁקְלוֹנִי הַגִּתִּי וְהָעֶקְרוֹנִי וְהָעַוִּים", trans:"“…the five lords of the Philistines: the Gazite, and the Ashdodite, the Ashkelonite, the Gittite, and the Ekronite; also the Avvim.”", where:"Joshua 13:3 (JPS 1917); see also Deuteronomy 2:23, “the Avvim, that dwelt in villages as far as Gaza”. Evidence that Hebrew writers, centuries later, had a name for a people near Gaza who were not Philistines. That these are the Canaanites who lived under Philistine rule is the proposal of A. Faust and Z. Farber, The Bible's First Kings (2025), p. 294; see the Philistines, 10th century BCE" } },
         { n:"Amurru (“the west”, “westerners”)", orig:"Amurru · MAR.TU", by:"scribes of Mesopotamia; in the Amarna letters also a kingdom in the Lebanon", status:"consensus" },
         { n:"Ḫurru", orig:"Ḫꜣrw", by:"Egyptian scribes, for the land and its people", status:"anchor", see:"hurrians" }
       ] },
@@ -193,6 +195,7 @@ window.PEOPLES = [
 
   events:[
     { y:-1175, label:"Peleset against Egypt", kind:"arrive", status:"anchor", text:"Ramesses III, year 8: the Peleset among the peoples of the sea." },
+    { y:-950, label:"Villages of Philistia abandoned; most cities shrink (10th century BCE)", kind:"event", status:"thin", text:"One proposal for what this shows: A. Faust and Z. Farber (The Bible's First Kings, Cambridge University Press, 2025, pp. 294, 399–400, 407) hold that much of Philistia's population in the 12th and 11th centuries BCE were local Canaanites living under Philistine rule, in villages less Philistine in culture than the great cities, and with mixed populations in the cities too; that the Bible's name for these locals is the Avvim; and that when the highland kingdom of Israel hemmed Philistia in, “the Avvim either abandoned Philistine territory or they were coerced to move” (p. 407). It rests on three things: excavated villages that are abandoned and cities that shrink in the 10th century; differences between sites in decorated pottery and pork-eating; and two Bible verses (Joshua 13:3; Deuteronomy 2:23) written, as the authors say themselves, hundreds of years later. This is a proposal, not a consensus: the dating of these layers and the cause of the abandonment are both argued, and the other explanations are still to quote here." },
     { y:-830, label:"Gath destroyed", kind:"event", status:"consensus", text:"Gath (Tell es-Safi) destroyed, most likely by Hazael of Aram-Damascus (2 Kings 12:18; 12:17 in English Bibles)." },
     { y:-734, label:"Assyrian vassals", kind:"event", status:"anchor", text:"Tiglath-pileser III makes the Philistine kings tribute-payers. Shown on the main map (Assyria, 732 BCE)." },
     { y:-675, label:"Ekron inscription", kind:"event", status:"anchor", text:"Achish of Ekron dedicates a temple; the only long Philistine text, in a Phoenician-like dialect." },
@@ -217,7 +220,7 @@ window.PEOPLES = [
     { t:"Names page: Philistia → Palaistinē → Palestine", href:"../names/" },
     { t:"Main map: Ashkelon, 604 BCE", href:"../merged/#bab586/ashkelon" }
   ],
-  todo:[
+  todo:["The 10th-century abandonment of Philistia's villages: quote the explanations other than Faust and Farber's (and the dating dispute), each in its holders' words; ask whether a flight or forced move of the “Avvim” should be a removal stop.",
     "Babylonian ration tablets naming people of Ashkelon in Babylon (Weidner 1939): read and quote.",
     "A second population estimate (e.g. from the Ashkelon or Ekron excavators), to give a range.",
     "Quote the two scholarly views on acculturation in their authors' own words.",
