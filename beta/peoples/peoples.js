@@ -313,13 +313,13 @@ window.PEOPLES = [
     { label:"c. 700 BCE", y:-700, status:"anchor", note:"The kingdom of Edom, east of the Arava, capital Bozrah.",
       areas:[[[35.38,31.0],[35.72,31.02],[35.8,30.6],[35.62,30.0],[35.32,29.62],[35.0,29.6],[35.12,30.2],[35.25,30.7]]],
       towns:[["Bozrah (Buseirah)",[35.605,30.735]],["Umm el-Biyara",[35.437,30.325]]] },
-    { label:"c. 350 BCE", y:-350, status:"anchor", note:"Idumea: the southern hills, from south of Beth-zur to Beersheba and Arad. Old Edom is now Arab land.",
-      areas:[[[34.75,31.62],[35.08,31.6],[35.3,31.55],[35.45,31.4],[35.38,31.12],[35.05,31.12],[34.75,31.3]],[[35.38,31.0],[35.72,31.02],[35.8,30.6],[35.62,30.0],[35.32,29.62],[35.12,30.2],[35.25,30.7]]],
+    { label:"c. 350 BCE", y:-350, status:"anchor", note:"Idumea: the southern Judean hills from south of Beth-zur (Hebron, Adora, Maresha), down across the northern Negev (Beersheba, Arad, Malhata), and east to the Dead Sea shore. Faint: old Edom east of the Arava, now passing to the Nabataeans.",
+      areas:[[[34.72,31.66],[35.0,31.66],[35.25,31.6],[35.45,31.45],[35.4,31.15],[35.25,30.98],[34.95,30.95],[34.7,31.08],[34.62,31.35]],[[35.38,31.0],[35.72,31.02],[35.8,30.6],[35.62,30.0],[35.32,29.62],[35.12,30.2],[35.25,30.7]]],
       faintAreas:[1],
-      towns:[["Maresha",[34.898,31.594]],["Hebron",[35.099,31.531]],["Beersheba",[34.84,31.245]]] },
-    { label:"c. 30 BCE", y:-30, status:"anchor", note:"Idumea is part of Herod's kingdom, its people counted (by some) as Jews.",
-      areas:[[[34.75,31.62],[35.08,31.6],[35.3,31.55],[35.45,31.4],[35.38,31.12],[35.05,31.12],[34.75,31.3]]],
-      towns:[["Maresha",[34.898,31.594]],["Hebron",[35.099,31.531]],["Adora",[35.012,31.513]],["Betaris (Beth Guvrin)",[34.896,31.609]]] }
+      towns:[["Maresha",[34.898,31.594]],["Hebron",[35.099,31.531]],["Beersheba",[34.84,31.245]],["Arad",[35.126,31.281]]] },
+    { label:"c. 30 BCE", y:-30, status:"anchor", note:"Idumea, from the hills south of Beth-zur to the northern Negev, is part of Herod's kingdom, its people counted (by some) as Jews. South of it the Negev belongs to the Nabataeans (see their map).",
+      areas:[[[34.72,31.66],[35.0,31.66],[35.25,31.6],[35.45,31.45],[35.4,31.15],[35.25,30.98],[34.95,30.95],[34.7,31.08],[34.62,31.35]]],
+      towns:[["Maresha",[34.898,31.594]],["Hebron",[35.099,31.531]],["Adora",[35.012,31.513]],["Beersheba",[34.84,31.245]],["Malatha",[35.03,31.217]]] }
   ],
 
   related:[
@@ -503,7 +503,7 @@ window.PEOPLES = [
         { n:"Nabataei", orig:"Nabataei oppidum incolunt, Petram nomine", by:"Pliny, Natural History 6.144 (Latin)", status:"anchor", see:"main map, Petra" }
       ] },
     where:{ status:"consensus",
-      text:"Petra and the hills east of the Arabah; the Negev, along the road from Petra to Gaza (Oboda/Avdat, Mampsis, Elusa, Sobata, Nessana); the port of Aila on the Red Sea; and, beyond this map, south to Hegra in Arabia and north to Bostra and the Hauran. The Negev towns are counted as Nabataean foundations by excavators; their anchors are still to gather." },
+      text:"Petra and the hills east of the Arabah; the Negev, along the road from Petra to Gaza (Oboda/Avdat, Mampsis, Elusa, Sobata, Nessana); the port of Aila on the Red Sea; and, the plateau east of the Dead Sea; north to Bostra and the southern Hauran; south through the Hejaz to Hegra; and, more thinly, Sinai. The Negev towns are counted as Nabataean foundations by excavators; their anchors are still to gather." },
     population:[
       { y:-312, label:"312 BCE", value:"“not much more than ten thousand”", status:"ancient", how:"A Greek writer's figure for the whole people, taken from an older report of the campaign. Evidence, not an estimate.", source:"Diodorus Siculus 19.94.4 (Geer, Loeb)", check:"Greek wording not yet seen; translation only" },
       { y:50, label:"1st century CE", value:"No estimate checked yet", status:"none", how:"", source:"To research (Petra and the Negev towns)" }
@@ -526,9 +526,10 @@ window.PEOPLES = [
     { label:"c. 312 BCE", y:-312, status:"consensus", note:"Where Diodorus' account is usually placed: the desert and rock strongholds east of the Arabah. He names no town; “the rock” they fled to is placed by some at Petra (Umm el-Biyara) and by A. B. Bosworth at es-Sela.",
       areas:[[[35.3,29.9],[35.75,29.9],[35.9,30.5],[35.85,31.0],[35.5,31.0],[35.35,30.5]]],
       towns:[["Petra",[35.444,30.329]],["es-Sela",[35.582,30.772]]] },
-    { label:"c. 1 CE", y:1, status:"consensus", note:"The kingdom at its height: Petra, the Negev road to the sea at Gaza, and Aila. The colour marks where Nabataean towns and stations stood; the kingdom also reached north to the Hauran and south into Arabia, beyond this map. Gaza itself was not a Nabataean town.",
-      areas:[[[35.3,29.5],[35.8,29.6],[35.95,30.5],[35.9,31.2],[35.5,31.1],[35.2,31.1],[34.6,31.2],[34.35,30.9],[34.7,30.6],[35.0,30.0],[34.95,29.5]]],
-      towns:[["Petra",[35.444,30.329]],["Oboda (Avdat)",[34.774,30.794]],["Mampsis",[35.064,31.026]],["Elusa",[34.652,31.097]],["Nessana",[34.433,30.876]],["Aila",[35.0,29.53]]] }
+    { label:"c. 1 CE", y:1, status:"consensus", note:"Where Nabataeans lived and left their towns, tombs and inscriptions at the kingdom's height: Petra and old Edom, the Negev road to the sea, the plateau east of the Dead Sea, north to Bostra and the southern Hauran, and south through the Hejaz to Hegra. Faint: Sinai, where their inscriptions mark routes and pastures more than towns. This is where the people are found, not a border; the kings' reach was at times wider still (Damascus for a while). Other peoples lived inside this area too. Gaza was their port of trade, not their town.",
+      areas:[[[34.25,31.05],[34.6,31.2],[34.95,31.1],[35.3,30.95],[35.55,31.1],[35.62,31.45],[35.75,31.8],[36.0,32.0],[36.15,32.35],[36.3,32.75],[36.65,32.9],[37.0,32.7],[37.05,32.2],[36.7,31.6],[36.6,30.8],[36.8,30.0],[37.3,29.0],[38.0,28.0],[38.5,27.0],[38.3,26.5],[37.6,26.45],[37.0,27.0],[36.3,27.9],[35.6,28.7],[35.05,29.35],[34.88,29.6],[34.6,30.2],[34.3,30.6]],[[34.85,29.5],[34.5,30.3],[34.2,30.85],[33.3,30.85],[32.8,29.9],[33.3,28.7],[34.2,27.9],[34.6,28.6]]],
+      faintAreas:[1],
+      towns:[["Petra",[35.444,30.329]],["Oboda (Avdat)",[34.774,30.794]],["Elusa",[34.652,31.097]],["Aila",[35.0,29.53]],["Bostra",[36.482,32.518]],["Hegra",[37.955,26.791]]] }
   ],
   related:[{ t:"Main map: Petra", href:"../merged/#petra" },{ t:"Edomites → Idumeans, on this page", href:"#edomites" }],
   todo:["Nabataeans and later Arabs: quote scholars on each side in their own words, with the evidence each uses (personal names, language of the inscriptions, the script).","Do the Nabataeans ever call themselves Arabs? Check the inscriptions.","The last dated Nabataean inscriptions and the last use of the name: these set the taper of the band.","What became of the Edomites who lived there before them.","Negev towns: an anchor for each as a Nabataean foundation (Oboda's inscriptions first).","Greek text of Diodorus 19.94.4; Strabo 16.4.21 and 16.4.26 on their way of life three centuries later.","A population estimate for Petra, read at its source."] },

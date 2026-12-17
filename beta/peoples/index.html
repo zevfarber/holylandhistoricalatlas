@@ -143,7 +143,7 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 </footer>
 </div>
 
-<script src="peoples.js?v=13"></script>
+<script src="peoples.js?v=15"></script>
 <script>
 (function(){
 "use strict";
@@ -327,12 +327,14 @@ function render(p){
 
 /* ---------- small maps ---------- */
 const MODERN = /transport|road|rail|street|highway|aeroway|airport|building|boundary|admin|poi|place|housenumber|bridge|tunnel|aerialway|ferry|path|pier|landuse|residential|urban|industrial|commercial|label|shield/i;
-const EXT = {w:33.2, e:37.6, s:28.8, n:34.2}, CW = 1100;
+const EXT = {w:32.4, e:38.6, s:26.2, n:34.2}, CW = 1550;
 const my = lat => Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360));
 const CH = Math.round(CW * (my(EXT.n) - my(EXT.s)) / ((EXT.e - EXT.w) * Math.PI / 180));
 const KM = (EXT.e - EXT.w) * 111.32 * Math.cos(31.7 * Math.PI / 180) / CW;
 const px = ([lon, lat]) => [(lon - EXT.w) / (EXT.e - EXT.w) * CW, (my(EXT.n) - my(lat)) / (my(EXT.n) - my(EXT.s)) * CH];
 const hasFilter = (() => { try { const c = document.createElement("canvas").getContext("2d"); c.filter = "blur(2px)"; return c.filter === "blur(2px)"; } catch(e){ return false; } })();
+// Round the corners of a hand-drawn ring (two passes of corner cutting), so no approximate area shows ruler lines.
+function smooth(ring){ let r = ring; for (let n = 0; n < 2; n++){ const o = []; for (let i = 0; i < r.length; i++){ const a = r[i], b = r[(i + 1) % r.length]; o.push([a[0]*.75 + b[0]*.25, a[1]*.75 + b[1]*.25], [a[0]*.25 + b[0]*.75, a[1]*.25 + b[1]*.75]); } r = o; } return r; }
 function paint(canvas, snap, color){
   const g = canvas.getContext("2d"); g.clearRect(0, 0, CW, CH);
   const blur = 9 / KM;
@@ -340,7 +342,7 @@ function paint(canvas, snap, color){
     const faint = snap.faint || (snap.faintAreas || []).includes(i);
     g.save(); if (hasFilter) g.filter = `blur(${(blur / 2).toFixed(1)}px)`;
     g.globalAlpha = faint ? .28 : .55; g.fillStyle = color; g.beginPath();
-    ring.forEach((p, k) => { const [x, y] = px(p); k ? g.lineTo(x, y) : g.moveTo(x, y); }); g.closePath(); g.fill(); g.restore();
+    smooth(ring).forEach((p, k) => { const [x, y] = px(p); k ? g.lineTo(x, y) : g.moveTo(x, y); }); g.closePath(); g.fill(); g.restore();
   });
 }
 function setupMap(p, s){
