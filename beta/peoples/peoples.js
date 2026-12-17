@@ -620,10 +620,14 @@ window.PEOPLES = [
 
 // Peoples on Zev's list not yet worked through. Shown as rows with no band, so nothing is drawn before it is researched.
 window.PEOPLES_NEXT = [
+  { name:"Amalekites", era:"In the Bible", hint:"Known only from the Bible, which places them in three areas: the Negev and the Judean wilderness, Transjordan, and the hill country of Ephraim. The entry will start from where the Bible puts them, say plainly that no outside text or agreed archaeological trace has been found, and set out what scholars think about whether a real people stands behind the name. One theory, shown as a theory: the “city of Amalek” in Samuel is Tel Masos." },
+  { name:"Midianites / Kenites", era:"In the Bible", hint:"The Bible places them in the desert south and east. The entry will start from the biblical geography and then ask what evidence of their own time exists. One theory, shown as a theory: the painted “Qurayya” pottery of north-west Arabia and the Arava is theirs." },
   { name:"Israelites", era:"Iron Age", hint:"Held for careful work. An identity that more than one later people claims: both Judeans and Samaritans consider themselves Israel." },
   { name:"Judeans / Jews", era:"Iron Age → today", hint:"Held for careful work. Overlaps with Israelites; when “Judean” becomes “Jew” is argued among scholars." },
   { name:"Samaritans", era:"Persian period → today", hint:"Held for careful work. They call themselves Israelites and “keepers” (Shamerim); others named them after Samaria. Still here." },
   { name:"Greeks of the classical period", era:"Classical", hint:"Settlers and soldiers versus local people who took up Greek ways: who counts as a Greek? Research under way." },
+  { name:"Romans", era:"Roman period", hint:"Soldiers, officials and colonists (Caesarea, Aelia Capitolina, the legions' camps), as against local people who became Roman citizens. Who counts as a Roman, and what became of them." },
+  { name:"Armenians", era:"Late antiquity → today", hint:"A community in Jerusalem since late antiquity, with its own quarter; later arrivals after 1915. Still here." },
   { name:"Arabs", era:"Antiquity → today", hint:"Held for careful work. What they have called themselves in each period, and when “Palestinian” comes to mark them off from other Arabs. That last question has its own research track, and nothing on it appears here before it is reviewed." },
   { name:"Druze", era:"Medieval → today", hint:"A closed community since c. 1043 CE; call themselves al-Muwaḥḥidūn. When they reached Galilee, the Carmel and the Golan. Research under way (the Carmel villages are already on the main map at Daliyat al-Karmil)." }
 ];
