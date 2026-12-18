@@ -11,7 +11,7 @@ const STOPS = [
   {name:"1972", from:1972, to:1973, exact:true, ruler:"Israel (military government; contested)", tint:"#d6c2a0", note:"In early 1972 Bedouin families living in the Rafah approaches, between Gaza and el-Arish, are removed from land that Israel then fences off. How many, how, and on whose orders is told differently. Each side's account is being gathered, and nothing more is shown until every side is anchored."},
   {name:"Yamit", from:1973, to:1982, ruler:"Israel (contested)", tint:"#b4c6e0", note:"The Israeli government plans a town here in 1973; Yamit is founded in 1975, on the sea, with Israeli farming villages around it in the Rafah approaches. Its people number in the low thousands. The Egypt–Israel peace treaty of 1979 returns all of Sinai to Egypt."},
   {name:"April 1982", from:1982, to:1983, exact:true, ruler:"Israel, then Egypt (25 April 1982)", tint:"#d6c2a0", note:"Before the handover the Israeli government removes Yamit's residents and those of the other Sinai settlements, some of them by force, and the town is demolished. Each side's account is being gathered, and nothing more is shown until every side is anchored."},
-  {name:"Egypt again", from:1983, to:2026, ruler:"Egypt (North Sinai Governorate)", tint:"#d8c4b4", note:"The rubble of Yamit lies on the Egyptian coast. The name survives on Egyptian maps of the area."}
+  {name:"Egypt again", from:1983, to:2026, ruler:"Egypt (North Sinai Governorate)", tint:"#d8c4b4", note:"The rubble of Yamit lies on the Egyptian coast. The name survives on Egyptian maps of the area. In Israel the town lives on in memory and popular culture, among it a song, \"Yamit\", by the American Jewish band Safam (to anchor)."}
 ];
 
 function perPeriod(from, to, f){

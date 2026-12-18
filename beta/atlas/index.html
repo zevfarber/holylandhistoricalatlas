@@ -286,6 +286,7 @@ function oval(cx, cy, rx, ry){
 <script src="cities/sde-boker.js"></script>
 <script src="cities/majdal-shams.js"></script>
 <script src="cities/yamit.js"></script>
+<script src="cities/sharm.js"></script>
 <script src="cities/qumran.js"></script>
 <script>
 const EXT_PAINT = {
@@ -636,7 +637,7 @@ function startMap(){
     center: cur.center,
     zoom: cur.zoom,
     minZoom: 7, maxZoom: 17.5,
-    maxBounds: [[33.6, 29.3], [36.9, 34.4]],
+    maxBounds: [[33.6, 27.6], [36.9, 34.4]],
     transformRequest: (url) => {
       if (apiKey && /stadiamaps\.com/.test(url) && !/[?&]api_key=/.test(url)){
         return {url: url + (url.includes("?") ? "&" : "?") + "api_key=" + encodeURIComponent(apiKey)};
