@@ -8894,7 +8894,7 @@ window.BORDERS = { eras:[
       arrows:[] },
     { id:"dep1982",
       at:[
-        { ll:[34.16,31.14],
+        { ll:[34.168,31.274],
           n:"Yamit" }
       ],
       kind:"event",
