@@ -3,9 +3,13 @@
 // First pass: periods and spots from scholarly consensus and general knowledge, no anchors yet. Anchors come from Grok's report
 // (brief: holylandatlas-research/briefs/ramla.md). Never fill quotes in from memory.
 // Ramla is the one city in the land founded by the early Muslim rulers (c. 715), on sand 4 km south-west of Lydda.
-// The expulsion of July 1948 has its own contested stop.
+// The emptying of the town in July 1948 has its own contested stop; anchored 18 Dec 2026 from Grok's report
+// (holylandatlas-research/reports/ramla/, scope: 1948 only; other stops await the routine pass).
 // 16 Dec removal audit: new exact stop 1099 (Muslim population flees before the First Crusade). Brief ramla-2 also asks about 1187 and Saladin's razing of 1191.
 (function(){
+
+const FP = "https://commons.wikimedia.org/wiki/Special:FilePath/";
+const C = "https://commons.wikimedia.org/wiki/File:";
 
 const STOPS = [
   {name:"Umayyad to Fatimid", from:715, to:1099, ruler:"The Umayyad, Abbasid, then Fatimid caliphates (capital of the district of Filastin)", tint:"#c9d6a6", note:"About 715 the Umayyad prince Sulayman ibn ʿAbd al-Malik founds al-Ramla, ‘the sand’, as the capital of the district of Filastin, with a palace, the White Mosque and cisterns. It becomes the largest city in the land, until earthquakes (1033, 1068) and war weaken it."},
@@ -15,8 +19,8 @@ const STOPS = [
   {name:"1191", from:1191, to:1192, exact:true, ruler:"The Ayyubids (Saladin), at war with the Third Crusade", tint:"#d6c2a0", note:"As the Third Crusade advances from Jaffa, Saladin has Ramla's citadel and Lydda's church torn down, and orders the people of both places to move to inhabited places; few remain."},
   {name:"Ayyubid and Mamluk", from:1192, to:1516, ruler:"The Ayyubids, then the Mamluks", tint:"#cfc59e", note:"By the treaty of 1192 the Ramla–Lydda area is shared, then Ayyubid. Under the Mamluks it is a town on the post road from Cairo to Damascus; the White Tower, the minaret of the White Mosque, is built in 1318."},
   {name:"Ottoman", from:1516, to:1917, ruler:"The Ottoman Empire", tint:"#cdb8a2", note:"Ramla is a country town on the road from Jaffa to Jerusalem, with a Franciscan hospice for pilgrims, soap works and olive groves."},
-  {name:"British", from:1917, to:1948, ruler:"British military rule, then the British Mandate", tint:"#d8b4b4", note:"Ramla is a district town of some 15,000 people in 1945, Muslims and Christians. A British war cemetery holds the dead of the First World War."},
-  {name:"1948", from:1948, to:1949, exact:true, ruler:"War: the end of the Mandate and the 1948 war", tint:"#d6c2a0", note:"Ramla surrenders to Israeli forces on 12 July 1948, in Operation Dani. In the days after, most of its people are taken by bus and truck or go on foot to the Arab lines; a few hundred remain. How and why they left is told differently."},
+  {name:"British", from:1917, to:1948, ruler:"British military rule, then the British Mandate", tint:"#d8b4b4", note:"Ramla is a district town of 15,160 people in 1945: 11,900 Muslims and 3,260 Christians. A British war cemetery holds the dead of the First World War."},
+  {name:"1948", from:1948, to:1949, exact:true, ruler:"War: the end of the Mandate and the 1948 war", tint:"#d6c2a0", note:"The Arab Legion company leaves Ramla on the evening of 11 July 1948, and the town surrenders to Israeli forces the next morning without a battle. The men of fighting age are held; by 14 July nearly all the rest, townspeople and refugees from Jaffa, have gone east by bus, truck and on foot toward Ramallah. About 400 remain. The Israeli commander said the notables asked to leave; the former mayor said the surrender terms were broken and the people forced out."},
   {name:"Ramla", from:1949, to:2026, ruler:"Israel", tint:"#b4c6e0", note:"Jewish immigrants are settled in the town; the remaining Arabs live under military rule until 1966. Ramla grows to some 80,000 people, about a quarter of them Arab."}
 ];
 
@@ -63,19 +67,42 @@ const PERIOD_ANCHORS = [
    alt:""},
   null,
   null,
-  null,
-  null,
+  {site:"town", status:"draft",
+   claim:"On the eve of 1948 Ramla was an Arab town of some 15,000 Muslims and Christians.",
+   quote:"Ramle, Er (Urban): Moslems 11,900; Jews –; Christians 3,260; Others –; Total 15,160", rtl:"",
+   where:"Government of Palestine, Village Statistics 1945, Ramle sub-district, p. 30, row 77 (given as a line here; an estimate as at 1 April 1945, not a census). Town and country lands together: 40,752 dunams.",
+   more:[], alt:""},
+  {site:"town", status:"draft", contested:true,
+   photo:{src:FP+"Palestinians_in_Ramle_1948.jpg?width=960", caption:"Ramla, July 1948: townsmen surrender to Israeli forces. A photograph of the Israeli Government Press Office.", credit:"David Eldan, Israel Government Press Office, public domain, via Wikimedia Commons", href:C+"Palestinians_in_Ramle_1948.jpg"},
+   claim:"Ramla surrendered without a battle on 12 July 1948, and by 14 July nearly all its people were gone, taken east by bus and truck or on foot. Whether they asked to go or were forced out is told in opposite ways.",
+   quote:"حدثني الشيخ مصطفى الخيري انه تم الاتفاق مع اليهود عند احتلالهم للرملة ان […] منازلهم. ولكنهم عادوا فاعتقلوا زهاء ثلاثة آلاف شاب في سن القتال. … ثم اجبروهم على الرحيل (٤٨/٧/١٤) فرحلوا عن طريق القباب … ومنها الى رام الله. ولم يبق فيها سوى اربعمئة نسمة.", rtl:"ar",
+   trans:"Shaykh Muṣṭafā al-Khayrī told me that an agreement had been reached with the Jews upon their occupation of Ramla that [words unclear in the scan] their homes. Yet they went back and arrested around three thousand young men of fighting age. … Then they forced them to depart (14/7/48), so they left by way of al-Qubāb … and from there to Ramallah. Only four hundred souls remained in it.",
+   where:"ʿĀrif al-ʿĀrif, al-Nakba, vol. 3 (1956–60), p. 610, on the word of Ramla's former mayor. P. 606: the Arab Legion company left at 8:15 on the evening of 11 July, and the town's own fighters an hour after midnight.",
+   also:[{quote:"Ramle was taken over without a single shot. At that time, Ramle notables asked the Israelis to enable the population to leave for the Ramallah area (near Jerusalem) via Latrun. I agreed with one provision — that the Arab Legion agrees to accept them. When the Legion's agreement was given, I decided to provide them with vehicles and water", rtl:"",
+     where:"Yigal Allon, commander of Operation Dani, at a press conference on 24 October 1979 (Jewish Telegraphic Agency, 25 Oct 1979). Also: ‘Ben Gurion gave no such order. I gave no such order and there was no such order.’"},
+    {quote:"Allon repeated his question: ‘What is to be done with the population?’ B. G. waved his hand in a gesture which said, ‘Drive them out.’ Allon and I held a consultation. I agreed that it was essential to drive the inhabitants out", rtl:"",
+     where:"Yitzhak Rabin, the operation's chief of operations, in a passage the Israeli censor cut from his memoirs (1979), as quoted from the New York Times by the Jewish Telegraphic Agency, 25 Oct 1979. Of Ramla he wrote that its people ‘watched and learned the lesson’ of Lydda and agreed to go if buses were provided."},
+    {quote:"وبعدين جابوا اليهود قوّه قويّه من مدافع وطيارات, وقالوا اطلعوا من الرمله, وهيك احتلوا الرمله. بال 1948 بشهر رمضان انا بتذكر اخذوا الشباب على السجن, كل الشباب فوق ال 18 سنه كانوا ياخذوهم", rtl:"ar",
+     trans:"And then the Jews brought a strong force of artillery and airplanes, and they said ‘Get out of Ramla’, and so they occupied Ramla. In 1948, in the month of Ramadan, I remember they took the young men to prison, every young man over 18 they would take",
+     where:"ʿAbd al-Wahhāb Yūsuf Iblāsī, born in Ramla in 1934, one of those who stayed; interviewed on 12 January 2004 (Zochrot)."},
+    {quote:"גם רמלה (האוכלוסין) הודיע שבעשר יחתמו על כניעה, אבל עדיין לא ידוע מה עושה הצבא.", rtl:"he",
+     trans:"Ramla too (the population) announced that at ten they will sign a surrender, but it is not yet known what the army is doing.",
+     where:"David Ben-Gurion's diary, 12 July 1948 (Ben-Gurion Archive). That noon he met Allon and Rabin at the operation's headquarters in Yazur; the diary records no order about the population."},
+    {quote:"almost the whole of the Arab population fled or was expelled from the area under Jewish occupation. This included the large Arab populations of Jaffa, Haifa, Acre, Ramleh and Lydda.", rtl:"",
+     where:"Count Folke Bernadotte, Progress Report of the United Nations Mediator on Palestine (A/648, 16 Sept 1948), p. 47. Same page: Ramleh and Lydda, ‘to which many thousands had fled from Jaffa and other localities’."}],
+   more:["Numbers differ: al-ʿĀrif says about 3,000 young men were arrested and 400 people remained; Iblāsī remembers about 2,000 men held for nine months; an Israeli Defence Ministry heritage page says ‘hundreds of Muslim and Christian residents’ remained, and that ‘most of the town's residents abandoned it during the war, and some of them were expelled’.", "Dates differ: al-ʿĀrif gives 14 July for the forced departure; Israeli accounts put the emptying mostly on 12–13 July.", "Not yet seen: the surrender agreement of 12 July 1948; the orders and cables of Operation Dani headquarters and the Kiryati Brigade of 12–13 July (IDF Archive); the full New York Times text of Rabin's passage; the leaflets dropped on 11 July; the Arab Legion's own account (Glubb; ʿAbdallāh al-Tall).", "A second photograph, by Benno Rothenberg (Meitar Collection, National Library of Israel, CC BY 4.0), shows ‘prisoners from the city walking in the middle of the street’.", "Scholarship: B. Morris, Middle East Journal 40/1 (1986), pp. 82–109, and The Birth of the Palestinian Refugee Problem Revisited (2004): from the army's files, an expulsion ordered on 12 July with Ben-Gurion's approval, despite the surrender terms. A. Kadish, A. Sela and A. Golan, Kibbush Lod (2000): military need under threat of a Legion counter-attack, and panic; yet, as M. Bar-On notes (Cathedra 99, 2001, p. 166ff.), they too accept that headquarters decided on the night of 12–13 July to press the people to leave. W. Khalidi, N. Masalha and I. Pappé: a deliberate expulsion. Pages still to check."],
+   alt:"Allon: the notables asked to leave and he gave them vehicles; there was no order to drive anyone out. Rabin: Ben-Gurion signalled ‘drive them out’, and Ramla's people agreed to go by bus after seeing Lydda. The former mayor, through al-ʿĀrif: the surrender agreement was broken and the people were forced out on 14 July. The UN Mediator: they ‘fled or was expelled’. All agree that the town surrendered without a fight and that almost no one was left."},
   null
 ];
 
 const SITES = [
-  {id:"white", at:[34.8660, 31.9270], side:"left", phases:[
+  {id:"white", at:[34.8661, 31.9275], side:"left", phases:[
     {from:715, to:1099, name:"The White Mosque (al-Jāmiʿ al-Abyaḍ)", state:"active", blurb:"The Friday mosque of the Umayyad capital, begun about 715.", known:"consensus", basis:"The mosque's remains; Arab geographers (al-Muqaddasi; to quote)."},
     {from:1099, to:1187, name:"The White Mosque (in Crusader hands)", state:"active", blurb:"The old mosque in the Crusader town.", known:"consensus", basis:"To anchor."},
     {from:1187, to:1516, name:"The White Mosque and Tower", state:"active", blurb:"Rebuilt by Saladin; the White Tower built as its minaret in 1318.", known:"consensus", basis:"The tower's building inscription (to quote)."},
     ...perPeriod(1516, 2027, {name:"The White Tower (ruins of the White Mosque)", state:"ruin", blurb:"The tower stands; the mosque around it is in ruins.", known:"consensus", basis:"The tower itself."})
   ]},
-  {id:"pool", at:[34.8730, 31.9310], side:"right", phases:[
+  {id:"pool", at:[34.8710, 31.9317], side:"right", phases:[
     {from:789, to:1099, name:"The Pool of the Arches (Bīr al-ʿAnaziyya)", state:"active", blurb:"An underground cistern with an inscription of 789 (Hijri 172), in the reign of Harun al-Rashid.", known:"consensus", basis:"The cistern's inscription (to quote)."},
     ...perPeriod(1099, 2027, {name:"The Pool of the Arches", state:"active", blurb:"The Abbasid cistern, still standing.", known:"consensus", basis:"The cistern itself."})
   ]},
@@ -84,8 +111,8 @@ const SITES = [
     {from:1099, to:1187, name:"Ramla (Crusader town)", state:"active", blurb:"The seat of a lordship; the church of Saint John.", known:"consensus", basis:"Crusader charters; the church building (to cite)."},
     {from:1187, to:1516, name:"al-Ramla (Mamluk town)", state:"active", blurb:"A post-road town; the Crusader church is the Great Mosque.", known:"consensus", basis:"To anchor."},
     {from:1516, to:1917, name:"al-Ramla (country town)", state:"active", blurb:"A town on the Jaffa–Jerusalem road.", known:"consensus", basis:"Ottoman registers; Survey of Western Palestine (to quote)."},
-    {from:1917, to:1948, name:"Ramla (district town)", state:"active", blurb:"About 15,000 people in 1945.", basis:"Village Statistics 1945 (to quote)."},
-    {from:1948, to:1949, exact:true, name:"Ramla (July 1948)", state:"active", blurb:"Surrenders to Israel; most of its people leave or are driven out. Contested: see the 1948 stop.", basis:"To anchor (Israeli and Palestinian primary accounts)."},
+    {from:1917, to:1948, name:"Ramla (district town)", state:"active", blurb:"15,160 people in 1945, Muslims and Christians.", basis:"Village Statistics 1945, p. 30."},
+    {from:1948, to:1949, exact:true, name:"Ramla (July 1948)", state:"active", blurb:"Surrenders to Israel on 12 July; by 14 July nearly all its people are gone. Contested: see the 1948 stop.", basis:"al-ʿĀrif, al-Nakba III, pp. 606, 610; Allon and Rabin (1979); Ben-Gurion's diary; UN A/648."},
     {from:1949, to:2027, name:"Ramla", state:"active", blurb:"The Israeli city; the old town with the Great Mosque and the Franciscan church.", basis:"General knowledge."}
   ]}
 ];
