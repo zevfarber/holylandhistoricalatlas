@@ -16,7 +16,7 @@ const STOPS = [
   {name:"Early Islamic to Crusader", from:640, to:1291, ruler:"The caliphates, then the Kingdom of Jerusalem", tint:"#c9d6a6", note:"The old town is largely abandoned. The Crusaders build a small fort, Merle, on the mound."},
   {name:"Mamluk and Ottoman", from:1291, to:1917, ruler:"The Mamluk Sultanate, then the Ottoman Empire (from 1516)", tint:"#cdb8a2", note:"The Arab fishing and farming village of al-Ṭanṭūra grows on the shore south of the old mound."},
   {name:"British Mandate", from:1917, to:1948, exactTo:true, ruler:"British military rule, then the British Mandate", tint:"#d8b4b4", note:"Tantura is an Arab village of the Haifa district on the coast road."},
-  {name:"1948", from:1948, to:1949, exact:true, ruler:"British Mandate, then the State of Israel", tint:"#d6c2a0", note:"Israeli forces take Tantura in May 1948, and its people are no longer living there after the war. What happened in and after the battle is among the most disputed events of the war. Each account will be shown once it is anchored."},
+  {name:"1948", from:1948, to:1949, exact:true, ruler:"British Mandate, then the State of Israel", tint:"#d6c2a0", note:"On the night of 22–23 May 1948 Israeli forces take Tantura. The men are taken to prison camps; the women, children and old people to nearby Fureidis, and many from there to Tulkarm. Whether unarmed men were killed after the surrender, and whether the villagers were expelled or asked to leave, is among the most disputed questions of the war. The card gives each side in its own words."},
   {name:"Israel", from:1949, to:2026, ruler:"State of Israel", tint:"#b4c6e0", note:"Kibbutz Nahsholim and moshav Dor are founded on the village's land; the mound of Dor is excavated."}
 ];
 
@@ -30,7 +30,39 @@ function perPeriod(from, to, f){
   });
 }
 
-const PERIOD_ANCHORS = STOPS.map(() => null);
+const PERIOD_ANCHORS = [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  {site:"tantura", status:"draft",
+   claim:"In April 1945 the Mandate government counted 1,490 people in al-Ṭanṭūra (1,470 Muslims, 20 Christians), with 14,520 dunums of land.",
+   quote:"Tantûra: Moslems 1,470; Christians 20; Total 1,490", rtl:"", trans:"",
+   where:"Government of Palestine, Village Statistics, April 1945, p. 15 (Haifa Sub-District, no. 73). Table entries as printed, set out in one line.",
+   more:["The Israeli intelligence report of June 1948 gives 1,650 as Tantura's population in normal times."],
+   alt:""},
+  {site:"tantura", status:"draft", contested:true,
+   photo:{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Tantura_expulsion_(997008136021905171).jpg?width=960", caption:"Villagers of al-Ṭanṭūra, June 1948.", credit:"Benno Rothenberg / Meitar Collection / National Library of Israel, CC BY 4.0, via Wikimedia Commons", href:"https://commons.wikimedia.org/wiki/File:Tantura_expulsion_(997008136021905171).jpg"},
+   claim:"Battalion 33 of the Alexandroni Brigade took al-Ṭanṭūra on the night of 22–23 May 1948. Men were taken to prison camps; women, children and old people were taken to nearby Fureidis, and many later to Iraqi-held Tulkarm. Whether unarmed men were killed after the surrender is disputed: survivors, some veterans and Forensic Architecture say yes; the battalion commander and historians such as Yoav Gelber say no.",
+   quote:"בסיס טנטורה | 9-6-48 | … בדקתי אתמול את קבר-אחים בבית-הקברות טנטורה. מצאתי הכל בסדר.", rtl:"rtl",
+   trans:"Tantura base, 9-6-48 … Yesterday I checked the mass grave in the Tantura cemetery. I found everything in order.", transNote:"Translation from the research report (Grok); to check",
+   where:"Handwritten report from Tantura base, 9 June 1948: IDF Archives, Alexandroni Brigade file 57-4663-1949 (published by Akevot). It does not say who is buried there or how they died. An order of 29 May (file 46-4663-1949) reads: ‘See to it that the bodies of the Arabs at Tantura are buried, and prevent an epidemic.’ The IDF intelligence report of 30 June 1948 (annex p. 10) records Tantura ‘occupied by our forces’ on 21.5 and ‘all held captive in their place’.",
+   also:[
+    {quote:"On the beach, the soldiers led groups of men away and you could her [sic] gunfire after each departure. Towards noon we were led on foot to an orchard to the east of the village and I saw a bodies piled on a cart pulled by men of Tantura, who emptied their cargo in a big pit. Then trucks arrived and women and children were loaded onto them and driven to Fraydiss.", rtl:"", trans:"",
+     where:"Muhammad Abu Hana, born 1936, of Tantura, recorded in 2000 in the Yarmuk camp, Syria: M. al-Wali, ‘The Tantura Massacre, 22–23 May 1948’, Journal of Palestine Studies 30:3 (2001), pp. 5–18 (English as published; the Arabic original not yet seen)."},
+    {quote:"הטענה כי במהלך כיבוש כפר טנטורה או לאחר כיבושו נורו על ידי לוחמי הגדוד שבפיקודי מאות גברים בהיותם של אלה חסרי נשק ונטולי מגן הינה שקר מוחלט. לא היה כדבר הזה.", rtl:"rtl",
+     trans:"The claim that during the capture of the village of Tantura, or after its capture, the fighters of the battalion under my command shot hundreds of men while they were unarmed and defenceless is an absolute lie. There was no such thing.", transNote:"Translation from the research report (Grok); to check",
+     where:"Affidavit of Ben-Zion Friedan, commander of Battalion 33, in the veterans' libel suit against Teddy Katz, Tel Aviv District Court, December 2000, para. 16. He estimates ‘a few dozen dead’ in the battle, and 14 of his own men killed (para. 15)."},
+    {quote:"Our assessment is that E1 very likely contains a mass grave of some of the residents of Tantura executed after the battle on 23 May 1948. We estimate that there could be between 70-140 bodies under it.", rtl:"", trans:"",
+     where:"Forensic Architecture, Executions and Mass Graves in Tantura, 23 May 1948 (report v7.0, May 2023, commissioned by Adalah), p. 5. No excavation was made; it also estimates 40–80 bodies in a second site."}],
+   more:["Numbers killed, each by its source: ‘a few dozen’ in the battle (Friedan); about 50 (Y. Gelber, Palestine 1948, pp. 322–323, by subtraction); 70–140 and 40–80 in two possible graves (Forensic Architecture); 200–250 killed unarmed (T. Katz, MA thesis, University of Haifa, 1998, p. 88).", "Katz signed an apology on 19 Dec 2000 saying there had been no massacre, then sought to withdraw it the next day; the court refused and the Supreme Court rejected his appeal (2001). A University of Haifa committee found problems with some of his quotations.", "In Alon Schwarz's film Tantura (2022), as quoted in Haaretz (A. Raz, 21 Jan 2022), veterans speak of killings: ‘They put them in a barrel and shot them in the barrel’ (an unnamed fighter); Moshe Diamant: ‘I don't want to talk about it, but it happened.’", "Where the villagers went: survivors say they were ‘expelled towards Fraydiss’; Gelber, citing a report by Yaacov Epstein of 21 June 1948 (not seen), says the village's notables asked to go to Tulkarm, and that 1,086 people were handed over through the Red Cross on 18 June. Neither the Epstein report nor the Red Cross record has been seen yet.", "No Israeli official response to the 2023 report has been found; the heritage site of the Center for the Study of the Defence Force calls the massacre claim ‘unfounded and wrong’."],
+   alt:""},
+  null
+];
 
 const SITES = [
   {id:"tel", at:[34.9160, 32.6170], side:"left", phases:[
