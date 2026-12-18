@@ -255,8 +255,10 @@ function setEra(i, quiet){
     e.features.forEach(f => f._lab && f._lab.classList.toggle("on", on));
     (e._arrows || []).forEach(a => a.classList.toggle("on", on));
     if (!map || !ready) return;
-    for (const [id, prop, val] of LAYERS(e)) map.setPaintProperty(id, prop, on ? val : 0);
+    if (on) softOn(e);
+    for (const [id, prop, val] of LAYERS(e)) if (map.getLayer(id)) map.setPaintProperty(id, prop, on ? val : 0);
   });
+  if (map && ready) softTrim();
   zoomLabels();
   if (window.CITIES) CITIES.onEra(quiet);
   if (window.GEO) GEO.onEra();
@@ -266,7 +268,7 @@ function setEra(i, quiet){
 // ---------- soft areas: painted on a canvas, blurred, then laid on the map ----------
 // MapLibre cannot feather a polygon's edge, so each era's approximate areas are drawn here and blurred.
 // Where two areas meet, their colours blend: the edge is a zone, not a line.
-const EXT = {w:30.6, e:39.6, s:27.4, n:36.0}, CW = 1700;
+const EXT = {w:30.6, e:39.6, s:27.4, n:36.0}, CW = innerWidth < 760 ? 1200 : 1700;   // smaller on phones, to save memory
 const my = lat => Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360));
 const CH = Math.round(CW * (my(EXT.n) - my(EXT.s)) / ((EXT.e - EXT.w) * Math.PI / 180));
 const KM = (EXT.e - EXT.w) * 111.32 * Math.cos(31.7 * Math.PI / 180) / CW;   // km per canvas pixel, roughly
@@ -314,6 +316,7 @@ function paintEra(e){
     });
     if (!hasFilter) boxBlur(g, Math.max(1, Math.round(blur / 3)));
     o.globalAlpha = alpha; o.drawImage(c, 0, 0);
+    c.width = 0; c.height = 0;   // let Safari free it now
   });
   // Neighbours with a documented border: flat colour (their borders are drawn as lines on the map).
   const nb = e.features.filter(f => f.kind === "neighbor" && f.edge === "firm");
@@ -332,6 +335,31 @@ function paintEra(e){
   o.restore();
   o.globalCompositeOperation = "source-over";
   return out;
+}
+
+// Each era's drawing is about 13 MB (and as much again on the graphics chip), so only the last few shown
+// are kept; the rest are let go once they have faded out, and painted again if their era comes back.
+const SOFT_KEEP = 3, softShown = [];
+function softOn(e){
+  const i = softShown.indexOf(e); if (i >= 0) softShown.splice(i, 1);
+  softShown.push(e);
+  if (map.getSource(e.id + "-soft")) return;
+  map.addSource(e.id + "-soft", {type:"canvas", canvas: paintEra(e), animate:false,
+    coordinates:[[EXT.w, EXT.n], [EXT.e, EXT.n], [EXT.e, EXT.s], [EXT.w, EXT.s]]});
+  map.addLayer({id: e.id + "-softr", type:"raster", source: e.id + "-soft",
+    paint:{"raster-opacity":0, "raster-opacity-transition":{duration:900}, "raster-fade-duration":0, "raster-resampling":"linear"}}, e.id + "-wash");
+}
+function softTrim(){
+  setTimeout(() => {   // after the fade
+    while (softShown.length > SOFT_KEEP){
+      const e = softShown.shift();
+      if (e === ERAS[eraIx]){ softShown.push(e); continue; }
+      const src = map.getSource(e.id + "-soft"), cv = src && src.getCanvas && src.getCanvas();
+      if (map.getLayer(e.id + "-softr")) map.removeLayer(e.id + "-softr");
+      if (src) map.removeSource(e.id + "-soft");
+      if (cv){ cv.width = 0; cv.height = 0; }   // Safari frees a canvas's memory only when it is shrunk
+    }
+  }, 1000);
 }
 
 // ---------- map ----------
@@ -413,10 +441,8 @@ function startMap(){
       const kindIs = k => ["match", ["get","kind"], k, true, false];
       const add = (id, type, filter, paint) => map.addLayer({id: e.id + id, type, source: e.id, filter, paint:
         Object.assign(paint, {[type + "-opacity"]: 0, [type + "-opacity-transition"]: T}), layout: type === "line" ? {"line-join":"round"} : {}}, before);
-      map.addSource(e.id + "-soft", {type:"canvas", canvas: paintEra(e), animate:false,
-        coordinates:[[EXT.w, EXT.n], [EXT.e, EXT.n], [EXT.e, EXT.s], [EXT.w, EXT.s]]});
-      map.addLayer({id: e.id + "-softr", type:"raster", source: e.id + "-soft",
-        paint:{"raster-opacity":0, "raster-opacity-transition":T, "raster-fade-duration":0, "raster-resampling":"linear"}}, before);
+      // The soft-area drawing is painted only when its era is shown (softOn), not here: 80 drawings at once
+      // took about 1 GB and made iPhones close the page.
       add("-wash", "fill", kindIs("wash"), {"fill-color":["get","color"]});
       add("-nb", "fill", ["==", ["get","id"], "~none~"], {"fill-color":["get","color"]});   // firm neighbours are painted on the canvas now
       add("-unit", "fill", ["all", ["match", ["get","kind"], ["unit","city"], true, false], ["==", ["get","edge"], "firm"]], {"fill-color":["get","color"]});
