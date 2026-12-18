@@ -2400,6 +2400,27 @@ window.BORDERS = { eras:[
           text:"← Flight to Egypt",
           cls:"rem" }
       ] },
+    { id:"depEgypt",
+      at:[
+        { ll:[35.215,31.885],
+          n:"Mizpah (Tell en-Nasbeh?)" }
+      ],
+      kind:"event",
+      same:"bab586",
+      tick:"Flight to Egypt",
+      year:"after 586 BCE (c. 582?)",
+      y:-582,
+      title:"After Gedaliah's murder, the remnant flees to Egypt",
+      note:"Babylon made Mizpah, north of Jerusalem, the seat of Gedaliah, governor over those left in Judah. After he was murdered there, the Bible says the remaining people fled to Egypt, taking the prophet Jeremiah with them. The year is not given; c. 582 BCE is one estimate (tied to Jeremiah's third deportation, 52:30).",
+      removal:{ who:"The Judahites left in the land after 586 BCE (in the Bible's words, “all the people, both small and great”)",
+        by:"Fear of Babylon's reprisal after the murder of its governor",
+        to:"Egypt (Tahpanhes and elsewhere)",
+        text:"The only account is the Bible's (2 Kings 25 and Jeremiah 40–43), written after the events. How many left, and whether the land was emptied, is debated.",
+        anchors:[
+          { orig:"וַיָּקֻמוּ כׇל־הָעָם מִקָּטֹן וְעַד־גָּדוֹל … וַיָּבֹאוּ מִצְרָיִם כִּי יָרְאוּ מִפְּנֵי כַשְׂדִּים",
+            trans:"“And all the people, both small and great … arose, and came to Egypt; for they were afraid of the Chaldeans.” (Jeremiah 43:7: “and they came even to Tahpanhes”.)",
+            where:"2 Kings 25:26" }
+        ] } },
     { id:"persian",
       range:"539–332 BCE",
       tick:"Persian",
