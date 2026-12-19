@@ -33,7 +33,7 @@ const PERIOD_ANCHORS = [
   {site:"site", status:"draft",
    claim:"A Judahite compound stood here in the 8th or 7th to early 6th century BCE. One of its storage jars bore the royal stamp of the kingdom of Judah. Its ancient name is not known.",
    quote:"lmlk", trans:"belonging to the king", transNote:"the stamp's letters, as published",
-   where:"Stamped jar handle KhQ 1235, found south of Locus 66 by de Vaux's team. J. E. Taylor and S. Gibson, ‘Qumran in the Iron Age’, in The Woman in the Pith Helmet (2020), pp. 189–90 and n. 14 (citing PAM 42-683 and A. Lemaire 2003, p. 353). Reading from the publication, as reported.",
+   where:"Stamped jar handle KhQ 1235, found south of Locus 66 by de Vaux's team. J. E. Taylor and S. Gibson, ‘Qumran in the Iron Age’, in The Woman in the Pith Helmet (2020), pp. 189–90 and n. 14 (citing PAM 42-683 and A. Lemaire 2003, p. 353). Reading as published.",
    more:["De Vaux: a rectangular building with an open court and water installations; ash and Iron II sherds under later building (Taylor and Gibson, pp. 179–85).", "Y. Magen and Y. Peleg found a second royal impression by the eastern wall (The Qumran Excavations 1993–2004, JSP 6, 2007, pp. 26–28).", "Which town of Joshua 15:61–62? City of Salt: M. Noth (1938), followed by de Vaux. Secacah: P. Bar-Adon (1977), J. Magness (2002, pp. 24–25), H. Eshel (2009, p. 8). Middin: F.-M. Abel (1938). As reported by Taylor and Gibson, p. 201 n. 29."],
    alt:"The stamp ties the site to Judah's royal administration but does not date its founding to before or after 701 BCE."},
   {site:"site", status:"draft",

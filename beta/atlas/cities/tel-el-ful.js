@@ -73,7 +73,7 @@ const PERIOD_ANCHORS = [
   {site:"tell", status:"draft",
    claim:"In June 1967 Israel included the area in the enlarged municipality of Jerusalem. Pisgat Zeʾev was approved in 1980 and its first residents came in 1985.",
    quote:"תחום עירית ירושלים יורחב על ידי הכללת השטח המפורט בתוספת.", rtl:"he",
-   trans:"The area of the Jerusalem municipality shall be enlarged by including the territory specified in the schedule.", transNote:"AI translation, not yet checked against the edition",
+   trans:"The area of the Jerusalem municipality shall be enlarged by including the territory specified in the schedule.", transNote:"AI translation (ChatGPT), not yet checked against the edition",
    where:"Jerusalem (Enlargement of Municipal Area) Declaration, 1967, §1, Kovetz HaTakanot 2065, 28 June 1967, p. 2694. The section does not name the hill. Pisgat Zeʾev: Jerusalem Post (approval 3 December 1980, first residents 1985).",
    more:["UN Security Council resolution 252 (1968), paras. 2–3, on Jerusalem's status (wording to quote).", "Popular culture and memory: Nir Evron, ‘A Free Moment’ (film, 2011), shot in the palace; Israel Story, ‘King of the Hill’ (episode 32, 23 December 2017), with the Qutob family of Beit Hanina and the Israeli veteran Hagai Mann; Al Jazeera Net (16 January 2025) on Arab and Jordanian royal property in Jerusalem. Gerbrand van den Eeckhout, ‘The Levite at Gibeah’ (1640s), paints the biblical story."],
    alt:"The terms used for this rule are contested; municipal rule and recognised sovereignty are separate questions."}
