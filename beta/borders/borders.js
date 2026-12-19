@@ -2668,6 +2668,36 @@ window.BORDERS = { eras:[
         { at:[36.85,34.3],
           text:"Persepolis and Susa →" }
       ] },
+    { id:"dep332",
+      at:[
+        { ll:[35.195,33.271],
+          n:"Tyre" }
+      ],
+      kind:"event",
+      same:"persian",
+      tick:"Tyre 332",
+      year:"332 BCE",
+      y:-332,
+      title:"Alexander takes Tyre and sells its people",
+      note:"Alexander the Great built a causeway to island Tyre and took it after a seven-month siege. The ancient historians, writing centuries later, say thousands were killed and the rest sold as slaves, but give different numbers; many non-combatants had been sent to Carthage before the end. No Tyrian account survives. Persian rule here ended with Alexander's conquest (Gaza fell next).",
+      removal:{ who:"The people of Tyre",
+        by:"Alexander the Great",
+        to:"Sold into slavery; some escaped to Carthage and Sidon",
+        text:"Killed: about 8,000 (Arrian), more than 7,000 (Diodorus), 6,000 armed men (Curtius). Sold or captive: about 30,000 (Arrian), more than 13,000 after most non-combatants had gone to Carthage (Diodorus); 15,000 smuggled to Sidon (Curtius).",
+        anchors:[
+          { orig:"τοὺς δὲ ἄλλους ἠνδραπόδισε, καὶ ἐπράθησαν Τυρίων τε καὶ τῶν ξένων ὅσοι ἐγκατελήφθησαν μάλιστα ἐς τρισμυρίους.",
+            trans:"“The rest of the prisoners were reduced to slavery; all the Tyrians and mercenary troops, to the number of about 30,000, who had been captured, being sold.” (Chinnock, 1884, p. 133)",
+            where:"Arrian, Anabasis 2.24.5 (2nd century CE)",
+            role:"later" },
+          { orig:"ὁ δὲ βασιλεὺς τέκνα μὲν καὶ γυναῖκας ἐξηνδραποδίσατο, τοὺς δὲ νέους πάντας, ὄντας οὐκ ἐλάττους τῶν δισχιλίων, ἐκρέμασε.",
+            trans:"“The king sold the women and children into slavery and crucified all the men of military age. These were not less than two thousand.” Most non-combatants had been removed to Carthage; more than 13,000 captives remained. (Welles, Loeb)",
+            where:"Diodorus Siculus 17.46.4 (1st century BCE)",
+            role:"later" },
+          { orig:"multos Tyriorum, clam protegentes, ad sua perduxere navigia, quibus occultati Sidona devecti sunt. XV milia hoc furto subducta saevitiae sunt.",
+            trans:"The Sidonians in Alexander's army “secretly protected many of the Tyrians and took them to their ships … conveyed to Sidon. By this deception 15,000 were saved.” (Rolfe, Loeb)",
+            where:"Quintus Curtius Rufus 4.4.15 (1st century CE)",
+            role:"later" }
+        ] } },
     { id:"ptol",
       range:"301–200 BCE",
       tick:"Ptolemaic",
@@ -5515,6 +5545,34 @@ window.BORDERS = { eras:[
           ] }
       ],
       cityHead:"Places" },
+    { id:"dep1124",
+      at:[
+        { ll:[35.195,33.271],
+          n:"Tyre" }
+      ],
+      kind:"event",
+      same:"crusader",
+      tick:"Tyre 1124",
+      year:"July 1124",
+      y:1124,
+      title:"Tyre surrenders; its Muslim people leave",
+      note:"After a long siege by the Kingdom of Jerusalem and the Venetian fleet, Tyre surrendered on terms on 7 July 1124 (23 Jumādā I 518): those who wished could leave with what they could carry, and those who wished could stay. The Arabic chroniclers say nearly everyone left, except the weak.",
+      removal:{ who:"The Muslim people of Tyre",
+        by:"Surrender terms with the Kingdom of Jerusalem and Venice",
+        to:"Damascus and elsewhere",
+        text:"The Latin chroniclers record the choice to leave or stay; the Arabic chroniclers record that nearly all left. Ibn al-Athīr calls the loss “a great calamity for the Muslims”.",
+        anchors:[
+          { orig:"وفتح باب البلد وأذن للناس في الخروج فحمل كل منهم ما خف عليه واطاق حمله وترك ما ثقل عليه وهم يخرجون بين الصفَّين وليس احد من الافرنج يعرض لاحد منهم بحيث خرج كافة العسكرية والرعية ولم يبق منهم الا ضعيف لا يطيق الخروج",
+            trans:"“The gate of the town was opened and the people were allowed to leave … so that all the soldiery and the population went out, and none of them remained except the weak who could not leave.” (AI translation (Grok), not yet checked against the edition)",
+            where:"Ibn al-Qalānisī, Dhayl Taʾrīkh Dimashq, AH 518, ed. Amedroz (1908), p. 211" },
+          { orig:"ut concesso civibus cum uxoribus et liberis, et omni substantia egressu libero, civitas Christianis tradatur. Si qui autem de civibus in eadem civitate magis optarent commorari, iis, salvis possessionibus et domiciliis, libera commorandi licentia concedatur.",
+            trans:"Free departure for the citizens with their wives, children and goods; those who preferred to stay could keep their homes and possessions. (AI translation (Grok), not yet checked against the edition)",
+            where:"William of Tyre, Chronicon XIII.13 (RHC Occ. I, p. 574), written c. 1170–1184",
+            role:"later" },
+          { orig:"quicunque autem ex Saracenis in urbe remanere voluerunt, sub consuetudinis ratiocinio in pace remanserunt.",
+            trans:"“Whoever of the Saracens wished to remain in the city remained in peace, under the customary terms.” (AI translation (Grok), not yet checked against the edition)",
+            where:"Fulcher of Chartres, Historia Hierosolymitana III.34.2, ed. Hagenmeyer (1913), pp. 734–735" }
+        ] } },
     { id:"crusader",
       range:"1099–1187",
       tick:"Crusader",
@@ -6277,7 +6335,9 @@ window.BORDERS = { eras:[
     { id:"dep1291",
       at:[
         { ll:[35.069,32.921],
-          n:"Akko" }
+          n:"Akko" },
+        { ll:[35.195,33.271],
+          n:"Tyre" }
       ],
       kind:"event",
       same:"mam1350",
