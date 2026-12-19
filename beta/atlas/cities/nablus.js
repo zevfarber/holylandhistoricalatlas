@@ -68,7 +68,7 @@ const PERIOD_ANCHORS = [
    claim:"In the Iron Age Shechem was a town of the hill country of Ephraim, in the kingdom of Israel. The Bible has Jeroboam, the first king of the northern kingdom, build it up as his seat; the town was destroyed in the Assyrian conquest of the 720s BCE.",
    quote:"וַיִּבֶן יָרׇבְעָם אֶת־שְׁכֶם בְּהַר אֶפְרַיִם וַיֵּשֶׁב בָּהּ", rtl:"he",
    trans:"Then Jeroboam built Shechem in the hill-country of Ephraim, and dwelt therein", transNote:"Hebrew: Miqra according to the Masorah (via Sefaria), cantillation marks omitted; English: JPS 1917",
-   role:"later", where:"1 Kings 12:25. The Book of Kings was edited in the 7th–6th century BCE, long after Jeroboam (late 10th century BCE).",
+   role:"later", where:"1 Kings 12:25. The Book of Kings as we have it was edited after Jeroboam's time (late 10th century BCE); many date that edition to the 7th–6th century BCE, but its date and earlier sources are debated.",
    also:[{quote:"וַיַּעֲבֹר אַבְרָם בָּאָרֶץ עַד מְקוֹם שְׁכֶם עַד אֵלוֹן מוֹרֶה", rtl:"he",
      trans:"And Abram passed through the land unto the place of Shechem, unto the terebinth of Moreh", transNote:"Hebrew: Miqra according to the Masorah (via Sefaria); English: JPS 1917",
      role:"tradition", where:"Genesis 12:6. A story set in an earlier age; it anchors that Shechem was a famous place to the writers of Genesis, not anything about Abram."}],
