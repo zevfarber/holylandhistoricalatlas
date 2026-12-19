@@ -34,7 +34,7 @@ const SITES = [
     ...perPeriod(1517, 2027, {name:"al-Jib", state:"active", blurb:"The village on the ancient mound keeps the name Gibeon.", known:"consensus", basis:"Robinson 1838; SWP (to cite)."})
   ]},
   {id:"givon", at:[35.1576, 31.8482], side:"right", phases:[
-    ...perPeriod(1967, 2027, {name:"Givon HaHadasha", state:"active", blurb:"Israeli settlement beside al-Jib. Status contested.", known:"general", basis:"The settlement today (founding year to anchor)."})
+    ...perPeriod(2025, 2027, {name:"Givon HaHadasha", state:"active", blurb:"Israeli settlement beside al-Jib. Status contested.", known:"general", basis:"The settlement today; shown only for today until its founding year is anchored."})
   ]}
 ];
 
