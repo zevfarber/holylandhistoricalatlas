@@ -3736,7 +3736,7 @@ window.BORDERS = { eras:[
       tick:"Sepphoris",
       year:"4 BCE",
       title:"Revolts after Herod's death; Sepphoris taken",
-      note:"When Herod died, revolts broke out. Varus, the governor of Syria, crushed them; Josephus says Sepphoris was burned and its people sold as slaves, and that two thousand rebels were crucified near Jerusalem. The accounts are being gathered.",
+      note:"When Herod died, revolts broke out. Varus, the governor of Syria, crushed them; Josephus says Sepphoris was burned and its people sold as slaves, and that two thousand rebels were crucified near Jerusalem.",
       removal:{ who:"The people of Sepphoris",
         by:"Varus, Roman governor of Syria",
         to:"Sold as slaves (Josephus)",
