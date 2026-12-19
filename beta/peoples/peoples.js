@@ -123,6 +123,110 @@ window.PEOPLES = [
   todo:["The other Hurrian and Indo-Aryan ruler names in the Amarna letters, each with its reference.","The full Cell 2020 study: which sites and which centuries carry the rising north-eastern share, and what the Iron Age samples show.","Other ancient-DNA studies of the land's Bronze Age (for example the Megiddo burials) and of the Iron Age.","Finds counted as Hurrian or northern in the land (pottery, seals, the Taanach and Shechem tablets' names).","Horites: quote each reading in its holders' own words.","Egyptian wording of Ḫurru in Merneptah's stele; Papyrus Anastasi I."] },
 
 /* ======================================================================= */
+{ id:"amalekites", name:"Amalekites", era:"In the Bible", color:"#8c7b6b", basis:"bible",
+  lede:"A people known only from the Bible. No inscription of their own, no mention by Egypt, Assyria or any neighbour, and no site that archaeologists agree is theirs has been found. So this entry starts from where the Bible's stories place them, which is three different areas, says what each placement rests on, and then sets out what scholars make of it. The stories were written long after the time they describe; they show what their writers believed, and are not used here as a record of events.",
+  domain:[-1300, -600],
+  presence:[[-1200,0],[-1100,0.22],[-1000,0.22],[-900,0.08],[-800,0]],
+  phases:[{from:-1150, to:-950, label:"the time the stories are set in"}],
+  ending:{ type:"unknown", label:"Last named in stories set in David's time; nothing outside the Bible" },
+  q:{
+    came:{ status:"bible",
+      text:"The Bible has no story of their coming: they are simply there, in the desert south, when Israel arrives. Nothing outside the Bible says when, or whether, such a people formed.",
+      anchors:[] },
+    names:{
+      own:{ status:"none", text:"Nothing. Not one word written by an Amalekite is known.", anchors:[] },
+      others:[
+        { n:"Amalek; the Amalekite", orig:"עֲמָלֵק · הָעֲמָלֵקִי", by:"the Bible", status:"bible",
+          anchor:{ orig:"וַיַּךְ שָׁאוּל אֶת־עֲמָלֵק מֵחֲוִילָה בּוֹאֲךָ שׁוּר אֲשֶׁר עַל־פְּנֵי מִצְרָיִם", trans:"“And Saul smote the Amalekites, from Havilah as thou goest to Shur, that is in front of Egypt.”", where:"1 Samuel 15:7 (JPS 1917). Evidence of the name and of where the writer placed them, not of the event" } }
+      ] },
+    where:{ status:"bible",
+      text:"Three areas, each from different stories. (1) The Negev and the desert towards Egypt: the main one, in Numbers, and in the stories of Saul and David. (2) The hill country of Ephraim: one burial notice speaks of “the hill-country of the Amalekites” there, and the Song of Deborah links Ephraim and Amalek. (3) East of the Jordan: they appear beside Moab, Ammon and Midian as raiders, and take “the city of palm-trees”. Whether these are one people, three memories, or a name used loosely for desert raiders is not known.",
+      anchors:[
+        { orig:"עֲמָלֵק יוֹשֵׁב בְּאֶרֶץ הַנֶּגֶב", trans:"“Amalek dwelleth in the land of the South.”", where:"Numbers 13:29 (JPS 1917). Area 1" },
+        { orig:"וַיָּבֹא שָׁאוּל עַד־עִיר עֲמָלֵק וַיָּרֶב בַּנָּחַל", trans:"“And Saul came to the city of Amalek, and lay in wait in the valley.”", where:"1 Samuel 15:5 (JPS 1917). Area 1. The only “city” of Amalek in the Bible; it is not named" },
+        { orig:"וַיִּקָּבֵר בְּפִרְעָתוֹן בְּאֶרֶץ אֶפְרַיִם בְּהַר הָעֲמָלֵקִי", trans:"“…and was buried in Pirathon in the land of Ephraim, in the hill-country of the Amalekites.”", where:"Judges 12:15 (JPS 1917). Area 2; compare Judges 5:14, “Out of Ephraim came they whose root is in Amalek”" },
+        { orig:"וַיֶּאֱסֹף אֵלָיו אֶת־בְּנֵי עַמּוֹן וַעֲמָלֵק … וַיִּירְשׁוּ אֶת־עִיר הַתְּמָרִים", trans:"“And he gathered unto him the children of Ammon and Amalek … and they possessed the city of palm-trees.”", where:"Judges 3:13 (JPS 1917), of Eglon king of Moab. Area 3; compare Judges 6:3, with Midian and “the children of the east”" }
+      ] },
+    population:[
+      { y:-1050, label:"Any period", value:"Nothing found", status:"none", how:"", source:"The Bible's battle numbers are not counts, and there is no other source" }
+    ],
+    ending:{ status:"bible",
+      text:"In the stories, Saul destroys them, yet they raid Ziklag in David's time, and a late note in Chronicles has men of Simeon kill “the remnant of the Amalekites that escaped” at Mount Seir. After that the name is used only as a memory. Outside the Bible there is nothing to say how, when, or whether a people ended.",
+      anchors:[
+        { orig:"וַיַּכּוּ אֶת־שְׁאֵרִית הַפְּלֵטָה לַעֲמָלֵק וַיֵּשְׁבוּ שָׁם עַד הַיּוֹם הַזֶּה", trans:"“And they smote the remnant of the Amalekites that escaped, and dwelt there unto this day.”", where:"1 Chronicles 4:43 (JPS 1917); verse 42 places this at Mount Seir. Written centuries after the time it speaks of" }
+      ],
+      views:[
+        { who:"Is a real people behind the name? One reading (holders still to name)", says:"Yes: desert herders and raiders of the Negev and Sinai in the 12th–10th centuries BCE, remembered under one name. Such groups leave little in the ground.", status:"to quote" },
+        { who:"The other reading (holders still to name)", says:"The Amalekites of the texts are mostly a literary enemy, the model foe of Israel, and cannot be tied to any people known from the ground.", status:"to quote" },
+        { who:"A theory about the “city of Amalek”", says:"Tel Masos, the largest site of the Beersheba valley in the 12th–11th centuries BCE, was an Amalekite centre (attributed to I. Finkelstein; argued over in Biblical Archaeology Review in 1980–81 by Z. Herzog and M. Kochavi). Others identify the same site as biblical Hormah (Y. Aharoni) or as early Edom (N. Na'aman, Antiguo Oriente 19, 2021). No find at the site names its people.", status:"theory" }
+      ] }
+  },
+  events:[
+    { y:-1020, label:"Saul's war on Amalek (as told)", kind:"event", status:"bible", text:"1 Samuel 15. The date is only the time the story is set in. Shown as a story, not as an event of record." },
+    { y:-1005, label:"Amalekites raid Ziklag (as told)", kind:"event", status:"bible", text:"1 Samuel 30:1: “the Amalekites had made a raid upon the South, and upon Ziklag”. In the story this comes after Saul is said to have destroyed them." }
+  ],
+  places:[
+    { label:"In the Bible", y:-1050, status:"bible", style:"bible", note:"Dashed outlines: where the Bible's stories place the Amalekites, not where a people is attested. South: the Negev and the desert towards Egypt. Centre: “the hill-country of the Amalekites” in Ephraim. East, fainter: the Jordan valley and beyond, where they appear as raiders beside Moab and Midian. Tel Masos is marked only because one theory puts the “city of Amalek” there.",
+      areas:[[[34.25,31.25],[34.9,31.3],[35.3,31.15],[35.2,30.6],[34.7,30.3],[34.2,30.6],[34.0,31.0]],[[35.05,32.08],[35.3,32.1],[35.32,32.3],[35.08,32.3]],[[35.42,31.75],[35.9,31.75],[35.95,32.1],[35.5,32.1]]],
+      faintAreas:[2],
+      towns:[["Tel Masos (a theory)",[34.967,31.213]],["City of palm-trees (Jericho)",[35.444,31.871]]] }
+  ],
+  related:[{ t:"Midianites / Kenites, on this page", href:"#midianites" }],
+  todo:["Name the scholars on each side of the historicity question and quote them.","Tel Masos: read Finkelstein, Herzog, Kochavi, Aharoni and Na'aman at the source and give each position exactly.","Where is Pirathon? Mark it once the identification is checked.","Genesis 36:12 (Amalek as a grandson of Esau) and Numbers 24:20: add as what the writers believed about their origin.","Any proposed Amalekite sites in the Negev highlands, with who proposes them."] },
+
+/* ======================================================================= */
+{ id:"midianites", name:"Midianites / Kenites", era:"In the Bible", color:"#7c8f86", basis:"bible",
+  lede:"Desert peoples of the Bible's south and east: Midian, where Moses is said to have fled and married, and the Kenites, a clan the Bible ties both to Midian and to the Negev of Arad. As with the Amalekites, no text of their own is known, so the entry starts from where the Bible places them. Unlike the Amalekites, there is a body of finds that some scholars connect with them: a painted pottery of north-west Arabia and the Arava. That link is a theory and is shown as one.",
+  domain:[-1400, -700],
+  presence:[[-1300,0],[-1200,0.25],[-1050,0.25],[-900,0.1],[-800,0]],
+  phases:[{from:-1250, to:-1000, label:"the time the stories are set in"}],
+  ending:{ type:"unknown", label:"The stories stop; Kenites are said to live among Judah" },
+  q:{
+    came:{ status:"bible",
+      text:"No arrival story. In the Bible Midian is already a land when Moses flees to it, and the Kenites come up into the Negev with Judah. Nothing outside the Bible dates either.",
+      anchors:[{ orig:"וַיִּבְרַח מֹשֶׁה מִפְּנֵי פַרְעֹה וַיֵּשֶׁב בְּאֶרֶץ־מִדְיָן", trans:"“But Moses fled from the face of Pharaoh, and dwelt in the land of Midian.”", where:"Exodus 2:15 (JPS 1917). Evidence of the name and the writer's geography, not of the event" }] },
+    names:{
+      own:{ status:"none", text:"Nothing found. No inscription names Midian or the Kenites from inside.", anchors:[] },
+      others:[
+        { n:"Midian", orig:"מִדְיָן", by:"the Bible", status:"bible" },
+        { n:"the Kenite", orig:"הַקֵּינִי", by:"the Bible", status:"bible",
+          anchor:{ orig:"וּבְנֵי קֵינִי חֹתֵן מֹשֶׁה עָלוּ מֵעִיר הַתְּמָרִים אֶת־בְּנֵי יְהוּדָה מִדְבַּר יְהוּדָה אֲשֶׁר בְּנֶגֶב עֲרָד", trans:"“And the children of the Kenite, Moses' father-in-law, went up out of the city of palm-trees with the children of Judah into the wilderness of Judah, which is in the south of Arad.”", where:"Judges 1:16 (JPS 1917)" } }
+      ] },
+    where:{ status:"bible",
+      text:"Midian: a land in the desert, reached from Egypt, and lying beyond Paran on the way from Edom; by long tradition and scholarly consensus, north-west Arabia east of the Gulf of Aqaba. The Bible also shows Midianites beside Moab, and raiding as far as the Jezreel valley with Amalek. Kenites: the Negev of Arad, living among the Amalekites, with one family far north by Kedesh.",
+      anchors:[
+        { orig:"וַיָּקֻמוּ מִמִּדְיָן וַיָּבֹאוּ פָּארָן", trans:"“And they arose out of Midian, and came to Paran…” (on the way from Edom to Egypt)", where:"1 Kings 11:18 (JPS 1917)" },
+        { orig:"וַיֹּאמֶר מוֹאָב אֶל־זִקְנֵי מִדְיָן", trans:"“And Moab said unto the elders of Midian…”", where:"Numbers 22:4 (JPS 1917): Midianites beside Moab" },
+        { orig:"עַל־נֶגֶב יְהוּדָה וְעַל־נֶגֶב הַיְּרַחְמְאֵלִי וְאֶל־נֶגֶב הַקֵּינִי", trans:"“Against the South of Judah, and against the South of the Jerahmeelites, and against the South of the Kenites.”", where:"1 Samuel 27:10 (JPS 1917): a “Negev of the Kenites”" },
+        { orig:"וַיָּסַר קֵינִי מִתּוֹךְ עֲמָלֵק", trans:"“So the Kenites departed from among the Amalekites.”", where:"1 Samuel 15:6 (JPS 1917)" },
+        { orig:"וְחֶבֶר הַקֵּינִי נִפְרָד מִקַּיִן … וַיֵּט אׇהֳלוֹ עַד־אֵילוֹן בְּצַעֲנַנִּים אֲשֶׁר אֶת־קֶדֶשׁ", trans:"“Now Heber the Kenite had severed himself from the Kenites … and had pitched his tent as far as Elon-bezaanannim, which is by Kedesh.”", where:"Judges 4:11 (JPS 1917)" }
+      ] },
+    population:[
+      { y:-1100, label:"Any period", value:"Nothing found", status:"none", how:"", source:"No count or estimate; the Bible's numbers for Midian are not counts" }
+    ],
+    ending:{ status:"bible",
+      text:"In the stories Midian is beaten by Gideon and “lifted up their heads no more”; later books use the name only for the land and its camels. The Kenites are spared by Saul and are last seen living in the south of Judah, which reads as a clan absorbed into Judah. Outside the Bible there is no account of either.",
+      anchors:[{ orig:"וַיִּכָּנַע מִדְיָן לִפְנֵי בְּנֵי יִשְׂרָאֵל וְלֹא יָסְפוּ לָשֵׂאת רֹאשָׁם", trans:"“So Midian was subdued before the children of Israel, and they lifted up their heads no more.”", where:"Judges 8:28 (JPS 1917). What the writer believed; not a record of the event" }],
+      views:[
+        { who:"A theory: the painted pottery is theirs (B. Rothenberg and J. Glass, “The Midianite Pottery”, in Midian, Moab and Edom, 1983, pp. 65–124)", says:"A painted ware made at Qurayyah in north-west Arabia and found at Timna, in the Arava, the Negev and Sinai, in layers of the 13th to 9th centuries BCE, is the pottery of the Bible's Midianites.", status:"theory" },
+        { who:"The cautious view (P. J. Parr, “Qurayya”, Anchor Bible Dictionary 5, 1992; and his 1988 study)", says:"The ware is better called by its place of making, “Qurayyah painted ware”: pots do not tell us what their makers called themselves, and no find ties it to the name Midian.", status:"to quote" },
+        { who:"Kenites as smiths and as a bridge to Midian (holders still to name)", says:"The name is read as “smith”, and the Kenites are linked with the copper of the Arava; some build on this a theory about where the worship of Israel's God came from. Each step is an inference.", status:"to quote" }
+      ] }
+  },
+  events:[
+    { y:-1130, label:"Gideon and the Midianite raiders (as told)", kind:"event", status:"bible", text:"Judges 6–8: Midian, Amalek and “the children of the east” raid the Jezreel valley at harvest. The date is only the time the story is set in." },
+    { y:-1020, label:"Kenites leave the Amalekites (as told)", kind:"event", status:"bible", text:"1 Samuel 15:6: Saul warns the Kenites away before his attack." }
+  ],
+  places:[
+    { label:"In the Bible", y:-1100, status:"bible", style:"bible", note:"Dashed outlines: where the Bible places them, not where a people is attested. South-east: the land of Midian, by consensus east of the Gulf of Aqaba. In the Negev: the Kenites by Arad. Fainter: beside Moab. Timna is marked because Qurayyah painted ware, which one theory calls Midianite, was found at its Egyptian copper mines.",
+      areas:[[[35.0,29.3],[35.8,29.3],[36.6,28.4],[36.8,27.6],[36.0,27.2],[35.3,27.8],[34.78,28.2],[34.88,28.8]],[[34.95,31.32],[35.3,31.32],[35.32,31.1],[34.95,31.08]],[[35.6,31.6],[35.92,31.6],[35.92,31.95],[35.6,31.95]]],
+      faintAreas:[2],
+      towns:[["Timna (painted ware found)",[34.95,29.77]],["Arad",[35.126,31.281]]] }
+  ],
+  related:[{ t:"Amalekites, on this page", href:"#amalekites" },{ t:"Main map: Timna", href:"../merged/#timna" }],
+  todo:["Read Rothenberg and Glass (1983) and Parr (1988, 1992) and quote each exactly; add the later dating studies of the ware.","Mark Qurayyah and Tayma once their positions and finds are checked.","Any mention of Midian outside the Bible (Greek and Arab geographers' “Madian/Madyan”): check, as evidence for the name's later life.","Kenites: 1 Samuel 30:29 and 1 Chronicles 2:55; name the holders of the smith reading.","Egyptian texts on the Shasu of the same deserts: are they relevant here? Scholars' views to quote."] },
+
+/* ======================================================================= */
 { id:"philistines", name:"Philistines", era:"Ancient", color:"#8a6fa8",
   lede:"Newcomers from the Aegean world who settled the southern coast early in the 12th century BCE, became five city-kingdoms, and faded into the coastal population after Babylon's conquest. Their name outlived them: Philistia became Palaistinē, Palestine.",
   domain:[-1300, 0],
@@ -620,8 +724,6 @@ window.PEOPLES = [
 
 // Peoples on Zev's list not yet worked through. Shown as rows with no band, so nothing is drawn before it is researched.
 window.PEOPLES_NEXT = [
-  { name:"Amalekites", era:"In the Bible", hint:"Known only from the Bible, which places them in three areas: the Negev and the Judean wilderness, Transjordan, and the hill country of Ephraim. The entry will start from where the Bible puts them, say plainly that no outside text or agreed archaeological trace has been found, and set out what scholars think about whether a real people stands behind the name. One theory, shown as a theory: the “city of Amalek” in Samuel is Tel Masos." },
-  { name:"Midianites / Kenites", era:"In the Bible", hint:"The Bible places them in the desert south and east. The entry will start from the biblical geography and then ask what evidence of their own time exists. One theory, shown as a theory: the painted “Qurayya” pottery of north-west Arabia and the Arava is theirs." },
   { name:"Israelites", era:"Iron Age", hint:"Held for careful work. An identity that more than one later people claims: both Judeans and Samaritans consider themselves Israel." },
   { name:"Judeans / Jews", era:"Iron Age → today", hint:"Held for careful work. Overlaps with Israelites; when “Judean” becomes “Jew” is argued among scholars." },
   { name:"Samaritans", era:"Persian period → today", hint:"Held for careful work. They call themselves Israelites and “keepers” (Shamerim); others named them after Samaria. Still here." },
@@ -656,4 +758,24 @@ window.PEOPLES_NEXT = [
   { name:"Ethiopian Jews (Beta Israel)", era:"1980s → today", hint:"The airlifts of 1984 and 1991 and later arrivals. Their own name and others' names for them to research." },
   { name:"Asylum seekers from Eritrea and Sudan", era:"2000s → today", hint:"People who crossed from Sinai, mostly between 2006 and 2012, living largely in south Tel Aviv. Numbers, religion by country of origin, legal status and departures all to check at the source before anything is written." },
   { name:"Migrant workers (Thai, Filipino)", era:"1990s → today", hint:"Farm workers and carers on work visas. People living and working here today, shown so that small communities are not left out; individuals come and go on visas, the communities stay. Numbers and sources to check." }
+];
+
+// Legendary peoples: names in the stories that are almost certainly not historical peoples (giants of old).
+// Shown only as story geography: where the story places them, in a style that is plainly not history. No band on the time line.
+window.PEOPLES_LEGEND = [
+  { id:"anakim", name:"Anakim", color:"#6f6a8a",
+    lede:"Giants of the hill country in the stories of the conquest, descended in the telling from the Nephilim. The stories place them at Hebron and the towns near it. This says what the writers believed about the land before Israel; it is not evidence that such a people lived.",
+    anchors:[
+      { orig:"וְשָׁם רָאִינוּ אֶת־הַנְּפִילִים בְּנֵי עֲנָק מִן־הַנְּפִלִים וַנְּהִי בְעֵינֵינוּ כַּחֲגָבִים", trans:"“And there we saw the Nephilim, the sons of Anak, who come of the Nephilim; and we were in our own sight as grasshoppers…”", where:"Numbers 13:33 (JPS 1917)" },
+      { orig:"וַיַּכְרֵת אֶת־הָעֲנָקִים מִן־הָהָר מִן־חֶבְרוֹן מִן־דְּבִר מִן־עֲנָב", trans:"“…and cut off the Anakim from the hill-country, from Hebron, from Debir, from Anab…”", where:"Joshua 11:21 (JPS 1917)" }
+    ],
+    places:[{ label:"In the story", y:0, status:"story", style:"bible", note:"Where the story places them: the hills around Hebron. Story geography, not history.",
+      areas:[[[34.93,31.36],[35.2,31.36],[35.22,31.62],[34.95,31.62]]], towns:[["Hebron",[35.099,31.531]]] }] },
+  { id:"rephaim", name:"Rephaim", color:"#6f6a8a",
+    lede:"In the Bible both a name for giant peoples of long ago east of the Jordan and a word for the shades of the dead. The stories make Og of Bashan the last of them and point to his great bed in Rabbah of the Ammonites. Shown as what the writers believed.",
+    anchors:[
+      { orig:"כִּי רַק־עוֹג מֶלֶךְ הַבָּשָׁן נִשְׁאַר מִיֶּתֶר הָרְפָאִים הִנֵּה עַרְשׂוֹ עֶרֶשׂ בַּרְזֶל הֲלֹה הִוא בְּרַבַּת בְּנֵי עַמּוֹן", trans:"“For only Og king of Bashan remained of the remnant of the Rephaim; behold, his bedstead was a bedstead of iron; is it not in Rabbah of the children of Ammon?”", where:"Deuteronomy 3:11 (JPS 1917)" }
+    ],
+    places:[{ label:"In the story", y:0, status:"story", style:"bible", note:"Where the story places them: Bashan, with Og's bed shown at Rabbah (Amman). Story geography, not history. Still to add after checking: the rpum of the texts from Ugarit, who are spirits of dead kings.",
+      areas:[[[35.75,32.7],[36.4,32.7],[36.45,33.2],[35.8,33.2]]], towns:[["Rabbah (Amman)",[35.934,31.955]]] }] }
 ];

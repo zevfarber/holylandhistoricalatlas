@@ -135,6 +135,10 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 
 <main id="peoples"></main>
 
+<h2 id="legendary">Legendary peoples</h2>
+<div class="panel"><p>Some names in the old stories are almost certainly not peoples of history: the giants of long ago. They are not on the time line. They are shown here only as <b>story geography</b>: where the story places them, the way one might map where the Cyclops lived in the Odyssey, without treating him as a possible historical figure.</p></div>
+<div id="legend"></div>
+
 <h2>Next on the list</h2>
 <div class="next" id="next"></div>
 
@@ -143,7 +147,7 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 </footer>
 </div>
 
-<script src="peoples.js?v=19"></script>
+<script src="peoples.js?v=20"></script>
 <script>
 (function(){
 "use strict";
@@ -163,10 +167,13 @@ const STATUS = {
   ancient:  ["anc", "Ancient writer's figure"],
   none:     ["none","Nothing found yet"],
   thin:     ["none","Thin evidence"],
-  "to quote":["none","Their words still to quote"]
+  "to quote":["none","Their words still to quote"],
+  bible:    ["anc", "In the Bible only"],
+  theory:   ["none","A theory"],
+  story:    ["none","Story geography · not history"]
 };
 const chip = st => { const s = STATUS[st]; return s ? `<span class="chip ${s[0]}">${s[1]}</span>` : ""; };
-const ENDS = { merged:"Merged", expelled:"Expelled", left:"Left", here:"Still here" };
+const ENDS = { merged:"Merged", expelled:"Expelled", left:"Left", here:"Still here", unknown:"End unknown" };
 
 /* ---------- the method ---------- */
 const METHOD = [
@@ -307,13 +314,13 @@ function endingHTML(p){
 function render(p){
   const s = document.createElement("section"); s.className = "people"; s.id = p.id;
   s.innerHTML = `<h2>${esc(p.name)}</h2>
-    <div><span class="chip">${esc(p.era)}</span> <span class="chip end">${esc(ENDS[p.ending.type] || "")}</span> <span style="font-size:13px;color:var(--ink-soft)">${esc(p.ending.label)}</span></div>
+    <div><span class="chip">${esc(p.era)}</span> ${p.basis === "bible" ? '<span class="chip anc">Known only from the Bible</span> ' : ""}<span class="chip end">${esc(ENDS[p.ending.type] || "")}</span> <span style="font-size:13px;color:var(--ink-soft)">${esc(p.ending.label)}</span></div>
     <p class="lede">${esc(p.lede)}</p>
     <div class="band"><div class="bh"></div><div class="evbox"></div></div>
     <div class="grid2">
       <div class="q"><div class="qh"><h3>1 · When did they come?</h3>${chip(p.q.came.status)}</div><p>${esc(p.q.came.text)}</p>${anchorsBlock(p.q.came.anchors, true)}</div>
       <div class="q"><div class="qh"><h3>2 · What did they call themselves?</h3></div>${namesHTML(p)}</div>
-      <div class="q wide"><div class="qh"><h3>3 · Where did they live?</h3>${chip(p.q.where.status)}</div><p>${esc(p.q.where.text)}</p>
+      <div class="q wide"><div class="qh"><h3>${p.basis === "bible" ? "3 · Where does the Bible place them?" : "3 · Where did they live?"}</h3>${chip(p.q.where.status)}</div><p>${esc(p.q.where.text)}</p>${anchorsBlock(p.q.where.anchors, false)}
         <div class="snaps"></div><div class="mapwrap"><div class="m"></div></div><p class="snapnote"></p></div>
       <div class="q wide"><div class="qh"><h3>4 · How many were they?</h3></div>${popHTML(p)}</div>
       <div class="q wide"><div class="qh"><h3>5 · How did they end?</h3>${chip(p.q.ending.status)}</div>${endingHTML(p)}</div>
@@ -340,6 +347,11 @@ function paint(canvas, snap, color){
   const blur = 9 / KM;
   (snap.areas || []).forEach((ring, i) => {
     const faint = snap.faint || (snap.faintAreas || []).includes(i);
+    if (snap.style === "bible"){ // where a text places a people: dashed outline, barely filled, no soft "presence" colour
+      g.save(); g.beginPath(); smooth(ring).forEach((p, k) => { const [x, y] = px(p); k ? g.lineTo(x, y) : g.moveTo(x, y); }); g.closePath();
+      g.globalAlpha = faint ? .05 : .1; g.fillStyle = color; g.fill();
+      g.globalAlpha = faint ? .4 : .8; g.strokeStyle = "#3a352c"; const xs = ring.map(q => px(q)[0]), lw = Math.max(3, Math.min(9, (Math.max(...xs) - Math.min(...xs)) / 40)); g.lineWidth = lw; g.setLineDash([3 * lw, 2.2 * lw]); g.stroke(); g.restore(); return;
+    }
     g.save(); if (hasFilter) g.filter = `blur(${(blur / 2).toFixed(1)}px)`;
     g.globalAlpha = faint ? .28 : .55; g.fillStyle = color; g.beginPath();
     smooth(ring).forEach((p, k) => { const [x, y] = px(p); k ? g.lineTo(x, y) : g.moveTo(x, y); }); g.closePath(); g.fill(); g.restore();
@@ -384,6 +396,13 @@ function setupMap(p, s){
 }
 
 P.forEach(render);
+(window.PEOPLES_LEGEND || []).forEach(p => {
+  const s = document.createElement("section"); s.className = "people"; s.id = p.id;
+  s.innerHTML = `<h2 style="font-size:22px">${esc(p.name)}</h2><div>${chip("story")}</div><p class="lede">${esc(p.lede)}</p>
+    <div class="grid2"><div class="q">${anchorsBlock(p.anchors, true)}</div>
+    <div class="q"><div class="snaps" style="display:none"></div><div class="mapwrap"><div class="m"></div></div><p class="snapnote"></p></div></div>`;
+  $("legend").appendChild(s); setupMap(p, s);
+});
 $("next").innerHTML = NEXT.map(n => `<div class="card"><b>${esc(n.name)}</b> <span class="chip">${esc(n.era)}</span><p style="margin:6px 0 0">${esc(n.hint)}</p></div>`).join("");
 if (location.hash){ const t = document.getElementById(location.hash.slice(1)); if (t) setTimeout(() => t.scrollIntoView(), 50); }
 })();
