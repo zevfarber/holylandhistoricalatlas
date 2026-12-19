@@ -6,7 +6,7 @@
 (function(){
 
 const STOPS = [
-  {name:"Iron Age village", from:-1150, to:-950, ruler:"Not known", tint:"#d9c7a0", note:"A village stands on the hill of Tell en-Nasbeh. In the Bible, Mizpah of Benjamin is where Israel gathers and where Samuel judges; those stories were written later, and scholarship has no firm date for the sources of this book, and suggested dates range widely."},
+  {name:"Iron Age village", from:-1150, to:-950, ruler:"Not known", tint:"#d9c7a0", note:"A village stands on the hill of Tell en-Nasbeh. In the Bible, Mizpah of Benjamin is where Israel gathers and where Samuel judges; those stories were written later. Scholarship has no firm date for the sources of this book, and suggested dates range widely."},
   {name:"Border fortress of Judah", from:-950, to:-586, ruler:"The kingdom of Judah", tint:"#cba3b3", note:"The town is ringed with a massive wall on the border between Judah and Israel. The Book of Kings says King Asa of Judah fortified Mizpah (1 Kings 15:22)."},
   {name:"Gedaliah's Mizpah", from:-586, to:-582, ruler:"Babylon (Gedaliah, governor of Judah)", tint:"#cfc6b0", note:"After Babylon destroys Jerusalem, the Book of Jeremiah says Gedaliah son of Ahikam governs the people left in Judah from Mizpah. At Tell en-Nasbeh the town is not destroyed; new buildings show it in use in the 6th century BCE."},
   {name:"Flight to Egypt", from:-582, to:-581, ruler:"Babylon", tint:"#d6c2a0", note:"The Book of Jeremiah says Ishmael son of Nethaniah murders Gedaliah at Mizpah, and the people left in Judah, fearing Babylon's revenge, flee to Egypt, taking Jeremiah with them (Jeremiah 41–43). The year is not given; 582 BCE is one common estimate. What happened at the site itself is to anchor."},
