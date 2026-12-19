@@ -34,7 +34,7 @@ const SITES = [
     ...perPeriod(640, 2027, {name:"Mahmal ascent (ancient road)", state:"ruin", blurb:"Remains of the built road.", known:"consensus", basis:"UNESCO 2005 (to cite)."})
   ]},
   {id:"town", at:[34.8019, 30.6124], side:"left", phases:[
-    ...perPeriod(1951, 1956, {name:"Road-workers' camp", state:"active", blurb:"Camp on the crater rim.", known:"general", basis:"To anchor (brief mitzpe-ramon-routine)."}),
+    ...perPeriod(1951, 1956, {name:"Road-workers' camp", state:"active", blurb:"Camp on the crater rim.", known:"general", basis:"Not yet cited."}),
     ...perPeriod(1956, 2027, {name:"Mitzpe Ramon", state:"active", blurb:"Town on the north rim of the crater.", known:"general", basis:"The town today."})
   ]}
 ];

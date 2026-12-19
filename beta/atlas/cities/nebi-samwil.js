@@ -39,7 +39,7 @@ const SITES = [
     ...perPeriod(-500, -37, {name:"Nebi Samwil (village)", state:"active", blurb:"Persian and Hellenistic village.", known:"consensus", basis:"Magen and Dadon (to cite)."}),
     ...perPeriod(500, 1099, {name:"Tomb of Samuel (tradition)", state:"active", blurb:"Byzantine monastery of Saint Samuel; later history to anchor.", known:"consensus", basis:"Procopius, Buildings (to quote)."}),
     ...perPeriod(1099, 1187, {name:"Montjoie, abbey of Saint Samuel", state:"active", blurb:"Crusader abbey on the summit.", known:"consensus", basis:"Pringle, Churches of the Crusader Kingdom (to cite)."}),
-    ...perPeriod(1187, 1971, {name:"al-Nabi Samwil (mosque and village)", state:"active", blurb:"Mosque over the traditional tomb, with the village around it.", known:"consensus", basis:"To anchor (brief nebi-samwil-routine)."}),
+    ...perPeriod(1187, 1971, {name:"al-Nabi Samwil (mosque and village)", state:"active", blurb:"Mosque over the traditional tomb, with the village around it.", known:"consensus", basis:"Not yet cited."}),
     ...perPeriod(1971, 2027, {name:"Nebi Samwil (mosque, tomb, park)", state:"active", blurb:"Mosque and tomb; excavated summit in a national park.", known:"general", basis:"The site today."})
   ]},
   {id:"village", at:[35.1825, 31.8322], side:"right", phases:[

@@ -84,7 +84,7 @@ const NAMES = [
   {form:"תל לכיש Tel Lakhish", lang:"Hebrew", when:"Today", anchor:"General knowledge."}
 ];
 const NAME_MORE = ["Earlier scholars put Lachish at Tell el-Hesi; Albright's identification with Tell ed-Duweir (1929) is now accepted (to cite)."];
-const NAME_ALT = "How the mound was identified as Lachish, and why the name did not survive locally, is asked in the research brief.";
+const NAME_ALT = "How the mound was identified as Lachish, and why the name did not survive locally, is still being researched.";
 
 ATLAS.addCity({
   id: "lachish", name: "Lachish", title: "Lachish through time",

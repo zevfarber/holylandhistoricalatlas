@@ -96,7 +96,7 @@ const PERIOD_ANCHORS = [
   {site:"iztabba", status:"draft",
    claim:"Josephus says Scythopolis was handed to the Hasmonean army but not what became of its people. A list of Jewish feast days says its people were exiled; the excavators found the Greek town on Tel Iztabba burned in spring or early summer 107 BCE and never rebuilt.",
    quote:"בחמשה עשר ביה ובשיתא עשר ביה גלו אנשי בית שאן ואנשי בקעתה", rtl:"he",
-   trans:"On the fifteenth of it [Sivan] and on the sixteenth of it, the people of Beth-shean and the people of the Valley went into exile.", transNote:"Aramaic; literal translation from the research report (S. Zeitlin 1922: ‘the people of Bethshean and the valley were exiled’)",
+   trans:"On the fifteenth of it [Sivan] and on the sixteenth of it, the people of Beth-shean and the people of the Valley went into exile.", transNote:"Aramaic; literal AI translation, not yet checked against the edition (S. Zeitlin 1922: ‘the people of Bethshean and the valley were exiled’)",
    role:"later", where:"Megillat Taanit, 15–16 Sivan (compiled in the 1st century CE, over a century later), ed. A. Neubauer, Mediaeval Jewish Chronicles II (1895), p. 6. The later Hebrew commentary adds that the Hasmoneans ‘exiled them, and that day … they made a festival’.",
    also:[{quote:"Ἐπικράτης δὲ ὑπὸ φιλοχρηματίας τήν τε Σκυθόπολιν καὶ τὰ ἄλλα πρὸς ταύτῃ χωρία προύδωκε φανερῶς τοῖς Ἰουδαίοις",
      trans:"As for Epicrates, out of greed for money he openly betrayed Scythopolis and other places near it to the Jews", transNote:"English of R. Marcus (Loeb, 1943), p. 369",

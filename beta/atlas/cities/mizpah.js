@@ -32,11 +32,11 @@ const PERIOD_ANCHORS = [null, null, null, null, null, null, null, null, null];
 const SITES = [
   {id:"nasbeh", at:[35.2160, 31.8870], side:"left", phases:[
     ...perPeriod(-1150, -950, {name:"Tell en-Nasbeh (village)", state:"active", blurb:"Iron Age I village. Position approximate.", known:"consensus", basis:"Badè's excavations (McCown 1947; to cite)."}),
-    ...perPeriod(-950, -330, {name:"Mizpah? (Tell en-Nasbeh)", state:"active", blurb:"The walled town most scholars identify as Mizpah of Benjamin. Position approximate.", known:"consensus", basis:"McCown and Wampler 1947; J. Zorn (to cite); the identification: see brief mizpah."}),
+    ...perPeriod(-950, -330, {name:"Mizpah? (Tell en-Nasbeh)", state:"active", blurb:"The walled town most scholars identify as Mizpah of Benjamin. Position approximate.", known:"consensus", basis:"McCown and Wampler 1947; J. Zorn (full citation to come). The identification is debated."}),
     ...perPeriod(-330, 2027, {name:"Tell en-Nasbeh (ruin)", state:"ruin", blurb:"The excavated mound. Position approximate.", known:"consensus", basis:"The site itself."})
   ]},
   {id:"samwil", at:[35.1841, 31.8338], side:"right", phases:[
-    ...perPeriod(-950, -330, {name:"Nebi Samwil (other candidate for Mizpah)", state:"ruin", blurb:"The hill north-west of Jerusalem that some scholars identify as Mizpah; contested.", known:"consensus", basis:"See brief mizpah for who holds which view."})
+    ...perPeriod(-950, -330, {name:"Nebi Samwil (other candidate for Mizpah)", state:"ruin", blurb:"The hill north-west of Jerusalem that some scholars identify as Mizpah; contested.", known:"consensus", basis:"Who holds which view is still being researched."})
   ]}
 ];
 

@@ -28,7 +28,7 @@ function perPeriod(from, to, f){
 }
 
 const FP = "https://commons.wikimedia.org/wiki/Special:FilePath/", C = "https://commons.wikimedia.org/wiki/File:";
-const SRC = "Source: ChatGPT research report, 15 Dec 2026 (reports/nazareth); quotes as it gave them, to check against the editions.";
+const SRC = "Quotes gathered with an AI research assistant (ChatGPT, Dec 2026), still to check against the printed editions.";
 const PERIOD_ANCHORS = [
   {site:"annunciation", status:"draft",
    claim:"Nazareth was a small village in Galilee in the late Hellenistic and Roman periods. Excavations beside the Annunciation compound found a dwelling of the late 2nd century BCE to the early 2nd century CE; the Gospels name the place as Jesus' home town.",

@@ -39,7 +39,7 @@ const SITES = [
     ...perPeriod(1517, 2027, {name:"Mukhmas", state:"active", blurb:"The village keeps the ancient name.", known:"consensus", basis:"Ottoman register and SWP (to cite)."})
   ]},
   {id:"hara", at:[35.2775, 31.8760], side:"right", phases:[
-    ...perPeriod(-1150, 638, {name:"Kh. el-Hara el-Fauqa", state:"active", blurb:"Ruins at the north edge of the village, part of ancient Mikhmas. Position approximate.", known:"consensus", basis:"Survey literature (to cite; brief mukhmas-routine)."}),
+    ...perPeriod(-1150, 638, {name:"Kh. el-Hara el-Fauqa", state:"active", blurb:"Ruins at the north edge of the village, part of ancient Mikhmas. Position approximate.", known:"consensus", basis:"Survey literature (citation to come)."}),
     ...perPeriod(638, 2027, {name:"Kh. el-Hara el-Fauqa (ruin)", state:"ruin", blurb:"Ruins at the north edge of the village. Position approximate.", known:"consensus", basis:"To cite."})
   ]},
   {id:"dawwara", at:[35.2900, 31.8620], side:"right", phases:[

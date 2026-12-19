@@ -7,7 +7,7 @@
 
 const STOPS = [
   {name:"Spring of Nephtoah", from:-1000, to:-586, ruler:"The kingdom of Judah", tint:"#cba3b3", note:"The Book of Joshua draws the border between Judah and Benjamin past 'the spring of the waters of Nephtoah'; the spring at Lifta is usually identified with it."},
-  {name:"Spring and fields", from:-586, to:1517, ruler:"Babylon, Persia, the Hellenistic kingdoms, Rome, Byzantium, the caliphates, the Crusaders, Ayyubids, then the Mamluks", tint:"#cdb8a2", note:"What stood here in these centuries is little known; it is asked in the research brief."},
+  {name:"Spring and fields", from:-586, to:1517, ruler:"Babylon, Persia, the Hellenistic kingdoms, Rome, Byzantium, the caliphates, the Crusaders, Ayyubids, then the Mamluks", tint:"#cdb8a2", note:"What stood here in these centuries is little known; it is still being researched."},
   {name:"Ottoman village", from:1517, to:1917, ruler:"The Ottoman Empire", tint:"#cdb8a2", note:"Lifta is a farming village of stone houses on the slope above the spring, in the district of Jerusalem."},
   {name:"British", from:1917, to:1947, ruler:"British military rule, then the British Mandate", tint:"#d8b4b4", note:"Lifta grows with Jerusalem, its neighbour to the east; some of its people build houses toward the city. It is one of the larger villages around Jerusalem."},
   {name:"1947–48", from:1947, to:1949, exact:true, ruler:"War, then Israel", tint:"#d6c2a0", note:"In the winter of 1947–48, after Jewish gunmen attack a village coffeehouse and houses are blown up, Lifta's people leave; by early February 1948 the village is empty, and they do not return. Whether they fled or were driven out, and why, is told differently; the card gives each side in its own words."},
@@ -37,14 +37,14 @@ const PERIOD_ANCHORS = [
   {site:"village", status:"draft", contested:true,
    claim:"Between late December 1947 and early February 1948 Lifta was emptied. Jewish gunmen attacked a village coffeehouse on 28 December; ʿĀrif al-ʿĀrif counts six killed and seven wounded. Israeli intelligence records part of Lifta leaving on 31 December and all of Upper Lifta on 1 January, for al-Maliha. No expulsion order has been found; each side tells it in its own words.",
    quote:"ولقد أحدث هذا الحادث ذعراً في لفتا، فرحل عنها يومئذ معظم سكانها ولا سيما اولئك الذين يعيشون في منازل بين ميكور باروخ وروميما. وتبعهم بعد قليل الباقون. ولا سيما عند ما تقوى اليهود بالعدد والعدد، ونسفوا معظم المنازل العربية الكائنة في (خلة الطرحه) الى الشرق من لفتا.", rtl:"rtl",
-   trans:"This incident caused panic in Lifta, and most of its people left it that day, especially those living in the houses between Mekor Baruch and Romema. The rest followed them shortly afterwards, especially when the Jews grew stronger in numbers and equipment and blew up most of the Arab houses in Khallat al-Tarha, east of Lifta.", transNote:"Translation from the research report (Grok); to check",
+   trans:"This incident caused panic in Lifta, and most of its people left it that day, especially those living in the houses between Mekor Baruch and Romema. The rest followed them shortly afterwards, especially when the Jews grew stronger in numbers and equipment and blew up most of the Arab houses in Khallat al-Tarha, east of Lifta.", transNote:"AI translation (Grok), not yet checked against the edition",
    where:"ʿĀrif al-ʿĀrif, al-Nakba: nakbat Bayt al-Maqdis wa-l-firdaws al-mafqūd, vol. 1, p. 77 (written in the early 1950s; 1st ed. 1956). On the same page: the attack of 28 December, ‘they attacked the coffeehouse, killed six of its patrons and wounded seven’.",
    also:[
     {quote:"31.12 | ליפטא | ח. | | למאלחה. … 1.1 | ליפתא עילית | כלם | | למאלחה.", rtl:"rtl",
-     trans:"31.12, Lifta, part, [cause blank], to Maliha. … 1.1, Upper Lifta, all, [cause blank], to Maliha.", transNote:"Translation from the research report (Grok); to check",
+     trans:"31.12, Lifta, part, [cause blank], to Maliha. … 1.1, Upper Lifta, all, [cause blank], to Maliha.", transNote:"AI translation (Grok), not yet checked against the edition",
      where:"IDF Intelligence Service (Arab Section), The Emigration of the Arabs of Palestine, 1/12/1947–1/6/1948, 30 June 1948, annex p. 14 (Yad Yaari 95-35.27(3); published by Akevot). The cause column is blank for both rows."},
     {quote:"כל האיים הערביים בשטח היהודי נעזבו על-ידי הערבים, הם נמלטו מהם: רוממה, כרם א-סילה, שייך באדר, ליפתא ועוד", rtl:"rtl",
-     trans:"All the Arab islands in the Jewish area were abandoned by the Arabs; they fled from them: Romema, Karm al-Sila, Sheikh Badr, Lifta and others", transNote:"Translation from the research report (Grok); to check",
+     trans:"All the Arab islands in the Jewish area were abandoned by the Arabs; they fled from them: Romema, Karm al-Sila, Sheikh Badr, Lifta and others", transNote:"AI translation (Grok), not yet checked against the edition",
      where:"David Ben-Gurion to the Zionist Executive Committee, 6 April 1948, in Be-hilaḥem Yisrael (5th ed., 1951); text via Project Ben-Yehuda (print page not seen)."},
     {quote:"In 1948 I was about ten years old, and I remember how we left Lifta. … She said, 'We won't take anything with us. Just the children. We'll take them away for a week until the shooting stops' … At that time they hit a Lifta coffee house and many people were killed.", rtl:"", trans:"",
      where:"Sarah Ahmad Odeh, born in Lifta about 1938, interviewed by Rosemary Sayigh, 1 April 1999 (Voices: Palestinian Women Narrate Displacement; English opening lines as published; the Arabic is audio only)."}],
@@ -80,7 +80,7 @@ const NAMES = [
   {form:"ליפתא Lifta / מי נפתוח", lang:"Hebrew", when:"Today", anchor:"General knowledge."}
 ];
 const NAME_MORE = ["Whether the name Lifta keeps the old name Nephtoah is debated (to check)."];
-const NAME_ALT = "Some link Lifta's name to Nephtoah; others do not. The brief asks who holds which view.";
+const NAME_ALT = "Some link Lifta's name to Nephtoah; others do not. Who holds which view is still being researched.";
 
 ATLAS.addCity({
   id: "lifta", name: "Lifta", title: "Lifta through time",

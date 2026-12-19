@@ -10,12 +10,12 @@
 const STOPS = [
   {name:"Farm village", from:600, to:900, ruler:"The Eastern Roman Empire, then the Umayyad and Abbasid caliphates", tint:"#c9d6a6", note:"Excavations inside today's city find a rural settlement of the late Byzantine and early Islamic centuries, with one of the earliest village mosques known in the land."},
   {name:"Bedouin land", from:900, to:1917, ruler:"The caliphates, Ayyubids, Mamluks, then the Ottoman Empire (from 1517)", tint:"#cdb8a2", note:"No permanent village is known here for a thousand years. The land north of Beersheba is grazed and farmed by Bedouin tribes. In 1900 the Ottomans found the town of Beersheba as the seat of government for the Negev tribes."},
-  {name:"British", from:1917, to:1948, ruler:"British military rule, then the British Mandate (Beersheba sub-district)", tint:"#d8b4b4", note:"The area is tribal land of the Beersheba sub-district. Which tribes held this land is asked in the research brief."},
+  {name:"British", from:1917, to:1948, ruler:"British military rule, then the British Mandate (Beersheba sub-district)", tint:"#d8b4b4", note:"The area is tribal land of the Beersheba sub-district. Which tribes held this land is still being researched."},
   {name:"1948", from:1948, to:1950, exact:true, ruler:"War, then Israel", tint:"#d6c2a0", note:"The northern Negev comes under Israeli control in the 1948–49 war, and the number of Bedouin in the Negev falls sharply. How and why this happened is told differently; the card gives each side in its own words. The al-Huzayl tribe, on whose land Rahat now stands, stays."},
   {name:"Closed zone", from:1950, to:1954, ruler:"Israel (the military government of the Negev)", tint:"#d6c2a0", note:"In the early 1950s the Bedouin who remain in the Negev are concentrated in a closed area east and north of Beersheba (the siyāj). The al-Huzayl stay on their land here, under military rule; in November 1951 their neighbours to the south, al-ʿUqbi, al-Talalqa and al-Afinish, are moved east. Whether they went willingly is told differently."},
   {name:"Military rule", from:1954, to:1966, ruler:"Israel (the military government of the Negev)", tint:"#c9c0d8", note:"The Negev Bedouin live under military rule, which ends in 1966."},
   {name:"After military rule", from:1966, to:1972, ruler:"Israel", tint:"#c9c0d8", note:"The state plans permanent towns for the Negev Bedouin; the first, Tel Sheva, is begun in the late 1960s."},
-  {name:"Planned town", from:1972, to:1994, ruler:"Israel", tint:"#b4c6e0", note:"Rahat is founded in 1972 as a planned town for Bedouin families. How freely families moved into the towns is debated; it is asked in the research brief."},
+  {name:"Planned town", from:1972, to:1994, ruler:"Israel", tint:"#b4c6e0", note:"Rahat is founded in 1972 as a planned town for Bedouin families. How freely families moved into the towns is debated; it is still being researched."},
   {name:"City", from:1994, to:2026, ruler:"Israel", tint:"#b4c6e0", note:"Rahat becomes a city in 1994. It is the largest Bedouin city in Israel, with some 80,000 people."}
 ];
 
@@ -40,7 +40,7 @@ const PERIOD_ANCHORS = [
    also:[
     {quote:"One night we suddenly saw that the Jews had entered Beersheba. They started hauling people on trucks and sending them to Gaza. After they expelled the people they settled in the area, and told us: \"Go to the mountain. If we find anyone left by 8 o'clock tomorrow, we will kill him\".", rtl:"", trans:"",
      where:"A Bedouin woman from al-Laqiya (about 12 km from Rahat), testimony at Zochrot's Truth Commission hearing, Beersheba, 10 Dec 2014: Zochrot, Truth Commission report (2015), p. 23. English as printed; recorded 66 years later."},
-    {quote:"וכי ניתנה להם הבטחת הממשלה ב־1948 להשאירם על אדמותיהם", rtl:"rtl", trans:"and that they were given the government's promise in 1948 to leave them on their lands", transNote:"Translation from the research report (Grok); to check",
+    {quote:"וכי ניתנה להם הבטחת הממשלה ב־1948 להשאירם על אדמותיהם", rtl:"rtl", trans:"and that they were given the government's promise in 1948 to leave them on their lands", transNote:"AI translation (Grok), not yet checked against the edition",
      where:"Letter of the sheikhs of al-ʿUqbi, al-Talalqa and al-Afinish (neighbours of al-Huzayl), 18 Nov 1951, as summarised by MK Emile Habibi: Divrei HaKnesset, 6 Feb 1952, p. 1223. Not the sheikhs' own words; their Arabic letter is not yet seen."},
     {quote:"that they had lived in the Beersheba area under British mandate but had moved to El Auja about two years ago because of Israeli pressure", rtl:"", trans:"",
      where:"UNTSO Chief of Staff W. E. Riley, report S/1797, 18 Sep 1950, p. 2 §2, giving statements of refugee Bedouin of five tribes (southern Negev). The same report records Israel's view that these Bedouin ‘actually were infiltrators’ who ‘had fled to Sinai at the beginning of the war’."}],
@@ -49,10 +49,10 @@ const PERIOD_ANCHORS = [
   {site:"town", status:"draft", contested:true,
    claim:"In 1951 the military government moved three tribes north of Beersheba, al-ʿUqbi, al-Talalqa and al-Afinish, east into the closed zone (the siyāj), on 2 November 1951. The al-Huzayl, on whose land Rahat stands, stayed in the northern area, under military rule. Israel's Defence Minister and the moved sheikhs tell it differently.",
    quote:"ראשי השבטים המועברים חתמו ביום 17 באוקטובר 1951 במשרד המושל הצבאי בנגב על הצהרה שהם מוכנים לעבור מרצונם הטוב תמורת תשלום מיוחד. המושל הצבאי היה מעוניין בהעברה זו, כי האזור שבו ישבו המועברים מקודם שימש צומת של דרכי ההברחה בין עזה וחברון", rtl:"rtl",
-   trans:"The heads of the transferred tribes signed, on 17 October 1951, at the office of the Military Governor in the Negev, a declaration that they are prepared to move of their own free will in return for a special payment. The Military Governor was interested in this transfer because the area in which those transferred had previously lived served as a junction of the smuggling routes between Gaza and Hebron", transNote:"Translation from the research report (Grok); to check",
+   trans:"The heads of the transferred tribes signed, on 17 October 1951, at the office of the Military Governor in the Negev, a declaration that they are prepared to move of their own free will in return for a special payment. The Military Governor was interested in this transfer because the area in which those transferred had previously lived served as a junction of the smuggling routes between Gaza and Hebron", transNote:"AI translation (Grok), not yet checked against the edition",
    where:"Defence Minister D. Ben-Gurion, reply in the Knesset, 6 Feb 1952: Divrei HaKnesset, 2nd Knesset, 52nd sitting, p. 1223.",
    also:[{quote:"במכתבם טוענים הנ\"ל, כי העברה זו היתה בניגוד לרצונם; כי הופלו לרעה על־ידי הממשלה לגבי שבטים אחרים, כגון שבטו של שייך סלמן להזאיל, אשר נשאר באזור הצפוני; כי נושלו מאדמותיהם שעיבדו במשך שנים רבות", rtl:"rtl",
-     trans:"In their letter the above-named claim that this transfer was against their will; that they were discriminated against by the government compared with other tribes, such as the tribe of Sheikh Salman al-Huzayl, which remained in the northern area; that they were dispossessed of lands which they had worked for many years", transNote:"Translation from the research report (Grok); to check",
+     trans:"In their letter the above-named claim that this transfer was against their will; that they were discriminated against by the government compared with other tribes, such as the tribe of Sheikh Salman al-Huzayl, which remained in the northern area; that they were dispossessed of lands which they had worked for many years", transNote:"AI translation (Grok), not yet checked against the edition",
      where:"The sheikhs' letter of 18 Nov 1951 as summarised by MK Emile Habibi, Divrei HaKnesset, 6 Feb 1952, pp. 1222–1223. Not their own words; the Arabic letter is not yet seen."}],
    more:["Whether Rahat's land lay inside the siyāj: likely in its northern extension (G. Algazi, 2024), but no map of the boundary has been seen.", "The military orders defining the siyāj, and Moshe Dayan's letter of 25 Sep 1951 (as quoted by Algazi), are in the IDF archives, not online.", "Elsewhere in the Negev the UN Mixed Armistice Commission found (30 May 1951) that 6,000–7,000 Azazma had been ‘expelled from the area under Israel control’ into Egypt; Israel appealed (UN S/2388, p. 3). That concerns the south, not Rahat."],
    alt:""},
@@ -88,8 +88,8 @@ const NAMES = [
   {form:"رهط Rahaṭ", lang:"Arabic", when:"From 1972", anchor:"The town's official name (general knowledge)."},
   {form:"רהט Rahat", lang:"Hebrew", when:"From 1972", anchor:"The town's official name (general knowledge)."}
 ];
-const NAME_MORE = ["Where the name comes from is asked in the research brief."];
-const NAME_ALT = "Where the name Rahat comes from is asked in the research brief.";
+const NAME_MORE = ["Where the name comes from is still being researched."];
+const NAME_ALT = "Where the name Rahat comes from is still being researched.";
 
 ATLAS.addCity({
   id: "rahat", name: "Rahat", title: "Rahat through time",

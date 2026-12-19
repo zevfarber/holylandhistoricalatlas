@@ -89,7 +89,7 @@ const PERIOD_ANCHORS = [
    photo:{src:FP+"Ashdod_Yam_Fortress_A.jpg?width=960", caption:"The fortress of Ashdod-Yam (Mīnat al-Qalʿa) on the shore.", credit:"Itay Shoval and Yoram Shoval, CC BY-SA 4.0, via Wikimedia Commons", href:C+"Ashdod_Yam_Fortress_A.jpg"},
    claim:"Under the caliphs the harbour of Ashdod (Māḥūz Azdūd) was one of the coastal watch-posts (ribāṭs) of the district of Ramla, where Byzantine ships brought Muslim captives to be ransomed. The square fortress with round towers stands there still.",
    quote:"ورباطات هذه الكورة التى يقع بهنّ الفداء غزّة ميماس عسقلان ماحوز أَزْدود", rtl:"ar",
-   trans:"The ribāṭs of this district where the ransoming takes place are Gaza, Mīmās, Ascalon, Māḥūz Azdūd …", transNote:"translation from Grok's reading of the page; to check against Le Strange",
+   trans:"The ribāṭs of this district where the ransoming takes place are Gaza, Mīmās, Ascalon, Māḥūz Azdūd …", transNote:"AI translation (Grok) from the page; to check against Le Strange",
    where:"Al-Muqaddasī, Aḥsan al-taqāsīm (about 985), ed. de Goeje (1877), p. 177. Byzantine galleys ‘bringing Muslim captives for sale, every three for a hundred dinars’. De Goeje explains māḥūz as a port.",
    more:["The inland village's Arabic name Isdūd is not yet attested before the Ottoman period in the sources read (Khalidi 1992 cites Mamluk documents; not yet seen)."],
    alt:""},

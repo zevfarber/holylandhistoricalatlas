@@ -20,7 +20,17 @@
 *{box-sizing:border-box}
 html,body{height:100%;margin:0}
 body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.45}
-.app{position:relative;height:100%;min-height:560px;overflow:hidden}
+body{display:flex;flex-direction:column}
+.app{position:relative;flex:1 1 auto;min-height:560px;overflow:hidden}
+/* beta banner (19 Dec 2026): what the beta is, and an invitation to write */
+#betabar{flex:0 0 auto;display:flex;align-items:center;gap:12px;padding:7px 14px;background:#2c2924;color:#f2e9d6;font-size:13.5px;line-height:1.4;z-index:5}
+#betabar b{color:#e8c98a;font-weight:600;letter-spacing:.02em}
+#betabar a{color:#fff}
+#betabar p{margin:0;flex:1}
+#betabar button{all:unset;cursor:pointer;font-size:20px;line-height:1;padding:2px 6px;color:#f2e9d6;opacity:.8}
+#betabar button:hover,#betabar button:focus-visible{opacity:1;outline:1px solid #f2e9d6;border-radius:3px}
+#betabar[hidden]{display:none}
+@media (max-width:760px){ #betabar{font-size:12.5px;padding:6px 10px} #betabar .long{display:none} }
 #map{position:absolute;inset:0}
 
 /* area labels on the map */
@@ -205,7 +215,7 @@ ul.ev{margin:4px 0 0;padding-left:18px;font-size:13.5px;display:flex;flex-direct
 #cm .chip{display:inline-block;margin-top:8px;font-size:11.5px;font-weight:600;letter-spacing:.03em;padding:2px 8px;border-radius:999px;border:1px dashed var(--ink-soft);color:var(--ink-soft)}
 #cm .anchor{margin-top:12px;padding:10px 12px;border-left:3px solid var(--accent);background:rgba(46,74,122,.05);border-radius:0 4px 4px 0;font-size:13.5px}
 #cm .anchor .label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);font-weight:600;margin:0 0 6px}
-#cm .anchor .imgslot{border:1.5px dashed var(--ink-soft);border-radius:4px;padding:18px 10px;text-align:center;color:var(--ink-soft);font-size:12.5px;background:rgba(255,255,255,.5)}
+#cm .anchor .imgslot{border-left:3px solid var(--rule);padding:2px 0 2px 9px;margin:4px 0;color:var(--ink-soft);font-size:12.5px;font-style:italic}
 #cm .anchor .photo{margin:0 0 8px}
 #cm .anchor .photo img{display:block;width:100%;max-height:220px;object-fit:contain;background:#e9e4da;border-radius:3px}
 #cm .anchor .photo figcaption{font-size:12px;color:var(--ink-soft);margin-top:4px}
@@ -297,6 +307,10 @@ ul.ev{margin:4px 0 0;padding-left:18px;font-size:13.5px;display:flex;flex-direct
 </style>
 </head>
 <body>
+<div id="betabar" role="note">
+  <p><b>Beta preview.</b> This atlas is being built in the open, one place and one period at a time. <span class="long">Borders are hand-drawn approximations, many quotes and translations (some made by AI, and marked so) are still to be checked against the printed page, and scholars have not yet reviewed it. </span>See a mistake, know a better source, or want to take part? Write to <a href="mailto:connect@holylandhistoricalatlas.org?subject=Beta%20map%20feedback">connect@holylandhistoricalatlas.org</a>.</p>
+  <button type="button" id="betaclose" aria-label="Close this note">×</button>
+</div>
 <div class="app">
 <div id="map" role="application" aria-label="Map of the region with the borders and the cities of the year chosen on the time slider"></div>
 
@@ -365,6 +379,12 @@ function oval(cx, cy, rx, ry){
     if (!window.BORDERS) throw new Error("borders.js");
     await Promise.all(own);
   } catch(err){ console.error(err); fail("The map's data did not load. Reload the page."); }
+})();
+</script>
+<script>
+(function(){ const bar = document.getElementById("betabar");
+  try { if (localStorage.getItem("hha-betabar") === "closed") bar.hidden = true; } catch(e){}
+  document.getElementById("betaclose").addEventListener("click", () => { bar.hidden = true; try { localStorage.setItem("hha-betabar", "closed"); } catch(e){} dispatchEvent(new Event("resize")); });
 })();
 </script>
 </body>

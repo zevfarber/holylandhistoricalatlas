@@ -28,7 +28,7 @@ const PERIOD_ANCHORS = [null, null, null, null, null, null];
 
 const SITES = [
   {id:"rafah-approaches", at:[34.2050, 31.2600], side:"right", phases:[
-    ...perPeriod(1949, 1972, {name:"Rafah approaches (Bedouin lands)", state:"active", blurb:"Land of Bedouin families between Rafah and el-Arish. Position approximate.", known:"consensus", basis:"General knowledge; to anchor (brief yamit)."}),
+    ...perPeriod(1949, 1972, {name:"Rafah approaches (Bedouin lands)", state:"active", blurb:"Land of Bedouin families between Rafah and el-Arish. Position approximate.", known:"consensus", basis:"General knowledge; anchor to come."}),
     ...perPeriod(1972, 1973, {name:"Rafah approaches (1972)", state:"ruin", blurb:"See the 1972 stop: shown only as anchored.", known:"general", basis:"To anchor."})
   ]},
   {id:"town", at:[34.1680, 31.2740], side:"left", phases:[

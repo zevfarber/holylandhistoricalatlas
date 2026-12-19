@@ -510,7 +510,8 @@ function renderNames(box){
 // role:"later" (an account written long after the events), and the card says so above it.
 const ROLES = {
   tradition: "Later tradition · shows what its writers believed, not proof of the event",
-  later: "Written long after the events · an account, not proof"
+  later: "Written long after the events · an account, not proof",
+  bible: "Biblical text · scholarship has no firm date for the sources of this book, and suggested dates range widely; an account, not proof"   // Zev, 19 Dec 2026 (as in engine.js)
 };
 function evidence(wrap, a){
   if (a.role) wrap.append(mk("div", "role", ROLES[a.role] || a.role));
@@ -528,7 +529,7 @@ function evidence(wrap, a){
     if (a.trans) q.append(mk("span", "trans", " (" + a.trans + ")"));
     if (a.transNote) q.append(mk("span", "trans", " [" + a.transNote + "]"));
     wrap.append(q);
-  } else if (!a.photo) wrap.append(mk("div", "imgslot", a.image || a.what));
+  } else if (!a.photo && (a.image || a.what)) wrap.append(mk("div", "imgslot", a.image || a.what));
   if (a.where) wrap.append(mk("div", "where", a.where));
 }
 function anchorBlock(a){

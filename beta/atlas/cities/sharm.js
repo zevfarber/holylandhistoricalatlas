@@ -35,7 +35,7 @@ const SITES = [
     ...perPeriod(1983, 2027, {name:"Sharm el-Sheikh (old town)", state:"active", blurb:"Old Sharm, by the bay.", basis:"General knowledge."})
   ]},
   {id:"nasrani", at:[34.4161, 27.9647], side:"right", phases:[
-    ...perPeriod(1950, 1967, {name:"Ras Nasrani (Egyptian guns)", state:"active", blurb:"Coastal battery over the Straits of Tiran. Position approximate.", known:"consensus", basis:"General knowledge; to anchor (brief sharm)."})
+    ...perPeriod(1950, 1967, {name:"Ras Nasrani (Egyptian guns)", state:"active", blurb:"Coastal battery over the Straits of Tiran. Position approximate.", known:"consensus", basis:"General knowledge; anchor to come."})
   ]},
   {id:"naama", at:[34.3267, 27.9133], side:"right", phases:[
     ...perPeriod(1968, 1982, {name:"Naʿama Bay (Israeli resort)", state:"active", blurb:"Resort begun under Israeli rule.", known:"general", basis:"General knowledge; to anchor."}),
