@@ -72,7 +72,7 @@ const PERIOD_ANCHORS = [
    where:"LMLK seal impression on a jar handle, late 8th century BCE (reign of Hezekiah). This handle: Israel Museum, Jerusalem (from Lachish; inventory number to check). The four LMLK place names are Hebron, Ziph, Socoh and mmšt.",
    also:[{quote:"וַיְהִי מִסְפַּר הַיָּמִים אֲשֶׁר הָיָה דָוִד מֶלֶךְ בְּחֶבְרוֹן עַל־בֵּית יְהוּדָה שֶׁבַע שָׁנִים וְשִׁשָּׁה חֳדָשִׁים", rtl:"he",
      trans:"And the time that David was king in Hebron over the house of Judah was seven years and six months.", transNote:"Hebrew: Miqra according to the Masorah (via Sefaria), cantillation marks omitted; English: JPS 1917",
-     role:"tradition", where:"2 Samuel 2:11. The Book of Samuel was edited after David's time (10th century BCE); how long after is debated."}],
+     role:"tradition", where:"2 Samuel 2:11. The Book of Samuel was edited after David's time (10th century BCE); scholarship has no firm date for the sources of the book, and suggested dates range widely."}],
    more:["Excavated: Iron Age houses (a four-room house of Hezekiah's time is shown on the site), and a tower and glacis of the 8th–7th centuries BCE dated by pottery and a Hebrew seal (Eisenberg and Ben-Shlomo, HA-ESI 2016; Ofer; Chadwick).", "This handle's museum number, and whether its stamp reads ḥbrn, are still to check against the Israel Museum record.", "Why Hebron is on the royal jars (a royal estate, a district centre or a storehouse) is debated (who says what, to cite)."],
    alt:"How far the stories of David at Hebron are historical is debated; the LMLK stamps show Hebron as a royal centre of Judah two and a half centuries later."},
   {site:"tel", status:"draft",
