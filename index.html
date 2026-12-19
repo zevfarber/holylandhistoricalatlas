@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>HolyLand Historical Atlas</title>
-<meta name="description" content="A planned map of the Holy Land's history in English, Arabic and Hebrew, where every claim is tied to a source you can read. Now in planning.">
+<meta name="description" content="A map of the Holy Land's history in English, Arabic and Hebrew, where every claim is tied to a source you can read. A beta preview is now open.">
 <meta property="og:title" content="HolyLand Historical Atlas">
 <meta property="og:description" content="A planned map of the Holy Land's history in English, Arabic and Hebrew, where every claim is tied to a source you can read.">
 <meta property="og:url" content="https://holylandhistoricalatlas.org/">
@@ -220,7 +220,22 @@ footer{padding-block:28px;color:var(--white-3);font-family:var(--sans);font-size
   .stop span{font-size:10px}
 }
 @media (prefers-reduced-motion:reduce){.pulse{animation:none;opacity:.5}.btn,.stop i{transition:none}html{scroll-behavior:auto}}
-.beta-line{margin:14px 0 0;font-size:15px;line-height:1.5;opacity:.9}
+/* beta preview in the hero (19 Dec 2026), replacing the old demo plate */
+.preview{background:#f2e9d6;color:#2c2924;border:1px solid #3a3326;box-shadow:0 30px 60px rgba(0,0,0,.45);padding:12px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.pv-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--sans);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#7A6643;padding:2px 2px 0}
+.pv-tag{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.pv-tag i{width:8px;height:8px;border-radius:50%;background:#8a2f2f;box-shadow:0 0 0 3px rgba(138,47,47,.18)}
+.pv-tabs{display:flex;gap:4px}
+.pv-tabs button{all:unset;cursor:pointer;font-family:var(--sans);font-size:12px;letter-spacing:.02em;text-transform:none;padding:5px 10px;border:1px solid transparent;border-radius:2px;color:#6b6253}
+.pv-tabs button[aria-pressed="true"]{border-color:#7A6643;color:#2c2924;background:#fbf7ee}
+.pv-tabs button:focus-visible{outline:2px solid var(--gold-ink)}
+.pv-shot{position:relative;display:block;line-height:0;border:1px solid rgba(44,41,36,.18);overflow:hidden}
+.pv-shot img{width:100%;height:auto;display:block;transition:transform .6s ease}
+.pv-shot:hover img{transform:scale(1.015)}
+.pv-go{position:absolute;right:14px;bottom:14px;line-height:1;font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;background:var(--gold);color:var(--black);padding:12px 16px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.pv-shot:hover .pv-go{background:var(--gold-2)}
+.pv-cap{font-family:var(--sans);font-size:13px;line-height:1.5;color:#6b6253;padding:0 2px 2px}
+.beta-line{margin:0;font-size:15px;line-height:1.5;opacity:.9}
 .beta-line b{font-weight:600}
 </style>
 
@@ -229,7 +244,7 @@ footer{padding-block:28px;color:var(--white-3);font-family:var(--sans);font-size
 <header class="hero">
   <div class="wrap">
     <div class="hero-text">
-      <span class="status">In planning</span>
+      <span class="status">Beta preview</span>
       <h1>HolyLand<br><em>Historical Atlas</em></h1>
       <div class="tri"><span lang="he" dir="rtl">האטלס ההיסטורי של ארץ הקודש</span><span lang="ar" dir="rtl">الأطلس التاريخي للأرض المقدسة</span></div>
       <p class="lead">A map of the Holy Land’s history in English, Arabic and Hebrew. Every claim on it is tied to a source you can open and read.</p>
@@ -237,33 +252,27 @@ footer{padding-block:28px;color:var(--white-3);font-family:var(--sans);font-size
       <div class="hero-acts"><a class="btn primary" href="/beta/merged/">Explore the beta map</a><a class="btn" href="#involved">Get involved</a><a class="more" href="#anchors">How truth anchors work →</a></div>
     </div>
 
-    <figure class="plate" id="plate" aria-label="Simplified demo of the Atlas map" style="margin:0">
-      <div class="plate-head"><span class="demo-tag" data-t="ill"></span><span class="tabs" role="group" aria-label="Choose a place"><button type="button" class="tab" data-place="jer"></button><button type="button" class="tab" data-place="gaza"></button><button type="button" class="tab" data-place="acre"></button></span></div>
-      <p class="demo-note" data-t="note"></p>
-      <div class="plate-body">
-        <div class="map" id="map"></div>
-        <div class="anchor-card" id="card" aria-live="polite">
-          <div class="k"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="none" stroke="#A3772B" stroke-width="1.4" stroke-dasharray="3 2"/><circle cx="7" cy="7" r="2.4" fill="#A3772B"/></svg><span data-t="anchor"></span></div>
-          <div class="place" role="group" aria-label="Choose a language">
-            <button type="button" class="nm" data-lang="en" lang="en"></button>
-            <button type="button" class="nm" data-lang="he" lang="he"></button>
-            <button type="button" class="nm" data-lang="ar" lang="ar"></button>
-          </div>
-          <div class="hint" data-t="hint"></div>
-          <div class="date" id="a-date"></div>
-          <h3 id="a-title"></h3>
-          <p id="a-text"></p>
-          <div class="src"><b data-t="source"></b><span id="a-src"></span></div>
-        </div>
-      </div>
-      <div class="scrub" role="group" aria-label="Choose a period">
-        <div class="scrub-row" id="stops"></div>
-      </div>
+    <figure class="preview" aria-label="The beta map" style="margin:0">
+      <div class="pv-head"><span class="pv-tag"><i></i>The beta map, live</span><span class="pv-tabs" role="group" aria-label="Choose a period"><button type="button" data-k="0" aria-pressed="true">c. 1750 BCE</button><button type="button" data-k="1">1180 CE</button><button type="button" data-k="2">1949–67</button></span></div>
+      <a class="pv-shot" id="pv-link" href="/beta/merged/#mb"><img id="pv-img" src="img/beta-bronze.jpg" alt="The beta map in the Middle Bronze Age: Canaanite city-states with soft-edged lands" width="1440" height="900"><span class="pv-go">Explore the map →</span></a>
+      <figcaption class="pv-cap" id="pv-cap">Middle Bronze Age, c. 2000–1550 BCE: the great Canaanite city-states, each with its own soft-edged land. Click any area for its sources.</figcaption>
     </figure>
   </div>
 </header>
 
 <main class="paper">
+  <section class="block" id="beta"><div class="wrap">
+    <div class="sec" style="margin-bottom:28px">
+      <div><div class="label">In the beta now</div><h2>One map, one timeline, a source behind every claim</h2></div>
+      <div class="body"><p>The beta is being built in the open, one place and one period at a time. It has not yet been reviewed by scholars, and it is shared now so that experts and readers can help correct and improve it.</p><p><a class="more" style="color:var(--gold-ink)" href="/beta/merged/">Explore the beta map →</a></p></div>
+    </div>
+    <ul class="qs">
+      <li>82 moments on one timeline<small>Slide from the Canaanite city-states of c. 1750 BCE to the lines of December 2026. The borders change under you.</small></li>
+      <li>55 cities and sites<small>Enter a city and follow it through its own periods: Akko, Gaza, Jerusalem, Hebron, Nablus, Petra, Tyre and more.</small></li>
+      <li>Every removal of a people is its own stop<small>From the Assyrian deportations to 1948, 1967 and 2005: each expulsion, flight or ban is marked on the timeline.</small></li>
+      <li>The evidence, right on the card<small>Each anchor shows the source itself: the quote in its own language, a translation and where to find it.</small></li>
+    </ul>
+  </div></section>
   <section class="block"><div class="wrap sec">
     <div><div class="label">The problem</div><h2>Everyone argues about this land’s history. Few can check the sources.</h2></div>
     <div class="body">
@@ -359,187 +368,13 @@ footer{padding-block:28px;color:var(--white-3);font-family:var(--sans);font-size
 
 <script>
 (function(){
-  // ---------- text in three languages (Hebrew and Arabic need native-speaker review) ----------
-  const UI={
-    en:{ill:"Simplified demo",anchor:"Sample entry",source:"Where the evidence will come from",hint:"Click a name to read in that language",
-        note:"This is a simplified demo. The real Atlas will be a fully designed map you can zoom into. The entries here are short summaries for illustration. In the Atlas, each anchor will carry its source text, a translation and a citation, checked by scholars.",
-        km:"20 km",sea:["Mediterranean","Sea"],dead:"Dead Sea",jordan:"Jordan"},
-    he:{ill:"הדגמה מפושטת",anchor:"רשומה לדוגמה",source:"מאין יבואו הראיות",hint:"לחצו על שם כדי לקרוא בשפה זו",
-        note:"זוהי הדגמה מפושטת. האטלס עצמו יהיה מפה מעוצבת במלואה שאפשר להתקרב אל תוכה. הרשומות כאן הן סיכומים קצרים להמחשה. באטלס יכלול כל עוגן את טקסט המקור, תרגום והפניה, לאחר בדיקה של חוקרים.",
-        km:"20 ק״מ",sea:["הים","התיכון"],dead:"ים המלח",jordan:"הירדן"},
-    ar:{ill:"عرض مبسّط",anchor:"مدخل نموذجي",source:"من أين ستأتي الأدلة",hint:"انقر على اسم للقراءة بتلك اللغة",
-        note:"هذا عرض مبسّط. سيكون الأطلس الفعلي خريطة مصمّمة بالكامل يمكن التكبير داخلها. المداخل هنا ملخّصات قصيرة للتوضيح. وفي الأطلس ستحمل كل مرساة نصَّ مصدرها وترجمةً وإحالةً، بعد أن يراجعها باحثون.",
-        km:"20 كم",sea:["البحر","المتوسط"],dead:"البحر الميت",jordan:"نهر الأردن"}
-  };
-  const NAMES={ // en, he, ar
-    Gaza:["Gaza","עזה","غزة"],Jerusalem:["Jerusalem","ירושלים","القدس"],Hebron:["Hebron","חברון","الخليل"],Beersheba:["Beersheba","באר שבע","بئر السبع"],
-    Jaffa:["Jaffa","יפו","يافا"],Caesarea:["Caesarea","קיסריה","قيسارية"],Acre:["Acre","עכו","عكا"],Nablus:["Nablus","שכם","نابلس"],
-    Nazareth:["Nazareth","נצרת","الناصرة"],Tiberias:["Tiberias","טבריה","طبريا"],Safed:["Safed","צפת","صفد"],Jericho:["Jericho","יריחו","أريحا"],
-    Amman:["Amman","עמאן","عمّان"],Tyre:["Tyre","צור","صور"]
-  };
-  const LI={en:0,he:1,ar:2};
-  const GAZA=[
-    {en:{y:"c. 1457 BCE",date:"15th century BCE",title:"An Egyptian stronghold",text:"Thutmose III’s army reaches Gaza on its march north to Megiddo. The town serves as Egypt’s base on the coastal road into Canaan.",src:"Annals of Thutmose III, Temple of Karnak, Thebes."},
-     he:{y:"כ־1457 לפנה״ס",date:"המאה ה־15 לפנה״ס",title:"מעוז מצרי",text:"צבאו של תחותמס השלישי מגיע לעזה בדרכו צפונה למגידו. העיר משמשת בסיס למצרים על דרך החוף לכנען.",src:"דברי הימים של תחותמס השלישי, מקדש כרנך, תבאי."},
-     ar:{y:"نحو 1457 ق.م",date:"القرن الخامس عشر ق.م",title:"حصن مصري",text:"يصل جيش تحتمس الثالث إلى غزة في زحفه شمالًا نحو مجدو، وتصبح المدينة قاعدةً لمصر على الطريق الساحلي إلى كنعان.",src:"حوليات تحتمس الثالث، معبد الكرنك، طيبة."}},
-    {en:{y:"Iron Age",date:"c. 1150–600 BCE",title:"A Philistine city",text:"Gaza is one of five Philistine city-states on the southern coast, with Ashkelon, Ashdod, Ekron and Gath. The Book of Judges sets the end of its Samson story in Gaza’s temple of Dagon. Assyrian inscriptions name Hanunu, king of Gaza, in 734 BCE.",src:"Judges 16; Joshua 13:3; inscriptions of Tiglath-pileser III."},
-     he:{y:"תקופת הברזל",date:"כ־1150–600 לפנה״ס",title:"עיר פלשתית",text:"עזה היא אחת מחמש ערי הפלשתים בחוף הדרומי, לצד אשקלון, אשדוד, עקרון וגת. ספר שופטים ממקם את סוף סיפור שמשון במקדש דגון שבעזה. כתובות אשוריות מזכירות את חנונו, מלך עזה, בשנת 734 לפנה״ס.",src:"שופטים טז; יהושע יג 3; כתובות תגלת פלאסר השלישי."},
-     ar:{y:"العصر الحديدي",date:"نحو 1150–600 ق.م",title:"مدينة فلستية",text:"غزة إحدى المدن الفلستية الخمس على الساحل الجنوبي، إلى جانب عسقلان وأسدود وعقرون وجتّ. ويجعل سفر القضاة خاتمة قصة شمشون في معبد داجون في غزة. وتذكر النقوش الآشورية حانونو ملك غزة سنة 734 ق.م.",src:"سفر القضاة 16؛ سفر يشوع 13: 3؛ نقوش تغلث فلاسر الثالث."}},
-    {en:{y:"c. 430 BCE",date:"5th century BCE",title:"Herodotus names the coast “Palestine”",text:"Herodotus describes the coast from Phoenicia to the city of Kadytis, generally identified with Gaza, as belonging to “the Syrians called Palestinians.”",src:"Herodotus, Histories 3.5."},
-     he:{y:"כ־430 לפנה״ס",date:"המאה ה־5 לפנה״ס",title:"הרודוטוס קורא לחוף „פלשתינה“",text:"הרודוטוס מתאר את החוף מפיניקיה ועד העיר קדיטיס, המזוהה בדרך כלל עם עזה, כשייך ל„סורים הנקראים פלשתינים“.",src:"הרודוטוס, היסטוריות ג 5."},
-     ar:{y:"نحو 430 ق.م",date:"القرن الخامس ق.م",title:"هيرودوت يسمّي الساحل «فلسطين»",text:"يصف هيرودوت الساحل الممتد من فينيقيا إلى مدينة قاديتيس، التي يُرجَّح أنها غزة، بأنه يعود إلى «السوريين الذين يُسمَّون الفلسطينيين».",src:"هيرودوت، التواريخ 3: 5."}},
-    {en:{y:"1149",date:"1149–50 CE",title:"A Templar fortress",text:"King Baldwin III of Jerusalem rebuilds the citadel at Gaza and hands it to the Knights Templar to guard the road to Egypt.",src:"William of Tyre, Chronicle, book 17."},
-     he:{y:"1149",date:"1149–1150 לספירה",title:"מבצר טמפלרי",text:"בולדווין השלישי, מלך ירושלים, בונה מחדש את המצודה בעזה ומוסר אותה לאבירי המקדש (הטמפלרים) כדי לשמור על הדרך למצרים.",src:"ויליאם מצור, הכרוניקה, ספר 17."},
-     ar:{y:"1149",date:"1149–1150 م",title:"قلعة لفرسان الهيكل",text:"يعيد بلدوين الثالث، ملك مملكة القدس، بناء قلعة غزة ويسلّمها إلى فرسان الهيكل (الداوية) لحراسة الطريق إلى مصر.",src:"وليم الصوري، التاريخ، الكتاب 17."}},
-    {en:{y:"1488",date:"1488 CE",title:"A Jewish community on the road to Jerusalem",text:"Rabbi Obadiah of Bertinoro stops in Gaza on his journey to Jerusalem and describes the Jews living there.",src:"Obadiah of Bertinoro, letter to his father, 1488."},
-     he:{y:"1488",date:"1488 לספירה",title:"קהילה יהודית בדרך לירושלים",text:"רבי עובדיה מברטנורא עובר בעזה במסעו לירושלים ומתאר את היהודים החיים בה.",src:"רבי עובדיה מברטנורא, איגרת לאביו, 1488."},
-     ar:{y:"1488",date:"1488 م",title:"جماعة يهودية على الطريق إلى القدس",text:"يتوقف الحاخام عوبديا البرتنوري في غزة في رحلته إلى القدس، ويصف اليهود المقيمين فيها.",src:"عوبديا البرتنوري، رسالة إلى أبيه، 1488."}},
-    {en:{y:"1500s",date:"16th century CE",title:"An Ottoman district capital",text:"Gaza becomes the seat of a sanjak, a district of the province of Damascus. Ottoman tax registers list its quarters and households.",src:"Ottoman tahrir (tax survey) registers for the Sanjak of Gaza."},
-     he:{y:"המאה ה־16",date:"המאה ה־16 לספירה",title:"בירת מחוז עות׳מאני",text:"עזה הופכת למושב של סנג׳ק, מחוז בפרובינציית דמשק. פנקסי המס העות׳מאניים מונים את שכונותיה ואת משקי הבית שבה.",src:"פנקסי התחריר (סקרי המס) העות׳מאניים לסנג׳ק עזה."},
-     ar:{y:"القرن 16",date:"القرن السادس عشر م",title:"مركز لواء عثماني",text:"تصبح غزة مركز سنجق (لواء) تابع لولاية دمشق، وتسجّل دفاتر الضرائب العثمانية أحياءها وأُسَرها.",src:"دفاتر التحرير (المسوح الضريبية) العثمانية للواء غزة."}},
-    {en:{y:"1949",date:"1949 CE",title:"The Gaza Strip",text:"The armistice line between Israel and Egypt draws the boundary of the Gaza Strip. Refugees from the 1948 war come to outnumber the people who already lived there.",src:"Egyptian–Israeli General Armistice Agreement, 24 February 1949; UNRWA registration records."},
-     he:{y:"1949",date:"1949 לספירה",title:"רצועת עזה",text:"קו שביתת הנשק בין ישראל למצרים משרטט את גבולות רצועת עזה. פליטי מלחמת 1948 עולים במספרם על התושבים שחיו בה קודם.",src:"הסכם שביתת הנשק הכללי בין מצרים לישראל, 24 בפברואר 1949; רישומי אונר״א."},
-     ar:{y:"1949",date:"1949 م",title:"قطاع غزة",text:"يرسم خط الهدنة بين إسرائيل ومصر حدود قطاع غزة، ويفوق عدد لاجئي حرب 1948 عدد السكان الذين كانوا يقيمون فيه من قبل.",src:"اتفاقية الهدنة العامة المصرية الإسرائيلية، 24 شباط/فبراير 1949؛ سجلات الأونروا."}}
-  ];
-
-  const JER=[
-    {en:{y:"c. 1350 BCE",date:"14th century BCE",title:"A Canaanite city under Egypt",text:"Abdi-Heba, ruler of Jerusalem, writes to the pharaoh asking for troops against his rivals. His letters call the city Urusalim.",src:"Amarna letters EA 285–290."},
-     he:{y:"כ־1350 לפנה״ס",date:"המאה ה־14 לפנה״ס",title:"עיר כנענית תחת מצרים",text:"עבדי־חבה, שליט ירושלים, כותב לפרעה ומבקש חיילים נגד יריביו. במכתביו נקראת העיר אורוסלים.",src:"מכתבי אל־עמארנה EA 285–290."},
-     ar:{y:"نحو 1350 ق.م",date:"القرن الرابع عشر ق.م",title:"مدينة كنعانية تحت حكم مصر",text:"يكتب عبدي خيبا، حاكم أورشليم، إلى فرعون يطلب جنودًا لمواجهة خصومه، وتسمّي رسائله المدينة «أوروسالم».",src:"رسائل تل العمارنة EA 285–290."}},
-    {en:{y:"701 BCE",date:"701 BCE",title:"Hezekiah under siege",text:"The Assyrian king Sennacherib invades Judah and records that he shut up Hezekiah of Judah in Jerusalem “like a bird in a cage.”",src:"Annals of Sennacherib; 2 Kings 18–19."},
-     he:{y:"701 לפנה״ס",date:"701 לפנה״ס",title:"חזקיהו במצור",text:"סנחריב מלך אשור פולש ליהודה וכותב שסגר על חזקיהו מלך יהודה בירושלים „כציפור בכלוב“.",src:"מנסרות סנחריב; מלכים ב יח–יט."},
-     ar:{y:"701 ق.م",date:"701 ق.م",title:"حزقيا تحت الحصار",text:"يغزو الملك الآشوري سنحاريب مملكة يهوذا، ويسجّل أنه حبس حزقيا ملك يهوذا في أورشليم «كطائر في قفص».",src:"حوليات سنحاريب؛ سفر الملوك الثاني 18–19."}},
-    {en:{y:"70 CE",date:"70 CE",title:"The Romans burn the Temple",text:"Titus’s legions take Jerusalem and burn the Temple, crushing the Jewish revolt. The Arch of Titus in Rome shows the Temple’s menorah carried in his triumph.",src:"Josephus, Jewish War 6; the Arch of Titus, Rome."},
-     he:{y:"70 לספירה",date:"70 לספירה",title:"הרומאים שורפים את המקדש",text:"לגיונותיו של טיטוס כובשים את ירושלים ושורפים את בית המקדש, ומדכאים את המרד היהודי. שער טיטוס ברומא מתאר את מנורת המקדש נישאת בתהלוכת הניצחון שלו.",src:"יוסף בן מתתיהו, מלחמת היהודים ו; שער טיטוס, רומא."},
-     ar:{y:"70 م",date:"70 م",title:"الرومان يحرقون الهيكل",text:"تستولي فيالق تيطس على أورشليم وتحرق الهيكل، فتُخمد الثورة اليهودية. ويُظهر قوس تيطس في روما شمعدان الهيكل محمولًا في موكب نصره.",src:"يوسيفوس، حروب اليهود 6؛ قوس تيطس، روما."}},
-    {en:{y:"500s",date:"6th century CE",title:"Jerusalem on a mosaic map",text:"A mosaic floor in a church at Madaba, east of the Jordan, maps the Holy Land with Jerusalem at its center: the walls, the gates, the colonnaded main street and the Church of the Holy Sepulchre.",src:"The Madaba Map, Church of St. George, Madaba, Jordan."},
-     he:{y:"המאה ה־6",date:"המאה ה־6 לספירה",title:"ירושלים במפת פסיפס",text:"רצפת פסיפס בכנסייה במידבא, ממזרח לירדן, משרטטת את ארץ הקודש וירושלים במרכזה: החומות, השערים, הרחוב הראשי המוקף עמודים וכנסיית הקבר.",src:"מפת מידבא, כנסיית גאורגיוס הקדוש, מידבא, ירדן."},
-     ar:{y:"القرن 6",date:"القرن السادس م",title:"القدس على خريطة فسيفساء",text:"ترسم أرضية فسيفساء في كنيسة بمادبا، شرقي نهر الأردن، الأرضَ المقدسة وفي وسطها القدس: الأسوار والأبواب والشارع الرئيسي ذو الأعمدة وكنيسة القيامة.",src:"خريطة مادبا، كنيسة القديس جاورجيوس، مادبا، الأردن."}},
-    {en:{y:"691",date:"691–92 CE (72 AH)",title:"The Dome of the Rock",text:"The Umayyad caliph Abd al-Malik builds the Dome of the Rock on the Temple Mount, al-Haram al-Sharif. Its mosaic inscription gives the year 72 of the Hijra.",src:"The dedicatory inscription inside the Dome of the Rock."},
-     he:{y:"691",date:"691–692 לספירה (72 להג׳רה)",title:"כיפת הסלע",text:"הח׳ליפה האומיי עבד אל־מלכ בונה את כיפת הסלע בהר הבית, אל־חרם א־שריף. כתובת הפסיפס שבה נושאת את שנת 72 להג׳רה.",src:"כתובת ההקדשה בתוך כיפת הסלע."},
-     ar:{y:"691",date:"72 هـ / 691–692 م",title:"قبة الصخرة",text:"يبني الخليفة الأموي عبد الملك بن مروان قبة الصخرة في الحرم الشريف، جبل الهيكل. ويحمل نقشها الفسيفسائي سنة اثنتين وسبعين للهجرة.",src:"النقش التأسيسي داخل قبة الصخرة."}},
-    {en:{y:"1187",date:"1187 CE",title:"Saladin takes Jerusalem",text:"Saladin takes the city from the Crusaders, who had held it since 1099. Soon after, Jews return to live in Jerusalem.",src:"Baha al-Din Ibn Shaddad, Life of Saladin; Judah al-Harizi, Tahkemoni."},
-     he:{y:"1187",date:"1187 לספירה",title:"צלאח א־דין כובש את ירושלים",text:"צלאח א־דין כובש את העיר מידי הצלבנים, שהחזיקו בה מאז 1099. זמן קצר אחר כך שבים יהודים לגור בירושלים.",src:"בהאא א־דין אבן שדאד, תולדות צלאח א־דין; יהודה אלחריזי, תחכמוני."},
-     ar:{y:"1187",date:"1187 م",title:"صلاح الدين يستعيد القدس",text:"يستعيد صلاح الدين المدينة من الصليبيين الذين حكموها منذ 1099، وبعد ذلك بقليل يعود يهود إلى السكن في القدس.",src:"بهاء الدين ابن شداد، النوادر السلطانية والمحاسن اليوسفية؛ يهودا الحريزي، تحكموني."}},
-    {en:{y:"1537",date:"1537–41 CE",title:"Suleiman’s walls",text:"Sultan Suleiman the Magnificent rebuilds the walls of Jerusalem. The walls that stand today are his, and Arabic inscriptions on the gates date the work.",src:"Building inscriptions on the gates of the Old City."},
-     he:{y:"1537",date:"1537–1541 לספירה",title:"חומות סולימאן",text:"הסולטן סולימאן המפואר בונה מחדש את חומות ירושלים. החומות העומדות היום הן שלו, וכתובות בערבית על השערים מתארכות את העבודה.",src:"כתובות הבנייה על שערי העיר העתיקה."},
-     ar:{y:"1537",date:"1537–1541 م",title:"أسوار السلطان سليمان",text:"يعيد السلطان سليمان القانوني بناء أسوار القدس. والأسوار القائمة اليوم من عمله، وتؤرّخ النقوش العربية على الأبواب هذا البناء.",src:"نقوش البناء على أبواب البلدة القديمة."}},
-    {en:{y:"1948",date:"1948 CE",title:"A divided city",text:"The 1948 war splits Jerusalem. Jordan holds the Old City and the east, and the Jewish Quarter’s residents leave after it surrenders. Israel holds the west, and the Arab residents of neighborhoods such as Katamon and Talbiya leave their homes.",src:"Israel–Jordan General Armistice Agreement, 3 April 1949."},
-     he:{y:"1948",date:"1948 לספירה",title:"עיר מחולקת",text:"מלחמת 1948 מפצלת את ירושלים. ירדן מחזיקה בעיר העתיקה ובמזרח, ותושבי הרובע היהודי עוזבים אחרי כניעתו. ישראל מחזיקה במערב, והתושבים הערבים של שכונות כמו קטמון וטלביה עוזבים את בתיהם.",src:"הסכם שביתת הנשק הכללי בין ישראל לירדן, 3 באפריל 1949."},
-     ar:{y:"1948",date:"1948 م",title:"مدينة مقسّمة",text:"تقسم حرب 1948 القدس. يسيطر الأردن على البلدة القديمة والقسم الشرقي، ويغادر سكان الحي اليهودي بعد استسلامه. وتسيطر إسرائيل على القسم الغربي، ويغادر السكان العرب بيوتهم في أحياء مثل القطمون والطالبية.",src:"اتفاقية الهدنة العامة الأردنية الإسرائيلية، 3 نيسان/أبريل 1949."}},
-    {en:{y:"1967",date:"1967 CE",title:"Under Israeli rule",text:"Israel takes the Old City and East Jerusalem in the Six-Day War. Days later, the Mughrabi Quarter beside the Western Wall is demolished to open a plaza.",src:"Israeli government records and press reports, June 1967."},
-     he:{y:"1967",date:"1967 לספירה",title:"תחת שלטון ישראל",text:"ישראל כובשת את העיר העתיקה ואת מזרח ירושלים במלחמת ששת הימים. כעבור ימים ספורים נהרסת שכונת המוגרבים שליד הכותל המערבי כדי לפנות רחבה.",src:"רשומות ממשלת ישראל ודיווחי עיתונות, יוני 1967."},
-     ar:{y:"1967",date:"1967 م",title:"تحت الحكم الإسرائيلي",text:"تستولي إسرائيل على البلدة القديمة والقدس الشرقية في حرب حزيران 1967. وبعد أيام يُهدم حيّ المغاربة المجاور لحائط البراق (الحائط الغربي) لإفساح ساحة.",src:"سجلات الحكومة الإسرائيلية والتقارير الصحفية، حزيران/يونيو 1967."}}
-  ];
-  const ACRE=[
-    {en:{y:"c. 1350 BCE",date:"14th century BCE",title:"A Canaanite port under Egypt",text:"The rulers of Akka write to the pharaoh in the Amarna letters, reporting on their neighbors and asking for support.",src:"Amarna letters EA 232–235."},
-     he:{y:"כ־1350 לפנה״ס",date:"המאה ה־14 לפנה״ס",title:"נמל כנעני תחת מצרים",text:"שליטי עכו כותבים לפרעה במכתבי אל־עמארנה, מדווחים על שכניהם ומבקשים תמיכה.",src:"מכתבי אל־עמארנה EA 232–235."},
-     ar:{y:"نحو 1350 ق.م",date:"القرن الرابع عشر ق.م",title:"ميناء كنعاني تحت حكم مصر",text:"يكتب حكّام عكا إلى فرعون في رسائل تل العمارنة، يخبرونه عن جيرانهم ويطلبون دعمه.",src:"رسائل تل العمارنة EA 232–235."}},
-    {en:{y:"Iron Age",date:"c. 1150–600 BCE",title:"Acco in the Book of Judges",text:"The Book of Judges lists Acco among the coastal towns whose inhabitants the tribe of Asher did not drive out.",src:"Judges 1:31."},
-     he:{y:"תקופת הברזל",date:"כ־1150–600 לפנה״ס",title:"עכו בספר שופטים",text:"ספר שופטים מונה את עכו בין ערי החוף שאת יושביהן לא הורישו בני אשר.",src:"שופטים א 31."},
-     ar:{y:"العصر الحديدي",date:"نحو 1150–600 ق.م",title:"عكا في سفر القضاة",text:"يذكر سفر القضاة عكا بين مدن الساحل التي لم يطرد سبط أشير سكانها.",src:"سفر القضاة 1: 31."}},
-    {en:{y:"200s BCE",date:"3rd century BCE",title:"Renamed Ptolemais",text:"Under the Ptolemies of Egypt the city takes the name Ptolemais. Greek and Roman writers record both names.",src:"Strabo, Geography 16.2.25; the city’s coinage."},
-     he:{y:"המאה ה־3 לפנה״ס",date:"המאה ה־3 לפנה״ס",title:"שמה משתנה לפטולמאיס",text:"בימי בית תלמי המצרי העיר מקבלת את השם פטולמאיס. סופרים יוונים ורומים מזכירים את שני השמות.",src:"סטרבון, גאוגרפיה 16.2.25; מטבעות העיר."},
-     ar:{y:"القرن 3 ق.م",date:"القرن الثالث ق.م",title:"تُسمّى بطولمايس",text:"في عهد البطالمة حكّام مصر تتخذ المدينة اسم بطولمايس، ويذكر الكتّاب اليونان والرومان الاسمين معًا.",src:"سترابون، الجغرافيا 16.2.25؛ نقود المدينة."}},
-    {en:{y:"1191",date:"1191 CE",title:"Capital of the Crusader kingdom",text:"After a two-year siege, the armies of the Third Crusade take Acre from Saladin. With Jerusalem lost, Acre serves as the capital of the Crusader kingdom for a century.",src:"Baha al-Din Ibn Shaddad, Life of Saladin; Itinerarium Peregrinorum."},
-     he:{y:"1191",date:"1191 לספירה",title:"בירת הממלכה הצלבנית",text:"אחרי מצור של שנתיים כובשים צבאות מסע הצלב השלישי את עכו מידי צלאח א־דין. משאבדה ירושלים, עכו משמשת בירת הממלכה הצלבנית במשך מאה שנה.",src:"בהאא א־דין אבן שדאד, תולדות צלאח א־דין; Itinerarium Peregrinorum."},
-     ar:{y:"1191",date:"1191 م",title:"عاصمة المملكة الصليبية",text:"بعد حصار دام عامين تستولي جيوش الحملة الصليبية الثالثة على عكا من صلاح الدين. ومع خسارة القدس تصبح عكا عاصمة المملكة الصليبية قرنًا من الزمن.",src:"بهاء الدين ابن شداد، النوادر السلطانية؛ Itinerarium Peregrinorum."}},
-    {en:{y:"1291",date:"1291 CE",title:"The Mamluks end Crusader rule",text:"The Mamluk sultan al-Ashraf Khalil takes Acre after a six-week siege, bringing the Crusader kingdom to an end.",src:"Abu al-Fida, who fought in the siege, in his chronicle."},
-     he:{y:"1291",date:"1291 לספירה",title:"הממלוכים מסיימים את השלטון הצלבני",text:"הסולטן הממלוכי אל־אשרף ח׳ליל כובש את עכו אחרי מצור של שישה שבועות, ומביא לקץ הממלכה הצלבנית.",src:"אבו אל־פדא, שהשתתף במצור, בכרוניקה שלו."},
-     ar:{y:"1291",date:"1291 م",title:"المماليك ينهون الحكم الصليبي",text:"يستعيد السلطان المملوكي الأشرف خليل عكا بعد حصار دام ستة أسابيع، فتنتهي المملكة الصليبية.",src:"أبو الفداء، وقد شارك في الحصار، في المختصر في أخبار البشر."}},
-    {en:{y:"1799",date:"1799 CE",title:"Acre holds against Napoleon",text:"Ahmad Pasha al-Jazzar, the Ottoman governor of Acre, with his Jewish chief adviser Haim Farhi and British naval support, withstands Napoleon’s two-month siege.",src:"Napoleon’s correspondence; Sir Sidney Smith’s naval dispatches."},
-     he:{y:"1799",date:"1799 לספירה",title:"עכו עומדת מול נפוליאון",text:"אחמד פאשה אל־ג׳זאר, המושל העות׳מאני של עכו, לצד יועצו הראשי היהודי חיים פרחי ובסיוע הצי הבריטי, עומד במצור של נפוליאון שנמשך חודשיים.",src:"מכתבי נפוליאון; דיווחי הצי של סר סידני סמית׳."},
-     ar:{y:"1799",date:"1799 م",title:"عكا تصمد أمام نابليون",text:"يصمد أحمد باشا الجزّار، والي عكا العثماني، ومعه مستشاره الأول اليهودي حاييم فرحي وبدعم من الأسطول البريطاني، أمام حصار نابليون الذي دام شهرين.",src:"مراسلات نابليون؛ تقارير سير سيدني سميث البحرية."}},
-    {en:{y:"1948",date:"1948 CE",title:"The city changes hands",text:"Israeli forces take Acre in May 1948. Most of its Arab residents leave during the fighting. Those who remain become the Arab community of the Old City, and Jewish immigrants settle in the new neighborhoods.",src:"Haganah and IDF reports, May 1948; Israeli population census, November 1948."},
-     he:{y:"1948",date:"1948 לספירה",title:"העיר עוברת לידיים אחרות",text:"כוחות ישראליים כובשים את עכו במאי 1948. רוב תושביה הערבים עוזבים במהלך הלחימה. הנותרים הם הקהילה הערבית של העיר העתיקה, ועולים יהודים מתיישבים בשכונות החדשות.",src:"דיווחי ההגנה וצה״ל, מאי 1948; מפקד האוכלוסין, נובמבר 1948."},
-     ar:{y:"1948",date:"1948 م",title:"المدينة تنتقل إلى أيدٍ أخرى",text:"تستولي القوات الإسرائيلية على عكا في أيار 1948، ويغادر معظم سكانها العرب خلال القتال. ويشكّل من بقي منهم المجتمع العربي في البلدة القديمة، بينما يستقر مهاجرون يهود في الأحياء الجديدة.",src:"تقارير الهاغاناه والجيش الإسرائيلي، أيار/مايو 1948؛ إحصاء السكان الإسرائيلي، تشرين الثاني/نوفمبر 1948."}},
-    {en:{y:"2001",date:"2001 CE",title:"A World Heritage city",text:"UNESCO lists the Old City of Acre as a World Heritage Site: a walled Ottoman town built over the largely intact remains of the Crusader city.",src:"UNESCO World Heritage List, inscribed 2001."},
-     he:{y:"2001",date:"2001 לספירה",title:"עיר מורשת עולמית",text:"אונסק״ו מכריזה על העיר העתיקה של עכו כאתר מורשת עולמית: עיר עות׳מאנית מוקפת חומה הבנויה על שרידי העיר הצלבנית, שנשתמרו ברובם.",src:"רשימת אתרי המורשת העולמית של אונסק״ו, הכרזה 2001."},
-     ar:{y:"2001",date:"2001 م",title:"مدينة على قائمة التراث العالمي",text:"تُدرج اليونسكو البلدة القديمة في عكا على قائمة التراث العالمي: مدينة عثمانية مسوّرة مبنية فوق بقايا المدينة الصليبية المحفوظة إلى حدّ كبير.",src:"قائمة التراث العالمي لليونسكو، إدراج 2001."}}
-  ];
-  const PLACES={jer:{key:"Jerusalem",lat:31.78,lon:35.23,A:JER,start:0},gaza:{key:"Gaza",lat:31.50,lon:34.46,A:GAZA,start:1},acre:{key:"Acre",lat:32.92,lon:35.08,A:ACRE,start:0}};
-  // ---------- projection: equirectangular, cos(lat) corrected ----------
-  const LON0=34.0, LON1=36.1, LAT0=30.95, LAT1=33.35, K=220, CX=Math.cos(32.1*Math.PI/180);
-  const W=(LON1-LON0)*CX*K, H=(LAT1-LAT0)*K;
-  const P=(lat,lon)=>[(lon-LON0)*CX*K,(LAT1-lat)*K];
-  const smooth=(pts,close)=>{
-    const p=pts.map(([a,b])=>P(a,b)); let d=`M${p[0][0].toFixed(1)},${p[0][1].toFixed(1)}`; const n=p.length;
-    for(let i=0;i<(close?n:n-1);i++){
-      const p0=p[(i-1+n)%n],p1=p[i],p2=p[(i+1)%n],p3=p[(i+2)%n];
-      const a=close||i>0?p0:p1, b=close||i<n-2?p3:p2;
-      const c1=[p1[0]+(p2[0]-a[0])/6,p1[1]+(p2[1]-a[1])/6], c2=[p2[0]-(b[0]-p1[0])/6,p2[1]-(b[1]-p1[1])/6];
-      d+=`C${c1[0].toFixed(1)},${c1[1].toFixed(1)} ${c2[0].toFixed(1)},${c2[1].toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)}`;
-    }
-    return d+(close?'Z':'');
-  };
-  const coast=[[31.12,33.90],[31.20,34.10],[31.30,34.24],[31.42,34.37],[31.52,34.44],[31.67,34.55],[31.80,34.64],[32.05,34.75],[32.17,34.80],[32.33,34.85],[32.50,34.89],[32.68,34.94],[32.83,34.97],[32.80,35.03],[32.88,35.07],[33.00,35.10],[33.09,35.11],[33.27,35.20],[33.42,35.27],[33.60,35.38]];
-  const coastD=smooth(coast,false);
-  const [tlx,tly]=P(33.7,33.8),[blx,bly]=P(31.12,33.8),[ex,ey]=P(33.7,35.38);
-  const seaD=coastD+`L${ex},${ey}L${tlx},${tly}L${blx},${bly}Z`;
-  const galilee=[[32.89,35.59],[32.86,35.65],[32.79,35.65],[32.72,35.60],[32.75,35.55],[32.83,35.53]];
-  const deadSea=[[31.77,35.52],[31.74,35.58],[31.55,35.59],[31.35,35.56],[31.20,35.53],[31.08,35.46],[31.12,35.40],[31.30,35.40],[31.50,35.45],[31.70,35.47]];
-  const jordan=[[32.71,35.57],[32.55,35.58],[32.40,35.55],[32.20,35.56],[32.00,35.53],[31.77,35.55]];
-  const upperJ=[[33.30,35.62],[33.10,35.61],[32.95,35.63],[32.89,35.62]];
-  const hills=[
-    [[31.30,34.98],[31.55,35.02],[31.85,35.12],[32.15,35.18],[32.45,35.20],[32.50,35.32],[32.20,35.38],[31.85,35.36],[31.50,35.28],[31.25,35.18]],
-    [[32.75,35.20],[32.95,35.22],[33.15,35.30],[33.20,35.48],[33.00,35.50],[32.80,35.42]],
-    [[31.10,35.62],[31.60,35.66],[32.10,35.68],[32.60,35.72],[32.62,35.95],[32.00,35.98],[31.40,35.88],[31.05,35.75]],
-    [[32.66,34.98],[32.75,35.05],[32.70,35.12],[32.60,35.10]]
-  ];
-  const places=[["Hebron",31.53,35.10,"l"],["Beersheba",31.25,34.79,"r"],["Jaffa",32.05,34.75,"r"],["Caesarea",32.50,34.89,"r"],["Nablus",32.22,35.26,"r"],["Nazareth",32.70,35.30,"r"],["Tiberias",32.79,35.53,"l"],["Safed",32.96,35.50,"l"],["Jericho",31.86,35.46,"r"],["Amman",31.95,35.93,"l"],["Tyre",33.27,35.20,"r"]];
-
-  function drawMap(lang){
-    const u=UI[lang], li=LI[lang];
-    let s=`<svg viewBox="0 0 ${W.toFixed(0)} ${H.toFixed(0)}" xmlns="http://www.w3.org/2000/svg" class="lang-${lang}" direction="ltr">`;
-    s+=`<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="9"/></filter></defs>`;
-    s+=`<rect class="m-land" width="${W}" height="${H}"/>`;
-    s+=`<g filter="url(#soft)" opacity=".85">${hills.map(h=>`<path class="m-hill" d="${smooth(h,true)}"/>`).join('')}</g>`;
-    s+=`<path class="m-sea" d="${seaD}"/><path class="m-coast" d="${coastD}"/>`;
-    [31.5,32,32.5,33].forEach(l=>{const[,y]=P(l,0);s+=`<line class="m-grat" x1="0" x2="${W}" y1="${y}" y2="${y}"/><text class="m-grat-t" x="4" y="${y-3}">${l.toFixed(1)}°N</text>`});
-    [34.5,35,35.5,36].forEach(l=>{const[x]=P(0,l);s+=`<line class="m-grat" y1="0" y2="${H}" x1="${x}" x2="${x}"/><text class="m-grat-t" x="${x+3}" y="${H-6}">${l.toFixed(1)}°E</text>`});
-    s+=`<path class="m-river" d="${smooth(jordan,false)}"/><path class="m-river" d="${smooth(upperJ,false)}"/>`;
-    s+=`<path class="m-lake" d="${smooth(galilee,true)}"/><path class="m-lake" d="${smooth(deadSea,true)}"/>`;
-    const t=(lat,lon,txt,cls,anchor,dx,dy)=>{const[x,y]=P(lat,lon);return `<text class="${cls}" x="${x+(dx||0)}" y="${y+(dy||0)}" text-anchor="${anchor||'start'}">${txt}</text>`};
-    s+=t(32.30,34.30,u.sea[0],"m-water-t","middle")+t(32.30,34.30,u.sea[1],"m-water-t","middle",0,14);
-    s+=t(31.42,35.62,u.dead,"m-water-t","start",4);
-    s+=t(32.30,35.60,u.jordan,"m-water-t","start",2);
-    places.forEach(([n,lat,lon,side])=>{const[x,y]=P(lat,lon);s+=`<circle class="m-dot" cx="${x}" cy="${y}" r="2.3"/><text class="m-lbl" x="${side==='l'?x-5:x+5}" y="${y+3.5}" text-anchor="${side==='l'?'end':'start'}">${NAMES[n][li]}</text>`});
-    Object.entries(PLACES).forEach(([id,p])=>{const[x,y]=P(p.lat,p.lon),on=id===place;
-      s+=`<g class="pin${on?' on':''}" data-place="${id}">${on?`<circle class="m-sel-ring pulse" cx="${x}" cy="${y}" r="9"/>`:''}<circle class="m-hit" cx="${x}" cy="${y}" r="14"/><circle class="m-sel-ring" cx="${x}" cy="${y}" r="7"/><circle class="m-sel" cx="${x}" cy="${y}" r="3.4"/><text class="m-sel-lbl" x="${x+12}" y="${y+5}">${NAMES[p.key][li]}</text></g>`});
-    const km=20/111*K, sx=W-km-14, sy=H-26;
-    s+=`<path class="m-scale" d="M${sx},${sy-4}V${sy}H${sx+km}V${sy-4}"/><text class="m-grat-t" x="${sx+km/2}" y="${sy-7}" text-anchor="middle">${u.km}</text>`;
-    document.getElementById('map').innerHTML=s+`</svg>`;
-  }
-
-  const $=id=>document.getElementById(id);
-  const plate=$('plate'), card=$('card'), row=$('stops');
-  let lang='en', place='jer', cur=0;
-  function buildStops(){
-    const A=PLACES[place].A; row.innerHTML=''; row.style.gridTemplateColumns=`repeat(${A.length},minmax(0,1fr))`;
-    A.forEach((a,i)=>{const b=document.createElement('button');b.className='stop';b.type='button';b.innerHTML='<i></i><span></span>';b.addEventListener('click',()=>{cur=i;show()});row.appendChild(b)});
-  }
-  function show(){
-    const A=PLACES[place].A, a=A[cur][lang];
-    $('a-date').textContent=a.date; $('a-title').textContent=a.title; $('a-text').textContent=a.text; $('a-src').textContent=a.src;
-    row.querySelectorAll('.stop').forEach((b,j)=>{b.setAttribute('aria-pressed',j===cur?'true':'false');b.querySelector('span').textContent=A[j][lang].y});
-    const nm=NAMES[PLACES[place].key];
-    plate.querySelectorAll('.nm').forEach(b=>{b.textContent=nm[LI[b.dataset.lang]];b.setAttribute('aria-pressed',b.dataset.lang===lang?'true':'false')});
-    plate.querySelectorAll('.tab').forEach(b=>{b.textContent=NAMES[PLACES[b.dataset.place].key][LI[lang]];b.setAttribute('aria-pressed',b.dataset.place===place?'true':'false')});
-    drawMap(lang);
-    plate.querySelectorAll('.pin').forEach(g=>g.addEventListener('click',()=>setPlace(g.dataset.place)));
-  }
-  function setPlace(p){ if(p===place)return; place=p; cur=PLACES[p].start; buildStops(); show(); }
-  function setLang(l){
-    lang=l; const rtl=l!=='en';
-    plate.setAttribute('lang',l); plate.setAttribute('data-lang',l);
-    [card,row,plate.querySelector('.plate-head'),plate.querySelector('.demo-note')].forEach(el=>el.setAttribute('dir',rtl?'rtl':'ltr'));
-    plate.querySelectorAll('[data-t]').forEach(el=>el.textContent=UI[l][el.dataset.t]);
-    show();
-  }
-  plate.querySelectorAll('.nm').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
-  plate.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>setPlace(b.dataset.place)));
-  buildStops(); setLang('en');
-
+  const S=[
+    {img:"img/beta-bronze.jpg",era:"mb",alt:"The beta map in the Middle Bronze Age: Canaanite city-states with soft-edged lands",cap:"Middle Bronze Age, c. 2000–1550 BCE: the great Canaanite city-states, each with its own soft-edged land. Click any area for its sources."},
+    {img:"img/beta-crusader.jpg",era:"crusader",alt:"The beta map in the Crusader period: the Kingdom of Jerusalem and its lordships",cap:"The Crusader kingdom, 1099–1187: a patchwork of royal lands and lordships, with Saladin's lands around it."},
+    {img:"img/beta-1949.jpg",era:"y1949",alt:"The beta map, 1949–1967: the armistice lines",cap:"The armistice lines, 1949–1967: the first firm borders on the map, with the events of 1947–49 each as its own stop."}];
+  const img=document.getElementById('pv-img'),cap=document.getElementById('pv-cap'),link=document.getElementById('pv-link'),bs=[...document.querySelectorAll('.pv-tabs button')];
+  S.forEach(x=>{const i=new Image();i.src=x.img;});
+  bs.forEach(b=>b.addEventListener('click',()=>{const x=S[+b.dataset.k];img.src=x.img;img.alt=x.alt;cap.textContent=x.cap;link.href='/beta/merged/#'+x.era;bs.forEach(o=>o.setAttribute('aria-pressed',o===b?'true':'false'));}));
 })();
 </script>
 
