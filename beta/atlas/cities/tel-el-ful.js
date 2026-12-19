@@ -2,18 +2,19 @@
 // A hilltop north of Jerusalem, between Shuʿfat, Beit Hanina and Pisgat Zeʾev. Hard item for Grok (brief tel-el-ful): the
 // contested identification with biblical Gibeah (Albright) and its rivals, plus a check that no removal stop is missing.
 // Routine stops: tel-el-ful-routine (HELD for ChatGPT). Position of the tell from OpenStreetMap; the palace placed by eye.
-// No quotes from memory: PERIOD_ANCHORS all null. Where occupation is not known, the card says so (no "ruin" spans by guess).
+// 19 Dec: ChatGPT report reports/tel-el-ful-routine applied (8/8 routine stops; quotes as reported, to check). Where occupation is not known, the card says so (no "ruin" spans by guess).
 (function(){
+const FP = "https://commons.wikimedia.org/wiki/Special:FilePath/", C = "https://commons.wikimedia.org/wiki/File:";
 
 const STOPS = [
-  {name:"Iron Age fort", from:-1150, to:-900, ruler:"Not known (the time the Bible gives to Saul and David)", tint:"#d9c7a0", note:"W. F. Albright dug the hill in 1922–23 and 1933 and found a fortified building, which he took to be the fortress of King Saul at Gibeah. Its date and plan were debated by later excavators. The identification of the hill with Gibeah of Saul is widely held but challenged: some scholars place Gibeah elsewhere, for example at Jabaʿ (Geba). The Bible's story of a war against Gibeah (Judges 19–21) is a later text and is not used here as evidence of an event."},
-  {name:"Iron Age village", from:-900, to:-586, ruler:"Kingdom of Judah (Benjamin's land)", tint:"#d9c7a0", note:"A small settlement on the hill in the later Iron Age, in the hill country north of Jerusalem."},
-  {name:"Babylonian and Persian", from:-586, to:-330, ruler:"Babylon, then Persia (province of Yehud)", tint:"#cfc6b0", note:"Whether, and for how long, people lived on the hill after the Babylonian conquest of 586 BCE is not known here yet: to research."},
-  {name:"Hellenistic and Hasmonean", from:-330, to:-63, ruler:"Ptolemies, Seleucids, then the Hasmoneans", tint:"#c9bfd9", note:"A settlement and a small fort stand on the hill again in the late Hellenistic period."},
+  {name:"Iron Age fort", from:-1150, to:-900, ruler:"Not known (the time the Bible gives to Saul and David)", tint:"#d9c7a0", note:"W. F. Albright dug the hill in 1922–23 and 1933 and found a fortified building, which he took to be the fortress of King Saul at Gibeah. Its date and plan were debated by later excavators; I. Finkelstein (2011) holds that there never was a large early fort here and dates the first tower to the 7th century. The identification of the hill with Gibeah of Saul is widely held but challenged: some scholars place Gibeah elsewhere, for example at Jabaʿ (Geba). The Bible's story of a war against Gibeah (Judges 19–21) is a later text and is not used here as evidence of an event."},
+  {name:"Iron Age village", from:-900, to:-586, ruler:"Kingdom of Judah (Benjamin's land)", tint:"#d9c7a0", note:"A Judahite village stands on the hill in the 7th century BCE; its jars bear the royal ‘lmlk’ stamps of Judah. Whether people lived here without a break from about 900 BCE is not known."},
+  {name:"Babylonian and Persian", from:-586, to:-330, ruler:"Babylon, then Persia (province of Yehud)", tint:"#cfc6b0", note:"Pottery of the 6th century shows that people still used the hill after Jerusalem fell, perhaps only the tower. No Persian-period village has been found."},
+  {name:"Hellenistic and Hasmonean", from:-330, to:-63, ruler:"Ptolemies, Seleucids, then the Hasmoneans", tint:"#c9bfd9", note:"Houses spread over the hill again in the Hellenistic period, with plastered vats and a large tower. Whether the village peaked under the Seleucids or the Hasmoneans is debated."},
   {name:"Early Roman", from:-63, to:70, ruler:"Rome, Herod and his heirs, Roman governors", tint:"#c5b1d8", note:"A village on the hill. Josephus says that Titus camped at a place called Gabath Saul, ‘the hill of Saul’, near Jerusalem in 70 CE; whether that place is this hill is part of the identification debate."},
-  {name:"No known town", from:70, to:1948, ruler:"Rome, Byzantium, the caliphates, Crusaders, Ayyubids, Mamluks, Ottomans, then the British Mandate", tint:"#cdb8a2", note:"No town is known on the hill after 70 CE; it lies on the lands of the nearby villages of Shuʿfat and Beit Hanina. The Arabic name Tell el-Ful means ‘hill of beans’. Whether anyone lived on the summit in these centuries is to research."},
-  {name:"Jordanian rule", from:1948, to:1967, ruler:"Jordan (the West Bank, annexed in 1950; contested)", tint:"#c8b9a8", note:"P. Lapp excavates in 1964. In the mid-1960s King Hussein begins a palace on the summit; work stops with the war of June 1967 and the building is left unfinished."},
-  {name:"Israeli rule", from:1967, to:2026, ruler:"Israel (inside the Jerusalem municipal boundary drawn in 1967; contested)", tint:"#c9c0d8", note:"Israel takes the area in 1967 and places it inside the enlarged Jerusalem municipality, a step most states do not recognise. The neighbourhood of Pisgat Zeʾev is built nearby from the 1980s; Shuʿfat and Beit Hanina surround the hill. The unfinished palace still stands. The terms used for this rule are contested."}
+  {name:"No known town", from:70, to:1948, ruler:"Rome, Byzantium, the caliphates, Crusaders, Ayyubids, Mamluks, Ottomans, then the British Mandate", tint:"#cdb8a2", note:"No town is known on the hill after 70 CE; the slopes were quarried and used for burials. In 1838 and 1874 travellers and surveyors found a ruined tower on the summit. It lies between the lands of Shuʿfat and Beit Hanina (which village's land, exactly, is not yet established). The Arabic name Tell el-Ful means ‘hill of beans’. Whether anyone lived on the summit in these centuries is to research."},
+  {name:"Jordanian rule", from:1948, to:1967, ruler:"Jordan (the West Bank, annexed in 1950; contested)", tint:"#c8b9a8", note:"P. Lapp excavates in 1964. In the mid-1960s (1965 or 1966; sources differ) King Hussein begins a palace on the summit; it is still unfinished when Israel takes the hill in June 1967."},
+  {name:"Israeli rule", from:1967, to:2026, ruler:"Israel (inside the Jerusalem municipal boundary drawn in 1967; contested)", tint:"#c9c0d8", note:"Israel takes the area in 1967 and places it inside the enlarged Jerusalem municipality, a step most states do not recognise. The neighbourhood of Pisgat Zeʾev is built beside it (approved 1980, first residents 1985); Shuʿfat and Beit Hanina surround the hill. The unfinished palace still stands. The terms used for this rule are contested."}
 ];
 
 function perPeriod(from, to, f){
@@ -26,7 +27,57 @@ function perPeriod(from, to, f){
   });
 }
 
-const PERIOD_ANCHORS = [null, null, null, null, null, null, null, null];
+const PERIOD_ANCHORS = [
+  {site:"tell", status:"draft",
+   claim:"People lived on the hill in the early Iron Age. A tower here was taken by its excavators as part of a fortress of Saul's time; its date and the size of the fort are disputed.",
+   quote:"against the tower's north face and in its foundation trench",
+   where:"N. L. Lapp, ‘Ful, Tell el-’, New Encyclopedia of Archaeological Excavations in the Holy Land 2 (1993), p. 447, on Iron I pottery from the north-west trench. She notes that the 1964 dig could neither confirm nor disprove two successive early fortresses.",
+   more:["W. F. Albright (AASOR 4, 1924, pp. 7–9): Fortress I late 13th–12th century, burned (he tied the fire to Judges 20); Fortress II c. 1030 into the 10th century, about 52 × 35 m. L. A. Sinclair (AASOR 34–35, 1960): I 1020–1000, II 1000–990. The 1964 team: Period II 1025–950, one larger enclosure (J. A. Graham, AASOR 45, 1981).", "I. Finkelstein, ‘Tell el-Ful Revisited’, PEQ 143 (2011), p. 110: ‘there never was a large Iron I fortress at Tell el-Ful’; a modest settlement c. 1100–900, the first tower in the 7th century."],
+   alt:"The original reports of Albright and P. Lapp are cited here through Lapp 1993 and Finkelstein 2011; their own wording is not yet seen."},
+  {site:"tell", status:"draft",
+   claim:"A Judahite village stood on the hill in the 7th century BCE. Its jars carry the royal stamps of Judah's administration.",
+   quote:"Part of the western casemate wall.",
+   where:"Photo caption in N. L. Lapp, NEAEHL 2 (1993), p. 446. Stamped handles: fourteen ‘lmlk’ (‘belonging to the king’), five concentric and four rosette impressions across the three campaigns (Finkelstein 2011, p. 111).",
+   more:["Lapp (1993, pp. 446–448) links a rebuilding with Josiah. Finkelstein (2011, pp. 107–112) starts the village in the first half of the 7th century after a long gap, reads the ‘casemate’ rooms as houses, and suggests an Assyrian watchtower."],
+   alt:"The meaning of the wall is contested; continuous occupation from 900 BCE and a fire in 586 are not proved."},
+  {site:"tell", status:"draft",
+   claim:"People still used the hill in the 6th century BCE, after Jerusalem fell; how many, and for how long, is uncertain. No Persian-period village has been found.",
+   quote:"Occupation did continue",
+   where:"N. L. Lapp, NEAEHL 2 (1993), p. 447 (her Period IIIB, c. 587–538), from pottery found mostly in a cistern (AASOR 45, 1981, pls. 61, 65).",
+   alt:"Finkelstein (2011, pp. 113–114) allows only limited activity, perhaps a Babylonian lookout; he dates the single yhd stamp to the 2nd century BCE and leaves c. 500–250 BCE blank."},
+  {site:"tell", status:"draft",
+   claim:"In the Hellenistic period houses spread over the hill, reusing older rooms, with plastered vats and a large tower above them.",
+   quote:"double vat installation",
+   where:"N. L. Lapp, NEAEHL 2 (1993), pp. 447–448, on the 1964 finds in the south-west of the hill.",
+   more:["Lapp: Periods IVA 175–135, IVB 135–100 (the peak), IVC 100–63 BCE. Finkelstein (2011, pp. 113–116): the peak is in the later 3rd and earlier 2nd centuries (Ptolemaic and Seleucid coins outnumber later ones); a tower about 23 × 22 m.", "Albright (1924, p. 54) linked the tower to Judas Maccabaeus; Finkelstein, tentatively, to Bacchides' fort of Pharathon (1 Maccabees 9:50)."],
+   alt:""},
+  {site:"tell", status:"draft",
+   claim:"About 70 CE a small settlement stood on the hill. Josephus says Titus camped near a village called Gabath Saul, ‘Saul's hill’, on his way to Jerusalem; whether that village was this hill is disputed.",
+   quote:"πρός τινι κώμῃ Γαβὰθ Σαοὺλ λεγομένῃ, σημαίνει δὲ τοῦτο λόφον Σαούλου",
+   trans:"close to a village named Gabath Saul, which means ‘Saul's hill’, at a distance of about thirty furlongs from Jerusalem",
+   where:"Josephus, Jewish War 5.51 (5.2.1); English: H. St. J. Thackeray, Loeb Classical Library 210, pp. 215, 217.",
+   more:["Lapp (1993, pp. 445–448), Period V: few Roman sherds, but floors that suggest more than a camp, perhaps for months or a few years.", "On the southern slope: a coin of Agrippa I, 41/42 CE (Y. Billig, Hadashot Arkheologiyot 120, 2008), and seven bronzes of 67–68 CE (Oxford CHRE 7601)."],
+   alt:"I. Finkelstein (2011, p. 115) prefers Jabaʿ (Geba) for Josephus' Gabath Saul."},
+  {site:"tell", status:"draft",
+   photo:{src:FP+"Air_views_of_Palestine._Various_points_of_interest_around_Jerusalem._Tell_el-Ful._Indentified_%28i.e.%2C_identified%29_as_Gibeah_of_Saul._I_Sam._10-_26_LOC_matpc.22167.jpg?width=960", caption:"Tell el-Ful from the air, 1931 (the catalogue's label identifies it as Gibeah of Saul).", credit:"Matson Collection, Library of Congress, matpc.22167; public domain in the US, via Wikimedia Commons", href:C+"Air_views_of_Palestine._Various_points_of_interest_around_Jerusalem._Tell_el-Ful._Indentified_%28i.e.%2C_identified%29_as_Gibeah_of_Saul._I_Sam._10-_26_LOC_matpc.22167.jpg"},
+   claim:"After 70 CE the slopes were quarried and used for burials. In the 19th century travellers and surveyors found a ruined tower on the summit.",
+   quote:"Tell el Fûl (Mt).—A remarkable mound on the watershed in a conspicuous position.",
+   where:"C. R. Conder and H. H. Kitchener, The Survey of Western Palestine, Memoirs III (1883), p. 158 (visit of 14 December 1874; plan p. 159). E. Robinson, Biblical Researches II (1841), p. 317, saw the ruined tower on 15 May 1838; Ch. Warren dug here for two weeks in 1868 (Lapp 1993, p. 445).",
+   more:["Roman–Byzantine burials and quarries on the slopes (R. Avner, Hadashot Arkheologiyot 120, 2008); a possibly 4th-century coin (Billig 2008).", "Village Statistics 1945 (via Hadawi 1970): Beit Hanina 15,839 dunams, Shuʿfat 5,215 dunams. Which village's land held the summit is not yet established; local tradition says a Shuʿfat family gave it (Al Jazeera, 16 Jan 2025)."],
+   alt:"No dated medieval settlement on the summit has been found."},
+  {site:"palace", status:"draft",
+   photo:{src:FP+"RoyalPalaceHusseinTellElFulDec032022_02.jpg?width=960", caption:"The unfinished palace of King Hussein, 3 December 2022.", credit:"Hagai Agmon-Snir, CC BY-SA 4.0, via Wikimedia Commons", href:C+"RoyalPalaceHusseinTellElFulDec032022_02.jpg"},
+   claim:"Before King Hussein's palace was built, Paul Lapp excavated the hill in 1964. The concrete frame went up in the mid-1960s and was still unfinished when Israel took the hill in June 1967.",
+   where:"N. L. Lapp, NEAEHL 2 (1993), p. 446: six weeks of work in 1964 with J. L. Kelso. Start of building: 1965 (Israel Story, ‘King of the Hill’, 2017) or 1966 (Suzanne Dellal Centre, on Nir Evron's film); Al Jazeera (2025) dates the stop of work to 1966.",
+   alt:"The exact building dates are disputed; no contractor's record was found."},
+  {site:"tell", status:"draft",
+   claim:"In June 1967 Israel included the area in the enlarged municipality of Jerusalem. Pisgat Zeʾev was approved in 1980 and its first residents came in 1985.",
+   quote:"תחום עירית ירושלים יורחב על ידי הכללת השטח המפורט בתוספת.", rtl:"he",
+   trans:"The area of the Jerusalem municipality shall be enlarged by including the territory specified in the schedule.", transNote:"translation from the research pass",
+   where:"Jerusalem (Enlargement of Municipal Area) Declaration, 1967, §1, Kovetz HaTakanot 2065, 28 June 1967, p. 2694. The section does not name the hill. Pisgat Zeʾev: Jerusalem Post (approval 3 December 1980, first residents 1985).",
+   more:["UN Security Council resolution 252 (1968), paras. 2–3, on Jerusalem's status (wording to quote).", "Popular culture and memory: Nir Evron, ‘A Free Moment’ (film, 2011), shot in the palace; Israel Story, ‘King of the Hill’ (episode 32, 23 December 2017), with the Qutob family of Beit Hanina and the Israeli veteran Hagai Mann; Al Jazeera Net (16 January 2025) on Arab and Jordanian royal property in Jerusalem. Gerbrand van den Eeckhout, ‘The Levite at Gibeah’ (1640s), paints the biblical story."],
+   alt:"The terms used for this rule are contested; municipal rule and recognised sovereignty are separate questions."}
+];
 
 const SITES = [
   {id:"tell", at:[35.2312, 31.8235], side:"left", phases:[
@@ -48,9 +99,9 @@ const CITY_NAMES = [
 const EXTENTS = [];
 
 const NAMES = [
-  {form:"גבעת שאול Givʿat Shaʾul", lang:"Hebrew", when:"Bible (identification contested)", anchor:"Hebrew Bible, e.g. 1 Samuel (to quote); whether it is this hill is debated."},
-  {form:"Gabath Saul (Greek spelling to quote)", lang:"Greek", when:"70 CE", anchor:"Josephus, Jewish War 5 (to quote)."},
-  {form:"تل الفول Tell el-Ful", lang:"Arabic", when:"Modern", anchor:"Survey of Western Palestine (to cite)."}
+  {form:"גבעת שאול Givʿat Shaʾul", lang:"Hebrew", when:"Bible (identification contested)", anchor:"1 Samuel 11:4: ‘ויבאו המלאכים גבעת שאול’ (‘the messengers came to Gibeah of Saul’); Judges 19:14: ‘הגבעה אשר לבנימן’. Whether it is this hill is debated."},
+  {form:"Γαβὰθ Σαοὺλ Gabath Saoul", lang:"Greek", when:"70 CE", anchor:"Josephus, Jewish War 5.51: ‘σημαίνει δὲ τοῦτο λόφον Σαούλου’ (‘which means Saul's hill’)."},
+  {form:"تل الفول Tell el-Ful", lang:"Arabic", when:"Modern", anchor:"‘Hill of the broad beans’ (Lapp 1993, p. 445). Earliest seen: the diminutive Tuleil el-Ful (Robinson, 1838, Biblical Researches II, pp. 315, 317); Tell el Fûl in the Survey of Western Palestine (1874, Memoirs III, p. 158)."}
 ];
 const NAME_MORE = [];
 const NAME_ALT = "";
