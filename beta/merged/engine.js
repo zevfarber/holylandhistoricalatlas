@@ -149,7 +149,8 @@ function eventsOf(i){
 // Source-criticism rule (Zev, 14 Dec 2026): a late or legendary text is evidence only of what its writers believed.
 const ROLES = {
   tradition: "Later tradition · shows what its writers believed, not proof of the event",
-  later: "Written long after the events · an account, not proof"
+  later: "Written long after the events · an account, not proof",
+  bible: "Biblical text · scholarship has no firm date for the sources of this book, and suggested dates range widely; an account, not proof"   // Zev, 19 Dec 2026
 };
 function anchorHtml(a, lbl){
   return `<div class="anchor"><p class="label">${esc(lbl || "Anchor")}</p>${a.role ? `<p class="role">${esc(ROLES[a.role] || a.role)}</p>` : ""}<p class="quote">${esc(a.orig)}</p>${a.trans ? `<div class="trans">${esc(a.trans)}</div>` : ""}${a.img ? `<a class="aimg" href="${esc(a.page || a.img)}" target="_blank" rel="noopener"><img src="${esc(a.img)}" alt="" loading="lazy" style="max-width:100%;margin:4px 0;border-radius:4px"></a>` : ""}<div class="where">${esc(a.where)}</div>${a.check ? `<div class="chk">${a.check === "to check" ? "Quoted from memory, to check" : "Not yet seen in full: " + esc(a.check)}</div>` : ""}</div>`;

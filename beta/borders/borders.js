@@ -571,7 +571,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וַיִּלְכֹּד דָּוִד אֵת מְצֻדַת צִיּוֹן הִיא עִיר דָּוִד",
               trans:"“Nevertheless David took the stronghold of Zion; the same is the city of David.” (No text written in the 10th century names Jerusalem; this is the Bible's account.)",
-              role:"later",
+              role:"bible",
               where:"2 Samuel 5:7" }
           ] },
         { id:"um-bible1",
@@ -593,11 +593,11 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וַיֵּשֶׁב יְהוּדָה וְיִשְׂרָאֵל לָבֶטַח אִישׁ תַּחַת גַּפְנוֹ וְתַחַת תְּאֵנָתוֹ מִדָּן וְעַד־בְּאֵר שָׁבַע כֹּל יְמֵי שְׁלֹמֹה",
               trans:"“And Judah and Israel dwelt safely, every man under his vine and under his fig-tree, from Dan even to Beer-sheba, all the days of Solomon.”",
-              role:"later",
+              role:"bible",
               where:"1 Kings 5:5 (4:25 in English Bibles)" },
             { orig:"מִדָּן וְעַד־בְּאֵר שָׁבַע",
               trans:"“from Dan even to Beer-sheba”",
-              role:"later",
+              role:"bible",
               where:"2 Samuel 3:10" }
           ] },
         { id:"um-philistia",
@@ -622,7 +622,7 @@ window.BORDERS = { eras:[
               where:"Calah (Nimrud) slab of Adad-nirari III, lines 12–13, c. 800 BCE. RIMA 3 A.0.104.8 (Grayson)" },
             { orig:"אָכִישׁ בֶּן־מַעֲכָה מֶלֶךְ גַּת",
               trans:"“Achish, son of Maacah, king of Gath”, in Solomon's reign.",
-              role:"later",
+              role:"bible",
               where:"1 Kings 2:39" }
           ],
           more:"This is the root of the later name Palestine. In this period it means only the southern coast; see the names page before reading it back." },
@@ -645,7 +645,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וַיִּשְׁלַח חִירָם מֶלֶךְ־צוֹר אֶת־עֲבָדָיו אֶל־שְׁלֹמֹה … וַיִּכְרְתוּ בְרִית שְׁנֵיהֶם",
               trans:"“And Hiram king of Tyre sent his servants unto Solomon … and they two made a league together.” (The Bible's account; 1 Kings 9:11 adds that Solomon gave Hiram twenty cities in Galilee.)",
-              role:"later",
+              role:"bible",
               where:"1 Kings 5:15, 5:26" }
           ],
           future:"Anchor: 1 Kings 5:15 (5:1 in English Bibles), Hiram king of Tyre." },
@@ -668,7 +668,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וַיָּשֶׂם דָּוִד נְצִבִים בַּאֲרַם דַּמֶּשֶׂק וַתְּהִי אֲרָם לְדָוִד לַעֲבָדִים נוֹשְׂאֵי מִנְחָה",
               trans:"“Then David put garrisons in Syria of Damascus: and the Syrians became servants to David, and brought gifts.”",
-              role:"later",
+              role:"bible",
               where:"2 Samuel 8:6",
               check:"to check" }
           ],
@@ -692,7 +692,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וַיִּקַּח אֶת־עֲטֶרֶת־מַלְכָּם מֵעַל רֹאשׁוֹ … וַתְּהִי עַל־רֹאשׁ דָּוִד",
               trans:"“And he took their king's crown from off his head … and it was set on David's head.”",
-              role:"later",
+              role:"bible",
               where:"2 Samuel 12:30",
               check:"to check" }
           ] },
@@ -715,7 +715,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וַתְּהִי מוֹאָב לְדָוִד לַעֲבָדִים נֹשְׂאֵי מִנְחָה",
               trans:"“And so the Moabites became David's servants, and brought gifts.”",
-              role:"later",
+              role:"bible",
               where:"2 Samuel 8:2",
               check:"to check" }
           ] },
@@ -738,7 +738,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וַיָּשֶׂם בֶּאֱדוֹם נְצִבִים … וַיְהִי כָל־אֱדוֹם עֲבָדִים לְדָוִד",
               trans:"“And he put garrisons in Edom … and all they of Edom became David's servants.”",
-              role:"later",
+              role:"bible",
               where:"2 Samuel 8:14",
               check:"to check" }
           ] },
@@ -781,7 +781,7 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"בְּעֶצְיוֹן־גֶּבֶר אֲשֶׁר אֶת־אֵלוֹת עַל־שְׂפַת יַם־סוּף בְּאֶרֶץ אֱדוֹם",
               trans:"“in Ezion-geber, which is beside Eloth, on the shore of the Red Sea, in the land of Edom.”",
-              role:"later",
+              role:"bible",
               where:"1 Kings 9:26" }
           ],
           more:"Tell el-Kheleifeh: dug by Nelson Glueck in 1938–40; re-assessed by Gary Pratico (1985, 1993). Some propose other locations for Ezion-geber, such as the island of Jezirat Faraun. On the city map, under Eilat: holylandhistoricalatlas.org/beta/atlas/#eilat",
@@ -1049,7 +1049,7 @@ window.BORDERS = { eras:[
         anchors:[
           { orig:"וַיִּקַּח אֶת־עִיּוֹן וְאֶת־אָבֵל בֵּית־מַעֲכָה וְאֶת־יָנוֹחַ וְאֶת־קֶדֶשׁ וְאֶת־חָצוֹר וְאֶת־הַגִּלְעָד וְאֶת־הַגָּלִילָה כֹּל אֶרֶץ נַפְתָּלִי וַיַּגְלֵם אַשּׁוּרָה",
             trans:"“…and took Ijon, and Abel-beth-maacah, and Janoah, and Kedesh, and Hazor, and Gilead, and Galilee, all the land of Naphtali; and he carried them captive to Assyria.”",
-            role:"later",
+            role:"bible",
             where:"2 Kings 15:29" },
           { orig:"KUR.É-ḫu-um-ri-a … [... ti]-il-lut LÚ.[ERIM.ḪI.A-šu ...] ⸢pu⸣-ḫur UN.MEŠ-šu [... a-na] KUR aš-šur ú-ra-a",
             trans:"“(As for) the land Bīt-Ḫumrî (Israel), I brought [to] Assyria [..., its “au]xiliary [army” ...] (and) all of its people, [...].” (Tadmor and Yamada's translation; brackets = broken or restored)",
@@ -1400,7 +1400,7 @@ window.BORDERS = { eras:[
         anchors:[
           { orig:"בִּשְׁנַת הַתְּשִׁעִית לְהוֹשֵׁעַ לָכַד מֶלֶךְ־אַשּׁוּר אֶת־שֹׁמְרוֹן וַיֶּגֶל אֶת־יִשְׂרָאֵל אַשּׁוּרָה וַיֹּשֶׁב אוֹתָם בַּחְלַח וּבְחָבוֹר נְהַר גּוֹזָן וְעָרֵי מָדָי",
             trans:"“In the ninth year of Hoshea, the king of Assyria took Samaria, and carried Israel away unto Assyria, and placed them in Halah, and in Habor, on the river of Gozan, and in the cities of the Medes.”",
-            role:"later",
+            role:"bible",
             where:"2 Kings 17:6" },
           { orig:"URU.sa-me-ri-na al-me ak-šud … 27 LIM 2 ME 90 UN.MEŠ a-šib ŠÀ-šú áš-lu-la",
             trans:"“I surrounded (and) conquered the city Samaria. I carried off as booty 27,290 of its inhabitants, conscripted fifty chariots from among them, and allowed the remainder to practice their (normal) occupations. I set a eunuch of mine over them.” (Frame's translation)",
@@ -1413,7 +1413,7 @@ window.BORDERS = { eras:[
             where:"Sargon II 1 (Khorsabad Annals), lines 120–123 (RINAP 2)" },
           { orig:"וַיָּבֵא מֶלֶךְ־אַשּׁוּר מִבָּבֶל וּמִכּוּתָה וּמֵעַוָּא וּמֵחֲמָת וּסְפַרְוַיִם וַיֹּשֶׁב בְּעָרֵי שֹׁמְרוֹן תַּחַת בְּנֵי יִשְׂרָאֵל",
             trans:"“And the king of Assyria brought men from Babylon, and from Cuthah, and from Avva, and from Hamath and Sepharvaim, and placed them in the cities of Samaria instead of the children of Israel.”",
-            role:"later",
+            role:"bible",
             where:"2 Kings 17:24" }
         ] },
       arrows:[
@@ -1770,7 +1770,8 @@ window.BORDERS = { eras:[
             where:"Annals of Sennacherib, col. iii 27–29 (RINAP 3/1, Sennacherib 22)" },
           { orig:"עָלָה סַנְחֵרִיב מֶלֶךְ־אַשּׁוּר עַל כׇּל־עָרֵי יְהוּדָה הַבְּצֻרוֹת וַיִּתְפְּשֵׂם",
             trans:"“Sennacherib king of Assyria came up against all the fortified cities of Judah, and took them.” (No number of captives.)",
-            where:"2 Kings 18:13" },
+            where:"2 Kings 18:13",
+            role:"bible" },
           { orig:"וַיַּךְ בְּמַחֲנֵה אַשּׁוּר מֵאָה שְׁמוֹנִים וַחֲמִשָּׁה אָלֶף … וַיָּשׇׁב … וַיֵּשֶׁב בְּנִינְוֵה",
             trans:"“…and smote in the camp of the Assyrians a hundred fourscore and five thousand … So Sennacherib king of Assyria departed, and went and returned, and dwelt at Nineveh.”",
             role:"tradition",
@@ -2116,20 +2117,24 @@ window.BORDERS = { eras:[
             credit:"Osama Shukir Muhammed Amin, CC BY-SA 4.0" },
           { orig:"עֲשֶׂרֶת אֲלָפִים גּוֹלֶה … כׇּל־אַנְשֵׁי הַחַיִל שִׁבְעַת אֲלָפִים וְהֶחָרָשׁ וְהַמַּסְגֵּר אֶלֶף",
             trans:"“…even ten thousand captives, and all the craftsmen and the smiths … all the men of might, even seven thousand, and the craftsmen and the smiths a thousand.” (597 BCE)",
-            where:"2 Kings 24:14, 24:16" },
+            where:"2 Kings 24:14, 24:16",
+            role:"bible" },
           { orig:"וַיִּשְׂרֹף אֶת־בֵּית־יְהֹוָה וְאֶת־בֵּית הַמֶּלֶךְ … וְאֵת יֶתֶר הָעָם הַנִּשְׁאָרִים בָּעִיר … הֶגְלָה נְבוּזַרְאֲדָן רַב־טַבָּחִים",
             trans:"“And he burnt the house of the LORD, and the king's house … And the residue of the people that were left in the city … did Nebuzaradan the captain of the guard carry away captive.” (586 BCE)",
-            where:"2 Kings 25:9–11" },
+            where:"2 Kings 25:9–11",
+            role:"bible" },
           { orig:"יְהוּדִים שְׁלֹשֶׁת אֲלָפִים וְעֶשְׂרִים וּשְׁלֹשָׁה … נֶפֶשׁ שְׁמֹנֶה מֵאוֹת שְׁלֹשִׁים וּשְׁנָיִם … נֶפֶשׁ שְׁבַע מֵאוֹת אַרְבָּעִים וַחֲמִשָּׁה כׇּל־נֶפֶשׁ אַרְבַּעַת אֲלָפִים וְשֵׁשׁ מֵאוֹת",
             trans:"Three deportations, in Nebuchadrezzar's years 7, 18 and 23: “three thousand Jews and twenty and three … eight hundred thirty and two persons … seven hundred forty and five persons; all the persons were four thousand and six hundred.”",
-            where:"Jeremiah 52:28–30" },
+            where:"Jeremiah 52:28–30",
+            role:"bible" },
           { orig:"ἦσαν δὲ οὗτοι πάντες εἰς μυρίους ὀκτακοσίους τριακονταδύο",
             trans:"“…and these were in all 10,832.” (597 BCE)",
             role:"later",
             where:"Josephus, Jewish Antiquities 10.101 (Niese); translation by our researcher" },
           { orig:"וַיָּקֻמוּ כׇל־הָעָם מִקָּטֹן וְעַד־גָּדוֹל … וַיָּבֹאוּ מִצְרָיִם כִּי יָרְאוּ מִפְּנֵי כַשְׂדִּים",
             trans:"“And all the people, both small and great … arose, and came to Egypt; for they were afraid of the Chaldeans.” (Jeremiah 43:7: “and they came even to Tahpanhes”.)",
-            where:"2 Kings 25:26" }
+            where:"2 Kings 25:26",
+            role:"bible" }
         ] },
       features:[
         { id:"bab586-wash",
@@ -2180,7 +2185,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וְהָעָם הַנִּשְׁאָר בְּאֶרֶץ יְהוּדָה … וַיַּפְקֵד עֲלֵיהֶם אֶת־גְּדַלְיָהוּ … וַיָּבֹאוּ אֶל־גְּדַלְיָהוּ הַמִּצְפָּה",
               trans:"“And as for the people that were left in the land of Judah … even over them he made Gedaliah … governor … they came to Gedaliah to Mizpah.”",
-              where:"2 Kings 25:22–23" }
+              where:"2 Kings 25:22–23",
+              role:"bible" }
           ],
           future:"Anchor: 2 Kings 25:22–26 or Jeremiah 40–43 on Gedaliah at Mizpah and the flight to Egypt." },
         { id:"bab586-edom",
@@ -2202,7 +2208,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"אֶת־שְׁנֵי הַגּוֹיִם וְאֶת־שְׁתֵּי הָאֲרָצוֹת לִי תִהְיֶינָה וִירַשְׁנוּהָ",
               trans:"Said of Edom (Mount Seir): “These two nations and these two countries shall be mine, and we will possess it.” (A letter from the fort of Arad, no. 24, warns “lest Edom should come there”; its printed text is being checked before it is quoted.)",
-              where:"Ezekiel 35:10" }
+              where:"Ezekiel 35:10",
+              role:"bible" }
           ],
           future:"Arad ostracon 24, line 20 (Aharoni 1981): check the printed text (ארמ or אדם) on an authorised copy." },
         { id:"bab586-samerina",
@@ -2231,7 +2238,8 @@ window.BORDERS = { eras:[
               where:"Sargon II 7, line 23 (RINAP 2); the province also in Sargon II 74, iv 37–40, and in the list of provinces SAA 11 2, ii 1" },
             { orig:"וַיָּבֹאוּ אֲנָשִׁים מִשְּׁכֶם מִשִּׁלוֹ וּמִשֹּׁמְרוֹן",
               trans:"“…there came certain men from Shechem, from Shiloh, and from Samaria.” (After 586 BCE; no Babylonian text naming the province has been found.)",
-              where:"Jeremiah 41:5" }
+              where:"Jeremiah 41:5",
+              role:"bible" }
           ] },
         { id:"bab586-magiddu",
           kind:"unit",
@@ -2332,7 +2340,8 @@ window.BORDERS = { eras:[
               where:"Calah slab of Adad-nirari III, line 12, c. 800 BCE. RIMA 3 A.0.104.8" },
             { orig:"אֶל־מֶלֶךְ צֹר וְאֶל־מֶלֶךְ צִידוֹן",
               trans:"Envoys of “the king of Tyre and the king of Zidon” at Jerusalem under Zedekiah.",
-              where:"Jeremiah 27:3" },
+              where:"Jeremiah 27:3",
+              role:"bible" },
             { orig:"ἐπʼ Ἰθωβάλου τοῦ βασιλέως ἐπολιόρκησε Ναβουχοδονόσορος τὴν Τύρον ἐπʼ ἔτη δεκατρία",
               trans:"“In the reign of King Ithobal, Nebuchadnezzar besieged Tyre for thirteen years.” (Citing “the Phoenician records”; compare Ezekiel 29:18.)",
               where:"Josephus, Against Apion 1.156 (Niese); translation by our researcher" }
@@ -2355,7 +2364,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"אֶל־מֶלֶךְ אֱדוֹם וְאֶל־מֶלֶךְ מוֹאָב וְאֶל־מֶלֶךְ בְּנֵי עַמּוֹן",
               trans:"Envoys of “the king of Edom, and the king of Moab, and the king of the children of Ammon”.",
-              where:"Jeremiah 27:3" },
+              where:"Jeremiah 27:3",
+              role:"bible" },
             { orig:"ἐπολέμησε καὶ Μωαβίταις καὶ Ἀμμανίταις",
               trans:"“He made war on both the Moabites and the Ammonites” (Nebuchadnezzar's 23rd year).",
               role:"later",
@@ -2382,7 +2392,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"אֶל־מֶלֶךְ אֱדוֹם וְאֶל־מֶלֶךְ מוֹאָב וְאֶל־מֶלֶךְ בְּנֵי עַמּוֹן",
               trans:"Envoys of “the king of Edom, and the king of Moab, and the king of the children of Ammon”.",
-              where:"Jeremiah 27:3" },
+              where:"Jeremiah 27:3",
+              role:"bible" },
             { orig:"ἐπολέμησε καὶ Μωαβίταις καὶ Ἀμμανίταις",
               trans:"“He made war on both the Moabites and the Ammonites” (Nebuchadnezzar's 23rd year).",
               role:"later",
@@ -2419,7 +2430,8 @@ window.BORDERS = { eras:[
         anchors:[
           { orig:"וַיָּקֻמוּ כׇל־הָעָם מִקָּטֹן וְעַד־גָּדוֹל … וַיָּבֹאוּ מִצְרָיִם כִּי יָרְאוּ מִפְּנֵי כַשְׂדִּים",
             trans:"“And all the people, both small and great … arose, and came to Egypt; for they were afraid of the Chaldeans.” (Jeremiah 43:7: “and they came even to Tahpanhes”.)",
-            where:"2 Kings 25:26" }
+            where:"2 Kings 25:26",
+            role:"bible" }
         ] } },
     { id:"persian",
       range:"539–332 BCE",
@@ -2451,10 +2463,12 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וּשְׁאָר עֲבַר־נַהֲרָה … עַבְדָךְ אֱנָשׁ עֲבַר־נַהֲרָה",
               trans:"“…and the rest beyond the River … thy servants the men beyond the River.”",
-              where:"Ezra 4:10–11 (Aramaic). JPS 1917" },
+              where:"Ezra 4:10–11 (Aramaic). JPS 1917",
+              role:"bible" },
             { orig:"לְכִסֵּא פַּחַת עֵבֶר הַנָּהָר",
               trans:"“…for the throne of the governor beyond the River.”",
-              where:"Nehemiah 3:7. JPS 1917" }
+              where:"Nehemiah 3:7. JPS 1917",
+              role:"bible" }
           ] },
         { id:"per-yehud",
           kind:"unit",
@@ -2481,7 +2495,8 @@ window.BORDERS = { eras:[
               where:"Elephantine papyrus, letter to Bagohi, line 1, 407 BCE. Cowley, Aramaic Papyri (1923), no. 30 (= TAD A4.7)" },
             { orig:"דִּי־אֲזַלְנָא לִיהוּד מְדִינְתָּא לְבֵית אֱלָהָא רַבָּא",
               trans:"“…that we went into the province of Judah, to the house of the great God.”",
-              where:"Ezra 5:8 (Aramaic letter to Darius). JPS 1917" }
+              where:"Ezra 5:8 (Aramaic letter to Darius). JPS 1917",
+              role:"bible" }
           ],
           more:"Nehemiah 3 names the districts (pelekh) of Mizpah and Beth-zur and the men of Jericho; Ezra 2:28 the men of Bethel and Ai. These towns give the outline. Yehud's small silver coins (“YHD”) are a future picture anchor." },
         { id:"per-samaria",
@@ -2560,10 +2575,12 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וְהָעַרְבִים וְהָעַמֹּנִים וְהָאַשְׁדּוֹדִים",
               trans:"“…and the Arabians, and the Ammonites, and the Ashdodites…”",
-              where:"Nehemiah 4:1 (4:7 in English Bibles). JPS 1917" },
+              where:"Nehemiah 4:1 (4:7 in English Bibles). JPS 1917",
+              role:"bible" },
             { orig:"וּבְנֵיהֶם חֲצִי מְדַבֵּר אַשְׁדּוֹדִית",
               trans:"“…and their children spoke half in the speech of Ashdod.”",
-              where:"Nehemiah 13:24. JPS 1917" }
+              where:"Nehemiah 13:24. JPS 1917",
+              role:"bible" }
           ] },
         { id:"per-phoenicia",
           kind:"neighbor",
@@ -2640,7 +2657,8 @@ window.BORDERS = { eras:[
           anchors:[
             { orig:"וְטֹבִיָּה הָעֶבֶד הָעַמּוֹנִי וְגֶשֶׁם הָעַרְבִי",
               trans:"“…Tobiah the servant, the Ammonite, and Geshem the Arabian.”",
-              where:"Nehemiah 2:19. JPS 1917" }
+              where:"Nehemiah 2:19. JPS 1917",
+              role:"bible" }
           ],
           future:"The Tobiad inscription at ʿIraq al-Amir (reading טוביה, seen only in a photo)." }
       ],
