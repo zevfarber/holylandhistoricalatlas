@@ -47,7 +47,7 @@ const SITES = [
     ...perPeriod(1967, 2027, {name:"Herodium National Park", state:"ruin", blurb:"Excavated ruins on the summit.", basis:"General knowledge."})
   ]},
   {id:"tomb", at:[35.2426, 31.6661], side:"right", phases:[
-    ...perPeriod(-4, 2027, {name:"Herod's tomb? (contested)", state:"ruin", blurb:"A mausoleum on the north-east slope, identified as Herod's by E. Netzer in 2007; the identification is debated. Position approximate.", known:"consensus", basis:"Netzer 2007 (full citation to come)."})
+    ...perPeriod(-4, 2027, {name:"Herodium mausoleum — Herod's tomb? (contested)", state:"ruin", blurb:"A mausoleum on the north-east slope, identified as Herod's by E. Netzer in 2007; the identification is debated. Position approximate.", known:"consensus", basis:"Netzer 2007 (full citation to come)."})
   ]},
   {id:"lower", at:[35.2405, 31.6680], side:"right", phases:[
     ...perPeriod(-23, 72, {name:"Lower Herodium (palace and pool)", state:"active", blurb:"Herod's palace complex and great pool at the foot of the hill. Position approximate.", known:"consensus", basis:"Netzer's excavations (to cite)."}),

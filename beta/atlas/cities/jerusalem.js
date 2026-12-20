@@ -327,7 +327,7 @@ const SEP = [35.2296, 31.7784];       // Church of the Holy Sepulchre
 const CITY = [35.2318, 31.7768];      // the walled Old City
 const SITES = [
   {id:"cod", at:COD, side:"right", phases:[
-    {from:-1900, to:-1550, name:"Jerusalem (Rušalimum?)", state:"active", blurb:"A walled Canaanite town on the ridge above the Gihon spring."},
+    {from:-1900, to:-1550, name:"Jerusalem — Rušalimum?", state:"active", blurb:"A walled Canaanite town on the ridge above the Gihon spring."},
     {from:-1550, to:-1150, name:"Urusalim", state:"active", blurb:"The seat of Abdi-Heba, under Egyptian rule."},
     {from:-1150, to:-586,  name:"Jerusalem (City of David)", state:"active", blurb:"The old core of Judah's capital, with the Gihon spring and Hezekiah's tunnel."},
     {from:-586,  to:-332,  name:"Jerusalem (Yehud)", state:"active", blurb:"A small town on the ridge, centre of the province of Yehud."},

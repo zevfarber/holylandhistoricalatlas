@@ -131,7 +131,7 @@ const PERIOD_ANCHORS = [
 
 const SITES = [
   {id:"kheleifeh", at:[34.9803, 29.5472], side:"left", phases:[
-    ...perPeriod(-950, -550, {name:"Tell el-Kheleifeh (Elath?)", state:"active", blurb:"A fortress and caravan station, usually taken as the Bible's Elath or Ezion-geber. Its pottery runs from the 8th to the 6th century BCE.", known:"consensus", basis:"Excavations of N. Glueck (1938–40), re-dated by G. Pratico (1985, 1993; to check)."}),
+    ...perPeriod(-950, -550, {name:"Tell el-Kheleifeh — Elath? Ezion-geber?", state:"active", blurb:"A fortress and caravan station, usually taken as the Bible's Elath or Ezion-geber. Its pottery runs from the 8th to the 6th century BCE.", known:"consensus", basis:"Excavations of N. Glueck (1938–40), re-dated by G. Pratico (1985, 1993; to check)."}),
     {from:-550, to:-300, name:"Tell el-Kheleifeh (Persian period)", state:"active", blurb:"Some occupation goes on; ostraca of the 5th–4th centuries BCE. End date approximate.", known:"consensus", basis:"Pratico (1985; to check)."},
     ...perPeriod(-300, 2027, {name:"Tell el-Kheleifeh (ruin)", state:"ruin", blurb:"The low mound on today's Jordan–Israel border.", known:"consensus", basis:"The site itself."})
   ]},

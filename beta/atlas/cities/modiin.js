@@ -116,12 +116,12 @@ const PERIOD_ANCHORS = [
 
 const SITES = [
   {id:"umdan", at:[35.0080, 31.8870], side:"left", phases:[
-    {from:-200, to:-63, name:"Umm el-ʿUmdan (Hasmonean-period village)", state:"active", blurb:"A Jewish village with a public hall its excavators take to be a synagogue; one of the candidates for Modiʿin. Position approximate.", basis:"Weksler-Bdolah, Hadashot Arkheologiyot 126 (2014)."},
+    {from:-200, to:-63, name:"Umm el-ʿUmdan — Modiʿin? (Hasmonean-period village)", state:"active", see:[{city:"modiin", site:"midya", label:"al-Midya — Modiʿin?"}], seeHead:"Other candidates for Modiʿin", blurb:"A Jewish village with a public hall its excavators take to be a synagogue; one of the candidates for Modiʿin. Position approximate.", basis:"Weksler-Bdolah, Hadashot Arkheologiyot 126 (2014)."},
     {from:-63, to:135, name:"Umm el-ʿUmdan (Jewish village)", state:"active", blurb:"A synagogue of Herod's time, ritual baths, a hiding complex and a coin of the Bar Kokhba revolt.", basis:"Cathedra 109 (2003), p. 80; Hadashot Arkheologiyot 126 (2014)."},
     ...perPeriod(135, 2027, {name:"Umm el-ʿUmdan (ruin)", state:"ruin", blurb:"The ruined village, now an archaeological site in the modern city.", known:"consensus", basis:"The site itself."})
   ]},
   {id:"midya", at:[35.0420, 31.9330], side:"right", phases:[
-    ...perPeriod(-200, 135, {name:"al-Midya area (candidate for Modiʿin)", state:"active", blurb:"The modern village keeps the name; whether ancient Modiʿin stood here is debated. Position approximate.", known:"consensus", basis:"Name survival; Marcus's note to Josephus, Ant. 12.265."}),
+    ...perPeriod(-200, 135, {name:"al-Midya — Modiʿin?", state:"active", see:[{city:"modiin", site:"umdan", label:"Umm el-ʿUmdan — Modiʿin?"}], seeHead:"Other candidates for Modiʿin", blurb:"The modern village keeps the name; whether ancient Modiʿin stood here is debated. Position approximate.", known:"consensus", basis:"Name survival; Marcus's note to Josephus, Ant. 12.265."}),
     ...perPeriod(135, 1917, {name:"al-Midya (village)", state:"active", blurb:"The village that keeps the name of Modiʿin; Eusebius knows a village Modeeim near Lydda. Position approximate.", basis:"Eusebius, Onomasticon 132.16; Sandreczki (1870)."}),
     {from:1917, to:1948, name:"al-Midya (village)", state:"active", blurb:"An Arab village of 320 people in 1945.", basis:"Village Statistics 1945."},
     ...perPeriod(1948, 2027, {name:"al-Midya (village)", state:"active", blurb:"A Palestinian village: on the Jordanian side of the line in 1949–67, under Israeli rule since 1967.", basis:"General knowledge; to anchor."})

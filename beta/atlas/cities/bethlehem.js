@@ -205,7 +205,7 @@ const PERIOD_ANCHORS = [
 const MOUND = [35.2050, 31.7046];   // the old town's ridge, west of the church (consensus location of the ancient town)
 const SITES = [
   {id:"town", at:MOUND, side:"left", phases:[
-    {from:-1550, to:-1150, name:"Bit-Ninurta? (Bethlehem?)", state:"active", blurb:"A town of the land of Jerusalem, perhaps Bethlehem (contested)."},
+    {from:-1550, to:-1150, name:"Bethlehem — Bit-Ninurta?", state:"active", blurb:"A town of the land of Jerusalem, perhaps Bethlehem (contested)."},
     {from:-1150, to:-539,  name:"Bethlehem (Beit Leḥem)", state:"active", blurb:"A town of Judah on its ridge south of Jerusalem."},
     {from:-539,  to:-332,  name:"Bethlehem", state:"active", blurb:"A town of the province of Yehud."},
     {from:-332,  to:-63,   name:"Bethlehem", state:"active", blurb:"A village of Judaea."},

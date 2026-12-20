@@ -81,7 +81,7 @@ const PERIOD_ANCHORS = [
 
 const SITES = [
   {id:"tell", at:[35.2312, 31.8235], side:"left", phases:[
-    ...perPeriod(-1150, -900, {name:"Tell el-Ful (Iron Age fort; Gibeah? contested)", state:"active", blurb:"Albright's fortified building on the summit.", known:"consensus", basis:"Albright's excavations (AASOR 4, 1924; to cite) and later re-studies; the identification is debated."}),
+    ...perPeriod(-1150, -900, {name:"Tell el-Ful — Gibeah? (Iron Age fort; contested)", state:"active", blurb:"Albright's fortified building on the summit.", known:"consensus", basis:"Albright's excavations (AASOR 4, 1924; to cite) and later re-studies; the identification is debated."}),
     ...perPeriod(-900, -586, {name:"Tell el-Ful (village)", state:"active", blurb:"A small Iron Age settlement.", known:"consensus", basis:"Excavation reports of Albright and Lapp (to cite)."}),
     ...perPeriod(-330, 70, {name:"Tell el-Ful (village and fort)", state:"active", blurb:"Late Hellenistic and Early Roman settlement.", known:"consensus", basis:"Lapp's excavation report (to cite)."}),
     ...perPeriod(1948, 2027, {name:"Tell el-Ful (excavated hill)", state:"ruin", blurb:"The excavated summit.", basis:"General knowledge."})

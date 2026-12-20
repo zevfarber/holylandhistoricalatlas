@@ -35,7 +35,7 @@ const PERIOD_ANCHORS = STOPS.map(() => null);
 
 const SITES = [
   {id:"summit", at:[35.1841, 31.8338], side:"left", phases:[
-    ...perPeriod(-750, -586, {name:"Nebi Samwil (Iron Age)", state:"active", blurb:"Iron Age II remains on the summit.", known:"consensus", basis:"Magen's excavations (to cite)."}),
+    ...perPeriod(-750, -586, {name:"Nebi Samwil — Mizpah? (Iron Age)", state:"active", see:[{city:"mizpah", site:"nasbeh", label:"Tell en-Nasbeh — Mizpah? (most scholars)"}], seeHead:"Other candidates for Mizpah", blurb:"Iron Age II remains on the summit.", known:"consensus", basis:"Magen's excavations (to cite)."}),
     ...perPeriod(-500, -37, {name:"Nebi Samwil (village)", state:"active", blurb:"Persian and Hellenistic village.", known:"consensus", basis:"Magen and Dadon (to cite)."}),
     ...perPeriod(500, 1099, {name:"Tomb of Samuel (tradition)", state:"active", blurb:"Byzantine monastery of Saint Samuel; later history to anchor.", known:"consensus", basis:"Procopius, Buildings (to quote)."}),
     ...perPeriod(1099, 1187, {name:"Montjoie, abbey of Saint Samuel", state:"active", blurb:"Crusader abbey on the summit.", known:"consensus", basis:"Pringle, Churches of the Crusader Kingdom (to cite)."}),

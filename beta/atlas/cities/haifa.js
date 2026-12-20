@@ -151,7 +151,7 @@ const PERIOD_ANCHORS = [
 const SITES = [
   {id:"shikmona", at:[34.9553, 32.8249], side:"left", phases:[
     {from:-1500, to:-332, name:"Tel Shikmona (Tell es-Samak)", state:"active", blurb:"A town on the cape from the Late Bronze Age; purple-dye workshops from about 1100 to 600 BCE.", basis:"Shalvi et al., PLoS ONE (2025), p. 4, on J. Elgavish's excavations (1963–77)."},
-    {from:-332, to:640, name:"Tel Shikmona (Sycaminum? Porphyreon?)", state:"active", blurb:"A town with a large Byzantine quarter and mosaics around the mound. Which ancient name belongs to it is disputed.", basis:"Josephus, Ant. 13.332 with Marcus's note; Shalvi et al. (2025); Eisenberg (2021)."},
+    {from:-332, to:640, name:"Tel Shikmona — Sycaminum? Porphyreon?", state:"active", blurb:"A town with a large Byzantine quarter and mosaics around the mound. Which ancient name belongs to it is disputed.", basis:"Josephus, Ant. 13.332 with Marcus's note; Shalvi et al. (2025); Eisenberg (2021)."},
     ...perPeriod(640, 2027, {name:"Tel Shikmona (ruin)", state:"ruin", blurb:"The abandoned mound by the shore.", basis:"Survey of Western Palestine, Memoirs I (1881), p. 289: ruins at ‘Tell es Semak’."})
   ]},
   {id:"old", at:[34.9875, 32.8281], side:"right", phases:[

@@ -38,7 +38,7 @@ const SITES = [
     ...perPeriod(1948, 2027, {name:"Zarʿīn (emptied 1948)", state:"ruin", blurb:"The village's houses were levelled; the mound is an archaeological site.", known:"consensus", basis:"Still being researched."})
   ]},
   {id:"harod", at:[35.34932, 32.54813], side:"right", phases:[
-    ...perPeriod(-1150, -332, {name:"Spring of Harod (by tradition)", state:"active", blurb:"The spring where Judges 7 sets Gideon's camp.", known:"consensus", basis:"The identification is traditional (to cite)."}),
+    ...perPeriod(-1150, -332, {name:"ʿAyn Jālūt — Spring of Harod? (by tradition)", state:"active", blurb:"The spring where Judges 7 sets Gideon's camp.", known:"consensus", basis:"The identification is traditional (to cite)."}),
     ...perPeriod(636, 1948, {name:"ʿAyn Jālūt", state:"active", blurb:"The spring at the mountain's foot, scene of the battle of 1260.", known:"consensus", basis:"Arabic sources on the battle (to cite)."}),
     ...perPeriod(1949, 2027, {name:"Maʿayan Harod", state:"active", blurb:"The spring, now a national park.", known:"general", basis:"The park today."})
   ]},
