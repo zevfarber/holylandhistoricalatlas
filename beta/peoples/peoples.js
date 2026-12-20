@@ -129,7 +129,7 @@ window.PEOPLES = [
   presence:[[-1250,0],[-1208,0.35],[-1000,0.6],[-850,1],[-732,0.9],[-720,0.5],[-586,0.25],[-450,0.08],[-400,0]],
   nameLives:{ from:-450, to:-300, label:"“Israel” lives on as the name Jews and Samaritans each use for themselves, to this day" },
   phases:[{from:-1208, to:-930, label:"Israel"},{from:-930, to:-720, label:"Israel (north) and Judah (south)"}],
-  ending:{ type:"merged", label:"Did not end: continues as two peoples, Judeans → Jews and Samaritans" },
+  ending:{ type:"continues", label:"Did not end: Judeans → Jews and Samaritans" },
   q:{
     came:{ status:"anchor",
       text:"First named about 1208 BCE, among the peoples Pharaoh Merneptah claims to have beaten in Canaan. Where they came from is one of the most argued questions in the field: most archaeologists today see the early hill villages as growing largely out of the land's own population (see Canaanites), others give more weight to groups coming in from the east and south. The views are still to quote here.",
@@ -838,7 +838,7 @@ window.PEOPLES = [
   domain:[-900, 2030],
   presence:[[-860,0],[-720,0.15],[-430,0.25],[-100,0.28],[600,0.3],[640,0.5],[900,0.75],[1300,0.95],[1900,1],[2026,1]],
   phases:[{from:-860, to:634, label:"Arabs at the edges"},{from:634, to:2030, label:"Arabic becomes the land's language"}],
-  ending:{type:"continues", label:"Still here"},
+  ending:{type:"here", label:"Still here"},
   q:{
     came:{ status:"anchor",
       text:"Not in one movement. Assyria's king Sargon II says he settled defeated “faraway Arabs” in Samaria about 716 BCE: the earliest record of Arabs living inside the land. In the 400s BCE “Geshem the Arabian” and “the Arabians” stand among Jerusalem's neighbours. The Nabataeans, whom Greek writers call Arabs, have their own line on this page. Arab armies take the land in 634–640 CE. How many people came with them and after them, and how much of the later Arab population descends from the people already here who took up Arabic, are open questions: each view will be given in its holders' own words once they are gathered.",
