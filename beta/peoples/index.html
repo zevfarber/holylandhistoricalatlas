@@ -114,7 +114,7 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 
 <div class="panel">
   <p><b>Beta, and on its own for now.</b> This page tries out how the atlas will trace a people through time. It is not on the map yet: once the shape is right, it will be joined to the map the way the cities and the borders were.</p>
-  <p>Worked through so far: the <b>Canaanites / Amorites</b>, <b>Hurrians</b>, <b>Philistines</b>, <b>Edomites / Idumeans</b>, <b>Moabites</b>, <b>Ammonites</b>, <b>Phoenicians (coastal Canaanites)</b> and <b>Nabataeans</b> (ancient), and the <b>Circassians</b> (modern). Most are a first pass from sources already on the atlas and from published editions; every open point is listed under “still to do” for that people. The Greeks and the Druze are being researched.</p>
+  <p>Worked through so far: the <b>Canaanites / Amorites</b>, <b>Hurrians</b>, <b>Israelites</b> (one line that becomes two: <b>Judeans → Jews</b> and <b>Samaritans</b>), <b>Amalekites</b>, <b>Midianites / Kenites</b>, <b>Philistines</b>, <b>Edomites / Idumeans</b>, <b>Moabites</b>, <b>Ammonites</b>, <b>Phoenicians (coastal Canaanites)</b> and <b>Nabataeans</b> (ancient), first frames for the <b>Arabs</b> and the <b>Druze</b>, and the <b>Circassians</b> (modern). Most are a first pass from sources already on the atlas and from published editions; every open point is listed under “still to do” for that people. The Greeks are being researched.</p>
   <p><b>How to read the bands.</b> A band shows how clearly our sources show a people as a <i>distinct group</i> in the land, not how many they were. Short of an expulsion, peoples rarely end on a date: they thin out, mix and change names, so the band fades. A dotted line after a band means the <i>name</i> lived on after the people.</p>
 </div>
 
@@ -148,7 +148,7 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 </footer>
 </div>
 
-<script src="peoples.js?v=25"></script>
+<script src="peoples.js?v=26"></script>
 <script>
 (function(){
 "use strict";
@@ -174,7 +174,7 @@ const STATUS = {
   story:    ["none","Legend · where the stories place them"]
 };
 const chip = st => { const s = STATUS[st]; return s ? `<span class="chip ${s[0]}">${s[1]}</span>` : ""; };
-const ENDS = { merged:"Merged", expelled:"Expelled", left:"Left", here:"Still here", unknown:"End unknown" };
+const ENDS = { merged:"Merged", expelled:"Expelled", left:"Left", here:"Still here", unknown:"End unknown", continues:"Continues as two peoples" };
 
 /* ---------- the method ---------- */
 const METHOD = [
@@ -227,6 +227,27 @@ function marker(svg, ev, x, y, r){
   return el("circle", {cx:x, cy:y, r:r-.5, fill:ev.kind === "arrive" ? "#2c2924" : "#fff", stroke:"#2c2924", "stroke-width":1.6}, svg);
 }
 
+function link(svg, x, y0, y1, color, w){
+  return el("path", {d:`M${x} ${y0} C${x} ${(y0 + y1) / 2} ${x} ${y1} ${x + 16} ${y1}`, fill:"none", stroke:color, "stroke-width":w, "stroke-linecap":"round", opacity:.75, "pointer-events":"none"}, svg);
+}
+// One people that becomes two: parent and children as lanes on one time line.
+function familyChart(p, host){
+  const kids = p.splits.map(sp => ({sp, c:P.find(q => q.id === sp.id)})).filter(k => k.c); if (!kids.length) return;
+  const lanes = [p].concat(kids.map(k => k.c)), LH = 40, top = 10, Hh = top + lanes.length * LH + 26;
+  const svg = el("svg", {viewBox:`0 0 1000 ${Hh}`, role:"img", "aria-label":p.name + " and the peoples that grew out of it"}, host), defs = el("defs", {}, svg);
+  const D0 = p.domain[0], D1 = 2030, L = 150, R = 980, X = t => L + (t - D0) / (D1 - D0) * (R - L);
+  axis(svg, X, D0, D1, top + lanes.length * LH + 4, 500, top);
+  lanes.forEach((q, i) => {
+    const y = top + i * LH, g = el("g", {class:"row"}, svg);
+    g.addEventListener("click", () => document.getElementById(q.id).scrollIntoView({behavior:"smooth"}));
+    el("rect", {x:0, y, width:1000, height:LH, fill:"transparent"}, g);
+    const t = el("text", {x:L - 10, y:y + LH/2 + 4, "text-anchor":"end", "font-size":13.5, "font-weight":600, fill:"#2c2924", class:"rlab"}, g); t.textContent = q.name;
+    drawBand(g, defs, q, X, D0, D1, y + 9, LH - 18);
+    (q.events || []).filter(e => e.kind === "removal").forEach(e => marker(g, e, X(e.y), y + LH/2, 4));
+  });
+  kids.forEach((k, i) => link(svg, X(k.sp.y), top + LH/2, top + (i + 1) * LH + LH/2, k.c.color, 3.5));
+}
+
 /* ---------- overview ---------- */
 (function overview(){
   const svg = $("ov"), defs = el("defs", {}, svg);
@@ -243,6 +264,9 @@ function marker(svg, ev, x, y, r){
     (p.events || []).filter(e => e.kind === "removal").forEach(e => marker(g, e, X(e.y), y + RH/2, 4));
     const tt = el("title", {}, g); tt.textContent = p.name + ": " + p.ending.label;
   });
+  // a people that grows out of another: a curved link from the parent's row down to the child's, in the child's colour
+  P.forEach((p, i) => { if (!p.from) return; const k = P.findIndex(q => q.id === p.from.id); if (k < 0) return;
+    link(svg, X(p.from.y), top + k * RH + RH/2, top + i * RH + RH/2, p.color, 3); });
   NEXT.forEach((n, j) => {
     const y = top + (P.length + j) * RH;
     const t = el("text", {x:L - 10, y:y + RH/2 + 4, "text-anchor":"end", "font-size":13.5, fill:"#9a9080"}, svg); t.textContent = n.name;
@@ -318,6 +342,7 @@ function render(p){
     <div><span class="chip">${esc(p.era)}</span> ${p.basis === "bible" ? '<span class="chip anc">Known only from the Bible</span> ' : ""}<span class="chip end">${esc(ENDS[p.ending.type] || "")}</span> <span style="font-size:13px;color:var(--ink-soft)">${esc(p.ending.label)}</span></div>
     <p class="lede">${esc(p.lede)}</p>
     <div class="band"><div class="bh"></div><div class="evbox"></div></div>
+    ${p.splits ? '<div class="band fam"><div class="famh" style="font-size:13px;color:var(--ink-soft);margin:0 0 4px">One people, two lines. The split is gradual; the curves only mark roughly where each line begins.</div><div class="fh"></div></div>' : ""}${p.from ? `<p style="font-size:13.5px;color:var(--ink-soft);margin:6px 0 0">Grows out of the <a href="#${esc(p.from.id)}">${esc((P.find(q => q.id === p.from.id) || {}).name || "")}</a>.</p>` : ""}
     <div class="grid2">
       <div class="q"><div class="qh"><h3>1 · When did they come?</h3>${chip(p.q.came.status)}</div><p>${esc(p.q.came.text)}</p>${anchorsBlock(p.q.came.anchors, true)}</div>
       <div class="q"><div class="qh"><h3>2 · What did they call themselves?</h3></div>${namesHTML(p)}</div>
@@ -330,6 +355,7 @@ function render(p){
     ${p.todo && p.todo.length ? `<div class="todo"><b>Still to do</b><ul>${p.todo.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}`;
   $("peoples").appendChild(s);
   bandChart(p, s.querySelector(".bh"), s.querySelector(".evbox"));
+  if (p.splits) familyChart(p, s.querySelector(".fh"));
   setupMap(p, s);
 }
 

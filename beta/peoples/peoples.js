@@ -123,6 +123,194 @@ window.PEOPLES = [
   todo:["The other Hurrian and Indo-Aryan ruler names in the Amarna letters, each with its reference.","The full Cell 2020 study: which sites and which centuries carry the rising north-eastern share, and what the Iron Age samples show.","Other ancient-DNA studies of the land's Bronze Age (for example the Megiddo burials) and of the Iron Age.","Finds counted as Hurrian or northern in the land (pottery, seals, the Taanach and Shechem tablets' names).","Horites: quote each reading in its holders' own words.","Egyptian wording of Ḫurru in Merneptah's stele; Papyrus Anastasi I."] },
 
 /* ======================================================================= */
+{ id:"israelites", name:"Israelites", era:"Iron Age", color:"#4a6fa5", splits:[{id:"jews", y:-900},{id:"samaritans", y:-720}],
+  lede:"The people of the hill country in the Iron Age, in two kingdoms: Israel in the north, with its capital at Samaria, and Judah in the south, at Jerusalem. “Israel” is first written by an Egyptian scribe about 1208 BCE, and then by Moab, Aram and Assyria. Two peoples grow out of this one. The north, after Assyria's conquest, becomes the Samaritans; Judah becomes the Judeans and then the Jews. Both go on calling themselves Israel to this day, while outsiders stop using the name.",
+  domain:[-1300, -300],
+  presence:[[-1250,0],[-1208,0.35],[-1000,0.6],[-850,1],[-732,0.9],[-720,0.5],[-586,0.25],[-450,0.08],[-400,0]],
+  nameLives:{ from:-450, to:-300, label:"“Israel” lives on as the name Jews and Samaritans each use for themselves, to this day" },
+  phases:[{from:-1208, to:-930, label:"Israel"},{from:-930, to:-720, label:"Israel (north) and Judah (south)"}],
+  ending:{ type:"merged", label:"Did not end: continues as two peoples, Judeans → Jews and Samaritans" },
+  q:{
+    came:{ status:"anchor",
+      text:"First named about 1208 BCE, among the peoples Pharaoh Merneptah claims to have beaten in Canaan. Where they came from is one of the most argued questions in the field: most archaeologists today see the early hill villages as growing largely out of the land's own population (see Canaanites), others give more weight to groups coming in from the east and south. The views are still to quote here.",
+      anchors:[
+        { orig:"Israel", trans:"“Israel is desolated, his seed is not.”", where:"Merneptah's Hymn of Victory (the “Israel stele”, Cairo JE 34025), c. 1208 BCE. Breasted, Ancient Records of Egypt III (1906), §617", check:"Egyptian wording not yet seen; translation only" }
+      ] },
+    names:{
+      own:{ status:"thin", text:"Israel, and “children of Israel”, throughout the books their descendants wrote and kept. An inscription of their own from the time of the kingdoms that uses the name has not been found by us yet; the oldest uses on stone are their neighbours'.",
+        anchors:[] },
+      others:[
+        { n:"Israel", orig:"ישראל", by:"Mesha, king of Moab, c. 840 BCE", status:"anchor",
+          anchor:{ orig:"עמרי·מלך·ישראל·ויענו·את·מאב·ימן·רבן", trans:"“Omri, king of Israel, he afflicted Moab many days.”", where:"Mesha Stele, lines 4–5 (Louvre AO 5066), c. 840 BCE. Cooke, North-Semitic Inscriptions (1903), no. 1" } },
+        { n:"the Israelite", orig:"KUR.sir-ʾa-la-a-a", by:"Shalmaneser III of Assyria, 853 BCE", status:"anchor",
+          anchor:{ orig:"ᵐa-ḫa-ab-bu KUR.sir-ʾa-la-a-a", trans:"“Ahab the Israelite.”", where:"Kurkh Monolith of Shalmaneser III, col. ii 91–92, 853 BCE. RIMA 3 A.0.102.2 (Grayson)" } },
+        { n:"House of Omri", orig:"KUR.ḫu-um-ri-i", by:"Assyrian kings, for the northern kingdom", status:"anchor",
+          anchor:{ orig:"KUR.ḫu-um-ri-i", trans:"“(Bīt-)Ḫumri”: Israel named after Omri's house.", where:"Calah slab of Adad-nirari III, line 12, c. 800 BCE. RIMA 3 A.0.104.8" } },
+        { n:"king of Israel", orig:"מלך ישראל", by:"an Aramaean king (Tel Dan stele)", status:"anchor",
+          anchor:{ orig:"מלך ישראל … ביתדוד", trans:"An Aramaean king claims to have killed a “king of Israel” and a king of the “House of David”.", where:"Tel Dan Stele, lines 8–9 (Israel Museum), c. 840–800 BCE", check:"seen only in secondary transcriptions; reading “House of David” is the majority view" } }
+      ] },
+    where:{ status:"anchor",
+      text:"The central hill country, the Jezreel valley, Galilee and Gilead (the kingdom of Israel), and the southern hills around Jerusalem and Hebron (Judah). The borders moved with every war; the main map shows them period by period." },
+    population:[
+      { y:-750, label:"8th century BCE", value:"Estimates exist; not yet checked", status:"none", how:"", source:"M. Broshi and I. Finkelstein, BASOR 287 (1992), count built-up areas of sites for Israel and Judah; the figures are to be read at the source before they are shown" },
+      { y:-720, label:"c. 720 BCE", value:"27,290 deported from Samaria", status:"ancient", how:"The Assyrian king's own figure for the people he carried off; copies of the text differ (27,280; one perhaps 47,280).", source:"Sargon II 7 (Khorsabad), lines 23–24 (RINAP 2)" }
+    ],
+    ending:{ status:"anchor",
+      text:"The people did not end; the kingdom of the north did. Assyria took Galilee and Gilead in 732 BCE and Samaria about 720, carried off part of the population, and settled people from elsewhere in their place. Those who stayed, and those brought in, are the beginning of the Samaritans' story. Judah lasted until Babylon destroyed Jerusalem in 586 BCE, and its people are the Judeans of the next entry.",
+      anchors:[
+        { orig:"URU.sa-me-ri-na al-me ak-šud … 27 LIM 2 ME 90 UN.MEŠ a-šib ŠÀ-šú áš-lu-la", trans:"“I surrounded (and) conquered the city Samaria. I carried off as booty 27,290 of its inhabitants … and allowed the remainder to practice their (normal) occupations.”", where:"Sargon II 7 (Khorsabad), lines 23–24 (RINAP 2)" },
+        { orig:"וַיֶּגֶל אֶת־יִשְׂרָאֵל אַשּׁוּרָה", trans:"“…and carried Israel away unto Assyria.”", where:"2 Kings 17:6 (JPS 1917): the Judean account" }
+      ], views:[] }
+  },
+  events:[
+    { y:-1208, label:"“Israel” on Merneptah's stele", kind:"arrive", status:"anchor", text:"The first mention of the name. Not an arrival: only the first time anyone wrote it down." },
+    { y:-853, label:"“Ahab the Israelite” at Qarqar", kind:"event", status:"anchor", text:"Shalmaneser III lists Ahab among the kings who fought him." },
+    { y:-732, label:"Galilee and Gilead taken; people deported", kind:"removal", map:"dep732", status:"anchor", text:"Tiglath-pileser III. A removal stop on the main map." },
+    { y:-720, label:"Samaria falls; Israel deported, others brought in", kind:"removal", map:"dep720", status:"anchor", text:"Sargon II. A removal stop on the main map, with the Assyrian and the biblical accounts side by side." }
+  ],
+  places:[
+    { label:"c. 850 BCE", y:-850, status:"anchor", note:"The two kingdoms: Israel in the north, Judah in the south. Edges are approximate; the main map draws them period by period.",
+      areas:[[[35.0,32.0],[35.5,31.95],[35.6,32.3],[35.95,32.2],[36.0,32.75],[35.7,33.25],[35.3,33.1],[35.15,32.75],[35.0,32.45]],[[34.9,31.85],[35.45,31.85],[35.45,31.35],[35.2,31.2],[34.85,31.3],[34.8,31.6]]],
+      towns:[["Samaria",[35.19,32.276]],["Shechem",[35.282,32.213]],["Jerusalem",[35.235,31.775]],["Hebron",[35.099,31.531]],["Dan",[35.652,33.249]]] }
+  ],
+  related:[{ t:"Main map: Israel and Judah, c. 800 BCE", href:"../merged/#iron" },{ t:"Judeans → Jews, on this page", href:"#jews" },{ t:"Samaritans, on this page", href:"#samaritans" }],
+  todo:["Where the Israelites came from: quote each view in its holders' own words.","An inscription of their own using “Israel”: keep looking.","Population estimates for Israel and Judah (Broshi and Finkelstein 1992): read and cite.","The split into two kingdoms (c. 930 BCE in the Bible's chronology): what outside evidence there is for when Judah stands on its own.","Egyptian wording of the Merneptah line."] },
+
+/* ======================================================================= */
+{ id:"jews", name:"Judeans → Jews", era:"Iron Age → today", color:"#2f5597", from:{id:"israelites", y:-900},
+  lede:"One people under a name that changes its meaning. First the people of the kingdom of Judah; then, under Persia, Greece and Rome, the Yehudim or Ioudaioi, “Judeans”, at home and abroad; and, by stages, “Jews”: a people known by its law and worship wherever it lives, no longer by a homeland district. The change is like Edomites becoming Idumeans: the same people, a new name in new mouths. Where to put the turn is argued. The default here is the editor's: fuzzily after the Bar Kokhba revolt (135 CE), when Judea itself was emptied of them and even its name was changed. Among themselves they kept the older name too: Israel. They are still here.",
+  domain:[-1000, 2030],
+  presence:[[-950,0],[-850,0.55],[-701,0.9],[-586,0.55],[-450,0.65],[-160,0.9],[1,1],[70,0.85],[135,0.6],[400,0.5],[640,0.4],[1100,0.25],[1800,0.28],[1882,0.4],[1948,0.9],[2026,1]],
+  phases:[{from:-900, to:-586, label:"Judah"},{from:-539, to:135, label:"Yehudim · Ioudaioi (Judeans)"},{from:135, to:2030, label:"Jews"}],
+  ending:{ type:"here", label:"Still here" },
+  q:{
+    came:{ status:"anchor",
+      text:"Not an arrival but a branching: Judah is the southern of the two Israelite kingdoms. Outside the Bible it is first named in the 9th–8th centuries BCE, by Aram and by Assyria.",
+      anchors:[
+        { orig:"ù ᵐḫa-za-qi-a-ú KUR.ia-ú-da-a-a ša la ik-nu-šú a-na ni-ri-ia", trans:"“Moreover, as for Hezekiah of the land Judah, who had not submitted to my yoke…”", where:"Annals of Sennacherib (Taylor Prism, British Museum 91032), col. iii 18–19, 701 BCE. RINAP 3/1 Sennacherib 22 (Grayson & Novotny)" }
+      ] },
+    names:{
+      own:{ status:"anchor", text:"Yehudi, Yehudim: at first “a man of Judah”, and already in the Persian period a name carried by people of other tribes and far from Judah (Mordecai, “a Yehudi” in Susa, is of Benjamin). Beside it, always, Israel: on the coins of Bar Kokhba, “Simeon, prince of Israel”, and in the Mishnah, “all Israel”.",
+        anchors:[
+          { orig:"וָאֶשְׁאָלֵם עַל־הַיְּהוּדִים הַפְּלֵיטָה אֲשֶׁר־נִשְׁאֲרוּ מִן־הַשֶּׁבִי", trans:"“…and I asked them concerning the Jews that had escaped, that were left of the captivity.”", where:"Nehemiah 1:2 (JPS 1917), 5th century BCE. JPS 1917 writes “Jews”; a recent JPS edition writes “Jews” here and “Judean” in Jeremiah 34:9: the translators' choice is the whole question" },
+          { orig:"אִישׁ יְהוּדִי הָיָה בְּשׁוּשַׁן הַבִּירָה וּשְׁמוֹ מׇרְדֳּכַי … אִישׁ יְמִינִי", trans:"“There was a certain Jew in Shushan the castle, whose name was Mordecai … a Benjamite.”", where:"Esther 2:5 (JPS 1917)" },
+          { orig:"כָּל יִשְׂרָאֵל יֵשׁ לָהֶם חֵלֶק לָעוֹלָם הַבָּא", trans:"“All Israel have a share in the world to come.” (our translation)", where:"Mishnah Sanhedrin 10:1, c. 200 CE (text as on Sefaria)" }
+        ] },
+      others:[
+        { n:"of the land Judah", orig:"KUR.ia-ú-da-a-a", by:"Assyrian kings", status:"anchor", see:"came" },
+        { n:"Yehud (the province)", orig:"יהוד", by:"the Persian administration", status:"anchor",
+          anchor:{ orig:"אל מראן בגוהי פחת יהוד", trans:"“To our lord Bagohi, governor of Judah.”", where:"Elephantine papyrus, letter to Bagohi, line 1, 407 BCE. Cowley, Aramaic Papyri (1923), no. 30 (= TAD A4.7). Written by Judeans living in Egypt" } },
+        { n:"Ioudaioi", orig:"Ἰουδαῖοι", by:"Greek writers and Greek-speaking Jews", status:"consensus" },
+        { n:"Iudaea (the province)", orig:"IVDAEA", by:"Rome", status:"anchor",
+          anchor:{ orig:"[PO]NTIVS PILATVS [PRAEF]ECTVS IVDA[EA]E", trans:"“Pontius Pilate, prefect of Judaea.”", where:"Pilate stone from Caesarea (Israel Museum, IAA 1961-529), c. 26–36 CE. CIIP II 1277. Brackets = restored" } },
+        { n:"Yahūd", orig:"يهود", by:"Arabic", status:"consensus" }
+      ] },
+    where:{ status:"anchor",
+      text:"Judah, then the small Persian province of Yehud around Jerusalem; under the Hasmoneans and Herod, Judea, Galilee, Perea and beyond; after 135 CE mainly Galilee and the Golan, with communities in the south and in the coastal cities; small communities through the Middle Ages and Ottoman centuries (Jerusalem, Safed, Tiberias, Hebron, Gaza and villages); and from the 1880s the new immigration that leads to the State of Israel. The medieval and modern maps are still to draw; each city on the main map already carries its own Jewish history." },
+    population:[
+      { y:135, label:"132–135 CE", value:"“985 villages razed … 580,000 men slain”", status:"ancient", how:"A Roman senator's figures for the losses of the Bar Kokhba war, written about a century later. Evidence of scale as Romans saw it, not a count.", source:"Cassius Dio 69.14.1, in Xiphilinus' epitome; translation Cary (Loeb)" },
+      { y:1900, label:"Ottoman and Mandate censuses", value:"To add", status:"none", how:"", source:"The censuses of 1922, 1931 and the Ottoman registers, read at the source" }
+    ],
+    ending:{ status:"anchor",
+      text:"They did not end, and never left entirely, but they were removed from parts of the land again and again, and each removal is a stop on the main map: Babylon's exile of 586 BCE (with people left in the land), the destruction of 70 CE, the emptying of Judea and the ban on Jerusalem after 135, the expulsions from Jerusalem in the 7th century, the Crusader conquest, and in modern times Hebron and Gaza in 1929 and the places lost in 1948.",
+      anchors:[
+        { orig:"τὸ πᾶν ἔθνος ἐξ ἐκείνου καὶ τῆς περὶ τὰ Ἱεροσόλυμα γῆς πάμπαν ἐπιβαίνειν εἴργεται", trans:"“The whole nation was prohibited from this time on … from ever going up to the country about Jerusalem.”", where:"Eusebius, Church History 4.6.3 (c. 313 CE); translation McGiffert" },
+        { orig:"וְהָעָם הַנִּשְׁאָר בְּאֶרֶץ יְהוּדָה … וַיַּפְקֵד עֲלֵיהֶם אֶת־גְּדַלְיָהוּ", trans:"“And as for the people that were left in the land of Judah … even over them he made Gedaliah … governor.”", where:"2 Kings 25:22 (JPS 1917): after 586 BCE, not everyone was taken" }
+      ],
+      views:[
+        { who:"When does “Judean” become “Jew”? One view (S. Mason, 2007)", says:"Ioudaios means “Judean”, a member of a people with a homeland, all through antiquity; “Jew” as a religious name comes only later.", status:"to quote" },
+        { who:"Another view (S. J. D. Cohen, The Beginnings of Jewishness, 1999)", says:"The turn begins in Hasmonean times, when outsiders could join the Judeans by taking on their laws: from then on the name can mean a way of life as well as a birthplace.", status:"to quote" },
+        { who:"The default on this page (the editor's call)", says:"Fuzzily after 135 CE. Once Judea was emptied and renamed, the name no longer pointed to a district people lived in; it pointed to the people. The band does not break: it is one people throughout.", status:"consensus" }
+      ] }
+  },
+  events:[
+    { y:-701, label:"Sennacherib names “Hezekiah of the land Judah”", kind:"event", status:"anchor", text:"The Assyrian campaign against Judah; Lachish destroyed and its people carried off (see Lachish on the main map)." },
+    { y:-586, label:"Jerusalem destroyed; exile to Babylon", kind:"removal", map:"bab586", status:"anchor", text:"A removal stop on Jerusalem's own time line. Part of the people is deported, part stays in the land under Gedaliah." },
+    { y:-407, label:"The province of Yehud", kind:"event", status:"anchor", text:"Judeans in Egypt write “to our lord Bagohi, governor of Judah”." },
+    { y:70, label:"Jerusalem and the Temple destroyed", kind:"removal", map:"dep70", status:"anchor", text:"A removal stop on the main map." },
+    { y:135, label:"After Bar Kokhba: Judea emptied, Jerusalem barred", kind:"removal", map:"dep135", status:"anchor", text:"A removal stop on the main map. From about here this page says “Jews”." },
+    { y:630, label:"Heraclius expels the Jews from Jerusalem", kind:"removal", map:"dep630", status:"anchor", text:"A removal stop on the main map." },
+    { y:1929, label:"Hebron and Gaza: the Jewish communities leave", kind:"removal", map:"dep1929", status:"anchor", text:"A removal stop on the main map, with each side's account." },
+    { y:1948, label:"State of Israel; Jewish places lost in the war", kind:"removal", map:"dep1948b", status:"anchor", text:"The Jewish Quarter of Jerusalem, the Etzion bloc and other places: a removal stop on the main map, beside the far larger Arab displacement of the same war." }
+  ],
+  places:[
+    { label:"c. 700 BCE", y:-700, status:"anchor", note:"The kingdom of Judah.",
+      areas:[[[34.9,31.85],[35.45,31.85],[35.45,31.35],[35.2,31.2],[34.85,31.3],[34.8,31.6]]],
+      towns:[["Jerusalem",[35.235,31.775]],["Lachish",[34.848,31.565]],["Hebron",[35.099,31.531]]] },
+    { label:"c. 1 CE", y:1, status:"consensus", note:"Judea, Galilee and Perea east of the Jordan: where most of the people lived in Herod's time. Samaritans lived between Judea and Galilee, and Greeks in the cities.",
+      areas:[[[34.85,32.05],[35.5,32.05],[35.5,31.3],[35.1,31.2],[34.8,31.4]],[[35.15,32.6],[35.65,32.6],[35.65,33.1],[35.2,33.1]],[[35.6,31.5],[35.85,31.5],[35.85,32.3],[35.6,32.3]]],
+      towns:[["Jerusalem",[35.235,31.775]],["Sepphoris",[35.279,32.753]],["Tiberias",[35.54,32.79]],["Jericho",[35.444,31.871]]] },
+    { label:"c. 400 CE", y:400, status:"consensus", note:"After 135 CE: Galilee and the Golan, where the Mishnah and the Jerusalem Talmud were made. Faint: the villages of the far south of the Judean hills (Susya, Eshtemoa) and En-gedi.",
+      areas:[[[35.15,32.6],[35.9,32.7],[35.9,33.15],[35.2,33.1]],[[34.9,31.5],[35.45,31.5],[35.4,31.3],[34.95,31.3]]],
+      faintAreas:[1],
+      towns:[["Tiberias",[35.54,32.79]],["Sepphoris",[35.279,32.753]],["Susya",[35.112,31.406]]] }
+  ],
+  related:[{ t:"Main map: after the Bar Kokhba revolt (removal stop)", href:"../merged/#dep135" },{ t:"Israelites, on this page", href:"#israelites" }],
+  todo:["Medieval, Ottoman and modern snapshots of where Jews lived, and the census figures.","Quote Mason, Cohen and others on “Judean” and “Jew” in their own words.","Bar Kokhba's coins (“Simeon, prince of Israel”; “year one of the redemption of Israel”): cite a coin by catalogue number with the Hebrew legend.","The groups within: Rabbanites and Karaites; Ashkenazi, Sephardi, Mizrahi, Yemenite, Ethiopian, Russian. Each to be shown at the finer level.","Greek and Arabic uses of the name: anchors."] },
+
+/* ======================================================================= */
+{ id:"samaritans", name:"Samaritans", era:"After 720 BCE → today", color:"#2a8a8a", from:{id:"israelites", y:-720},
+  lede:"The Israelites of the north after the kingdom fell: the people of the hills around Shechem, whose holy place is Mount Gerizim. They call themselves Israel, and “keepers”. Their beginning is told in opposite ways by Jewish and Samaritan tradition. Read apart from that quarrel, the evidence points to the northern Israelites who stayed on the land, joined over time by the people Assyria settled among them. They were once many; they are still here, a small community.",
+  domain:[-800, 2030],
+  presence:[[-720,0],[-650,0.3],[-450,0.7],[-330,0.85],[-111,0.8],[100,0.8],[400,0.85],[484,0.7],[529,0.4],[640,0.3],[1300,0.15],[1900,0.08],[2026,0.1]],
+  phases:[{from:-720, to:-200, label:"Israelites of Samaria"},{from:-200, to:2030, label:"Samaritans · “Israelites of Mount Gerizim”"}],
+  ending:{ type:"here", label:"Still here, on Mount Gerizim and in Holon" },
+  q:{
+    came:{ status:"anchor",
+      text:"They did not come; most of their forebears stayed. The Assyrian king's own inscriptions say he carried off 27,290 people from Samaria, left the rest to their work, and settled people from other conquered lands there. Deportation fell mostly on the elite and the craftsmen of the cities. I. Koch, an archaeologist of the period, sums up the outcome: the native and the imported populations merged, and by Hellenistic times a Samaritan identity had formed. The two religious traditions each tell only half of this: see “How did they end?” for each in its own words.",
+      anchors:[
+        { orig:"“…the native and imported populations eventually merged…”", trans:"…and by the Hellenistic period a new, Samaritan, social identity developed. Deportees can be seen at Tel Hadid and Gezer, where cuneiform tablets of these years bear Mesopotamian names.", where:"I. Koch, “Assyrian Deportation and Resettlement: The Story of Samaria”, TheTorah.com (8 Aug. 2019); he cites G. Knoppers, Jews and Samaritans (2013), and Y. Levin (2013) on Samaritan origins", kind:"science" },
+        { orig:"URU.sa-me-ri-na al-me ak-šud … 27 LIM 2 ME 90 UN.MEŠ a-šib ŠÀ-šú áš-lu-la", trans:"“I surrounded (and) conquered the city Samaria. I carried off as booty 27,290 of its inhabitants … and allowed the remainder to practice their (normal) occupations.”", where:"Sargon II 7 (Khorsabad), lines 23–24 (RINAP 2)" },
+        { orig:"Tamudu, Ibādidi, Marsīmani, Ḫayappa", trans:"“(As for) the Tamudu, [I]bādidi, Marsīma[ni], (and) Ḫayappa (tribes), faraway Arabs … I deported the remainder of them, and (re)settled (them) in the city Samaria.”", where:"Sargon II 1 (Khorsabad Annals), lines 120–123 (RINAP 2)" }
+      ] },
+    names:{
+      own:{ status:"anchor", text:"Israelites. On the Greek island of Delos, about 200 BCE, a community far from home describes itself as Israelites who send their offerings to holy Mount Gerizim. Also Shamerim, “keepers” (of the Torah), which they set against the outsiders' “Shomronim”, people of Samaria (their wording still to quote).",
+        anchors:[{ orig:"[οἱ ἐν Δήλῳ] Ἰσραηλῖται οἱ ἀπαρχόμενοι εἰς ἱερὸν ἅγιον Ἀργαριζεὶν", trans:"“[The] Israelites [on Delos] who make offerings to holy, sacred Argarizein (Mount Gerizim).” (our translation)", where:"Honorific inscription from Delos, c. 250–175 BCE. IJO I Ach 66 = SEG 32.810; Greek as given by P. Harland, Associations in the Greco-Roman World, no. 222a. Brackets = restored" }] },
+      others:[
+        { n:"Samaritans (people of Samaria)", orig:"הַשֹּׁמְרֹנִים", by:"the Bible, once", status:"anchor",
+          anchor:{ orig:"בְּבֵית הַבָּמוֹת אֲשֶׁר עָשׂוּ הַשֹּׁמְרֹנִים", trans:"“…in the houses of the high places which the Samaritans had made.”", where:"2 Kings 17:29 (JPS 1917). Here the word means the earlier people of Samaria" } },
+        { n:"Cutheans", orig:"Χουθαῖοι · כותים", by:"Josephus and the rabbis: “people from Cuthah”, a name that denies they are Israel", status:"consensus" },
+        { n:"Samareitai", orig:"Σαμαρεῖται", by:"Greek and Byzantine writers", status:"anchor", see:"main map, 529 CE" },
+        { n:"al-Sāmira", orig:"السامرة", by:"Arabic, and their own Arabic chronicles", status:"consensus" }
+      ] },
+    where:{ status:"consensus",
+      text:"The hills of Samaria around Shechem and Mount Gerizim; in Roman and Byzantine times also the coastal plain and cities such as Caesarea, and communities abroad (Delos, Egypt, Damascus). Today two communities: Kiryat Luza on Mount Gerizim, and Holon." },
+    population:[
+      { y:529, label:"529 CE", value:"“100,000 perished” (Procopius); “20,000 fell” (Malalas)", status:"ancient", how:"Two Byzantine writers' figures for the dead of the revolt. They do not agree, and neither is a count; both show a people numbered in the many tens of thousands.", source:"Procopius, Secret History 11.29; John Malalas, Chronographia 18.35" },
+      { y:2025, label:"Today", value:"Under a thousand people, in two communities", status:"general", how:"", source:"Figure to cite from the community's own count" }
+    ],
+    ending:{ status:"anchor",
+      text:"They did not end, but they were broken as a large people between the 2nd century BCE and the 6th century CE: John Hyrcanus destroyed their temple on Gerizim; the emperor Zeno took the mountain from them; and the revolts against Byzantium ended in mass death, flight and enslavement in 529. Each of these is a stop on the main map. After that came centuries of conversion and attrition under Byzantine and then Muslim rule, still to anchor.",
+      anchors:[
+        { orig:"καὶ λέγονται μυριάδες ἀνθρώπων δέκα ἐν τῷ πόνῳ τούτῳ ἀπολωλέναι", trans:"“And it is said that one hundred thousand men perished in this struggle, and the land … became in consequence destitute of farmers.” (Dewing)", where:"Procopius, Secret History 11.29 (c. 550)" },
+        { orig:"فمن لم يسجد يقتله بالسيف او يصلبه او يحرقه بالنار", trans:"“Whoever did not prostrate himself he would kill by the sword, or crucify, or burn with fire.” The Samaritan memory of Zeno. (AI translation, not yet checked by a reader of Arabic)", where:"Abu'l-Fath, Kitāb al-Taʾrīkh (Samaritan chronicle, 14th century), ed. Vilmar (1865), p. 172" }
+      ],
+      views:[
+        { who:"Jewish tradition (2 Kings 17; Josephus; the rabbis)", says:"They are foreigners: “the king of Assyria brought men from Babylon, and from Cuthah … and placed them in the cities of Samaria instead of the children of Israel” (2 Kings 17:24). Hence “Cutheans”.", status:"anchor" },
+        { who:"Samaritan tradition", says:"They are Israel, the tribes of Joseph and Levi, who never left the land and kept the true holy place on Gerizim; it was Judah that broke away. Their own chronicles are still to quote here.", status:"to quote" },
+        { who:"A voice from the north, in a Judean book (Ezra 4:2)", says:"“Let us build with you; for we seek your God, as ye do; and we do sacrifice unto Him since the days of Esarhaddon king of Assyria, who brought us up hither.” The speakers, as the writer tells it, worship Israel's God and descend from people Assyria brought in.", status:"anchor" },
+        { who:"The assessment of historians (I. Koch 2019; G. Knoppers 2013)", says:"Both, joined: northern Israelites who remained, and deportees settled among them, merging over the following centuries.", status:"anchor" }
+      ] }
+  },
+  events:[
+    { y:-720, label:"Samaria falls: some deported, others brought in", kind:"removal", map:"dep720", status:"anchor", text:"The beginning of the Samaritans' separate story. A removal stop on the main map." },
+    { y:-407, label:"The province of Samaria under Sanballat's sons", kind:"event", status:"anchor", text:"The Judeans of Elephantine write also “to Delaiah and Shelemiah, the sons of Sanballat, governor of Samaria”: a northern leadership that worshippers of the same God turn to." },
+    { y:-200, label:"“Israelites” of Mount Gerizim, on Delos", kind:"event", status:"anchor", text:"Their own name for themselves, in Greek, far from home (c. 250–175 BCE)." },
+    { y:-111, label:"John Hyrcanus destroys the temple on Gerizim", kind:"removal", map:"depSamaria", status:"anchor", text:"A removal stop on the main map." },
+    { y:484, label:"Zeno drives them off Mount Gerizim", kind:"removal", map:"dep484", status:"anchor", text:"A removal stop on the main map, with Byzantine and Samaritan accounts." },
+    { y:529, label:"The revolt is crushed", kind:"removal", map:"dep529", status:"anchor", text:"Mass death, flight and enslavement; a removal stop on the main map." }
+  ],
+  places:[
+    { label:"c. 400 BCE – 400 CE", y:1, status:"consensus", note:"The Samaritan heartland around Shechem and Mount Gerizim. In Roman and Byzantine times they also lived on the coastal plain and in the cities; that spread is still to map.",
+      areas:[[[35.0,32.05],[35.45,32.05],[35.5,32.45],[35.05,32.5]]],
+      towns:[["Mount Gerizim",[35.273,32.2]],["Shechem / Neapolis",[35.262,32.222]],["Samaria",[35.19,32.276]]] },
+    { label:"Today", y:2025, status:"general", note:"Two communities: Kiryat Luza on Mount Gerizim, above Nablus, and Holon.",
+      areas:[], towns:[["Kiryat Luza (Mount Gerizim)",[35.273,32.2]],["Holon",[34.78,32.01]]] }
+  ],
+  related:[{ t:"Main map: Samaria falls, c. 720 BCE", href:"../merged/#dep720" },{ t:"Main map: Nablus", href:"../merged/#nablus" },{ t:"Israelites, on this page", href:"#israelites" }],
+  todo:["The Samaritans' own account of their origin, from their chronicles, in their own words.","Knoppers (2013) and Levin (2013): read and quote; what excavations on Mount Gerizim show about when the holy place was built.","Whether the countryside of Samaria carried on while the cities were emptied: Koch's and others' field evidence, to cite.","“Shamerim”: an anchor for the name.","The centuries after 529: conversion, taxation, emigration; dated evidence for the decline.","Today's numbers, from the community's own count."] },
+
+/* ======================================================================= */
 { id:"amalekites", name:"Amalekites", era:"In the Bible", color:"#8c7b6b", basis:"bible",
   lede:"A people known only from the Bible. No inscription of their own, no mention by Egypt, Assyria or any neighbour, and no site that archaeologists agree is theirs has been found. So this entry starts from where the Bible's stories place them, which is three different areas, says what each placement rests on, and then sets out what scholars make of it. The stories were written long after the time they describe; they show what their writers believed, and are not used here as a record of events.",
   domain:[-1300, -600],
@@ -645,6 +833,108 @@ window.PEOPLES = [
   todo:["Nabataeans and later Arabs: quote scholars on each side in their own words, with the evidence each uses (personal names, language of the inscriptions, the script).","Do the Nabataeans ever call themselves Arabs? Check the inscriptions.","The last dated Nabataean inscriptions and the last use of the name: these set the taper of the band.","What became of the Edomites who lived there before them.","Negev towns: an anchor for each as a Nabataean foundation (Oboda's inscriptions first).","Greek text of Diodorus 19.94.4; Strabo 16.4.21 and 16.4.26 on their way of life three centuries later.","A population estimate for Petra, read at its source."] },
 
 /* ======================================================================= */
+{ id:"arabs", name:"Arabs", era:"Iron Age → today", color:"#3a7d44",
+  lede:"People called Arabs appear at the edges of the land from the Iron Age: in the desert, along the trade roads, and as neighbours of Judah in Nehemiah's day. After the conquest of the 630s the land's rulers are Arabs, and over the following centuries Arabic becomes the speech of most of its people. This is a first frame only. How Arabs here have named themselves over time, and when “Palestinian” became a name of their own, is being researched apart and is not on this page yet.",
+  domain:[-900, 2030],
+  presence:[[-860,0],[-720,0.15],[-430,0.25],[-100,0.28],[600,0.3],[640,0.5],[900,0.75],[1300,0.95],[1900,1],[2026,1]],
+  phases:[{from:-860, to:634, label:"Arabs at the edges"},{from:634, to:2030, label:"Arabic becomes the land's language"}],
+  ending:{type:"continues", label:"Still here"},
+  q:{
+    came:{ status:"anchor",
+      text:"Not in one movement. Assyria's king Sargon II says he settled defeated “faraway Arabs” in Samaria about 716 BCE: the earliest record of Arabs living inside the land. In the 400s BCE “Geshem the Arabian” and “the Arabians” stand among Jerusalem's neighbours. The Nabataeans, whom Greek writers call Arabs, have their own line on this page. Arab armies take the land in 634–640 CE. How many people came with them and after them, and how much of the later Arab population descends from the people already here who took up Arabic, are open questions: each view will be given in its holders' own words once they are gathered.",
+      anchors:[
+        { orig:"Tamudu, Ibādidi, Marsīmani, Ḫayappa", trans:"“(As for) the Tamudu, [I]bādidi, Marsīma[ni], (and) Ḫayappa (tribes), faraway Arabs … I deported the remainder of them, and (re)settled (them) in the city Samaria.”", where:"Sargon II 1 (Khorsabad Annals), lines 120–123 (RINAP 2)", check:"the Akkadian signs are not quoted here; translation from the RINAP edition" },
+        { orig:"וְגֶשֶׁם הָעַרְבִי", trans:"“…Sanballat the Horonite, and Tobiah the servant, the Ammonite, and Geshem the Arabian…”", where:"Nehemiah 2:19 (JPS 1917); also 4:1, “the Arabians” (הָעַרְבִים) beside the Ammonites and the Ashdodites" }
+      ] },
+    names:{
+      own:{ status:"none", text:"Held. What Arabs of this land have called themselves, period by period, is being researched on its own, with each claim anchored, and will be added only after review." },
+      others:[
+        { n:"Arabs", orig:"Aribi (Assyrian) · עַרְבִים (Hebrew)", by:"Assyrian kings and the Bible, for desert peoples and their kings", status:"anchor", see:"the anchors under “When did they come?”" },
+        { n:"Arabes", orig:"Ἄραβες", by:"Greek writers, of the Nabataeans among others", status:"anchor", see:"Nabataeans, on this page" },
+        { n:"Saracens", orig:"Σαρακηνοί", by:"Late Roman and Byzantine writers, for the Arabs of the desert", status:"to quote" }
+      ] },
+    where:{ status:"consensus", text:"Before the conquest: the desert fringe of the south and east, with settlers in Samaria by Sargon's word, and the Nabataean lands (see their line). After it, the question changes. The map can show where Arabic-speaking people lived, which by the later Middle Ages is nearly everywhere; it cannot yet show the steps by which that came about. Those are to be dated from sources and drawn then." },
+    population:[
+      { y:-716, label:"c. 716 BCE", value:"Nothing found yet", status:"none", how:"Sargon gives no number for the Arabs he settled in Samaria.", source:"" },
+      { y:1922, label:"1922 and 1931", value:"To be entered from the census tables", status:"none", how:"The British censuses counted by religion, not by people; the page will give their rows as printed and say so.", source:"J. B. Barron, Census of 1922; E. Mills, Census of 1931 (not yet entered)" }
+    ],
+    ending:{ status:"general", text:"Still here, on both sides of the Jordan. The mass departures of 1948 and 1967 are removal stops on the main map, each told there in every side's own words.", anchors:[], views:[] }
+  },
+  events:[
+    { y:-716, label:"“Faraway Arabs” settled in Samaria", kind:"arrive", status:"anchor", text:"Sargon II's annals say he defeated four Arab tribes and settled their survivors in the city Samaria." },
+    { y:-445, label:"Geshem the Arabian", kind:"event", status:"anchor", text:"Nehemiah names an Arab leader, and “the Arabians”, among those who oppose the rebuilding of Jerusalem's wall." },
+    { y:634, label:"The Arab armies arrive", kind:"arrive", map:"conq634", status:"anchor", text:"The conquest of the land takes about seven years, 634 to 640/641. See the main map for the sources." },
+    { y:1948, label:"Arabs of the areas that became Israel leave their homes", kind:"removal", map:"dep1948a", status:"anchor", text:"A removal stop on the main map, with each side's account in its own words." },
+    { y:1967, label:"Flight from the West Bank and the Golan", kind:"removal", map:"dep1967", status:"anchor", text:"A removal stop on the main map, with each side's account in its own words." }
+  ],
+  places:[
+    { label:"c. 700–400 BCE", y:-450, status:"consensus", note:"Arabs as the sources of these centuries show them: tribes of the desert edge in the south and east, and a settlement in Samaria. Faint, because no source gives limits.",
+      areas:[[[34.2,30.9],[34.9,31.05],[35.3,30.6],[35.6,30.0],[35.2,29.5],[34.4,29.6],[33.9,30.3]], [[36.1,32.6],[36.9,32.5],[37.2,31.4],[36.6,30.2],[36.0,30.4],[36.15,31.5]]], faintAreas:[0,1],
+      towns:[["Samaria",[35.19,32.276]],["Jerusalem",[35.235,31.778]]] }
+  ],
+  related:[{href:"#nabataeans", t:"Nabataeans"},{href:"../merged/#conq634", t:"634 on the main map"},{href:"../merged/#dep1948a", t:"1948 on the main map"},{href:"../merged/#dep1967", t:"1967 on the main map"}],
+  todo:["Own names through time: held for separate research and review.","The earliest Assyrian mention of an Arab (Shalmaneser III's Kurkh inscription): quote from the edition.","Arab tribes settled in the land at and after the conquest: names, places, sources.","How the land's people came to speak Arabic, and how many became Muslim, by century: dated evidence, each scholar's view in their own words.","Census rows for 1922 and 1931, as printed.","Maps for the Middle Ages, Ottoman times and today.","Bedouin tribes, and other groups within the Arab umbrella, as their own lines."] },
+
+/* ======================================================================= */
+{ id:"druze", name:"Druze", era:"Medieval → today", color:"#d08a2e",
+  lede:"A religious community that grew out of Ismaili Islam in the early 11th century and soon closed itself to converts, so that it became a people as well as a faith. Its centres are the mountains of Lebanon and southern Syria; in this land, the Upper Galilee, the Carmel and the foot of Mount Hermon. They speak Arabic. Whether the Druze are counted among the Arabs or apart from them is answered differently by different Druze and by different states; this page gives them a line of their own and says so.",
+  domain:[1000, 2030],
+  presence:[[1017,0],[1050,0.3],[1300,0.4],[1600,0.55],[1800,0.75],[1900,0.9],[2026,1]],
+  phases:[{from:1017, to:1600, label:"The faith spreads from Egypt to the mountains"},{from:1600, to:2030, label:"Galilee, Carmel, Hermon"}],
+  ending:{type:"here", label:"Still here"},
+  q:{
+    came:{ status:"anchor",
+      text:"The faith began in Cairo about 1017 and took root in the mountains to the north. When Druze first lived in the Galilee is still to anchor. On the Carmel, two writers who asked the villagers give two answers: the early 1600s, under the emir Fakhr al-Dīn, or the 1700s, from the country near Aleppo and Ḥamā. At the foot of Hermon, a traveller finds Majdal Shams a Druze village in 1810.",
+      anchors:[
+        { orig:"“…under his auspices the mountains of Galilee and Carmel became settled by Druses. It is, therefore, not much more than two hundred and fifty years since the Druses first came to Carmel”", trans:"", where:"L. Oliphant, Haifa, or Life in Modern Palestine (1887), p. 87, written in 1883; “his” is the emir Fakhr al-Dīn" },
+        { orig:"Die Drusen sind erst im Laufe des 18. Jahrhunderts … hier eingewandert", trans:"“The Druze only came here in the course of the 18th century.”", where:"E. von Mülinen, Beiträge zur Kenntnis des Karmels (1908), p. 346; on p. 244 he dates Daliya's founding family, from near Ḥamā, to “about 130 years ago”" },
+        { orig:"“In three quarters of an hour we reached the village of Medjel, inhabited by Druses, with four or five Christian families.”", trans:"", where:"J. L. Burckhardt, Travels in Syria and the Holy Land (1822), p. 45, on 16 October 1810" }
+      ] },
+    names:{
+      own:{ status:"consensus", text:"al-Muwaḥḥidūn, “those who affirm God's unity”; also Banū Maʿrūf. These are the names given in the scholarly literature; a Druze text using them is still to quote." },
+      others:[
+        { n:"Druze", orig:"الدروز (al-Durūz)", by:"outsiders at first: scholars derive it from the name of an early preacher, al-Darazī, whom the faith itself rejected", status:"consensus" },
+        { n:"Druses", orig:"Druses · Drusen", by:"European travellers of the 19th century", status:"anchor", see:"the anchors under “When did they come?”" }
+      ] },
+    where:{ status:"consensus", text:"In this land, three hill regions: the Upper Galilee, the Carmel (two villages since the 1840s, Daliyat al-Karmil and ʿIsfiya), and the northern Golan under Mount Hermon. Shown faint: the far larger Druze country outside the land, in Lebanon's mountains and in the Jebel Druze of southern Syria, to which Carmel Druze fled in the 1830s and 1840s." },
+    population:[
+      { y:1859, label:"1859", value:"Daliya: “300 souls”", status:"anchor", how:"One village only, as numbered by the British consul Rogers.", source:"Conder and Kitchener, Survey of Western Palestine, Memoirs I (1881), p. 281" },
+      { y:1922, label:"1922", value:"Daliyat al-Karmil: 921 Druze of 993 people", status:"anchor", how:"One village's row in the British census. The whole-country figure is still to enter.", source:"J. B. Barron, Census of 1922, Table XI, Sub-District of Haifa" },
+      { y:1967, label:"1967", value:"About 6,000 Druze stayed on the Golan", status:"anchor", how:"As reported to the UN after the war, when most of the Golan's other inhabitants had left.", source:"UN Special Representative's report S/8158 (2 Oct. 1967); see 1967 on the main map" },
+      { y:2025, label:"Today", value:"To be entered from the statistics office", status:"none", how:"", source:"Israel Central Bureau of Statistics (not yet entered)" }
+    ],
+    ending:{ status:"anchor", text:"Still here. The Druze villages of the Galilee and the Carmel were not emptied in 1948, and the Druze of the northern Golan stayed in 1967. Since 1956 Druze men in Israel are drafted into the army; in that year's argument Druze leaders spoke on both sides. On the Golan, the villages struck for five months in 1982 against Israeli law and identity cards.",
+      anchors:[
+        { orig:"“As a representative of the Druze religious council, I hereby join the request of my family members—Muadi—with respect to compulsory service”", trans:"", where:"Kamel Sliman Muadi, letter of 24 Dec. 1955 (IDF Archive 5-222/1957), as quoted in English by R. Zeedan, Societies 9(1):1 (2019), p. 9" },
+        { orig:"“We hereby declare that the Druze Knesset members do not represent the Druze society”", trans:"", where:"Quftan Halabi of Daliyat al-Karmil, at the Knesset Public Petitions Committee, 5 March 1957 (IDF Archive 752-772/1970), as quoted in English by Zeedan (2019), p. 10" },
+        { orig:"“Roadblocks were set up around the mountain communities of Majdal Shams, Mas'adeh, Ein Kinya, and Boukata and telephone lines were cut.”", trans:"", where:"Christian Science Monitor, 26 February 1982, Majdal Shams dateline" }
+      ],
+      views:[
+        { who:"One way of seeing it: a line of their own (this page's default)", says:"A closed community for a thousand years, with its own faith, leadership and villages, and counted apart in the British tables used here.", status:"consensus" },
+        { who:"Another way: Druze as Arabs", says:"Arabic is their language, and many Druze, in Syria, in Lebanon and on the Golan above all, describe themselves as Arabs. Their own words are still to quote.", status:"to quote" }
+      ] }
+  },
+  events:[
+    { y:1017, label:"The faith is proclaimed in Cairo", kind:"outside", status:"consensus", text:"Under the Fatimid caliph al-Ḥākim. Outside the land; the date is the one scholars give." },
+    { y:1620, label:"Carmel settled under Fakhr al-Dīn (one account)", kind:"arrive", status:"anchor", text:"Oliphant, 1883: “not much more than two hundred and fifty years since the Druses first came to Carmel”." },
+    { y:1775, label:"Daliya founded from near Ḥamā (the other account)", kind:"arrive", status:"anchor", text:"Mülinen, 1908: the family Dâr Ḥassûn settled “about 130 years ago”; the Druze came to the Carmel “in the course of the 18th century”." },
+    { y:1810, label:"Majdal Shams a Druze village", kind:"event", map:"majdal-shams", status:"anchor", text:"Burckhardt passes “the village of Medjel, inhabited by Druses”." },
+    { y:1838, label:"Most Druze villages of the Carmel emptied", kind:"removal", map:"daliyat", status:"anchor", text:"Between the 1830s and 1845. Told three ways: destroyed “in the time of Ibrahim Pacha” (the Survey, 1881); six villages abandoned under Egyptian rule, their people gone to the Jebel Druze (Oliphant); destroyed by Muslim villagers of the neighbourhood after the Egyptians left (Mülinen). None is a document of the time." },
+    { y:1845, label:"Daliya's people flee to the Golan, and return", kind:"removal", map:"daliyat", status:"anchor", text:"After a Bedouin is found dead in the village lands, the whole village leaves for Majdal Shams and ʿAin Fît; the sheikh of eṭ-Ṭîre brings them back (Mülinen, p. 244, the only account)." },
+    { y:1926, label:"Majdal Shams in the Syrian revolt", kind:"event", map:"majdal-shams", status:"anchor", text:"French troops attack the village in April 1926." },
+    { y:1956, label:"Druze men drafted into Israel's army", kind:"event", map:"daliyat", status:"anchor", text:"Asked for by some Druze leaders, opposed by others; both are quoted under “How did they end?”." },
+    { y:1967, label:"The Golan's Druze stay", kind:"event", map:"dep1967", status:"anchor", text:"Most of the Golan's inhabitants leave in the war; about 6,000 Druze remain in their villages." },
+    { y:1982, label:"The Golan villages strike", kind:"event", map:"majdal-shams", status:"anchor", text:"Five months against Israeli law and identity cards; the army seals the villages." }
+  ],
+  places:[
+    { label:"c. 1880", y:1880, status:"anchor", note:"The Carmel's two villages (the Survey, 1881: “The whole of Carmel is now wild and uncultivated, except round the two villages ʿEsfia and ed Dalieh”), the northern Golan, and the Upper Galilee villages, whose list for this date is still to anchor. Faint: Druze country outside the land.",
+      areas:[[[34.97,32.62],[35.14,32.63],[35.17,32.79],[35.0,32.79]], [[35.18,32.9],[35.42,32.9],[35.45,33.05],[35.2,33.05]], [[35.67,33.15],[35.87,33.15],[35.87,33.35],[35.67,33.35]], [[35.5,33.45],[35.85,33.4],[35.9,33.95],[35.6,34.0]], [[36.45,32.45],[36.9,32.45],[36.95,32.95],[36.5,32.95]]], faintAreas:[3,4],
+      towns:[["Daliyat al-Karmil",[35.045,32.693]],["Majdal Shams",[35.769,33.269]],["Jebel Druze",[36.7,32.7]]] }
+  ],
+  related:[{href:"../merged/#daliyat", t:"Daliyat al-Karmil on the map"},{href:"../merged/#majdal-shams", t:"Majdal Shams on the map"},{href:"#arabs", t:"Arabs"}],
+  todo:["A research brief on the Druze is out; its report will be applied here.","When Druze first lived in the Galilee: the earliest dated record.","A Druze text for the community's own names.","The Upper Galilee villages, by date, from the Ottoman and British lists.","Whole-country figures: 1922, 1931, today.","How states have counted the Druze (as Arabs or apart), and what Druze have said about it, each in their own words.","1948: the Druze villages' own accounts."] },
+
+/* ======================================================================= */
 { id:"circassians", name:"Circassians", era:"Modern", color:"#3f7a6a",
   lede:"Muslim refugees from the north-west Caucasus, driven out by Russia in the 1860s and resettled by the Ottoman government in 1878. Two villages remain in Israel, larger communities in Jordan; most Circassians of the Golan left in the 1967 war.",
   domain:[1850, 2026],
@@ -730,14 +1020,9 @@ window.PEOPLES = [
 
 // Peoples on Zev's list not yet worked through. Shown as rows with no band, so nothing is drawn before it is researched.
 window.PEOPLES_NEXT = [
-  { name:"Israelites", era:"Iron Age", hint:"Held for careful work. An identity that more than one later people claims: both Judeans and Samaritans consider themselves Israel." },
-  { name:"Judeans / Jews", era:"Iron Age → today", hint:"Held for careful work. Overlaps with Israelites; when “Judean” becomes “Jew” is argued among scholars." },
-  { name:"Samaritans", era:"Persian period → today", hint:"Held for careful work. They call themselves Israelites and “keepers” (Shamerim); others named them after Samaria. Still here." },
   { name:"Greeks of the classical period", era:"Classical", hint:"Settlers and soldiers versus local people who took up Greek ways: who counts as a Greek? Research under way." },
   { name:"Romans", era:"Roman period", hint:"Soldiers, officials and colonists (Caesarea, Aelia Capitolina, the legions' camps), as against local people who became Roman citizens. Who counts as a Roman, and what became of them." },
   { name:"Armenians", era:"Late antiquity → today", hint:"A community in Jerusalem since late antiquity, with its own quarter; later arrivals after 1915. Still here." },
-  { name:"Arabs", era:"Antiquity → today", hint:"Held for careful work. What they have called themselves in each period, and when “Palestinian” comes to mark them off from other Arabs. That last question has its own research track, and nothing on it appears here before it is reviewed." },
-  { name:"Druze", era:"Medieval → today", hint:"A closed community since c. 1043 CE; call themselves al-Muwaḥḥidūn. When they reached Galilee, the Carmel and the Golan. Research under way (the Carmel villages are already on the main map at Daliyat al-Karmil)." },
   { name:"Christians of Byzantine times", era:"Byzantine period", hint:"Greek- and Aramaic-speaking, and the majority of the land's people in late antiquity. To research: who they were by descent and language, and what became of them after the Arab conquest." },
   { name:"Ghassanid Arabs", era:"Byzantine period", hint:"Christian Arab allies of Byzantium on the desert edge. To research." },
   { name:"Georgians", era:"Byzantine period → Ottoman", hint:"A monastic community in and around Jerusalem. To research." },
