@@ -2094,6 +2094,34 @@ window.BORDERS = { eras:[
           text:"Deported to Assyria →",
           cls:"rem" }
       ] },
+    { id:"dep677",
+      at:[
+        { ll:[35.371,33.56],
+          n:"Sidon" }
+      ],
+      kind:"event",
+      same:"sen701",
+      tick:"Sidon 677",
+      year:"677/676 BCE",
+      y:-677,
+      title:"Esarhaddon destroys Sidon and deports its people",
+      note:"After Sidon rebelled, the Assyrian king Esarhaddon destroyed it, beheaded its king Abdi-Milkūti, carried its people off to Assyria and settled people from the east in the towns around it; he built a new city nearby named after himself. No Sidonian account survives.",
+      removal:{ who:"The people of Sidon",
+        by:"Esarhaddon, king of Assyria",
+        to:"Assyria; people from the east settled in their place",
+        text:"Both accounts come from the conquerors' side: the king's own inscription and a Babylonian chronicle.",
+        anchors:[
+          { orig:"URU.ṣi-du-un-nu URU tuk-la-a-ti-šú ša qé-reb tam-tim na-du-ú a-bu-biš as-pu-un BÀD-šú u šu-bat-su as-suḫ-ma qé-reb tam-tim ad-di-ma",
+            trans:"“I leveled Sidon, his stronghold, which is situated in the midst of the sea, like a flood, tore out its wall(s) and its dwelling(s), and threw (them) into the sea.” (RINAP)",
+            where:"Esarhaddon's Nineveh prism, RINAP 4, Esarhaddon 1, col. ii 68–70" },
+          { orig:"UN.MEŠ-šú DAGAL.MEŠ-te ša ni-ba la i-šá-a … a-na qé-reb KUR aš-šur.KI ú-pa-ḫir",
+            trans:"“(and) took away his far-flung people who were beyond counting … to Assyria.” (RINAP)",
+            where:"Esarhaddon 1, col. ii 78–80" },
+          { orig:"The fourth year, Sidon was taken and plundered.",
+            trans:"Fifth year: “the head of the king of Sidon was cut off and carried to Assyria.”",
+            where:"Esarhaddon Chronicle, Glassner, Mesopotamian Chronicles (2004), no. 16, p. 201",
+            check:"the Akkadian not yet seen" }
+        ] } },
     { id:"bab586",
       at:[
         { ll:[35.235,31.777],
@@ -2668,6 +2696,32 @@ window.BORDERS = { eras:[
         { at:[36.85,34.3],
           text:"Persepolis and Susa →" }
       ] },
+    { id:"dep345",
+      at:[
+        { ll:[35.371,33.56],
+          n:"Sidon" }
+      ],
+      kind:"event",
+      same:"persian",
+      tick:"Sidon 345",
+      year:"c. 347–345 BCE",
+      y:-345,
+      title:"Artaxerxes III destroys Sidon",
+      note:"Sidon led a revolt against Persia; its king Tennes betrayed it to Artaxerxes III. The Greek historian Diodorus, writing three centuries later, says the townspeople burned their ships and then themselves in their houses, over 40,000 dead; a Babylonian chronicle records prisoners from Sidon brought to Babylon and Susa. The date is debated: 347 (Elayi, from the coins), 346, or 345 (Barag, Rainey; the chronicle's year).",
+      removal:{ who:"The people of Sidon",
+        by:"Artaxerxes III, king of Persia",
+        to:"Killed; prisoners taken to Babylon and Susa",
+        text:"No Persian or Sidonian account has been found.",
+        anchors:[
+          { orig:"συγκλείσαντες ἑαυτοὺς καὶ τὰ τέκνα καὶ γυναῖκας εἰς τὰς οἰκίας ἐνέπρησαν. φασὶ δὲ τοὺς ὑπὸ τοῦ πυρὸς τότε διαφθαρέντας σὺν τοῖς οἰκετικοῖς σώμασι γεγονέναι πλείους τῶν τετρακισμυρίων.",
+            trans:"“They shut themselves, their children, and their women up in their houses and consumed them all in flames. They say that those who were then destroyed in the fire, including the domestics, amounted to more than forty thousand.” (Sherman, Loeb)",
+            where:"Diodorus Siculus 16.45.4–5 (1st century BCE)",
+            role:"later" },
+          { orig:"the prisoners whom the king had taken [at] Sidon [were led] to Babylon and Susa",
+            trans:"Women among them entered the king's palace.",
+            where:"Chronicle of the 14th year of Artaxerxes III (345/344 BCE), Glassner, Mesopotamian Chronicles (2004), no. 28, p. 241",
+            check:"the Akkadian not yet seen" }
+        ] } },
     { id:"dep332",
       at:[
         { ll:[35.195,33.271],
@@ -5545,6 +5599,33 @@ window.BORDERS = { eras:[
           ] }
       ],
       cityHead:"Places" },
+    { id:"dep1110",
+      at:[
+        { ll:[35.371,33.56],
+          n:"Sidon" }
+      ],
+      kind:"event",
+      same:"crusader",
+      tick:"Sidon 1110",
+      year:"December 1110",
+      y:1110,
+      title:"Sidon surrenders; many of its people leave",
+      note:"Baldwin I, with the Norwegian fleet of King Sigurd, took Sidon in December 1110 after a siege of about six weeks. It surrendered on terms: the governor, the soldiers and many townspeople left, for Damascus or Ascalon; others stayed and were later heavily fined.",
+      removal:{ who:"The governor, soldiers and many townspeople of Sidon",
+        by:"Surrender terms with Baldwin I",
+        to:"Damascus (Ibn al-Qalānisī) or Ascalon (Albert of Aachen)",
+        text:"Who left, and how many, differs: soldiers only (Fulcher), the emir and about 5,000 (Albert), the governor, troops and “a great many” townspeople (Ibn al-Qalānisī).",
+        anchors:[
+          { orig:"وخرج الوالي والزمام وجميع الاجناد والعسكرية وخلق كثير من اهل البلد وتوجّهوا الى دمشق",
+            trans:"“The governor, the controller of finances, all the troops and soldiery, and a great many of the people of the town went out and proceeded to Damascus.” (AI translation (Grok), not yet checked against the edition)",
+            where:"Ibn al-Qalānisī, Dhayl Taʾrīkh Dimashq, AH 504, ed. Amedroz (1908), p. 171" },
+          { orig:"Sidonii, sicut pepigerant, cum ammiraldo suo, circiter quinque milia, cum rebus suis in pace egressi sunt, usque ad Ascalonam proficiscentes",
+            trans:"“The Sidonians, as they had agreed, went out in peace with their emir, about five thousand, with their goods, setting out as far as Ascalon.” (AI translation (Grok), not yet checked against the edition)",
+            where:"Albert of Aachen, Historia Ierosolimitana XI.34 (RHC Occ. IV, p. 679)" },
+          { orig:"sine donativo quidem sic solidarii abierunt; ruricolae vero sub pactione praedicta pacifice remanserunt.",
+            trans:"“The hired soldiers departed … but the country people remained in peace under the aforesaid agreement.” (AI translation (Grok), not yet checked against the edition)",
+            where:"Fulcher of Chartres, Historia Hierosolymitana II.44.7, ed. Hagenmeyer (1913), p. 548" }
+        ] } },
     { id:"dep1124",
       at:[
         { ll:[35.195,33.271],
@@ -6337,7 +6418,9 @@ window.BORDERS = { eras:[
         { ll:[35.069,32.921],
           n:"Akko" },
         { ll:[35.195,33.271],
-          n:"Tyre" }
+          n:"Tyre" },
+        { ll:[35.371,33.56],
+          n:"Sidon" }
       ],
       kind:"event",
       same:"mam1350",
