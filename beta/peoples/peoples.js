@@ -187,7 +187,7 @@ window.PEOPLES = [
   ending:{ type:"unknown", label:"The stories stop; Kenites are said to live among Judah" },
   q:{
     came:{ status:"bible",
-      text:"No arrival story. In the Bible Midian is already a land when Moses flees to it, and the Kenites come up into the Negev with Judah. Nothing outside the Bible dates either.",
+      text:"No arrival story. In the Bible Midian is already a land when Moses flees to it, and the Kenites come up into the Negev with Judah. Nothing outside the Bible names either. What Egypt does record, in lists of Amenhotep III (14th century BCE) and Ramesses II (13th century BCE), are lands of Shasu, tent-dwelling herders, in Seir, one of them written YHW. The lists do not name Midian or the Kenites; the link is drawn by scholars (see the views under question 5).",
       anchors:[{ orig:"וַיִּבְרַח מֹשֶׁה מִפְּנֵי פַרְעֹה וַיֵּשֶׁב בְּאֶרֶץ־מִדְיָן", trans:"“But Moses fled from the face of Pharaoh, and dwelt in the land of Midian.”", where:"Exodus 2:15 (JPS 1917). Evidence of the name and the writer's geography, not of the event" }] },
     names:{
       own:{ status:"none", text:"Nothing found. No inscription names Midian or the Kenites from inside.", anchors:[] },
@@ -214,7 +214,9 @@ window.PEOPLES = [
       views:[
         { who:"A theory: the painted pottery is theirs (B. Rothenberg and J. Glass, “The Midianite Pottery”, in Midian, Moab and Edom, 1983, pp. 65–124)", says:"A painted ware made at Qurayyah in north-west Arabia and found at Timna, in the Arava, the Negev and Sinai, in layers of the 13th to 9th centuries BCE, is the pottery of the Bible's Midianites.", status:"theory" },
         { who:"The cautious view (P. J. Parr, “Qurayya”, Anchor Bible Dictionary 5, 1992; and his 1988 study)", says:"The ware is better called by its place of making, “Qurayyah painted ware”: pots do not tell us what their makers called themselves, and no find ties it to the name Midian.", status:"to quote" },
-        { who:"Kenites as smiths and as a bridge to Midian (holders still to name)", says:"The name is read as “smith”, and the Kenites are linked with the copper of the Arava; some build on this a theory about where the worship of Israel's God came from. Each step is an inference.", status:"to quote" }
+        { who:"I. Knohl: Midian in Seir, Edom and north-west Arabia; the Kenites a Midianite clan by Arad (I. Knohl, מן המעיין אל ההר, ch. 3, “הר סיני והמדיינים־קינים”, pp. 27–29)", says:"The Midianites lived in Seir and Edom and southwards into what is now north-west Saudi Arabia. The Kenites were one of their groups; those who went up with Judah settled in the Negev of Arad, where Ḥorvat ʿUza may be the “Kinah” of Joshua 15:22 and the wadi beside it is still called Wadi el-Qeini (he cites S. Aḥituv and N. Na'aman, 2016).", status:"theory" },
+        { who:"I. Knohl, with N. Amzallag: smiths, and the god of the south (same chapter, pp. 26–27, 30–32)", says:"“Kenite” is tied to metalwork (Tubal-cain the smith in Genesis 4:22; Arabic qayn, “smith”), and Midianites and Kenites worked the copper of the south. The Egyptian lists of a Shasu land YHW beside Seir, and the Song of Deborah's “when Thou didst go forth out of Seir”, are taken to show that the worship of Israel's God began among these peoples (the “Kenite hypothesis”, older than the discovery of the lists).", status:"theory" },
+        { who:"Reservations, as Knohl himself reports them (pp. 27 n. 3, 32 n. 11)", says:"Sh. Chen (2021) doubts that the Egyptian lists bear on the history of biblical religion; C. Frevel (2021) rejects the Kenite hypothesis and dates the rise of this worship to the kings of the house of Omri. Knohl answers both. Their own words are still to read.", status:"to quote" }
       ] }
   },
   events:[
@@ -222,13 +224,13 @@ window.PEOPLES = [
     { y:-1020, label:"Kenites leave the Amalekites (as told)", kind:"event", status:"bible", text:"1 Samuel 15:6: Saul warns the Kenites away before his attack." }
   ],
   places:[
-    { label:"In the Bible", y:-1100, status:"bible", style:"bible", note:"Dashed outlines: where the Bible places them, not where a people is attested. South-east: the land of Midian, by consensus east of the Gulf of Aqaba. In the Negev: the Kenites by Arad. Fainter: beside Moab. Timna is marked because Qurayyah painted ware, which one theory calls Midianite, was found at its Egyptian copper mines.",
-      areas:[[[35.0,29.3],[35.8,29.3],[36.6,28.4],[36.8,27.6],[36.0,27.2],[35.3,27.8],[34.78,28.2],[34.88,28.8]],[[34.95,31.32],[35.3,31.32],[35.32,31.1],[34.95,31.08]],[[35.6,31.6],[35.92,31.6],[35.92,31.95],[35.6,31.95]]],
-      faintAreas:[2],
-      towns:[["Timna (painted ware found)",[34.95,29.77]],["Arad",[35.126,31.281]]] }
+    { label:"In the Bible", y:-1100, status:"bible", style:"bible", note:"Dashed outlines: where the Bible places them, not where a people is attested. South-east: the land of Midian, by consensus east of the Gulf of Aqaba. In the Negev: the Kenites by Arad. Fainter: beside Moab. Fainter still, along Seir and Edom: where I. Knohl places Midianites as well. Timna is marked because Qurayyah painted ware, which one theory calls Midianite, was found at its Egyptian copper mines; Ḥorvat ʿUza because Knohl and others connect it with the Kenites (position approximate).",
+      areas:[[[35.0,29.3],[35.8,29.3],[36.6,28.4],[36.8,27.6],[36.0,27.2],[35.3,27.8],[34.78,28.2],[34.88,28.8]],[[34.95,31.32],[35.3,31.32],[35.32,31.1],[34.95,31.08]],[[35.6,31.6],[35.92,31.6],[35.92,31.95],[35.6,31.95]],[[35.3,29.75],[35.75,29.75],[35.8,30.9],[35.4,30.9]]],
+      faintAreas:[2,3],
+      towns:[["Timna (painted ware found)",[34.95,29.77]],["Arad",[35.126,31.281]],["Ḥorvat ʿUza (Kinah?)",[35.165,31.209]]] }
   ],
   related:[{ t:"Amalekites, on this page", href:"#amalekites" },{ t:"Main map: Timna", href:"../merged/#timna" }],
-  todo:["Read Rothenberg and Glass (1983) and Parr (1988, 1992) and quote each exactly; add the later dating studies of the ware.","Mark Qurayyah and Tayma once their positions and finds are checked.","Any mention of Midian outside the Bible (Greek and Arab geographers' “Madian/Madyan”): check, as evidence for the name's later life.","Kenites: 1 Samuel 30:29 and 1 Chronicles 2:55; name the holders of the smith reading.","Egyptian texts on the Shasu of the same deserts: are they relevant here? Scholars' views to quote."] },
+  todo:["Read Rothenberg and Glass (1983) and Parr (1988, 1992) and quote each exactly; add the later dating studies of the ware.","Mark Qurayyah and Tayma once their positions and finds are checked.","Any mention of Midian outside the Bible (Greek and Arab geographers' “Madian/Madyan”): check, as evidence for the name's later life.","Knohl's book: full publication details; read Aḥituv and Na'aman (2016) on Ḥorvat ʿUza, Amzallag (2009, 2014, 2015), Chen (2021) and Frevel (2021) at the source and quote each.","The Egyptian Shasu lists (Amenhotep III; Ramesses II): the hieroglyphic wording and edition, and Ḥorvat ʿUza's exact position.","Kenites: 1 Samuel 30:29 and 1 Chronicles 2:55.","Egyptian texts on the Shasu of the same deserts: are they relevant here? Scholars' views to quote."] },
 
 /* ======================================================================= */
 { id:"philistines", name:"Philistines", era:"Ancient", color:"#8a6fa8",
