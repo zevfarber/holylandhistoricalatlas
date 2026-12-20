@@ -275,7 +275,19 @@ function enter(c, year){
   const nb = mk("button", "linkbtn", "The history of the name"); nb.type = "button"; nb.style.cssText = "all:unset;cursor:pointer;color:var(--accent);font-size:12.5px;text-decoration:underline;display:inline-block;margin-top:8px";
   nb.addEventListener("click", () => { if (selected !== "names") select("names", false); });
   const bg = mk("p", "bgera"); bg.id = "bgera";
-  t.append(bb, h1, tri, nb, bg);
+  t.append(bb, h1, tri, nb);
+  // A photo of the place as it looks (20 Dec 2026; data in ../atlas/city-photos.js). Not an anchor.
+  const ph = (window.CITYPHOTOS || {})[c.id];
+  if (ph){
+    const fn = encodeURIComponent(ph.file.replace(/ /g, "_")), pg = "https://commons.wikimedia.org/wiki/File:" + fn;
+    const f = mk("figure", "cph"), a = mk("a"), im = document.createElement("img");
+    a.href = pg; a.target = "_blank"; a.rel = "noopener";
+    im.src = "https://commons.wikimedia.org/wiki/Special:FilePath/" + fn + "?width=520"; im.alt = ph.caption; im.loading = "lazy";
+    a.append(im); f.append(a);
+    const fc = mk("figcaption", null, ph.caption + " "), cr = mk("a", null, "Photo: " + ph.credit + ", via Wikimedia Commons");
+    cr.href = pg; cr.target = "_blank"; cr.rel = "noopener"; fc.append(cr); f.append(fc); t.append(f);
+  }
+  t.append(bg);
   // the city's own periods
   $("ctname").textContent = c.name;
   const stops = $("cstops"); stops.textContent = "";
