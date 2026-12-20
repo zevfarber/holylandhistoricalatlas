@@ -3,14 +3,15 @@
 // use then, where, and under whom. Consensus / general-knowledge labels, no anchors yet (briefs/timna.md). Contested: who
 // ran the 11th–10th-century BCE copper industry (an Edomite or nomadic polity vs ties to Israel/Judah); each view with who
 // holds it. No removal stop is known; the brief asks. 16 Dec: anchors applied from the ChatGPT report reports/timna-routine
-// (6/7; quotes as reported, to check). Mine 1958–1984 (closed 1976–80), park 1982/84.
+// (6/7; quotes as reported, to check). 20 Dec: Iron Age stop anchored from Grok's report reports/timna (three views;
+// no removal found; positions from the CTV Timna Valley Wikibase). Mine 1958–1984 (closed 1976–80), park 1982/84.
 (function(){
 const FP = "https://commons.wikimedia.org/wiki/Special:FilePath/", C = "https://commons.wikimedia.org/wiki/File:";
 
 const STOPS = [
   {name:"Early mining", from:-4500, to:-1300, ruler:"Local desert peoples", tint:"#e0c9a0", note:"Copper is probably smelted at Timna in the 5th millennium BCE, and mined from shafts by the 4th. Work goes on, on a small scale, through the Bronze Age."},
   {name:"Egyptian mines", from:-1300, to:-1150, ruler:"New Kingdom Egypt, with local workers", tint:"#e5c686", note:"Egyptian expeditions work the mines with local people. A small shrine of the goddess Hathor stands at the foot of the great sandstone pillars. Later, local people reuse the shrine; a copper snake is found in it (to anchor)."},
-  {name:"Iron Age copper industry", from:-1150, to:-850, ruler:"Contested: an Edomite or nomadic polity, or ties to Israel and Judah", tint:"#cba3b3", note:"Large-scale smelting at sites such as ‘Slaves' Hill’, dated by radiocarbon mainly to the 11th–10th centuries BCE. Who ran it is debated: an early Edomite or nomadic polity, or a link with the kingdom of David and Solomon. Each view will be given with who holds it."},
+  {name:"Iron Age copper industry", from:-1150, to:-850, ruler:"Contested: an Edomite or nomadic polity, or ties to Israel and Judah", tint:"#cba3b3", note:"After Egypt leaves, about 1140 BCE, local people smelt copper on a large scale at walled camps such as ‘Slaves' Hill’ and Site 30, at its peak in the 10th century BCE, until about 800. Who ran it is debated: an early Edomite kingdom of desert tribes, a desert polity centred on Tel Masos in the Beersheba Valley, or a link with the kingdom of David and Solomon. Each view is given with who holds it."},
   {name:"Later use", from:-850, to:1949, ruler:"Edom, Nabataeans, Rome, Byzantium, the caliphates, Mamluks, Ottomans, then the British Mandate", tint:"#cdb8a2", note:"Little activity for long stretches. Roman-period camps; copper is smelted again in the early Islamic period, mainly at Beʾer Ora just south. Bedouin graze the ʿArava."},
   {name:"Israel", from:1949, to:1958, exactFrom:true, ruler:"Israel", tint:"#b4c6e0", note:"Israeli forces reach the southern ʿArava in March 1949. The valley becomes part of Israel."},
   {name:"Timna copper mine", from:1958, to:1984, ruler:"Israel", tint:"#b4c6e0", note:"The state copper mine works the valley from 1958; it stops in April 1976, restarts in October 1980 and mostly closes in February 1984. Beno Rothenberg's surveys and digs (from 1959) uncover the ancient mines and the Hathor shrine."},
@@ -43,7 +44,32 @@ const PERIOD_ANCHORS = [
    where:"Journal of the Society for the Study of Egyptian Antiquities 33 (2006), pp. 183–185, nn. 94–103, 112, citing B. Rothenberg (ed.), The Egyptian Mining Temple at Timna (1988), p. 122, figs. 35:2–3, 36:3. Others: Ramesses II (relief, pp. 115–116), Merneptah, Twosret, Ramesses III (also a rock relief above the shrine), Ramesses IV; Seti I on a faience ring-base (U. Avner, pp. 113–116). Rothenberg's volumes themselves not yet read.",
    more:["‘Midianite’ pottery, better ‘Qurayyah Painted Ware’, is about a fifth of the shrine's pottery (Avner, pp. 135–136, citing Rothenberg 1988, p. 92). The ‘small, beautiful copper serpent’: Rothenberg 1972, pp. 127, 152; 1988, p. 147; its exact findspot is given two ways (Avner, p. 109).", "Much of the smelting once dated to the Egyptian period is later: Site 30 dates mainly to the 11th–9th centuries BCE (Avner, p. 134; Central Timna Valley Project)."],
    alt:"Who began the Egyptian works: Rothenberg's reading suggests Seti I; Avner prefers Ramesses II, doubts the Seti II reading, and gives about 1280–1145 BCE with a possible break about 1200–1180 (U. Avner, ‘Egyptian Timna – Reconsidered’, pp. 108–134)."},
-  null,
+  {site:"slaves-hill", status:"draft",
+   photo:{src:FP+"TVDB1861_Timna_034_2022-01-22_Yagel_Photo_017_Selected.jpg?width=960", caption:"‘Slaves' Hill’ (Site 34), the walled Iron Age smelting camp, from the air, looking east. The dark ground on the plateau is slag.", credit:"Erez Ben-Yosef / Timna Valley Database (photo O. Yagel), 2022, CC BY-SA 4.0, via Wikimedia Commons", href:C+"TVDB1861_Timna_034_2022-01-22_Yagel_Photo_017_Selected.jpg"},
+   claim:"Large-scale copper smelting at Timna began after the Egyptians left, about 1140 BCE, peaked in the 10th century BCE and ended by about 800. Radiocarbon dates on seeds from the slag heap of ‘Slaves' Hill’ fall between about 1056 and 917 BCE; those from Site 30 between about 1130 and 808 BCE. Who ran the industry is debated.",
+   quote:"hundreds of new radiocarbon dates demonstrated that the main production phase in both copper ore districts started after the Egyptians had left the region in the second half of the 12th century BCE, and lasted until no later than the second half of the 9th century BCE.",
+   where:"E. Ben-Yosef, ‘The Architectural Bias in Current Biblical Archaeology’, Vetus Testamentum 69 (2019), pp. 361–387, §1 (CC BY 4.0). The dates: E. Ben-Yosef et al., PLOS ONE 14(9) (2019), e0221967, S2 Dataset: Slaves' Hill (Site 34), nine Oxford dates, modelled 2σ 1056–917 BCE; Site 30, eleven Arizona dates, modelled 2σ 1130–808 BCE. Original publications: BASOR 367 (2012) and 376 (2016).",
+   also:[
+    {quote:"This polity, which should be identified with the Edomite kingdom (below), controlled the entire Aravah Valley—and probably also the adjacent regions to the east (the Edomite Plateau) and west (the Negev Highlands)—from its center in Faynan",
+     where:"View 1, an early Edomite kingdom of nomadic or seminomadic tribes: E. Ben-Yosef, Vetus Testamentum 69 (2019), §1. Also Ben-Yosef et al., PLOS ONE 2019, PDF p. 10: ‘There is no reason to assume that the change was orchestrated by any others than the Edomites themselves’."},
+    {quote:"The dominance of local Edom IA ceramics at KEN during these centuries indicates the centrality of local societies in metal production at this time.",
+     where:"T. E. Levy et al., PNAS 105 (2008), pp. 16460–16465, Conclusions (on Khirbet en-Nahas in Faynan, the sister district across the ʿArava)."},
+    {quote:"I agree with Ben-Yosef that the remains at Faynan and Timna represent a territorial formation of desert groups. But why to see this as evidence of the early emergence of Edom of the Bible and the Assyrian records?",
+     where:"View 2, a desert polity run from the Beersheba Valley, not (necessarily) Edom: I. Finkelstein, ‘The Arabah Copper Polity and the Rise of Iron Age Edom’, Antiguo Oriente 18 (2020), p. 14. On p. 24: ‘Edom is one possibility, however unlikely. Other possibilities exist, e.g. Midian, Amalek, Teman.’"},
+    {quote:"They established a polity whose centre was at Tel Masos and economic engine was at Khirbet en-Nahas in the Arabah.",
+     where:"N. Naʾaman, ‘Biblical Archaeology and the Emergence of the Kingdom of Edom’, Antiguo Oriente 19 (2021), abstract. He adds that after Shoshenq I's campaign Egypt ‘through his agent controlled the Edomite polity’."},
+    {quote:"וַיָּ֨שֶׂם בֶּאֱד֜וֹם נְצִבִ֗ים בְּכָל־אֱדוֹם֙ שָׂ֣ם נְצִבִ֔ים וַיְהִ֥י כָל־אֱד֖וֹם עֲבָדִ֣ים לְדָוִ֑ד וַיּ֤וֹשַׁע יְהֹוָה֙ אֶת־דָּוִ֔ד בְּכֹ֖ל אֲשֶׁ֥ר הָלָֽךְ׃", rtl:"he",
+     trans:"He stationed garrisons in Edom—he stationed garrisons in all of Edom—and all the Edomites became vassals of David.", role:"bible",
+     where:"2 Samuel 8:14 (Hebrew from Sefaria; English JPS). The Bible does not name Timna or its copper. 1 Kings 9:26 (‘וְאָנִ֡י עָשָׂה֩ הַמֶּ֨לֶךְ שְׁלֹמֹ֜ה בְּעֶצְיֽוֹן־גֶּ֨בֶר אֲשֶׁ֧ר אֶת־אֵל֛וֹת עַל־שְׂפַ֥ת יַם־ס֖וּף בְּאֶ֥רֶץ אֱדֽוֹם׃’) places Solomon's fleet at Ezion-geber ‘in the land of Edom’, a passage about ships and gold."},
+    {quote:"provide a possible archaeological background for the biblical account of an Edom dominated by Israel",
+     where:"View 3, a possible link with David and Solomon: E. Ben-Yosef and A. Greener, ‘Edom's Copper Mines in Timna: Their Significance in the 10th Century’, TheTorah.com (2018). They add: ‘Direct evidence of Israelite domination is lacking in the archaeological record’."}
+   ],
+   more:["History of the name ‘King Solomon's Mines’: N. Glueck, The Other Side of the Jordan (1940), p. 77, dated the pottery ‘particularly to the period of King Solomon and later’, and p. 79 took the walled hilltop for ‘a prison camp’ for forced labourers, whence ‘Slaves' Hill’. Ben-Yosef and Greener (2018) read the wall instead as protection ‘keeping hostile raiders out’.",
+    "Egypt's part: Ben-Yosef et al. (PLOS ONE 2019, p. 10) allow that Egypt, at the time of Shoshenq I's campaign (late 10th century BCE), ‘had a certain role’ in reorganising the industry; Finkelstein (2020, p. 20) sees ‘direct involvement of Egypt’, with Gath as a main trading partner (p. 21).",
+    "Finkelstein (2020, p. 24) reads David's Edom in 2 Samuel 8:14 as the days of Jeroboam II (8th century BCE) ‘retrojected’ to the founder of the dynasty; Ben-Yosef (Antiguo Oriente 18, 2020, p. 45) says he used such texts only to show that archaeology ‘can no longer be used to negate their historicity’.",
+    "Not yet read: the BASOR 2012 and 2016 excavation reports; Fantalkin and Finkelstein, Tel Aviv 33 (2006); A. Faust's chapter on the copper mines of Edom in The Bible's First Kings. Holders of a direct Israelite or Judahite control are still being researched.",
+    "No removal of people from Timna itself is known in any period. The 1950 expulsion of Bedouin across the Egyptian border (UN S/1789, S/1797) concerned the El Auja area in the western Negev, not the ʿArava."],
+   alt:"Mainstream today: the industry was run by local people of the ʿArava after Egypt left. Whether to call their polity Edom (Ben-Yosef, Levy), a desert polity centred on Tel Masos (Finkelstein, Naʾaman), or something tied to Israel's early kings is the open question."},
   {site:"valley", status:"draft",
    claim:"After the Iron Age the valley saw little work for long stretches. Roman-period camps are known, and copper was smelted again in the early Islamic period, especially at Beʾer Ora just to the south. Bedouin grazed the ʿArava; a local legend made Timna an ancient seaport.",
    quote:"These furnaces were C14-dated, calibrated date AD 640 (Vogel CSIR Pretoria Pta4117), the Early Islamic period",
@@ -77,13 +103,17 @@ const PERIOD_ANCHORS = [
 ];
 
 const SITES = [
-  {id:"pillars", at:[34.9620, 29.7740], side:"right", phases:[
-    ...perPeriod(-1300, -1150, {name:"Hathor shrine at the pillars", state:"active", blurb:"The Egyptian mining shrine at the foot of the sandstone pillars. Position approximate.", known:"consensus", basis:"Excavated by B. Rothenberg, 1969 (to cite)."}),
+  {id:"pillars", at:[34.95639, 29.76787], side:"right", phases:[
+    ...perPeriod(-1300, -1150, {name:"Hathor shrine at the pillars", state:"active", blurb:"The Egyptian mining shrine at the foot of the sandstone pillars (Site 200).", known:"consensus", basis:"Excavated by B. Rothenberg, 1969 (see the anchor). Position: Timna Valley Database, Site 200."}),
     ...perPeriod(-1150, 2027, {name:"The pillars and the shrine (ruin)", state:"ruin", blurb:"Long called ‘King Solomon's Pillars’, a name from before the shrine was found to be Egyptian.", known:"consensus", basis:"The site itself."})
   ]},
-  {id:"slaves-hill", at:[34.9530, 29.7860], side:"left", phases:[
-    ...perPeriod(-1150, -850, {name:"‘Slaves' Hill’ smelting camp", state:"active", blurb:"A walled smelting camp of the Iron Age, with heaps of slag. Position approximate.", known:"consensus", basis:"E. Ben-Yosef et al., radiocarbon studies (to cite)."}),
+  {id:"slaves-hill", at:[34.95115, 29.76907], side:"left", phases:[
+    ...perPeriod(-1150, -850, {name:"‘Slaves' Hill’ smelting camp", state:"active", blurb:"A walled smelting camp of the Iron Age, with heaps of slag (Site 34). The name comes from N. Glueck (1940), who took it for a prison camp.", known:"consensus", basis:"Radiocarbon dates, Ben-Yosef et al. 2019 (see the anchor). Position: Timna Valley Database, Site 034."}),
     ...perPeriod(-850, 2027, {name:"‘Slaves' Hill’ (ruin)", state:"ruin", blurb:"The smelting camp and its slag heaps.", known:"consensus", basis:"The site itself."})
+  ]},
+  {id:"site30", at:[34.94792, 29.77099], side:"left", phases:[
+    ...perPeriod(-1150, -850, {name:"Site 30 smelting camp", state:"active", blurb:"A walled smelting camp, about 380 m north-west of ‘Slaves' Hill’, worked from the 11th century BCE.", known:"consensus", basis:"Radiocarbon dates, Ben-Yosef et al. 2012 and 2019. Position: Timna Valley Database, Site 030."}),
+    ...perPeriod(-850, 2027, {name:"Site 30 (ruin)", state:"ruin", blurb:"The walled smelting camp and its slag.", known:"consensus", basis:"The site itself."})
   ]},
   {id:"valley", at:[34.9450, 29.7980], side:"right", phases:[
     ...perPeriod(-4500, -1300, {name:"Early mines", state:"active", blurb:"Shafts and smelting sites across the valley. Area only.", known:"consensus", basis:"B. Rothenberg's surveys (to cite)."}),
