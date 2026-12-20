@@ -44,6 +44,7 @@ css.textContent = `
 .gcard .gst{font-size:11.5px;color:var(--ink-soft);font-style:italic}
 .gcard .gchg{margin-top:10px;padding:8px 10px;border-left:3px solid #2f6690;background:rgba(47,102,144,.07);border-radius:0 4px 4px 0;font-size:13.5px}
 .gcard .gchg b{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#2f6690}
+.gcard .gph{margin:10px 0 4px}.gcard .gph img{display:block;width:100%;max-height:230px;object-fit:cover;background:#e9e4da;border-radius:4px}.gcard .gph figcaption{font-size:12px;color:var(--ink-soft);margin-top:4px}.gcard .gph a{color:var(--accent)}
 .gcard .gsrc{font-size:12px;color:var(--ink-soft);margin-top:10px}
 `;
 document.head.appendChild(css);
@@ -97,6 +98,12 @@ function place(){
 }
 
 // ---------- the card ----------
+// Photos (20 Dec 2026): Commons files, loaded from Commons; the credit links to the file page.
+const FP = "https://commons.wikimedia.org/wiki/Special:FilePath/", CF = "https://commons.wikimedia.org/wiki/File:";
+function photo(p){
+  const f = encodeURIComponent(p.file.replace(/ /g, "_"));
+  return `<figure class="gph"><a href="${CF + f}" target="_blank" rel="noopener"><img src="${FP + f}?width=640" alt="${esc(p.caption)}" loading="lazy"></a><figcaption>${esc(p.caption)} <a href="${CF + f}" target="_blank" rel="noopener">Photo: ${esc(p.credit)}, via Wikimedia Commons</a></figcaption></figure>`;
+}
 function open(f){
   const y = yearNow(), det = $("detail");
   if (window.CITIES && CITIES.inside()) return;
@@ -105,6 +112,7 @@ function open(f){
   h += `<div class="gcard"><h3>${esc(f.en)}</h3><div class="gkind">${esc(KIND[f.kind])}${f.elev ? ` · ${f.elev.toLocaleString("en")} m` : ""}</div>`;
   h += `<span class="chip">General knowledge · where it is and what it is</span>`;
   h += `<p>${esc(f.about)}</p>`;
+  (f.photos || []).forEach(p => { h += photo(p); });
   h += `<h4>Names, and who used them</h4><ul class="nlist">` + f.names.map(n => {
     const now = inUse(n, y), modern = (n.when || []).length && n.when.every(([a]) => a >= 1850);
     return `<li${now ? ' class="gnow"' : ""}><span class="nm">${esc(n.n)}</span><span class="or" dir="auto">${esc(n.orig)}</span>${now ? `<span class="gtag">in use in ${esc(fmtY(y))}</span>` : ""}<div class="by">${esc(n.by)}</div><div class="gst">${modern ? STAT.now : STAT.old}</div></li>`;

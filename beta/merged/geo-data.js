@@ -303,4 +303,48 @@ window.GEOFEATURES = [
   {n:"al-Biqāʿ", orig:"البقاع", by:"Arabic", when:[AR]}
  ]}
 ];
+// ---------- photos (20 Dec 2026) ----------
+// One or two photos per feature, from Wikimedia Commons, shown at the top of the feature's card and on the
+// geography page. file = the Commons file name; credit = author and licence as the file page gives them.
+// The images load from Commons (not copied here); the credit links to the file page.
+const PHOTOS = {
+ med:[{file:"Mediterranean coast of the Western Galilee from Rosh Hanikra (21420789138).jpg", caption:"The coast of the western Galilee, looking south from Rosh Hanikra.", credit:"Takuya Asada, CC BY 2.0"}],
+ deadsea:[{file:"Dead Sea Halite View 031712.jpg", caption:"Salt (halite) crusts on the shore of the Dead Sea.", credit:"Wilson44691, CC BY-SA 3.0"},
+          {file:"Dead Sea, Jordanian Shore.jpg", caption:"The eastern shore, on the Jordanian side.", credit:"Alexandermcnabb, CC BY-SA 4.0"}],
+ kinneret:[{file:"Kinneret cropped.jpg", caption:"The southern end of the lake, 2014.", credit:"Zachi Evenor and MathKnight, CC BY 2.0"}],
+ hula:[{file:"Hula 1930s.jpg", caption:"Lake Hula in the 1930s, before it was drained, seen from Nabi Yushaʿ.", credit:"Unknown photographer, public domain"},
+       {file:"View of Agamon Hula.JPG", caption:"The valley today, with the small Agamon lake made after the draining.", credit:"Jotpe, CC BY-SA 4.0"}],
+ aqaba:[{file:"Gulf of Eilat.jpg", caption:"The head of the gulf.", credit:"Little Savage, public domain"}],
+ jordan:[{file:"Jordan River (5418351509).jpg", caption:"The Jordan River.", credit:"Bill Rice, CC BY 2.0"},
+         {file:"Abbud24C.jpg", caption:"The Jordan on a postcard by the photographer Karimeh Abbud, about 1925.", credit:"Karimeh Abbud, public domain"}],
+ yarmuk:[{file:"Yarmouk River.jpg", caption:"The Yarmuk in its gorge.", credit:"Sura ah83, CC0"}],
+ jabbok:[{file:"Zarqa River نهر الزرقاء.jpg", caption:"The Zarqa valley.", credit:"Dony-me, CC BY-SA 4.0"}],
+ arnon:[{file:"Wadi Mujib BW 1.JPG", caption:"The canyon of Wadi Mujib, with the road winding down into it.", credit:"Berthold Werner, CC BY 3.0"}],
+ zered:[{file:"Wadi Al-Hassa , Tafielah city Jordan in 1st May 2026.jpg", caption:"A narrow stretch of Wadi al-Hasa, 2026.", credit:"Khalidabukhamseh, CC0"}],
+ yarkon:[{file:"THE YARKON RIVER.jpg", caption:"The Yarkon in Tel Aviv.", credit:"Limori Noah, CC BY-SA 4.0"}],
+ kishon:[{file:"Park Kishon, Haifa 050.JPG", caption:"The Kishon near its mouth at Haifa, 2010.", credit:"Hanay, CC BY-SA 3.0"}],
+ besor:[{file:"141496 tzeelim bridge over the besor river PikiWiki Israel.jpg", caption:"The Besor in flow by the Tzeʾelim bridge.", credit:"PikiWiki Israel, CC BY 2.5"}],
+ litani:[{file:"South litani river.JPG", caption:"The Litani in its southern course.", credit:"Eternalsleeper, public domain"}],
+ hermon:[{file:"Hermonsnow.jpg", caption:"The snow-covered Hermon range from the south.", credit:"Almog, public domain"}],
+ carmel:[{file:"Caiobadner - mount carmel.JPG", caption:"The Carmel ridge.", credit:"Chadner, public domain"}],
+ tabor:[{file:"הר תבור במבט מדרום מערב.jpg", caption:"Mount Tabor from the southwest.", credit:"Noamdahary, CC BY-SA 4.0"}],
+ gilboa:[{file:"Gilboa 096.jpg", caption:"The Gilboa ridge.", credit:"Beivushtang, CC BY-SA 3.0"}],
+ meron:[{file:"Northern slope of Mount Meron.jpg", caption:"The northern slope of Mount Meron.", credit:"Lior Golgher, CC BY-SA 3.0"}],
+ gerizim:[{file:"Mount Gerizim - ovedc - C 21.jpg", caption:"Excavated remains on the summit of Mount Gerizim.", credit:"Ovedc, CC BY-SA 3.0"}],
+ nebo:[{file:"Mount Nebo BW 4.JPG", caption:"The view from Mount Nebo.", credit:"Berthold Werner, CC BY 3.0"}],
+ lebanon:[{file:"Bsharridistrictmountains.jpg", caption:"Mount Lebanon in the Bsharri district.", credit:"Linaduliban, public domain"}],
+ antilebanon:[{file:"Anjar (عنجر), Lebanon - View of Anti-Lebanon Mountains - PHBZ024 2016 2991 - Dumbarton Oaks.jpg", caption:"The Anti-Lebanon seen from ʿAnjar in the Beqaa.", credit:"Frank Kidner, Dumbarton Oaks, CC BY-SA 4.0"}],
+ jezreel:[{file:"Jezreel Valley (997009324451905171.jpg", caption:"Fields of the Jezreel Valley, 1962.", credit:"Boris Carmi, CC BY 4.0"}],
+ arabah:[{file:"Aerial photographs of Wadi Arabah IMG 2049.JPG", caption:"The Arabah from the air.", credit:"deror_avi, CC BY-SA 3.0"}],
+ jvalley:[{file:"Jordan Valley Panorama.jpg", caption:"The Jordan Valley.", credit:"Юкатан, CC BY-SA 3.0"}],
+ golan:[{file:"Golan 357PAN.jpg", caption:"The Golan, with the Hermon on the left, 2007.", credit:"Beivushtang, CC BY-SA 3.0"}],
+ jezert:[{file:"Judea 2 by David Shankbone.jpg", caption:"Hills of the Judaean Desert.", credit:"David Shankbone, CC BY-SA 3.0"}],
+ negev:[{file:"Acacia Negev.JPG", caption:"An acacia in the Negev.", credit:"Wilson44691, public domain"}],
+ ramon:[{file:"View of Makhtesh Ramon from its west (4).jpg", caption:"Makhtesh Ramon from its western rim.", credit:"Yuvalr, CC BY-SA 4.0"}],
+ sinai:[{file:"Sinai Mountains 2.jpg", caption:"Mountains of southern Sinai.", credit:"Mina009, CC BY-SA 4.0"}],
+ shephelah:[{file:"TarumFeb282022.jpg 03.jpg", caption:"Wooded hills of the Shephelah near Tarum, 2022.", credit:"Hagai Agmon-Snir, CC BY-SA 4.0"}],
+ sharon:[{file:"WikiAir Flight IL-14-02 - South Sharon Plain.JPG", caption:"Fields of the southern Sharon plain from the air.", credit:"Hanay, CC BY-SA 3.0"}],
+ beqaa:[{file:"Beqaa valley 11.jpg", caption:"The Beqaa Valley.", credit:"Freedom's Falcon, CC BY-SA 3.0"}]
+};
+window.GEOFEATURES.forEach(f => { if (PHOTOS[f.id]) f.photos = PHOTOS[f.id]; });
 })();
