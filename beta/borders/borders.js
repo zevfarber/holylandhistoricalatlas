@@ -6420,7 +6420,11 @@ window.BORDERS = { eras:[
         { ll:[35.195,33.271],
           n:"Tyre" },
         { ll:[35.371,33.56],
-          n:"Sidon" }
+          n:"Sidon" },
+        { ll:[34.99,32.82],
+          n:"Haifa" },
+        { ll:[34.935,32.705],
+          n:"ʿAtlit" }
       ],
       kind:"event",
       same:"mam1350",
@@ -6447,7 +6451,10 @@ window.BORDERS = { eras:[
             where:"Templar of Tyre, Gestes des Chiprois, §504, p. 254" },
           { orig:"فلما فتحها المسلمون في سنة تسعين وستمائة مع عكا خربوها خوفا أن يتحصن بها العدو، وهي خراب إلى الآن",
             trans:"Tyre: “when the Muslims conquered it in 690 together with Akko, they ruined it for fear the enemy might fortify himself in it, and it is in ruins to this day.”",
-            where:"al-Qalqashandī (c. 1412), Ṣubḥ al-aʿshā IV, p. 153" }
+            where:"al-Qalqashandī (c. 1412), Ṣubḥ al-aʿshā IV, p. 153" },
+          { orig:"وفتحت صور وحيفا وعثليث وبعض صيدا بغير قتال، [و] فرّ أهلها خوفا على نفسهم",
+            trans:"“Tyre, Ḥayfā, ʿAthlīth and part of Sidon were taken without fighting, [and] their people fled out of fear for their lives.” P. 766: the sultan ordered Tyre, Sidon, ʿAthlīth and Ḥayfā demolished. (AI translation (Grok), not yet checked against the edition)",
+            where:"al-Maqrīzī (1364–1442), al-Sulūk, ed. Ziyāda, vol. I part 3 (Cairo 1939), pp. 765–766" }
         ] } },
     { id:"mam1350",
       range:"1291–1516",
