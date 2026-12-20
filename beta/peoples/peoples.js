@@ -764,22 +764,22 @@ window.PEOPLES_NEXT = [
   { name:"Migrant workers (Thai, Filipino)", era:"1990s → today", hint:"Farm workers and carers on work visas. People living and working here today, shown so that small communities are not left out; individuals come and go on visas, the communities stay. Numbers and sources to check." }
 ];
 
-// Legendary peoples: names in the stories that are almost certainly not historical peoples (giants of old).
-// Shown only as story geography: where the story places them, in a style that is plainly not history. No band on the time line.
+// Peoples of the old stories (giants of long ago). Shown where the stories place them, off the time line.
+// Tone (Zev, 20 Dec 2026): do not lecture ("this is not history"); say what scholars compare the stories to, and leave it there.
 window.PEOPLES_LEGEND = [
   { id:"anakim", name:"Anakim", color:"#6f6a8a",
-    lede:"Giants of the hill country in the stories of the conquest, descended in the telling from the Nephilim. The stories place them at Hebron and the towns near it. This says what the writers believed about the land before Israel; it is not evidence that such a people lived.",
+    lede:"Giants of the hill country in the stories of the conquest, descended in the telling from the Nephilim. The stories place them at Hebron and the towns near it. Scholars compare them to the giants and demigods of Greek and ancient Near Eastern myth.",
     anchors:[
       { orig:"וְשָׁם רָאִינוּ אֶת־הַנְּפִילִים בְּנֵי עֲנָק מִן־הַנְּפִלִים וַנְּהִי בְעֵינֵינוּ כַּחֲגָבִים", trans:"“And there we saw the Nephilim, the sons of Anak, who come of the Nephilim; and we were in our own sight as grasshoppers…”", where:"Numbers 13:33 (JPS 1917)" },
       { orig:"וַיַּכְרֵת אֶת־הָעֲנָקִים מִן־הָהָר מִן־חֶבְרוֹן מִן־דְּבִר מִן־עֲנָב", trans:"“…and cut off the Anakim from the hill-country, from Hebron, from Debir, from Anab…”", where:"Joshua 11:21 (JPS 1917)" }
     ],
-    places:[{ label:"In the story", y:0, status:"story", style:"bible", note:"Where the story places them: the hills around Hebron. Story geography, not history.",
+    places:[{ label:"In the stories", y:0, status:"story", style:"bible", note:"Where the stories place them: the hills around Hebron.",
       areas:[[[34.93,31.36],[35.2,31.36],[35.22,31.62],[34.95,31.62]]], towns:[["Hebron",[35.099,31.531]]] }] },
   { id:"rephaim", name:"Rephaim", color:"#6f6a8a",
-    lede:"In the Bible both a name for giant peoples of long ago east of the Jordan and a word for the shades of the dead. The stories make Og of Bashan the last of them and point to his great bed in Rabbah of the Ammonites. Shown as what the writers believed.",
+    lede:"In the Bible both a name for giant peoples of long ago east of the Jordan and a word for the shades of the dead. The stories make Og of Bashan the last of them and point to his great bed in Rabbah of the Ammonites. Scholars set them beside the heroes and giants of ancient Near Eastern and Greek myth.",
     anchors:[
       { orig:"כִּי רַק־עוֹג מֶלֶךְ הַבָּשָׁן נִשְׁאַר מִיֶּתֶר הָרְפָאִים הִנֵּה עַרְשׂוֹ עֶרֶשׂ בַּרְזֶל הֲלֹה הִוא בְּרַבַּת בְּנֵי עַמּוֹן", trans:"“For only Og king of Bashan remained of the remnant of the Rephaim; behold, his bedstead was a bedstead of iron; is it not in Rabbah of the children of Ammon?”", where:"Deuteronomy 3:11 (JPS 1917)" }
     ],
-    places:[{ label:"In the story", y:0, status:"story", style:"bible", note:"Where the story places them: Bashan, with Og's bed shown at Rabbah (Amman). Story geography, not history. Still to add after checking: the rpum of the texts from Ugarit, who are spirits of dead kings.",
+    places:[{ label:"In the stories", y:0, status:"story", style:"bible", note:"Where the stories place them: Bashan, with Og's bed at Rabbah (Amman). Still to add after checking: the rpum of the texts from Ugarit.",
       areas:[[[35.75,32.7],[36.4,32.7],[36.45,33.2],[35.8,33.2]]], towns:[["Rabbah (Amman)",[35.934,31.955]]] }] }
 ];
