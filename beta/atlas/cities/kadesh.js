@@ -110,12 +110,12 @@ const PERIOD_ANCHORS = [
 
 const SITES = [
   {id:"qudeirat", at:[34.42250, 30.64801], side:"left", phases:[
-    ...perPeriod(-1500, -1000, {name:"Kadesh-barnea (ʿAyn el-Qudeirat, main site)", state:"active", blurb:"The richest spring of north-east Sinai, the mainstream identification of Kadesh-barnea. No Late Bronze settlement found. Position: the tell (OpenStreetMap).", known:"consensus", basis:"Survey and excavation reports (to cite)."}),
-    ...perPeriod(-1000, -586, {name:"Kadesh-barnea: Tell el-Qudeirat fortress", state:"active", blurb:"The Iron Age fortresses by the spring.", known:"consensus", basis:"Excavations of M. Dothan (1956) and R. Cohen (1976–82) (to cite)."}),
-    ...perPeriod(-586, 2027, {name:"Kadesh-barnea: Tell el-Qudeirat (ruin)", state:"ruin", blurb:"The fortress mound by the spring of ʿAyn el-Qudeirat.", known:"consensus", basis:"The site itself."})
+    ...perPeriod(-1500, -1000, {name:"ʿAyn el-Qudeirat — Kadesh-barnea?", state:"active", see:[{city:"kadesh", site:"qadeis", label:"ʿAyn Qadeis — Kadesh-barnea?"}], seeHead:"Other candidates for Kadesh-barnea", blurb:"The richest spring of north-east Sinai, the mainstream identification of Kadesh-barnea. No Late Bronze settlement found. Position: the tell (OpenStreetMap).", known:"consensus", basis:"Survey and excavation reports (to cite)."}),
+    ...perPeriod(-1000, -586, {name:"Tell el-Qudeirat fortress — Kadesh-barnea?", state:"active", see:[{city:"kadesh", site:"qadeis", label:"ʿAyn Qadeis — Kadesh-barnea?"}], seeHead:"Other candidates for Kadesh-barnea", blurb:"The Iron Age fortresses by the spring.", known:"consensus", basis:"Excavations of M. Dothan (1956) and R. Cohen (1976–82) (to cite)."}),
+    ...perPeriod(-586, 2027, {name:"Tell el-Qudeirat (ruin) — Kadesh-barnea?", state:"ruin", see:[{city:"kadesh", site:"qadeis", label:"ʿAyn Qadeis — Kadesh-barnea?"}], seeHead:"Other candidates for Kadesh-barnea", blurb:"The fortress mound by the spring of ʿAyn el-Qudeirat.", known:"consensus", basis:"The site itself."})
   ]},
   {id:"qadeis", at:[34.48417, 30.58361], side:"right", phases:[
-    ...perPeriod(-1500, 2027, {name:"Kadesh-barnea? (ʿAyn Qadeis, alternative site)", state:"active", blurb:"A smaller spring, about 8 km from ʿAyn el-Qudeirat, whose name echoes Kadesh. Held to be Kadesh by G. I. Davies (The Way of the Wilderness, 1979, pp. 74–77, 88); D. Jericke (Die Landnahme im Negev, 1997, pp. 79–110) takes Kadesh as the oasis region of both springs. Position: Jericke's coordinates.", known:"consensus", basis:"The spring and its name (to anchor)."})
+    ...perPeriod(-1500, 2027, {name:"ʿAyn Qadeis — Kadesh-barnea?", state:"active", see:[{city:"kadesh", site:"qudeirat", label:"ʿAyn el-Qudeirat — Kadesh-barnea? (main view)"}], seeHead:"Other candidates for Kadesh-barnea", blurb:"A smaller spring, about 8 km from ʿAyn el-Qudeirat, whose name echoes Kadesh. Held to be Kadesh by G. I. Davies (The Way of the Wilderness, 1979, pp. 74–77, 88); D. Jericke (Die Landnahme im Negev, 1997, pp. 79–110) takes Kadesh as the oasis region of both springs. Position: Jericke's coordinates.", known:"consensus", basis:"The spring and its name (to anchor)."})
   ]}
 ];
 

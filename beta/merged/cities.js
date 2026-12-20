@@ -477,6 +477,16 @@ function renderDetail(box, year, pi){
   const pa = cur.anchors[pi], usePA = p && !p.anchor && pa && pa.site === s.id;
   if (usePA) b.textContent = pa.claim;
   box.append(h, d, b);
+  // Disputed identifications (Zev, 20 Dec): links to the other candidate spots for the same biblical name, in any entry.
+  if (p && p.see && p.see.length){
+    const sw = mk("p", "see"); sw.append(mk("span", "where", (p.seeHead || "Other candidates") + ": "));
+    p.see.forEach((x, k) => {
+      const l = mk("a", null, x.label); l.href = "#"; l.style.cssText = "color:var(--accent);text-decoration:underline;cursor:pointer";
+      l.addEventListener("click", ev => { ev.preventDefault(); goSite(x.city, x.site); });
+      if (k) sw.append(" · "); sw.append(l);
+    });
+    box.append(sw);
+  }
   if (!(p && p.anchor) && !usePA){
     const general = p ? (p.known ? p.known === "general" : p.from >= 1900) : year >= 1900;
     box.append(mk("span", "chip", (general ? "General knowledge" : "Scholarly consensus") + " · anchor to come"));
@@ -485,6 +495,12 @@ function renderDetail(box, year, pi){
   const a = (p && p.anchor) || (usePA && pa);
   if (a) box.append(anchorBlock(a));
   else { const c = mk("a", "fix", "Suggest a source or correction"); c.href = mailto("source"); box.append(c); }
+}
+
+function goSite(cityId, siteId){
+  if (cur && cur.id === cityId){ selected = null; select(siteId, true); return; }
+  const c = CITY.find(x => x.id === cityId); if (!c) return;
+  enter(c, yearOf(+cs.value).year); setTimeout(() => { selected = null; select(siteId, true); }, 500);
 }
 
 function renderNames(box){
