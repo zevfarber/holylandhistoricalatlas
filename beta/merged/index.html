@@ -70,6 +70,11 @@ body{display:flex;flex-direction:column}
 .k.wash{background:rgba(201,162,39,.16)}
 .k.nb{background:radial-gradient(ellipse at center,rgba(155,141,122,.5) 30%,rgba(155,141,122,0) 75%)}
 .linkbtn{color:var(--accent);font-size:12.5px;display:inline-block;margin-top:8px}
+/* links to the reference pages (20 Dec 2026); room for "Explore the peoples" and "Explore the nations" later */
+.explore{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:8px 0 4px}
+.explore span{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);font-weight:600;margin-right:2px}
+.explore a{font-size:12.5px;font-weight:600;color:var(--accent);text-decoration:none;padding:2px 9px;border:1px solid var(--accent);border-radius:999px}
+.explore a:hover{background:rgba(46,74,122,.1)}
 
 .card{top:16px;right:56px;width:330px;max-height:calc(100% - 225px);overflow:auto;padding:14px 16px}
 .card .year{font-family:var(--display);font-size:30px;line-height:1;font-variant-numeric:tabular-nums}
@@ -318,6 +323,7 @@ ul.ev{margin:4px 0 0;padding-left:18px;font-size:13.5px;display:flex;flex-direct
   <div id="maptitle">
     <h1>The Holy Land through time</h1>
     <p class="mock"><b>Beta map.</b> Borders and cities on one map and one year. The main cities of each period are shown; zoom in for more. Click a city to enter it. Borders are approximate; click any area or name for the reasoning and the evidence.</p>
+    <nav class="explore" aria-label="Explore the atlas"><span>Explore</span><a href="../cities/">Cities and sites</a><a href="../geography/">Seas, rivers and mountains</a><a href="../names/">Names of the land</a></nav>
     <ul class="legend">
       <li><span class="k soft"></span>Approximate: no line known, so the colour fades out</li>
       <li><span class="k firm"></span>A signed, documented border</li>
@@ -325,7 +331,6 @@ ul.ev{margin:4px 0 0;padding-left:18px;font-size:13.5px;display:flex;flex-direct
       <li><span class="k nb"></span>Neighbouring lands, in muted colours</li>
     </ul>
     <div class="clist" id="clist"></div>
-        <a class="linkbtn" href="../names/">Names of the land</a>
     <p class="mock">This beta is being built in the open, and the goal is to partner with experts. Beside scholars, we are looking for language partners, Arabic first, for the English, Hebrew and Arabic atlas to come, and for other kinds of help. Write to <a href="mailto:connect@holylandhistoricalatlas.org?subject=Partnering%20with%20the%20Atlas">connect@holylandhistoricalatlas.org</a>.</p>
   </div>
   <div id="citytitle" hidden></div>
@@ -374,7 +379,7 @@ function oval(cx, cy, rx, ry){
     const cities = [...ai.matchAll(/<script src="(cities\/[^"]+)"/g)].map(m => "../atlas/" + m[1]);
     // All files download at once; async=false keeps them running in this order.
     const data = ["../borders/" + bv, ...cities].map(s => load(s).catch(err => console.error("not loaded:", err.message)));
-    const own = ["main-cities.js?v=5", "engine.js?v=13", "cities.js?v=8", "geo-shapes.js?v=1", "geo-data.js?v=1", "geo.js?v=1"].map(load);
+    const own = ["main-cities.js?v=5", "engine.js?v=13", "cities.js?v=9", "geo-shapes.js?v=1", "geo-data.js?v=1", "geo.js?v=2"].map(load);
     await Promise.all(data);
     if (!window.BORDERS) throw new Error("borders.js");
     await Promise.all(own);

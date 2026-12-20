@@ -151,6 +151,10 @@ function mapReady(){
   new MutationObserver(() => { if (hlOn && ($("detail").hidden || !$("detail").querySelector(".gcard"))) select(null); })
     .observe($("detail"), {attributes: true, childList: true});
   place();
+  // #geo/<id> (from the geography index, 20 Dec 2026) opens that feature's card.
+  const m = /^#geo\/([\w-]+)/.exec(typeof START_HASH === "string" ? START_HASH : "");
+  const f0 = m && FS.find(f => f.id === m[1]);
+  if (f0) setTimeout(() => open(f0), 400);
 }
 
 window.GEO = {

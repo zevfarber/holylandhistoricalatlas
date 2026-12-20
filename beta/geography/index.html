@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The seas, rivers, mountains, valleys and deserts on the HolyLand Historical Atlas beta map, with the names each was given through time.">
+<title>Seas, rivers and mountains: index (beta) · HolyLand Historical Atlas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../index-pages.css?v=1">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="back" href="../merged/">← Back to the map</a>
+  <h1>Seas, rivers and mountains</h1>
+  <div class="tri">The land's geography and its names through time · <span lang="he" dir="rtl">ימים, נהרות והרים</span> · <span lang="ar" dir="rtl">البحار والأنهار والجبال</span></div>
+  <nav class="explore" aria-label="Explore the atlas">
+    <a href="../merged/">The map</a><a href="../cities/">Cities and sites</a><a href="./" aria-current="page">Seas, rivers and mountains</a><a href="../names/">Names of the land</a>
+  </nav>
+</header>
+
+<div class="intro">
+  <p>An index of the named seas, lakes, rivers, mountains, valleys and deserts on the <a href="../merged/">beta map</a>. Each is listed under its usual English name, with the other names it has had and who used them. Click “On the map” to see it there.</p>
+  <p class="legend"><span>Ancient names: <b>Scholarly consensus, anchor to come</b></span><span>Names from 1850 on: <b>General knowledge</b></span></p>
+</div>
+
+<div class="tools" role="search">
+  <label class="search"><span class="sr">Search</span><input type="search" id="q" placeholder="Search a name in any language: Kinneret, Baḥr Lūṭ, ירדן…" autocomplete="off"></label>
+  <label class="sel"><span>Region</span><select id="reg"><option value="">Everywhere</option></select></label>
+</div>
+<p class="count" id="count" aria-live="polite">Loading…</p>
+<main id="list"></main>
+<footer>
+  This is an early beta, built in the open; features are added as the map grows and appear here by themselves. River and lake shapes on the map are from OpenStreetMap (© OpenStreetMap contributors, ODbL). If you see a problem, know a better source, or want to take part, write to <a href="mailto:connect@holylandhistoricalatlas.org?subject=Geography%20index">connect@holylandhistoricalatlas.org</a>.
+</footer>
+</div>
+
+<script>
+// Index of the named geographic features (20 Dec 2026), read live from the map's own data (../merged/geo-data.js).
+(function(){
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f\u0591-\u05c7\u064b-\u065f\u0670\u02bf\u02be\u2019'ʿʾ·\-–]/g, "").replace(/\s+/g, " ");
+const GROUPS = [["Seas and lakes", ["sea", "lake"]], ["Rivers and streams", ["river", "wadi"]], ["Mountains", ["peak", "range"]], ["Valleys, plains and deserts", ["valley", "region", "crater"]]];
+const KIND = {sea:"Sea", lake:"Lake", river:"River", wadi:"Wadi (seasonal stream)", peak:"Mountain", range:"Mountain range", region:"Region", valley:"Valley", crater:"Makhtesh (erosion cirque)"};
+// Regions: the same rule as the cities index and the map's side list.
+const REGIONS = ["Galilee and the north", "Coast and lowlands", "Hill country", "Jordan valley", "South and Negev", "East of the Jordan", "Lebanon and Syria"];
+function regionOf([x, y]){
+  if (y >= 33.35) return REGIONS[6];   // Beirut, Sidon and Damascus (20 Dec 2026: Beirut fell into Galilee)
+  if (y >= 33.1 && (x < 35.45 || x > 35.8)) return REGIONS[6];
+  if (x > 35.8) return REGIONS[5];
+  if (y < 31.45) return REGIONS[4];
+  if (y >= 32.55) return REGIONS[0];
+  if (x > 35.38) return REGIONS[3];
+  if (x < 34.98) return REGIONS[1];
+  return REGIONS[2];
+}
+// Seas and the largest features span several regions; they are listed under every region they touch.
+const WIDE = {med:REGIONS.slice(0, 2).concat(REGIONS[4], REGIONS[6]), jordan:[REGIONS[0], REGIONS[3]], jvalley:[REGIONS[3]], deadsea:[REGIONS[3], REGIONS[4], REGIONS[5]],
+  negev:[REGIONS[4]], sinai:[REGIONS[4]], aqaba:[REGIONS[4]], arabah:[REGIONS[4], REGIONS[5]], arnon:[REGIONS[5]], zered:[REGIONS[5]]};
+const yr = y => y >= 2026 ? "today" : y < 0 ? -y + " BCE" : y < 1000 ? y + " CE" : String(y);
+function when(w){
+  return (w || []).map(([a, b]) => {
+    const A = a < 1800 ? "c. " : "";
+    if (b >= 2026) return A + yr(a) + " to today";
+    if (a < 0 && b < 0) return A + -a + "–" + -b + " BCE";
+    if (a < 0) return A + -a + " BCE–" + yr(b);
+    return A + a + "–" + b + (b < 1000 ? " CE" : "");
+  }).join("; ");
+}
+const FS = window.GEOFEATURES || [];
+function render(){
+  const q = norm($("q").value.trim()), r = $("reg").value;
+  const hits = FS.filter(f => (!q || f._hay.includes(q)) && (!r || f._regions.includes(r)));
+  $("count").textContent = hits.length === FS.length ? FS.length + " features" : hits.length + " of " + FS.length + " features";
+  const list = $("list"); list.textContent = "";
+  if (!hits.length){ list.innerHTML = `<p class="none">Nothing matches. Try another spelling, or choose “Everywhere”.</p>`; return; }
+  for (const [title, kinds] of GROUPS){
+    const fs = hits.filter(f => kinds.includes(f.kind)).sort((a, b) => a.en.localeCompare(b.en));
+    if (!fs.length) continue;
+    const h = document.createElement("h2"); h.textContent = title; h.innerHTML += ` <small>${fs.length}</small>`; list.appendChild(h);
+    const ul = document.createElement("ul"); ul.className = "entries";
+    for (const f of fs){
+      const li = document.createElement("li"); li.className = "entry geo"; li.id = f.id;
+      let s = `<div class="head"><h3><a href="../merged/#geo/${encodeURIComponent(f.id)}">${esc(f.en)}</a></h3><a class="onmap" href="../merged/#geo/${encodeURIComponent(f.id)}">On the map →</a></div>`;
+      s += `<div class="meta">${esc(KIND[f.kind] || f.kind)}${f.elev ? " · " + f.elev.toLocaleString("en") + " m" : ""} · ${esc(f._regions.join(", "))}</div>`;
+      if (f.about) s += `<p class="about">${esc(f.about)}</p>`;
+      s += `<details${q ? " open" : ""}><summary>Names through time (${f.names.length})</summary><ul class="gnames">` + f.names.map(n => {
+        const modern = (n.when || []).length && n.when.every(([a]) => a >= 1850);
+        return `<li><span class="nm">${esc(n.n)}</span>${n.orig ? ` <span class="or" dir="auto">${esc(n.orig)}</span>` : ""}<div class="by">${esc(n.by)}${n.when && n.when.length ? " · " + esc(when(n.when)) : ""}</div><div class="st">${modern ? "General knowledge" : "Scholarly consensus, anchor to come"}</div></li>`;
+      }).join("") + `</ul>`;
+      if (f.changed) s += `<p class="changed"><b>How it changed.</b> ${esc(f.changed)}</p>`;
+      s += `</details>`;
+      li.innerHTML = s; ul.appendChild(li);
+    }
+    list.appendChild(ul);
+  }
+}
+const s = document.createElement("script");
+s.src = "../merged/geo-data.js";
+s.onload = () => {
+  FS.push(...(window.GEOFEATURES || []));
+  FS.forEach(f => {
+    f._regions = WIDE[f.id] || [regionOf(f.at)];
+    f._hay = norm([f.en, KIND[f.kind], ...f.names.map(n => n.n + " " + (n.orig || ""))].join(" | "));
+  });
+  REGIONS.filter(r => FS.some(f => f._regions.includes(r))).forEach(r => $("reg").add(new Option(r, r)));
+  render();
+  if (location.hash){ const el = document.getElementById(location.hash.slice(1)); if (el){ el.querySelector("details").open = true; el.scrollIntoView(); } }
+};
+s.onerror = () => { $("count").textContent = "The list did not load. Reload the page."; };
+document.body.appendChild(s);
+$("q").addEventListener("input", render);
+$("reg").addEventListener("change", render);
+})();
+</script>
+</body>
+</html>

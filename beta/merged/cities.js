@@ -47,6 +47,7 @@ function cityAt(c, y){
 const REGIONS = ["Galilee and the north", "Coast and lowlands", "Hill country", "Jordan valley", "South and Negev", "East of the Jordan", "Lebanon and Syria"];
 function regionOf(c){
   const [x, y] = (c.mapAt || c.center);
+  if (y >= 33.35) return REGIONS[6];   // Beirut, Sidon and Damascus (20 Dec 2026: Beirut fell into Galilee)
   if (y >= 33.1 && (x < 35.45 || x > 35.8)) return REGIONS[6];
   if (x > 35.8) return REGIONS[5];
   if (y < 31.45) return REGIONS[4];
@@ -184,11 +185,18 @@ function mapReady(){
   map.on("zoom", () => { if (!inCity) labels(); });
   compute(); labels();
   // #<era>/<city> enters the city in that era's year. #<city> alone (old cities-map links) enters it at its own start.
-  const parts = START_HASH.slice(1).split("/");
+  // #y<year>/<city> (from the cities index, 20 Dec 2026) enters the city in that year. #geo/<id> is geo.js's.
+  const parts = decodeURIComponent(START_HASH.slice(1)).split("/");
+  if (parts[0] === "geo") return;
   const want = parts[1] || (!ERAS.some(e => e.id === parts[0]) ? parts[0] : null);
   const c = want && CITY.find(x => x.id === want);
   if (!c) return;
+  const ym = /^y(-?\d+)$/.exec(parts[0]);
   setTimeout(() => {
+    if (ym){
+      const y = +ym[1], s = stopAt(c, y); if (!s) return;
+      const k = eraFor(y, s); slider.value = k; setEra(k, true); enter(c, y); return;
+    }
     if (parts[1]){ if (cityAt(c, ERAS[eraIx]._y)) enter(c, ERAS[eraIx]._y); return; }
     const v = c.start != null ? c.start : 0.5, i = Math.min(Math.floor(v), c.stops.length - 1), s = c.stops[i];
     const y = Math.round(s.from + (v - i) * (s.to - s.from)), k = eraFor(y, s);

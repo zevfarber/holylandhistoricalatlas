@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Every city and site on the HolyLand Historical Atlas beta map, by region and period, with its names in English, Hebrew and Arabic.">
+<title>Cities and sites: index (beta) · HolyLand Historical Atlas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../index-pages.css?v=1">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="back" href="../merged/">← Back to the map</a>
+  <h1>Cities and sites</h1>
+  <div class="tri">Every place on the beta map · <span lang="he" dir="rtl">ערים ואתרים</span> · <span lang="ar" dir="rtl">المدن والمواقع</span></div>
+  <nav class="explore" aria-label="Explore the atlas">
+    <a href="../merged/">The map</a><a href="./" aria-current="page">Cities and sites</a><a href="../geography/">Seas, rivers and mountains</a><a href="../names/">Names of the land</a>
+  </nav>
+</header>
+
+<div class="intro">
+  <p>An index of every city, town, village and site on the <a href="../merged/">beta map</a>. Each one is followed through its own periods. Click a name to open it on the map, or a period to open the map in that period.</p>
+  <p class="legend"><span><i class="dot"></i>a period of the place</span><span><i class="dot ev"></i>a single event, such as a conquest, expulsion or flight</span></p>
+</div>
+
+<div class="tools" role="search">
+  <label class="search"><span class="sr">Search</span><input type="search" id="q" placeholder="Search a name in any language: Acre, ʿAkkā, עכו…" autocomplete="off"></label>
+  <label class="sel"><span>Period</span>
+    <select id="per"><option value="">All periods</option></select>
+  </label>
+  <div class="seg" role="group" aria-label="Order">
+    <button type="button" data-g="region" aria-pressed="true">By region</button>
+    <button type="button" data-g="az" aria-pressed="false">A–Z</button>
+    <button type="button" data-g="age" aria-pressed="false">Oldest first</button>
+  </div>
+</div>
+<p class="count" id="count" aria-live="polite">Loading the places…</p>
+<main id="list"></main>
+<footer>
+  This is an early beta, built in the open; places are added every day and appear here by themselves. If you see a problem, know a better source, or want to take part, write to <a href="mailto:connect@holylandhistoricalatlas.org?subject=Cities%20index">connect@holylandhistoricalatlas.org</a>.
+</footer>
+</div>
+
+<script>
+// Index of the cities and sites (20 Dec 2026). Nothing is copied: the list of city files is read from
+// ../atlas/index.html and each file is loaded, the same way the map loads them, so new places appear here at once.
+const ATLAS = {cities: [], addCity(c){ this.cities.push(c); }};
+function oval(cx, cy, rx, ry){ const r = []; for (let i = 0; i <= 32; i++){ const a = i / 32 * 2 * Math.PI; r.push([cx + rx * Math.cos(a), cy + ry * Math.sin(a)]); } return r; }
+(function(){
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmtY = y => y < 0 ? (-y) + " BCE" : y + " CE";
+// Same rounding as the map: ancient years are rounded and get "c."; from 1000 CE the year is shown as given.
+const approx = y => { if (y >= 1000) return y; const r = Math.round(y / 50) * 50; return r === 0 ? 1 : r; };
+const isEvent = s => !!s.exact && s.to - s.from <= 3;
+function span(s){
+  if (isEvent(s) && s.to - s.from === 1) return s.from < 0 ? -s.from + " BCE" : String(s.from);
+  const exA = !!(s.exact || s.exactFrom) || s.from >= 1800, exB = !!(s.exact || s.exactTo) || s.to >= 1800;
+  const A = exA ? s.from : approx(s.from), B = s.to >= 2026 ? null : (exB ? s.to : approx(s.to));
+  const a = (exA ? "" : "c. ") + (A < 0 ? -A : A), b = B === null ? "today" : (exB ? "" : "c. ") + (B < 0 ? -B : B);
+  if (B === null) return (exA ? "" : "c. ") + fmtY(A) + " to today";
+  if (A < 0 && B < 0) return a + "–" + b + " BCE";
+  if (A > 0 && B > 0) return a + "–" + b + " CE";
+  return (exA ? "" : "c. ") + fmtY(A) + "–" + (exB ? "" : "c. ") + fmtY(B);
+}
+const startText = y => y >= 1000 ? String(y) : "c. " + fmtY(approx(y));
+
+// Regions: the same rule as the map's side list (merged/cities.js, regionOf).
+const REGIONS = ["Galilee and the north", "Coast and lowlands", "Hill country", "Jordan valley", "South and Negev", "East of the Jordan", "Lebanon and Syria"];
+function regionOf(c){
+  const [x, y] = (c.mapAt || c.center);
+  if (y >= 33.35) return REGIONS[6];   // Beirut, Sidon and Damascus (20 Dec 2026: Beirut fell into Galilee)
+  if (y >= 33.1 && (x < 35.45 || x > 35.8)) return REGIONS[6];
+  if (x > 35.8) return REGIONS[5];
+  if (y < 31.45) return REGIONS[4];
+  if (y >= 32.55) return REGIONS[0];
+  if (x > 35.38) return REGIONS[3];
+  if (x < 34.98) return REGIONS[1];
+  return REGIONS[2];
+}
+// Broad periods for the filter. Rough conventional dates, for finding places only; each place keeps its own periods.
+const PERIODS = [
+  ["Before 2000 BCE", -12000, -2000], ["Middle Bronze Age", -2000, -1550], ["Late Bronze Age", -1550, -1200],
+  ["Iron Age", -1200, -539], ["Persian", -539, -332], ["Hellenistic", -332, -63], ["Roman", -63, 324],
+  ["Byzantine", 324, 638], ["Early Islamic", 638, 1099], ["Crusader and Ayyubid", 1099, 1291], ["Mamluk", 1291, 1516],
+  ["Ottoman", 1516, 1917], ["British rule", 1917, 1948], ["1948 to today", 1948, 2100]
+];
+PERIODS.forEach(([n], k) => $("per").add(new Option(n, k)));
+
+// A stop counts for a period when the place had a stop overlapping it (a "(no town)" name, i.e. nothing there, does not count).
+function nameAt(c, y){ const n = (c.cityNames || []).find(n => y >= n.from && y < n.to); return n ? n.name : c.name; }
+const blank = (c, s) => /^\(.*\)$/.test(nameAt(c, isEvent(s) ? s.from : Math.round((s.from + s.to) / 2)));
+const yearOf = s => isEvent(s) ? s.from : Math.round((s.from + Math.min(s.to, 2026)) / 2);
+const mapLink = (c, s) => "../merged/#" + (s ? "y" + yearOf(s) + "/" : "") + encodeURIComponent(c.id);
+
+let C = [], group = "region";
+function norm(s){ return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f\u0591-\u05c7\u064b-\u065f\u0670\u02bf\u02be\u2019'ʿʾ·\-–]/g, "").replace(/\s+/g, " "); }
+
+function render(){
+  const q = norm($("q").value.trim()), pk = $("per").value, P = pk === "" ? null : PERIODS[+pk];
+  const hits = C.filter(c => (!q || c._hay.includes(q)) && (!P || c.stops.some(s => s.from < P[2] && s.to > P[1] && !blank(c, s))));
+  $("count").textContent = hits.length === C.length ? C.length + " places" : hits.length + " of " + C.length + " places";
+  const list = $("list"); list.textContent = "";
+  if (!hits.length){ list.innerHTML = `<p class="none">No place matches. Try another spelling, or clear the period.</p>`; return; }
+  let groups;
+  if (group === "region") groups = REGIONS.map(r => [r, hits.filter(c => c._region === r).sort((a, b) => a.name.localeCompare(b.name))]).filter(g => g[1].length);
+  else if (group === "az") groups = [["", hits.slice().sort((a, b) => a.name.localeCompare(b.name))]];
+  else groups = [["", hits.slice().sort((a, b) => a.stops[0].from - b.stops[0].from || a.name.localeCompare(b.name))]];
+  for (const [title, cs] of groups){
+    if (title){ const h = document.createElement("h2"); h.textContent = title; h.innerHTML += ` <small>${cs.length}</small>`; list.appendChild(h); }
+    const ul = document.createElement("ul"); ul.className = "entries";
+    for (const c of cs) ul.appendChild(entry(c, P));
+    list.appendChild(ul);
+  }
+}
+
+function entry(c, P){
+  const li = document.createElement("li"); li.className = "entry";
+  const he = (c.tri || []).find(t => t.lang === "he"), ar = (c.tri || []).find(t => t.lang === "ar");
+  const other = (c.tri || []).filter(t => !t.lang).map(t => t.t).join(" · ");
+  let h = `<div class="head"><h3><a href="${mapLink(c)}">${esc(c.name)}</a></h3>`;
+  h += `<span class="tri">${he ? `<span lang="he" dir="rtl">${esc(he.t)}</span>` : ""}${ar ? `<span lang="ar" dir="rtl">${esc(ar.t)}</span>` : ""}</span></div>`;
+  h += `<div class="meta">${esc(c._region)} · followed from ${esc(startText(c.stops[0].from))} to today · ${c.stops.length} periods</div>`;
+  if (c.namesLine || other) h += `<div class="names">Names through time: ${esc(c.namesLine || other)}</div>`;
+  h += `<ol class="stops">` + c.stops.map(s => {
+    const on = P && s.from < P[2] && s.to > P[1];
+    return `<li><a class="${isEvent(s) ? "ev" : ""}${on ? " hl" : ""}" href="${mapLink(c, s)}" title="${esc(span(s))}"><i></i>${esc(s.name)}</a></li>`;
+  }).join("") + `</ol>`;
+  li.innerHTML = h;
+  return li;
+}
+
+document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => {
+  group = b.dataset.g;
+  document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  render();
+}));
+$("q").addEventListener("input", render);
+$("per").addEventListener("change", render);
+
+(async function boot(){
+  const load = src => new Promise(ok => { const s = document.createElement("script"); s.src = src; s.async = false; s.onload = ok; s.onerror = () => { console.error("not loaded:", src); ok(); }; document.body.appendChild(s); });
+  try {
+    const ai = await fetch("../atlas/index.html", {cache: "no-cache"}).then(r => { if (!r.ok) throw new Error(); return r.text(); });
+    const files = [...ai.matchAll(/<script src="(cities\/[^"]+)"/g)].map(m => "../atlas/" + m[1]);
+    await Promise.all(files.map(load));
+  } catch(err){ $("count").textContent = "The list did not load. Reload the page."; return; }
+  C = ATLAS.cities;
+  C.forEach(c => {
+    c._region = regionOf(c);
+    c._hay = norm([c.name, c.namesLine, ...(c.tri || []).map(t => t.t), ...(c.cityNames || []).map(n => n.name), ...(c.names || []).map(n => n.form || "")].join(" | "));
+  });
+  const p = new URLSearchParams(location.search);
+  if (p.get("q")) $("q").value = p.get("q");
+  render();
+})();
+})();
+</script>
+</body>
+</html>
