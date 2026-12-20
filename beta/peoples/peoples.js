@@ -131,8 +131,11 @@ window.PEOPLES = [
   ending:{ type:"unknown", label:"Last named in stories set in David's time; nothing outside the Bible" },
   q:{
     came:{ status:"bible",
-      text:"The Bible has no story of their coming: they are simply there, in the desert south, when Israel arrives. Nothing outside the Bible says when, or whether, such a people formed.",
-      anchors:[] },
+      text:"The Bible has no story of their coming: they are simply there, in the desert south, when Israel arrives. Its writers thought of them as very old and once formidable: Balaam's oracles call Amalek “the first of the nations” and measure Israel's future king against Agag, king of Amalek. Nothing outside the Bible says when, or whether, such a people formed.",
+      anchors:[
+        { orig:"רֵאשִׁית גּוֹיִם עֲמָלֵק וְאַחֲרִיתוֹ עֲדֵי אֹבֵד", trans:"“Amalek was the first of the nations; But his end shall come to destruction.”", where:"Numbers 24:20 (JPS 1917). What the writer believed about Amalek's age" },
+        { orig:"וְיָרֹם מֵאֲגַג מַלְכּוֹ וְתִנַּשֵּׂא מַלְכֻתוֹ", trans:"“And his king shall be higher than Agag, And his kingdom shall be exalted.”", where:"Numbers 24:7 (JPS 1917). Agag, the Amalekite king's name in 1 Samuel 15, is here the measure of a great king" }
+      ] },
     names:{
       own:{ status:"none", text:"Nothing. Not one word written by an Amalekite is known.", anchors:[] },
       others:[
@@ -140,12 +143,13 @@ window.PEOPLES = [
           anchor:{ orig:"וַיַּךְ שָׁאוּל אֶת־עֲמָלֵק מֵחֲוִילָה בּוֹאֲךָ שׁוּר אֲשֶׁר עַל־פְּנֵי מִצְרָיִם", trans:"“And Saul smote the Amalekites, from Havilah as thou goest to Shur, that is in front of Egypt.”", where:"1 Samuel 15:7 (JPS 1917). Evidence of the name and of where the writer placed them, not of the event" } }
       ] },
     where:{ status:"bible",
-      text:"Three areas, each from different stories. (1) The Negev and the desert towards Egypt: the main one, in Numbers, and in the stories of Saul and David. (2) The hill country of Ephraim: one burial notice speaks of “the hill-country of the Amalekites” there, and the Song of Deborah links Ephraim and Amalek. (3) East of the Jordan: they appear beside Moab, Ammon and Midian as raiders, and take “the city of palm-trees”. Whether these are one people, three memories, or a name used loosely for desert raiders is not known.",
+      text:"Three areas, each from different stories. (1) The Negev and the desert towards Egypt: the main one, in Numbers, and in the stories of Saul and David. (2) The hill country of Ephraim: one burial notice speaks of “the hill-country of the Amalekites” there, and the Song of Deborah links Ephraim and Amalek. (3) East of the Jordan and the south-east: they appear beside Moab, Ammon and Midian as raiders, and take “the city of palm-trees”; and the story of the four kings in Genesis 14 has a “country of the Amalekites” by Kadesh, on a march through Transjordan and Seir. Whether these are one people, three memories, or a name used loosely for desert raiders is not known.",
       anchors:[
         { orig:"עֲמָלֵק יוֹשֵׁב בְּאֶרֶץ הַנֶּגֶב", trans:"“Amalek dwelleth in the land of the South.”", where:"Numbers 13:29 (JPS 1917). Area 1" },
         { orig:"וַיָּבֹא שָׁאוּל עַד־עִיר עֲמָלֵק וַיָּרֶב בַּנָּחַל", trans:"“And Saul came to the city of Amalek, and lay in wait in the valley.”", where:"1 Samuel 15:5 (JPS 1917). Area 1. The only “city” of Amalek in the Bible; it is not named" },
         { orig:"וַיִּקָּבֵר בְּפִרְעָתוֹן בְּאֶרֶץ אֶפְרַיִם בְּהַר הָעֲמָלֵקִי", trans:"“…and was buried in Pirathon in the land of Ephraim, in the hill-country of the Amalekites.”", where:"Judges 12:15 (JPS 1917). Area 2; compare Judges 5:14, “Out of Ephraim came they whose root is in Amalek”" },
-        { orig:"וַיֶּאֱסֹף אֵלָיו אֶת־בְּנֵי עַמּוֹן וַעֲמָלֵק … וַיִּירְשׁוּ אֶת־עִיר הַתְּמָרִים", trans:"“And he gathered unto him the children of Ammon and Amalek … and they possessed the city of palm-trees.”", where:"Judges 3:13 (JPS 1917), of Eglon king of Moab. Area 3; compare Judges 6:3, with Midian and “the children of the east”" }
+        { orig:"וַיֶּאֱסֹף אֵלָיו אֶת־בְּנֵי עַמּוֹן וַעֲמָלֵק … וַיִּירְשׁוּ אֶת־עִיר הַתְּמָרִים", trans:"“And he gathered unto him the children of Ammon and Amalek … and they possessed the city of palm-trees.”", where:"Judges 3:13 (JPS 1917), of Eglon king of Moab. Area 3; compare Judges 6:3, with Midian and “the children of the east”" },
+        { orig:"וַיָּבֹאוּ אֶל־עֵין מִשְׁפָּט הִוא קָדֵשׁ וַיַּכּוּ אֶת־כׇּל־שְׂדֵה הָעֲמָלֵקִי", trans:"“…and came to En-mishpat—the same is Kadesh—and smote all the country of the Amalekites…”", where:"Genesis 14:7 (JPS 1917), in the story of the four kings, whose march comes down the east side of the Jordan and through Seir. Story geography, not history: it shows a writer placing a “country of the Amalekites” by Kadesh. Where that falls on the map depends on which Kadesh the verse means (see Kadesh on the main map)" }
       ] },
     population:[
       { y:-1050, label:"Any period", value:"Nothing found", status:"none", how:"", source:"The Bible's battle numbers are not counts, and there is no other source" }
@@ -166,13 +170,13 @@ window.PEOPLES = [
     { y:-1005, label:"Amalekites raid Ziklag (as told)", kind:"event", status:"bible", text:"1 Samuel 30:1: “the Amalekites had made a raid upon the South, and upon Ziklag”. In the story this comes after Saul is said to have destroyed them." }
   ],
   places:[
-    { label:"In the Bible", y:-1050, status:"bible", style:"bible", note:"Dashed outlines: where the Bible's stories place the Amalekites, not where a people is attested. South: the Negev and the desert towards Egypt. Centre: “the hill-country of the Amalekites” in Ephraim. East, fainter: the Jordan valley and beyond, where they appear as raiders beside Moab and Midian. Tel Masos is marked only because one theory puts the “city of Amalek” there.",
-      areas:[[[34.25,31.25],[34.9,31.3],[35.3,31.15],[35.2,30.6],[34.7,30.3],[34.2,30.6],[34.0,31.0]],[[35.05,32.08],[35.3,32.1],[35.32,32.3],[35.08,32.3]],[[35.42,31.75],[35.9,31.75],[35.95,32.1],[35.5,32.1]]],
-      faintAreas:[2],
-      towns:[["Tel Masos (a theory)",[34.967,31.213]],["City of palm-trees (Jericho)",[35.444,31.871]]] }
+    { label:"In the Bible", y:-1050, status:"bible", style:"bible", note:"Dashed outlines: where the Bible's stories place the Amalekites, not where a people is attested. South: the Negev and the desert towards Egypt. Centre: “the hill-country of the Amalekites” in Ephraim. East, fainter: the Jordan valley and beyond, where they appear as raiders beside Moab and Midian. South-east, fainter: the “country of the Amalekites” by Kadesh in Genesis 14, drawn here by ʿAyn Mūsā near Petra, where D. Ben-Gad HaCohen places a Kadesh on Edom's border (credited on the main map); if the verse means Kadesh-barnea at ʿAyn el-Qudeirat, it falls inside the southern outline. Tel Masos is marked only because one theory puts the “city of Amalek” there.",
+      areas:[[[34.25,31.25],[34.9,31.3],[35.3,31.15],[35.2,30.6],[34.7,30.3],[34.2,30.6],[34.0,31.0]],[[35.05,32.08],[35.3,32.1],[35.32,32.3],[35.08,32.3]],[[35.42,31.75],[35.9,31.75],[35.95,32.1],[35.5,32.1]],[[35.2,30.15],[35.65,30.15],[35.7,30.55],[35.25,30.55]]],
+      faintAreas:[2,3],
+      towns:[["Tel Masos (a theory)",[34.967,31.213]],["City of palm-trees (Jericho)",[35.444,31.871]],["Kadesh? (ʿAyn Mūsā)",[35.48,30.32]]] }
   ],
   related:[{ t:"Midianites / Kenites, on this page", href:"#midianites" }],
-  todo:["Name the scholars on each side of the historicity question and quote them.","Tel Masos: read Finkelstein, Herzog, Kochavi, Aharoni and Na'aman at the source and give each position exactly.","Where is Pirathon? Mark it once the identification is checked.","Genesis 36:12 (Amalek as a grandson of Esau) and Numbers 24:20: add as what the writers believed about their origin.","Any proposed Amalekite sites in the Negev highlands, with who proposes them."] },
+  todo:["Name the scholars on each side of the historicity question and quote them.","Tel Masos: read Finkelstein, Herzog, Kochavi, Aharoni and Na'aman at the source and give each position exactly.","Where is Pirathon? Mark it once the identification is checked.","Genesis 36:12 (Amalek as a grandson of Esau): add as what the writers believed about their origin.","Any proposed Amalekite sites in the Negev highlands, with who proposes them."] },
 
 /* ======================================================================= */
 { id:"midianites", name:"Midianites / Kenites", era:"In the Bible", color:"#7c8f86", basis:"bible",
