@@ -289,7 +289,7 @@ window.PEOPLES = [
         { who:"Jewish tradition (2 Kings 17; Josephus; the rabbis)", says:"They are foreigners: “the king of Assyria brought men from Babylon, and from Cuthah … and placed them in the cities of Samaria instead of the children of Israel” (2 Kings 17:24). Hence “Cutheans”.", status:"anchor" },
         { who:"Samaritan tradition", says:"They are Israel, the tribes of Joseph and Levi, who never left the land and kept the true holy place on Gerizim; it was Judah that broke away. Their own chronicles are still to quote here.", status:"to quote" },
         { who:"A voice from the north, in a Judean book (Ezra 4:2)", says:"“Let us build with you; for we seek your God, as ye do; and we do sacrifice unto Him since the days of Esarhaddon king of Assyria, who brought us up hither.” The speakers, as the writer tells it, worship Israel's God and descend from people Assyria brought in.", status:"anchor" },
-        { who:"The assessment of historians (I. Koch 2019; G. Knoppers 2013)", says:"Both, joined: northern Israelites who remained, and deportees settled among them, merging over the following centuries.", status:"anchor" }
+        { who:"The assessment of historians (I. Koch 2019; G. Knoppers 2013)", says:"The middle road between “purely Israelite” and “purely outsiders”: a mixed population. Northern Israelites who remained and deportees settled among them merged over the following centuries. In Koch's words, “the native and imported populations eventually merged”; he cites Knoppers for it, and points to towns where the newcomers have left traces.", status:"anchor" }
       ] }
   },
   events:[
@@ -308,7 +308,7 @@ window.PEOPLES = [
       areas:[], towns:[["Kiryat Luza (Mount Gerizim)",[35.273,32.2]],["Holon",[34.78,32.01]]] }
   ],
   related:[{ t:"Main map: Samaria falls, c. 720 BCE", href:"../merged/#dep720" },{ t:"Main map: Nablus", href:"../merged/#nablus" },{ t:"Israelites, on this page", href:"#israelites" }],
-  todo:["The Samaritans' own account of their origin, from their chronicles, in their own words.","Knoppers (2013) and Levin (2013): read and quote; what excavations on Mount Gerizim show about when the holy place was built.","Whether the countryside of Samaria carried on while the cities were emptied: Koch's and others' field evidence, to cite.","“Shamerim”: an anchor for the name.","The centuries after 529: conversion, taxation, emigration; dated evidence for the decline.","Today's numbers, from the community's own count."] },
+  todo:["The Samaritans' own account of their origin, from their chronicles, in their own words.","Knoppers (2013) and Levin (2013): read and quote; what excavations on Mount Gerizim show about when the holy place was built.","“Shamerim”: an anchor for the name.","The centuries after 529: conversion, taxation, emigration; dated evidence for the decline.","Today's numbers, from the community's own count."] },
 
 /* ======================================================================= */
 { id:"amalekites", name:"Amalekites", era:"In the Bible", color:"#8c7b6b", basis:"bible",
