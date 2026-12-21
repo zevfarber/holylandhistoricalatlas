@@ -245,11 +245,17 @@ ERAS.forEach((e, i) => {
 slider.max = ERAS.length - 1;
 slider.addEventListener("input", () => setEra(+slider.value));
 
+// Centre a stop by moving the strip only. scrollIntoView also moved the whole page, so phones opened past the top.
+function stripTo(b){
+  const s = $("stops"), r = b.getBoundingClientRect(), q = s.getBoundingClientRect();
+  s.scrollTo({left: s.scrollLeft + r.left - q.left - (q.width - r.width) / 2, behavior: "smooth"});
+}
+
 function setEra(i, quiet){
   if (wide) setWide(ERAS[eraIx], false);
   eraIx = i;
   if (!quiet){ showDetail(null); eraCard(); }   // MERGED: quiet = only the map changes (inside a city)
-  [...$("stops").children].forEach((b, k) => { b.classList.toggle("on", k === i); if (k === i) try { b.scrollIntoView({inline:"center", block:"nearest", behavior:"smooth"}); } catch(err){} });
+  [...$("stops").children].forEach((b, k) => { b.classList.toggle("on", k === i); if (k === i) stripTo(b); });
   if (!quiet) try { history.replaceState(null, "", "#" + ERAS[i].id); } catch(err){}
   ERAS.forEach((e, k) => {
     const on = k === i;

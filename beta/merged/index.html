@@ -22,15 +22,6 @@ html,body{height:100%;margin:0}
 body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.45}
 body{display:flex;flex-direction:column}
 .app{position:relative;flex:1 1 auto;min-height:560px;overflow:hidden}
-/* beta banner (19 Dec 2026): what the beta is, and an invitation to write */
-#betabar{flex:0 0 auto;display:flex;align-items:center;gap:12px;padding:7px 14px;background:#2c2924;color:#f2e9d6;font-size:13.5px;line-height:1.4;z-index:5}
-#betabar b{color:#e8c98a;font-weight:600;letter-spacing:.02em}
-#betabar a{color:#fff}
-#betabar p{margin:0;flex:1}
-#betabar button{all:unset;cursor:pointer;font-size:20px;line-height:1;padding:2px 6px;color:#f2e9d6;opacity:.8}
-#betabar button:hover,#betabar button:focus-visible{opacity:1;outline:1px solid #f2e9d6;border-radius:3px}
-#betabar[hidden]{display:none}
-@media (max-width:760px){ #betabar{font-size:12.5px;padding:6px 10px} #betabar .long{display:none} }
 #map{position:absolute;inset:0}
 
 /* area labels on the map */
@@ -59,8 +50,6 @@ body{display:flex;flex-direction:column}
 /* panels */
 .panel{position:absolute;z-index:2;background:var(--panel);border:1px solid var(--rule);border-radius:6px;box-shadow:0 6px 24px rgba(44,41,36,.12)}
 .title{top:16px;left:16px;padding:12px 16px;max-width:min(330px,calc(100% - 32px))}
-.title .home{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--ink-soft);text-decoration:none;margin:0 0 6px}
-.title .home:hover,.title .home:focus-visible{color:var(--accent);text-decoration:underline}
 .title h1{font-family:var(--display);font-weight:600;font-size:22px;line-height:1.15;margin:0}
 .title .mock{margin:8px 0 0;font-size:12.5px;color:var(--ink-soft);border-top:1px solid var(--rule);padding-top:8px}
 .title .mock b{color:var(--ink);font-weight:600}
@@ -72,13 +61,8 @@ body{display:flex;flex-direction:column}
 .k.wash{background:rgba(201,162,39,.16)}
 .k.nb{background:radial-gradient(ellipse at center,rgba(155,141,122,.5) 30%,rgba(155,141,122,0) 75%)}
 .linkbtn{color:var(--accent);font-size:12.5px;display:inline-block;margin-top:8px}
-/* links to the reference pages (20 Dec 2026); room for "Explore the peoples" and "Explore the nations" later */
-.explore{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:8px 0 4px}
-.explore span{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);font-weight:600;margin-right:2px}
-.explore a{font-size:12.5px;font-weight:600;color:var(--accent);text-decoration:none;padding:2px 9px;border:1px solid var(--accent);border-radius:999px}
-.explore a:hover{background:rgba(46,74,122,.1)}
 
-.card{top:16px;right:56px;width:330px;max-height:calc(100% - 225px);overflow:auto;padding:14px 16px}
+.card{top:16px;right:56px;width:330px;max-height:calc(100% - 285px);overflow:auto;padding:14px 16px}
 .card .year{font-family:var(--display);font-size:30px;line-height:1;font-variant-numeric:tabular-nums}
 .card .etitle{font-weight:600;margin-top:6px}
 .span{margin:6px 0 0;font-size:13px;color:#5a4a2a;background:#f1e7cf;border-radius:6px;padding:3px 8px;display:inline-block}
@@ -169,7 +153,7 @@ ul.ev{margin:4px 0 0;padding-left:18px;font-size:13.5px;display:flex;flex-direct
   .app{height:auto;overflow:visible;display:flex;flex-direction:column;gap:12px;padding:0 0 16px}
   #map{position:relative;inset:auto;aspect-ratio:1/1.1}
   .panel{position:relative;inset:auto;margin:0 16px;width:auto;max-width:none;max-height:none;box-shadow:none}
-  .title{order:-1;margin-top:16px}
+  .title{order:3}   /* the map comes first, right under the top bar */
   .time{order:1}
   .card{order:2}
 }
@@ -242,7 +226,8 @@ ul.ev{margin:4px 0 0;padding-left:18px;font-size:13.5px;display:flex;flex-direct
 #cm .detail .contested{font-size:12.5px;margin-top:8px;padding:6px 8px;border-left:3px solid #a0522d;background:rgba(160,82,45,.07)}
 
 /* ---------- MERGED: cities on the borders map ---------- */
-.title{max-height:calc(100% - 200px);overflow:auto}
+.title{max-height:calc(100% - 250px);overflow:auto}   /* ends above the time bar */
+.app.incity .title{max-height:calc(100% - 165px)}
 .cmk{position:relative;width:12px;height:12px;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .5s ease;white-space:nowrap}
 .cmk .cl{position:absolute;top:50%;left:13px;transform:translateY(-50%)}
 .cmk.pl .cl{left:auto;right:13px}
@@ -318,19 +303,14 @@ ul.ev{margin:4px 0 0;padding-left:18px;font-size:13.5px;display:flex;flex-direct
 </style>
 </head>
 <body>
-<div id="betabar" role="note">
-  <p><b>Beta preview.</b> This atlas is being built in the open, one place and one period at a time. <span class="long">Borders are approximate, drawn from the sources; for most periods no exact line is known. Many quotes and translations (some made by AI, and marked so) are still to be checked against the printed page, and scholars have not yet reviewed it. </span>See a mistake, know a better source, or want to take part? Write to <a href="mailto:connect@holylandhistoricalatlas.org?subject=Beta%20map%20feedback">connect@holylandhistoricalatlas.org</a>. <a href="/">Home page</a></p>
-  <button type="button" id="betaclose" aria-label="Close this note">×</button>
-</div>
+<script src="../topbar.js?v=1" data-page="map"></script>
 <div class="app">
 <div id="map" role="application" aria-label="Map of the region with the borders and the cities of the year chosen on the time slider"></div>
 
 <header class="panel title">
-  <a class="home" href="/" title="Back to the home page">⌂ HolyLand Historical Atlas · Home</a>
   <div id="maptitle">
     <h1>The Holy Land through time</h1>
     <p class="mock"><b>Beta map.</b> Borders and cities on one map and one year. The main cities of each period are shown; zoom in for more. Click a city to enter it. Borders are approximate; click any area or name for the reasoning and the evidence.</p>
-    <nav class="explore" aria-label="Explore the atlas"><span>Explore</span><a href="../cities/">Cities and sites</a><a href="../geography/">Seas, rivers and mountains</a><a href="../names/">Names of the land</a><a href="../peoples/">Peoples of the land</a></nav>
     <ul class="legend">
       <li><span class="k soft"></span>Approximate: no line known, so the colour fades out</li>
       <li><span class="k firm"></span>A signed, documented border</li>
@@ -338,7 +318,6 @@ ul.ev{margin:4px 0 0;padding-left:18px;font-size:13.5px;display:flex;flex-direct
       <li><span class="k nb"></span>Neighbouring lands, in muted colours</li>
     </ul>
     <div class="clist" id="clist"></div>
-    <p class="mock">This beta is being built in the open, and the goal is to partner with experts. Beside scholars, we are looking for language partners, Arabic first, for the English, Hebrew and Arabic atlas to come, and for other kinds of help. Write to <a href="mailto:connect@holylandhistoricalatlas.org?subject=Partnering%20with%20the%20Atlas">connect@holylandhistoricalatlas.org</a>.</p>
   </div>
   <div id="citytitle" hidden></div>
 </header>
@@ -386,17 +365,11 @@ function oval(cx, cy, rx, ry){
     const cities = [...ai.matchAll(/<script src="(cities\/[^"]+)"/g)].map(m => "../atlas/" + m[1]);
     // All files download at once; async=false keeps them running in this order.
     const data = ["../borders/" + bv, ...cities].map(s => load(s).catch(err => console.error("not loaded:", err.message)));
-    const own = ["main-cities.js?v=5", "engine.js?v=13", "../atlas/city-photos.js?v=1", "cities.js?v=11", "geo-shapes.js?v=1", "geo-data.js?v=2", "geo.js?v=3"].map(load);
+    const own = ["main-cities.js?v=5", "engine.js?v=14", "../atlas/city-photos.js?v=1", "cities.js?v=11", "geo-shapes.js?v=1", "geo-data.js?v=2", "geo.js?v=3"].map(load);
     await Promise.all(data);
     if (!window.BORDERS) throw new Error("borders.js");
     await Promise.all(own);
   } catch(err){ console.error(err); fail("The map's data did not load. Reload the page."); }
-})();
-</script>
-<script>
-(function(){ const bar = document.getElementById("betabar");
-  try { if (localStorage.getItem("hha-betabar") === "closed") bar.hidden = true; } catch(e){}
-  document.getElementById("betaclose").addEventListener("click", () => { bar.hidden = true; try { localStorage.setItem("hha-betabar", "closed"); } catch(e){} dispatchEvent(new Event("resize")); });
 })();
 </script>
 </body>
