@@ -9,7 +9,7 @@ const STOPS = [
   {name:"Village", from:1600, to:1917, ruler:"The Ottoman Empire", tint:"#cdb8a2", note:"A Muslim village on the lower western slope of the Carmel, above the coastal road (to anchor). When it began is still being researched; older remains are reported nearby. Travellers of the 1870s describe it (to anchor)."},
   {name:"British", from:1917, to:1948, ruler:"British military rule, then the British Mandate (Haifa district)", tint:"#d8b4b4", note:"The village works the lands below the Carmel; many of its men work in nearby Zikhron Yaʿakov (to anchor). Figures in the Mandate statistics to anchor."},
   {name:"1948", from:1948, to:1949, exact:true, ruler:"British Mandate, then Israel", tint:"#d6c2a0", note:"Fureidis is not emptied in 1948. After Tantura is taken on 22–23 May 1948, its women, children and old people are brought to Fureidis, and many go on from there to Tulkarm (see Dor). Why Fureidis stayed, and what happened to Tantura's people here, is contested; each side's account is being gathered, and nothing more is shown until each side is anchored."},
-  {name:"Israel", from:1949, to:2026, ruler:"Israel", tint:"#b4c6e0", note:"An Arab local council in Israel (year to anchor). Some of Tantura's families stay and live here. Popular culture and memory (to anchor)."}
+  {name:"Israel", from:1949, to:2026, ruler:"Israel", tint:"#b4c6e0", note:"An Arab local council in Israel (year to anchor). Some of Tantura's families stay and live here (to anchor). Popular culture and memory (to anchor)."}
 ];
 
 function perPeriod(from, to, f){
