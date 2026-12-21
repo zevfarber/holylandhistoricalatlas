@@ -277,6 +277,7 @@ window.PEOPLES = [
       text:"The hills of Samaria around Shechem and Mount Gerizim; in Roman and Byzantine times also the coastal plain and cities such as Caesarea, and communities abroad (Delos, Egypt, Damascus). Today two communities: Kiryat Luza on Mount Gerizim, and Holon." },
     population:[
       { y:529, label:"529 CE", value:"“100,000 perished” (Procopius); “20,000 fell” (Malalas)", status:"ancient", how:"Two Byzantine writers' figures for the dead of the revolt. They do not agree, and neither is a count; both show a people numbered in the many tens of thousands.", source:"Procopius, Secret History 11.29; John Malalas, Chronographia 18.35" },
+      { y:1922, label:"1922", value:"157 Samaritans", status:"anchor", how:"The British administration's estimate.", source:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 33" },
       { y:2025, label:"Today", value:"Under a thousand people, in two communities", status:"general", how:"", source:"Figure to cite from the community's own count" }
     ],
     ending:{ status:"anchor",
@@ -780,6 +781,50 @@ window.PEOPLES = [
   todo:["Who lived at Dor and Jaffa before the Persian period: cite the excavations (Dor: Sikil, then Phoenician-style finds; Jaffa) rather than rest on consensus.","Carthage: cite the earliest archaeological dates, and the Carthaginians' own name for themselves (it bears on the Canaanite question).","Phoenician or Canaanite? Quote each scholarly view in its own words (e.g. J. Quinn, In Search of the Phoenicians, 2018, and her critics).","Maresha's “Sidonians” (Hellenistic tomb inscription): quote.","Did they call themselves Canaanites? (coins of Laodicea; Augustine): check.","The last Phoenician inscriptions on the coast of the land.","A population estimate for the coastal towns."] },
 
 /* ======================================================================= */
+{ id:"greeks", name:"Greeks", era:"Classical", color:"#4f8fb8",
+  lede:"After Alexander's conquest in 332 BCE, Macedonian and Greek soldiers, officials and settlers came to the land, and its cities took Greek names, Greek institutions and the Greek language. The hard question is who the later “Greeks” were. In Josephus's account of Caesarea in the 60s CE, the same townspeople are called “Syrians” and “Greeks” in turn: Greek here names a way of life and a civic body more than a place of origin. This is a first frame; the open problems are listed below.",
+  domain:[-400, 800],
+  presence:[[-332,0],[-300,0.35],[-200,0.65],[-100,0.8],[70,0.8],[300,0.6],[500,0.45],[640,0.25],[750,0]],
+  phases:[{from:-332, to:-63, label:"Under the Ptolemies and Seleucids"},{from:-63, to:640, label:"Greek cities under Rome"}],
+  ending:{ type:"merged", label:"Merged into the land's town populations; Greek stayed the language of the church" },
+  q:{
+    came:{ status:"consensus",
+      text:"With Alexander's army in 332 BCE and under the kings who followed him, the Ptolemies of Egypt and then the Seleucids of Syria. How many settlers came, as against local people who took up Greek ways, no source says. The atlas so far anchors the conquest and the Greek-named cities, not the settlers themselves.",
+      anchors:[
+        { orig:"μεγάλη δὲ πόλις ἡ Γάζα ἦν καὶ ἐπὶ χώματος ὑψηλοῦ ᾤκιστο", trans:"“The city of Gaza was large, and had been built upon a lofty mound…” (Chinnock, 1884). Alexander took it in 332 BCE after a siege of about two months.", where:"Arrian, Anabasis of Alexander 2.26.1 (2nd century CE, from earlier accounts)" }
+      ] },
+    names:{
+      own:{ status:"to quote", text:"Hellenes (Ἕλληνες). A text from one of the land's own cities in which its people call themselves so is still to quote." },
+      others:[
+        { n:"Greeks, and “Syrians”, for the same people", orig:"Ἕλληνες · Σύροι", by:"Josephus, of the non-Jewish townspeople of Caesarea", status:"anchor",
+          anchor:{ orig:"“The Syrians confessed also that its builder was a Jew; but they still said, however, that the city was a Grecian city … and the Greeks thought it a shame for them to be overcome by the Jews.”", trans:"", where:"Josephus, Jewish War 2.266–267, in W. Whiston's translation (1737); the Greek is still to add" } },
+        { n:"Yevanim", orig:"יְוָנִים", by:"Hebrew, from “Ionians”", status:"consensus" }
+      ] },
+    where:{ status:"anchor", text:"In cities, not in a territory: on the coast, around the Sea of Galilee and east of the Jordan, where old towns were refounded under Greek names and new ones built. The map marks cities that the atlas has anchored under their Greek names, and those Josephus lists as the “Syrian” cities of 66 CE. The countryside between them is not drawn as Greek.",
+      anchors:[
+        { orig:"τὴν Σκυθῶν πόλιν προσαγορευομένην", trans:"“the so-called city of the Scythians” (Scythopolis, the old Beth-shean), in 218 BCE", where:"Polybius 5.70.4" },
+        { orig:"Ἀμμάν … ἡ νῦν Φιλαδελφία, πόλις ἐπίσημος τῆς Ἀραβίας", trans:"“Amman: now Philadelphia, a famous city of Arabia”", where:"Eusebius, Onomasticon, ed. Klostermann (1904), p. 16 (early 4th century CE)" },
+        { orig:"“…their neighboring cities, Philadelphia, and Sebonitis, and Gerasa, and Pella, and Scythopolis, and after them Gadara, and Hippos…”", trans:"", where:"Josephus, Jewish War 2.458–459 (Whiston), on the cities attacked in 66 CE" }
+      ] },
+    population:[
+      { y:-200, label:"Any period", value:"Nothing found yet", status:"none", how:"No ancient count of Greeks in the land has been gathered.", source:"" }
+    ],
+    ending:{ status:"consensus", text:"A tapering off, and a change of meaning. Under Rome the cities stay Greek in speech and custom; with Christianity, “Hellene” comes to mean pagan, and Greek-speaking townspeople are simply Christians and “Romans”. After the 630s Arabic slowly takes the place of Greek. Greek lives on as the language of the Orthodox church. Each step still needs its dated evidence.", anchors:[], views:[] }
+  },
+  events:[
+    { y:-332, label:"Alexander takes Tyre and Gaza", kind:"arrive", map:"dep332", status:"anchor", text:"Persian rule ends; Macedonian rule begins. Tyre's fall is a removal stop on the main map." },
+    { y:-218, label:"Scythopolis and Philadelphia named", kind:"event", map:"sel", status:"anchor", text:"Polybius, telling of Antiochus III's campaign, uses the Greek names of Beth-shean and of Rabbat-Ammon's district." },
+    { y:66, label:"“Greeks” and Jews fight over Caesarea", kind:"event", map:"caesarea", status:"anchor", text:"Josephus: the “Syrians” say Caesarea is “a Grecian city”; fighting follows, and then attacks on the cities of the region. Josephus is a party to this war, and his is the only account." }
+  ],
+  places:[
+    { label:"c. 200 BCE – 100 CE", y:1, status:"anchor", note:"Cities with Greek names and institutions. A mark is a city, not a population count; who lived in each, and how they saw themselves, is the open question.",
+      areas:[],
+      towns:[["Ptolemais",[35.07,32.925]],["Caesarea",[34.892,32.5]],["Gaza",[34.46,31.52]],["Scythopolis",[35.502,32.504]],["Hippos",[35.66,32.779]],["Gadara",[35.68,32.655]],["Pella",[35.615,32.45]],["Gerasa",[35.891,32.281]],["Philadelphia",[35.934,31.955]]] }
+  ],
+  related:[{href:"../merged/#ptol", t:"Ptolemaic rule on the main map"},{href:"../merged/#sel", t:"Seleucid rule on the main map"},{href:"#phoenicians", t:"Phoenicians"}],
+  todo:["Who counted as a Greek: settlers and their descendants, or anyone of Greek education and citizenship? Each scholar's view in their own words.","A city's own inscription or coin in which its people name themselves.","Evidence for actual settlers: military colonies, the Zenon papyri, Samaria as a Macedonian colony.","The Greek of Josephus's passages.","Dated evidence for the change from Greek to Arabic.","A research brief on the Greeks is out; its report will be applied here."] },
+
+/* ======================================================================= */
 { id:"nabataeans", name:"Nabataeans", era:"Classical", color:"#b5566b",
   lede:"Herders and caravan traders of the desert south and east of the Dead Sea, who built a kingdom with its capital at Petra and towns across the Negev. In their own inscriptions they are Nabaṭu; Greek and Jewish writers call them Arabs. Rome took the kingdom in 106 CE. The people were not removed. Whether they are a people apart from the later Arabs of the land, or the same people under an older name, is the open question of this entry.",
   domain:[-400, 500],
@@ -833,8 +878,57 @@ window.PEOPLES = [
   todo:["Nabataeans and later Arabs: quote scholars on each side in their own words, with the evidence each uses (personal names, language of the inscriptions, the script).","Do the Nabataeans ever call themselves Arabs? Check the inscriptions.","The last dated Nabataean inscriptions and the last use of the name: these set the taper of the band.","What became of the Edomites who lived there before them.","Negev towns: an anchor for each as a Nabataean foundation (Oboda's inscriptions first).","Greek text of Diodorus 19.94.4; Strabo 16.4.21 and 16.4.26 on their way of life three centuries later.","A population estimate for Petra, read at its source."] },
 
 /* ======================================================================= */
+{ id:"romans", name:"Romans", era:"Roman period", color:"#a33b3b",
+  lede:"Rome ruled the land from 63 BCE. Romans in the narrow sense were few: governors and their staff, soldiers of the legions, and veterans settled in colonies. From the start the word was a legal status, not a descent: soldiers were recruited across the empire, and local people could become citizens. In time every free person in the empire was a Roman, and the Greek-speaking Christians of the Byzantine centuries called themselves just that.",
+  domain:[-100, 700],
+  presence:[[-63,0],[6,0.25],[70,0.55],[135,0.75],[212,0.6],[330,0.3],[640,0]],
+  phases:[{from:-63, to:70, label:"Governors and garrisons"},{from:70, to:330, label:"Legions and colonies"}],
+  nameLives:{from:330, to:640, label:"“Romans” as the name of all the empire's people, until the conquest of the 630s"},
+  ending:{ type:"merged", label:"The name widened to everyone; the soldiers and colonists merged into the towns" },
+  q:{
+    came:{ status:"anchor",
+      text:"As conquerors in 63 BCE, as governors from 6 CE, and in numbers after the revolt of 66–70, when the Tenth Legion was left in Jerusalem's ruins. Josephus records one settlement of discharged soldiers by name. Later a second legion camped by Megiddo, at the place still called Legio centuries afterwards.",
+      anchors:[
+        { orig:"[PO]NTIVS PILATVS [PRAEF]ECTVS IVDA[EA]E", trans:"“Pontius Pilate, prefect of Judaea.”", where:"Pilate stone from Caesarea (Israel Museum, IAA 1961-529), c. 26–36 CE. CIIP II 1277. Brackets = restored" },
+        { orig:"“However, he assigned a place for eight hundred men only, whom he had dismissed from his army, which he gave them for their habitation; it is called Emmaus”", trans:"", where:"Josephus, Jewish War 7.217, in W. Whiston's translation (1737); “he” is Vespasian, after 70 CE. The Greek is still to add" },
+        { orig:"ἀπέχουσα Λεγεῶνος σημείοις ϛ", trans:"“six milestones from Legio”: the town that grew by the legion's camp, used as a landmark", where:"Eusebius, Onomasticon (early 4th century), ed. Lagarde p. 272" }
+      ] },
+    names:{
+      own:{ status:"anchor", text:"Romani; in Greek, Rhomaioi. On coins and inscriptions the colonies carry the titles of Roman towns. By the Byzantine centuries “Romans” is what the empire's Greek-speaking people call themselves; they never said “Byzantine”.",
+        anchors:[
+          { orig:"COL AEL CAPIT", trans:"“Colonia Aelia Capitolina”: Jerusalem refounded as a Roman colony under Hadrian", where:"City coins of Aelia Capitolina; see Jerusalem on the main map" },
+          { orig:"colonia Claudi Caesaris Ptolemais, quae quondam Acce", trans:"“a colony of Claudius Caesar, Ptolemais, which was once Acce”", where:"Pliny, Natural History 5.75 (1st century CE)" }
+        ] },
+      others:[
+        { n:"Romans", orig:"Ῥωμαῖοι", by:"Greek writers; later the empire's own people", status:"anchor", see:"main map, 634 CE" },
+        { n:"Kittim; Edom", orig:"כִּתִּיִּים · אֱדוֹם", by:"Jewish writers, as cover names for Rome (the Dead Sea scrolls; the rabbis)", status:"to quote" },
+        { n:"al-Rūm", orig:"الروم", by:"Arabic, for the Byzantines", status:"consensus" }
+      ] },
+    where:{ status:"anchor", text:"At points, not across the country: the governor's seat at Caesarea, the legions' camps at Jerusalem and by Megiddo, and the colonies. Everywhere else Rome ruled people who were not, at first, Romans." },
+    population:[
+      { y:72, label:"After 70 CE", value:"800 veterans at Emmaus", status:"ancient", how:"One settlement, in Josephus's figure. A legion on paper was some five thousand men; the garrison's real numbers here are still to gather.", source:"Josephus, Jewish War 7.217" }
+    ],
+    ending:{ status:"consensus", text:"By widening until it no longer set anyone apart. Scholars date the grant of citizenship to nearly all free people of the empire to 212 CE (the edict's text is still to quote here). After that a “Roman” in this land is any townsman or villager, of whatever descent. The legions leave or change; the colonies become ordinary cities. Roman rule itself ends with the conquest of 634–640.", anchors:[], views:[] }
+  },
+  events:[
+    { y:-63, label:"Pompey takes Jerusalem", kind:"arrive", map:"pompey", status:"anchor", text:"The land comes under Rome." },
+    { y:6, label:"Judaea under Roman governors", kind:"event", map:"roman", status:"anchor", text:"Prefects such as Pontius Pilate govern from Caesarea." },
+    { y:70, label:"The Tenth Legion camps in Jerusalem", kind:"event", map:"y70", status:"anchor", text:"After the revolt. The destruction itself is a removal stop on the Jews' line and on the main map." },
+    { y:72, label:"Veterans settled at Emmaus", kind:"arrive", status:"anchor", text:"Josephus: “eight hundred men only, whom he had dismissed from his army”." },
+    { y:130, label:"Jerusalem refounded as Aelia Capitolina", kind:"event", map:"y140", status:"anchor", text:"A Roman colony on the ruins; after 135 Jews are barred from it." },
+    { y:212, label:"Citizenship for nearly all", kind:"outside", status:"consensus", text:"The emperor Caracalla's edict, as scholars date it. From here “Roman” no longer marks a group apart." }
+  ],
+  places:[
+    { label:"c. 150 CE", y:150, status:"anchor", note:"The governor's city, the two legionary camps, and the colonies anchored so far. Marks, not areas: the Romans here were garrisons and town bodies.",
+      areas:[],
+      towns:[["Caesarea",[34.892,32.5]],["Aelia Capitolina",[35.231,31.777]],["Legio",[35.19,32.58]],["Ptolemais (colony)",[35.07,32.925]],["Emmaus",[34.989,31.839]],["Berytus (colony)",[35.5,33.895]]] }
+  ],
+  related:[{href:"../merged/#roman", t:"The Roman period on the main map"},{href:"../merged/#y140", t:"Syria Palaestina on the main map"},{href:"#greeks", t:"Greeks"}],
+  todo:["Where the soldiers came from: the legions' recruitment, from inscriptions.","Caesarea as a colony under Vespasian (Pliny 5.69): quote the Latin.","The edict of 212 (Papyrus Giessen 40): quote it.","Latin inscriptions of the land as evidence of who used Latin, and until when.","Other colonies and camps (Neapolis, Sebaste, Bostra, Aila) by date.","The Greek of Josephus on Emmaus; which Emmaus is meant is debated."] },
+
+/* ======================================================================= */
 { id:"arabs", name:"Arabs", era:"Iron Age → today", color:"#3a7d44",
-  lede:"People called Arabs appear at the edges of the land from the Iron Age: in the desert, along the trade roads, and as neighbours of Judah in Nehemiah's day. After the conquest of the 630s the land's rulers are Arabs, and over the following centuries Arabic becomes the speech of most of its people. This is a first frame only. How Arabs here have named themselves over time, and when “Palestinian” became a name of their own, is being researched apart and is not on this page yet.",
+  lede:"People called Arabs appear at the edges of the land from the Iron Age: in the desert, along the trade roads, and as neighbours of Judah in Nehemiah's day. After the conquest of the 630s the land's rulers are Arabs, and over the following centuries Arabic becomes the speech of most of its people. This is a first frame. When “Palestinian” became a name of their own is laid out under the second question, from the documents found so far.",
   domain:[-900, 2030],
   presence:[[-860,0],[-720,0.15],[-430,0.25],[-100,0.28],[600,0.3],[640,0.5],[900,0.75],[1300,0.95],[1900,1],[2026,1]],
   phases:[{from:-860, to:634, label:"Arabs at the edges"},{from:634, to:2030, label:"Arabic becomes the land's language"}],
@@ -847,7 +941,15 @@ window.PEOPLES = [
         { orig:"וְגֶשֶׁם הָעַרְבִי", trans:"“…Sanballat the Horonite, and Tobiah the servant, the Ammonite, and Geshem the Arabian…”", where:"Nehemiah 2:19 (JPS 1917); also 4:1, “the Arabians” (הָעַרְבִים) beside the Ammonites and the Ashdodites" }
       ] },
     names:{
-      own:{ status:"none", text:"Held. What Arabs of this land have called themselves, period by period, is being researched on its own, with each claim anchored, and will be added only after review." },
+      own:{ status:"anchor", text:"Arabs; and, in the 20th century, Palestinians. The documents gathered so far show the steps, and the scholars read them differently. In the revolt of 1834 the one eyewitness opened so far names the rebels by town and class (“the fellaheen of Nablus”, “the people of Hebron”), with no shared name; the rebels' own letters are not yet read. In February 1919 the first congress of the country's Arab leaders calls the country part of Arab Syria. In December 1920 the third congress speaks for “the Palestinian Arab people”. Under the British, “Palestinian” is also a citizenship, held by Arabs and Jews alike (1925). In 1948 Constantine Zurayk still writes of “the Arabs of Palestine”. The PLO's charter (1964/1968) joins the two: a “Palestinian Arab people” that is part of the Arab nation. Historians date a Palestinian identity anywhere from a local sense of the country in the 17th century (H. Gerber), through 1834 (B. Kimmerling and J. Migdal) and the years around the First World War (R. Khalidi), to the political movement of 1918–1920 (Y. Porath, M. Muslih, D. Pipes); they differ less over the documents than over what counts as an identity. Earlier uses reported in the newspaper Filasṭīn (1914, 1921) are not yet checked at the source. A fuller page on the term is planned.",
+        anchors:[
+          { orig:"“The fellaheen of Nablus were hiding behind the rocks and trees.”", trans:"", where:"Neophytos of Cyprus, a Greek monk in Jerusalem in 1834, in S. N. Spyridon's translation, “Annals of Palestine 1821–1841”, Journal of the Palestine Oriental Society 18 (1938). “Palestine” in the title is the translator's word", check:"read by our research assistant (Grok), not yet re-opened by us" },
+          { orig:"إنا لا نعتبر فلسطين الا جزءا من اجزاء سوريا العربية لم تفصل عنها في دور من ادوارها", trans:"“We consider Palestine nothing but a part of Arab Syria, from which it has never been separated at any stage.”", where:"First Palestinian Arab Congress, Jerusalem, petition of 3 February 1919; Arabic as given by PalQuest", check:"read by our research assistant (Grok), not yet re-opened by us" },
+          { orig:"al-shaʿb al-filasṭīnī al-ʿarabī", trans:"The congress, “legally representing all classes and elements of the Palestinian Arab people”, asks for a national government.", where:"Third Palestinian Arab Congress, Haifa, report of 18 December 1920, from a transcription", check:"read by our research assistant (Grok) in a transcription; the Arabic is given here in Latin letters only, and the printed report is still to see" },
+          { orig:"“Turkish subjects habitually resident in the territory of Palestine upon the 1st day of August, 1925, shall become Palestinian citizens.”", trans:"", where:"Palestinian Citizenship Order, 1925, Art. 1(1), Palestine Gazette", check:"read by our research assistant (Grok), not yet re-opened by us" },
+          { orig:"“the Arabs of Palestine”", trans:"His words for the people in 1948; “Palestinian” does not appear in the translation.", where:"C. Zurayk, The Meaning of the Disaster (Arabic, Beirut, August 1948), tr. R. B. Winder (1956), pp. 6–8. Read by us in the English; the Arabic not yet seen" },
+          { orig:"“Palestine is the homeland of the Palestinian Arab people and an integral part of the Great Arab Homeland, and the people of Palestine is a part of the Arab nation.”", trans:"", where:"Palestinian National Charter, Art. 1 (1964; text of 1968), as given in a UN letter", check:"read by our research assistant (Grok), not yet re-opened by us" }
+        ] },
       others:[
         { n:"Arabs", orig:"Aribi (Assyrian) · עַרְבִים (Hebrew)", by:"Assyrian kings and the Bible, for desert peoples and their kings", status:"anchor", see:"the anchors under “When did they come?”" },
         { n:"Arabes", orig:"Ἄραβες", by:"Greek writers, of the Nabataeans among others", status:"anchor", see:"Nabataeans, on this page" },
@@ -864,6 +966,8 @@ window.PEOPLES = [
     { y:-716, label:"“Faraway Arabs” settled in Samaria", kind:"arrive", status:"anchor", text:"Sargon II's annals say he defeated four Arab tribes and settled their survivors in the city Samaria." },
     { y:-445, label:"Geshem the Arabian", kind:"event", status:"anchor", text:"Nehemiah names an Arab leader, and “the Arabians”, among those who oppose the rebuilding of Jerusalem's wall." },
     { y:634, label:"The Arab armies arrive", kind:"arrive", map:"conq634", status:"anchor", text:"The conquest of the land takes about seven years, 634 to 640/641. See the main map for the sources." },
+    { y:1834, label:"Revolt against Ibrahim Pasha", kind:"event", status:"anchor", text:"The witness read so far names the rebels by town and class, not by one name. The rebels' own letters are still to read." },
+    { y:1920, label:"A congress speaks for “the Palestinian Arab people”", kind:"event", status:"anchor", text:"Haifa, December 1920. The congress of February 1919 had called the country part of Arab Syria." },
     { y:1948, label:"Arabs of the areas that became Israel leave their homes", kind:"removal", map:"dep1948a", status:"anchor", text:"A removal stop on the main map, with each side's account in its own words." },
     { y:1967, label:"Flight from the West Bank and the Golan", kind:"removal", map:"dep1967", status:"anchor", text:"A removal stop on the main map, with each side's account in its own words." }
   ],
@@ -873,7 +977,50 @@ window.PEOPLES = [
       towns:[["Samaria",[35.19,32.276]],["Jerusalem",[35.235,31.778]]] }
   ],
   related:[{href:"#nabataeans", t:"Nabataeans"},{href:"../merged/#conq634", t:"634 on the main map"},{href:"../merged/#dep1948a", t:"1948 on the main map"},{href:"../merged/#dep1967", t:"1967 on the main map"}],
-  todo:["Own names through time: held for separate research and review.","The earliest Assyrian mention of an Arab (Shalmaneser III's Kurkh inscription): quote from the edition.","Arab tribes settled in the land at and after the conquest: names, places, sources.","How the land's people came to speak Arabic, and how many became Muslim, by century: dated evidence, each scholar's view in their own words.","Census rows for 1922 and 1931, as printed.","Maps for the Middle Ages, Ottoman times and today.","Bedouin tribes, and other groups within the Arab umbrella, as their own lines."] },
+  todo:["Own names: the rebels' letters of 1834; Filasṭīn, 1914 and 3 September 1921; the scholars' own pages (Kimmerling and Migdal, Morris, Khalidi, Gerber) to quote each in their words.","The earliest Assyrian mention of an Arab (Shalmaneser III's Kurkh inscription): quote from the edition.","Arab tribes settled in the land at and after the conquest: names, places, sources.","How the land's people came to speak Arabic, and how many became Muslim, by century: dated evidence, each scholar's view in their own words.","Census rows for 1922 and 1931, as printed.","Maps for the Middle Ages, Ottoman times and today.","Bedouin tribes, and other groups within the Arab umbrella, as their own lines."] },
+
+/* ======================================================================= */
+{ id:"armenians", name:"Armenians", era:"Late antiquity → today", color:"#8e4a6b",
+  lede:"Armenian Christians have lived in Jerusalem since late antiquity, as monks and pilgrims and then as a settled community with its own patriarch and its own quarter in the south-west of the Old City. Mosaic floors with Armenian writing, north of the Damascus Gate, are the oldest sign of them. This is a first frame: the long middle of the story, and the arrivals of the 20th century, are still to anchor.",
+  domain:[300, 2030],
+  presence:[[400,0],[550,0.3],[700,0.35],[1100,0.4],[1500,0.4],[1900,0.45],[1925,0.6],[2026,0.4]],
+  phases:[{from:400, to:1900, label:"Monks, pilgrims and a patriarchate in Jerusalem"},{from:1900, to:2030, label:"A quarter and a community"}],
+  ending:{ type:"here", label:"Still here, in Jerusalem's Armenian Quarter" },
+  q:{
+    came:{ status:"anchor",
+      text:"By the 5th to 7th centuries. A mosaic floor found in 1894 near the Damascus Gate carries an Armenian inscription in memory of “all the Armenians” whose names God knows (translations differ slightly in wording), and excavators have since published four more Armenian inscriptions from a monastery of those centuries in the same neighbourhood. Many more Armenians are said to have come as refugees after 1915; that is general knowledge here, not yet anchored.",
+      anchors:[
+        { orig:"“four Armenian inscriptions within a monastic complex founded in the fifth–sixth centuries CE”", trans:"On a mosaic floor, on tombstones and on a pottery bowl, in Jerusalem's Musrara neighbourhood; the authors connect them with the Birds Mosaic found there in 1894.", where:"“Sixth–Seventh-Century CE Armenian Inscriptions of a Monastic Community in Jerusalem”, ʿAtiqot 116 (2024), pp. 209–221, abstract", check:"the inscriptions' Armenian text is not quoted here yet", kind:"science" },
+        { orig:"“From early times there has been a Bishop of the Armenian (Gregorian) Church in Jerusalem, where the Armenians have a community of some hundreds and enjoy the ownership or part-ownership of several of the Holy Places.”", trans:"", where:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 44: the British administration's view in 1922" }
+      ] },
+    names:{
+      own:{ status:"consensus", text:"Hay (plural Hayer) in Armenian. An Armenian text from Jerusalem using it is still to quote." },
+      others:[
+        { n:"Armenians", orig:"Armenians", by:"English and other European usage", status:"anchor", see:"the anchors under “When did they come?”" },
+        { n:"al-Arman", orig:"الأرمن", by:"Arabic", status:"consensus" }
+      ] },
+    where:{ status:"anchor", text:"Jerusalem above all: in the Byzantine centuries north of the city wall, and for many centuries now around the Cathedral of St James in the south-west of the Old City. Other communities (Jaffa, Haifa, Bethlehem among them) are still to anchor.",
+      anchors:[
+        { orig:"“Their Cathedral of S. James the Less, together with a vast Patriarchate, schools, chapels, and gardens, occupies most of the south-west corner of the old city.”", trans:"", where:"The Handbook of Palestine (1922), p. 44" }
+      ] },
+    population:[
+      { y:1922, label:"1922", value:"“a community of some hundreds” in Jerusalem", status:"anchor", how:"An official handbook's round description, not a count. The census rows by church are still to enter.", source:"The Handbook of Palestine (1922), p. 44" },
+      { y:2025, label:"Today", value:"Nothing gathered yet", status:"none", how:"", source:"" }
+    ],
+    ending:{ status:"general", text:"Still here. The community is small, and its numbers rose and fell sharply in the 20th century; the figures and the reasons are still to anchor.", anchors:[], views:[] }
+  },
+  events:[
+    { y:550, label:"Armenian mosaics and a monastery in Jerusalem", kind:"arrive", map:"jerusalem", status:"anchor", text:"Inscriptions of the 5th to 7th centuries north of the Damascus Gate." },
+    { y:1311, label:"A patriarch of Jerusalem", kind:"event", status:"thin", text:"The 1922 Handbook lists Armenian patriarchs in 1006 and 1311, and says the title dates “according to some authorities” from the 7th century. To check against Armenian sources." },
+    { y:1915, label:"Refugees from the Ottoman massacres", kind:"arrive", status:"general", text:"General knowledge, not yet anchored: numbers, dates and where they settled are to be gathered." },
+    { y:1921, label:"Patriarch Yeghishe Turian enthroned", kind:"event", status:"anchor", text:"After the throne “had been vacant for eleven years” (Handbook of Palestine, 1922, p. 44)." }
+  ],
+  places:[
+    { label:"Today", y:2020, status:"general", note:"The Armenian Quarter of Jerusalem's Old City. The 6th-century mosaics lie a few hundred metres north, outside the Damascus Gate.",
+      areas:[], towns:[["Jerusalem: Armenian Quarter",[35.229,31.775]]] }
+  ],
+  related:[{href:"../merged/#jerusalem", t:"Jerusalem on the map"}],
+  todo:["The mosaic's Armenian inscription, in Armenian with a checked translation.","Anastas Vardapet's list of Armenian monasteries in Jerusalem (7th century?): what it is and how far it can be trusted.","The Armenian Quarter: when it took shape, from dated documents.","After 1915: refugees, numbers, places.","Census rows by church, 1922 and 1931.","1948 and 1967: what happened to the communities of Jaffa, Haifa and west Jerusalem.","Today's numbers, from the Patriarchate or the statistics office."] },
 
 /* ======================================================================= */
 { id:"druze", name:"Druze", era:"Medieval → today", color:"#d08a2e",
@@ -899,7 +1046,8 @@ window.PEOPLES = [
     where:{ status:"consensus", text:"In this land, three hill regions: the Upper Galilee, the Carmel (two villages since the 1840s, Daliyat al-Karmil and ʿIsfiya), and the northern Golan under Mount Hermon. Shown faint: the far larger Druze country outside the land, in Lebanon's mountains and in the Jebel Druze of southern Syria, to which Carmel Druze fled in the 1830s and 1840s." },
     population:[
       { y:1859, label:"1859", value:"Daliya: “300 souls”", status:"anchor", how:"One village only, as numbered by the British consul Rogers.", source:"Conder and Kitchener, Survey of Western Palestine, Memoirs I (1881), p. 281" },
-      { y:1922, label:"1922", value:"Daliyat al-Karmil: 921 Druze of 993 people", status:"anchor", how:"One village's row in the British census. The whole-country figure is still to enter.", source:"J. B. Barron, Census of 1922, Table XI, Sub-District of Haifa" },
+      { y:1922, label:"1922", value:"Daliyat al-Karmil: 921 Druze of 993 people", status:"anchor", how:"One village's row in the British census.", source:"J. B. Barron, Census of 1922, Table XI, Sub-District of Haifa" },
+      { y:1922.5, label:"1922, whole country", value:"7,034 Druze", status:"anchor", how:"The British administration's estimate for Palestine west of the Jordan: “The Druses, of whom 7,000 inhabit Palestine, principally Galilee and Phoenicia, are both a race and a religion.”", source:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), pp. 33, 57" },
       { y:1967, label:"1967", value:"About 6,000 Druze stayed on the Golan", status:"anchor", how:"As reported to the UN after the war, when most of the Golan's other inhabitants had left.", source:"UN Special Representative's report S/8158 (2 Oct. 1967); see 1967 on the main map" },
       { y:2025, label:"Today", value:"To be entered from the statistics office", status:"none", how:"", source:"Israel Central Bureau of Statistics (not yet entered)" }
     ],
@@ -1020,9 +1168,6 @@ window.PEOPLES = [
 
 // Peoples on Zev's list not yet worked through. Shown as rows with no band, so nothing is drawn before it is researched.
 window.PEOPLES_NEXT = [
-  { name:"Greeks of the classical period", era:"Classical", hint:"Settlers and soldiers versus local people who took up Greek ways: who counts as a Greek? Research under way." },
-  { name:"Romans", era:"Roman period", hint:"Soldiers, officials and colonists (Caesarea, Aelia Capitolina, the legions' camps), as against local people who became Roman citizens. Who counts as a Roman, and what became of them." },
-  { name:"Armenians", era:"Late antiquity → today", hint:"A community in Jerusalem since late antiquity, with its own quarter; later arrivals after 1915. Still here." },
   { name:"Christians of Byzantine times", era:"Byzantine period", hint:"Greek- and Aramaic-speaking, and the majority of the land's people in late antiquity. To research: who they were by descent and language, and what became of them after the Arab conquest." },
   { name:"Ghassanid Arabs", era:"Byzantine period", hint:"Christian Arab allies of Byzantium on the desert edge. To research." },
   { name:"Georgians", era:"Byzantine period → Ottoman", hint:"A monastic community in and around Jerusalem. To research." },
