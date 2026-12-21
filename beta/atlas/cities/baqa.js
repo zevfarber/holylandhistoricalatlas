@@ -1,0 +1,65 @@
+// Baqa al-Gharbiyye / Baqa al-Sharqiyye: one village on the edge of Wadi ʿAra, cut in two by the 1949 armistice line.
+// Started 21 Dec 2026 (first lean pass, city pipeline; Zev's request, 15 Dec). Hard items in brief baqa: the 1949 line
+// and the handover of the Triangle (whether anyone was driven out or fled, each side's words), the 1967 reunion across
+// the line, the separation barrier (2002 on). Routine items in baqa-routine (HELD). Positions from OpenStreetMap
+// (Gharbiyye: the municipality's point; Sharqiyye: the village node). PERIOD_ANCHORS all null. No quotes from memory.
+(function(){
+
+const STOPS = [
+  {name:"Ottoman village", from:1700, to:1917, ruler:"The Ottoman Empire", tint:"#cdb8a2", note:"Baqa is a village of the hills at the western edge of Wadi ʿAra, on the way between the coastal plain and Nablus. When it was founded is still being researched; it appears in 19th-century surveys (to anchor)."},
+  {name:"British", from:1917, to:1948, ruler:"British military rule, then the British Mandate (Tulkarm subdistrict)", tint:"#d8b4b4", note:"Baqa al-Gharbiyye, ‘western Baqa’, and Baqa al-Sharqiyye, ‘eastern Baqa’, are counted in the Mandate statistics (figures to anchor)."},
+  {name:"War, under the Iraqi army", from:1948, to:1949, ruler:"Contested (the Iraqi army holds the area, then Jordan)", tint:"#d8a898", note:"In the 1948 war the Iraqi army holds the hills of the ‘Triangle’, Baqa among them (to anchor). What happened to Baqa's people in the war is still being researched."},
+  {name:"1949", from:1949, to:1950, exact:true, ruler:"Israel (western Baqa); Jordan (eastern Baqa)", tint:"#d6c2a0", note:"The armistice agreement between Israel and Jordan of April 1949 hands a strip of the Triangle to Israel. The line runs between the two Baqas: western Baqa becomes part of Israel, eastern Baqa stays with Jordan, and families and lands are split (to anchor). Whether anyone was driven out or fled in the handover is contested and still being researched; nothing more is shown until each side is anchored."},
+  {name:"Military rule", from:1950, to:1966, ruler:"Israel (military government over Arab areas)", tint:"#b4c6e0", note:"Western Baqa lives under Israeli military government until it ends in 1966 (to anchor). The line through the village is closed."},
+  {name:"Israel; the line opens", from:1966, to:2002, ruler:"Israel; eastern Baqa under Jordan until 1967, then under Israeli occupation (contested), Area B from the Oslo accords", tint:"#b4c6e0", note:"After June 1967 the two Baqas can cross to each other again, and their markets grow together (to anchor). The terms used for the rule over eastern Baqa are contested."},
+  {name:"The barrier", from:2002, to:2026, ruler:"Israel; eastern Baqa in the West Bank (Area B; contested)", tint:"#b4c6e0", note:"From 2002 Israel builds the separation barrier near the line, and the two Baqas are cut apart again (to anchor; each side's words to gather). Western Baqa is merged with Jatt as Baqa-Jatt in 2003, split again in 2010, and is a city (to anchor). Popular culture and memory (to anchor)."}
+];
+
+function perPeriod(from, to, f){
+  return STOPS.filter(s => s.to > from && s.from < to).map(s => {
+    const a = Math.max(from, s.from), b = s.to >= 2026 && to >= 2026 ? 2027 : Math.min(to, s.to);
+    const p = Object.assign({}, f, {from:a, to:b});
+    if (a === s.from && (s.exactFrom || s.exact)) p.exactFrom = true;
+    if (b === s.to && (s.exactTo || s.exact)) p.exactTo = true;
+    return p;
+  });
+}
+
+const PERIOD_ANCHORS = STOPS.map(() => null);
+
+const SITES = [
+  {id:"west", at:[35.04283, 32.41971], side:"left", phases:[
+    ...perPeriod(1850, 1949, {name:"Bāqa al-Gharbiyya", state:"active", blurb:"Western Baqa. Position: OpenStreetMap.", known:"consensus", basis:"19th-century surveys and Mandate statistics (to cite)."}),
+    ...perPeriod(1949, 2027, {name:"Baqa al-Gharbiyye (Israel)", state:"active", blurb:"Western Baqa, inside Israel since 1949.", known:"general", basis:"General knowledge."})
+  ]},
+  {id:"east", at:[35.07022, 32.40992], side:"right", phases:[
+    ...perPeriod(1850, 1949, {name:"Bāqa al-Sharqiyya", state:"active", blurb:"Eastern Baqa. Position: OpenStreetMap.", known:"consensus", basis:"Mandate statistics (to cite)."}),
+    ...perPeriod(1949, 2027, {name:"Baqa al-Sharqiyye (West Bank)", state:"active", blurb:"Eastern Baqa, across the 1949 line: Jordan to 1967, then the West Bank.", known:"general", basis:"General knowledge."})
+  ]}
+];
+
+const CITY_NAMES = [
+  {from:1700, to:1949, name:"Baqa"},
+  {from:1949, to:2027, name:"Baqa al-Gharbiyye"}
+];
+
+const EXTENTS = [];
+
+const NAMES = [
+  {form:"باقة الغربية Bāqa al-Gharbiyya", lang:"Arabic", when:"Mandate to today", anchor:"‘Western Baqa’ (to cite)."},
+  {form:"باقة الشرقية Bāqa al-Sharqiyya", lang:"Arabic", when:"Mandate to today", anchor:"‘Eastern Baqa’, across the 1949 line (to cite)."},
+  {form:"באקה אל-גרבייה Baqa al-Gharbiyye", lang:"Hebrew", when:"From 1949", anchor:"General knowledge."}
+];
+const NAME_MORE = [];
+const NAME_ALT = "";
+
+ATLAS.addCity({
+  id: "baqa", name: "Baqa al-Gharbiyye", title: "Baqa al-Gharbiyye through time",
+  tri: [{t:"באקה אל-גרבייה", lang:"he"}, {t:"باقة الغربية", lang:"ar"}, {t:"Baqa al-Gharbiyye"}],
+  center: [35.0560, 32.4150], zoom: 13.2, start: 0.1, mapAt: [35.04283, 32.41971],
+  labelAt: [35.0400, 32.4250], stops: STOPS, anchors: PERIOD_ANCHORS, cityNames: CITY_NAMES,
+  extents: EXTENTS, sites: SITES,
+  names: NAMES, nameMore: NAME_MORE, nameAlt: NAME_ALT,
+  namesLine: "Baqa · Baqa al-Gharbiyye · Baqa al-Sharqiyye"
+});
+})();
