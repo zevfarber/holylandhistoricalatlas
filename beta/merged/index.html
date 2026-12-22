@@ -369,7 +369,7 @@ function oval(cx, cy, rx, ry){
     const cities = [...ai.matchAll(/<script src="(cities\/[^"]+)"/g)].map(m => "../atlas/" + m[1]);
     // All files download at once; async=false keeps them running in this order.
     const data = ["../borders/" + bv, ...cities].map(s => load(s).catch(err => console.error("not loaded:", err.message)));
-    const own = ["main-cities.js?v=5", "engine.js?v=16", "../atlas/city-photos.js?v=1", "cities.js?v=11", "geo-shapes.js?v=1", "geo-data.js?v=2", "geo.js?v=3"].map(load);
+    const own = ["main-cities.js?v=5", "engine.js?v=16", "../atlas/city-photos.js?v=1", "cities.js?v=12", "geo-shapes.js?v=1", "geo-data.js?v=2", "geo.js?v=4"].map(load);
     await Promise.all(data);
     if (!window.BORDERS) throw new Error("borders.js");
     await Promise.all(own);

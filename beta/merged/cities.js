@@ -114,7 +114,7 @@ function labels(){
     if (!vis) return;
     shown.add(c.id);
     const d = marks[c.id];
-    d.querySelector(".cl").textContent = at.name;
+    d.querySelector(".cl").textContent = window.T ? T(at.name) : at.name;   // translated here: the box below measures the name as shown
     d.className = "cmk on" + (at.main ? " main" : "") + (at.ruin ? " ruin" : "") + (at.event ? " ev" : "");
     d.tabIndex = 0; d.setAttribute("aria-label", at.name + (at.ruin ? " (ruin)" : "") + ": open");
     // the name goes right of the dot, else left, above or below; if it fits nowhere only the dot shows

@@ -21,7 +21,7 @@ See a mistake, know a better source, or want to take part? The goal is to partne
 Write to us|כתבו לנו|اكتبوا إلينا
 Language|שפה|اللغة
 This page is not translated yet. Only the top bar is in Hebrew.|הדף הזה עדיין לא תורגם. רק הסרגל העליון בעברית.|لم تُترجم هذه الصفحة بعد. الشريط العلوي وحده بالعربية.
-On the map, only the buttons and labels are translated so far. The texts are still in English.|במפה תורגמו עד כה רק הכפתורים והתוויות. הטקסטים עדיין באנגלית.|على الخريطة، تُرجمت حتى الآن الأزرار والتسميات فقط. أما النصوص فما زالت بالإنجليزية.
+On the map, the buttons, the names and the period titles are translated so far. The longer texts are still in English.|במפה תורגמו עד כה הכפתורים, השמות וכותרות התקופות. הטקסטים הארוכים עדיין באנגלית.|على الخريطة، تُرجمت حتى الآن الأزرار والأسماء وعناوين الفترات. أما النصوص الأطول فما زالت بالإنجليزية.
 Translated and cross-checked by AI; not yet reviewed by a native reader.|תורגם ונבדק בהצלבה בידי בינה מלאכותית; טרם נבדק בידי קורא ששפת אמו עברית.|ترجمه الذكاء الاصطناعي وراجعه ذكاء اصطناعي آخر؛ ولم يراجعه بعد قارئ لغته الأم العربية.
 Report a translation problem|דווחו על בעיה בתרגום|أبلغوا عن مشكلة في الترجمة
 # terms page

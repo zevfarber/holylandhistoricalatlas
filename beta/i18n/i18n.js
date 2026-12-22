@@ -12,18 +12,38 @@
     if (!/^(c\. )?\d+( BCE| CE)?(( ?– ?)(c\. )?\d+( BCE| CE)?| to today)?$/.test(s) || !/[a-z]|CE/.test(s)) return null;
     return s.replace(/c\. /g, W.c).replace(/ BCE/g, W.b).replace(/ CE/g, W.e).replace(/ to today/, W.t);
   }
+  // Dates with a month: "December 1110", "29 Nov 1947", "Aug–Sept 1950"
+  const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const MN = he ? ["ינואר", "פברואר", "מרס", "אפריל", "מאי", "יוני", "יולי", "אוגוסט", "ספטמבר", "אוקטובר", "נובמבר", "דצמבר"]
+    : ["كانون الثاني/يناير", "شباط/فبراير", "آذار/مارس", "نيسان/أبريل", "أيار/مايو", "حزيران/يونيو", "تموز/يوليو", "آب/أغسطس", "أيلول/سبتمبر", "تشرين الأول/أكتوبر", "تشرين الثاني/نوفمبر", "كانون الأول/ديسمبر"];
+  const M = "((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*)";
+  const mon = x => MN[MON.indexOf(x.slice(0, 3))];
+  function dates(s){
+    const m = new RegExp("^(\\d+ )?" + M + "(?:–" + M + ")? (\\d{3,4})$").exec(s);
+    return m && (m[1] || "") + (m[1] && he ? "ב" : "") + mon(m[2]) + (m[3] ? "–" + mon(m[3]) : "") + " " + m[4];
+  }
   function find(s){
     if (has(s)) return D.t[s].replace(/^=/, "");
-    const y = years(s); if (y) return y;
+    const y = years(s) || dates(s); if (y) return y;
+    // "Akko · Acre": each name on its own; two that come out the same are shown once. All must be known.
+    if (s.includes(" · ")){
+      const v = s.split(" · ").map(x => /[A-Za-z]/.test(x) ? find(x.trim()) : x);
+      if (v.every(x => x != null)) return v.filter((x, i) => v.indexOf(x) === i).join(" · ");
+    }
     for (const [re, to] of pats){
-      const m = re.exec(s);
-      if (m) return to.replace(/\$(\d)/g, (_, i) => { const v = find(m[i]); return v == null ? "\u2068" + m[i] + "\u2069" : v; });
+      const m = re.exec(s); if (!m) continue;
+      const part = m.map((x, i) => i && x != null ? (/[A-Za-z]/.test(x) ? find(x) : x) : "");
+      if (to[0] === "!" && part.includes(null)) continue;
+      return to.replace(/^!/, "").replace(/\$(\d)/g, (_, i) => part[i] == null ? "\u2068" + m[i] + "\u2069" : part[i]);
     }
     return null;
   }
   window.T = s => { if (!s) return s; const v = find(String(s).trim()); return v == null ? s : v; };
   // A quote whose original is in English: its translation, and whether that is an original text itself.
   const quote = s => has(s) ? {text: D.t[s].replace(/^=/, ""), original: D.t[s][0] === "="} : null;
+
+  // Spaced-out letters are a Latin habit: they tear Arabic words apart and look odd in Hebrew.
+  const css = document.createElement("style"); css.textContent = `[lang="${lang}"],[lang="${lang}"] *{letter-spacing:0 !important}`; document.head.append(css);
 
   const ATTR = ["title", "aria-label"], SKIP = {SCRIPT: 1, STYLE: 1, TEXTAREA: 1};
   function node(n){

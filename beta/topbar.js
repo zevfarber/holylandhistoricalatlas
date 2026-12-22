@@ -14,7 +14,7 @@
     ["peoples", "Peoples", "../peoples/"],
     ["terms", "Terms", "../terms/"]
   ];
-  const TRANSLATED = {terms: "all", map: "labels"}, I18N_V = 1;
+  const TRANSLATED = {terms: "all", map: "labels"}, I18N_V = 2;
   const LANGS = [["en", "EN", "English"], ["he", "עב", "עברית"], ["ar", "عر", "العربية"]];
   const me = document.currentScript, page = me.dataset.page;
   const url = new URL(location.href), asked = url.searchParams.get("lang"), known = l => LANGS.some(x => x[0] === l);
@@ -98,7 +98,7 @@
   });
   if (other){
     const strip = document.createElement("div"), how = TRANSLATED[page]; strip.className = "i18n-strip"; strip.lang = lang; strip.dir = "rtl";
-    strip.textContent = (how === "labels" ? T("On the map, only the buttons and labels are translated so far. The texts are still in English.") + " " : "") +
+    strip.textContent = (how === "labels" ? T("On the map, the buttons, the names and the period titles are translated so far. The longer texts are still in English.") + " " : "") +
       T(how ? "Translated and cross-checked by AI; not yet reviewed by a native reader." : "This page is not translated yet. Only the top bar is in Hebrew.") + " ";
     const a = document.createElement("a"); a.href = `mailto:${MAIL}?subject=${encodeURIComponent("Atlas translation (" + lang + "): " + page)}`; a.textContent = T("Report a translation problem");
     strip.append(a); bar.after(strip);
