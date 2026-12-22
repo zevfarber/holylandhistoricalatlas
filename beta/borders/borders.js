@@ -9173,7 +9173,7 @@ window.BORDERS = { eras:[
               orig:"مصر",
               by:"itself" }
           ],
-          status:"general",
+          status:"anchor",
           shape:"All of Sinai, returned by Israel in April 1982 under the 1979 peace treaty; Taba returned in 1989 after arbitration.",
           anchors:[
             { orig:"إن الحدود الدائمة بين مصر وإسرائيل هي الحدود الدولية المعترف بها بين مصر وفلسطين تحت الانتداب كما هو واضح بالخريطة في الملحق الثاني، وذلك دون المساس بما يتعلق بوضع قطاع غزة",
@@ -9464,7 +9464,7 @@ window.BORDERS = { eras:[
               orig:"المملكة الأردنية الهاشمية",
               by:"itself" }
           ],
-          status:"general",
+          status:"anchor",
           shape:"East of the Jordan, the Dead Sea and the Arava. Its border with Israel was fixed by the peace treaty of 26 October 1994.",
           anchors:[
             { orig:"تعتبر الحدود ، كما هي محددة في الملحق 1 (أ) ، الحدود الدولية الدائمة والامنة والمعترف بها بين الاردن واسرائيل دون المساس بوضع اي اراضي وقعت تحت سيطرة الحكم العسكري الاسرائيل[ي] عام 1967",
