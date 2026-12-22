@@ -8376,8 +8376,8 @@ window.BORDERS = { eras:[
         hint:"Anchors: each quote is that side's own words, with document and page. The one-line summaries are ours." } },
     { id:"dep1972",
       at:[
-        { ll:[34.2,31.215],
-          n:"Rafah approaches",
+        { ll:[34.205,31.26],
+          n:"1972 removal",
           side:"left" }
       ],
       kind:"event",
@@ -8387,7 +8387,7 @@ window.BORDERS = { eras:[
       year:"Jan–Feb 1972",
       y:1972,
       title:"Bedouin removed from the Rafah approaches",
-      note:"In January and early February 1972 the Israeli army removed Bedouin families of nine tribes from about 47 km² of the Rafah approaches in north-east Sinai (the al-Masura and Krum a-Sheikh areas), fenced the land and destroyed buildings. How many people, and why, is told differently: security, as the state told the court, or Jewish settlement, as the petitioners argued and the army's own inquiry later found. Sadot and, later, Yamit were built in the area.",
+      note:"The “Rafah approaches” (Pitḥat Rafiaḥ) are the strip of north-east Sinai just south and south-west of the town of Rafah, along the Gaza Strip's border; Israel had held Sinai since 1967. In January and early February 1972 the Israeli army removed Bedouin families of nine tribes from about 47 km² there (the al-Masura and Krum a-Sheikh areas), fenced the land and destroyed buildings. How many people, and why, is told differently: security, as the state told the court, or Jewish settlement, as the petitioners argued and the army's own inquiry later found. Sadot and, later, Yamit were built in the area.",
       removal:{ who:"Bedouin of nine tribes of the Rafah approaches",
         by:"The Israeli army's Southern Command",
         to:"Land nearby, about 3 km away by the court's account; they could enter their fields by day",

@@ -107,6 +107,9 @@ function eraCard(){
   let h = `<p class="kindl${isEv ? " ev" : ""}">${isEv ? "Event" : "Border map"}</p><div class="year">${esc(isEv ? e.year : (e.range || e.year))}</div><div class="etitle">${esc(e.title)}</div>${e.span ? `<p class="span">How long: ${esc(e.span)}</p>` : ""}<p class="note">${esc(e.note)}</p>`;
   if (isEv){
     const b = mapBefore(eraIx), a = mapAfter(eraIx);
+    const m = b >= 0 ? ERAS[b] : null;
+    // say plainly what the map is showing (Zev, 22 Dec 2026)
+    h += `<p class="evwhat">${e.at && e.at.length ? `The red ${e.at.length > 1 ? "rings mark the places" : "ring marks the place"} named in this event. ` : ""}${m ? `The borders drawn are those of the period it falls in: ${esc(m.tick)}, ${esc(m.range || m.year)}. ` : ""}Click a coloured area or a city name for its own card; zoom out to see the whole region.</p>`;
     h += `<div class="evnav">${b >= 0 ? `<button type="button" class="evgo" data-k="${b}">← Map before: ${esc(ERAS[b].tick)}, ${esc(ERAS[b].range || ERAS[b].year)}</button>` : ""}${a >= 0 ? `<button type="button" class="evgo" data-k="${a}">Map after: ${esc(ERAS[a].tick)}, ${esc(ERAS[a].range || ERAS[a].year)} →</button>` : ""}</div>`;
   } else {
     const evs = eventsOf(eraIx);
@@ -220,6 +223,14 @@ function frame(fs, mz){
 }
 // The era's own areas (not the empire wash or neighbours) decide the view; if it has none, all of them.
 function frameEra(e){
+  // an event with places: zoom to them, so the reader sees where it happened
+  if (e.kind === "event" && e.at && e.at.length && map){
+    let b = [180, 90, -180, -90];
+    e.at.forEach(({ll: [x, y]}) => { b[0] = Math.min(b[0], x); b[1] = Math.min(b[1], y); b[2] = Math.max(b[2], x); b[3] = Math.max(b[3], y); });
+    const m = 0.6;
+    try { map.fitBounds([[b[0] - m, b[1] - m], [b[2] + m, b[3] + m]], {padding: pad(), duration: 900, maxZoom: 8.3}); } catch(err){ console.error("frame", err.message); }
+    return;
+  }
   let fs = e.features.filter(f => f.kind === "unit" || f.kind === "city" || f.edge === "dotted");
   if (!fs.length) fs = e.features.filter(f => f.kind !== "wash");
   frame(fs, 7.6);
