@@ -1,0 +1,142 @@
+# topbar
+HolyLand Historical Atlas|האטלס ההיסטורי של ארץ הקודש|الأطلس التاريخي للأرض المقدسة
+Home page|דף הבית|الصفحة الرئيسية
+Pages of the atlas|דפי האטלס|صفحات الأطلس
+Map|מפה|خريطة
+Cities|ערים|مدن
+Geography|גאוגרפיה|جغرافيا
+Names|שמות|أسماء
+Peoples|עמים|شعوب
+Terms|מונחים|مصطلحات
+Beta|בטא|بيتا
+ · help us improve it| · עזרו לנו לשפר אותו| · ساعدونا في تحسينه
+About this beta|על גרסת הבטא|عن هذه النسخة التجريبية
+This atlas is a beta|האטלס הזה הוא גרסת בטא|هذا الأطلس نسخة تجريبية
+It is being built in the open, one place and one period at a time.|הוא נבנה לעיני הציבור, מקום אחר מקום ותקופה אחר תקופה.|يُبنى على مرأى من الجميع، مكانًا بعد مكان وفترةً بعد فترة.
+Borders are approximate, drawn from the sources. For most periods no exact line is known.|הגבולות משוערים, ומשורטטים לפי המקורות. לרוב התקופות לא ידוע קו מדויק.|الحدود تقريبية، مرسومة استنادًا إلى المصادر. ولا يُعرف خطّ دقيق في معظم الفترات.
+Many quotes and translations, some made by AI and marked so, are still to be checked against the printed page.|ציטוטים ותרגומים רבים, שחלקם נעשו בידי בינה מלאכותית ומסומנים כך, עדיין צריכים להיבדק מול המקור המודפס.|كثير من الاقتباسات والترجمات، وبعضها من عمل الذكاء الاصطناعي ومُشار إلى ذلك فيه، لا يزال بحاجة إلى مقابلة بالصفحة المطبوعة.
+Scholars have not yet reviewed it.|האטלס עדיין לא עבר ביקורת של חוקרים.|لم يراجعه الباحثون بعد.
+Help us improve it|עזרו לנו לשפר אותו|ساعدونا في تحسينه
+See a mistake, know a better source, or want to take part? The goal is to partner with experts. Beside scholars, we are looking for language partners, Arabic first, for the English, Hebrew and Arabic atlas to come, and for other kinds of help.|מצאתם טעות, מכירים מקור טוב יותר או רוצים לקחת חלק? המטרה היא לשתף פעולה עם מומחים. נוסף על חוקרים, אנחנו מחפשים שותפים לעבודת התרגום, קודם כול לערבית, לקראת האטלס באנגלית, בעברית ובערבית, וגם עזרה מסוגים אחרים.|هل وجدتم خطأً، أو تعرفون مصدرًا أفضل، أو تودّون المشاركة؟ الهدف هو التعاون مع أهل الاختصاص. وإلى جانب الباحثين نبحث عن شركاء في العمل اللغوي، للعربية أولًا، من أجل الأطلس القادم بالإنجليزية والعبرية والعربية، وعن أنواع أخرى من المساعدة.
+Write to us|כתבו לנו|اكتبوا إلينا
+Language|שפה|اللغة
+This page is not translated yet. Only the top bar is in Hebrew.|הדף הזה עדיין לא תורגם. רק הסרגל העליון בעברית.|لم تُترجم هذه الصفحة بعد. الشريط العلوي وحده بالعربية.
+On the map, only the buttons and labels are translated so far. The texts are still in English.|במפה תורגמו עד כה רק הכפתורים והתוויות. הטקסטים עדיין באנגלית.|على الخريطة، تُرجمت حتى الآن الأزرار والتسميات فقط. أما النصوص فما زالت بالإنجليزية.
+Translated and cross-checked by AI; not yet reviewed by a native reader.|תורגם ונבדק בהצלבה בידי בינה מלאכותית; טרם נבדק בידי קורא ששפת אמו עברית.|ترجمه الذكاء الاصطناعي وراجعه ذكاء اصطناعي آخر؛ ولم يراجعه بعد قارئ لغته الأم العربية.
+Report a translation problem|דווחו על בעיה בתרגום|أبلغوا عن مشكلة في الترجمة
+# terms page
+Key terms|מונחי מפתח|مصطلحات أساسية
+Deep dives into contested words|מבט מעמיק במילים השנויות במחלוקת|نظرة متعمّقة في كلمات موضع خلاف
+Beta.|בטא.|نسخة تجريبية.
+Some words carry a history of their own, and people mean different things by them. Each term here gets its own treatment: the dated evidence first, in the original words, then the ways historians read it, each in their own words. The atlas takes no side.|יש מילים שיש להן היסטוריה משלהן, ואנשים שונים מתכוונים בהן לדברים שונים. כל מונח כאן נדון בפני עצמו: תחילה הראיות המתוארכות, במילות המקור, ואחר כך הדרכים שבהן היסטוריונים קוראים אותן, כל אחד במילותיו. האטלס אינו נוקט עמדה.|لبعض الكلمات تاريخ خاص بها، ويقصد بها الناس أشياء مختلفة. يُعالَج كل مصطلح هنا على حدة: الشواهد المؤرَّخة أولًا بألفاظها الأصلية، ثم الطرق التي يقرؤها بها المؤرخون، كلٌّ بكلماته. والأطلس لا ينحاز إلى أي طرف.
+The strip at the top of each term shows which sense each piece of evidence uses. A dot is one source; click it to jump to its card. Several senses can live in one source.|הרצועה שבראש כל מונח מראה באיזה מובן משתמשת כל ראיה. כל נקודה היא מקור אחד; לחצו עליה כדי לעבור לכרטיס שלו. מקור אחד יכול לשאת כמה מובנים.|يبيّن الشريط في أعلى كل مصطلح المعنى الذي يستعمله كل شاهد. كل نقطة مصدر واحد؛ انقروا عليها للانتقال إلى بطاقته. وقد تجتمع عدة معانٍ في مصدر واحد.
+Checked|נבדק|مُراجَع
+Transcription|תמליל|تفريغ نصّي
+Reported|מכלי שני|مرويّ
+Reported · still to find|מכלי שני · המקור טרם נמצא|مرويّ · لم يُعثر على المصدر بعد
+General knowledge · source to add|ידע כללי · מקור יתווסף|معرفة عامة · سيُضاف مصدر
+read in the original document or its official text|נקרא במסמך המקורי או בנוסחו הרשמי|قُرئ في الوثيقة الأصلية أو في نصّها الرسمي
+read in a reprint or online transcription, still to check against the original|נקרא בהדפסה חוזרת או בתמליל מקוון, ועדיין צריך להיבדק מול המקור|قُرئ في طبعة معادة أو تفريغ نصّي على الإنترنت، ولم يُقابَل بالأصل بعد
+known only from a historian's account, shown without quotation marks, still to find|ידוע רק מדברי היסטוריון, מוצג בלי מירכאות, והמקור עצמו טרם נמצא|معروف فقط من رواية أحد المؤرخين، يُعرض من غير علامتَي اقتباس، ولم يُعثر على المصدر نفسه بعد
+More to come: Hebrews, Israelites, Jews, Arabs, Zionism, Judea and Samaria / West Bank|בהמשך: עברים, בני ישראל, יהודים, ערבים, ציונות, יהודה ושומרון / הגדה המערבית|لاحقًا: العبرانيون، بنو إسرائيل، اليهود، العرب، الصهيونية، يهودا والسامرة / الضفة الغربية
+This is an early beta. If you know where to find a source marked “still to find”, or see a problem, write to|זוהי גרסת בטא מוקדמת. אם אתם יודעים היכן נמצא מקור המסומן ״המקור טרם נמצא״, או מצאתם בעיה, כתבו אל|هذه نسخة تجريبية مبكرة. إن كنتم تعرفون أين يوجد مصدر مُشار إليه بأنه «لم يُعثر على المصدر بعد»، أو وجدتم مشكلة، فاكتبوا إلى
+Earlier:|קודם לכן:|قبل ذلك:
+Filled dot: the wording has been read. Dashed: known only from a historian's account so far.|נקודה מלאה: הנוסח עצמו נקרא. נקודה מקווקוות: ידוע עד כה רק מדברי היסטוריון.|نقطة ممتلئة: قُرئ النص نفسه. نقطة متقطّعة الخط: معروف حتى الآن من رواية أحد المؤرخين فقط.
+The evidence, in date order|הראיות, לפי סדר הזמנים|الشواهد، بحسب ترتيبها الزمني
+How historians read it|כיצד היסטוריונים קוראים זאת|كيف يقرأ المؤرخون ذلك
+Quotes that circulate, checked|ציטוטים נפוצים, אחרי בדיקה|اقتباسات متداولة، بعد التحقق منها
+See also:|ראו גם:|انظر أيضًا:
+source|מקור|المصدر
+Senses of {} over time|המובנים של {} לאורך הזמן|معاني {} عبر الزمن
+translated from the English text|תורגם מן הנוסח האנגלי|مترجم من النص الإنجليزي
+the original Arabic text|הנוסח הערבי המקורי|النص العربي الأصلي
+Quotes from books in English are translated here by the atlas.|ציטוטים מספרים באנגלית מובאים כאן בתרגום האטלס.|الاقتباسات من الكتب المكتوبة بالإنجليزية يترجمها الأطلس هنا.
+# map
+The Holy Land through time|ארץ הקודש לאורך הזמן|الأرض المقدسة عبر الزمن
+Beta map.|מפת בטא.|خريطة تجريبية.
+Borders and cities on one map and one year. The main cities of each period are shown; zoom in for more. Click a city to enter it. Borders are approximate; click any area or name for the reasoning and the evidence.|גבולות וערים על מפה אחת ובשנה אחת. מוצגות הערים הראשיות של כל תקופה; התקרבו כדי לראות עוד. לחצו על עיר כדי להיכנס אליה. הגבולות משוערים; לחצו על כל אזור או שם כדי לראות את הנימוקים ואת הראיות.|الحدود والمدن على خريطة واحدة وفي سنة واحدة. تظهر المدن الرئيسية في كل فترة؛ قرّبوا الخريطة لرؤية المزيد. انقروا على مدينة للدخول إليها. الحدود تقريبية؛ انقروا على أي منطقة أو اسم لمعرفة التعليل والشواهد.
+Approximate: no line known, so the colour fades out|משוער: לא ידוע קו, ולכן הצבע מתפוגג|تقريبي: لا يُعرف خطّ، لذلك يتلاشى اللون
+A signed, documented border|גבול חתום ומתועד|حدود موقَّعة وموثَّقة
+An empire over the whole region|אימפריה השולטת באזור כולו|إمبراطورية تحكم المنطقة كلها
+Neighbouring lands, in muted colours|ארצות שכנות, בצבעים עמומים|بلاد مجاورة، بألوان باهتة
+Hide text|הסתרת הטקסט|إخفاء النص
+Show text|הצגת הטקסט|إظهار النص
+← Back to the whole map|→ חזרה למפה כולה|→ العودة إلى الخريطة كلها
+Era|עידן|الحقبة
+Time|זמן|الزمن
+Year in this city|השנה בעיר הזאת|السنة في هذه المدينة
+The map's data did not load. Reload the page.|נתוני המפה לא נטענו. טענו את הדף מחדש.|لم تُحمَّل بيانات الخريطة. أعيدوا تحميل الصفحة.
+The map library did not load. Check the internet connection and reload.|ספריית המפות לא נטענה. בדקו את החיבור לאינטרנט וטענו מחדש.|لم تُحمَّل مكتبة الخرائط. تحققوا من الاتصال بالإنترنت وأعيدوا التحميل.
+The terrain could not be loaded. Reload the page.|לא ניתן היה לטעון את פני השטח. טענו את הדף מחדש.|تعذّر تحميل التضاريس. أعيدوا تحميل الصفحة.
+Event|אירוע|حدث
+Border map|מפת גבולות|خريطة حدود
+Period|תקופה|فترة
+Events in this period:|אירועים בתקופה זו:|أحداث في هذه الفترة:
+Removal of a people|הרחקה של עם|إبعاد شعب
+Who:|מי:|مَن:
+By:|בידי:|على يد:
+To:|לאן:|إلى أين:
+Anchor|עוגן|مرتكز
+Anchors|עוגנים|مرتكزات
+Anchor for the whole map|עוגן למפה כולה|مرتكز الخريطة كلها
+Empire|אימפריה|إمبراطورية
+The land|הארץ|البلاد
+City-kingdoms|ממלכות ערים|ممالك المدن
+City-kings|מלכי ערים|ملوك المدن
+Neighbours|שכנים|الجيران
+Or click an area or a name on the map.|או לחצו על אזור או על שם במפה.|أو انقروا على منطقة أو اسم على الخريطة.
+Later tradition · shows what its writers believed, not proof of the event|מסורת מאוחרת · מראה במה האמינו כותביה, ואינה הוכחה לאירוע|تقليد لاحق · يبيّن ما اعتقده كاتبوه، وليس دليلًا على الحدث
+Written long after the events · an account, not proof|נכתב זמן רב אחרי האירועים · תיאור, לא הוכחה|كُتب بعد الأحداث بزمن طويل · رواية، لا دليل
+Biblical text · scholarship has no firm date for the sources of this book, and suggested dates range widely; an account, not proof|טקסט מקראי · אין במחקר תאריך ודאי למקורות הספר הזה, וההצעות רחוקות זו מזו; תיאור, לא הוכחה|نص من الكتاب المقدس العبري · ليس لدى الباحثين تاريخ ثابت لمصادر هذا السفر، والتواريخ المقترحة متباعدة؛ رواية، لا دليل
+Quoted from memory, to check|צוטט מן הזיכרון, לבדיקה|مقتبس من الذاكرة، بحاجة إلى مراجعة
+Scholarly consensus, anchor to come|הסכמה מחקרית, עוגן יתווסף|إجماع الباحثين، سيُضاف مرتكز
+Scholarly consensus · anchor to come|הסכמה מחקרית · עוגן יתווסף|إجماع الباحثين · سيُضاف مرتكز
+General knowledge · anchor to come|ידע כללי · עוגן יתווסף|معرفة عامة · سيُضاف مرتكز
+General knowledge|ידע כללי|معرفة عامة
+General knowledge · where it is and what it is|ידע כללי · היכן הוא ומה הוא|معرفة عامة · أين يقع وما هو
+Documented border|גבול מתועד|حدود موثَّقة
+Approximate edge|קצה משוער|حافة تقريبية
+Empire wash|שטח האימפריה|نطاق الإمبراطورية
+A text's description, not a drawn border|תיאור בטקסט, לא גבול משורטט|وصف في نص، لا حدود مرسومة
+A plan's line, never carried out|קו מתוך תוכנית שלא יצאה לפועל|خطّ في خطة لم تُنفَّذ
+A text's description: ruled from outside, not part of the kingdom|תיאור בטקסט: נשלט מבחוץ, לא חלק מן הממלכה|وصف في نص: محكوم من الخارج، وليس جزءًا من المملكة
+Names, and who used them|השמות, ומי השתמש בהם|الأسماء، ومَن استعملها
+Name|שם|الاسم
+Why this shape|למה הצורה הזאת|لماذا هذا الشكل
+Read more|לקריאה נוספת|للمزيد
+The evidence, and how each side reads it|הראיות, וכיצד כל צד קורא אותן|الشواهد، وكيف يقرؤها كل طرف
+Scholarship, not anchors: each view summarised in our words, with a short quote in its holders' own words and works to read.|מחקר, לא עוגנים: כל עמדה מסוכמת במילותינו, עם ציטוט קצר מדברי המחזיקים בה ועם חיבורים לקריאה.|بحوث، لا مرتكزات: كل رأي ملخّص بكلماتنا، مع اقتباس قصير من كلام أصحابه ومؤلفات للقراءة.
+Show this picture on the map|הצגת התמונה הזאת על המפה|إظهار هذه الصورة على الخريطة
+Hide this picture on the map|הסתרת התמונה הזאת מן המפה|إخفاء هذه الصورة من الخريطة
+How it changed|כיצד השתנה|كيف تغيّر
+Sea|ים|بحر
+Lake|אגם|بحيرة
+River|נהר|نهر
+Wadi (seasonal stream)|ואדי (נחל אכזב)|وادٍ (مجرى موسمي)
+Mountain|הר|جبل
+Mountain range|רכס הרים|سلسلة جبال
+Region|אזור|منطقة
+Valley|עמק|سهل أو وادٍ
+Makhtesh (erosion cirque)|מכתש|مختش (فوهة تعرية)
+Galilee and the north|הגליל והצפון|الجليل والشمال
+Coast and lowlands|החוף והשפלה|الساحل والسهول المنخفضة
+Hill country|אזור ההר|المنطقة الجبلية
+Jordan valley|בקעת הירדן|غور الأردن
+South and Negev|הדרום והנגב|الجنوب والنقب
+East of the Jordan|עבר הירדן המזרחי|شرقي نهر الأردن
+Lebanon and Syria|לבנון וסוריה|لبنان وسوريا
+Bold: the main cities of this period. Faint: in ruins then. Click one to fly there.|מודגש: הערים הראשיות בתקופה זו. חיוור: היו אז חרבות. לחצו על עיר כדי לעבור אליה.|بخط عريض: المدن الرئيسية في هذه الفترة. باهت: كانت خرائب آنذاك. انقروا على مدينة للانتقال إليها.
+No city on the map has a period this early yet.|לשום עיר במפה אין עדיין תקופה מוקדמת כל כך.|لا توجد بعد على الخريطة مدينة لها فترة بهذا القِدم.
+In ruins in this period.|חרבה בתקופה זו.|خرائب في هذه الفترة.
+The history of the name|תולדות השם|تاريخ الاسم
+On the map at this time|על המפה בזמן הזה|على الخريطة في هذا الوقت
+On the map in this period|על המפה בתקופה זו|على الخريطة في هذه الفترة
+ · main entry| · הערך הראשי| · المدخل الرئيسي
+Suggest a source or correction|הציעו מקור או תיקון|اقترحوا مصدرًا أو تصحيحًا
+Suggest a correction|הציעו תיקון|اقترحوا تصحيحًا
+One city, many names. Each form below is shown with the anchor where it is first attested.|עיר אחת, שמות רבים. כל צורה מוצגת להלן עם העוגן שבו היא מתועדת לראשונה.|مدينة واحدة وأسماء كثيرة. كل صيغة أدناه معروضة مقرونةً بالمرتكز الذي وُثّقت فيه أول مرة.
+Etymology and alternatives|אטימולוגיה והצעות אחרות|أصل الاسم والآراء الأخرى
+Alternatives|הצעות אחרות|آراء أخرى
+Contested: how this is told|שנוי במחלוקת: כיצד מספרים זאת|موضع خلاف: كيف يُروى هذا
+It has left the map by this year.|עד שנה זו הוא כבר אינו על המפה.|بحلول هذه السنة لم يعد على الخريطة.
+Shape: OpenStreetMap (© OpenStreetMap contributors, ODbL), today's course or shoreline.|צורה: OpenStreetMap (© תורמי OpenStreetMap, ODbL), התוואי או קו החוף של ימינו.|الشكل: OpenStreetMap (© المساهمون في OpenStreetMap، ODbL)، المجرى أو خطّ الشاطئ الحالي.
