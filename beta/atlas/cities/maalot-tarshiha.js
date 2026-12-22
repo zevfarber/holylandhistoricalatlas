@@ -27,6 +27,7 @@ function perPeriod(from, to, f){
 }
 
 const PERIOD_ANCHORS = STOPS.map(() => null);
+PERIOD_ANCHORS[6] = {"site": "school", "status": "draft", "claim": "A news report of the next day: at least 16 teenage pupils were killed and 70 wounded in the Netiv Meir school; the Democratic Front for the Liberation of Palestine claimed the attack in Beirut; the Israeli cabinet had agreed to release prisoners as the gunmen demanded.", "quote": "In order to secure the release of the pupils at Maalot, the Cabinet decided to release the terrorists as demanded.", "where": "Israeli cabinet statement, quoted in ‘Carnage in Galilee Town: Terrorists Strike Again’, Jewish Telegraphic Agency, 16 May 1974.", "more": ["The Democratic Front's own statement (Arabic, issued in Beirut) and how the Arab press and the PLO described the day are still being researched. Final casualty figures are still being researched."]};
 
 const SITES = [
   {id:"tarshiha", at:[35.26751, 33.01077], side:"left", phases:[
