@@ -8,7 +8,8 @@
     ["cities", "Cities", "../cities/"],
     ["geography", "Geography", "../geography/"],
     ["names", "Names", "../names/"],
-    ["peoples", "Peoples", "../peoples/"]
+    ["peoples", "Peoples", "../peoples/"],
+    ["terms", "Terms", "../terms/"]
   ];
   const me = document.currentScript, page = me.dataset.page;
   const MAIL = "connect@holylandhistoricalatlas.org";

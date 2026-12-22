@@ -1,0 +1,157 @@
+// Key terms: deep dives on contested words (started 22 Dec 2026, at Zev's request).
+// One entry per term. The page draws a strip of senses from the anchors, then the anchor cards in date order,
+// then the scholars' readings, then the famous quotes that circulate, checked at source.
+// RULES (Zev): the evidence controls the presentation; no one framing (his included) is the public frame.
+// Every side in its own words; no later meaning read back into an earlier text.
+//   check: "source"    = the wording was read in the original document or a facsimile/official text (link given).
+//          "seen"      = read in an online transcription or reprint; still to check against the original.
+//          "secondary" = known only from a historian's account; shown WITHOUT quotation marks; to find or drop.
+//   senses: keys of term.senses; an anchor may carry several (they are the point: overlaps are real).
+//   Visitor-facing wording: never mention briefs, reports or research tools.
+window.TERMS = [
+
+{ id:"palestinian", name:"Palestinian", orig:"فلسطيني · פלסטיני",
+  lede:"Who has used the word “Palestine” or “Palestinian”, of whom, and in what sense. The same word has named a land, a province, a citizenship held by Arabs and Jews alike, and a people's national name. This page follows it from the late Middle Ages to today; the ancient names of the land are on the names page.",
+  earlier:{ href:"../names/", t:"Philistia, Herodotus’ Palaistinē, Syria Palaestina and Jund Filasṭīn: see the names of the land" },
+  span:[1450, 2000], brk:1890,
+  senses:[
+    { k:"place",   label:"A land or country",       color:"#2e4a7a" },
+    { k:"citizen", label:"A legal status",          color:"#7a5c2e" },
+    { k:"nation",  label:"A people’s national name", color:"#3a7d44" },
+    { k:"other",   label:"Other self-names", color:"#8a8172" }
+  ],
+  anchors:[
+    { y:1495, date:"c. 1495", who:"Mujīr al-Dīn, judge and historian of Jerusalem", senses:["place"], check:"secondary",
+      text:"He writes of burial in the land of Palestine (arḍ Filasṭīn).", where:"As cited by H. Gerber, Journal of Palestine Studies 33:1 (2003), pp. 26–27; Mujīr al-Dīn's own page still to find." },
+    { y:1660, date:"17th century", who:"Khayr al-Dīn al-Ramlī, mufti of Ramla", senses:["place"], check:"secondary",
+      text:"In his fatwas he addresses people of the area using the name Palestine, and writes of bilādunā, “our country”. Scholars in Damascus called him the great scholar of Palestine.", where:"As cited by H. Gerber, Journal of Palestine Studies 33:1 (2003), pp. 26–27; the fatwas themselves still to find." },
+    { y:1834, date:"1834", who:"Neophytos of Cyprus, a monk in Jerusalem, on the revolt against Ibrahim Pasha", senses:["other"], check:"seen",
+      orig:"“INSURRECTION OF THE MOSLEMS OF JERUSALEM, JUDAEA, SAMARIA AND SURROUNDING DISTRICTS (APRIL 28th, 1834)” … “The fellaheen of Nablus were hiding behind the rocks and trees.”",
+      note:"The eyewitness names the rebels by town, district and class: fellahin, the people of Nablus, the people of Hebron, Jerusalemites. No source of 1834 found so far gives them one shared name. The rebels' own letters (published by Asad Rustum, 1938) are still to read. Some historians (Kimmerling and Migdal) see the revolt as the first rising across the whole country; see the readings below.",
+      where:"Annals of Palestine, 1821–1841, trans. S. N. Spyridon, Journal of the Palestine Oriental Society 18 (1938)", link:"https://archive.org/details/journal-of-the-palestine-oriental-society_1938_18" },
+    { y:1899, date:"1 March 1899", who:"Yūsuf Ḍiyāʾ al-Khālidī, former mayor of Jerusalem, to the Chief Rabbi of France, Zadoc Kahn", senses:["place"], check:"seen",
+      orig:"« Qui peut contester les droits des Juifs sur la Palestine ? Mon Dieu, historiquement c’est bien Votre pays ! » … « Mais, au nom de Dieu, qu’on laisse tranquille la Palestine. »",
+      trans:"“Who can contest the rights of the Jews to Palestine? My God, historically it is indeed your country!” … “But in the name of God, let Palestine be left in peace.”",
+      note:"Palestine is the country, an Ottoman land “inhabited by others than Israelites”. He calls its people Arabs and Turks. Herzl answered on 19 March 1899.",
+      where:"French letter, as printed in R. Khalidi, The Hundred Years' War on Palestine (2020) and W. Khalidi (ed.), From Haven to Conquest (1987); two transcriptions differ slightly" },
+    { y:1912, date:"1912", who:"Saʿīd Jārallāh, writing in the Arab press", senses:["place"], check:"secondary",
+      text:"He complains that the Palestinian country (al-quṭr al-filasṭīnī) has no proper history of its own.", where:"As cited by R. Khalidi, Palestinian Identity (1997)" },
+    { y:1914, date:"1914", who:"The newspaper Filasṭīn (Jaffa), open letter to its subscribers", senses:["nation"], check:"secondary",
+      text:"The editors warn the Palestinian nation (al-umma al-filasṭīniyya) that it is threatened with disappearance in this Palestinian land.", where:"As cited by R. Khalidi, Palestinian Identity (1997), p. 155; the issue itself is still to find. If confirmed, this is the earliest dated use of the word for a nation found so far." },
+    { y:1915, date:"1915", who:"Iḥsān Turjmān, a young Jerusalemite in the Ottoman army, in his diary", senses:["other"], check:"seen",
+      orig:"“And why should I go? To fight for my country? I am Ottoman by name only, for my country is the whole of humanity.”",
+      where:"S. Tamari, Year of the Locust (2011), p. 133 (English translation); the Arabic still to see" },
+    { y:1919.1, date:"3 February 1919", who:"First Palestinian Arab Congress, Jerusalem, petition to the Paris Peace Conference", senses:["place","other"], check:"seen",
+      orig:"إنا لا نعتبر فلسطين الا جزءا من اجزاء سوريا العربية لم تفصل عنها في دور من ادوارها",
+      trans:"“We consider Palestine nothing but a part of Arab Syria, from which it has never been separated.” The delegates call themselves “delegates of the countries of Southern Syria known as Palestine”, speaking “in the name of the Arab people living in this country”.",
+      where:"Petition of 3 February 1919, as transcribed by PalQuest (Institute for Palestine Studies)" },
+    { y:1919.5, date:"2 July 1919", who:"General Syrian Congress, Damascus, to the King–Crane Commission", senses:["place","other"], check:"seen",
+      orig:"“We ask that there should be no separation of the southern part of Syria, known as Palestine, nor of the littoral western zone which includes Lebanon, from the Syrian country.”",
+      note:"Of 260 petitions the King–Crane Commission received from Palestine, 222 opposed the Zionist programme; most asked for a united Syria, 3 for a separate Palestine. The commission notes that 83 were copies of one programme.",
+      where:"Message of the General Syrian Congress, art. 8", link:"https://www.palquest.org/en/historictext/21718/message-general-syrian-congress-king-crane-commission" },
+    { y:1920.9, date:"December 1920", who:"Third Palestinian Arab Congress, Haifa", senses:["nation"], check:"seen",
+      orig:"ان هذا المؤتمر الفلسطينى العربى الثالث الممثل قانونا لجميع طبقات الشعب الفلسطينى العربى وعناصره",
+      trans:"“This third Palestinian Arab congress, legally representing all classes and elements of the Palestinian Arab people…” It asks for a national government elected by “the Arabic-speaking people resident in Palestine”.",
+      note:"After the French took Damascus (July 1920), the demand for union with Syria is dropped. Historians on every side treat this as a turning point.",
+      where:"Report of the congress, 18 December 1920, as transcribed online; the signed original still to see" },
+    { y:1921.7, date:"3 September 1921", who:"The newspaper Filasṭīn (Jaffa)", senses:["nation"], check:"secondary",
+      text:"Reported to say that “we” are Palestinians first and Arabs second.", where:"Reported by the historian Zachary Foster; the issue itself is still to find" },
+    { y:1925, date:"1925", who:"British Mandate government: Palestinian Citizenship Order", senses:["citizen"], check:"seen",
+      orig:"“Turkish subjects habitually resident in the territory of Palestine upon the 1st day of August, 1925, shall become Palestinian citizens.”",
+      note:"No religious test: Arabs and Jews alike became Palestinian citizens. Many Arabs born in the country but living in Latin America were refused; of about 9,000 applications to 1937, no more than a hundred were accepted (N. Bawalsa).",
+      where:"Palestinian Citizenship Order in Council, 1925, art. 1(1); Palestine Gazette no. 147, 16 September 1925" },
+    { y:1932, date:"1932–1950", who:"Jewish institutions of the Mandate", senses:["place"], check:"general",
+      text:"The Palestine Post (1932; renamed The Jerusalem Post in 1950), the Palestine Orchestra (1936; the Israel Philharmonic from 1948), the Palestine Regiment (1942). In Hebrew the same bodies said ארץ ישראל, “Land of Israel”: the orchestra was התזמורת הפילהרמונית הארץ-ישראלית.",
+      where:"General knowledge; dated sources to add" },
+    { y:1948.6, date:"August 1948", who:"Constantine Zurayk, The Meaning of the Disaster", senses:["other"], check:"source",
+      orig:"“As a result of the disaster which befell the Arabs of Palestine …”",
+      note:"He writes of “the Arabs of Palestine” and “the people of that unfortunate country”; the word “Palestinians” does not occur in the English translation. The Arabic is still to check.",
+      where:"Trans. R. Bayly Winder (Beirut, 1956)", link:"https://archive.org/details/zurayk-nakba" },
+    { y:1959, date:"1959", who:"Fatah", senses:["nation"], check:"secondary",
+      text:"Fatah reverses the pan-Arab slogan “Arab unity is the path to the liberation of Palestine” into “the liberation of Palestine is the road to Arab unity”. Pan-Arabists at first opposed a separate Palestinian “entity” (al-kiyān al-filasṭīnī), first debated in the Arab League in March 1959.",
+      where:"As reported by PalQuest and H. Cobban; Fatah's magazine Filasṭīnunā still to read" },
+    { y:1968, date:"July 1968", who:"Palestine National Council: Palestinian National Charter", senses:["nation"], check:"source",
+      orig:"Art. 1: “Palestine is the homeland of the Arab Palestinian people; it is an indivisible part of the Arab homeland…” Art. 5: “The Palestinians are those Arab nationals who, until 1947, normally resided in Palestine…” Art. 6: “The Jews who had normally resided in Palestine until the beginning of the Zionist invasion will be considered Palestinians.”",
+      note:"A double formula: one people, and part of the Arab nation. Articles 5–6 are also a definition of who belongs to the people.",
+      where:"Palestinian National Charter, 1968, official English text", link:"https://www.un.org/unispal/document/auto-insert-203580" },
+    { y:1970, date:"1970", who:"Golda Meir, Prime Minister of Israel, on Thames Television", senses:["citizen"], check:"seen",
+      orig:"“I'm a Palestinian, from '21 until '48 I carried a Palestinian passport. There was no such thing in this area as Jews and Arabs and Palestinians. There were Jews and Arabs.”",
+      where:"Thames TV interview, 1970, as transcribed from the recording" }
+  ],
+  readings:[
+    { who:"Nur Masalha", work:"Palestine: A Four Thousand Year History (2018)", when:"The name from antiquity; national terms by the late 1800s",
+      words:"Ahl Filasṭīn, “the people of Palestine”, “evolved into Abnaa Filastin” and then “Shaʿb Filastin”.", note:"A reviewer in the New York Review of Books (2019) called the title's claim of continuity “wholly indefensible”." },
+    { who:"Haim Gerber", work:"Journal of Palestine Studies 33:1 (2003); Remembering and Imagining Palestine (2008)", when:"A social, not political, identity by the 17th century",
+      words:"al-Ramlī's bilādunā, “while hardly constituting a demand for independence, does indicate that a sociological identity term had crystallized” (2003, p. 27)." },
+    { who:"Baruch Kimmerling and Joel Migdal", work:"Palestinians: The Making of a People (1993); The Palestinian People: A History (2003), ch. 1", when:"1834 as a beginning",
+      words:"As summarised by a reviewer: the revolt was “the first political movement to unite society's three social groups” (peasants, notables, Bedouin) and “the starting point for awareness … of a national collective”.", note:"Benny Morris called this reading “rather idiosyncratic”, since the rebels “did not demand independence”. Their own pages still to quote." },
+    { who:"Rashid Khalidi", work:"Palestinian Identity (1997)", when:"Elements before 1914; a national identity 1917–1923, first among the educated",
+      words:"Arabism, Palestinian patriotism, local Jerusalem loyalties and Ottomanism were “overlapping identities”; the national category was “still novel and limited in its diffusion before World War I”." },
+    { who:"Yehoshua Porath; Muhammad Muslih", work:"The Emergence of the Palestinian-Arab National Movement (1974); The Origins of Palestinian Nationalism (1988)", when:"The political movement, 1918–1920",
+      words:"Muslih's chapters run from “The Crisis in Political Identity” to “The Ascendance of Palestinian Nationalism”, after “the eclipse of the Pan-Syrian dream”." },
+    { who:"Daniel Pipes", work:"“The Year the Arabs Discovered Palestine” (1989)", when:"1920",
+      words:"“In January 1920, Palestinian nationalism hardly existed; by December of that critical year, it had been born.”" },
+    { who:"Efraim Karsh", work:"Palestine Betrayed (2010)", when:"Still weak in 1948",
+      words:"As summarised by a reviewer: in 1948 towns “acted as if they were self-contained units”.", note:"His own page still to quote." }
+  ],
+  readingsNote:"Listed by how early each dates a Palestinian identity, not ranked. They differ less on the documents than on what counts as identity: a country's name, attachment to a place, or a political nation.",
+  quotes:[
+    { said:"There is no such country as Palestine… “Palestine” is a term the Zionists invented.", who:"Attributed to ʿAwnī ʿAbd al-Hādī, Peel Commission, 1937",
+      found:"Not found in the commission's minutes or report so far.", check:"secondary" },
+    { said:"There is no “Palestine” in history, absolutely not.", who:"Philip Hitti, historian, to the Anglo-American Committee of Inquiry, Washington, 11 January 1946",
+      found:"The transcript reads: “Sir, there is no such thing as Palestine in history, absolutely not.” He goes on: “Canaan is the name in the Bible… Even the Romans did not constitute Palestine a province.” He is speaking of the name, arguing the land was part of Syria.", check:"source",
+      link:"https://collections.americanjewisharchives.org/ms/ms4787/ms4787.109.038.0462.pdf" },
+    { said:"Palestine is nothing but southern Syria.", who:"Aḥmad Shuqayrī, representing Syria, UN Security Council, 31 May 1956",
+      found:"“It is common knowledge that Palestine is nothing but southern Syria” (para. 44), arguing against Israel's claim to sovereignty at Lake Tiberias. In 1964 he became the first chairman of the PLO.", check:"source",
+      link:"https://digitallibrary.un.org/record/633083/files/S_PV-724-EN.pdf" },
+    { said:"There was no such thing as Palestinians.", who:"Golda Meir to Frank Giles, Sunday Times, 15 June 1969",
+      found:"Accurate, but usually cut short. The answer goes on: “When was there an independent Palestinian people with a Palestinian state? … It was not as though there was a Palestinian people in Palestine considering itself as a Palestinian people … They did not exist.” She denies an earlier nation and state, not the Arabs' presence. Newspaper page still to see.", check:"seen" },
+    { said:"The Palestinian people does not exist.", who:"Zuhayr Muḥsin, head of al-Ṣaʿiqa (a Syrian-backed PLO faction), Trouw, 31 March 1977",
+      found:"A Dutch transcription has him say Jordanians, Palestinians, Syrians and Lebanese are one people, and that a separate Palestinian identity exists “only for tactical reasons”. The famous first sentence is the journalist's summary, not his quoted words. Newspaper page still to see.", check:"seen" }
+  ],
+  quotesNote:"Each speaker spoke for himself or one faction, at one moment. Most of these lines argue over whether a separate nation or state existed before the 20th century; they say little about how ordinary people saw themselves.",
+  open:"Still to find: Filasṭīn of 1914 and of 3 September 1921; the rebels' letters of 1834; Kimmerling and Migdal's and Karsh's own pages; the Sunday Times and Trouw pages; who was called Palestinian in antiquity and the Islamic period.",
+  related:[{href:"../names/", t:"Names of the land"},{href:"../peoples/#arabs", t:"Arabs on the peoples page"},{href:"#nakba", t:"Nakba"}]
+},
+
+{ id:"nakba", name:"Nakba", orig:"النكبة · al-Nakba, “the catastrophe”",
+  lede:"What the word al-Nakba has referred to since 1948. In the first texts it names the defeat of the Arab states, the loss of the land and the flight of its people, often all at once; the weight among these, and the day of remembrance, came over the following decades.",
+  span:[1945, 2000],
+  senses:[
+    { k:"defeat",  label:"The Arab states’ defeat",   color:"#7a5c2e" },
+    { k:"land",    label:"The loss of the land",      color:"#2e4a7a" },
+    { k:"refugee", label:"Flight and expulsion",      color:"#a23b2a" },
+    { k:"day",     label:"A day of remembrance",      color:"#3a7d44" }
+  ],
+  anchors:[
+    { y:1948.6, date:"August 1948", who:"Constantine Zurayk, Maʿnā al-Nakba (The Meaning of the Disaster)", senses:["defeat","land","refugee"], check:"source",
+      orig:"“The defeat of the Arabs in Palestine is no simple setback or light, passing evil. It is a disaster in every sense of the word…” “A country is snatched from its people to be made into a national home for remnants of mankind who settle on it from the various regions of the world…” “Four hundred thousand or more Arabs are forced to flee pellmell from their homes.”",
+      note:"The first book to use the word. Its frame is the failure of “seven Arab states”, but the loss of the land and the flight are both inside his “disaster”.",
+      where:"Trans. R. Bayly Winder (Beirut, 1956), pp. 6–8; the Arabic still to check", link:"https://archive.org/details/zurayk-nakba" },
+    { y:1949.2, date:"1949", who:"Mūsā al-ʿAlamī, ʿIbrat Filasṭīn (The Lesson of Palestine)", senses:["defeat"], check:"seen",
+      orig:"“The Arabs were faced with a challenge, the first since their liberation from foreign rule; and they did not meet it. A great national disaster has been inflicted upon them.”",
+      where:"English translation, Middle East Journal 3:4 (October 1949); the Arabic still to check" },
+    { y:1949.4, date:"15 May 1949", who:"Towns of the West Bank under Jordan", senses:["day"], check:"secondary",
+      text:"Reported strikes and black flags on the first anniversary.", where:"As reported by the sociologist Tamir Sorek; still to find in a source of the time" },
+    { y:1956, date:"1956–1961", who:"ʿĀrif al-ʿĀrif, al-Nakba (six volumes)", senses:["land","refugee"], check:"secondary",
+      text:"In his preface, as quoted in the press, he explains the title: our homeland was taken, we were driven from our homes, and we lost many of our sons.", where:"al-Nakba: nakbat Bayt al-Maqdis wa-l-firdaws al-mafqūd, vol. 1 (Sidon, 1956); the preface itself still to see" },
+    { y:1988.4, date:"May 1988", who:"Leadership of the first intifada", senses:["day"], check:"secondary",
+      text:"Reported call to mark 15 May as a day of national mourning.", where:"As reported by Tamir Sorek; the leaflet still to find" },
+    { y:1998.4, date:"May 1998", who:"Palestinian Authority, Yasser Arafat", senses:["day","refugee","land"], check:"seen",
+      text:"For the 50th anniversary, Nakba Day becomes an official day of commemoration, with mass marches in Gaza and the West Bank and sirens at noon.", where:"L'Orient-Le Jour, 14 May 1998" }
+  ],
+  absent:"No source from 1920 itself has been found using “the year of the catastrophe” (ʿām al-nakba) for that year; one later book does, looking back.",
+  readings:[
+    { who:"Anaheed Al-Hardan", work:"“Al-Nakbah in Arab Thought: The Transformation of a Concept”, Comparative Studies of South Asia, Africa and the Middle East 35:3 (2015), pp. 622–638", when:"A concept that changed",
+      words:"The concept “was first articulated and defined in a specific post-1948 Arab universe of discourse”, was “eventually eclipsed” after the defeat of June 1967, and re-emerged with its present Palestinian meanings." },
+    { who:"Ahmad H. Saʿdi and Lila Abu-Lughod (eds.)", work:"Nakba: Palestine, 1948, and the Claims of Memory (2007)", when:"The event as remembered",
+      words:"The book takes the Nakba as the 1948 dispossession of the Palestinians and studies how it is remembered." },
+    { who:"Writers who stress the first meaning", work:"e.g. Jewish Chronicle, 15 May 2024", when:"First the Arab failure",
+      words:"They quote Zurayk on the Arab states' failure.", note:"Zurayk's lines on the flight and the lost land, on the same pages, are not quoted there." }
+  ],
+  readingsNote:"",
+  quotes:[],
+  open:"Still to find: Zurayk's and al-ʿAlamī's Arabic; newspapers and refugee petitions of 1948–1955 that use the word; the 1949 and 1988 markings in sources of their time; al-ʿĀrif's preface.",
+  related:[{href:"../merged/#dep1948a", t:"1947–1949 on the map"},{href:"#palestinian", t:"Palestinian"}]
+}
+];
