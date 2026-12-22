@@ -1234,3 +1234,7 @@ Israeli city|עיר ישראלית|مدينة إسرائيلية
 Byzantine village|כפר ביזנטי|قرية بيزنطية
 British, before the kibbutz|השלטון הבריטי, לפני הקיבוץ|الحكم البريطاني، قبل الكيبوتس
 Kibbutz|קיבוץ|كيبوتس
+Binyamina|בנימינה|بنيامينا
+Kabara|כבארה|كبارة
+Marshes and hills|ביצות וגבעות|مستنقعات وتلال
+Moshava founded|ייסוד המושבה|تأسيس الموشافا

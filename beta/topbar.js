@@ -98,7 +98,7 @@
   });
   if (other){
     const strip = document.createElement("div"), how = TRANSLATED[page]; strip.className = "i18n-strip"; strip.lang = lang; strip.dir = "rtl";
-    strip.textContent = (how === "labels" ? T("On the map, the buttons, the names and the period titles are translated so far. The longer texts are still in English.") + " " : "") +
+    strip.textContent = (how === "labels" ? T("On the map, the buttons, the names and the text of each period are translated so far. The cards are still in English.") + " " : "") +
       T(how ? "Translated and cross-checked by AI; not yet reviewed by a native reader." : "This page is not translated yet. Only the top bar is in Hebrew.") + " ";
     const a = document.createElement("a"); a.href = `mailto:${MAIL}?subject=${encodeURIComponent("Atlas translation (" + lang + "): " + page)}`; a.textContent = T("Report a translation problem");
     strip.append(a); bar.after(strip);
