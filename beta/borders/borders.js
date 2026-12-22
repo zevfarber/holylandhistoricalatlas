@@ -7822,6 +7822,12 @@ window.BORDERS = { eras:[
         to:"The West Bank, the Gaza Strip, Jordan, Lebanon, Syria and beyond",
         text:"The accounts below are given by who gave them, each with its own numbers; the atlas does not judge between them. The Arab League (May 1948) and the Arab Higher Committee (1949) speak of people compelled to leave, uprooted and thrown out by Jewish forces. Israel's government (August 1948) speaks of a mass flight, “mostly spontaneous”, caused by the war the Arab states began, and refused return while the war lasted. An internal Israeli army intelligence report (June 1948) attributed most of the departures until then to Jewish military action. The UN Mediator named panic, rumours of terror, and expulsion, and asked that refugees be allowed to return; the General Assembly resolved so in December 1948. Numbers given: over a quarter of a million (Arab League, May 1948); 391,000 (Israeli army intelligence, to 1 June 1948); more than 300,000 and then about 330,000 (UN Mediator, Sept. 1948); 751,000 (UN Economic Survey Mission, 1949); over 950,000 registered (UNRWA, 1950). Not yet found: individual testimony by Palestinian refugees written at the time.",
         anchors:[
+          { orig:"كانت الجماهير تقف على شاطىء الميناء تنتظر دورها كي تنقلها الزوارق والمراكب الى عكا وصور",
+            trans:"“The crowds stood on the harbour shore, waiting their turn for the boats and ships to carry them to Acre and Tyre.” (Haifa, April 1948. The same report says members of the Arab National Committee asked the British army to mediate a ceasefire and open the way for the inhabitants to leave.)",
+            where:"The Haifa correspondent of Filasṭīn (Jaffa daily), 24 April 1948 (Arabic read by AI from the scan and translated by AI; not yet checked by a native reader)" },
+          { orig:"فسُلبنا وطننا، وطُردنا من ديارنا، وفقدنا عدداً كبيراً من أبنائنا",
+            trans:"“We were robbed of our homeland, driven from our homes, and lost a great number of our sons.”",
+            where:"ʿĀrif al-ʿĀrif, Palestinian historian and former mayor of Jerusalem, al-Nakba, vol. I, preface, p. 3 (Arabic read by AI from the scan and translated by AI; not yet checked by a native reader)" },
           { orig:"Peace and order have been completely upset in Palestine, and, in consequence of Jewish aggression, approximately over a quarter of a million of the Arab population have been compelled to leave their homes and emigrate to neighbouring Arab countries.",
             where:"Arab League: cablegram of its Secretary-General to the UN, 15 May 1948 (S/745, p. 4, para. 10(B))" },
           { orig:"They attacked the Arab people with the force of arms, occupied many parts of Palestine, uprooted their Arab inhabitants, and threw them out of their lands and homes, after killing many of them and robbing their wealth. … The foremost catastrophe resulting from the partition scheme and from Jewish terrorism, has been the problem of refugees.",
@@ -8103,8 +8109,14 @@ window.BORDERS = { eras:[
       removal:{ who:"Inhabitants of the West Bank who crossed to Jordan; Syrian inhabitants of the Golan Heights",
         by:"Contested: each side's account below",
         to:"Jordan (east bank); Syria",
-        text:"The UN's Special Representative reported that an estimated 200,000 people left the West Bank for the East Bank. He received no specific reports of people physically forced across, but persistent reports of intimidation; the displaced told him they left under pressure; Israel said “no encouragement” was given; he wrote that “the truth seems to lie somewhere between”. Jordan registered 177,165 refugees and displaced, about 70 per cent of the total in its estimate. On the Golan, the original population was some 115,000 by Syrian figures and some 90,000 by Israeli figures; all but about 6,000 Druze and some 250 others had left. Syria's complaints of expulsions and demolished villages appear here only as the UN summarised them; Israel rejected them. Not yet found: Syria's own letters, and accounts by the Golan's inhabitants.",
+        text:"The UN's Special Representative reported that an estimated 200,000 people left the West Bank for the East Bank. He received no specific reports of people physically forced across, but persistent reports of intimidation; the displaced told him they left under pressure; Israel said “no encouragement” was given; he wrote that “the truth seems to lie somewhere between”. Jordan registered 177,165 refugees and displaced, about 70 per cent of the total in its estimate. On the Golan, the original population was some 115,000 by Syrian figures and some 90,000 by Israeli figures; all but about 6,000 Druze and some 250 others had left. Syria's complaints of expulsions and demolished villages appear here only as the UN summarised them; Israel rejected them. Two memories told long afterwards, from Yalu near Latrun and from the Golan, are given below in Arabic. Not yet found: Syria's own letters, and accounts written at the time by those who left.",
         anchors:[
+          { orig:"في اليوم الخامس، أعلن الجيش أن لا أحد يستطيع البقاء في القرية وأن مَن لا يرحل سيُقتل. حمّلنا الحمار ما استطعنا وحمل زوجي ابنتنا بين يديه.",
+            trans:"“On the fifth day the army announced that no one could stay in the village, and that whoever did not leave would be killed. We loaded the donkey with what we could, and my husband carried our daughter in his arms.” (She says part of the village left as soon as the army came in and part stayed.)",
+            where:"ʿĀʾisha Umm Najāḥ, born in Yalu (Latrun area) in 1932, on June 1967; testimony told many years later, printed in Arabic and Hebrew in a tour booklet of Zochrot, an Israeli organisation, p. 246 (Arabic read by AI from the printed page and translated by AI; not yet checked by a native reader)" },
+          { orig:"لم يملكوا سوى الملابس التي يرتدونها واستقبلهم أهالي دمشق وريفها ودرعا لمدة شهرين تقريبًا",
+            trans:"“They had nothing but the clothes they were wearing, and the people of Damascus, its countryside and Daraa took them in for about two months.”",
+            where:"The journalist's summary of ʿAbd al-Ḥakīm Quṭaysh of ʿAyn Ḥawr on the Golan, a child in 1967; Enab Baladi (Syrian newspaper), 2026 (AI translation, not yet checked by a native reader; Arabic text from the newspaper's website)" },
           { orig:"Calls upon the Government of Israel to ensure the safety, welfare and security of the inhabitants of the areas where military operations have taken place and to facilitate the return of those inhabitants who have fled the areas since the outbreak of hostilities",
             where:"UN Security Council Resolution 237, 14 June 1967" },
           { orig:"The truth seems to lie somewhere between an Israel statement that ‘no encouragement’ was given to the population to flee, and the allegations about the use of brutal force and intimidation made by refugees.",
@@ -8986,7 +8998,11 @@ window.BORDERS = { eras:[
           ],
           status:"consensus",
           shape:"West of the line along the Suez Canal.",
-          anchors:[] },
+          anchors:[
+            { orig:"إن الانسحاب الكامل من الأرض المحتلة بعد 1967 ، أمر بديهي، لا نقبل فيه الجدل، ولا رجاء فيه لأحد أو من أحد",
+              trans:"“Complete withdrawal from the land occupied after 1967 is self-evident. We accept no argument about it, and it is not a matter of pleading, to anyone or from anyone.”",
+              where:"Anwar Sadat, President of Egypt, to the Knesset in Jerusalem, 20 November 1977 (AI translation, not yet checked by a native reader; Arabic text from Arabic Wikisource, not the official record)" }
+          ] },
         { id:"y74-saudi",
           kind:"neighbor",
           color:"#b5ae9c",
@@ -9158,7 +9174,12 @@ window.BORDERS = { eras:[
               by:"itself" }
           ],
           status:"general",
-          shape:"All of Sinai, returned by Israel in April 1982 under the 1979 peace treaty; Taba returned in 1989 after arbitration." },
+          shape:"All of Sinai, returned by Israel in April 1982 under the 1979 peace treaty; Taba returned in 1989 after arbitration.",
+          anchors:[
+            { orig:"إن الحدود الدائمة بين مصر وإسرائيل هي الحدود الدولية المعترف بها بين مصر وفلسطين تحت الانتداب كما هو واضح بالخريطة في الملحق الثاني، وذلك دون المساس بما يتعلق بوضع قطاع غزة",
+              trans:"“The permanent boundary between Egypt and Israel is the recognised international boundary between Egypt and Mandate Palestine, as shown on the map in Annex II, without prejudice to the question of the status of the Gaza Strip.”",
+              where:"Treaty of Peace between Egypt and Israel, 26 March 1979, art. II, Arabic text (AI translation, not yet checked by a native reader; Arabic text from Arabic Wikisource, not the signed copy)" }
+          ] },
         { id:"y82-saudi",
           kind:"neighbor",
           color:"#b5ae9c",
@@ -9194,6 +9215,9 @@ window.BORDERS = { eras:[
         to:"Inside Israel",
         text:"The operation began in the villages on 20 April, entered Yamit on 22 April and ended at noon on 25 April; JTA counted some 2,000 holdouts removed and 600 houses destroyed. No written demolition order or cabinet decision has been found. Each side below in its own words.",
         anchors:[
+          { orig:"تسحب إسرائيل كافة قواتها المسلحة والمدنيين من سيناء إلى ما وراء الحدود الدولية بين مصر وفلسطين تحت الانتداب … وتستأنف مصر ممارسة سيادتها الكاملة على سيناء",
+            trans:"“Israel will withdraw all its armed forces and civilians from Sinai to behind the international boundary between Egypt and Mandate Palestine … and Egypt will resume the exercise of its full sovereignty over Sinai.”",
+            where:"The same treaty in Arabic, art. I(2). The treaty was made in English, Arabic and Hebrew (AI translation, not yet checked by a native reader; Arabic text from Arabic Wikisource, not the signed copy)" },
           { orig:"Israel will withdraw all its armed forces and civilians from the Sinai behind the international boundary between Egypt and mandated Palestine",
             trans:"The treaty.",
             where:"Treaty of Peace between Egypt and Israel, 26 March 1979, art. I(2) (signed in English); Annex I, art. I: withdrawal within three years" },
@@ -9441,7 +9465,12 @@ window.BORDERS = { eras:[
               by:"itself" }
           ],
           status:"general",
-          shape:"East of the Jordan, the Dead Sea and the Arava. Its border with Israel was fixed by the peace treaty of 26 October 1994." },
+          shape:"East of the Jordan, the Dead Sea and the Arava. Its border with Israel was fixed by the peace treaty of 26 October 1994.",
+          anchors:[
+            { orig:"تعتبر الحدود ، كما هي محددة في الملحق 1 (أ) ، الحدود الدولية الدائمة والامنة والمعترف بها بين الاردن واسرائيل دون المساس بوضع اي اراضي وقعت تحت سيطرة الحكم العسكري الاسرائيل[ي] عام 1967",
+              trans:"“The boundary, as set out in Annex I(a), is the permanent, secure and recognised international boundary between Jordan and Israel, without prejudice to the status of any territories that came under Israeli military government control in 1967.”",
+              where:"Treaty of Peace between Jordan and Israel, 26 October 1994, art. 3(2), Arabic text. The Arabic, Hebrew and English are equally authentic; where they differ, the English decides (AI translation, not yet checked by a native reader; Arabic text from a Jordanian law website, not the signed copy)" }
+          ] },
         { id:"o1-egypt",
           kind:"neighbor",
           color:"#a6a089",
@@ -10755,7 +10784,21 @@ window.BORDERS = { eras:[
       symposium:true,
       title:"Hamas takes Gaza",
       note:"In June 2007, after fighting with Fatah, Hamas took control of the Gaza Strip. From then on Gaza was run by Hamas and the West Bank's A and B areas by the Fatah-led Palestinian Authority. Israel and Egypt tightened their closure of Gaza's borders. The lines on the map did not change.",
-      future:"Each side's own words on this stop are wanted: Israeli government, Palestinian Authority/PLO, and the UN (and for Syria and Lebanon, their governments)." },
+      debate:{ title:"June 2007 in each side's own words",
+        intro:"Each side said it was the lawful one, and each called what the other did a coup. Their words that week:",
+        views:[
+          { name:"The Palestinian Authority's president, Mahmoud Abbas (Fatah)",
+            quote:[ { q:"إعلان حالة الطوارئ في جميع أراضي السلطة الوطنية الفلسطينية بسبب الحرب الإجرامية في قطاع غزة، والاستيلاء على مقار أجهزة السلطة الوطنية الفلسطينية، والانقلاب العسكري والعصيان المسلح من الميلشيات الخارجة عن القانون على الشرعية الفلسطينية",
+              where:"Decree no. 9 of 2007, 14 June 2007, Palestinian official gazette no. 71 (9 August 2007), p. 6: “A state of emergency is declared in all the territories of the Palestinian National Authority, because of the criminal war in the Gaza Strip, the seizure of the headquarters of the Authority's agencies, and the military coup and armed mutiny by outlaw militias against Palestinian legitimacy.” (Arabic read by AI from the scan and translated by AI; not yet checked by a native reader)" } ],
+            holds:"Hamas's takeover was a coup against the lawful authority." },
+          { name:"Hamas",
+            quote:[ { q:"انقلابا ضد الشرعية وتجاوزا لكل القوانين الفلسطينية",
+              where:"Fawzi Barhoum of Hamas, on the emergency government of Salam Fayyad, Al Jazeera (Arabic), 15 June 2007: “a coup against legitimacy and a violation of all Palestinian laws.” (AI translation, not yet checked by a native reader)" } ],
+            holds:"Appointing an emergency government in place of Ismail Haniyeh's was the coup." }
+        ],
+        evidence:[],
+        hint:"Arabic originals with AI translations, not yet checked by a native reader. Israel's, Egypt's and the UN's words are still to come." },
+      future:"Still wanted in their own words: the Israeli government, Egypt and the UN." },
     { id:"dep2023",
       kind:"event",
       same:"y2005",
