@@ -1,0 +1,150 @@
+You are an adversarial reviewer of translations for a neutral historical atlas of the Holy Land. The atlas takes no side: where events are contested, it gives each side's account in that side's own words, and its own voice uses neutral, descriptive wording. The biggest risk in translation is that a neutral English word quietly becomes a partisan one in Hebrew or Arabic (or that something is softened, sharpened, added or dropped). Your job is to find problems, not to praise. Be specific and do not invent problems: if a passage is fine, say 'OK'.
+
+For EVERY numbered item, compare the English original (E) with the Hebrew (H) and the Arabic (A) of the same number and report, per language: (1) meaning changes: anything added, dropped, softened, sharpened, or a wrong fact, name or number; (2) loaded wording: a word that is more partisan, emotive or one-sided than the English; (3) glossary breaches: a term that does not follow the glossary below; (4) anything else a careful native reader would object to (grammar, register, awkwardness). For each problem give: item and language, the exact words, what is wrong, severity (high = changes meaning or takes a side; medium = noticeable slant or error; low = style), and a suggested fix in that language. Items that are quotations from documents (marked 'Anchor') must be faithful to the quoted speaker, including that speaker's own loaded words; do not neutralise them. End with a short overall judgement of each language's translation.
+
+List only the items that have a problem, in the format given; at the end write one line "OK:" with the numbers of all other items. An [Anchor] item whose original is Arabic was translated into Hebrew from the Arabic itself, given in brackets; the Arabic page shows that Arabic original, so it has no A item.
+
+GLOSSARY
+Jerusalem = ירושלים = القدس; in biblical-era text أورشليم (القدس) at first mention (Arabic: al-Quds is the everyday name; Ūrushalīm is the biblical form. Using only one would quietly date or claim the city.)
+Shechem / Nablus = שכם = شكيم for the ancient city; نابلس for Nablus from its Roman founding on (Follow the city's name in that period, as the map's own name list does.)
+Hebron = חברון = الخليل; حبرون for biblical-era text (Same rule as Jerusalem.)
+Akko / Acre = עכו = عكا
+Jaffa = יפו = يافا
+Beersheba = באר שבע = بئر السبع
+Lifta = ליפתא (official Hebrew name of the site: מי נפתוח) = لفتا (Use the village's own name in 1947–48 text; give מי נפתוח only where the card is about the Israeli period.)
+The West Bank = הגדה המערבית (not יהודה ושומרון, except quoting an Israeli official text) = الضفة الغربية (“Judea and Samaria” is the official Israeli and right-of-centre usage; in the atlas's own voice use the descriptive term, and give each side's term in its own words.)
+The Gaza Strip = רצועת עזה = قطاع غزة
+Palestine (the Mandate territory; and when quoting) = פלשתינה (Mandate period; quoted as the speaker wrote it). Not ארץ ישראל unless the source says so = فلسطين (Mandate Hebrew used “פלשתינה (א״י)”. Inside a quote, keep the speaker's own word.)
+Land of Israel (only when a source says it) = ארץ ישראל = أرض إسرائيل (Never in the atlas's own voice for a region; only in a quote or a source's name for the land.)
+Arab inhabitants / Arabs (1948) = תושבים ערבים / ערבים = السكان العرب / العرب (Follow the English: where the English says Palestinian, so do the others; do not add “Palestinian” where the English does not, or remove it where it does.)
+Palestinian refugees = פליטים פלסטינים = اللاجئون الفلسطينيون
+Jewish communities (pre-1948 / 1948) = קהילות / יישובים יהודיים = التجمعات اليهودية (not المستوطنات / المستعمرات) (Arabic “settlements/colonies” is a partisan frame in the atlas's own voice; keep it only inside a quote that uses it.)
+Jewish forces (1947–48) = כוחות יהודיים = القوات اليهودية (not العصابات الصهيونية) (“Zionist gangs” is a partisan term; only inside a quote that uses it.)
+Arab forces / Arab Legion = כוחות ערביים / הלגיון הערבי = القوات العربية / الجيش العربي (الفيلق العربي) (Jordan's own name for the Arab Legion is الجيش العربي; give it first in Arabic.)
+left or were driven from their homes = עזבו את בתיהם או גורשו מהם = غادروا بيوتهم أو طُردوا منها (Both verbs every time. Not “fled” alone (בריחה / هروب) and not “expelled” alone (גירוש / تهجير) in the atlas's own voice.)
+is emptied of its people = מתרוקן מתושביו = تُفرَغ من أهلها (Passive on purpose: it names no agent. Do not translate as “abandoned” (ננטש / هُجرت) or “depopulated by” anyone.)
+Nakba (as a term) = נכבה (as a term, in quotes, with its history) = النكبة (Not used in the atlas's own voice for 1948 until the term research is done; see the term-history card.)
+War of 1947–49 = הלחימה / המלחמה של 1947–1949 (not מלחמת העצמאות in the atlas's own voice) = قتال / حرب 1947–1949 (not حرب النكبة) (Each side's name for the war goes in that side's own words.)
+taken / came under control (of a force) = נכבש / עבר לשליטת = استولت عليه / صار تحت سيطرة (not حُرّر / שוחרר) (“Liberated” is one side's word.)
+the Bible = המקרא = الكتاب المقدس العبري at first mention, then الكتاب المقدس (Not التوراة alone (it can mean only the Torah) and not العهد القديم (a Christian frame).)
+Israel (Iron Age kingdom / people) = ישראל = إسرائيل / مملكة إسرائيل (Not بنو إسرائيل in the atlas's own voice unless the source says it.)
+low chronology = הכרונולוגיה הנמוכה = التسلسل الزمني المنخفض
+vassal / tribute-payer = וסל / מעלה מס = تابع / دافع جزية
+anchor (UI label) = עוגן = مرتكز (to decide) (The UI label needs one fixed word in each language; Arabic choice open.)
+Palestine, in a source written in Arabic, and as the general word = פלסטין = فلسطين (Hebrew writes פלשתינה for the Mandate-era official name and in the mouth of French or English speakers of that time.)
+Palestinian (citizen under the Mandate; a passport) = פלשתינאי = فلسطيني (Golda Meir’s 1970 sentence plays on this passport.)
+Nakba = נכבה = النكبة (These passages are about the history of the term itself.)
+
+ENGLISH ORIGINALS
+E1 [a10 | who] General Syrian Congress, Damascus, to the King–Crane Commission
+E2 [a10 | Anchor] “We ask that there should be no separation of the southern part of Syria, known as Palestine, nor of the littoral western zone which includes Lebanon, from the Syrian country.”
+E3 [a10 | note] Of 260 petitions the King–Crane Commission received from Palestine, 222 opposed the Zionist programme; most asked for a united Syria, 3 for a separate Palestine. The commission notes that 83 were copies of one programme.
+E4 [a10 | where] Message of the General Syrian Congress, art. 8
+E5 [a11 | who] Third Palestinian Arab Congress, Haifa
+E6 [a11 | Anchor] “This third Palestinian Arab congress, legally representing all classes and elements of the Palestinian Arab people…” It asks for a national government elected by “the Arabic-speaking people resident in Palestine”. [Arabic original: ان هذا المؤتمر الفلسطينى العربى الثالث الممثل قانونا لجميع طبقات الشعب الفلسطينى العربى وعناصره]
+E7 [a11 | note] After the French took Damascus (July 1920), the demand for union with Syria is dropped. Historians on every side treat this as a turning point.
+E8 [a11 | where] Report of the congress, 18 December 1920, as transcribed online; the signed original still to see
+E9 [a12 | who] The newspaper Filasṭīn (Jaffa), editorial “Pens for sale”
+E10 [a12 | Anchor] “…that is because we are Palestinians first, and we want our country to remain ours, shared with no foreigner or intruder.” … “If we are Palestinians first, we are Arabs second.” [Arabic original: فذاك لأنّا فلسطينيون اولاً ونريد ان تبقى بلادنا لنا لا يشاركنا فيها اجنبي او دخيل … اننا اذا كنا فلسطينيين اولاً فنحن عرب ثانياً]
+E11 [a12 | note] An answer to writers who blamed the paper for caring about Palestine alone. It goes on: once “we have put out the fire in our house” it can turn to “the Syrian cause or the Arab question”, which it says it has always supported.
+E12 [a12 | where] Filasṭīn, 3 September 1921, p. 1; read on the scan
+E13 [a13 | who] British Mandate government: Palestinian Citizenship Order
+E14 [a13 | Anchor] “Turkish subjects habitually resident in the territory of Palestine upon the 1st day of August, 1925, shall become Palestinian citizens.”
+E15 [a13 | note] No religious test: Arabs and Jews alike became Palestinian citizens. Many Arabs born in the country but living in Latin America were refused; of about 9,000 applications to 1937, no more than a hundred were accepted (N. Bawalsa).
+E16 [a13 | where] Palestinian Citizenship Order in Council, 1925, art. 1(1); Palestine Gazette no. 147, 16 September 1925
+E17 [a14 | who] Jewish institutions of the Mandate
+E18 [a14 | text] The Palestine Post (1932; renamed The Jerusalem Post in 1950), the Palestine Orchestra (1936; the Israel Philharmonic from 1948), the Palestine Regiment (1942). In Hebrew the same bodies said ארץ ישראל, “Land of Israel”: the orchestra was התזמורת הפילהרמונית הארץ-ישראלית.
+E19 [a14 | where] General knowledge; dated sources to add
+E20 [a15 | who] Constantine Zurayk, The Meaning of the Disaster
+E21 [a15 | Anchor] “As a result of the disaster which befell the Arabs of Palestine …”
+E22 [a15 | note] He writes of “the Arabs of Palestine” and “the people of that unfortunate country”; the word “Palestinians” does not occur in the English translation. The Arabic is still to check.
+E23 [a15 | where] Trans. R. Bayly Winder (Beirut, 1956)
+E24 [a16 | who] ʿĀrif al-ʿĀrif, preface to al-Nakba, vol. 1
+E25 [a16 | Anchor] “We, the Arabs in general and the Palestinians in particular…” [Arabic original: نحن معاشر العرب عامةً والفلسطينيين خاصةً]
+E26 [a16 | note] Both names side by side: the Palestinians as a part of the Arabs.
+E27 [a16 | where] al-Nakba, vol. 1 (Sidon and Beirut, 1956), p. 3; read on an online scan
+E28 [a17 | who] Fatah
+E29 [a17 | text] Fatah reverses the pan-Arab slogan “Arab unity is the path to the liberation of Palestine” into “the liberation of Palestine is the road to Arab unity”. Pan-Arabists at first opposed a separate Palestinian “entity” (al-kiyān al-filasṭīnī), first debated in the Arab League in March 1959.
+E30 [a17 | where] As reported by PalQuest and H. Cobban; Fatah's magazine Filasṭīnunā still to read
+E31 [a18 | who] Palestine National Council: Palestinian National Charter
+E32 [a18 | Anchor] Art. 1: “Palestine is the homeland of the Arab Palestinian people; it is an indivisible part of the Arab homeland…” Art. 5: “The Palestinians are those Arab nationals who, until 1947, normally resided in Palestine…” Art. 6: “The Jews who had normally resided in Palestine until the beginning of the Zionist invasion will be considered Palestinians.”
+E33 [a18 | note] A double formula: one people, and part of the Arab nation. Articles 5–6 are also a definition of who belongs to the people.
+E34 [a18 | where] Palestinian National Charter, 1968, official English text
+E35 [a19 | who] Golda Meir, Prime Minister of Israel, on Thames Television
+E36 [a19 | Anchor] “I'm a Palestinian, from '21 until '48 I carried a Palestinian passport. There was no such thing in this area as Jews and Arabs and Palestinians. There were Jews and Arabs.”
+E37 [a19 | where] Thames TV interview, 1970, as transcribed from the recording
+
+TRANSLATIONS
+H1. הקונגרס הסורי הכללי, דמשק, אל ועדת קינג–קריין
+H2. ״אנו מבקשים שלא יופרדו מן הארץ הסורית החלק הדרומי של סוריה, הידוע בשם פלסטין, ולא האזור המערבי שלחוף הים, הכולל את לבנון.״
+H3. מתוך 260 עצומות שקיבלה ועדת קינג–קריין מפלסטין, 222 התנגדו לתוכנית הציונית; רובן ביקשו סוריה מאוחדת, ו־3 ביקשו פלסטין נפרדת. הוועדה מציינת ש־83 מהן היו העתקים של תוכנית אחת.
+H4. הודעת הקונגרס הסורי הכללי, סעיף 8
+H5. הקונגרס הערבי הפלסטיני השלישי, חיפה
+H6. ״קונגרס פלסטיני ערבי שלישי זה, המייצג כחוק את כל שכבות העם הפלסטיני הערבי ומרכיביו…״ הוא מבקש ממשלה לאומית שיבחר ״העם דובר הערבית היושב בפלסטין״.
+H7. לאחר שהצרפתים שחררו את דמשק (יולי 1920), נזנחת הדרישה לאיחוד עם סוריה. היסטוריונים מכל הצדדים רואים בכך נקודת מפנה.
+H8. דוח הקונגרס, 18 בדצמבר 1920, לפי תעתיק מקוון; המקור החתום עדיין לא נבדק
+H9. העיתון ״פלסטין״ (יפו), מאמר המערכת ״עטים למכירה״
+H10. ״…זאת מפני שאנו פלסטינים תחילה, ורוצים שארצנו תישאר שלנו, ולא יהיה לנו בה שותף זר או פולש״ … ״אם אנו פלסטינים תחילה, הרי אנו ערבים שנית.״
+H11. תשובה לכותבים שהאשימו את העיתון שאכפת לו מפלסטין בלבד. בהמשך נאמר שלאחר ש״נכבה את האש בביתנו״ יוכל העיתון לפנות אל ״העניין הסורי או השאלה הערבית״, שבהם, לדבריו, תמך תמיד.
+H12. ״פלסטין״, 3 בספטמבר 1921, עמ׳ 1; נקרא בסריקה
+H13. ממשלת המנדט הבריטי: דבר המלך על האזרחות הפלשתינאית
+H14. ״נתינים טורקים שמקום מגוריהם הקבוע היה בשטח פלשתינה ביום 1 באוגוסט 1925 ייעשו לאזרחים פלשתינאים.״
+H15. לא היה מבחן דתי: ערבים ויהודים כאחד נעשו לאזרחים פלשתינאים. ערבים רבים ילידי הארץ שחיו באמריקה הלטינית סורבו; מתוך כ־9,000 בקשות עד 1937 אושרו לא יותר ממאה (N. Bawalsa).
+H16. Palestinian Citizenship Order in Council, 1925, סעיף 1(1); Palestine Gazette מס׳ 147, 16 בספטמבר 1925
+H17. מוסדות יהודיים בתקופת המנדט
+H18. The Palestine Post (1932; שמו שונה ל־The Jerusalem Post ב־1950), ה־Palestine Orchestra (1936; מ־1948 התזמורת הפילהרמונית הישראלית), ה־Palestine Regiment (1942). בעברית אמרו אותם גופים ״ארץ ישראל״: התזמורת נקראה ״התזמורת הפילהרמונית הארץ-ישראלית״.
+H19. ידע כללי; מקורות מתוארכים יתווספו
+H20. קונסטנטין זורייק, ״משמעות האסון״
+H21. ״כתוצאה מן האסון שפקד את ערביי פלסטין …״
+H22. הוא כותב על ״ערביי פלסטין״ ועל ״אנשי הארץ האומללה ההיא״; המילה ״פלסטינים״ אינה מופיעה בתרגום לאנגלית. המקור הערבי עדיין לא נבדק.
+H23. תרגום לאנגלית: R. Bayly Winder (ביירות, 1956)
+H24. עארף אל־עארף, הקדמה ל״אל־נכבה״, כרך 1
+H25. ״אנו, הערבים בכלל והפלסטינים בפרט…״
+H26. שני השמות זה לצד זה: הפלסטינים כחלק מן הערבים.
+H27. ״אל־נכבה״, כרך 1 (צידון וביירות, 1956), עמ׳ 3; נקרא בסריקה מקוונת
+H28. פת״ח
+H29. פת״ח הופך את הסיסמה הפאן־ערבית ״האחדות הערבית היא הדרך לשחרור פלסטין״ לסיסמה ״שחרור פלסטין הוא הדרך לאחדות הערבית״. הפאן־ערבים התנגדו תחילה ל״ישות״ פלסטינית נפרדת (الكيان الفلسطيني), שנדונה לראשונה בליגה הערבית במרס 1959.
+H30. לפי PalQuest ו־H. Cobban; כתב העת של פת״ח, ״פלסטינֻנא״ (פלסטין שלנו), עדיין לא נקרא
+H31. המועצה הלאומית הפלסטינית: האמנה הלאומית הפלסטינית
+H32. סעיף 1: ״פלסטין היא מולדתו של העם הערבי הפלסטיני; היא חלק בלתי נפרד מן המולדת הערבית…״ סעיף 5: ״הפלסטינים הם אותם אזרחים ערבים שישבו דרך קבע בפלסטין עד 1947…״ סעיף 6: ״היהודים שישבו דרך קבע בפלסטין עד תחילת הפלישה הציונית ייחשבו לפלסטינים.״
+H33. נוסחה כפולה: עם אחד, וגם חלק מן האומה הערבית. סעיפים 5–6 הם גם הגדרה של מי שייך לעם.
+H34. האמנה הלאומית הפלסטינית, 1968, הנוסח האנגלי הרשמי
+H35. גולדה מאיר, ראש ממשלת ישראל, ברשת Thames Television
+H36. ״אני פלשתינאית, מ־21׳ עד 48׳ נשאתי דרכון פלשתינאי. לא היה באזור הזה דבר כזה, יהודים וערבים ופלשתינאים. היו יהודים וערבים.״
+H37. ריאיון ב־Thames TV, 1970, לפי תמליל מן ההקלטה
+
+A1. المؤتمر السوري العام، دمشق، إلى لجنة كينغ–كراين
+A2. «نطلب ألّا يُفصل القسم الجنوبي من سوريا، المعروف بفلسطين، ولا المنطقة الغربية الساحلية التي تشمل لبنان، عن القطر السوري.»
+A3. من أصل 260 عريضة تلقّتها لجنة كينغ–كراين من فلسطين، عارضت 122 البرنامج الصهيوني؛ وطلب معظمها سوريا موحّدة، وطلبت 3 منها فلسطين منفصلة. وتذكر اللجنة أن 83 منها كانت نسخًا من برنامج واحد.
+A4. رسالة المؤتمر السوري العام، المادة 8
+A5. المؤتمر العربي الفلسطيني الثالث، حيفا
+A6. ويطلب المؤتمر حكومة وطنية ينتخبها الشعب المتكلم بالعربية والمقيم في فلسطين.
+A7. بعد أن استولى الفرنسيون على دمشق (تموز/يوليو 1920) سقط مطلب الوحدة مع سوريا. ويعدّ مؤرخون من كل الأطراف ذلك نقطة تحوّل.
+A8. تقرير المؤتمر، 18 كانون الأول/ديسمبر 1920، كما نُقل على الإنترنت؛ ولم نطّلع بعد على الأصل الموقَّع
+A9. جريدة فلسطين (يافا)، افتتاحية «أقلام للبيع»
+A11. ردّ على كتّاب لاموا الجريدة لأنها لا تهتم إلا بفلسطين. وتقول في ما بعد إنها متى أطفأت النار في بيتها أمكنها أن تلتفت إلى القضية السورية أو المسألة العربية، وهي تقول إنها أيّدتها دائمًا.
+A12. جريدة فلسطين، 3 أيلول/سبتمبر 1921، ص 1؛ قُرئت في الصورة
+A13. حكومة الانتداب البريطاني: مرسوم الجنسية الفلسطينية
+A14. «الرعايا الأتراك المقيمون عادةً في أراضي فلسطين في اليوم الأول من آب/أغسطس 1925 يصبحون مواطنين فلسطينيين.»
+A15. لم يكن هناك شرط ديني: فقد صار العرب واليهود على السواء مواطنين فلسطينيين. ورُفض كثير من العرب المولودين في البلاد والمقيمين في أمريكا اللاتينية؛ فمن نحو 9,000 طلب حتى سنة 1937 لم يُقبل أكثر من مئة (N. Bawalsa).
+A16. Palestinian Citizenship Order in Council, 1925، المادة 1(1)؛ Palestine Gazette، العدد 147، 16 أيلول/سبتمبر 1925
+A17. مؤسسات يهودية في عهد الانتداب
+A18. The Palestine Post ‏(1932؛ وصار اسمها The Jerusalem Post سنة 1950)، وPalestine Orchestra ‏(1936؛ أوركسترا إسرائيل الفيلهارمونية منذ 1948)، وPalestine Regiment ‏(1942). أما بالعبرية فكانت الهيئات نفسها تقول ארץ ישראל، «أرض إسرائيل»: فكان اسم الأوركسترا התזמורת הפילהרמונית הארץ-ישראלית.
+A19. معرفة عامة؛ ستُضاف مصادر مؤرَّخة
+A20. قسطنطين زريق، معنى النكبة
+A21. «نتيجةً للنكبة التي حلّت بعرب فلسطين …»
+A22. يكتب عن «عرب فلسطين» وعن «أهل تلك البلاد المنكوبة»؛ ولا ترد كلمة «الفلسطينيون» في الترجمة الإنجليزية. ولم يُراجَع الأصل العربي بعد.
+A23. الترجمة الإنجليزية: R. Bayly Winder (بيروت، 1956)
+A24. عارف العارف، مقدمة «النكبة»، الجزء الأول
+A26. الاسمان جنبًا إلى جنب: الفلسطينيون جزء من العرب.
+A27. النكبة، الجزء الأول (صيدا وبيروت، 1956)، ص 3؛ قُرئت في صورة على الإنترنت
+A28. فتح
+A29. تقلب فتح الشعار القومي العربي «الوحدة العربية طريق تحرير فلسطين» إلى «تحرير فلسطين هو الطريق إلى الوحدة العربية». وقد عارض القوميون العرب في البداية قيام «كيان فلسطيني» منفصل، وهو ما نوقش أول مرة في جامعة الدول العربية في آذار/مارس 1959.
+A30. بحسب PalQuest وH. Cobban؛ ولم تُقرأ بعد مجلة فتح «فلسطيننا»
+A31. المجلس الوطني الفلسطيني: الميثاق الوطني الفلسطيني
+A32. المادة 1: «فلسطين وطن الشعب العربي الفلسطيني، وهي جزء لا يتجزأ من الوطن العربي الكبير…» المادة 5: «الفلسطينيون هم المواطنون العرب الذين كانوا يقيمون إقامة عادية في فلسطين حتى عام 1947…» المادة 6: «اليهود الذين كانوا يقيمون إقامة عادية في فلسطين حتى بدء الغزو الصهيوني لها يعتبرون فلسطينيين.»
+A33. صيغة مزدوجة: شعب واحد، وجزء من الأمة العربية. والمادتان 5 و6 هما أيضًا تعريف لمن ينتمي إلى الشعب.
+A34. الميثاق الوطني الفلسطيني، 1968، النص الإنجليزي الرسمي
+A35. غولدا مئير، رئيسة وزراء إسرائيل، على شاشة Thames Television
+A36. «أنا فلسطينية، من سنة 21 حتى 48 حملت جواز سفر فلسطينيًا. لم يكن في هذه المنطقة شيء اسمه يهود وعرب وفلسطينيون. كان هناك يهود وعرب.»
+A37. مقابلة مع Thames TV، 1970، كما فُرّغت من التسجيل

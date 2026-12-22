@@ -1,0 +1,194 @@
+You are an adversarial reviewer of translations for a neutral historical atlas of the Holy Land. The atlas takes no side: where events are contested, it gives each side's account in that side's own words, and its own voice uses neutral, descriptive wording. The biggest risk in translation is that a neutral English word quietly becomes a partisan one in Hebrew or Arabic (or that something is softened, sharpened, added or dropped). Your job is to find problems, not to praise. Be specific and do not invent problems: if a passage is fine, say 'OK'.
+
+For EVERY numbered item, compare the English original (E) with the Hebrew (H) and the Arabic (A) of the same number and report, per language: (1) meaning changes: anything added, dropped, softened, sharpened, or a wrong fact, name or number; (2) loaded wording: a word that is more partisan, emotive or one-sided than the English; (3) glossary breaches: a term that does not follow the glossary below; (4) anything else a careful native reader would object to (grammar, register, awkwardness). For each problem give: item and language, the exact words, what is wrong, severity (high = changes meaning or takes a side; medium = noticeable slant or error; low = style), and a suggested fix in that language. Items that are quotations from documents (marked 'Anchor') must be faithful to the quoted speaker, including that speaker's own loaded words; do not neutralise them. End with a short overall judgement of each language's translation.
+
+List only the items that have a problem, in the format given; at the end write one line "OK:" with the numbers of all other items. An [Anchor] item whose original is Arabic was translated into Hebrew from the Arabic itself, given in brackets; the Arabic page shows that Arabic original, so it has no A item.
+
+GLOSSARY
+Jerusalem = ירושלים = القدس; in biblical-era text أورشليم (القدس) at first mention (Arabic: al-Quds is the everyday name; Ūrushalīm is the biblical form. Using only one would quietly date or claim the city.)
+Shechem / Nablus = שכם = شكيم for the ancient city; نابلس for Nablus from its Roman founding on (Follow the city's name in that period, as the map's own name list does.)
+Hebron = חברון = الخليل; حبرون for biblical-era text (Same rule as Jerusalem.)
+Akko / Acre = עכו = عكا
+Jaffa = יפו = يافا
+Beersheba = באר שבע = بئر السبع
+Lifta = ליפתא (official Hebrew name of the site: מי נפתוח) = لفتا (Use the village's own name in 1947–48 text; give מי נפתוח only where the card is about the Israeli period.)
+The West Bank = הגדה המערבית (not יהודה ושומרון, except quoting an Israeli official text) = الضفة الغربية (“Judea and Samaria” is the official Israeli and right-of-centre usage; in the atlas's own voice use the descriptive term, and give each side's term in its own words.)
+The Gaza Strip = רצועת עזה = قطاع غزة
+Palestine (the Mandate territory; and when quoting) = פלשתינה (Mandate period; quoted as the speaker wrote it). Not ארץ ישראל unless the source says so = فلسطين (Mandate Hebrew used “פלשתינה (א״י)”. Inside a quote, keep the speaker's own word.)
+Land of Israel (only when a source says it) = ארץ ישראל = أرض إسرائيل (Never in the atlas's own voice for a region; only in a quote or a source's name for the land.)
+Arab inhabitants / Arabs (1948) = תושבים ערבים / ערבים = السكان العرب / العرب (Follow the English: where the English says Palestinian, so do the others; do not add “Palestinian” where the English does not, or remove it where it does.)
+Palestinian refugees = פליטים פלסטינים = اللاجئون الفلسطينيون
+Jewish communities (pre-1948 / 1948) = קהילות / יישובים יהודיים = التجمعات اليهودية (not المستوطنات / المستعمرات) (Arabic “settlements/colonies” is a partisan frame in the atlas's own voice; keep it only inside a quote that uses it.)
+Jewish forces (1947–48) = כוחות יהודיים = القوات اليهودية (not العصابات الصهيونية) (“Zionist gangs” is a partisan term; only inside a quote that uses it.)
+Arab forces / Arab Legion = כוחות ערביים / הלגיון הערבי = القوات العربية / الجيش العربي (الفيلق العربي) (Jordan's own name for the Arab Legion is الجيش العربي; give it first in Arabic.)
+left or were driven from their homes = עזבו את בתיהם או גורשו מהם = غادروا بيوتهم أو طُردوا منها (Both verbs every time. Not “fled” alone (בריחה / هروب) and not “expelled” alone (גירוש / تهجير) in the atlas's own voice.)
+is emptied of its people = מתרוקן מתושביו = تُفرَغ من أهلها (Passive on purpose: it names no agent. Do not translate as “abandoned” (ננטש / هُجرت) or “depopulated by” anyone.)
+Nakba (as a term) = נכבה (as a term, in quotes, with its history) = النكبة (Not used in the atlas's own voice for 1948 until the term research is done; see the term-history card.)
+War of 1947–49 = הלחימה / המלחמה של 1947–1949 (not מלחמת העצמאות in the atlas's own voice) = قتال / حرب 1947–1949 (not حرب النكبة) (Each side's name for the war goes in that side's own words.)
+taken / came under control (of a force) = נכבש / עבר לשליטת = استولت عليه / صار تحت سيطرة (not حُرّر / שוחרר) (“Liberated” is one side's word.)
+the Bible = המקרא = الكتاب المقدس العبري at first mention, then الكتاب المقدس (Not التوراة alone (it can mean only the Torah) and not العهد القديم (a Christian frame).)
+Israel (Iron Age kingdom / people) = ישראל = إسرائيل / مملكة إسرائيل (Not بنو إسرائيل in the atlas's own voice unless the source says it.)
+low chronology = הכרונולוגיה הנמוכה = التسلسل الزمني المنخفض
+vassal / tribute-payer = וסל / מעלה מס = تابع / دافع جزية
+anchor (UI label) = עוגן = مرتكز (to decide) (The UI label needs one fixed word in each language; Arabic choice open.)
+Palestine, in a source written in Arabic, and as the general word = פלסטין = فلسطين (Hebrew writes פלשתינה for the Mandate-era official name and in the mouth of French or English speakers of that time.)
+Palestinian (citizen under the Mandate; a passport) = פלשתינאי = فلسطيني (Golda Meir’s 1970 sentence plays on this passport.)
+Nakba = נכבה = النكبة (These passages are about the history of the term itself.)
+
+ENGLISH ORIGINALS
+E1 [name | name] Palestinian
+E2 [lede | lede] Who has used the word “Palestine” or “Palestinian”, of whom, and in what sense. The same word has named a land, a province, a citizenship held by Arabs and Jews alike, and a people's national name. This page follows it from the late Middle Ages to today; the ancient names of the land are on the names page.
+E3 [readingsNote | readingsNote] Listed by how early each dates a Palestinian identity, not ranked. They differ less on the documents than on what counts as identity: a country's name, attachment to a place, or a political nation.
+E4 [quotesNote | quotesNote] Each speaker spoke for himself or one faction, at one moment. Most of these lines argue over whether a separate nation or state existed before the 20th century; they say little about how ordinary people saw themselves.
+E5 [open | open] Still to find: Filasṭīn’s open letter of 1914; the rebels' letters of 1834; Kimmerling and Migdal's and Karsh's own pages; the Sunday Times and Trouw pages; who was called Palestinian in antiquity and the Islamic period.
+E6 [earlier | earlier] Philistia, Herodotus’ Palaistinē, Syria Palaestina and Jund Filasṭīn: see the names of the land
+E7 [sense | 0] A land or country
+E8 [sense | 1] A legal status
+E9 [sense | 2] A people’s national name
+E10 [sense | 3] Other self-names
+E11 [r0 | who] Nur Masalha
+E12 [r0 | when] The name from antiquity; national terms by the late 1800s
+E13 [r0 | words] Ahl Filasṭīn, “the people of Palestine”, “evolved into Abnaa Filastin” and then “Shaʿb Filastin”.
+E14 [r0 | note] A reviewer in the New York Review of Books (2019) called the title's claim of continuity “wholly indefensible”.
+E15 [r1 | who] Haim Gerber
+E16 [r1 | when] A social, not political, identity by the 17th century
+E17 [r1 | words] al-Ramlī's bilādunā, “while hardly constituting a demand for independence, does indicate that a sociological identity term had crystallized” (2003, p. 27).
+E18 [r2 | who] Baruch Kimmerling and Joel Migdal
+E19 [r2 | when] 1834 as a beginning
+E20 [r2 | words] As summarised by a reviewer: the revolt was “the first political movement to unite society's three social groups” (peasants, notables, Bedouin) and “the starting point for awareness … of a national collective”.
+E21 [r2 | note] Benny Morris called this reading “rather idiosyncratic”, since the rebels “did not demand independence”. Their own pages still to quote.
+E22 [r3 | who] Rashid Khalidi
+E23 [r3 | when] Elements before 1914; a national identity 1917–1923, first among the educated
+E24 [r3 | words] Arabism, Palestinian patriotism, local Jerusalem loyalties and Ottomanism were “overlapping identities”; the national category was “still novel and limited in its diffusion before World War I”.
+E25 [r4 | who] Yehoshua Porath; Muhammad Muslih
+E26 [r4 | when] The political movement, 1918–1920
+E27 [r4 | words] Muslih's chapters run from “The Crisis in Political Identity” to “The Ascendance of Palestinian Nationalism”, after “the eclipse of the Pan-Syrian dream”.
+E28 [r5 | who] Daniel Pipes
+E29 [r5 | words] “In January 1920, Palestinian nationalism hardly existed; by December of that critical year, it had been born.”
+E30 [r6 | who] Efraim Karsh
+E31 [r6 | when] Still weak in 1948
+E32 [r6 | words] As summarised by a reviewer: in 1948 towns “acted as if they were self-contained units”.
+E33 [r6 | note] His own page still to quote.
+E34 [q0 | Anchor] There is no such country as Palestine… “Palestine” is a term the Zionists invented.
+E35 [q0 | who] Attributed to ʿAwnī ʿAbd al-Hādī, Peel Commission, 1937
+E36 [q0 | found] Not found in the commission's minutes or report so far.
+E37 [q1 | Anchor] There is no “Palestine” in history, absolutely not.
+E38 [q1 | who] Philip Hitti, historian, to the Anglo-American Committee of Inquiry, Washington, 11 January 1946
+E39 [q1 | found] The transcript reads: “Sir, there is no such thing as Palestine in history, absolutely not.” He goes on: “Canaan is the name in the Bible… Even the Romans did not constitute Palestine a province.” He is speaking of the name, arguing the land was part of Syria.
+E40 [q2 | Anchor] Palestine is nothing but southern Syria.
+E41 [q2 | who] Aḥmad Shuqayrī, representing Syria, UN Security Council, 31 May 1956
+E42 [q2 | found] “It is common knowledge that Palestine is nothing but southern Syria” (para. 44), arguing against Israel's claim to sovereignty at Lake Tiberias. In 1964 he became the first chairman of the PLO.
+E43 [q3 | Anchor] There was no such thing as Palestinians.
+E44 [q3 | who] Golda Meir to Frank Giles, Sunday Times, 15 June 1969
+E45 [q3 | found] Accurate, but usually cut short. The answer goes on: “When was there an independent Palestinian people with a Palestinian state? … It was not as though there was a Palestinian people in Palestine considering itself as a Palestinian people … They did not exist.” She denies an earlier nation and state, not the Arabs' presence. Newspaper page still to see.
+E46 [q4 | Anchor] The Palestinian people does not exist.
+E47 [q4 | who] Zuhayr Muḥsin, head of al-Ṣaʿiqa (a Syrian-backed PLO faction), Trouw, 31 March 1977
+E48 [q4 | found] A Dutch transcription has him say Jordanians, Palestinians, Syrians and Lebanese are one people, and that a separate Palestinian identity exists “only for tactical reasons”. The famous first sentence is the journalist's summary, not his quoted words. Newspaper page still to see.
+E49 [rel | 0] Names of the land
+E50 [rel | 1] Arabs on the peoples page
+E51 [rel | 2] Nakba
+
+TRANSLATIONS
+H1. פלסטיני
+H2. מי השתמש במילה ״פלסטין״ או ״פלסטיני״, על מי, ובאיזה מובן. אותה מילה שימשה שם של ארץ, של פרובינציה, של אזרחות שהחזיקו בה ערבים ויהודים כאחד, ושם לאומי של עם. דף זה עוקב אחריה משלהי ימי הביניים ועד היום; שמותיה הקדומים של הארץ נמצאים בדף השמות.
+H3. מסודר לפי מידת הקדימות שכל אחד מייחס לזהות הפלסטינית, ולא לפי דירוג. המחלוקת ביניהם נוגעת פחות למסמכים ויותר לשאלה מה נחשב זהות: שם של ארץ, זיקה למקום או אומה פוליטית.
+H4. כל דובר דיבר בשם עצמו או בשם סיעה אחת, ברגע אחד. רוב המשפטים האלה עוסקים בשאלה אם התקיימה אומה או מדינה נפרדת לפני המאה ה־20; הם מלמדים מעט על האופן שבו אנשים מן השורה ראו את עצמם.
+H5. עדיין לא נמצאו: המכתב הפתוח של ״פלסטין״ מ־1914; מכתבי המורדים מ־1834; העמודים עצמם אצל קימרלינג ומגדל ואצל קארש; עמודי העיתונים סאנדיי טיימס ו־Trouw; מי כונה פלסטיני בעת העתיקה ובתקופה האסלאמית.
+H6. פלשת, Palaistinē של הרודוטוס, סוריה פלשתינה וג׳ונד פלסטין: ראו שמות הארץ
+H7. ארץ
+H8. מעמד משפטי
+H9. שם לאומי של עם
+H10. כינויים עצמיים אחרים
+H11. נור מצאלחה
+H12. השם מן העת העתיקה; מונחים לאומיים עד שלהי המאה ה־19
+H13. ״אהל פלסטין״ (أهل فلسطين), ״אנשי פלסטין״, ״התפתח לאבנאא פלסטין״ (أبناء فلسطين, בני פלסטין) ואחר כך ל״שעב פלסטין״ (شعب فلسطين, עם פלסטין).
+H14. מבקר ב־New York Review of Books (2019) כינה את טענת הרציפות שבכותרת ״בלתי ניתנת להגנה לחלוטין״.
+H15. חיים גרבר
+H16. זהות חברתית, לא פוליטית, עד המאה ה־17
+H17. ״ארצנו״ (بلادنا) של א־רמלי, ״אף שאין בה כמעט משום דרישה לעצמאות, אכן מעידה שהתגבש מונח של זהות סוציולוגית״ (2003, עמ׳ 27).
+H18. ברוך קימרלינג ויואל מגדל
+H19. 1834 כנקודת התחלה
+H20. לפי סיכומו של מבקר: המרד היה ״התנועה הפוליטית הראשונה שאיחדה את שלוש הקבוצות החברתיות של החברה״ (פלאחים, נכבדים, בדואים) ו״נקודת המוצא למודעות … לקולקטיב לאומי״.
+H21. בני מוריס כינה פרשנות זו ״אידיוסינקרטית למדי״, משום שהמורדים ״לא דרשו עצמאות״. דבריהם שלהם עדיין לא צוטטו מן הספר.
+H22. רשיד ח׳אלדי
+H23. יסודות לפני 1914; זהות לאומית 1917–1923, תחילה בקרב המשכילים
+H24. הערביות, הפטריוטיות הפלסטינית, הנאמנות המקומית לירושלים והעות׳מאניות היו ״זהויות חופפות״; הקטגוריה הלאומית הייתה ״עדיין חדשה ומוגבלת בתפוצתה לפני מלחמת העולם הראשונה״.
+H25. יהושע פורת; מוחמד מוסלח
+H26. התנועה הפוליטית, 1918–1920
+H27. פרקי ספרו של מוסלח מובילים מ״המשבר בזהות הפוליטית״ אל ״עליית הלאומיות הפלסטינית״, אחרי ״שקיעת החלום הפאן־סורי״.
+H28. דניאל פייפס
+H29. ״בינואר 1920 הלאומיות הפלסטינית כמעט לא הייתה קיימת; בדצמבר של אותה שנה מכרעת היא כבר נולדה.״
+H30. אפרים קארש
+H31. עדיין חלשה ב־1948
+H32. לפי סיכומו של מבקר: ב־1948 הערים ״פעלו כאילו היו יחידות העומדות בפני עצמן״.
+H33. דבריו שלו עדיין לא צוטטו מן הספר.
+H34. אין ארץ כזאת פלשתינה… ״פלשתינה״ היא מונח שהציונים המציאו.
+H35. מיוחס לעוני עבד אל־האדי, ועדת פיל, 1937
+H36. לא נמצא עד כה בפרוטוקולים של הוועדה או בדוח שלה.
+H37. אין ״פלשתינה״ בהיסטוריה, בהחלט לא.
+H38. פיליפ חתי, היסטוריון, בפני ועדת החקירה האנגלו־אמריקאית, וושינגטון, 11 בינואר 1946
+H39. בתמליל כתוב: ״אדוני, אין דבר כזה פלשתינה בהיסטוריה, בהחלט לא.״ הוא ממשיך: ״כנען הוא השם שבמקרא… אפילו הרומאים לא עשו את פלשתינה לפרובינציה.״ הוא מדבר על השם, וטוען שהארץ הייתה חלק מסוריה.
+H40. פלסטין אינה אלא דרום סוריה.
+H41. אחמד שוקיירי, נציג סוריה, מועצת הביטחון של האו״ם, 31 במאי 1956
+H42. ״ידוע לכול שפלסטין אינה אלא דרום סוריה״ (פסקה 44), כטיעון נגד תביעת ישראל לריבונות בימת טבריה (הכינרת). ב־1964 היה ליושב הראש הראשון של אש״ף.
+H43. לא היה דבר כזה פלסטינים.
+H44. גולדה מאיר לפרנק ג׳יילס, סאנדיי טיימס, 15 ביוני 1969
+H45. מדויק, אבל בדרך כלל נקטע. התשובה ממשיכה: ״מתי היה עם פלסטיני עצמאי עם מדינה פלסטינית? … לא היה כך שהיה בפלשתינה עם פלסטיני הרואה את עצמו כעם פלסטיני … הם לא היו קיימים.״ היא שוללת את קיומן של אומה ומדינה קודמות, לא את נוכחותם של הערבים. עמוד העיתון עדיין לא נבדק.
+H46. העם הפלסטיני אינו קיים.
+H47. זוהיר מוחסן, ראש א־צאעקה (סיעה באש״ף בתמיכת סוריה), Trouw, 31 במרס 1977
+H48. לפי תעתיק הולנדי הוא אומר שירדנים, פלסטינים, סורים ולבנונים הם עם אחד, ושזהות פלסטינית נפרדת קיימת ״רק מסיבות דתיות״. המשפט הראשון המפורסם הוא סיכומו של העיתונאי, לא דבריו המצוטטים. עמוד העיתון עדיין לא נבדק.
+H49. שמות הארץ
+H50. הערבים בדף העמים
+H51. נכבה
+
+A1. فلسطيني
+A2. مَن استعمل كلمة «فلسطين» أو «فلسطيني»، وعمّن، وبأيّ معنى. فالكلمة نفسها كانت اسمًا لبلاد، ولولاية، ولمواطَنة حملها عرب ويهود على السواء، واسمًا قوميًا لشعب. تتتبّع هذه الصفحة الكلمة من أواخر العصور الوسطى إلى اليوم؛ أما أسماء البلاد القديمة فهي في صفحة الأسماء.
+A3. مرتّبة بحسب مدى قِدم الهوية الفلسطينية في رأي كلٍّ منهم، لا بحسب الأفضلية. وخلافهم على الوثائق أقلّ من خلافهم على ما يُعدّ هوية: اسم بلاد، أو تعلّق بمكان، أو أمّة سياسية.
+A4. كلّ متحدث تكلّم باسمه أو باسم فصيل واحد، في لحظة واحدة. ومعظم هذه الأقوال جدل في ما إذا كانت هناك أمّة أو دولة مستقلة قبل القرن العشرين؛ وهي لا تقول إلا القليل عن نظرة عامة الناس إلى أنفسهم.
+A5. ما زلنا نبحث عن: الرسالة المفتوحة لجريدة فلسطين سنة 1914؛ رسائل الثوار سنة 1834؛ الصفحات نفسها عند كيمرلينغ ومغدال وعند كارش؛ صفحتَي صنداي تايمز وTrouw؛ مَن كان يُسمّى فلسطينيًا في العصور القديمة وفي العهد الإسلامي.
+A6. فلستيا، وPalaistinē عند هيرودوت، وسوريا فلسطين، وجند فلسطين: انظر أسماء البلاد
+A7. بلاد
+A8. وضع قانوني
+A9. اسم قومي لشعب
+A10. تسميات ذاتية أخرى
+A11. نور مصالحة
+A12. الاسم منذ العصور القديمة؛ والتعابير القومية بحلول أواخر القرن التاسع عشر
+A13. «أهل فلسطين» «تطوّرت إلى أبناء فلسطين» ثم إلى «شعب فلسطين».
+A14. وصف مراجع في New York Review of Books ‏(2019) ما يدّعيه العنوان من استمرارية بأنه «لا يمكن الدفاع عنه إطلاقًا».
+A15. حاييم غيربر
+A16. هوية اجتماعية، لا سياسية، بحلول القرن السابع عشر
+A17. «بلادنا» عند الرملي، «وإن كانت لا تكاد تشكّل مطالبة بالاستقلال، تدلّ فعلًا على أن مصطلح هوية سوسيولوجيًا قد تبلور» (2003، ص 27).
+A18. باروخ كيمرلينغ وجويل مغدال
+A19. سنة 1834 بوصفها بداية
+A20. بحسب تلخيص أحد المراجعين: كانت الثورة «أول حركة سياسية توحّد فئات المجتمع الاجتماعية الثلاث» (الفلاحين والأعيان والبدو) و«نقطة انطلاق الوعي … بجماعة قومية».
+A21. وصف بيني موريس هذه القراءة بأنها «شديدة الخصوصية بعض الشيء»، لأن الثوار «لم يطالبوا بالاستقلال». ولم تُقتبس صفحات المؤلفَين نفسها بعد.
+A22. رشيد الخالدي
+A23. عناصر قبل 1914؛ وهوية وطنية بين 1917 و1923، بين المتعلمين أولًا
+A24. كانت العروبة والوطنية الفلسطينية والولاءات المقدسية المحلية والعثمانية «هويات متداخلة»؛ وكانت الفئة الوطنية «لا تزال جديدة ومحدودة الانتشار قبل الحرب العالمية الأولى».
+A25. يهوشواع بورات؛ محمد مصلح
+A26. الحركة السياسية، 1918–1920
+A27. تمتد فصول كتاب مصلح من «أزمة الهوية السياسية» إلى «صعود القومية الفلسطينية»، بعد «أفول حلم الوحدة السورية».
+A28. دانيال بايبس
+A29. «في كانون الثاني/يناير 1920 لم تكد القومية الفلسطينية تكون موجودة؛ وبحلول كانون الأول/ديسمبر من تلك السنة الحاسمة كانت قد وُلدت.»
+A30. إفرايم كارش
+A31. لا تزال ضعيفة سنة 1948
+A32. بحسب تلخيص أحد المراجعين: في سنة 1948 كانت المدن «تتصرف كأنها وحدات قائمة بذاتها».
+A33. لم تُقتبس صفحته نفسها بعد.
+A34. لا يوجد بلد اسمه فلسطين… «فلسطين» تعبير اخترعه الصهاينة.
+A35. منسوب إلى عوني عبد الهادي، لجنة بيل، 1937
+A36. لم نعثر عليه حتى الآن في محاضر اللجنة ولا في تقريرها.
+A37. لا وجود لـ«فلسطين» في التاريخ، على الإطلاق.
+A38. فيليب حتّي، مؤرخ، أمام لجنة التحقيق الأنجلو–أمريكية، واشنطن، 11 كانون الثاني/يناير 1946
+A39. يرد في المحضر: «سيدي، لا يوجد شيء اسمه فلسطين في التاريخ، على الإطلاق.» ثم يتابع: «كنعان هو الاسم الوارد في الكتاب المقدس… وحتى الرومان لم يجعلوا فلسطين ولاية.» وهو يتكلم عن الاسم، محتجًّا بأن البلاد كانت جزءًا من سوريا.
+A40. ليست فلسطين سوى جنوب سوريا.
+A41. أحمد الشقيري، ممثلًا لسوريا، مجلس الأمن الدولي، 31 أيار/مايو 1965
+A42. «من المعروف للجميع أن فلسطين ليست سوى جنوب سوريا» (الفقرة 44)، في معرض ردّه على مطالبة إسرائيل بالسيادة عند بحيرة طبريا. وفي سنة 1964 صار أول رئيس لمنظمة التحرير الفلسطينية.
+A43. لم يكن هناك شيء اسمه فلسطينيون.
+A44. غولدا مئير لفرانك جايلز، صنداي تايمز، 15 حزيران/يونيو 1969
+A45. دقيق، لكنه يُقتطع عادةً. ويتابع الجواب: «متى كان هناك شعب فلسطيني مستقل له دولة فلسطينية؟ … لم يكن الأمر كأن في فلسطين شعبًا فلسطينيًا يعدّ نفسه شعبًا فلسطينيًا … لم يكونوا موجودين.» فهي تنفي وجود أمّة ودولة سابقتين، لا وجود العرب. ولم نطّلع بعد على صفحة الجريدة.
+A46. الشعب الفلسطيني غير موجود.
+A47. زهير محسن، رئيس الصاعقة (فصيل في منظمة التحرير تدعمه سوريا)، Trouw، 31 آذار/مارس 1977
+A48. في نسخة هولندية يقول إن الأردنيين والفلسطينيين والسوريين واللبنانيين شعب واحد، وإن هوية فلسطينية منفصلة قائمة «لأسباب تكتيكية فقط». أما الجملة الأولى المشهورة فهي تلخيص الصحفي لا كلامه المقتبس. ولم نطّلع بعد على صفحة الجريدة.
+A49. أسماء البلاد
+A50. العرب في صفحة الشعوب
+A51. النكبة
