@@ -9,12 +9,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--paper:#f2e9d6;--ink:#2c2924;--ink-soft:#6b6253;--accent:#2e4a7a;--panel:#fbf7ee;--rule:rgba(44,41,36,.16);--warn:#8a4b14;
-  --display:"Spectral",Georgia,"Times New Roman",serif;--body:"Figtree","Segoe UI",system-ui,sans-serif;color-scheme:light}
+  --display:"Spectral",var(--alt-display,Georgia),"Times New Roman",serif;--body:"Figtree",var(--alt-body,"Segoe UI"),system-ui,sans-serif;color-scheme:light}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5}
 .wrap{max-width:860px;margin:0 auto;padding:28px 18px 60px}
 a{color:var(--accent)}
 header h1{font-family:var(--display);font-weight:600;font-size:32px;line-height:1.15;margin:6px 0 4px}
+html[dir=rtl] header .en{display:none}
 header .tri{color:var(--ink-soft);font-size:16px}
 .intro{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:12px 16px;margin:16px 0;font-size:14px}
 .intro p{margin:0 0 8px}.intro p:last-child{margin:0}
@@ -38,9 +39,9 @@ h3{font-family:var(--display);font-weight:600;font-size:21px;margin:26px 0 6px}
 .strip .dot{cursor:pointer}
 .strip .dot:hover{stroke:var(--ink);stroke-width:2}
 .strip .hint{font-size:12.5px;color:var(--ink-soft);margin:2px 4px 6px}
-.line{border-left:2px solid var(--rule);margin-left:8px;padding-left:20px}
+.line{border-inline-start:2px solid var(--rule);margin-inline-start:8px;padding-inline-start:20px}
 .card{position:relative;background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:12px 16px;margin:12px 0;box-shadow:0 2px 10px rgba(44,41,36,.06);scroll-margin-top:56px}
-.card::before{content:"";position:absolute;left:-28px;top:16px;width:12px;height:12px;border-radius:50%;background:var(--panel);border:2.5px solid var(--accent)}
+.card::before{content:"";position:absolute;inset-inline-start:-28px;top:16px;width:12px;height:12px;border-radius:50%;background:var(--panel);border:2.5px solid var(--accent)}
 .card.flash{outline:3px solid #e8c98a}
 .card .date{font-size:13px;color:var(--ink-soft);font-variant-numeric:tabular-nums}
 .card .who{font-weight:600;margin:1px 0 4px}
@@ -49,17 +50,20 @@ h3{font-family:var(--display);font-weight:600;font-size:21px;margin:26px 0 6px}
 .card .q{font-family:var(--display);font-size:16.5px;margin:6px 0 0}
 .card .q[dir=rtl]{font-size:19px}
 .card .t{margin:4px 0 0}
+.card .t .how{display:block;font-size:12.5px;color:var(--ink-soft)}
 .card .plain{margin:6px 0 0;font-size:14.5px}
 .card .note{margin:8px 0 0;font-size:14px;color:var(--ink)}
 .card .w{font-size:12.5px;color:var(--ink-soft);margin-top:6px}
 .readings{display:grid;gap:10px}
-.reading{background:var(--panel);border:1px solid var(--rule);border-left:4px solid var(--ink-soft);border-radius:0 6px 6px 0;padding:10px 14px;font-size:14px}
+.reading{background:var(--panel);border:1px solid var(--rule);border-inline-start:4px solid var(--ink-soft);border-start-end-radius:6px;border-end-end-radius:6px;border-start-start-radius:0;border-end-start-radius:0;padding:10px 14px;font-size:14px}
 .reading .rw{font-weight:600}.reading .rwork{color:var(--ink-soft);font-size:13px}
 .reading .when{display:inline-block;margin:4px 0;font-size:12px;font-weight:600;color:var(--accent);background:rgba(46,74,122,.08);padding:1px 8px;border-radius:4px}
 .reading p{margin:4px 0 0}
 .small{font-size:13.5px;color:var(--ink-soft)}
 .quote{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:10px 14px;margin:10px 0;font-size:14px}
 .quote .said{font-family:var(--display);font-size:17px;font-style:italic}
+:lang(he) .quote .said,:lang(ar) .quote .said{font-style:normal}
+.strip svg{direction:ltr}   /* time runs left to right in every language */
 .quote .by{color:var(--ink-soft);font-size:13px;margin-top:2px}
 .quote .found{margin-top:6px}
 .open{font-size:13.5px;color:var(--ink-soft);margin-top:14px;padding:8px 10px;background:rgba(44,41,36,.05);border-radius:4px}
@@ -71,11 +75,11 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 </style>
 </head>
 <body>
-<script src="../topbar.js?v=2" data-page="terms"></script>
+<script src="../topbar.js?v=3" data-page="terms"></script>
 <div class="wrap">
 <header>
   <h1>Key terms</h1>
-  <div class="tri">Deep dives into contested words · مصطلحات أساسية · מונחי מפתח</div>
+  <div class="tri"><span>Deep dives into contested words</span><span class="en"> · مصطلحات أساسية · מונחי מפתח</span></div>
 </header>
 
 <div class="intro">
@@ -100,26 +104,31 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 <script>
 (function(){
   const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  // Hebrew and Arabic: T() gives the translation (../i18n/). Original quotes are always shown untouched.
+  const T = window.T, L10N = window.I18N, tx = s => esc(T(s));
+  if (L10N){ L10N.walk(document.querySelector('.wrap')); document.title = T('Key terms') + ' · ' + T('HolyLand Historical Atlas'); }
+  // the language of an original, so that it reads in its own direction on every version of the page
+  const own = s => { const m = /[A-Za-zÀ-ÿ\u0590-\u06FF]/.exec(s); return m && /[\u0590-\u06FF]/.test(m[0]) ? ' dir="rtl"' : ' dir="ltr"'; };
   const rtl = s => /[\u0590-\u06FF]/.test(s) && !/[A-Za-z]/.test(s) ? ' dir="rtl"' : '';
   const CK = {source:["source","Checked"], seen:["seen","Transcription"], secondary:["secondary","Reported · still to find"], general:["general","General knowledge · source to add"]};
-  const ck = c => { const k = CK[c] || CK.secondary; return `<span class="ck ${k[0]}">${k[1]}</span>`; };
+  const ck = c => { const k = CK[c] || CK.secondary; return `<span class="ck ${k[0]}">${T(k[1])}</span>`; };
   const nav = document.getElementById('nav'), main = document.getElementById('main');
-  nav.innerHTML = window.TERMS.map(t => `<a href="#${t.id}">${esc(t.name)}</a>`).join('') + `<span>More to come: Hebrews, Israelites, Jews, Arabs, Zionism, Judea and Samaria / West Bank</span>`;
+  nav.innerHTML = window.TERMS.map(t => `<a href="#${t.id}">${tx(t.name)}</a>`).join('') + `<span>${T('More to come: Hebrews, Israelites, Jews, Arabs, Zionism, Judea and Samaria / West Bank')}</span>`;
 
   function strip(t){
     const W = 820, L = 170, R = 14, rowH = 26, top = 8, n = t.senses.length, axisY = top + n*rowH + 6, H = axisY + 24;
     const [a, b] = t.span, PW = W - L - R, brk = t.brk, bf = 0.18;
     const x = y => brk ? (y < brk ? L + (y - a) / (brk - a) * PW * bf : L + PW * bf + (y - brk) / (b - brk) * PW * (1 - bf)) : L + (y - a) / (b - a) * PW;
-    let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Senses of ${esc(t.name)} over time">`;
+    let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(T('Senses of {} over time').replace('{}', T(t.name)))}">`;
     t.senses.forEach((se, i) => {
       const cy = top + i*rowH + rowH/2;
-      s += `<text x="${L-10}" y="${cy+4}" text-anchor="end" font-size="12.5" fill="#2c2924" font-family="Figtree,sans-serif">${esc(se.label)}</text>`;
+      s += `<text x="${L-10}" y="${cy+4}" text-anchor="end" font-size="12.5" fill="#2c2924" font-family="Figtree,sans-serif">${tx(se.label)}</text>`;
       s += `<line x1="${L}" x2="${W-R}" y1="${cy}" y2="${cy}" stroke="rgba(44,41,36,.12)" stroke-width="1"/>`;
       let prev = -99;
       t.anchors.map((an, j) => [an, j]).filter(([an]) => an.senses.includes(se.k)).sort((p, q) => p[0].y - q[0].y).forEach(([an, j]) => {
         const px = Math.max(x(an.y), prev + 14); prev = px;
         const solid = an.check === 'source' || an.check === 'seen';
-        s += `<circle class="dot" data-card="${t.id}-${j}" cx="${px.toFixed(1)}" cy="${cy}" r="6.5" fill="${solid ? se.color : '#fbf7ee'}" stroke="${se.color}" stroke-width="${solid ? 0 : 2}" stroke-dasharray="${an.check==='secondary'||an.check==='general' ? '2 2' : ''}"><title>${esc(an.date)}: ${esc(an.who)}</title></circle>`;
+        s += `<circle class="dot" data-card="${t.id}-${j}" cx="${px.toFixed(1)}" cy="${cy}" r="6.5" fill="${solid ? se.color : '#fbf7ee'}" stroke="${se.color}" stroke-width="${solid ? 0 : 2}" stroke-dasharray="${an.check==='secondary'||an.check==='general' ? '2 2' : ''}"><title>${tx(an.date)}: ${tx(an.who)}</title></circle>`;
       });
     });
     const ticks = brk ? [1500, 1800].filter(y => y > a && y < brk).concat([1900, 1920, 1940, 1960, 1980, 2000].filter(y => y >= brk && y <= b)) : (() => { const r = []; for (let y = Math.ceil(a/10)*10; y <= b; y += 10) r.push(y); return r; })();
@@ -131,35 +140,38 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
   }
 
   function card(t, an, j){
-    const tags = an.senses.map(k => { const se = t.senses.find(z => z.k === k); return `<span class="tag" style="background:${se.color}">${esc(se.label)}</span>`; }).join('');
-    let h = `<div class="date">${esc(an.date)} ${ck(an.check)}</div><div class="who">${esc(an.who)}</div><div class="tags">${tags}</div>`;
-    if (an.orig) h += `<p class="q"${rtl(an.orig)}>${esc(an.orig)}</p>`;
-    if (an.trans) h += `<p class="t">${esc(an.trans)}</p>`;
-    if (an.text) h += `<p class="plain">${esc(an.text)}</p>`;
-    if (an.note) h += `<p class="note">${esc(an.note)}</p>`;
-    h += `<div class="w">${esc(an.where)}${an.link ? ` · <a href="${esc(an.link)}" target="_blank" rel="noopener">source</a>` : ''}</div>`;
+    const tags = an.senses.map(k => { const se = t.senses.find(z => z.k === k); return `<span class="tag" style="background:${se.color}">${tx(se.label)}</span>`; }).join('');
+    let h = `<div class="date">${tx(an.date)} ${ck(an.check)}</div><div class="who">${tx(an.who)}</div><div class="tags">${tags}</div>`;
+    if (an.orig) h += `<p class="q"${L10N ? own(an.orig) : rtl(an.orig)}>${esc(an.orig)}</p>`;
+    const q = L10N && an.orig && L10N.quote(an.orig);   // the original is in English: add its translation, or the text in this language
+    if (q) h += `<p class="t">${esc(q.text)} <span class="how">${T(q.original ? 'the original Arabic text' : 'translated from the English text')}</span></p>`;
+    if (an.trans && T(an.trans) !== "-") h += `<p class="t">${tx(an.trans)}</p>`;
+    if (an.text) h += `<p class="plain">${tx(an.text)}</p>`;
+    if (an.note) h += `<p class="note">${tx(an.note)}</p>`;
+    h += `<div class="w"><bdi>${tx(an.where)}</bdi>${an.link ? ` · <a href="${esc(an.link)}" target="_blank" rel="noopener">${T('source')}</a>` : ''}</div>`;
     return `<article class="card" id="${t.id}-${j}">${h}</article>`;
   }
 
   for (const t of window.TERMS){
     t.anchors.sort((p, q) => p.y - q.y);
-    let h = `<h2>${esc(t.name)}</h2><div class="orig">${esc(t.orig)}</div><p class="lede">${esc(t.lede)}</p>`;
-    if (t.earlier) h += `<p class="earlier">Earlier: <a href="${t.earlier.href}">${esc(t.earlier.t)}</a></p>`;
-    h += `<div class="strip">${strip(t)}<p class="hint">Filled dot: the wording has been read. Dashed: known only from a historian's account so far.</p></div>`;
-    h += `<h3>The evidence, in date order</h3><div class="line">${t.anchors.map((an, j) => card(t, an, j)).join('')}</div>`;
-    if (t.absent) h += `<p class="small">${esc(t.absent)}</p>`;
+    let h = `<h2>${tx(t.name)}</h2><div class="orig">${tx(t.orig)}</div><p class="lede">${tx(t.lede)}</p>`;
+    if (t.earlier) h += `<p class="earlier">${T('Earlier:')} <a href="${t.earlier.href}">${tx(t.earlier.t)}</a></p>`;
+    h += `<div class="strip">${strip(t)}<p class="hint">${T("Filled dot: the wording has been read. Dashed: known only from a historian's account so far.")}</p></div>`;
+    h += `<h3>${T('The evidence, in date order')}</h3><div class="line">${t.anchors.map((an, j) => card(t, an, j)).join('')}</div>`;
+    if (t.absent) h += `<p class="small">${tx(t.absent)}</p>`;
     if (t.readings.length){
-      h += `<h3>How historians read it</h3>`;
-      if (t.readingsNote) h += `<p class="small">${esc(t.readingsNote)}</p>`;
-      h += `<div class="readings">${t.readings.map(r => `<div class="reading"><span class="rw">${esc(r.who)}</span> · <span class="rwork">${esc(r.work)}</span><br><span class="when">${esc(r.when)}</span><p>${esc(r.words)}</p>${r.note ? `<p class="small">${esc(r.note)}</p>` : ''}</div>`).join('')}</div>`;
+      h += `<h3>${T('How historians read it')}</h3>`;
+      if (t.readingsNote) h += `<p class="small">${tx(t.readingsNote)}</p>`;
+      if (L10N) h += `<p class="small">${T('Quotes from books in English are translated here by the atlas.')}</p>`;
+      h += `<div class="readings">${t.readings.map(r => `<div class="reading"><span class="rw">${tx(r.who)}</span> · <bdi class="rwork">${tx(r.work)}</bdi><br><span class="when">${tx(r.when)}</span><p>${tx(r.words)}</p>${r.note ? `<p class="small">${tx(r.note)}</p>` : ''}</div>`).join('')}</div>`;
     }
     if (t.quotes.length){
-      h += `<h3>Quotes that circulate, checked</h3>`;
-      h += t.quotes.map(q => `<div class="quote"><div class="said">${esc(q.said)}</div><div class="by">${esc(q.who)}</div><div class="found">${ck(q.check)} ${esc(q.found)}${q.link ? ` · <a href="${esc(q.link)}" target="_blank" rel="noopener">source</a>` : ''}</div></div>`).join('');
-      if (t.quotesNote) h += `<p class="small">${esc(t.quotesNote)}</p>`;
+      h += `<h3>${T('Quotes that circulate, checked')}</h3>`;
+      h += t.quotes.map(q => `<div class="quote"><div class="said">${tx(q.said)}</div><div class="by">${tx(q.who)}</div><div class="found">${ck(q.check)} ${tx(q.found)}${q.link ? ` · <a href="${esc(q.link)}" target="_blank" rel="noopener">${T('source')}</a>` : ''}</div></div>`).join('');
+      if (t.quotesNote) h += `<p class="small">${tx(t.quotesNote)}</p>`;
     }
-    if (t.open) h += `<div class="open">${esc(t.open)}</div>`;
-    if (t.related) h += `<p class="related">See also: ${t.related.map(r => `<a href="${r.href}">${esc(r.t)}</a>`).join(' · ')}</p>`;
+    if (t.open) h += `<div class="open">${tx(t.open)}</div>`;
+    if (t.related) h += `<p class="related">${T('See also:')} ${t.related.map(r => `<a href="${r.href}">${tx(r.t)}</a>`).join(' · ')}</p>`;
     const sec = document.createElement('section'); sec.className = 'term'; sec.id = t.id; sec.innerHTML = h;
     if (main.children.length) main.appendChild(Object.assign(document.createElement('hr'), {className:'sep'}));
     main.appendChild(sec);
