@@ -28,6 +28,7 @@ function perPeriod(from, to, f){
 }
 
 const PERIOD_ANCHORS = STOPS.map(() => null);
+PERIOD_ANCHORS[6] = {"site": "town", "status": "draft", "claim": "By November 2024 Metulla, a town of about 2,000, had stood empty since the Hezbollah shelling began in October 2023; its council head said most of its buildings were destroyed.", "quote": "more than 350 — or some 60 percent — of homes and other municipal buildings have been totally destroyed.", "where": "Council head David Azoulai and residents to AFP, in ‘In the ghost town of Metula, over 60% of buildings have been destroyed by Hezbollah’, The Times of Israel (AFP and ToI Staff), 10 November 2024. A resident, Galit Yosef, says she left on 16 October 2023.", "more": ["The government decision ordering the evacuation (number and date), official figures for those who returned in 2025, and Hezbollah's own statements on firing at Metulla are still being researched."]};
 
 const SITES = [
   {id:"town", at:[35.57795, 33.27998], side:"left", phases:[
