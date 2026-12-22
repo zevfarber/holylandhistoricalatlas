@@ -25,6 +25,7 @@ function perPeriod(from, to, f){
 }
 
 const PERIOD_ANCHORS = STOPS.map(() => null);
+PERIOD_ANCHORS[2] = {"site": "marsh", "status": "draft", "claim": "A British government report of 1930 says the Palestine Jewish Colonisation Association received a concession in 1921 to drain the Kabara swamp, and that by 1930 the drained land was under crops; it does not mention the people who had lived by the marsh.", "quote": "In 1921 the Association obtained a concession for the manufacture of salt at Athlit, for the drainage of the Kabbara swamp and for the development of the Caesarea sanddunes.", "where": "Sir John Hope Simpson, Palestine: Report on Immigration, Land Settlement and Development, Cmd. 3686 (London, 1930), ch. V, ‘The Kabbara concession’ (scan: content.ecf.org.il M00925).", "also": [{"claim": "The same report gives the size of the concession.", "quote": "The total extent of land included in the Kabbara concession was 5,170 dunams, and in addition the P.I.C.A. already owned 2,300 dunams adjoining.", "where": "Hope Simpson report, ch. V."}]};
 
 const SITES = [
   {id:"village", at:[34.91137, 32.53775], side:"left", phases:[
