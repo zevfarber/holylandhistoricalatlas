@@ -8,7 +8,7 @@
 const STOPS = [
   {name:"Iron Age", from:-1150, to:-732, ruler:"Not known, then the kingdom of Israel", tint:"#cba3b3", note:"The Bible makes Tabor a meeting point of tribal borders (Joshua 19) and the mountain where Barak gathers his men before the battle with Sisera (Judges 4) (to quote); scholarship has no firm date for the sources of these books, and suggested dates range widely. Hosea speaks of ‘a net spread upon Tabor’ (Hosea 5:1, to quote)."},
   {name:"Assyrian to Hellenistic", from:-732, to:-200, ruler:"Assyria, Babylon, Persia, then the Ptolemies and Seleucids", tint:"#d8b4b4", note:"Greek writers call the mountain Itabyrion or Atabyrion. Polybius tells of Antiochus III taking a town on the summit in 218 BCE (to anchor)."},
-  {name:"Hasmonean and Roman", from:-200, to:324, ruler:"The Hasmoneans, Herod, then Rome", tint:"#d2c4a8", note:"Josephus says he walled the summit in the revolt of 66 CE, and that the Roman officer Placidus took it in 67 when its water ran out (to quote). Taking the fort is told on this card; no removal of a population is known here."},
+  {name:"Hasmonean and Roman", from:-200, to:324, ruler:"The Hasmoneans, Herod, then Rome", tint:"#d2c4a8", note:"Josephus says he walled the summit in the revolt of 66 CE, and that the Roman officer Placidus took it in 67: some defenders fled to Jerusalem and the local people surrendered when their water failed. Taking the fort is told on this card; no removal of a population is known here."},
   {name:"Byzantine and early Islamic", from:324, to:1099, ruler:"Byzantium, then the caliphates", tint:"#c5b1d8", note:"Christian tradition places the Transfiguration of Jesus on Tabor (the Gospels do not name the mountain; when the tradition began is to anchor). Churches and a monastery stand on the summit (to anchor)."},
   {name:"Crusader abbey", from:1099, to:1187, ruler:"The Crusader Kingdom of Jerusalem", tint:"#e5c686", note:"A Benedictine abbey on the summit, fortified, with a Greek monastery beside it (to anchor)."},
   {name:"Ayyubid", from:1187, to:1211, ruler:"The Ayyubids", tint:"#e5c686", note:"Saladin's realm takes the Galilee in 1187; the abbey falls (to anchor)."},
@@ -32,6 +32,7 @@ function perPeriod(from, to, f){
 }
 
 const PERIOD_ANCHORS = STOPS.map(() => null);
+PERIOD_ANCHORS[2] = {"site": "summit", "status": "draft", "claim": "Josephus, who had walled the summit, tells how in 67 CE the Roman officer Placidus drew its defenders down to the plain and defeated them; some fled to Jerusalem and the local people surrendered when their water failed.", "quote": "So they left Tabor, and fled to Jerusalem, while the people of the country came to terms with him, for their water failed them, and so they delivered up the mountain and themselves to Placidus.", "where": "Josephus, Jewish War 4.1.8 (4.54–61), tr. W. Whiston (1737), Project Gutenberg no. 2850. Greek original not quoted here.", "more": ["Josephus also says he built the wall in forty days (War 4.1.8; Life 188). His is the only account of these events."]};
 
 const SITES = [
   {id:"summit", at:[35.39241, 32.68625], side:"left", phases:[
