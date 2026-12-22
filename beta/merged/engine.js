@@ -506,7 +506,11 @@ function startMap(){
       h += `<div class="n">${esc(main)}</div>`;
       if (f.names.length > 1 && f.names.every(n => n.t)){
         const rest = f.label.text ? f.names : f.names.slice(1);
-        h += `<div class="alt">` + rest.map(n => `<i>${esc(n.n)}</i> (${esc(n.t)})`).join(" · ") + `</div>`;
+        // long lists of names stay short on the map; the card has them all
+        const many = rest.join && rest.reduce((k, n) => k + n.n.length + n.t.length, 0) > 70;
+        const shown = many ? [] : rest;   // none picked out, so no side's term comes first
+        h += `<div class="alt">` + shown.map(n => `<span class="ap"><i>${esc(n.n)}</i> (${esc(n.t)})</span>`).join(" · ")
+          + (many ? `<span class="ap more">${rest.length} names, each side's own: click</span>` : "") + `</div>`;
       }
       d.innerHTML = h;
       d.setAttribute("aria-label", f.title);
@@ -518,11 +522,11 @@ function startMap(){
       new maplibregl.Marker({element: w, anchor: "center"}).setLngLat(f.label.at).addTo(map);
     });
     // an event's places: a red ring with the place's name
-    (e.at || []).forEach(a => (e.arrows = e.arrows || []).push({at: a.ll, text: a.n, cls: "evpin"}));
+    (e.at || []).forEach(a => (e.arrows = e.arrows || []).push({at: a.ll, text: a.n, cls: a.side === "left" ? "evpin evl" : "evpin"}));
     e._arrows = (e.arrows || []).map(a => {
       const d = document.createElement("div"); d.className = "arrow" + (a.cls ? " " + a.cls : ""); d.textContent = a.text;
       const w = document.createElement("div"); w.appendChild(d);
-      new maplibregl.Marker({element: w, anchor: a.cls === "evpin" ? "left" : "center"}).setLngLat(a.at).addTo(map);
+      new maplibregl.Marker({element: w, anchor: a.cls === "evpin" ? "left" : a.cls === "evpin evl" ? "right" : "center"}).setLngLat(a.at).addTo(map);
       return d;
     });
   });

@@ -8376,8 +8376,9 @@ window.BORDERS = { eras:[
         hint:"Anchors: each quote is that side's own words, with document and page. The one-line summaries are ours." } },
     { id:"dep1972",
       at:[
-        { ll:[34.205,31.26],
-          n:"Rafah approaches" }
+        { ll:[34.2,31.215],
+          n:"Rafah approaches",
+          side:"left" }
       ],
       kind:"event",
       same:"y1967",
