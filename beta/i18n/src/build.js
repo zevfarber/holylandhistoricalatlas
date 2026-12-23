@@ -11,8 +11,8 @@ const fs = require("fs"), path = require("path"), D = __dirname;
 const rows = f => fs.readFileSync(path.join(D, f), "utf8").split("\n").filter(l => l && !l.startsWith("#")).map(l => {
   const p = l.split("|"); if (p.length !== 3) throw new Error(f + ": not three parts: " + l.slice(0, 80)); return p.map(x => x.replace(/¦/g, "|")); });
 // HOLD: translated, but not yet through both Gemini passes, so not built (ATLAS_HOLD=0 builds them too, for a local look).
-const CONTENT = ["terms.txt", "names.txt", "eras.txt", "removals.txt", "stops.txt", "rulers.txt", "places.txt", "areas.txt", "areanotes.txt", "debates.txt", "mapquotes.txt", "blurbs.txt", "citynames.txt", "geo.txt", "pages.txt", "peoples.txt", "anchors.txt", "anchorquotes.txt", "anchormore.txt", "anchoralt.txt", "uinew.txt"];
-const HOLD = process.env.ATLAS_HOLD === "0" ? [] : ["names.txt", "stops.txt", "rulers.txt", "places.txt", "areas.txt", "areanotes.txt", "debates.txt", "mapquotes.txt", "blurbs.txt", "citynames.txt", "geo.txt", "pages.txt", "peoples.txt", "anchors.txt", "anchorquotes.txt", "anchormore.txt", "anchoralt.txt", "uinew.txt"];
+const CONTENT = ["terms.txt", "names.txt", "eras.txt", "removals.txt", "stops.txt", "rulers.txt", "places.txt", "areas.txt", "areanotes.txt", "debates.txt", "mapquotes.txt", "blurbs.txt", "citynames.txt", "geo.txt", "pages.txt", "peoples.txt", "anchors.txt", "anchorquotes.txt", "anchormore.txt", "anchoralt.txt", "anchorwhere.txt", "uinew.txt"];
+const HOLD = process.env.ATLAS_HOLD === "0" ? [] : ["names.txt", "stops.txt", "rulers.txt", "places.txt", "areas.txt", "areanotes.txt", "debates.txt", "mapquotes.txt", "blurbs.txt", "citynames.txt", "geo.txt", "pages.txt", "peoples.txt", "anchors.txt", "anchorquotes.txt", "anchormore.txt", "anchoralt.txt", "anchorwhere.txt", "uinew.txt"];
 const FRONT = process.env.ATLAS_HOLD === "0" ? [] : ["front.txt"];   // the front page's texts, held in the same way
 const text = ["ui.txt", ...CONTENT.filter(f => !HOLD.includes(f))].flatMap(rows), pats = rows("patterns.txt");
 [["he", 1], ["ar", 2]].forEach(([lang, i]) => {

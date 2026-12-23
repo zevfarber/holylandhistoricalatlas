@@ -525,7 +525,7 @@ window.I18N_DATA = {"t":{"HolyLand Historical Atlas":"الأطلس التاري�
 "The governor, soldiers and many townspeople of Sidon":"والي صيدا والجنود وكثير من أهلها",
 "Surrender terms with Baldwin I":"شروط الاستسلام مع بلدوين الأول",
 "Damascus (Ibn al-Qalānisī) or Ascalon (Albert of Aachen)":"دمشق (ابن القلانسي) أو عسقلان (ألبرت الآخني)",
-"Who left, and how many, differs: soldiers only (Fulcher), the emir and about 5,000 (Albert), the governor, troops and “a great many” townspeople (Ibn al-Qalānisī).":"تختلف الروايات في من غادر وكم كانوا: الجنود وحدهم (فوشيه)، أو الأمير ونحو 5,000 (ألبرت)، أو الوالي والجنود وعدد كبير جدًا من أهل المدينة (ابن القلانسي).",
+"Who left, and how many, differs: soldiers only (Fulcher), the emir and about 5,000 (Albert), the governor, troops and “a great many” townspeople (Ibn al-Qalānisī).":"تختلف الروايات في من غادر وكم كانوا: الجنود وحدهم (فولشر)، أو الأمير ونحو 5,000 (ألبرت)، أو الوالي والجنود وعدد كبير جدًا من أهل المدينة (ابن القلانسي).",
 "The Muslim people of Tyre":"أهل صور المسلمون",
 "Surrender terms with the Kingdom of Jerusalem and Venice":"شروط الاستسلام مع مملكة بيت المقدس الصليبية والبندقية",
 "Damascus and elsewhere":"دمشق وغيرها",

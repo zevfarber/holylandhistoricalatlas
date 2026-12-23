@@ -294,7 +294,7 @@ Diodorus (Greek)|דיודורוס (יוונית)|ديودوروس (باليون�
 1 Maccabees 9:35 (Jewish, 2nd century BCE)|מקבים א 9:35 (יהודי, המאה ה־2 לפנה״ס)|المكابيين الأول 9:35 (يهودي، القرن 2 ق.م)
 Josephus, Antiquities 13.360: “Aretas, king of the Arabs”|יוספוס, קדמוניות 13.360: ״חרתת מלך הערבים״|يوسيفوس، العاديات 13.360: «الحارث ملك العرب»
 2 Maccabees 5:8: “Aretas, ruler of the Arabs”|מקבים ב 5:8: ״חרתת שליט הערבים״|المكابيين الثاني 5:8: «الحارث حاكم العرب»
-Pliny, Natural History 6.144 (Latin)|פליניוס, תולדות הטבע 6.144 (לטינית)|بلينيوس، التاريخ الطبيعي 6.144 (باللاتينية)
+Pliny, Natural History 6.144 (Latin)|פליניוס, תולדות הטבע 6.144 (לטינית)|بليني، التاريخ الطبيعي 6.144 (باللاتينية)
 Greek writers; later the empire's own people|סופרים יוונים; ומאוחר יותר אנשי האימפריה עצמה|كتّاب يونانيون؛ ثم أهل الإمبراطورية أنفسهم لاحقًا
 Jewish writers, as cover names for Rome (the Dead Sea scrolls; the rabbis)|סופרים יהודים, ככינויי סתר לרומא (מגילות ים המלח; חז״ל)|كتّاب يهود، كأسماء مستترة لروما (مخطوطات البحر الميت؛ الحاخامات)
 Arabic, for the Byzantines|ערבית, לביזנטים|العربية، للبيزنطيين
@@ -524,7 +524,7 @@ Josephus, Jewish War, book 4, ch. 4.2 and ch. 9.5 (Whiston's chapters)|יוספ�
 To research (asked of our researcher)|טעון מחקר (התבקש מן החוקר שלנו)|بحاجة إلى بحث (طُلب من باحثنا)
 Diodorus Siculus 19.94.4 (Geer, Loeb)|דיודורוס מסיציליה 19.94.4 (Geer, לואב)|ديودوروس الصقلي 19.94.4 (Geer، لوب)
 To research (Petra and the Negev towns)|טעון מחקר (פטרה וערי הנגב)|بحاجة إلى بحث (البتراء ومدن النقب)
-Josephus, Jewish War 7.217|יוספוס, מלחמת היהודים 7.217|يوسيفوس، حرب اليهود 7.217
+Josephus, Jewish War 7.217|יוספוס, מלחמת היהודים 7.217|يوسيفوس، الحرب اليهودية 7.217
 J. B. Barron, Census of 1922; E. Mills, Census of 1931 (not yet entered)|J. B. Barron, מפקד 1922; E. Mills, מפקד 1931 (עדיין לא הוזן)|J. B. Barron، إحصاء 1922؛ E. Mills، إحصاء 1931 (لم يُدخل بعد)
 Conder and Kitchener, Survey of Western Palestine, Memoirs I (1881), p. 281|Conder and Kitchener, Survey of Western Palestine, Memoirs I (1881), עמ׳ 281|Conder and Kitchener, Survey of Western Palestine, Memoirs I (1881)، ص 281
 J. B. Barron, Census of 1922, Table XI, Sub-District of Haifa|J. B. Barron, מפקד 1922, טבלה XI, נפת חיפה|J. B. Barron، إحصاء 1922، الجدول XI، قضاء حيفا
@@ -596,17 +596,17 @@ Mishnah Yadayim 4:4 (compiled c. 200 CE; the debate is set in the time of Rabban
 Nehemiah 13:23 (c. 430 BCE). Hebrew (Miqra according to the Masorah, qere) and JPS 1917, via Sefaria|נחמיה יג כג (בערך 430 לפנה״ס). הנוסח לפי ״מקרא על פי המסורה״ (הקרי), באמצעות ספריא|سفر نحميا 13:23 (نحو 430 ق.م). النص العبري (Miqra according to the Masorah، بحسب المقروء)، عن سيفاريا
 Zenon archive: P.Cair.Zen. 1 59003, line 13|ארכיון זנון: P.Cair.Zen. 1 59003, שורה 13|أرشيف زينون: P.Cair.Zen. 1 59003، السطر 13
 Arrian, Anabasis of Alexander 2.26.1 (2nd century CE, from earlier accounts)|אריאנוס, אנבסיס של אלכסנדר 2.26.1 (המאה ה־2 לספירה, מתוך תיאורים קדומים יותר)|أريانوس، أناباسيس الإسكندر 2.26.1 (القرن الثاني الميلادي، عن روايات أقدم)
-Josephus, Jewish War 2.266–267, in W. Whiston's translation (1737); the Greek is still to add|יוספוס, מלחמת היהודים 2.266–267, לפי תרגומו של W. Whiston (1737); היוונית עדיין צריכה להתווסף|يوسيفوس، حرب اليهود 2.266–267، عن ترجمة W. Whiston (1737)؛ وتبقى إضافة اليونانية
+Josephus, Jewish War 2.266–267, in W. Whiston's translation (1737); the Greek is still to add|יוספוס, מלחמת היהודים 2.266–267, לפי תרגומו של W. Whiston (1737); היוונית עדיין צריכה להתווסף|يوسيفوس، الحرب اليهودية 2.266–267، عن ترجمة W. Whiston (1737)؛ وتبقى إضافة اليونانية
 Polybius 5.70.4|פוליביוס 5.70.4|بوليبيوس 5.70.4
 Eusebius, Onomasticon, ed. Klostermann (1904), p. 16 (early 4th century CE)|אוסביוס, אונומסטיקון, מהדורת Klostermann (1904), עמ׳ 16 (ראשית המאה ה־4 לספירה)|يوسابيوس، أونوماستيكون، تحقيق Klostermann (1904)، ص 16 (أوائل القرن الرابع الميلادي)
-Josephus, Jewish War 2.458–459 (Whiston), on the cities attacked in 66 CE|יוספוס, מלחמת היהודים 2.458–459 (ויסטון), על הערים שהותקפו ב־66 לספירה|يوسيفوس، حرب اليهود 2.458–459 (ويستون)، عن المدن التي هوجمت عام 66 م
+Josephus, Jewish War 2.458–459 (Whiston), on the cities attacked in 66 CE|יוספוס, מלחמת היהודים 2.458–459 (ויסטון), על הערים שהותקפו ב־66 לספירה|يوسيفوس، الحرب اليهودية 2.458–459 (ويستون)، عن المدن التي هوجمت عام 66 م
 Diodorus Siculus 19.94.1, on the year 312 BCE (written in the 1st century BCE). Translation: R. M. Geer, Loeb (1954)|דיודורוס מסיציליה 19.94.1, על שנת 312 לפנה״ס (נכתב במאה ה־1 לפנה״ס). תרגום: R. M. Geer, לואב (1954)|ديودوروس الصقلي 19.94.1، عن عام 312 ق.م (كُتب في القرن الأول ق.م). ترجمة: R. M. Geer، لوب (1954)
 Tomb inscription at Hegra (Madāʾin Ṣāliḥ), line 3, c. 1 BCE. Cooke, A Text-Book of North-Semitic Inscriptions (1903), no. 80. Nabataean script, shown here in Hebrew letters|כתובת קבר בחגרא (מדאאן צאלח), שורה 3, בערך 1 לפנה״ס. Cooke, A Text-Book of North-Semitic Inscriptions (1903), מס׳ 80. כתב נבטי, מוצג כאן באותיות עבריות|نقش قبر في الحِجر (مدائن صالح)، السطر 3، نحو 1 ق.م. Cooke, A Text-Book of North-Semitic Inscriptions (1903)، رقم 80. خط نبطي، معروض هنا بحروف عبرية
 Silver denarius of Trajan, Rome, 112–114 CE: RIC II Trajan 244. Struck some years after the annexation of 106|דינר כסף של טריאנוס, רומא, 112–114 לספירה: RIC II Trajan 244. נטבע כמה שנים אחרי הסיפוח של 106|دينار فضي لتراجان، روما، 112–114 م: RIC II Trajan 244. سُكّ بعد سنوات من الضم عام 106
-Josephus, Jewish War 7.217, in W. Whiston's translation (1737); “he” is Vespasian, after 70 CE. The Greek is still to add|יוספוס, מלחמת היהודים 7.217, לפי תרגומו של W. Whiston (1737); ״הוא״ הוא אספסיאנוס, אחרי 70 לספירה. היוונית עדיין צריכה להתווסף|يوسيفوس، حرب اليهود 7.217، عن ترجمة W. Whiston (1737)؛ والضمير «هو» يعود إلى فسباسيان، بعد 70 م. وتبقى إضافة اليونانية
+Josephus, Jewish War 7.217, in W. Whiston's translation (1737); “he” is Vespasian, after 70 CE. The Greek is still to add|יוספוס, מלחמת היהודים 7.217, לפי תרגומו של W. Whiston (1737); ״הוא״ הוא אספסיאנוס, אחרי 70 לספירה. היוונית עדיין צריכה להתווסף|يوسيفوس، الحرب اليهودية 7.217، عن ترجمة W. Whiston (1737)؛ والضمير «هو» يعود إلى فسباسيان، بعد 70 م. وتبقى إضافة اليونانية
 Eusebius, Onomasticon (early 4th century), ed. Lagarde p. 272|אוסביוס, אונומסטיקון (ראשית המאה ה־4), מהדורת Lagarde עמ׳ 272|يوسابيوس، أونوماستيكون (أوائل القرن الرابع)، تحقيق Lagarde ص 272
 City coins of Aelia Capitolina; see Jerusalem on the main map|מטבעות העיר איליה קפיטולינה; ראו ירושלים במפה הראשית|مسكوكات مدينة إيليا كابيتولينا؛ انظروا القدس على الخريطة الرئيسية
-Pliny, Natural History 5.75 (1st century CE)|פליניוס, תולדות הטבע 5.75 (המאה ה־1 לספירה)|بلينيوس، التاريخ الطبيعي 5.75 (القرن الأول الميلادي)
+Pliny, Natural History 5.75 (1st century CE)|פליניוס, תולדות הטבע 5.75 (המאה ה־1 לספירה)|بليني، التاريخ الطبيعي 5.75 (القرن الأول الميلادي)
 Nehemiah 2:19 (JPS 1917); also 4:1, “the Arabians” (הָעַרְבִים) beside the Ammonites and the Ashdodites|נחמיה ב יט; גם ד א, ״הָעַרְבִים״ לצד העמונים והאשדודים|سفر نحميا 2:19؛ وأيضًا 4:1، «العرب» (הָעַרְבִים) إلى جانب العمّونيين والأسدوديين
 Neophytos of Cyprus, a Greek monk in Jerusalem in 1834, in S. N. Spyridon's translation, “Annals of Palestine 1821–1841”, Journal of the Palestine Oriental Society 18 (1938). “Palestine” in the title is the translator's word|נאופיטוס מקפריסין, נזיר יווני בירושלים ב־1834, לפי תרגומו של S. N. Spyridon, “Annals of Palestine 1821–1841”, Journal of the Palestine Oriental Society 18 (1938). המילה Palestine שבכותרת היא של המתרגם|نيوفيتوس القبرصي، راهب يوناني في القدس عام 1834، عن ترجمة S. N. Spyridon, “Annals of Palestine 1821–1841”, Journal of the Palestine Oriental Society 18 (1938). وكلمة «Palestine» في العنوان للمترجم
 First Palestinian Arab Congress, Jerusalem, petition of 3 February 1919; Arabic as given by PalQuest|הקונגרס הערבי הפלסטיני הראשון, ירושלים, עצומה מ־3 בפברואר 1919; הערבית כפי שהיא מובאת ב־PalQuest|المؤتمر العربي الفلسطيني الأول، القدس، عريضة 3 شباط/فبراير 1919؛ العربية كما ترد في PalQuest
@@ -1049,7 +1049,7 @@ Negev towns: an anchor for each as a Nabataean foundation (Oboda's inscriptions 
 Greek text of Diodorus 19.94.4; Strabo 16.4.21 and 16.4.26 on their way of life three centuries later.|הטקסט היווני של דיודורוס 19.94.4; סטרבון 16.4.21 ו־16.4.26 על אורח חייהם שלוש מאות שנה אחר כך.|النص اليوناني لديودوروس 19.94.4؛ وسترابون 16.4.21 و16.4.26 عن طريقة عيشهم بعد ثلاثة قرون.
 A population estimate for Petra, read at its source.|אומדן אוכלוסין לפטרה, מקריאה במקורו.|تقدير لسكان البتراء، مقروءًا في مصدره.
 Where the soldiers came from: the legions' recruitment, from inscriptions.|מאין באו החיילים: גיוס הלגיונות, מתוך כתובות.|من أين جاء الجنود: تجنيد الفرق، من النقوش.
-Caesarea as a colony under Vespasian (Pliny 5.69): quote the Latin.|קיסריה כקולוניה בימי אספסיאנוס (פליניוס 5.69): לצטט את הלטינית.|قيسارية مستعمرةً في عهد فسباسيان (بلينيوس 5.69): اقتباس اللاتينية.
+Caesarea as a colony under Vespasian (Pliny 5.69): quote the Latin.|קיסריה כקולוניה בימי אספסיאנוס (פליניוס 5.69): לצטט את הלטינית.|قيسارية مستعمرةً في عهد فسباسيان (بليني 5.69): اقتباس اللاتينية.
 The edict of 212 (Papyrus Giessen 40): quote it.|הצו משנת 212 (פפירוס גיסן 40): לצטט.|مرسوم 212 (بردية غيسن 40): للاقتباس.
 Latin inscriptions of the land as evidence of who used Latin, and until when.|כתובות לטיניות מן הארץ כראיה למי שהשתמשו בלטינית ועד מתי.|النقوش اللاتينية في البلاد دليلًا على من استعمل اللاتينية وإلى متى.
 Other colonies and camps (Neapolis, Sebaste, Bostra, Aila) by date.|קולוניות ומחנות אחרים (ניאפוליס, סבסטה, בוצרה, אילה) לפי תאריך.|مستعمرات ومعسكرات أخرى (نيابوليس وسبسطية وبصرى وأيلة) بحسب التاريخ.
