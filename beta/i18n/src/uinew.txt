@@ -1,0 +1,7 @@
+# New map button and legend texts of 23 Dec. Held (see build.js) until both Gemini passes; then they can move to ui.txt.
+Click a blue dot for its anchor, the source itself.|לחצו על נקודה כחולה כדי לראות את העוגן שלה, המקור עצמו.|انقروا على نقطة زرقاء لرؤية مرتكزها، أي المصدر نفسه.
+Has an anchor|יש עוגן|لها مرتكز
+Anchor still to come|עוגן עוד יתווסף|المرتكز سيُضاف لاحقًا
+Anchor still to come.|עוגן עוד יתווסף.|المرتكز سيُضاف لاحقًا.
+About this map and its colours|על המפה הזאת ועל צבעיה|عن هذه الخريطة وألوانها
+Open the anchor →|פתיחת העוגן ←|فتح المرتكز ←
