@@ -1238,3 +1238,166 @@ Binyamina|בנימינה|بنيامينا
 Kabara|כבארה|كبارة
 Marshes and hills|ביצות וגבעות|مستنقعات وتلال
 Moshava founded|ייסוד המושבה|تأسيس الموشافا
+# added 23 Dec 2026: cities that joined the map
+Nebi Samwil: village houses on the summit demolished|נבי סמואל: הריסת בתי הכפר שעל הפסגה|النبي صموئيل: هدم بيوت القرية على القمة
+Netanya|נתניה|نتانيا
+Rishon LeZion|ראשון לציון|ريشون لتسيون
+Deir Yassin|דיר יאסין|دير ياسين
+Samaria–Sebastia|שומרון–סבסטיה|السامرة – سبسطية
+Masada|מצדה|مسعدة (متسادا)
+Degania|דגניה|دغانيا
+Kafr Birʿim|כפר ברעם|كفر برعم
+Shiloh|שילה|شيلوه (سيلون)
+Emmaus–ʿImwas|אמאוס–עמואס|عمواس
+Banias|בניאס|بانياس
+Kfar Etzion|כפר עציון|كفار عتصيون
+Capernaum|כפר נחום|كفر ناحوم
+Jenin|ג׳נין|جنين
+Jerash|ג׳רש|جرش
+Gadara|גדר (גדרה)|جدارا (أم قيس)
+Hippos|היפוס (סוסיתא)|هيبوس (سوسية)
+Byblos|גבל (ביבלוס)|جبيل (بيبلوس)
+Dibon|דיבון|ذيبان (ديبون)
+Tel Dan|תל דן|تل القاضي (تل دان)
+Shivta|שבטה|سبيطة (شفطا)
+Kerak|כרכ|الكرك
+Ein Hod / ʿAyn Hawd|עין הוד / עין חוד|عين هود / عين حوض
+Bethel|בית אל|بيت إيل
+Umm Khalid|אום ח׳אלד|أم خالد
+ʿUyun Qara|עיון קארא|عيون قارة
+Deir Yassin (Kfar Shaul)|דיר יאסין (כפר שאול)|دير ياسين (كفار شاؤول)
+Sebaste|סבסטי|سيباستي
+Sabastiya|סבסטיה|سبسطية
+Castle Pilgrim|מבצר עולי הרגל (שאטו פלרן)|قلعة الحجاج
+Umm Juni|אום ג׳וני|أم جوني
+Shiloh (Khirbet Seilun)|שילה (ח׳רבת סיילון)|شيلوه (خربة سيلون)
+Emmaus|אמאוס|إماوس
+Nicopolis|ניקופוליס|نيكوبوليس
+ʿImwas|עמואס|عمواس
+Paneas|פניאס|بانياس (بانيون)
+Caesarea Philippi|קיסריה של פיליפוס|قيصرية فيلبس
+Migdal Eder|מגדל עדר|مجدال عيدر
+Gazara|גזרה|جازارا
+Gezer (Tell al-Jazari)|גזר (תל אל־ג׳זרי)|جازر (تل الجزري)
+Capernaum (Talḥum)|כפר נחום (תלחום)|كفر ناحوم (تلحوم)
+Ginae|גינאי|جيناي
+Pihil|פיחיל|بيحيل
+Fahl|פחל|فحل
+Gerasa|גרסה|جراسا
+Umm Qays|אום קייס|أم قيس
+Hippos (Sussita)|היפוס (סוסיתא)|هيبوس (سوسية)
+Gubla|גובלה|جبلا
+Jubayl|ג׳ובייל|جبيل
+Dhiban|ד׳יבאן|ذيبان
+Laish|ליש|لايش
+Dan|דן|دان
+Sobata|סובטה|سوباتا
+Subeita|סובייטה|سبيطة
+Kir-hareseth?|קיר חרשת?|قير حارسة؟
+Characmoba|כרכמובה|خاراكموبا
+Dunes of Khan Yunis|חולות ח׳אן יונס|كثبان خان يونس
+Former Gush Katif|גוש קטיף לשעבר|غوش قطيف سابقًا
+ʿAyn Hawd|עין חוד|عين حوض
+Ein Hod and ʿAyn Hawd|עין הוד ועין חוד|عين هود وعين حوض
+Beitin|ביתין|بيتين
+Ancient remains|שרידים קדומים|بقايا قديمة
+Crusader castle|מבצר צלבני|قلعة صليبية
+Village of Umm Khalid|הכפר אום ח׳אלד|قرية أم خالد
+Netanya founded|ייסוד נתניה|تأسيس نتانيا
+Rishon LeZion founded|ייסוד ראשון לציון|تأسيس ريشون لتسيون
+Capital of Israel|בירת ישראל (הממלכה)|عاصمة مملكة إسرائيل
+Provincial capital|בירת פחווה|عاصمة ولاية
+Hellenistic city|עיר הלניסטית|مدينة هلنستية
+Village of Nabi Yahya|כפר נבי יחיא|قرية النبي يحيى
+Hasmonean fortress|מבצר חשמונאי|حصن حشموني
+Herod's fortress|מבצרו של הורדוס|حصن هيرودس
+Rebels' stronghold|מעוז המורדים|معقل الثوار
+73 or 74 CE|73 או 74 לספירה|73 أو 74 م
+Roman garrison|חיל מצב רומי|حامية رومانية
+Monastery of Marda|מנזר מרדא|دير مردا
+Empty rock|סלע ריק|صخرة خالية
+Rediscovered|גילוי מחדש|إعادة الاكتشاف
+Excavated; a symbol|חפירות; סמל|تنقيب؛ ورمز
+Ancient harbour|נמל קדום|ميناء قديم
+Village in the ruins|כפר בין החורבות|قرية بين الأطلال
+Moshava and camp|מושבה ומחנה|موشافا ومعسكر
+Degania founded|ייסוד דגניה|تأسيس دغانيا
+The kvutza|הקבוצה|الكفوتساه (الجماعة التعاونية)
+Ancient village|כפר קדום|قرية قديمة
+Waiting to return|ממתינים לשוב|في انتظار العودة
+Ruins and return camps|חורבות ומחנות שיבה|أطلال ومخيمات عودة
+Middle Bronze town|עיר מתקופת הברונזה התיכונה|بلدة من البرونزي الأوسط
+Late Bronze shrine|מקום פולחן מתקופת הברונזה המאוחרת|مزار من البرونزي المتأخر
+Iron Age I: the sanctuary|תקופת הברזל I: המשכן|العصر الحديدي الأول: المقدس
+Byzantine churches|כנסיות ביזנטיות|كنائس بيزنطية
+Khirbet Seilun|ח׳רבת סיילון|خربة سيلون
+Hellenistic town|עיר הלניסטית|بلدة هلنستية
+Town under Herod|עיר בימי הורדוס|بلدة في عهد هيرودس
+Emmaus–Nicopolis|אמאוס–ניקופוליס|إماوس – نيكوبوليس
+Byzantine basilica|בזיליקה ביזנטית|كنيسة بازيليكية بيزنطية
+Village of ʿImwas|הכפר עמואס|قرية عمواس
+Canada Park|פארק קנדה|متنزه كندا
+Paneion|פניון|بانيون
+Frontier town|עיר ספר|بلدة حدودية
+Nimrod's Fortress|מבצר נמרוד|قلعة الصبيبة (نمرود)
+Syrian village|כפר סורי|قرية سورية
+Nature reserve|שמורת טבע|محمية طبيعية
+Kfar Etzion (first)|כפר עציון (הראשון)|كفار عتصيون (الأولى)
+The Etzion Bloc|גוש עציון|كتلة عتصيون
+Middle Bronze city|עיר מתקופת הברונזה התיכונה|مدينة من البرونزي الأوسط
+Ruin and village|חורבה וכפר|خربة وقرية
+Fishing village|כפר דייגים|قرية صيادين
+Synagogue and church|בית כנסת וכנסייה|كنيس وكنيسة
+Ruin of Talḥum|חורבת תלחום|خربة تلحوم
+Franciscans and Orthodox|פרנציסקנים ואורתודוקסים|الفرنسيسكان والأرثوذكس
+Jinin|ג׳ינין|جنين
+War and Jordan|המלחמה וירדן|الحرب والأردن
+The camp|המחנה|المخيم
+Town and camp|העיר והמחנה|المدينة والمخيم
+Hellenistic Pella|פלה ההלניסטית|بيلا الهلنستية
+Decapolis city|עיר מערי הדקפוליס|من مدن الديكابوليس
+Byzantine city|עיר ביזנטית|مدينة بيزنطية
+Ṭabaqat Faḥl|טבקת פחל|طبقة فحل
+Early settlement|יישוב קדום|موقع سكن مبكر
+Antioch on the Chrysorhoas|אנטיוכיה שעל הכריסורואס|أنطاكية على نهر خريسورواس
+Umayyad Jarash|ג׳רש האומיית|جرش الأموية
+Ruins and fort|חורבות ומבצר|أطلال وحصن
+Circassian town|עיירה צ׳רקסית|بلدة شركسية
+Jordanian town|עיירה ירדנית|بلدة أردنية
+Hellenistic Gadara|גדר ההלניסטית|جدارا الهلنستية
+Byzantine town|עיר ביזנטית|بلدة بيزنطية
+Village of Umm Qays|הכפר אום קייס|قرية أم قيس
+Jordanian village|כפר ירדני|قرية أردنية
+1980s|שנות ה־80 של המאה ה־20|ثمانينيات القرن العشرين
+Archaeological park|פארק ארכאולוגי|متنزه أثري
+Antiochia Hippos|אנטיוכיה היפוס|أنطيوخيا هيبوس
+Ruin of Qalʿat al-Ḥuṣn|חורבת קלעת אל־חוסן|خربة قلعة الحصن
+Outpost and dig|מוצב וחפירה|موقع عسكري وتنقيب
+Rib-Hadda's city|עירו של רב־הדה|مدينة رِب حدّا
+Phoenician Byblos|גבל הפיניקית|جبيل الفينيقية
+Greek and Roman Byblos|ביבלוס היוונית והרומית|بيبلوس اليونانية والرومانية
+Gibelet|ז׳יבלה|جيبليه
+Mamluk and Ottoman town|עיירה ממלוכית ועות׳מאנית|بلدة مملوكية وعثمانية
+Lebanese town|עיירה לבנונית|بلدة لبنانية
+Early town|עיר קדומה|بلدة مبكرة
+Mesha's capital|בירתו של מישע|عاصمة ميشع
+After Moab|אחרי מואב|بعد مؤاب
+Shrine town|עיר מקדש|بلدة ذات معبد
+Tell el-Qadi|תל אל־קאדי|تل القاضي
+Kibbutz and reserve|קיבוץ ושמורה|كيبوتس ومحمية
+Nabataean beginnings|ראשית נבטית|بدايات نبطية
+Early Islamic village|כפר מן התקופה המוסלמית הקדומה|قرية من العصر الإسلامي المبكر
+Ruin of Subeita|חורבת סובייטה|خربة سبيطة
+Moabite town|עיר מואבית|بلدة مؤابية
+Ayyubid and Mamluk citadel|מצודה איובית וממלוכית|قلعة أيوبية ومملوكية
+1880s|שנות ה־80 של המאה ה־19|ثمانينيات القرن التاسع عشر
+Late Ottoman town|עיירה בשלהי התקופה העות׳מאנית|بلدة في أواخر العهد العثماني
+Jordanian city|עיר ירדנית|مدينة أردنية
+Dunes by Khan Yunis|חולות סמוך לח׳אן יונס|كثبان قرب خان يونس
+Gaza Strip under Egypt|רצועת עזה תחת מצרים|قطاع غزة تحت إدارة مصر
+After disengagement|אחרי ההתנתקות|بعد فك الارتباط
+Two villages|שני כפרים|قريتان
+Recognition|הכרה|الاعتراف
+Israel's shrine|מקום הפולחן של ישראל|معبد إسرائيل
+Judah and after|יהודה ואחריה|يهوذا وما بعدها
+Under Israel|תחת ישראל|تحت إسرائيل
