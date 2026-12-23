@@ -8403,6 +8403,37 @@ window.BORDERS = { eras:[
         ],
         evidence:[],
         hint:"Anchors: each quote is that side's own words, with document and page. The one-line summaries are ours." } },
+    { id:"dep1971",
+      at:[
+        { ll:[35.1841,31.8338],
+          n:"Nebi Samwil" }
+      ],
+      kind:"event",
+      same:"y1967",
+      symposium:true,
+      tick:"Nebi Samwil",
+      year:"22 March 1971",
+      y:1971,
+      title:"Nebi Samwil: village houses on the summit demolished",
+      note:"On 22 March 1971 the houses of the village around the mosque on the summit of Nebi Samwil, north-west of Jerusalem, were bulldozed, and their families moved to other houses in the village. Israel's own papers speak of dangerous, half-ruined buildings and plan an upscale neighbourhood on the land (never built; the summit became a national park in 1995). Villagers and the Red Cross describe a demolition by the army.",
+      removal:{ who:"Families of the village houses on the summit",
+        by:"Israel (government decision of 2 March 1971; carried out by the army)",
+        to:"Other houses of the village, below the summit",
+        text:"How many: 11 families (Israel's minutes); 52 houses ordered bulldozed and more than 200 people evicted (Rouhi El-Khatib, in UN A/8389); about 30 buildings (villagers, 2014). No single figure is anchored.",
+        anchors:[
+          { orig:"את המבנים החצי-הרוסים צריך להרוס עד הסוף. אם אפשר להעביר את 11 המשפחות וערביות [sic] משם - יש לבצע זאת.",
+            trans:"Prime Minister Golda Meir: “The half-ruined buildings must be demolished completely. If it is possible to move the 11 Arab families from there, it should be carried out.” Brig. Gen. Shlomo Gazit: “only by agreement with them”; Meir: “without use of force … If it is impossible, the 11 families will remain living there.”",
+            where:"Minutes, ‘Building in Hebron and near Nebi Samwil’, top secret, 2 March 1971, Israel State Archives (scan via Sicha Mekomit, 28 Aug 2022) (AI translation (Grok), not yet checked against the original)" },
+          { orig:"המבנים המסוכנים פונו בהצלחה; השטח שמסביב למסגד יושר כדרוש; המפונים קבלו פצויים ועברו לגור בבנינים אחרים.",
+            trans:"Minister Yisrael Galili to Golda Meir: “the dangerous buildings were evacuated successfully; the area around the mosque was levelled as required; the evacuees received compensation and moved to live in other buildings.” A committee proposed “a residential area of urban character, of high standard, for people of means”.",
+            where:"Galili to Meir, 16 May 1971, Israel State Archives (scan via Sicha Mekomit, 28 Aug 2022) (AI translation (Grok), not yet checked against the original)" },
+          { orig:"In 1971, I was leaving to go to work one morning. An Israeli told me not to go to work because they were going to demolish my house. Next thing I know, bulldozers started to come up… They started to demolish the houses.",
+            trans:"Eissa Eid Barakat, a villager (born 1952), interviewed 2016.",
+            where:"M. Farah, Hidden in Plain Sight: The Village of Nabi Samwil (Al-Haq, 2018), p. 8" },
+          { orig:"the village of Nebi Samwil was in fact destroyed by Israeli armed forces on March 22, 1971.",
+            trans:"The ICRC delegate in Jordan to the Jordan Red Crescent, 23 June 1971.",
+            where:"Quoted in UN document A/8389 (5 Oct 1971), para. 58" }
+        ] } },
     { id:"dep1972",
       at:[
         { ll:[34.205,31.26],
@@ -10788,12 +10819,16 @@ window.BORDERS = { eras:[
         intro:"Each side said it was the lawful one, and each called what the other did a coup. Their words that week:",
         views:[
           { name:"The Palestinian Authority's president, Mahmoud Abbas (Fatah)",
-            quote:[ { q:"إعلان حالة الطوارئ في جميع أراضي السلطة الوطنية الفلسطينية بسبب الحرب الإجرامية في قطاع غزة، والاستيلاء على مقار أجهزة السلطة الوطنية الفلسطينية، والانقلاب العسكري والعصيان المسلح من الميلشيات الخارجة عن القانون على الشرعية الفلسطينية",
-              where:"Decree no. 9 of 2007, 14 June 2007, Palestinian official gazette no. 71 (9 August 2007), p. 6: “A state of emergency is declared in all the territories of the Palestinian National Authority, because of the criminal war in the Gaza Strip, the seizure of the headquarters of the Authority's agencies, and the military coup and armed mutiny by outlaw militias against Palestinian legitimacy.” (Arabic read by AI from the scan and translated by AI; not yet checked by a native reader)" } ],
+            quote:[
+              { q:"إعلان حالة الطوارئ في جميع أراضي السلطة الوطنية الفلسطينية بسبب الحرب الإجرامية في قطاع غزة، والاستيلاء على مقار أجهزة السلطة الوطنية الفلسطينية، والانقلاب العسكري والعصيان المسلح من الميلشيات الخارجة عن القانون على الشرعية الفلسطينية",
+                where:"Decree no. 9 of 2007, 14 June 2007, Palestinian official gazette no. 71 (9 August 2007), p. 6: “A state of emergency is declared in all the territories of the Palestinian National Authority, because of the criminal war in the Gaza Strip, the seizure of the headquarters of the Authority's agencies, and the military coup and armed mutiny by outlaw militias against Palestinian legitimacy.” (Arabic read by AI from the scan and translated by AI; not yet checked by a native reader)" }
+            ],
             holds:"Hamas's takeover was a coup against the lawful authority." },
           { name:"Hamas",
-            quote:[ { q:"انقلابا ضد الشرعية وتجاوزا لكل القوانين الفلسطينية",
-              where:"Fawzi Barhoum of Hamas, on the emergency government of Salam Fayyad, Al Jazeera (Arabic), 15 June 2007: “a coup against legitimacy and a violation of all Palestinian laws.” (AI translation, not yet checked by a native reader)" } ],
+            quote:[
+              { q:"انقلابا ضد الشرعية وتجاوزا لكل القوانين الفلسطينية",
+                where:"Fawzi Barhoum of Hamas, on the emergency government of Salam Fayyad, Al Jazeera (Arabic), 15 June 2007: “a coup against legitimacy and a violation of all Palestinian laws.” (AI translation, not yet checked by a native reader)" }
+            ],
             holds:"Appointing an emergency government in place of Ismail Haniyeh's was the coup." }
         ],
         evidence:[],
