@@ -217,7 +217,7 @@ The marshes of the Zarqa river, home of the Ghawarna. Position approximate.|בי
 Drained; the Ghawarna moved to Jisr az-Zarqa: see the c. 1924 stop. Position approximate.|יובשו; הע׳ווארנה עברו לג׳יסר א־זרקא: ראו את תחנת בערך 1924. המיקום משוער.|جُفّفت؛ وانتقل الغوارنة إلى جسر الزرقاء: انظر محطة نحو 1924. الموقع تقريبي.
 Fields and fish ponds. Position approximate.|שדות וברכות דגים. המיקום משוער.|حقول وبرك أسماك. الموقع تقريبي.
 Small Arab hamlet on the slope; 1922 census ‘Shuneh’. Position: Wikipedia coordinates (approximate).|כפרון ערבי קטן על המדרון; במפקד 1922 ׳Shuneh׳. מיקום: קואורדינטות של ויקיפדיה (משוער).|قرية عربية صغيرة على السفح؛ في إحصاء 1922 ‹Shuneh›. الموقع: إحداثيات ويكيبيديا (تقريبي).
-Emptied in March 1948: see the 1948 stop.|התרוקן במרץ 1948: ראו את תחנת 1948.|خلت في آذار/مارس 1948: انظر محطة 1948.
+Emptied in March 1948: see the 1948 stop.|התרוקן במרס 1948: ראו את תחנת 1948.|خلت في آذار/مارس 1948: انظر محطة 1948.
 Today Shuni park.|היום פארק שוני.|اليوم متنزه شوني.
 Village with its synagogue. Position approximate.|כפר ובו בית הכנסת. המיקום משוער.|قرية بكنيسها القديم. الموقع تقريبي.
 See the 1948 and 1953 stops.|ראו את תחנות 1948 ו־1953.|انظر محطتي 1948 و1953.
@@ -450,7 +450,7 @@ The port of Ramla.|נמלה של רמלה.|ميناء الرملة.
 The pilgrims' landing place for Jerusalem.|מקום הנחיתה של עולי הרגל לירושלים.|مكان نزول الحجاج إلى القدس.
 An open anchorage; pilgrims landed in boats.|מעגן פתוח; עולי הרגל הובאו לחוף בסירות.|مرسى مكشوف؛ كان الحجاج ينزلون بالقوارب.
 The port of Jerusalem and of the orange trade; ships anchored outside the rocks.|נמלה של ירושלים ושל סחר התפוזים; ספינות עגנו מחוץ לסלעים.|ميناء القدس وتجارة البرتقال؛ كانت السفن ترسو خارج الصخور.
-The main port of Mandatory Palestine's south until Haifa's and Tel Aviv's grew.|הנמל הראשי של דרום ארץ ישראל המנדטורית עד שצמחו נמלי חיפה ותל אביב.|الميناء الرئيسي لجنوب فلسطين الانتدابية حتى نما ميناءا حيفا وتل أبيب.
+The main port of Mandatory Palestine's south until Haifa's and Tel Aviv's grew.|הנמל הראשי של דרום פלשתינה המנדטורית עד שצמחו נמלי חיפה ותל אביב.|الميناء الرئيسي لجنوب فلسطين الانتدابية حتى نما ميناءا حيفا وتل أبيب.
 A fishing and leisure harbour.|נמל דיג ופנאי.|ميناء للصيد والترفيه.
 Built 1900–1903 for the 25th year of Sultan Abdülhamid II's reign.|נבנה בשנים 1900–1903 לרגל שנת ה־25 למלכותו של הסולטאן עבדול חמיד השני.|بُني 1900–1903 للسنة 25 من حكم السلطان عبد الحميد الثاني.
 The tower on the main square.|המגדל בכיכר הראשית.|البرج في الساحة الرئيسية.
@@ -713,7 +713,7 @@ Listed by the 1995 agreement as a Jewish holy site in Area A; abandoned by the I
 Remains of the Roman-period village under the basilica.|שרידי הכפר מן התקופה הרומית מתחת לבזיליקה.|بقايا قرية الفترة الرومانية تحت البازيليكا.
 Byzantine, then Crusader church over the grotto.|כנסייה ביזנטית ואחריה צלבנית מעל המערה.|كنيسة بيزنطية ثم صليبية فوق المغارة.
 Destroyed by Baybars in 1263; Franciscans back from 1620.|נהרסה בידי ביברס בשנת 1263; הפרנציסקנים חזרו מ־1620.|هدمها بيبرس سنة 1263؛ وعاد الفرنسيسكان منذ 1620.
-A church rebuilt in 1730; the present basilica (architect Giovanni Muzio) consecrated on 25 March 1969.|כנסייה שנבנתה מחדש בשנת 1730; הבזיליקה הנוכחית (האדריכל ג׳ובאני מוציו) נחנכה ב־25 במרץ 1969.|كنيسة أُعيد بناؤها سنة 1730؛ والبازيليكا الحالية (المعماري جوفاني موتسيو) كُرّست في 25 آذار/مارس 1969.
+A church rebuilt in 1730; the present basilica (architect Giovanni Muzio) consecrated on 25 March 1969.|כנסייה שנבנתה מחדש בשנת 1730; הבזיליקה הנוכחית (האדריכל ג׳ובאני מוציו) נחנכה ב־25 במרס 1969.|كنيسة أُعيد بناؤها سنة 1730؛ والبازيليكا الحالية (المعماري جوفاني موتسيو) كُرّست في 25 آذار/مارس 1969.
 The village spring; the Greek Orthodox church of St Gabriel stands about 100 m north.|מעיין הכפר; הכנסייה היוונית־אורתודוקסית של גבריאל הקדוש עומדת כ־100 מ׳ צפונה.|نبع القرية؛ وتقع كنيسة القديس جبرائيل للروم الأرثوذكس على نحو 100 م شمالًا.
 Begun in 1785 under al-Jazzār; minaret 1799; finished in the early 19th century. Linked to Sheikh ʿAbdallāh al-Fahoum and his family waqf.|בנייתו החלה בשנת 1785 בימי אל־ג׳זאר; הצריח 1799; הושלם בראשית המאה ה־19. קשור לשיח׳ עבדאללה אל־פאהום ולווקף המשפחתי שלו.|بدأ بناؤه سنة 1785 في عهد الجزار؛ المئذنة 1799؛ واكتمل في أوائل القرن 19. يرتبط بالشيخ عبد الله الفاهوم ووقف عائلته.
 Jewish town on land expropriated from 1954; first residents December 1956 (the government gives 1957); renamed Nof HaGalil in 2019. Position approximate.|עיר יהודית על אדמות שהופקעו מ־1954; תושבים ראשונים בדצמבר 1956 (הממשלה מוסרת 1957); שמה הוחלף לנוף הגליל בשנת 2019. המיקום משוער.|بلدة يهودية على أراضٍ صودرت منذ 1954؛ أول السكان كانون الأول/ديسمبر 1956 (تذكر الحكومة 1957)؛ أُعيدت تسميتها نوف هجليل سنة 2019. الموقع تقريبي.
