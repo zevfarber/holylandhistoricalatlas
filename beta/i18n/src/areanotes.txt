@@ -14,7 +14,7 @@ Egyptian scribes|סופרים מצרים|كتبة مصريون
 Egyptian scribes (Shasu = pastoral groups)|סופרים מצרים (שאסו = קבוצות רועים)|كتبة مصريون (شاسو = جماعات رعوية)
 Amarna letters|מכתבי אל־עמארנה|رسائل العمارنة
 Amarna letters; Egyptian texts|מכתבי אל־עמארנה; טקסטים מצריים|رسائل العمارنة؛ ونصوص مصرية
-the Bible; Urusalim in the Amarna letters|המקרא; אורוסלים במכתבי אל־עמארנה|الكتاب المقدس العبري؛ وأوروسالم في رسائل العمارنة
+the Bible; Urusalim in the Amarna letters|המקרא; אורוסלים במכתבי אל־עמארנה|الكتاب المقدس العبري؛ وأوروسليم في رسائل العمارنة
 the books of Samuel and Kings|ספרי שמואל ומלכים|سفرا صموئيل والملوك
 itself and the Bible|היא עצמה והמקרא|هي نفسها والكتاب المقدس العبري
 the book of Samuel|ספר שמואל|سفر صموئيل
@@ -226,7 +226,7 @@ No Middle Bronze text naming this town has been found; its name first appears in
 Wanted: the Khu-Sebek stele (Manchester Museum) passage, with edition.|דרוש: הקטע ממצבת ח׳ו־סבכ (מוזאון מנצ׳סטר), עם מהדורה.|مطلوب: المقطع من مسلّة خو سوبك (متحف مانشستر)، مع الطبعة.
 Wanted: the execration-text entry for Jerusalem (Berlin bowls or the Saqqara figurines), with edition.|דרוש: הערך של ירושלים בכתבי המארות (קערות ברלין או צלמיות סקארה), עם מהדורה.|مطلوب: مدخل أورشليم (القدس) في نصوص اللعن (أوعية برلين أو تماثيل سقارة الصغيرة)، مع الطبعة.
 Wanted: the execration-text entry for Ashkelon.|דרוש: הערך של אשקלון בכתבי המארות.|مطلوب: مدخل عسقلان في نصوص اللعن.
-Also wanted for Ḫurru: Papyrus Anastasi I or Merneptah's Amada stele.|דרוש גם לח׳ורו: פפירוס אנסטסי א או מצבת עמדה של מרנפתח.|مطلوب أيضًا لخارو: بردية أنسطاسي الأولى أو مسلّة عمدا لمرنبتاح.
+Also wanted for Ḫurru: Papyrus Anastasi I or Merneptah's Amada stele.|דרוש גם לח׳ורו: פפירוס אנסטסי א או מצבת עמדה של מרנפתח.|مطلوب أيضًا لخورو: بردية أنسطاسي الأولى أو مسلّة عمدا لمرنبتاح.
 Older and closer to 1350: Ramesses II's lists and the Soleb list of Amenhotep III (“Shasu of Seir”), not yet checked.|ישנים יותר וקרובים יותר ל־1350: רשימותיו של רעמסס השני ורשימת סולב של אמנחותפ השלישי (״שאסו של שעיר״), עדיין לא נבדקו.|أقدم وأقرب إلى 1350: قوائم رمسيس الثاني وقائمة صولب لأمنحتب الثالث («شاسو سعير»)، ولم تُراجَع بعد.
 Anchor: 1 Kings 5:15 (5:1 in English Bibles), Hiram king of Tyre.|עוגן: מלכים א ה טו (5:1 במקראות באנגלית), חירם מלך צור.|مرتكز: الملوك الأول 5:15 (5:1 في الكتب المقدسة الإنجليزية)، حيرام ملك صور.
 Anchor: a dated site report (e.g. Kadesh Barnea, or one of the highland sites) and each side's reading in its own words.|עוגן: דוח מתוארך על אתר (למשל קדש ברנע, או אחד מאתרי ההר) והקריאה של כל צד במילותיו שלו.|مرتكز: تقرير مؤرَّخ عن موقع (مثل قادش برنيع، أو أحد مواقع المرتفعات) وقراءة كل طرف بكلماته.

@@ -246,7 +246,7 @@ Pella|פלה (פחל)|بيلا (فحل)
 Tyre|צור|صور
 Egypt's province in Asia|הפרובינציה המצרית באסיה|ولاية مصر في آسيا
 Seir: lands of the Shasu|שעיר: ארצות השאסו|سعير: أراضي الشاسو
-Shechem: the land of Labʾayu|שכם: ארצו של לבאיו|شكيم: أرض لبعايو
+Shechem: the land of Labʾayu|שכם: ארצו של לבאיו|شكيم: أرض لابايو
 Lachish|לכיש|لخيش
 Gaza: Egypt's base|עזה: הבסיס המצרי|غزة: قاعدة مصر
 Gaza|עזה|غزة
@@ -492,7 +492,7 @@ Held by Israel since Dec 2024|בידי ישראל מאז דצמבר 2024|في ي
 Held by Israel since 2026|בידי ישראל מאז 2026|في يد إسرائيل منذ 2026
 # map: names each side used
 Canaan|כנען|كنعان
-Ḫurru (Kharu)|ח׳ורו (חארו)|خورو (خارو)
+Ḫurru (Kharu)|ח׳ורו (חארו)|خورو (خورو)
 Seir; the Shasu|שעיר; השאסו|سعير؛ الشاسو
 All Israel|כל ישראל|كل إسرائيل
 Aram of Damascus|ארם דמשק|آرام دمشق
