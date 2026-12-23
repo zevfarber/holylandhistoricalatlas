@@ -202,7 +202,7 @@ function showPopup(d, at){
     if (!popup || popup.getElement() !== el) return;
     const r = el.getBoundingClientRect(), m = $("map").getBoundingClientRect(), wide = innerWidth >= 760;
     const edge = (sel, side, def) => { const p = document.querySelector(sel), q = wide && p ? p.getBoundingClientRect() : null; return q && q.width ? q[side] : def; };
-    const L = edge(".title", "right", m.left) + 8, R = edge(".card", "left", m.right) - 8, B = edge(".time", "top", m.bottom) - 8, T0 = m.top + 8;
+    const L = edge(".title", "right", m.left) + 8, R = edge(".card", "left", wide ? m.right : m.right - 44) - 8, B = edge(".time", "top", m.bottom) - 8, T0 = m.top + 8;
     const dx = r.left < L ? r.left - L : r.right > R ? r.right - R : 0, dy = r.top < T0 ? r.top - T0 : r.bottom > B ? r.bottom - B : 0;
     if (dx || dy) map.panBy([dx, dy], {duration: 350});
   };
