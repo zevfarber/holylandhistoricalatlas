@@ -27,6 +27,17 @@ function rangeText(a, b, exA, exB){
 }
 const spanOf = o => o.exact && o.to - o.from === 1 ? (o.from < 0 ? -o.from + " BCE" : o.from >= 1000 ? String(o.from) : o.from + " CE") : rangeText(o.from, o.to, !!(o.exact || o.exactFrom), !!(o.exact || o.exactTo));
 const phaseAt = (site, y) => site.phases.find(p => y >= p.from && y < p.to);
+// Something to open: a picture or a quoted source, not only a claim whose source is still to come.
+const hasEvidence = a => !!a && !!(a.quote || a.photo || (a.also || []).some(x => x.quote || x.photo));
+// The anchor a spot shows in a period: its own, else the period's main anchor if it sits on this spot.
+const anchorOf = (c, i, s, p) => (p && p.anchor) || (c.anchors[i] && c.anchors[i].site === s.id ? c.anchors[i] : null);
+// The anchor to show first for a city in a year: the period's main one, else any spot's. {a, site} or null.
+function firstAnchor(c, y){
+  const i = c.stops.indexOf(stopAt(c, y)); if (i < 0) return null;
+  const xs = c.sites.map(s => ({site: s.id, a: anchorOf(c, i, s, phaseAt(s, y))})).filter(x => hasEvidence(x.a));
+  const m = c.anchors[i];
+  return xs.find(x => m && x.site === m.site) || xs[0] || null;
+}
 const isEvent = s => !!s.exact && s.to - s.from <= 3;
 
 // ---------- a city in a given year ----------
@@ -40,7 +51,7 @@ function cityAt(c, y){
   const cn = c.cityNames.find(n => y >= n.from && y < n.to);
   let name = (cn && cn.name) || c.name, ruin = ph.length > 0 && ph.every(p => p.state === "ruin");
   if (/^\(.*\)$/.test(name)){ name = c.name + " · " + name.slice(1, -1); ruin = true; }   // e.g. "(no town)"
-  return {stop, ruin, event: isEvent(stop), name};
+  return {stop, ruin, event: isEvent(stop), name, has: !!firstAnchor(c, y)};
 }
 
 // Regions for the side list, from where the city lies.
@@ -73,11 +84,14 @@ const marks = {};
 function compute(){
   const e = ERAS[eraIx], y = e._y, main = mainList(e);
   // A city the borders map already names as a city-state in this stop keeps only its dot here (no second name).
-  const named = e.features.filter(f => f.kind === "city" && f.label).map(f => f.label.at);
+  // The area's name then sits just above that dot.
+  const named = e.features.filter(f => f.kind === "city" && f.label).map(f => ({f, at: f._at0 || (f._at0 = f.label.at)}));
   now = CITY.map(c => {
     const at = cityAt(c, y); if (!at) return null;
     at.main = main.includes(c.id) || at.event;
-    at.dup = named.some(([x, yy]) => Math.abs(x - (c.mapAt || c.center)[0]) < 0.12 && Math.abs(yy - (c.mapAt || c.center)[1]) < 0.12);
+    const n = named.find(({at: [x, yy]}) => Math.abs(x - (c.mapAt || c.center)[0]) < 0.12 && Math.abs(yy - (c.mapAt || c.center)[1]) < 0.12);
+    at.dup = !!n;
+    if (n && n.f._mk){ n.f._mk.setLngLat(c.mapAt || c.center); n.f._lab.classList.add("above"); }
     return {c, at};
   }).filter(Boolean);
 }
@@ -101,7 +115,7 @@ function makeMarkers(){
 function labels(){
   if (!map || !Object.keys(marks).length) return;
   const z = map.getZoom(), shown = new Set();
-  const rank = x => (x.at.main ? 0 : 2) + (x.at.ruin ? 1 : 0);
+  const rank = x => (x.at.main || x.at.dup ? 0 : 4) + (x.at.ruin ? 2 : 0) + (x.at.has ? 0 : 1);
   const order = now.slice().sort((a, b) => rank(a) - rank(b));
   const boxes = [];
   const grow = (r, p) => ({left: r.left - p, right: r.right + p, top: r.top - p, bottom: r.bottom + p});
@@ -109,14 +123,15 @@ function labels(){
   document.querySelectorAll(".alab.on:not(.hide), .arrow.on").forEach(a => boxes.push(a.getBoundingClientRect()));
   document.querySelectorAll(".panel").forEach(p => { const r = p.getBoundingClientRect(); if (r.width) boxes.push(grow(r, 4)); });
   order.forEach(({c, at}) => {
-    // A city the borders map already draws as a city-state is reached from that area's card instead.
-    const vis = !at.dup && (at.main || (at.ruin ? z >= 9 : z >= 8.2));
+    // A city the borders map already draws as a city-state keeps its dot; the area's name stands for both.
+    const vis = at.dup || (at.main || (at.ruin ? z >= 9 : z >= 8.2));
     if (!vis) return;
     shown.add(c.id);
     const d = marks[c.id];
     d.querySelector(".cl").textContent = at.name;
-    d.className = "cmk on" + (at.main ? " main" : "") + (at.ruin ? " ruin" : "") + (at.event ? " ev" : "");
-    d.tabIndex = 0; d.setAttribute("aria-label", at.name + (at.ruin ? " (ruin)" : "") + ": open");
+    d.className = "cmk on" + (at.main ? " main" : "") + (at.ruin ? " ruin" : "") + (at.event ? " ev" : "") + (at.has ? " has" : "");
+    d.tabIndex = 0; d.setAttribute("aria-label", at.name + (at.ruin ? " (ruin)" : "") + (at.has ? " (has an anchor)" : "") + ": open");
+    if (at.dup){ d.classList.add("pr", "nolbl"); boxes.push(d.querySelector(".cd").getBoundingClientRect()); return; }
     // the name goes right of the dot, else left, above or below; if it fits nowhere only the dot shows
     const lbl = d.querySelector(".cl"), PL = ["pr", "pl", "pt", "pb"];
     let ok = null;
@@ -135,7 +150,7 @@ function labels(){
 function sideList(){
   const box = $("clist"); box.textContent = "";
   const e = ERAS[eraIx];
-  box.append(mk("h4", null, "Cities in " + e.year + " (" + now.length + ")"));
+  $("clisth").textContent = "Cities in " + e.year + " (" + now.length + ")";
   box.append(mk("p", "hint2", "Bold: the main cities of this period. Faint: in ruins then. Click one to fly there."));
   REGIONS.forEach(r => {
     const xs = now.filter(x => x.c._region === r).sort((a, b) => (b.at.main - a.at.main) || (a.at.ruin - b.at.ruin) || a.at.name.localeCompare(b.at.name));
@@ -144,7 +159,7 @@ function sideList(){
     const ul = mk("ul");
     xs.forEach(({c, at}) => {
       const li = mk("li"), b = mk("button");
-      b.type = "button"; b.className = (at.main ? "main" : "") + (at.ruin ? " ruin" : "") + (at.event ? " ev" : "");
+      b.type = "button"; b.className = (at.main ? "main" : "") + (at.ruin ? " ruin" : "") + (at.event ? " ev" : "") + (at.has ? " has" : "");
       b.append(mk("span", "d"), mk("span", null, at.name));
       if (at.name !== c.name && !c.name.includes(at.name)) b.append(mk("small", null, "(" + c.name + ")"));
       b.addEventListener("click", () => {
@@ -169,10 +184,62 @@ function openCard(c){
   const first = (at.stop.note || "").split(/(?<=[.!?])\s+/)[0];
   d.append(mk("p", "one", first));
   if (at.ruin) d.append(mk("div", "rn", "In ruins in this period."));
-  const b = mk("button", "enter", "Enter " + c.name + " →"); b.type = "button";
+  const fa = firstAnchor(c, y);
+  if (fa) d.append(anchorTeaser(fa.a, () => { enter(c, y); select(fa.site, false); }));
+  else d.append(mk("p", "tocome", "Anchor still to come."));
+  // "Enter" stays in Hebrew and Arabic until the new wording has been translated and checked.
+  const b = mk("button", "enter", ((window.ATLAS_LANG || "en") === "en" ? "Explore " : "Enter ") + c.name + " →"); b.type = "button";
   b.addEventListener("click", () => enter(c, y));
   d.append(b);
-  popup = new maplibregl.Popup({className: "cpop", offset: 12, maxWidth: "280px", focusAfterOpen: true}).setLngLat((c.mapAt || c.center)).setDOMContent(d).addTo(map);
+  showPopup(d, c.mapAt || c.center);
+}
+function showPopup(d, at){
+  if (popup) popup.remove();
+  popup = new maplibregl.Popup({className: "cpop", offset: 12, maxWidth: "290px", focusAfterOpen: false}).setLngLat(at).setDOMContent(d).addTo(map);
+  const el = popup.getElement(), first = d.querySelector("button"); if (first) first.focus({preventScroll: true, focusVisible: false});
+  // Move the map just enough that no panel covers the card, now and again when its picture has loaded.
+  const fit = () => {
+    if (!popup || popup.getElement() !== el) return;
+    const r = el.getBoundingClientRect(), m = $("map").getBoundingClientRect(), wide = innerWidth >= 760;
+    const edge = (sel, side, def) => { const p = document.querySelector(sel), q = wide && p ? p.getBoundingClientRect() : null; return q && q.width ? q[side] : def; };
+    const L = edge(".title", "right", m.left) + 8, R = edge(".card", "left", m.right) - 8, B = edge(".time", "top", m.bottom) - 8, T0 = m.top + 8;
+    const dx = r.left < L ? r.left - L : r.right > R ? r.right - R : 0, dy = r.top < T0 ? r.top - T0 : r.bottom > B ? r.bottom - B : 0;
+    if (dx || dy) map.panBy([dx, dy], {duration: 350});
+  };
+  fit();
+  const im = d.querySelector("img"); if (im) im.addEventListener("load", fit);
+}
+// The anchor in short: its picture and caption, or its words; then where it is from. A click opens it in full.
+function anchorTeaser(a, open){
+  const x = hasEvidence({quote: a.quote, photo: a.photo}) ? a : a.also.find(z => z.quote || z.photo);
+  const cut = (s, n) => {   // end on a whole sentence when there is one of a fair length, else on a whole word
+    if (s.length <= n) return s;
+    const t = s.slice(0, n), m = /^.{40,}[.!?;](?=\s)/.exec(t);
+    return m ? m[0].replace(/;$/, " …") : t.replace(/\s+\S*$/, "") + " …"; };
+  const w = mk("button", "tease"); w.type = "button";
+  w.append(mk("span", "label", "Anchor"));
+  if (x.role) w.append(mk("span", "role", ROLES[x.role] || x.role));
+  if (x.photo){
+    const im = document.createElement("img"); im.src = /^https?:|^\//.test(x.photo.src) ? x.photo.src : "../atlas/" + x.photo.src; im.alt = "";
+    im.addEventListener("error", () => im.remove());
+    w.append(im, mk("span", "cap", cut(x.photo.caption, 130)));
+  } else {
+    const q = mk("span", "q", "“" + cut(x.trans || x.quote, 150) + "”");
+    if (!x.trans && x.rtl){ q.lang = x.rtl; q.dir = "rtl"; }
+    w.append(q); if (x.where) w.append(mk("span", "cap", cut(x.where, 90)));
+  }
+  w.append(mk("span", "go", "Open the anchor →"));
+  w.addEventListener("click", open);
+  return w;
+}
+// A red event ring: the card of the city there, or, where the atlas has no city, a short note on the event.
+function openPlace(e, a){
+  const hit = now.filter(n => Math.hypot((n.c.mapAt || n.c.center)[0] - a.at[0], (n.c.mapAt || n.c.center)[1] - a.at[1]) < 0.08)
+    .sort((p, q) => Math.hypot((p.c.mapAt || p.c.center)[0] - a.at[0], (p.c.mapAt || p.c.center)[1] - a.at[1]) - Math.hypot((q.c.mapAt || q.c.center)[0] - a.at[0], (q.c.mapAt || q.c.center)[1] - a.at[1]))[0];
+  if (hit){ openCard(hit.c); return; }
+  const d = mk("div");
+  d.append(mk("h3", null, a.text), mk("div", "per", e.title + " · " + e.year), mk("p", "one", (e.note || "").split(/(?<=[.!?])\s+/)[0]));
+  showPopup(d, a.at);
 }
 
 // ---------- hooks called by engine.js ----------
@@ -182,7 +249,9 @@ function onEra(quiet){
 }
 function mapReady(){
   makeMarkers();
-  map.on("zoom", () => { if (!inCity) labels(); });
+  // placing the names is slow work, so while zooming do it a few times a second, not on every frame
+  let last = 0;
+  map.on("zoom", () => { const t = performance.now(); if (!inCity && t - last > 150){ labels(); last = performance.now(); } });
   compute(); labels();
   // #<era>/<city> enters the city in that era's year. #<city> alone (old cities-map links) enters it at its own start.
   // #y<year>/<city> (from the cities index, 20 Dec 2026) enters the city in that year. #geo/<id> is geo.js's.
@@ -211,7 +280,7 @@ function areaHook(f, d){
   b.addEventListener("click", () => enter(hit.c, ERAS[eraIx]._y));
   const h3 = d.querySelector("h3"); h3.after(b);
 }
-window.CITIES = {onEra, areaHook, mapReady, labels: () => { if (!inCity) labels(); }, inside: () => !!inCity};
+window.CITIES = {onEra, areaHook, openPlace, mapReady, labels: () => { if (!inCity) labels(); }, inside: () => !!inCity};
 onEra(true);
 if (ready) mapReady();
 
@@ -392,7 +461,7 @@ function update(){
     const p = phaseAt(s, year), e = siteEls[s.id];
     if (e){
       e.classList.toggle("on", !!p); e.tabIndex = p ? 0 : -1;
-      if (p){ e.querySelector(".lbl").textContent = p.name; e.classList.toggle("ruin", p.state === "ruin"); e.setAttribute("aria-label", p.name); }
+      if (p){ e.querySelector(".lbl").textContent = p.name; e.classList.toggle("ruin", p.state === "ruin"); e.classList.toggle("has", hasEvidence(anchorOf(cur, i, s, p))); e.setAttribute("aria-label", p.name); }
       e.classList.toggle("sel", selected === s.id && !!p);
     }
     if (p) visible.push({s, p});
@@ -411,10 +480,10 @@ function update(){
   box.append(mk("p", "note", stop.note));
   box.append(mk("h2", null, isEvent(stop) ? "On the map at this time" : "On the map in this period"));
   const ul = mk("ul", "sites"), pa = cur.anchors[i], mainId = pa && pa.site;
-  visible.sort((a, b) => (b.s.id === mainId) - (a.s.id === mainId));
+  visible.sort((a, b) => (b.s.id === mainId) - (a.s.id === mainId) || hasEvidence(anchorOf(cur, i, b.s, b.p)) - hasEvidence(anchorOf(cur, i, a.s, a.p)));
   visible.forEach(({s, p}) => {
     const li = mk("li"), b = mk("button"), main = s.id === mainId;
-    b.type = "button"; b.className = (p.state === "ruin" ? "ruin" : "") + (main ? " main" : "");
+    b.type = "button"; b.className = (p.state === "ruin" ? "ruin" : "") + (main ? " main" : "") + (hasEvidence(anchorOf(cur, i, s, p)) ? " has" : "");
     b.setAttribute("aria-pressed", selected === s.id ? "true" : "false");
     const nm = mk("span", null, p.name); if (main) nm.append(mk("span", "tag", " · main entry"));
     b.append(mk("span", "d"), nm); b.addEventListener("click", () => select(s.id, true));
@@ -430,7 +499,7 @@ function declutter(){
   if (!cur) return;
   const on = cur.sites.map(s => ({s, e: siteEls[s.id]})).filter(x => x.e && x.e.classList.contains("on"));
   const pa = cur.anchors[yearOf(parseFloat(cs.value)).i], mainId = pa && pa.site;
-  const rank = x => (x.s.id === selected ? 2 : 0) + (x.s.id === mainId ? 1 : 0);
+  const rank = x => (x.s.id === selected ? 2 : 0) + (x.s.id === mainId ? 1 : 0) + (x.e.classList.contains("has") ? .5 : 0);
   on.sort((a, b) => rank(b) - rank(a));
   const pad = 3, boxes = [];
   const grow = r => ({l: r.left - pad, r: r.right + pad, t: r.top - pad, b: r.bottom + pad});
