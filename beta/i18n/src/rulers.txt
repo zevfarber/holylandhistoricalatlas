@@ -59,7 +59,7 @@ Eastern Roman Empire (Zeno)|האימפריה הרומית המזרחית (זנו
 Kingdom of Jerusalem (royal domain)|ממלכת ירושלים (נחלת המלך)|مملكة بيت المقدس (الأملاك الملكية)
 Ayyubids, then the Mamluk Sultanate|האיובים, ואחר כך הסולטנות הממלוכית|الأيوبيون، ثم سلطنة المماليك
 Palestinian Authority (Area A); Joseph's Tomb a contested holy site|הרשות הפלסטינית (שטח A); קבר יוסף: מקום קדוש שנוי במחלוקת|السلطة الفلسطينية (المنطقة أ)؛ قبر يوسف: مكان مقدس متنازع عليه
-Babylonian, then Persian rule (Idumea)|שלטון בבלי, ואחר כך שלטון פרסי (אדום המאוחרת, אידומיאה)|حكم بابلي، ثم حكم فارسي (أدوم المتأخرة، إدوميا)
+Babylonian, then Persian rule (Idumea)|שלטון בבלי, ואחר כך שלטון פרסי (אדום המאוחרת, אידומיאה)|حكم بابلي، ثم حكم فارسي (أدوم المتأخرة، إيدوميا)
 Palestinian Authority (H1) and Israel (H2); contested|הרשות הפלסטינית (H1) וישראל (H2); שנוי במחלוקת|السلطة الفلسطينية (خ1) وإسرائيل (خ2)؛ موضع خلاف
 Rome, through Herod's family (Antipas), then Roman governors|רומא, באמצעות בית הורדוס (אנטיפס), ואחר כך נציבים רומים|روما، عبر عائلة هيرودس (أنتيباس)، ثم حكام رومان
 Kingdom of Jerusalem (Principality of Galilee)|ממלכת ירושלים (נסיכות הגליל)|مملكة بيت المقدس (إمارة الجليل)
@@ -190,8 +190,8 @@ The Seleucid Empire, then the Hasmonean kingdom (from c. 140 BCE)|האימפרי
 Rome, Byzantium, the caliphates, the Crusaders, Mamluks, then the Ottoman Empire|רומא, ביזנטיון, הח׳ליפויות, הצלבנים, הממלוכים, ואחר כך האימפריה העות׳מאנית|روما، بيزنطة، دول الخلافة، الصليبيون، المماليك، ثم الدولة العثمانية
 British military rule, then the British Mandate (Ramle sub-district)|ממשל צבאי בריטי, ואחר כך המנדט הבריטי (נפת רמלה)|الحكم العسكري البريطاني، ثم الانتداب البريطاني (قضاء الرملة)
 Israel in the west; the Arab Legion (Transjordan) in the east|ישראל במערב; הלגיון הערבי (עבר הירדן) במזרח|إسرائيل في الغرب؛ الجيش العربي (شرق الأردن) في الشرق
-Israel to the west, Jordan to the east (al-Midya); no-man's-land between|ישראל ממערב, ירדן ממזרח (אל־מדיה); ביניהן שטח הפקר|إسرائيل غربًا، الأردن شرقًا (المدية)؛ وبينهما منطقة حرام
-Israel (al-Midya: Israeli military rule over the West Bank)|ישראל (אל־מדיה: ממשל צבאי ישראלי בגדה המערבית)|إسرائيل (المدية: حكم عسكري إسرائيلي على الضفة الغربية)
+Israel to the west, Jordan to the east (al-Midya); no-man's-land between|ישראל ממערב, ירדן ממזרח (אל־מידיה); ביניהן שטח הפקר|إسرائيل غربًا، الأردن شرقًا (المدية)؛ وبينهما منطقة حرام
+Israel (al-Midya: Israeli military rule over the West Bank)|ישראל (אל־מידיה: ממשל צבאי ישראלי בגדה המערבית)|إسرائيل (المدية: حكم عسكري إسرائيلي على الضفة الغربية)
 The Ottoman Empire (local lords such as Fakhr al-Din II)|האימפריה העות׳מאנית (שליטים מקומיים כמו פח׳ר א־דין השני)|الدولة العثمانية (أمراء محليون مثل فخر الدين الثاني)
 Egyptian rule (1831–1840), then the Ottoman Empire again|שלטון מצרי (1831–1840), ואחר כך שוב האימפריה העות׳מאנית|الحكم المصري (1831–1840)، ثم الدولة العثمانية مجددًا
 The Ottoman Empire (Liwa of Acre)|האימפריה העות׳מאנית (לִוָא עכו)|الدولة العثمانية (لواء عكا)

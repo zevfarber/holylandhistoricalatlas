@@ -1,0 +1,924 @@
+# Places shown inside each city (23 Dec 2026).
+# akko
+Tel Akko (old mound)|תל עכו (התל הישן)|تل عكا (التل القديم)
+Sea Gate|שער הים|باب البحر
+Anchorage (river mouth)|מעגן (שפך הנהר)|مرسى (مصب النهر)
+Akē, then Ptolemais|אקה, ואחר כך פטולמאיס|أكّه، ثم بطلمية
+Ptolemais (Roman colony)|פטולמאיס (קולוניה רומית)|بطلمية (مستعمرة رومانية)
+Ruined city|עיר חרבה|مدينة خربة
+ʿAkkā (walled city)|עכא (עיר מוקפת חומה)|عكّا (مدينة مسوّرة)
+Acre (old city)|עכו (העיר העתיקה)|عكا (البلدة القديمة)
+Old City of Akko|העיר העתיקה של עכו|البلدة القديمة في عكا
+Harbour|נמל|الميناء
+Hospitaller compound|מתחם ההוספיטלרים|مجمّع فرسان الإسبتارية
+Hospitaller ruins|חורבות ההוספיטלרים|أطلال مجمّع الإسبتارية
+Citadel|מצודה|القلعة
+Citadel and Knights' Halls|המצודה ואולמות האבירים|القلعة وقاعات الفرسان
+Templar fortress|מבצר הטמפלרים|حصن فرسان الهيكل
+Templar fortress (lost)|מבצר הטמפלרים (אבד)|حصن فرسان الهيكل (فُقد)
+Montmusard|מונמוזאר|مونموزار
+Al-Jazzar Mosque|מסגד אל־ג׳זאר|جامع الجزار
+Khan al-ʿUmdan|ח׳אן אל־עומדאן|خان العمدان
+# gaza
+Tell es-Sakan|תל א־סכן|تل السكن
+Tell es-Sakan (ruin)|תל א־סכן (חורבה)|تل السكن (خربة)
+Tell el-Ajjul|תל אל־עג׳ול|تل العجول
+Tell el-Ajjul (ruin)|תל אל־עג׳ול (חורבה)|تل العجول (خربة)
+Gaza (the mound)|עזה (התל)|غزة (التل)
+Gaza (old town)|עזה (העיר הישנה)|غزة (البلدة القديمة)
+Old City of Gaza|העיר העתיקה של עזה|البلدة القديمة في غزة
+Crusader church|כנסייה צלבנית|كنيسة صليبية
+Great Mosque (al-ʿUmarī)|המסגד הגדול (אל־עומרי)|الجامع الكبير (العمري)
+Great Mosque (damaged)|המסגד הגדול (ניזוק)|الجامع الكبير (متضرر)
+Maiumas (Gaza's port)|מיומס (נמל עזה)|مايوماس (ميناء غزة)
+# bethlehem
+Bethlehem — Bit-Ninurta?|בית לחם — בית נינורתא?|بيت لحم — بيت نينورتا؟
+Bethlehem (Beit Leḥem)|בית לחם|بيت لحم
+Bethlehem (old town)|בית לחם (העיר הישנה)|بيت لحم (البلدة القديمة)
+The Nativity cave|מערת המולד|مغارة المهد
+Church of the Nativity|כנסיית המולד|كنيسة المهد
+Rachel's Tomb (by tradition)|קבר רחל (לפי המסורת)|قبر راحيل (بحسب التقليد)
+Rachel's Tomb|קבר רחל|قبر راحيل
+Rachel's Tomb / Bilāl ibn Rabāḥ Mosque|קבר רחל / מסגד בלאל אבן רבאח|قبر راحيل / مسجد بلال بن رباح
+# jaffa
+Jaffa hill (name unknown)|גבעת יפו (השם אינו ידוע)|تل يافا (الاسم غير معروف)
+Joppa (Yafo)|יופה (יפו)|يوبا (يافو)
+Ioppē|יופה (ביוונית)|يوبّي
+Ioppē (Joppa)|יופה (ביוונית, יופה)|يوبّي (يوبا)
+Jaffa (Japhe)|יפו (יפה)|يافا (يافي)
+Jaffa (old city)|יפו (העיר העתיקה)|يافا (البلدة القديمة)
+Old Jaffa|יפו העתיקה|يافا القديمة
+The harbour|הנמל|الميناء
+The anchorage|המעגן|المرسى
+The port|הנמל|الميناء
+Jaffa port|נמל יפו|ميناء يافا
+Clock tower|מגדל השעון|برج الساعة
+# nablus
+Shechem (Sekmem)|שכם (סכמם)|شكيم (سكمم)
+Šakmu (Shechem)|שכמו (שכם)|شكمو (شكيم)
+Shechem (destroyed)|שכם (חרבה)|شكيم (مدمَّرة)
+Shechem (almost empty)|שכם (ריקה כמעט)|شكيم (شبه خالية)
+Sikima (Shechem)|סיקימה (שכם)|سيكيما (شكيم)
+Shechem (taken)|שכם (נכבשה)|شكيم (أُخذت)
+Shechem (ruin)|שכם (חורבה)|شكيم (خربة)
+Tell Balata (ancient Shechem)|תל בלאטה (שכם הקדומה)|تل بلاطة (شكيم القديمة)
+Flavia Neapolis|פלביה ניאפוליס|فلافيا نيابوليس
+Naples (Nablus)|נאפל (נאבלוס)|نابل (نابلس)
+Nablus (old city)|נאבלוס (העיר העתיקה)|نابلس (البلدة القديمة)
+Samaritan sanctuary on Gerizim|מקום הפולחן השומרוני בהר גריזים|المقدس السامري على جبل جرزيم
+Samaritan temple on Gerizim|המקדש השומרוני בהר גריזים|المعبد السامري على جبل جرزيم
+Mount Gerizim (temple destroyed)|הר גריזים (המקדש חרב)|جبل جرزيم (المعبد مدمَّر)
+Mount Gerizim: church of Mary|הר גריזים: כנסיית מרים|جبل جرزيم: كنيسة مريم
+el-Burnat (Mount Ebal site)|אל־בורנאט (האתר בהר עיבל)|البرناط (موقع جبل عيبال)
+el-Burnat (Mount Ebal site, ruin)|אל־בורנאט (האתר בהר עיבל, חורבה)|البرناط (موقع جبل عيبال، خربة)
+Jacob's Well|באר יעקב|بئر يعقوب
+Jacob's Well (church)|באר יעקב (כנסייה)|بئر يعقوب (كنيسة)
+Jacob's Well (ruined church)|באר יעקב (כנסייה חרבה)|بئر يعقوب (كنيسة متهدمة)
+Jacob's Well (Bir Yaʿqūb)|באר יעקב (ביר יעקוב)|بئر يعقوب
+Joseph's Tomb|קבר יוסף|قبر يوسف
+Joseph's Tomb / Qabr Yūsuf|קבר יוסף / קבר יוסוף (בערבית)|قبر يوسف
+# hebron
+Tel Rumeida|תל רומיידה|تل الرميدة
+Hebron (Kiriath-arba)|חברון (קריית ארבע)|الخليل (قريات أربع)
+Hebron (on the hill)|חברון (על הגבעה)|الخليل (على التل)
+Enclosure over the Cave of Machpelah|המתחם שמעל מערת המכפלה|السور حول مغارة المكفيلة
+Tombs of the patriarchs|קברי האבות|قبور الآباء
+Mosque of Abraham (al-Ḥaram al-Ibrāhīmī)|מסגד אברהם (אל־חרם אל־אבראהימי)|المسجد الإبراهيمي (الحرم الإبراهيمي)
+Church of Saint Abraham|כנסיית אברהם הקדוש|كنيسة القديس إبراهيم
+al-Ḥaram al-Ibrāhīmī|אל־חרם אל־אבראהימי|الحرم الإبراهيمي
+Ibrāhīmī Mosque / Cave of the Patriarchs|מסגד אבראהימי / מערת המכפלה|المسجد الإبراهيمي / مغارة الآباء
+Mamre (Ramat al-Khalil)|ממרא (רמת אל־ח׳ליל)|ممرا (رامة الخليل)
+Mamre: Constantine's basilica|ממרא: הבזיליקה של קונסטנטינוס|ممرا: بازيليكا قسطنطين
+Ramat al-Khalil (ruin)|רמת אל־ח׳ליל (חורבה)|رامة الخليل (خربة)
+Ḥabrā / al-Khalīl|חברא / אל־ח׳ליל|حبرى / الخليل
+Saint Abraham (Hebron)|סן אברהם (חברון)|القديس إبراهيم (الخليل)
+Hebron (al-Khalīl)|חברון (אל־ח׳ליל)|الخليل
+Hebron (al-Khalīl), old city|חברון (אל־ח׳ליל), העיר העתיקה|الخليل، البلدة القديمة
+Hebron (al-Khalīl), old city (H2)|חברון (אל־ח׳ליל), העיר העתיקה (H2)|الخليل، البلدة القديمة (خ2)
+# tiberias
+Hammath (Ammathous)|חמת (אמתוס)|حمّة (أماثوس)
+Hammat (hot springs)|חמת (מעיינות חמים)|حمّة (ينابيع حارة)
+Hammat Tiberias: synagogue|חמת טבריה: בית כנסת|حمّة طبرية: كنيس
+Hot springs of Tiberias|חמי טבריה|حمّامات طبرية
+Hamat Tiberias|חמת טבריה|حمّة طبرية
+Tiberias (Roman city)|טבריה (עיר רומית)|طبرية (مدينة رومانية)
+Ṭabariyya (southern city)|טבריא (בערבית, העיר הדרומית)|طبرية (المدينة الجنوبية)
+Ruins of ancient Tiberias|חורבות טבריה הקדומה|أطلال طبرية القديمة
+Tomb of Maimonides|קבר הרמב״ם|قبر موسى بن ميمون
+Tiberias (crusader town)|טבריה (עיר צלבנית)|طبرية (بلدة صليبية)
+Ṭabariyya / Tveria|טבריא (בערבית) / טבריה|طبرية / تفيريا
+Tiberias (Tverya)|טבריה|طبرية (تفيريا)
+# jerusalem
+Jerusalem (Rušalimum)|ירושלים (רושלימום)|أورشليم (روشليموم)
+Jerusalem (City of David)|ירושלים (עיר דוד)|أورشليم (مدينة داود)
+Jerusalem (Yehud)|ירושלים (יהוד)|أورشليم (مقاطعة يِهود)
+Jerusalem: the lower city|ירושלים: העיר התחתונה|أورشليم (القدس): المدينة السفلى
+The lower city|העיר התחתונה|المدينة السفلى
+Silwan / the City of David ridge|סילוואן / רכס עיר דוד|سلوان / مرتفع مدينة داود
+Silwan / City of David (contested)|סילוואן / עיר דוד (שנוי במחלוקת)|سلوان / مدينة داود (موضع خلاف)
+The Temple of YHWH (First Temple)|מקדש יהוה (בית המקדש הראשון)|هيكل يهوه (الهيكل الأول)
+Temple site (in ruins)|מקום המקדש (חרב)|موضع الهيكل (خراب)
+The Second Temple|בית המקדש השני|الهيكل الثاني
+The Temple|המקדש|الهيكل
+Herod's Temple|מקדש הורדוס|هيكل هيرودس
+The Temple Mount (in ruins)|הר הבית (חרב)|جبل الهيكل (خراب)
+al-Haram al-Sharif: Dome of the Rock and al-Aqsa|אל־חרם א־שריף: כיפת הסלע ואל־אקצא|الحرم الشريف: قبة الصخرة والأقصى
+Templum Domini|טמפלום דומיני (מקדש האדון)|تمبلوم دوميني (هيكل الرب)
+al-Haram al-Sharif (the Temple Mount)|אל־חרם א־שריף (הר הבית)|الحرم الشريف (جبل الهيكل)
+Temple Mount / al-Haram al-Sharif (contested)|הר הבית / אל־חרם א־שריף (שנוי במחלוקת)|جبل الهيكل / الحرم الشريف (موضع خلاف)
+Church of the Holy Sepulchre|כנסיית הקבר|كنيسة القيامة
+Jerusalem (Hierosolyma)|ירושלים (הירוסולימה)|أورشليم (هيروسوليما)
+Bayt al-Maqdis / Īliyāʾ|בית אל־מקדס / איליאא|بيت المقدس / إيلياء
+al-Quds / Bayt al-Maqdis|אל־קודס / בית אל־מקדס|القدس / بيت المقدس
+al-Quds (Old City)|אל־קודס (העיר העתיקה)|القدس (البلدة القديمة)
+Jerusalem: the Old City|ירושלים: העיר העתיקה|القدس: البلدة القديمة
+The Old City (Jordanian side)|העיר העתיקה (הצד הירדני)|البلدة القديمة (الجانب الأردني)
+The Old City (contested)|העיר העתיקה (שנוי במחלוקת)|البلدة القديمة (موضع خلاف)
+# megiddo
+Megiddo (Early Bronze town)|מגידו (עיר מתקופת הברונזה הקדומה)|مجدو (بلدة من العصر البرونزي المبكر)
+Megiddo (Magidda)|מגידו (מגידה)|مجدو (مجيدّا)
+Megiddo (last settlement)|מגידו (היישוב האחרון)|مجدو (آخر سكن)
+Tel Megiddo (ruin)|תל מגידו (חורבה)|تل المتسلم (تل مجدو، خربة)
+Tell el-Mutesellim (ruin of Megiddo)|תל אל־מותסלים (חורבת מגידו)|تل المتسلم (خربة مجدو)
+Kefar Othnai: Christian prayer hall|כפר עותנאי: אולם תפילה נוצרי|كفر عوتناي: قاعة صلاة مسيحية
+Kefar Othnai (site)|כפר עותנאי (האתר)|كفر عوتناي (الموقع)
+Legio: Roman legionary camp|לגיו: מחנה הלגיון הרומי|ليجيو: معسكر الفيلق الروماني
+Legio camp (ruin)|מחנה לגיו (חורבה)|معسكر ليجيو (خربة)
+Legio (al-Lajjūn)|לגיו (אל־לג׳ון)|ليجيو (اللجون)
+al-Lajjūn (depopulated)|אל־לג׳ון (התרוקן מתושביו)|اللجون (خلا من أهله)
+al-Lajjūn (site) / kibbutz Megiddo nearby|אל־לג׳ון (האתר) / הקיבוץ מגידו בסמוך|اللجون (الموقع) / كيبوتس مجدو قربها
+# kiryat-shmona
+al-Khāliṣa (Khalsah)|אל־ח׳אלצה (ח׳לסה)|الخالصة (خلصة)
+al-Khāliṣa (Halsa)|אל־ח׳אלצה (ח׳אלסה)|الخالصة (خالصة)
+Site of al-Khāliṣa|אתר אל־ח׳אלצה|موقع الخالصة
+Mosque of al-Khāliṣa|מסגד אל־ח׳אלצה|جامع الخالصة
+Mosque of al-Khāliṣa (abandoned)|מסגד אל־ח׳אלצה (נטוש)|جامع الخالصة (مهجور)
+Mosque of al-Khāliṣa (museum)|מסגד אל־ח׳אלצה (מוזאון)|جامع الخالصة (متحف)
+Halsa police station|תחנת המשטרה חאלסה|مركز شرطة الخالصة
+Kiryat Shmona police station|תחנת המשטרה קריית שמונה|مركز شرطة كريات شمونة
+# beersheba
+Bir Abu Matar and Bir Safadi (Copper Age villages)|ביר אבו מטר וביר ספדי (כפרים מתקופת הנחושת)|بير أبو مطر وبير الصفدي (قرى من العصر النحاسي)
+Beersheba (Tel Beer Sheva)|באר שבע (תל באר שבע)|بئر السبع (تل بئر السبع)
+Tel Beer Sheva (forts)|תל באר שבע (מצודות)|تل بئر السبع (حصون)
+Tel Beer Sheva (Roman fort)|תל באר שבע (מצודה רומית)|تل بئر السبع (حصن روماني)
+Tell es-Sabʿ (ruin)|תל א־סבע (חורבה)|تل السبع (خربة)
+Tel Beer Sheva (ruin, national park)|תל באר שבע (חורבה, גן לאומי)|تل بئر السبع (خربة، متنزه وطني)
+Berosaba (village and garrison)|ברוסבה (כפר וחיל מצב)|بيروسابا (قرية وحامية)
+Bir al-Sabʿ (ruins)|ביר א־סבע (חורבות)|بئر السبع (أطلال)
+Bir al-Sabʿ (Ottoman town)|ביר א־סבע (עיר עות׳מאנית)|بئر السبع (بلدة عثمانية)
+Beersheba / Bir al-Sabʿ|באר שבע / ביר א־סבע|بئر السبع
+Bir al-Sabʿ / Beersheba (taken 21 October 1948)|ביר א־סבע / באר שבע (נכבשה ב־21 באוקטובר 1948)|بئر السبع (أُخذت في 21 تشرين الأول/أكتوبر 1948)
+Beersheba (Be'er Sheva)|באר שבע|بئر السبع (بئير شيفع)
+The wells of Bir es-Sabʿ|בארות ביר א־סבע|آبار بئر السبع
+Abraham's Well (visitor centre)|באר אברהם (מרכז מבקרים)|بئر إبراهيم (مركز زوار)
+Great Mosque of Bir al-Sabʿ|המסגד הגדול של ביר א־סבע|الجامع الكبير في بئر السبع
+The Great Mosque (museum)|המסגד הגדול (מוזאון)|الجامع الكبير (متحف)
+# beth-shean
+Beth-shean (the mound)|בית שאן (התל)|بيت شان (التل)
+Beth-shean (Egyptian garrison town)|בית שאן (עיר חיל מצב מצרית)|بيت شان (بلدة حامية مصرية)
+Tel Beth-shean (almost empty)|תל בית שאן (כמעט ריק)|تل بيت شان (شبه خالٍ)
+Scythopolis: temple on the mound|סקיתופוליס: מקדש על התל|سكيثوبوليس: معبد على التل
+Acropolis of Scythopolis|האקרופוליס של סקיתופוליס|أكروبوليس سكيثوبوليس
+Acropolis of Scythopolis (round church)|האקרופוליס של סקיתופוליס (הכנסייה העגולה)|أكروبوليس سكيثوبوليس (الكنيسة المستديرة)
+The mound (Baysān)|התל (ביסאן)|التل (بيسان)
+Tell el-Ḥuṣn (ruin)|תל אל־חוצן (חורבה)|تل الحصن (خربة)
+Tell el-Ḥuṣn (taken 11 May 1948)|תל אל־חוצן (נכבש ב־11 במאי 1948)|تل الحصن (أُخذ في 11 أيار/مايو 1948)
+Tel Beth Shean (national park)|תל בית שאן (גן לאומי)|تل بيت شان (متنزه وطني)
+Nysa-Scythopolis (Tel Iztabba)|ניסה־סקיתופוליס (תל אצטבה)|نيسا–سكيثوبوليس (تل المصطبة)
+Tel Iztabba|תל אצטבה|تل المصطبة
+Ruins of Scythopolis|חורבות סקיתופוליס|أطلال سكيثوبوليس
+Beit She'an National Park|גן לאומי בית שאן|متنزه بيت شان الوطني
+Baysān (village, then district town)|ביסאן (כפר, ואחר כך עיר מחוז)|بيسان (قرية، ثم مركز قضاء)
+Beisan / Baysān|בייסאן / ביסאן|بيسان
+Baysān / Beit She'an (surrendered 12 May 1948)|ביסאן / בית שאן (נכנעה ב־12 במאי 1948)|بيسان / بيت شان (استسلمت في 12 أيار/مايو 1948)
+# arad
+Arad (Early Bronze city)|ערד (עיר מתקופת הברונזה הקדומה)|عراد (مدينة من العصر البرونزي المبكر)
+Tel Arad, lower city (ruin)|תל ערד, העיר התחתונה (חורבה)|تل عراد، المدينة السفلى (خربة)
+Tel Arad, lower city (national park)|תל ערד, העיר התחתונה (גן לאומי)|تل عراد، المدينة السفلى (متنزه وطني)
+The hill (empty)|הגבעה (ריקה)|التل (خالٍ)
+Arad fortress (Judah)|מצודת ערד (יהודה)|حصن عراد (يهوذا)
+Arad (Persian, Hellenistic and Roman forts)|ערד (מצודות מן התקופות הפרסית, ההלניסטית והרומית)|عراد (حصون من العصور الفارسي والهلنستي والروماني)
+Tel Arad (ruin)|תל ערד (חורבה)|تل عراد (خربة)
+Arad (Early Islamic fort)|ערד (מצודה מראשית התקופה המוסלמית)|عراد (حصن من العهد الإسلامي المبكر)
+Tel Arad fortress (national park)|מצודת תל ערד (גן לאומי)|حصن تل عراد (متنزه وطني)
+Tel Arad area (Bedouin moved here)|אזור תל ערד (בדואים הועברו לכאן)|منطقة تل عراد (نُقل إليها بدو)
+Tel Arad (unrecognised Bedouin village)|תל ערד (כפר בדואי לא מוכר)|تل عراد (قرية بدوية غير معترف بها)
+# ashkelon
+Ashkelon (Canaanite city)|אשקלון (עיר כנענית)|عسقلان (مدينة كنعانية)
+Ashkelon (Canaanite city under Egypt)|אשקלון (עיר כנענית תחת מצרים)|عسقلان (مدينة كنعانية تحت حكم مصر)
+Ashkelon (Philistine city)|אשקלון (עיר פלשתית)|عسقلان (مدينة فلستية)
+Ashkelon (Phoenician harbour town)|אשקלון (עיר נמל פיניקית)|عسقلان (بلدة ميناء فينيقية)
+Askalon (Greek and Roman city)|אסקלון (עיר יוונית ורומית)|أسكالون (مدينة يونانية ورومانية)
+Askalon (Byzantine city)|אסקלון (עיר ביזנטית)|أسكالون (مدينة بيزنطية)
+ʿAsqalān (walled frontier fortress)|עסקלאן (מבצר גבול מוקף חומה)|عسقلان (حصن حدودي مسوّر)
+Ascalon (Crusader and Ayyubid)|אשקלון (צלבנית ואיובית)|عسقلان (صليبية وأيوبية)
+ʿAsqalān (ruins)|עסקלאן (חורבות)|عسقلان (أطلال)
+Tel Ashkelon (national park)|תל אשקלון (גן לאומי)|تل عسقلان (متنزه وطني)
+al-Jūra (village)|אל־ג׳ורה (כפר)|الجورة (قرية)
+al-Jūra (1948)|אל־ג׳ורה (1948)|الجورة (1948)
+Site of al-Jūra|אתר אל־ג׳ורה|موقع الجورة
+al-Majdal (market town)|אל־מג׳דל (עיר שוק)|المجدل (بلدة سوق)
+al-Majdal (1948–50)|אל־מג׳דל (1948–50)|المجدل (1948–50)
+Majdal (1950)|מג׳דל (1950)|المجدل (1950)
+Migdal (old town of Ashkelon)|מגדל (העיר הישנה של אשקלון)|مجدال (البلدة القديمة في أشكلون)
+# ashdod
+Ashdod (Canaanite town)|אשדוד (עיר כנענית)|أشدود (بلدة كنعانية)
+Ashdod (Philistine city)|אשדוד (עיר פלשתית)|أشدود (مدينة فلستية)
+Ashdod (Assyrian province)|אשדוד (פחווה אשורית)|أشدود (مقاطعة آشورية)
+Ashdod (Persian province)|אשדוד (פחווה פרסית)|أشدود (مقاطعة فارسية)
+Azotus (inland)|אזוטוס (פנים הארץ)|أزوتوس (في الداخل)
+Isdūd (village beside the mound)|אסדוד (כפר לצד התל)|إسدود (قرية بجانب التل)
+Isdūd (1948)|אסדוד (1948)|إسدود (1948)
+Tel Ashdod and the ruins of Isdūd|תל אשדוד וחורבות אסדוד|تل أشدود وأطلال إسدود
+Ashdod-Yam (Assyrian-era fortress)|אשדוד־ים (מבצר מן התקופה האשורית)|أشدود–يام (حصن من العهد الآشوري)
+Ashdod-Yam (harbour)|אשדוד־ים (נמל)|أشدود–يام (ميناء)
+Azotus Paralios (Azotus by the sea)|אזוטוס פרליוס (אזוטוס שעל הים)|أزوتوس باراليوس (أزوتوس على البحر)
+Mīnat al-Qalʿa (coastal fortress)|מינת אל־קלעה (מבצר חוף)|مينة القلعة (حصن ساحلي)
+Mīnat al-Qalʿa (ruin)|מינת אל־קלעה (חורבה)|مينة القلعة (خربة)
+Ashdod-Yam fortress (ruin)|מבצר אשדוד־ים (חורבה)|حصن أشدود–يام (خربة)
+# lod
+Tel Lod (Canaanite town)|תל לוד (עיר כנענית)|تل اللد (بلدة كنعانية)
+Tel Lod (mound)|תל לוד (התל)|تل اللد (التل)
+Lydda / Diospolis|לוד / דיוספוליס|اللد / ديوسبوليس
+Diospolis (Lydda)|דיוספוליס (לוד)|ديوسبوليس (اللد)
+Lydda / al-Ludd|לוד / א־לוד|اللد
+al-Ludd (market town)|א־לוד (עיר שוק)|اللد (بلدة سوق)
+Lydda (town)|לוד (עיר)|اللد (بلدة)
+Lydda (July 1948)|לוד (יולי 1948)|اللد (تموز/يوليو 1948)
+Jisr Jindās (Baybars' bridge)|ג׳סר ג׳נדאס (גשר ביברס)|جسر جنداس (جسر بيبرس)
+Lydda Airport|שדה התעופה לוד|مطار اللد
+Lydda Airport (taken)|שדה התעופה לוד (נכבש)|مطار اللد (أُخذ)
+Lod Airport (Ben Gurion Airport)|נמל התעופה לוד (נמל התעופה בן גוריון)|مطار اللد (مطار بن غوريون)
+# ramla
+The White Mosque (al-Jāmiʿ al-Abyaḍ)|המסגד הלבן (אל־ג׳אמע אל־אביד)|الجامع الأبيض
+The White Mosque (in Crusader hands)|המסגד הלבן (בידי הצלבנים)|الجامع الأبيض (في أيدي الصليبيين)
+The White Mosque and Tower|המסגד הלבן והמגדל|الجامع الأبيض والبرج
+The White Tower (ruins of the White Mosque)|המגדל הלבן (חורבות המסגד הלבן)|البرج الأبيض (أطلال الجامع الأبيض)
+The Pool of the Arches (Bīr al-ʿAnaziyya)|בריכת הקשתות (ביר אל־ענזייה)|بركة الأقواس (بئر العنزية)
+The Pool of the Arches|בריכת הקשתות|بركة الأقواس
+al-Ramla (capital of Filastin)|א־רמלה (בירת מחוז פלסטין)|الرملة (عاصمة جند فلسطين)
+Ramla (Crusader town)|רמלה (עיר צלבנית)|الرملة (بلدة صليبية)
+al-Ramla (Mamluk town)|א־רמלה (עיר ממלוכית)|الرملة (بلدة مملوكية)
+al-Ramla (country town)|א־רמלה (עיירה כפרית)|الرملة (بلدة ريفية)
+Ramla (district town)|רמלה (עיר מחוז)|الرملة (مركز قضاء)
+Ramla (July 1948)|רמלה (יולי 1948)|الرملة (تموز/يوليو 1948)
+# ramallah
+Rām Allāh (village of the Hebron endowment)|ראם אללה (כפר של הקדש חברון)|رام الله (قرية من وقف الخليل)
+Rām Allāh (village)|ראם אללה (כפר)|رام الله (قرية)
+Old town of Ramallah (Rām Allāh al-Taḥtā)|העיר הישנה של רמאללה (ראם אללה א־תחתא)|البلدة القديمة في رام الله (رام الله التحتا)
+Ramallah (Mandate town)|רמאללה (עיר בתקופת המנדט)|رام الله (بلدة في عهد الانتداب)
+Ramallah (Jordanian West Bank)|רמאללה (הגדה המערבית שבשלטון ירדן)|رام الله (الضفة الغربية تحت حكم الأردن)
+Ramallah (June 1967)|רמאללה (יוני 1967)|رام الله (حزيران/يونيو 1967)
+Ramallah (under Israeli military rule)|רמאללה (תחת ממשל צבאי ישראלי)|رام الله (تحت الحكم العسكري الإسرائيلي)
+Ramallah (al-Manara Square)|רמאללה (כיכר אל־מנארה)|رام الله (دوار المنارة)
+al-Amʿarī refugee camp (in al-Bireh)|מחנה הפליטים אל־אמערי (באל־בירה)|مخيم الأمعري للاجئين (في البيرة)
+British police fort (Tegart fort)|מצודת משטרה בריטית (מצודת טגארט)|حصن شرطة بريطاني (حصن تيغارت)
+The Muqāṭaʿa (government compound)|המוקאטעה (מתחם ממשלתי)|المقاطعة (مجمّع حكومي)
+The Muqāṭaʿa (Palestinian Authority headquarters)|המוקאטעה (מטה הרשות הפלסטינית)|المقاطعة (مقر السلطة الفلسطينية)
+# amman
+The Citadel hill (Bronze Age town)|גבעת המצודה (עיר מתקופת הברונזה)|تل القلعة (بلدة من العصر البرونزي)
+Rabbah (Ammonite capital)|רבה (בירת העמונים)|ربّة (عاصمة العمّونيين)
+Philadelphia (acropolis)|פילדלפיה (אקרופוליס)|فيلادلفيا (أكروبوليس)
+Philadelphia (acropolis, Temple of Hercules)|פילדלפיה (אקרופוליס, מקדש הרקולס)|فيلادلفيا (أكروبوليس، معبد هرقل)
+Philadelphia (Byzantine acropolis)|פילדלפיה (אקרופוליס ביזנטי)|فيلادلفيا (أكروبوليس بيزنطي)
+ʿAmmān (Umayyad palace)|עמאן (ארמון אומיי)|عمّان (قصر أموي)
+ʿAmmān (ruins on the Citadel)|עמאן (חורבות על המצודה)|عمّان (أطلال على القلعة)
+Amman Citadel (Jabal al-Qalʿa)|מצודת עמאן (ג׳בל אל־קלעה)|قلعة عمّان (جبل القلعة)
+Roman theatre of Philadelphia|התאטרון הרומי של פילדלפיה|المسرح الروماني في فيلادلفيا
+Roman theatre (ruin)|תאטרון רומי (חורבה)|مسرح روماني (خربة)
+The Roman theatre (downtown Amman)|התאטרון הרומי (מרכז עמאן)|المسرح الروماني (وسط عمّان)
+ʿAmmān (Circassian village)|עמאן (כפר צ׳רקסי)|عمّان (قرية شركسية)
+Amman (capital of the Emirate)|עמאן (בירת האמירות)|عمّان (عاصمة الإمارة)
+Amman (al-Balad, downtown)|עמאן (אל־בלד, מרכז העיר)|عمّان (البلد، وسط المدينة)
+Amman Airport building (Late Bronze)|המבנה בשדה התעופה של עמאן (תקופת הברונזה המאוחרת)|مبنى مطار عمّان (العصر البرونزي المتأخر)
+Amman Airport building (site)|המבנה בשדה התעופה של עמאן (האתר)|مبنى مطار عمّان (الموقع)
+al-Wiḥdāt refugee camp (Amman New Camp)|מחנה הפליטים אל־ויחדאת (המחנה החדש בעמאן)|مخيم الوحدات للاجئين (مخيم عمّان الجديد)
+# haifa
+Tel Shikmona (Tell es-Samak)|תל שקמונה (תל א־סמכ)|تل شكمونا (تل السمك)
+Tel Shikmona — Sycaminum? Porphyreon?|תל שקמונה — סיקמינום? פורפיריאון?|تل شكمونا — سيكامينوم؟ بورفيريون؟
+Tel Shikmona (ruin)|תל שקמונה (חורבה)|تل شكمونا (خربة)
+Ḥayfā (village, then walled town)|חיפא (כפר, ואחר כך עיר מוקפת חומה)|حيفا (قرية، ثم بلدة مسوّرة)
+Cayphas (taken by the Crusaders)|קאיפס (נכבשה בידי הצלבנים)|كايفاس (أخذها الصليبيون)
+Caiphas (Crusader port)|קאיפה (נמל צלבני)|كايفا (ميناء صليبي)
+Ḥayfā (destroyed by Baybars)|חיפא (נהרסה בידי ביברס)|حيفا (دمّرها بيبرس)
+Caiphas (Frankish again)|קאיפה (שוב בידי הפרנקים)|كايفا (فرنجية مجددًا)
+Ḥayfā (abandoned and torn down)|חיפא (ננטשה ונהרסה)|حيفا (هُجرت وهُدمت)
+Ḥayfā (village among ruins)|חיפא (כפר בין חורבות)|حيفا (قرية بين الأطلال)
+Ḥayfā al-ʿAtīqa (Old Haifa, ruin)|חיפא אל־עתיקה (חיפה העתיקה, חורבה)|حيفا العتيقة (حيفا القديمة، خربة)
+Ḥayfā (Zahir's walled town)|חיפא (עירו המוקפת חומה של ט׳אהר)|حيفا (بلدة ظاهر المسوّرة)
+Haifa (the lower city)|חיפה (העיר התחתית)|حيفا (المدينة السفلى)
+Haifa (April 1948)|חיפה (אפריל 1948)|حيفا (نيسان/أبريل 1948)
+Haifa (downtown)|חיפה (מרכז העיר)|حيفا (وسط المدينة)
+Wadi Nisnas|ואדי ניסנאס|وادي النسناس
+Shrine of the Báb|מקדש הבאב|ضريح الباب
+# eilat
+Tell el-Kheleifeh — Elath? Ezion-geber?|תל אל־ח׳ליפה — אילת? עציון גבר?|تل الخليفة — أيلة؟ عصيون جابر؟
+Tell el-Kheleifeh (Persian period)|תל אל־ח׳ליפה (התקופה הפרסית)|تل الخليفة (العصر الفارسي)
+Tell el-Kheleifeh (ruin)|תל אל־ח׳ליפה (חורבה)|تل الخليفة (خربة)
+Aila (Nabataean port)|אילה (נמל נבטי)|أيلا (ميناء نبطي)
+Aila (Roman and Byzantine port)|אילה (נמל רומי וביזנטי)|أيلا (ميناء روماني وبيزنطي)
+Aila (older town, ruin)|אילה (העיר הישנה יותר, חורבה)|أيلا (البلدة الأقدم، خربة)
+Ayla (walled town)|איילה (עיר מוקפת חומה)|أيلة (بلدة مسوّرة)
+Ayla (people flee)|איילה (התושבים בורחים)|أيلة (الأهالي يهربون)
+Ayla (ruin)|איילה (חורבה)|أيلة (خربة)
+ʿAqabat Ayla|עקבת איילה|عقبة أيلة
+ʿAqaba (Mamluk fort)|עקבה (מצודה ממלוכית)|العقبة (حصن مملوكي)
+Umm Rashrash (police post)|אום רשרש (עמדת משטרה)|أم الرشراش (مخفر شرطة)
+# jericho
+Jericho (Neolithic town and tower)|יריחו (יישוב ומגדל מן התקופה הנאוליתית)|أريحا (بلدة وبرج من العصر الحجري الحديث)
+Jericho (Canaanite walled city)|יריחו (עיר כנענית מוקפת חומה)|أريحا (مدينة كنعانية مسوّرة)
+Jericho (slight traces)|יריחו (שרידים מועטים)|أريحا (آثار قليلة)
+Jericho (Iron Age town)|יריחו (עיר מתקופת הברזל)|أريحا (بلدة من العصر الحديدي)
+Tell es-Sultan (ruin)|תל א־סולטאן (חורבה)|تل السلطان (خربة)
+Hasmonean winter palaces|ארמונות החורף החשמונאיים|القصور الشتوية الحشمونية
+Herod's winter palaces|ארמונות החורף של הורדוס|قصور هيرودس الشتوية
+Tulul Abu el-ʿAlayiq (ruin)|תולול אבו אל־עלאיק (חורבה)|تلول أبو العلايق (خربة)
+Jericho (Byzantine town)|יריחו (עיר ביזנטית)|أريحا (بلدة بيزنطية)
+Arīḥā (village in the oasis)|אריחא (כפר בנווה המדבר)|أريحا (قرية في الواحة)
+Jericho (Mandate town)|יריחו (עיר בתקופת המנדט)|أريحا (بلدة في عهد الانتداب)
+Jericho (Jordanian West Bank)|יריחו (הגדה המערבית שבשלטון ירדן)|أريحا (الضفة الغربية تحت حكم الأردن)
+Jericho (June 1967)|יריחו (יוני 1967)|أريحا (حزيران/يونيو 1967)
+Jericho (under Israeli military rule)|יריחו (תחת ממשל צבאי ישראלי)|أريحا (تحت الحكم العسكري الإسرائيلي)
+Jericho (Arīḥā)|יריחו (אריחא)|أريحا
+Khirbat al-Mafjar (Hisham's palace)|ח׳רבת אל־מפג׳ר (ארמון הישאם)|خربة المفجر (قصر هشام)
+Hisham's palace (ruin)|ארמון הישאם (חורבה)|قصر هشام (خربة)
+ʿAqabat Jabr refugee camp|מחנה הפליטים עקבת ג׳בר|مخيم عقبة جبر للاجئين
+ʿAqabat Jabr (June 1967)|עקבת ג׳בר (יוני 1967)|عقبة جبر (حزيران/يونيو 1967)
+ʿEin as-Sultan refugee camp|מחנה הפליטים עין א־סולטאן|مخيم عين السلطان للاجئين
+ʿEin as-Sultan (June 1967)|עין א־סולטאן (יוני 1967)|عين السلطان (حزيران/يونيو 1967)
+# modiin
+Umm el-ʿUmdan — Modiʿin? (Hasmonean-period village)|אום אל־עומדאן — מודיעין? (כפר מן התקופה החשמונאית)|أم العمدان — موديعين؟ (قرية من العهد الحشموني)
+Umm el-ʿUmdan (Jewish village)|אום אל־עומדאן (כפר יהודי)|أم العمدان (قرية يهودية)
+Umm el-ʿUmdan (ruin)|אום אל־עומדאן (חורבה)|أم العمدان (خربة)
+al-Midya — Modiʿin?|אל־מידיה — מודיעין?|المدية — موديعين؟
+al-Midya (village)|אל־מידיה (כפר)|المدية (قرية)
+‘Tombs of the Maccabees’ (Horbat Ha-Gardi)|״קברות המכבים״ (חורבת הגרדי)|«قبور المكابيين» (خربة هغاردي)
+Barfīliya برفيلية|ברפיליה برفيلية|برفيلية
+Barfīliya (emptied, July 1948)|ברפיליה (התרוקן מתושביו, יולי 1948)|برفيلية (خلت من أهلها، تموز/يوليو 1948)
+Barfīliya (emptied village)|ברפיליה (כפר שהתרוקן מתושביו)|برفيلية (قرية خلت من أهلها)
+al-Burj البرج|אל־בורג׳ البرج|البرج
+al-Burj (emptied, July 1948)|אל־בורג׳ (התרוקן מתושביו, יולי 1948)|البرج (خلا من أهله، تموز/يوليو 1948)
+al-Burj (emptied village)|אל־בורג׳ (כפר שהתרוקן מתושביו)|البرج (قرية خلت من أهلها)
+Bīr Maʿīn بئر ماعين|ביר מעין بئر ماعين|بئر ماعين
+Bīr Maʿīn (emptied, July 1948)|ביר מעין (התרוקן מתושביו, יולי 1948)|بئر ماعين (خلت من أهلها، تموز/يوليو 1948)
+Bīr Maʿīn (emptied village)|ביר מעין (כפר שהתרוקן מתושביו)|بئر ماعين (قرية خلت من أهلها)
+Reʿut (on the site of Bīr Maʿīn)|רעות (באתר ביר מעין)|ريعوت (في موقع بئر ماعين)
+Kharrūba خروبة|ח׳רובה خروبة|خروبة
+Kharrūba (emptied, July 1948)|ח׳רובה (התרוקן מתושביו, יולי 1948)|خروبة (خلت من أهلها، تموز/يوليو 1948)
+Kharrūba (emptied village)|ח׳רובה (כפר שהתרוקן מתושביו)|خروبة (قرية خلت من أهلها)
+al-Kunayyisa الكنيسة|אל־כוניסה الكنيسة|الكنيسة
+al-Kunayyisa (emptied, July 1948)|אל־כוניסה (התרוקן מתושביו, יולי 1948)|الكنيسة (خلت من أهلها، تموز/يوليو 1948)
+al-Kunayyisa (emptied village)|אל־כוניסה (כפר שהתרוקן מתושביו)|الكنيسة (قرية خلت من أهلها)
+Khirbat al-Buwayra خربة البويرة|ח׳רבת אל־בוירה خربة البويرة|خربة البويرة
+Khirbat al-Buwayra (emptied, July 1948)|ח׳רבת אל־בוירה (התרוקן מתושביו, יולי 1948)|خربة البويرة (خلت من أهلها، تموز/يوليو 1948)
+Khirbat al-Buwayra (emptied village)|ח׳רבת אל־בוירה (כפר שהתרוקן מתושביו)|خربة البويرة (قرية خلت من أهلها)
+Bayt Shannā بيت شنة|בית שנא بيت شنة|بيت شنة
+Bayt Shannā (emptied, July 1948)|בית שנא (התרוקן מתושביו, יולי 1948)|بيت شنة (خلت من أهلها، تموز/يوليو 1948)
+Bayt Shannā (emptied village)|בית שנא (כפר שהתרוקן מתושביו)|بيت شنة (قرية خلت من أهلها)
+ʿAjanjūl عجنجول|עג׳נג׳ול عجنجول|عجنجول
+ʿAjanjūl (emptied, July 1948)|עג׳נג׳ול (התרוקן מתושביו, יולי 1948)|عجنجول (خلت من أهلها، تموز/يوليو 1948)
+ʿAjanjūl (ruin)|עג׳נג׳ול (חורבה)|عجنجول (خربة)
+ʿInnāba عنابة|ענאבה عنابة|عنابة
+ʿInnāba (emptied, July 1948)|ענאבה (התרוקן מתושביו, יולי 1948)|عنابة (خلت من أهلها، تموز/يوليو 1948)
+ʿInnāba (emptied village)|ענאבה (כפר שהתרוקן מתושביו)|عنابة (قرية خلت من أهلها)
+Modiʿin-Maccabim-Reʿut|מודיעין־מכבים־רעות|موديعين–مكابيم–ريعوت
+# daliyat
+Dāliya (Druze village)|דאליה (כפר דרוזי)|دالية (قرية درزية)
+Dāliya (one of two villages left)|דאליה (אחד משני כפרים שנותרו)|دالية (واحدة من قريتين بقيتا)
+ed-Dāliya (emptied, then resettled)|א־דאליה (התרוקן, ואחר כך יושב מחדש)|الدالية (خلت ثم سُكنت من جديد)
+Dâliet el-Kirmil (Druze village)|דאליית אל־כרמל (כפר דרוזי)|دالية الكرمل (قرية درزية)
+Oliphant's house|ביתו של אוליפנט|بيت أوليفانت
+Oliphant House (Druze memorial)|בית אוליפנט (אתר זיכרון דרוזי)|بيت أوليفانت (نصب تذكاري درزي)
+al-Muḥraqa (Carmelite monastery)|אל־מוחרקה (מנזר כרמליתי)|المحرقة (دير كرملي)
+# abu-ghosh
+Kiryat Yeʿarim (Deir el-ʿAzar)|קריית יערים (דיר אל־עזר)|قرية يعاريم (دير العازر)
+Church at the Ark's traditional place|כנסייה במקום הארון לפי המסורת|كنيسة في موضع التابوت بحسب التقليد
+Deir el-ʿAzar (ruin)|דיר אל־עזר (חורבה)|دير العازر (خربة)
+Our Lady of the Ark of the Covenant|גבירתנו של ארון הברית|سيدة تابوت العهد
+Roman post at the spring|מוצב רומי ליד המעיין|موقع روماني عند النبع
+Qaryat al-ʿInab (spring and khan)|קרית אל־ענב (מעיין וח׳אן)|قرية العنب (نبع وخان)
+Crusader church (‘Emmaus’)|כנסייה צלבנית (״אמאוס״)|كنيسة صليبية («إماوس»)
+Qaryat al-ʿInab / Abu Ghosh (village)|קרית אל־ענב / אבו גוש (כפר)|قرية العنب / أبو غوش (قرية)
+Abu Ghosh (1948–1950)|אבו גוש (1948–1950)|أبو غوش (1948–1950)
+Abu Ghosh (village)|אבו גוש (כפר)|أبو غوش (قرية)
+# rahat
+Early village and mosque|כפר קדום ומסגד|قرية قديمة ومسجد
+Early village (ruin)|כפר קדום (חורבה)|قرية قديمة (خربة)
+Bedouin land north of Beersheba|אדמת בדואים מצפון לבאר שבע|أرض البدو شمالي بئر السبع
+# hazor
+Upper mound (Early Bronze town)|התל העליון (עיר מתקופת הברונזה הקדומה)|التل العلوي (بلدة من العصر البرونزي المبكر)
+Upper city (acropolis)|העיר העליונה (אקרופוליס)|المدينة العليا (أكروبوليس)
+Upper mound (small settlement)|התל העליון (יישוב קטן)|التل العلوي (موقع سكن صغير)
+Fort on the mound|מצודה על התל|حصن على التل
+Tel Hazor (Tell el-Qedah)|תל חצור (תל אל־קדח)|تل حاصور (تل القدح)
+Lower city|העיר התחתונה|المدينة السفلى
+Lower city (ruin)|העיר התחתונה (חורבה)|المدينة السفلى (خربة)
+Ayyelet HaShahar|איילת השחר|أييليت هشاحر
+Hatzor HaGlilit|חצור הגלילית|حتسور هجليليت
+# caesarea
+Harbour Sebastos and temple platform|נמל סבסטוס ובמת המקדש|ميناء سيباستوس ومنصة المعبد
+Walled town (Qayṣariyya)|עיר מוקפת חומה (קיסריה (בערבית))|بلدة مسوّرة (قيسارية)
+Ruined town|עיר חרבה|بلدة خربة
+Qisarya (village)|קיסאריה (כפר)|قيسارية (قرية)
+Qisarya (1948)|קיסאריה (1948)|قيسارية (1948)
+Caesarea harbour (national park)|נמל קיסריה (גן לאומי)|ميناء قيسارية (متنزه وطني)
+Theatre and palace on the sea|תאטרון וארמון על הים|مسرح وقصر على البحر
+Theatre (ruin)|תאטרון (חורבה)|مسرح (خربة)
+High-level aqueduct|אמת המים הגבוהה|قناة المياه العليا
+Aqueduct (ruin)|אמת מים (חורבה)|قناة مياه (خربة)
+Sdot Yam|שדות ים|سدوت يام
+Caesarea (town)|קיסריה (עיר)|قيسارية (بلدة)
+# safed
+Hilltop village|כפר על ראש הגבעה|قرية على قمة التل
+Templar castle|מבצר הטמפלרים|قلعة فرسان الهيكل
+Mamluk citadel|מצודה ממלוכית|قلعة مملوكية
+Citadel (ruin)|מצודה (חורבה)|القلعة (خربة)
+Jewish quarter|הרובע היהודי|الحي اليهودي
+Old Jewish quarter|הרובע היהודי העתיק|الحي اليهودي القديم
+Red Mosque (al-Jāmiʿ al-Aḥmar)|המסגד האדום (אל־ג׳אמע אל־אחמר)|الجامع الأحمر
+Red Mosque (closed)|המסגד האדום (סגור)|الجامع الأحمر (مغلق)
+Arab quarters|השכונות הערביות|الأحياء العربية
+Arab quarters (1948)|השכונות הערביות (1948)|الأحياء العربية (1948)
+Artists' quarter|רובע האמנים|حي الفنانين
+# tel-aviv
+Tell Qasile (Philistine town)|תל קסילה (עיר פלשתית)|تل القصيلة (بلدة فلستية)
+Tell Qasile (later settlements)|תל קסילה (יישובים מאוחרים)|تل القصيلة (مواقع سكن لاحقة)
+Tell Qasile (mound)|תל קסילה (התל)|تل القصيلة (التل)
+Tel Qasile (Eretz Israel Museum)|תל קסילה (מוזאון ארץ ישראל)|تل القصيلة (متحف أرض إسرائيل)
+Tel Aviv (1917)|תל אביב (1917)|تل أبيب (1917)
+Rothschild Boulevard|שדרות רוטשילד|جادة روتشيلد
+Neve Tzedek|נווה צדק|نيفيه تسيدك
+Tel Aviv port|נמל תל אביב|ميناء تل أبيب
+al-Shaykh Muwannis (village)|א־שייח׳ מוניס (כפר)|الشيخ مونس (قرية)
+al-Shaykh Muwannis (1948)|א־שייח׳ מוניס (1948)|الشيخ مونس (1948)
+Tel Aviv University / Ramat Aviv|אוניברסיטת תל אביב / רמת אביב|جامعة تل أبيب / رمات أفيف
+Summayl (village)|סומייל (כפר)|صميل (قرية)
+Summayl (1948)|סומייל (1948)|صميل (1948)
+Summayl (city quarter)|סומייל (שכונה בעיר)|صميل (حي في المدينة)
+Salama (village)|סלמה (כפר)|سلمة (قرية)
+Salama (1948)|סלמה (1948)|سلمة (1948)
+Kfar Shalem / Yad Eliyahu|כפר שלם / יד אליהו|كفار شاليم / ياد إلياهو
+al-Jammasin al-Gharbi (village)|אל־ג׳מאסין אל־ע׳רבי (כפר)|الجماسين الغربي (قرية)
+al-Jammasin al-Gharbi (1948)|אל־ג׳מאסין אל־ע׳רבי (1948)|الجماسين الغربي (1948)
+Bavli / Givʿat Amal|בבלי / גבעת עמל|بافلي / غفعات عمال
+al-Jammasin al-Sharqi (village)|אל־ג׳מאסין א־שרקי (כפר)|الجماسين الشرقي (قرية)
+al-Jammasin al-Sharqi (1948)|אל־ג׳מאסין א־שרקי (1948)|الجماسين الشرقي (1948)
+East of the Ayalon|ממזרח לאיילון|شرقي أيالون
+# lifta
+The spring (ʿAyn Lifta / Mei Neftoah)|המעיין (עין ליפתא / מי נפתוח)|النبع (عين لفتا / مي نفتوح)
+Lifta (village)|ליפתא (כפר)|لفتا (قرية)
+Lifta (1947–48)|ליפתא (1947–48)|لفتا (1947–48)
+Lifta (empty houses)|ליפתא (בתים ריקים)|لفتا (بيوت خالية)
+# lachish
+Canaanite Lachish|לכיש הכנענית|لخيش الكنعانية
+Mound (abandoned)|התל (נטוש)|التل (مهجور)
+Lachish of Judah|לכיש של יהודה|لخيش يهوذا
+Persian residency|ארמון המושל הפרסי|مقر الحاكم الفارسي
+Tel Lachish (Tell ed-Duweir)|תל לכיש (תל א־דוויר)|تل لخيش (تل الدوير، تل الدوير)
+Assyrian siege ramp|סוללת המצור האשורית|منحدر الحصار الآشوري
+Assyrian siege ramp (remains)|סוללת המצור האשורית (שרידים)|منحدر الحصار الآشوري (بقايا)
+al-Qubayba (village)|אל־קוביבה (כפר)|القبيبة (قرية)
+al-Qubayba (1948)|אל־קוביבה (1948)|القبيبة (1948)
+al-Qubayba (site)|אל־קוביבה (האתר)|القبيبة (الموقع)
+# sepphoris
+Upper city|העיר העליונה|المدينة العليا
+Hilltop (village)|ראש הגבעה (כפר)|قمة التل (قرية)
+Crusader tower / citadel|מגדל צלבני / מצודה|برج صليبي / قلعة
+Ṣaffūriyya (village)|צפוריה (כפר)|صفورية (قرية)
+Ṣaffūriyya (1948–49)|צפוריה (1948–49)|صفورية (1948–49)
+Ṣaffūriyya (site)|צפוריה (האתר)|صفورية (الموقع)
+Springs of Sepphoris|מעיינות ציפורי|ينابيع صفورية
+Tzippori (moshav)|ציפורי (מושב)|تسيبوري (موشاف)
+# nazareth
+Village houses and caves|בתי כפר ומערות|بيوت قرية وكهوف
+Church of the Annunciation|כנסיית הבשורה|كنيسة البشارة
+Church of the Annunciation (ruin)|כנסיית הבשורה (חורבה)|كنيسة البشارة (خربة)
+Basilica of the Annunciation|בזיליקת הבשורה|بازيليك البشارة
+Mary's Well / St Gabriel|מעיין מרים / גבריאל הקדוש|عين مريم / القديس جبرائيل
+White Mosque|המסגד הלבן|الجامع الأبيض
+Nazareth Illit / Nof HaGalil|נצרת עילית / נוף הגליל|نتسيرت عيليت / نوف هجليل
+# tyre
+Island city|עיר על אי|مدينة على جزيرة
+Tyre (peninsula city)|צור (עיר על חצי אי)|صور (مدينة على شبه جزيرة)
+Ṣūr (old town)|צור (העיר הישנה)|صور (البلدة القديمة)
+Necropolis, arch and hippodrome (al-Bass)|בית קברות, קשת והיפודרום (אל־בס)|مدافن وقوس وميدان سباق (البص)
+al-Bass (ruins)|אל־בס (חורבות)|البص (أطلال)
+Rashidieh refugee camp|מחנה הפליטים ראשידייה|مخيم الرشيدية للاجئين
+# damascus
+The walled city|העיר המוקפת חומה|المدينة المسوّرة
+Temple of Hadad|מקדש הדד|معبد حدد
+Temple of Jupiter, then church of St John|מקדש יופיטר, ואחר כך כנסיית יוחנן הקדוש|معبد جوبيتر، ثم كنيسة القديس يوحنا
+Umayyad Mosque|המסגד האומיי|الجامع الأموي
+Straight Street and Bab Sharqi|הרחוב הישר ובאב שרקי|الشارع المستقيم وباب شرقي
+Jewish quarter (Harat al-Yahud)|הרובע היהודי (חארת אל־יהוד)|الحي اليهودي (حارة اليهود)
+# sidon
+Sidon (old city)|צידון (העיר העתיקה)|صيدا (البلدة القديمة)
+Ṣaydā (old city)|צידא (העיר העתיקה)|صيدا (البلدة القديمة)
+Sea Castle|מבצר הים|قلعة صيدا البحرية
+Temple of Eshmun|מקדש אשמון|معبد أشمون
+Temple of Eshmun (ruins)|מקדש אשמון (חורבות)|معبد أشمون (أطلال)
+Khan al-Franj|ח׳אן אל־פרנג׳|خان الإفرنج
+ʿAyn al-Ḥilwa refugee camp|מחנה הפליטים עין אל־חילווה|مخيم عين الحلوة للاجئين
+# beirut
+Bronze and Iron Age town|עיר מתקופות הברונזה והברזל|بلدة من العصرين البرونزي والحديدي
+Site of the early town|אתר העיר הקדומה|موقع البلدة القديمة الأولى
+Bayrūt (walled town)|ביירות (עיר מוקפת חומה)|بيروت (بلدة مسوّرة)
+Beirut city centre|מרכז ביירות|وسط بيروت
+Cathedral of St John|קתדרלת יוחנן הקדוש|كاتدرائية القديس يوحنا
+Great ʿUmarī Mosque|המסגד העומרי הגדול|الجامع العمري الكبير
+Wadi Abu Jamil (Jewish quarter)|ואדי אבו ג׳מיל (הרובע היהודי)|وادي أبو جميل (الحي اليهودي)
+Shatila refugee camp|מחנה הפליטים שתילא|مخيم شاتيلا للاجئين
+# dor
+Dor (the town on the mound)|דור (העיר שעל התל)|دور (البلدة على التل)
+Tel Dor (largely abandoned)|תל דור (נטוש ברובו)|تل دور (مهجور في معظمه)
+Merle (Crusader fort)|מרל (מצודה צלבנית)|ميرل (حصن صليبي)
+Tel Dor (ruins)|תל דור (חורבות)|تل دور (أطلال)
+Byzantine church|כנסייה ביזנטית|كنيسة بيزنطية
+Byzantine church (ruins)|כנסייה ביזנטית (חורבות)|كنيسة بيزنطية (أطلال)
+Site of al-Ṭanṭūra|אתר טנטורה|موقع الطنطورة
+# petra
+Umm el-Biyara (Edomite settlement)|אום אל־ביארה (יישוב אדומי)|أم البيارة (موقع سكن أدومي)
+Raqmu / Petra|רקמו / פטרה|رقمو / البتراء
+Petra (ruins)|פטרה (חורבות)|البتراء (أطلال)
+al-Khazna (the ‘Treasury’)|אל־ח׳זנה (״האוצר״)|الخزنة («الخزنة»)
+al-Wuʿayra (Crusader fort)|אל־ועיירה (מצודה צלבנית)|الوعيرة (حصن صليبي)
+al-Wuʿayra (ruins)|אל־ועיירה (חורבות)|الوعيرة (أطلال)
+ʿAyn Mūsā (Moses' spring)|עין מוסא (מעיין משה)|عين موسى (نبع موسى)
+# kadesh
+ʿAyn el-Qudeirat — Kadesh-barnea?|עין אל־קודיראת — קדש ברנע?|عين القديرات — قادش برنيع؟
+Tell el-Qudeirat fortress — Kadesh-barnea?|מצודת תל אל־קודיראת — קדש ברנע?|حصن تل القديرات — قادش برنيع؟
+Tell el-Qudeirat (ruin) — Kadesh-barnea?|תל אל־קודיראת (חורבה) — קדש ברנע?|تل القديرات (خربة) — قادش برنيع؟
+ʿAyn Qadeis — Kadesh-barnea?|עין קדיס — קדש ברנע?|عين قديس — قادش برنيع؟
+# kadesh-zin
+ʿAyn Mūsā — Kadesh? · contested|עין מוסא — קדש? · שנוי במחלוקת|عين موسى — قادش؟ · موضع خلاف
+Ḥai — Beer-lahai-roi? · contested|חי — באר לחי רואי? · שנוי במחלוקת|حيّ — بئر لحي رئي؟ · موضع خلاف
+# timna
+Hathor shrine at the pillars|מקדש חתחור ליד העמודים|معبد حتحور عند الأعمدة
+The pillars and the shrine (ruin)|העמודים והמקדש (חורבה)|الأعمدة والمعبد (خربة)
+‘Slaves' Hill’ smelting camp|מחנה ההתכה ״גבעת העבדים״|معسكر الصهر «تل العبيد»
+‘Slaves' Hill’ (ruin)|״גבעת העבדים״ (חורבה)|«تل العبيد» (خربة)
+Site 30 smelting camp|מחנה ההתכה באתר 30|معسكر الصهر في الموقع 30
+Site 30 (ruin)|אתר 30 (חורבה)|الموقع 30 (خربة)
+Early mines|מכרות קדומים|مناجم قديمة
+# susya
+Susya (ancient town and synagogue)|סוסיא (עיירה עתיקה ובית כנסת)|سوسيا (بلدة قديمة وكنيس)
+Sussia / Khirbet Susya (ruin)|סוסיא / ח׳רבת סוסיא (חורבה)|سوسيا / خربة سوسيا (أطلال)
+Khirbet Susiya (cave village among the ruins)|ח׳רבת סוסיא (כפר מערות בין החורבות)|خربة سوسيا (قرية كهوف بين الأطلال)
+Khirbet Susya (1986)|ח׳רבת סוסיא (1986)|خربة سوسيا (1986)
+Susya archaeological park|הפארק הארכאולוגי סוסיא|متنزه سوسيا الأثري
+Susiya (Palestinian village)|סוסיא (כפר פלסטיני)|سوسيا (قرية فلسطينية)
+Susya (Israeli settlement)|סוסיא (התנחלות ישראלית)|سوسيا (مستوطنة إسرائيلية)
+# herodium
+Herodium (fortress-palace)|הרודיון (מבצר־ארמון)|هيروديون (حصن وقصر)
+Herodium (Byzantine chapel)|הרודיון (קפלה ביזנטית)|هيروديون (مصلى بيزنطي)
+Jabal al-Fureidis (ruin)|ג׳בל אל־פוריידיס (חורבה)|جبل الفريديس (خربة)
+Herodium National Park|גן לאומי הרודיון|متنزه هيروديون الوطني
+Herodium mausoleum — Herod's tomb? (contested)|המאוזולאום בהרודיון — קבר הורדוס? (שנוי במחלוקת)|ضريح هيروديون — قبر هيرودس؟ (موضع خلاف)
+Lower Herodium (palace and pool)|הרודיון תחתית (ארמון ובריכה)|هيروديون السفلى (قصر وبركة)
+Lower Herodium (Byzantine village)|הרודיון תחתית (כפר ביזנטי)|هيروديون السفلى (قرية بيزنطية)
+Lower Herodium (ruin)|הרודיון תחתית (חורבה)|هيروديون السفلى (خربة)
+# tel-el-ful
+Tell el-Ful — Gibeah? (Iron Age fort; contested)|תל אל־פול — גבעה? (מצודה מתקופת הברזל; שנוי במחלוקת)|تل الفول — جبعة؟ (حصن من العصر الحديدي؛ موضع خلاف)
+Tell el-Ful (village)|תל אל־פול (כפר)|تل الفول (قرية)
+Tell el-Ful (village and fort)|תל אל־פול (כפר ומצודה)|تل الفول (قرية وحصن)
+Tell el-Ful (excavated hill)|תל אל־פול (גבעה שנחפרה)|تل الفول (تل منقَّب)
+King Hussein's unfinished palace|ארמונו הבלתי גמור של המלך חוסיין|قصر الملك حسين غير المكتمل
+# sde-boker
+Oboda (Avdat), Nabataean road station|עבודה (עבדת), תחנת דרכים נבטית|عبودا (عبدة)، محطة طريق نبطية
+Oboda (Avdat), Byzantine town|עבודה (עבדת), עיר ביזנטית|عبودا (عبدة)، بلدة بيزنطية
+ʿAbda (ruin)|עבדה (חורבה)|عبدة (خربة)
+Avdat National Park|גן לאומי עבדת|متنزه عبدة الوطني
+Kibbutz Sde Boker|הקיבוץ שדה בוקר|كيبوتس سديه بوكير
+Ben-Gurion's hut|הצריף של בן־גוריון|كوخ بن غوريون
+Ben-Gurion's Desert Home (museum)|צריף בן־גוריון (מוזאון)|بيت بن غوريون في الصحراء (متحف)
+Graves of David and Paula Ben-Gurion|קברי דוד ופולה בן־גוריון|قبرا دافيد وبولا بن غوريون
+# majdal-shams
+The football field (memorial)|מגרש הכדורגל (אתר זיכרון)|ملعب كرة القدم (نصب تذكاري)
+Majdal Shams (village)|מג׳דל שמס (כפר)|مجدل شمس (قرية)
+Majdal Shams (Syrian village)|מג׳דל שמס (כפר סורי)|مجدل شمس (قرية سورية)
+# yamit
+Rafah approaches (Bedouin lands)|פתחת רפיח (אדמות בדואיות)|مشارف رفح (أراضي البدو)
+Rafah approaches (1972)|פתחת רפיח (1972)|مشارف رفح (1972)
+Yamit (1982)|ימית (1982)|ياميت (1982)
+Yamit (ruins)|ימית (חורבות)|ياميت (أطلال)
+# sharm
+Sharm el-Sheikh (bay)|שארם א־שייח׳ (המפרץ)|شرم الشيخ (الخليج)
+Ofira (1982)|אופירה (1982)|أوفيرا (1982)
+Sharm el-Sheikh (old town)|שארם א־שייח׳ (העיר הישנה)|شرم الشيخ (البلدة القديمة)
+Ras Nasrani (Egyptian guns)|ראס נסראני (תותחים מצריים)|رأس نصراني (مدافع مصرية)
+Naʿama Bay (Israeli resort)|מפרץ נעמה (אתר נופש ישראלי)|خليج نعمة (منتجع إسرائيلي)
+Naama Bay|מפרץ נעמה|خليج نعمة
+# mizpah
+Tell en-Nasbeh (village)|תל א־נצבה (כפר)|تل النصبة (قرية)
+Tell en-Nasbeh — Mizpah?|תל א־נצבה — מצפה?|تل النصبة — المصفاة؟
+Tell en-Nasbeh (small settlement, then ruin)|תל א־נצבה (יישוב קטן, ואחר כך חורבה)|تل النصبة (موقع سكن صغير، ثم خربة)
+Nebi Samwil — Mizpah?|נבי סמואל — מצפה?|النبي صموئيل — المصفاة؟
+# nebi-samwil
+Nebi Samwil — Mizpah? (Iron Age)|נבי סמואל — מצפה? (תקופת הברזל)|النبي صموئيل — المصفاة؟ (العصر الحديدي)
+Nebi Samwil (stamped jars)|נבי סמואל (קנקנים עם טביעות חותם)|النبي صموئيل (جرار مختومة)
+Nebi Samwil (village)|נבי סמואל (כפר)|النبي صموئيل (قرية)
+Nebi Samwil (resettled)|נבי סמואל (יושב מחדש)|النبي صموئيل (سُكن من جديد)
+Tomb of Samuel (tradition)|קבר שמואל (מסורת)|قبر صموئيل (تقليد)
+Montjoie, abbey of Saint Samuel|מונז׳ואה, מנזר שמואל הקדוש|مونجوا، دير القديس صموئيل
+al-Nabi Samwil (mosque and village)|א־נבי סמוויל (מסגד וכפר)|النبي صموئيل (مسجد وقرية)
+Nebi Samwil (mosque, tomb, park)|נבי סמואל (מסגד, קבר, גן)|النبي صموئيل (مسجد وضريح ومتنزه)
+al-Nabi Samwil (village today)|א־נבי סמוויל (הכפר היום)|النبي صموئيل (القرية اليوم)
+# mitzpe-ramon
+Mahmal ascent (Incense Road)|מעלה מחמל (דרך הבשמים)|عقبة محمل (طريق البخور)
+Mahmal ascent (ancient road)|מעלה מחמל (דרך עתיקה)|عقبة محمل (طريق قديم)
+Road-workers' camp|מחנה פועלי הכביש|معسكر عمال الطريق
+# mukhmas
+Kh. el-Hara el-Fauqa|ח׳רבת אל־חארה אל־פוקא|خربة الحارة الفوقا
+Kh. el-Hara el-Fauqa (ruin)|ח׳רבת אל־חארה אל־פוקא (חורבה)|خربة الحارة الفوقا (أطلال)
+Kh. ed-Dawwara|ח׳רבת א־דווארה|خربة الدوارة
+Kh. ed-Dawwara (ruin)|ח׳רבת א־דווארה (חורבה)|خربة الدوارة (أطلال)
+The pass of Mikhmas (Wadi es-Suweinit)|מעבר מכמש (ואדי א־סווינית)|معبر مخماس (وادي السوينيط)
+Maʿale Mikhmas|מעלה מכמש|معاليه مخماس
+# gibeon
+Givon HaHadasha|גבעון החדשה|غفعون هحداشاه
+# gilboa
+Jezreel|יזרעאל|يزرعيل
+Zarʿīn|זרעין|زرعين
+Zarʿīn (emptied 1948)|זרעין (התרוקן מתושביו 1948)|زرعين (خلت من أهلها 1948)
+ʿAyn Jālūt — Spring of Harod? (by tradition)|עין ג׳אלות — מעיין חרוד? (לפי המסורת)|عين جالوت — عين حرود؟ (بحسب التقليد)
+Maʿayan Harod|מעיין חרוד|معيان حارود
+Nūris|נוריס|نورس
+Nūris (emptied 1948)|נוריס (התרוקן מתושביו 1948)|نورس (خلت من أهلها 1948)
+Ṣandala|סנדלה|صندلة
+Faqqūʿa|פקועה|فقوعة
+Jalbūn|ג׳לבון|جلبون
+Maʿale Gilboa|מעלה גלבוע|معاليه جلبوع
+Meirav|מירב|ميراف
+# tabor
+Mount Tabor (summit)|הר תבור (הפסגה)|جبل الطور (القمة)
+Itabyrion (summit fort)|איטביריון (מבצר על הפסגה)|إيتابيريون (حصن على القمة)
+Mount Tabor — Mount of the Transfiguration? (churches)|הר תבור — הר ההשתנות? (כנסיות)|جبل الطور — جبل التجلي؟ (كنائس)
+Mount Tabor (ruins and monasteries)|הר תבור (חורבות ומנזרים)|جبل الطور (أطلال وأديرة)
+Basilica of the Transfiguration|בזיליקת ההשתנות|بازيليك التجلي
+Daburiyya — Daberath?|דבוריה — דברת?|دبورية — دبرة؟
+Daburiyya|דבוריה|دبورية
+Shibli (ʿArab al-Shibli)|שיבלי (ערב א־שיבלי)|الشبلي (عرب الشبلي)
+Kfar Tavor (Mesḥa)|כפר תבור (מסחה)|كفار تافور (مسحة)
+# tel-rehov
+Tel Rehov (Tell es-Sarem)|תל רחוב (תל א־צארם)|تل رحوف (تل الصارم)
+Tel Rehov (mound)|תל רחוב (התל)|تل رحوف (التل)
+Rehob (Khirbet Farwāna)|רחוב (ח׳רבת פרוואנה)|رحوب (خربة فروانة)
+Ḥorvat Parwa (Farwāna, ruins)|חורבת פרווה (פרוואנה, חורבות)|حورفات بارفا (فروانة، أطلال)
+Moshav Rehov|המושב רחוב|موشاف رحوف
+Sde Eliyahu|שדה אליהו|سديه إلياهو
+# zikhron
+Zammārīn (village)|זמארין (כפר)|زمّارين (قرية)
+Zammarin (the new colony)|זמארין (המושבה החדשה)|زمّارين (المستعمرة الجديدة)
+Aaronsohn house (NILI)|בית אהרנסון (ניל״י)|بيت آرونسون (نيلي)
+Ramat HaNadiv|רמת הנדיב|رمات هناديف
+Ṣabbārīn|סבארין|صبّارين
+Ṣabbārīn (emptied 1948)|סבארין (התרוקן מתושביו 1948)|صبّارين (خلت من أهلها 1948)
+Umm al-Zīnāt|אום א־זינאת|أم الزينات
+Umm al-Zīnāt (emptied 1948)|אום א־זינאת (התרוקן מתושביו 1948)|أم الزينات (خلت من أهلها 1948)
+# petah-tikva
+Mulabbis (village)|מולאבס (כפר)|ملبّس (قرية)
+Petah Tikva (colony)|פתח תקווה (מושבה)|بيتح تكفا (مستعمرة)
+Yarkon springs (Raʾs al-ʿAyn)|מקורות הירקון (ראס אל־עין)|ينابيع العوجا (اليركون، رأس العين)
+Fajja|פג׳ה|فجّة
+Fajja (emptied 1948)|פג׳ה (התרוקן מתושביו 1948)|فجّة (خلت من أهلها 1948)
+# beit-shemesh
+Beth-Shemesh (Tel Beit Shemesh)|בית שמש (תל בית שמש)|بيت شمس (تل بيت شيمش)
+Tel Beit Shemesh|תל בית שמש|تل بيت شيمش
+Tel Beit Shemesh (monastery)|תל בית שמש (מנזר)|تل بيت شيمش (دير)
+ʿAyn Shams (village by the tel)|עין שמס (כפר ליד התל)|عين شمس (قرية بجانب التل)
+Tel Beit Shemesh (excavated mound)|תל בית שמש (תל שנחפר)|تل بيت شيمش (تل منقَّب)
+Dayr Abān|דיר אבאן|دير آبان
+Dayr Abān (emptied 1948)|דיר אבאן (התרוקן מתושביו 1948)|دير آبان (خلت من أهلها 1948)
+Beit Shemesh (town)|בית שמש (עיר)|بيت شيمش (بلدة)
+# qumran
+Abandoned ruin|חורבה נטושה|خربة مهجورة
+Qumran settlement|היישוב בקומראן|موقع السكن في قمران
+Qumran (Roman post)|קומראן (מוצב רומי)|قمران (موقع روماني)
+Khirbet Qumran (ruin)|ח׳רבת קומראן (חורבה)|خربة قمران (أطلال)
+Qumran (excavated site)|קומראן (אתר שנחפר)|قمران (موقع منقَّب)
+Cave 4|מערה 4|الكهف 4
+Cave 1|מערה 1|الكهف 1
+# baqa
+Bāqa al-Gharbiyya|באקה אל־ע׳רבייה|باقة الغربية
+Baqa al-Gharbiyye (Israel)|באקה אל־ע׳רבייה (ישראל)|باقة الغربية (إسرائيل)
+Bāqa al-Sharqiyya|באקה א־שרקייה|باقة الشرقية
+Baqa al-Sharqiyye (West Bank)|באקה א־שרקייה (הגדה המערבית)|باقة الشرقية (الضفة الغربية)
+# jisr-zarqa
+Kabara marshes (Ghawarna)|ביצות כבארה (ע׳ווארנה)|مستنقعات كبارة (الغوارنة)
+Kabara (drained marsh)|כבארה (ביצה שיובשה)|كبارة (مستنقع مجفَّف)
+# fureidis
+al-Furaydīs|אל־פורדיס|الفريديس
+# maalot-tarshiha
+Tarshīḥā|תרשיחא|ترشيحا
+Maʿalot|מעלות|معالوت
+Netiv Meir school (1974)|בית הספר נתיב מאיר (1974)|مدرسة نتيف مئير (1974)
+# hadera
+Khan al-Khuḍayra|ח׳אן אל־ח׳דיירה|خان الخضيرة
+Hadera (moshava)|חדרה (מושבה)|الخضيرة (موشافا)
+Hadera (Khan museum)|חדרה (מוזאון החאן)|الخضيرة (متحف الخان)
+ʿArab al-Fuqarāʾ|ערב אל־פוקרא|عرب الفقراء
+ʿArab al-Fuqarāʾ (1948)|ערב אל־פוקרא (1948)|عرب الفقراء (1948)
+Site of ʿArab al-Fuqarāʾ|אתר ערב אל־פוקרא|موقع عرب الفقراء
+Khirbat al-Sarkas|ח׳רבת א־סרכס|خربة السركس
+Khirbat al-Sarkas (1948)|ח׳רבת א־סרכס (1948)|خربة السركس (1948)
+Site of Khirbat al-Sarkas|אתר ח׳רבת א־סרכס|موقع خربة السركس
+Givat Olga|גבעת אולגה|غفعات أولغا
+# heftziba
+Beth Alpha synagogue|בית הכנסת בבית אלפא|كنيس بيت ألفا
+Beth Alpha synagogue (buried)|בית הכנסת בבית אלפא (קבור)|كنيس بيت ألفا (مطمور)
+Khirbat Bayt Ilfa|ח׳רבת בית אלפא|خربة بيت إلفا
+Khirbat Bayt Ilfa (c. 1922)|ח׳רבת בית אלפא (בערך 1922)|خربة بيت إلفا (نحو 1922)
+Qumya|קומיה|قومية
+Qumya (1948)|קומיה (1948)|قومية (1948)
+Site of Qumya (Ein Harod)|אתר קומיה (עין חרוד)|موقع قومية (عين حارود)
+# binyamina
+Kabara marshes (c. 1924)|ביצות כבארה (בערך 1924)|مستنقعات كبارة (نحو 1924)
+Drained land of Kabara|האדמה שיובשה בכבארה|أرض كبارة المجفَّفة
+Khirbat al-Shuna|ח׳רבת א־שונה|خربة الشونة
+Khirbat al-Shuna (1948)|ח׳רבת א־שונה (1948)|خربة الشونة (1948)
+Shuni (site of Khirbat al-Shuna)|שוני (אתר ח׳רבת א־שונה)|شوني (موقع خربة الشونة)
+# netanya
+Umm Khalid (ancient remains)|אום ח׳אלד (שרידים קדומים)|أم خالد (بقايا قديمة)
+Castle of Roger the Lombard|מבצרו של רוג׳ר הלומברדי|قلعة روجر اللومباردي
+Umm Khalid (1947–48)|אום ח׳אלד (1947–48)|أم خالد (1947–48)
+Site of Umm Khalid|אתר אום ח׳אלד|موقع أم خالد
+# rishon
+Rishon LeZion (old colony)|ראשון לציון (המושבה הישנה)|ريشون لتسيون (المستعمرة القديمة)
+# deir-yassin
+Deir Yassin (1948)|דיר יאסין (1948)|دير ياسين (1948)
+Kfar Shaul (former Deir Yassin)|כפר שאול (דיר יאסין לשעבר)|كفار شاؤول (دير ياسين سابقًا)
+# sebastia
+Samaria (royal acropolis)|שומרון (אקרופוליס מלכותי)|السامرة (أكروبوليس ملكي)
+Sebaste (temple of Augustus)|סבסטי (מקדש אוגוסטוס)|سيباستي (معبد أغسطس)
+Ruins of Samaria-Sebaste|חורבות שומרון–סבסטי|أطلال السامرة–سيباستي
+Sebaste (tomb of John)|סבסטי (קבר יוחנן)|سيباستي (قبر يوحنا)
+Sabastiya (mosque of Nabi Yahya)|סבסטיה (מסגד נבי יחיא)|سبسطية (مسجد النبي يحيى)
+# masada
+Masada (ruins)|מצדה (חורבות)|مسعدة (متسادا، أطلال)
+# atlit
+ʿAtlit (harbour)|עתלית (נמל)|عتليت (ميناء)
+ʿAtlit (village in the castle)|עתלית (כפר בתוך המבצר)|عتليت (قرية داخل القلعة)
+Castle Pilgrim (naval base)|מבצר עולי הרגל (שאטו פלרן, בסיס ימי)|قلعة الحجاج (قاعدة بحرية)
+ʿAtlit (moshava)|עתלית (מושבה)|عتليت (موشافا)
+ʿAtlit detention camp|מחנה המעצר עתלית|معسكر اعتقال عتليت
+ʿAtlit camp (museum)|מחנה עתלית (מוזאון)|معسكر عتليت (متحف)
+# degania
+Degania (Alef)|דגניה (א׳)|دغانيا (ألف)
+# birim
+Birʿim (Jewish village)|ברעם (כפר יהודי)|برعم (قرية يهودية)
+Kafr Birʿim (emptied)|כפר ברעם (התרוקן מתושביו)|كفر برعم (خلت من أهلها)
+Kafr Birʿim (ruins and church)|כפר ברעם (חורבות וכנסייה)|كفر برعم (أطلال وكنيسة)
+Baram (kibbutz)|ברעם (קיבוץ)|برعام (كيبوتس)
+# shiloh
+Khirbet Seilun (Tel Shiloh)|ח׳רבת סיילון (תל שילה)|خربة سيلون (تل شيلوه)
+Shilo (settlement)|שילה (התנחלות)|شيلو (مستوطنة)
+# emmaus
+ʿImwas (1967)|עמואס (1967)|عمواس (1967)
+Emmaus–Nicopolis ruins (Canada Park)|חורבות אמאוס–ניקופוליס (פארק קנדה)|أطلال إماوس–نيكوبوليس (متنزه كندا)
+# banias
+Banias (ruins and spring)|בניאס (חורבות ומעיין)|بانياس (أطلال ونبع)
+Qalʿat al-Subayba (Nimrod's Fortress)|קלעת א־סוביבה (מבצר נמרוד)|قلعة الصبيبة (قلعة الصبيبة (نمرود))
+Nimrod's Fortress (ruins)|מבצר נמרוד (חורבות)|قلعة الصبيبة (نمرود، أطلال)
+# kfar-etzion
+Migdal Eder (abandoned)|מגדל עדר (נטוש)|مجدال عيدر (مهجورة)
+Kfar Etzion (abandoned)|כפר עציון (נטוש)|كفار عتصيون (مهجورة)
+Kfar Etzion (ruins)|כפר עציון (חורבות)|كفار عتصيون (أطلال)
+# gezer
+Tel Gezer (Tell al-Jazari)|תל גזר (תל אל־ג׳זרי)|تل جازر (تل الجزري)
+Abu Shusha|אבו שושה|أبو شوشة
+Site of Abu Shusha|אתר אבו שושה|موقع أبو شوشة
+Kibbutz Gezer|הקיבוץ גזר|كيبوتس جيزر
+# jenin
+Jenin refugee camp|מחנה הפליטים ג׳נין|مخيم جنين للاجئين
+Jenin camp (emptied)|מחנה ג׳נין (התרוקן מתושביו)|مخيم جنين (خلا من أهله)
+# jerash
+Ruins of Gerasa|חורבות גרסה|أطلال جراسا
+Jerash (town)|ג׳רש (עיר)|جرش (بلدة)
+# gadara
+Umm Qays (old village)|אום קייס (הכפר הישן)|أم قيس (القرية القديمة)
+Gadara / Umm Qays (park)|גדרה / אום קייס (פארק)|جدارا / أم قيس (متنزه)
+# hippos
+Hippos / Sussita (ruins)|היפוס / סוסיתא (חורבות)|هيبوس / سوسيتا (أطلال)
+ʿEin Gev|עין גב|عين غيف
+# byblos
+Byblos (castle and ruins)|גבל (ביבלוס, מבצר וחורבות)|جبيل (بيبلوس، قلعة وأطلال)
+Jubayl (town)|ג׳ובייל (עיר)|جبيل (بلدة)
+# dibon
+Tell Dhiban|תל ד׳יבאן|تل ذيبان
+Dhiban (town)|ד׳יבאן (עיר)|ذيبان (بلدة)
+# dan
+Laish / Dan|ליש / דן|لايش / دان
+Tel Dan (Tell el-Qadi)|תל דן (תל אל־קאדי)|تل القاضي (تل دان، تل القاضي)
+Kibbutz Dan|הקיבוץ דן|كيبوتس دان
+# shivta
+Shivta (ruins)|שבטה (חורבות)|سبيطة (شفطا، أطلال)
+# kerak
+Kerak Castle|מבצר כרכ|قلعة الكرك
+Kerak (town)|כרכ (עיר)|الكرك (بلدة)
+# gush-katif
+Neve Dekalim|נווה דקלים|نفيه ديكاليم
+(Neve Dekalim, removed)|(נווה דקלים, פונתה)|(نفيه ديكاليم، أُخليت)
+al-Mawāṣī|אל־מוואסי|المواصي
+# ein-hod
+Ein Hod|עין הוד|عين هود
+ʿAyn Hawd (new)|עין חוד (החדשה)|عين حوض (الجديدة)
+# bethel
+Beit El (settlement)|בית אל (התנחלות)|بيت إيل (مستوطنة)
+# City titles
+Akko through time|עכו לאורך הזמן|عكا عبر الزمن
+Gaza through time|עזה לאורך הזמן|غزة عبر الزمن
+Bethlehem through time|בית לחם לאורך הזמן|بيت لحم عبر الزمن
+Jaffa through time|יפו לאורך הזמן|يافا عبر الزمن
+Shechem and Nablus through time|שכם ונאבלוס לאורך הזמן|شكيم ونابلس عبر الزمن
+Hebron through time|חברון לאורך הזמן|الخليل عبر الزمن
+Tiberias through time|טבריה לאורך הזמן|طبرية عبر الزمن
+Jerusalem through time|ירושלים לאורך הזמן|القدس عبر الزمن
+Megiddo through time|מגידו לאורך הזמן|مجدو عبر الزمن
+Kiryat Shmona and al-Khāliṣa through time|קריית שמונה ואל־ח׳אלצה לאורך הזמן|كريات شمونة والخالصة عبر الزمن
+Beersheba and Bir al-Sabʿ through time|באר שבע וביר א־סבע לאורך הזמן|بئر السبع عبر الزمن
+Beth-Shean, Scythopolis and Baysān through time|בית שאן, סקיתופוליס וביסאן לאורך הזמן|بيت شان وسكيثوبوليس وبيسان عبر الزمن
+Arad and Tel Arad through time|ערד ותל ערד לאורך הזמן|عراد وتل عراد عبر الزمن
+Ashkelon and al-Majdal through time|אשקלון ואל־מג׳דל לאורך הזמן|عسقلان والمجدل عبر الزمن
+Ashdod and Isdud through time|אשדוד ואסדוד לאורך הזמן|أشدود وإسدود عبر الزمن
+Lod, Lydda and al-Ludd through time|לוד, לידה וא־לוד לאורך הזמן|لود وليدا واللد عبر الزمن
+Ramla through time|רמלה לאורך הזמן|الرملة عبر الزمن
+Ramallah through time|רמאללה לאורך הזמן|رام الله عبر الزمن
+Amman, Rabbath Ammon and Philadelphia through time|עמאן, רבת עמון ופילדלפיה לאורך הזמן|عمّان وربّة عمّون وفيلادلفيا عبر الزمن
+Haifa through time|חיפה לאורך הזמן|حيفا عبر الزمن
+Eilat and Aila through time|אילת ואילה לאורך הזמן|إيلات وأيلا عبر الزمن
+Jericho through time|יריחו לאורך הזמן|أريحا عبر الزمن
+Modiʿin through time|מודיעין לאורך הזמן|موديعين عبر الزمن
+Daliyat al-Carmel through time|דאלית אל־כרמל לאורך הזמן|دالية الكرمل عبر الزمن
+Abu Ghosh and Kiryat Yeʿarim through time|אבו גוש וקריית יערים לאורך הזמן|أبو غوش وقرية يعاريم عبر الزمن
+Rahat through time|רהט לאורך הזמן|رهط عبر الزمن
+Hazor through time|חצור לאורך הזמן|حاصور عبر الزمن
+Caesarea through time|קיסריה לאורך הזמן|قيسارية عبر الزمن
+Safed through time|צפת לאורך הזמן|صفد عبر الزمن
+Tel Aviv through time|תל אביב לאורך הזמן|تل أبيب عبر الزمن
+Lifta through time|ליפתא לאורך הזמן|لفتا عبر الزمن
+Lachish through time|לכיש לאורך הזמן|لخيش عبر الزمن
+Sepphoris through time|ציפורי לאורך הזמן|صفورية عبر الزمن
+Nazareth through time|נצרת לאורך הזמן|الناصرة عبر الزمن
+Tyre through time|צור לאורך הזמן|صور عبر الزمن
+Damascus through time|דמשק לאורך הזמן|دمشق عبر الزمن
+Sidon through time|צידון לאורך הזמן|صيدا عبر الزمن
+Beirut through time|ביירות לאורך הזמן|بيروت عبر الزمن
+Dor and al-Ṭanṭūra through time|דור וטנטורה לאורך הזמן|دور والطنطورة عبر الزمن
+Petra through time|פטרה לאורך הזמן|البتراء عبر الزمن
+Kadesh-barnea through time|קדש ברנע לאורך הזמן|قادش برنيع عبر الزمن
+Kadesh in the wilderness of Zin? (contested)|קדש במדבר צין? (שנוי במחלוקת)|قادش في برية صين؟ (موضع خلاف)
+Timna through time|תמנע לאורך הזמן|تمنة عبر الزمن
+Susya and Susiya through time|סוסיא וח׳רבת סוסיא לאורך הזמן|سوسيا وخربة سوسيا عبر الزمن
+Herodium through time|הרודיון לאורך הזמן|هيروديون عبر الزمن
+Tell el-Ful (Gibeah?) through time|תל אל־פול (גבעה?) לאורך הזמן|تل الفول (جبعة؟) عبر الزمن
+Sde Boker through time|שדה בוקר לאורך הזמן|سديه بوكير عبر الزمن
+Majdal Shams through time|מג׳דל שמס לאורך הזמן|مجدل شمس عبر الزمن
+Yamit through time|ימית לאורך הזמן|ياميت عبر الزمن
+Sharm el-Sheikh through time|שארם א־שייח׳ לאורך הזמן|شرم الشيخ عبر الزمن
+Mizpah (Tell en-Nasbeh?) through time|מצפה (תל א־נצבה?) לאורך הזמן|المصفاة (تل النصبة؟) عبر الزمن
+Nebi Samwil through time|נבי סמואל לאורך הזמן|النبي صموئيل عبر الزمن
+Mitzpe Ramon and the Ramon crater through time|מצפה רמון ומכתש רמון לאורך הזמן|متسبيه رامون وفوهة رامون عبر الزمن
+Mikhmas / Mukhmas through time|מכמש / מוח׳מאס לאורך הזמן|مخماس عبر الزمن
+Gibeon / al-Jib through time|גבעון / אל־ג׳יב לאורך הזמן|جبعون / الجيب عبر الزمن
+Mount Gilboa through time|הר הגלבוע לאורך הזמן|جبل فقوعة عبر الزمن
+Mount Tabor through time|הר תבור לאורך הזמן|جبل الطور عبر الزمن
+Tel Rehov through time|תל רחוב לאורך הזמן|تل رحوف عبر الزمن
+Zikhron Yaʿakov through time|זכרון יעקב לאורך הזמן|زخرون يعكوف عبر الزمن
+Petah Tikva through time|פתח תקווה לאורך הזמן|بيتح تكفا عبر الزمن
+Beit Shemesh through time|בית שמש לאורך הזמן|بيت شيمش عبر الزمن
+Qumran through time|קומראן לאורך הזמן|قمران عبر الزمن
+Baqa al-Gharbiyye through time|באקה אל־ע׳רבייה לאורך הזמן|باقة الغربية عبر الزمن
+Metulla through time|מטולה לאורך הזמן|المطلة عبر الزمن
+Jisr az-Zarqa through time|ג׳סר א־זרקא לאורך הזמן|جسر الزرقاء عبر الزمن
+al-Fureidis through time|אל־פוריידיס לאורך הזמן|الفريديس عبر الزمن
+Tarshiha and Maʿalot through time|תרשיחא ומעלות לאורך הזמן|ترشيحا ومعالوت عبر الزمن
+Hadera through time|חדרה לאורך הזמן|الخضيرة عبر الزمن
+Heftziba and Beth Alpha through time|חפציבה ובית אלפא לאורך הזמן|حفتسيبا وبيت ألفا عبر الزمن
+Binyamina through time|בנימינה לאורך הזמן|بنيامينا عبر الزمن
+Netanya and Umm Khalid through time|נתניה ואום ח׳אלד לאורך הזמן|نتانيا وأم خالد عبر الزمن
+Rishon LeZion and ʿUyun Qara through time|ראשון לציון ועיון קארה לאורך הזמן|ريشون لتسيون وعيون قارة عبر الزمن
+Deir Yassin through time|דיר יאסין לאורך הזמן|دير ياسين عبر الزمن
+Samaria, Sebaste and Sabastiya through time|שומרון, סבסטי וסבסטיה לאורך הזמן|السامرة وسيباستي وسبسطية عبر الزمن
+Masada through time|מצדה לאורך הזמן|مسعدة (متسادا) عبر الزمن
+ʿAtlit and Castle Pilgrim through time|עתלית ומבצר עולי הרגל לאורך הזמן|عتليت وقلعة الحجاج عبر الزمن
+Degania and Umm Juni through time|דגניה ואום ג׳וני לאורך הזמן|دغانيا وأم جوني عبر الزمن
+Kafr Birʿim through time|כפר ברעם לאורך הזמן|كفر برعم عبر الزمن
+Shiloh and Khirbet Seilun through time|שילה וח׳רבת סיילון לאורך הזמן|شيلوه وخربة سيلون عبر الزمن
+Emmaus, Nicopolis and ʿImwas through time|אמאוס, ניקופוליס ועמואס לאורך הזמן|إماوس ونيكوبوليس وعمواس عبر الزمن
+Banias and Caesarea Philippi through time|בניאס וקיסריה של פיליפוס לאורך הזמן|بانياس وقيصرية فيلبس عبر الزمن
+Kfar Etzion and the Etzion Bloc through time|כפר עציון וגוש עציון לאורך הזמן|كفار عتصيون وكتلة عتصيون عبر الزمن
+Gezer and Abu Shusha through time|גזר ואבו שושה לאורך הזמן|جازر وأبو شوشة عبر الزمن
+Capernaum through time|כפר נחום לאורך הזמן|كفر ناحوم عبر الزمن
+Jenin through time|ג׳נין לאורך הזמן|جنين عبر الزمن
+Pella and Ṭabaqat Faḥl through time|פלה וטבקת פחל לאורך הזמן|بيلا وطبقة فحل عبر الزمن
+Gerasa and Jerash through time|גרסה וג׳רש לאורך הזמן|جراسا وجرش عبر الزمن
+Gadara and Umm Qays through time|גדרה ואום קייס לאורך הזמן|جدارا وأم قيس عبر الزمن
+Hippos and Sussita through time|היפוס וסוסיתא לאורך הזמן|هيبوس وسوسيتا عبر الزمن
+Byblos and Jubayl through time|גבל (ביבלוס) וג׳ובייל לאורך הזמן|بيبلوس وجبيل عبر الزمن
+Dibon and Dhiban through time|דיבון וד׳יבאן לאורך הזמן|ديبون وذيبان عبر الزمن
+Laish, Dan and Tell el-Qadi through time|ליש, דן ותל אל־קאדי לאורך הזמן|لايش ودان وتل القاضي عبر الزمن
+Shivta and Subeita through time|שבטה וסובייטה לאורך הזמן|شفطا وسبيطة عبر الزمن
+Kerak through time|כרכ לאורך הזמן|الكرك عبر الزمن
+Gush Katif and al-Mawasi through time|גוש קטיף ואל־מוואסי לאורך הזמן|غوش قطيف والمواصي عبر الزمن
+ʿAyn Hawd and Ein Hod through time|עין חוד ועין הוד לאורך הזמן|عين حوض وعين هود عبر الزمن
+Bethel and Beitin through time|בית אל וביתין לאורך הזמן|بيت إيل وبيتين عبر الزمن

@@ -257,19 +257,19 @@ The kingdom of Israel, as the Bible describes it|ממלכת ישראל, כפי �
 Philistia|פלשת|فلستيا
 Aram-Damascus, a vassal in the Bible's account|ארם דמשק, וסל לפי המקרא|آرام دمشق، تابعة بحسب رواية الكتاب المقدس
 Ammon, conquered in the Bible's account|עמון, שנכבשה לפי המקרא|عمّون، مغلوبة بحسب رواية الكتاب المقدس
-Moab, a tribute-payer in the Bible's account|מואב, מעלה מס לפי המקרא|مؤاب، دافعة جزية بحسب رواية الكتاب المقدس
+Moab, a tribute-payer in the Bible's account|מואב, מעלה מס לפי המקרא|موآب، دافعة جزية بحسب رواية الكتاب المقدس
 Edom, garrisoned in the Bible's account|אדום, שהוצבו בה נציבים לפי המקרא|أدوم، فيها حاميات بحسب رواية الكتاب المقدس
 The Negev highland sites (10th century BCE)|אתרי הר הנגב (המאה ה־10 לפנה״ס)|مواقع مرتفعات النقب (القرن العاشر ق.م)
 Ezion-geber: Solomon's port in 1 Kings|עציון גבר: נמלו של שלמה בספר מלכים א׳|عصيون جابر: ميناء سليمان في سفر الملوك الأول
 Ezion-geber|עציון גבר|عصيون جابر
-Timna: copper mines of the 10th century BCE|תמנע: מכרות נחושת מן המאה ה־10 לפנה״ס|تمناع: مناجم نحاس من القرن العاشر ق.م
-Timna|תמנע|تمناع
+Timna: copper mines of the 10th century BCE|תמנע: מכרות נחושת מן המאה ה־10 לפנה״ס|تمنة: مناجم نحاس من القرن العاشر ق.م
+Timna|תמנע|تمنة
 Israel|ישראל|إسرائيل
 Judah|יהודה|يهوذا
 Phoenicia: Tyre and Sidon|פיניקיה: צור וצידון|فينيقيا: صور وصيدا
 Aram (Damascus)|ארם (דמשק)|آرام (دمشق)
 Ammon|עמון|عمّون
-Moab|מואב|مؤاب
+Moab|מואב|موآب
 Edom|אדום|أدوم
 Assyrian Empire|האימפריה האשורית|الإمبراطورية الآشورية
 Province of Megiddo (Galilee)|פחוות מגידו (הגליל)|ولاية مجدو (الجليل)
@@ -468,7 +468,7 @@ South Lebanon: zone held by Israel since 2026|דרום לבנון: אזור שב
 “From Dan to Beersheba”|״מדן ועד באר שבע״|«من دان إلى بئر السبع»
 Negev highland sites|אתרי הר הנגב|مواقع مرتفعات النقب
 Ezion-geber? (1 Kings 9)|עציון גבר? (מלכים א׳ ט)|عصيون جابر؟ (الملوك الأول 9)
-Timna copper mines|מכרות הנחושת בתמנע|مناجم النحاس في تمناع
+Timna copper mines|מכרות הנחושת בתמנע|مناجم النحاس في تمنة
 Dathin, 634|דאת׳ין, 634|داثن، 634
 Ajnadayn, 634|אג׳נאדין, 634|أجنادين، 634
 Fahl, 635|פחל, 635|فحل، 635
@@ -876,7 +876,7 @@ Scythopolis|סקיתופוליס|سكيثوبوليس
 Nysa|ניסה|نيسا
 Baysān|ביסאן|بيسان
 Beisan|בייסאן|بيسان
-Beit She'an|בית שאן|بيت شآن
+Beit She'an|בית שאן|بيت شان
 Arad (ruin)|ערד (חורבה)|عراد (خربة)
 Tell ʿArad (ruin)|תל עראד (חורבה)|تل عراد (خربة)
 Tel Arad|תל ערד|تل عراد
@@ -1151,8 +1151,8 @@ Early mining|כרייה קדומה|تعدين مبكر
 Egyptian mines|מכרות מצריים|مناجم مصرية
 Iron Age copper industry|תעשיית הנחושת בתקופת הברזל|صناعة النحاس في العصر الحديدي
 Later use|שימוש מאוחר יותר|استعمال لاحق
-Timna copper mine|מכרה הנחושת תמנע|منجم نحاس تمناع
-Timna Park|פארק תמנע|متنزه تمناع
+Timna copper mine|מכרה הנחושת תמנע|منجم نحاس تمنة
+Timna Park|פארק תמנע|متنزه تمنة
 Late Roman and Byzantine|התקופות הרומית המאוחרת והביזנטית|العصران الروماني المتأخر والبيزنطي
 Village of Sussia, then ruins|הכפר סוסיא, ואחריו חורבות|قرية سوسيا، ثم أطلال
 Early Roman|התקופה הרומית הקדומה|العصر الروماني المبكر
@@ -1381,14 +1381,14 @@ Mamluk and Ottoman town|עיירה ממלוכית ועות׳מאנית|بلدة 
 Lebanese town|עיירה לבנונית|بلدة لبنانية
 Early town|עיר קדומה|بلدة مبكرة
 Mesha's capital|בירתו של מישע|عاصمة ميشع
-After Moab|אחרי מואב|بعد مؤاب
+After Moab|אחרי מואב|بعد موآب
 Shrine town|עיר מקדש|بلدة ذات معبد
 Tell el-Qadi|תל אל־קאדי|تل القاضي
 Kibbutz and reserve|קיבוץ ושמורה|كيبوتس ومحمية
 Nabataean beginnings|ראשית נבטית|بدايات نبطية
 Early Islamic village|כפר מן התקופה המוסלמית הקדומה|قرية من العصر الإسلامي المبكر
 Ruin of Subeita|חורבת סובייטה|خربة سبيطة
-Moabite town|עיר מואבית|بلدة مؤابية
+Moabite town|עיר מואבית|بلدة موآبية
 Ayyubid and Mamluk citadel|מצודה איובית וממלוכית|قلعة أيوبية ومملوكية
 1880s|שנות ה־80 של המאה ה־19|ثمانينيات القرن التاسع عشر
 Late Ottoman town|עיירה בשלהי התקופה העות׳מאנית|بلدة في أواخر العهد العثماني
