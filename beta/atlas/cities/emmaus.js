@@ -1,12 +1,14 @@
 // Emmaus-Nicopolis / ʿImwas: Maccabean battlefield, Roman Emmaus renamed Nicopolis, Byzantine basilica, Crusader church,
 // the village of ʿImwas in the Latrun salient, emptied and destroyed in June 1967 (with Yalu and Bayt Nuba); Canada Park.
 // Started 23 Dec 2026 (first lean pass, city pipeline, round 1). Removal stops: exact "4 BCE" (people flee, Varus burns the
-// town; Josephus) and exact "June 1967" (bare frame, dynamite rule). Positions approximate. No quotes from memory.
+// town; Josephus), exact "43 BCE" (Cassius enslaves the town) and exact "June 1967" (bare frame, dynamite rule). Positions approximate. No quotes from memory.
 (function(){
 
 const STOPS = [
-  {name:"Hellenistic town", from:-200, to:-4, ruler:"The Seleucids, then the Hasmoneans, then Rome and Herod", tint:"#d2c4a8", note:"Judas Maccabee defeats a Seleucid army near Emmaus (1 Maccabees 3–4, to anchor); the Seleucid general Bacchides later fortifies it. Under Rome it is the head of a district (to anchor)."},
-  {name:"4 BCE", from:-4, to:-3, exact:true, ruler:"Rome", tint:"#d8a898", note:"After Herod's death the Roman governor Varus burns Emmaus in revenge for an attack on Roman troops; Josephus says its people had fled (to anchor)."},
+  {name:"Hellenistic town", from:-200, to:-43, ruler:"The Seleucids, then the Hasmoneans, then Rome and Herod", tint:"#d2c4a8", note:"Judas Maccabee defeats a Seleucid army near Emmaus (1 Maccabees 3–4, to anchor); the Seleucid general Bacchides later fortifies it. Under Rome it is the head of a district (to anchor)."},
+  {name:"43 BCE", from:-43, to:-42, exact:true, ruler:"Rome (Cassius)", tint:"#d8a898", note:"Cassius, raising money for the Roman civil war, sells the people of Emmaus, Gophna and two other towns into slavery when their tribute comes late, as Josephus tells; Lydda shares their fate (see Lod)."},
+  {name:"Town under Herod", from:-42, to:-4, ruler:"Rome, then Herod", tint:"#d2c4a8", note:"The town is resettled; how soon its people were freed or returned is still being researched."},
+  {name:"4 BCE", from:-4, to:-3, exact:true, ruler:"Rome", tint:"#d8a898", note:"After Herod's death the Roman governor Varus burns Emmaus in revenge for an attack on Roman troops; Josephus says its people had fled."},
   {name:"Emmaus–Nicopolis", from:-3, to:324, ruler:"Rome", tint:"#d2c4a8", note:"A Roman legion camps here in the war of 66–70 (to anchor). In the 220s the town is refounded as Nicopolis, ‘city of victory’ (to anchor). Many Christians identify it with the Emmaus of Luke 24 (one of several candidate sites)."},
   {name:"Byzantine basilica", from:324, to:640, ruler:"The Byzantine Empire", tint:"#d2c4a8", note:"A large basilica and baptistery are built (excavations, to anchor). In 639 the plague of ʿAmwas, named after the town, kills many of the Arab army's leaders (to anchor)."},
   {name:"Early Islamic", from:640, to:1099, ruler:"The caliphates", tint:"#cdb8a2", note:"ʿAmwas is the first camp of the Muslim army in Palestine; later a village (to anchor)."},
@@ -28,6 +30,8 @@ function perPeriod(from, to, f){
 }
 
 const PERIOD_ANCHORS = STOPS.map(() => null);
+PERIOD_ANCHORS[1] = {"site": "basilica", "status": "draft", "claim": "In 43 BCE Cassius, angry at late payment of the tribute he demanded, enslaved the people of Gophna, Emmaus and two lesser towns, as Josephus tells.", "quote": "so he made slaves of Gophna and Emmaus, and two others of less note", "where": "Josephus, The Jewish War 1.11.2 (1.222), tr. W. Whiston (Project Gutenberg 2850). Antiquities 14.275 adds Lydda and Thamna (to quote)."};
+PERIOD_ANCHORS[3] = {"site": "basilica", "status": "draft", "claim": "In 4 BCE, after Herod's death, the governor of Syria Varus had Emmaus burned in revenge for an attack on Roman troops; its people had fled.", "quote": "Emnaus was also burnt, upon the flight of its inhabitants, and this at the command of Varus, out of his rage at the slaughter of those that were about Arias.", "where": "Josephus, The Jewish War 2.5.1 (2.71), tr. W. Whiston (Project Gutenberg 2850; ‘Emnaus’ as printed). The attack on the Roman troops at Emmaus: War 2.4.3 (2.63)."};
 
 const SITES = [
   {id:"basilica", at:[34.9895, 31.8390], side:"right", phases:[
