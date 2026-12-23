@@ -8,7 +8,7 @@
 const STOPS = [
   {name:"Ancient harbour", from:-900, to:1218, ruler:"Phoenician cities, Persia, the Hellenistic kingdoms, Rome, Byzantium, then the caliphates and the Crusaders", tint:"#d2c4a8", note:"A harbour town on the cape, with Phoenician and Persian-period remains and a cemetery (excavations, to anchor). In later centuries little is known of it."},
   {name:"Castle Pilgrim", from:1218, to:1291, ruler:"The Crusader Kingdom of Jerusalem (Knights Templar)", tint:"#e5c686", note:"In 1218 the Templars and pilgrims build Château Pèlerin, ‘Castle Pilgrim’, on the cape, one of the strongest Crusader castles; it is never taken by storm (to anchor)."},
-  {name:"1291", from:1291, to:1292, exact:true, ruler:"The Mamluks", tint:"#d8a898", note:"After Acre falls, the Templars and the people of the castle leave ʿAtlit by sea in August 1291 (to anchor). The Mamluks later damage its walls (to anchor)."},
+  {name:"1291", from:1291, to:1292, exact:true, ruler:"The Mamluks", tint:"#d8a898", note:"After Acre falls in 1291, the people of Castle Pilgrim see that they cannot hold it, abandon it and go to Cyprus; the Mamluks later pull it down, as a chronicler of the time tells. The exact date is still being researched."},
   {name:"Village in the ruins", from:1292, to:1903, ruler:"The Mamluks, then the Ottoman Empire", tint:"#c9d4b0", note:"An Arab village lives among the castle ruins; travellers describe it in the 18th and 19th centuries (to anchor)."},
   {name:"Moshava and camp", from:1903, to:1948, ruler:"The Ottoman Empire, then the British Mandate", tint:"#d8b4b4", note:"In 1903 a Jewish moshava is founded by Baron de Rothschild's agency south of the cape (to anchor). From 1939 the British hold Jewish immigrants who came without permits in a detention camp here; in October 1945 the Palmach breaks in and frees the detainees (to anchor). Whether the Arab villagers were moved off the land sold to the colony is still being researched."},
   {name:"1948", from:1948, to:1949, exact:true, ruler:"British Mandate, then Israel", tint:"#d6c2a0", note:"The Arab village of ʿAtlit is emptied of its people in 1948 (to anchor). How and when is still being researched; nothing more is shown until each side's account is anchored."},
@@ -26,6 +26,9 @@ function perPeriod(from, to, f){
 }
 
 const PERIOD_ANCHORS = STOPS.map(() => null);
+
+PERIOD_ANCHORS[2] = {"site": "castle", "status": "draft", "claim": "The chronicler known as the Templar of Tyre, who lived through the fall of Acre, says the people of Castle Pilgrim abandoned it for Cyprus when they saw all was lost, and that the Saracens later had it pulled down.", "quote": "Or sachés que siaus dou Chasteau Pèlerin, quant il virent que tout fu perdu, si virent bien que il n'en aveent poier de defendre le chastiau; si l'abandonerent [& alerent] en l'ihle de Chipre, & Sarazins depuis le firent abatre tout à terre.", "trans": "Know that those of Castle Pilgrim, when they saw that all was lost, saw well that they had no power to defend the castle; so they abandoned it and went to the island of Cyprus, and the Saracens afterwards had it pulled down to the ground.", "transNote": "translation by Claude, not yet checked", "where": "Les Gestes des Chiprois (the Templar of Tyre), § 512, ed. G. Raynaud (Geneva 1887), p. 248 (archive.org lesgestesdeschip00raynuoft; long s normalised)."};
+PERIOD_ANCHORS[4] = {"site": "castle", "status": "draft", "claim": "The Mandate's Village Statistics of 1945 count 660 people at ʿAtlit: 150 Arabs and 510 Jews.", "where": "Village Statistics, April 1945, Haifa sub-district, as reprinted in S. Hadawi, Village Statistics 1945 (1970), p. 47."};
 
 const SITES = [
   {id:"castle", at:[34.9345, 32.7070], side:"left", phases:[
