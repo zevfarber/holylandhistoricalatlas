@@ -1,0 +1,223 @@
+# the pages of cities, geography and names of the land (Dec 24)
+Seas, rivers and mountains|ימים, נהרות והרים|البحار والأنهار والجبال
+The land's geography and its names through time ·|הגאוגרפיה של הארץ ושמותיה לאורך הזמן ·|جغرافية البلاد وأسماؤها عبر الزمن ·
+An index of the named seas, lakes, rivers, mountains, valleys and deserts on the|מפתח של הימים, האגמים, הנהרות, ההרים, העמקים והמדבריות הנקובים בשם שעל|فهرس للبحار والبحيرات والأنهار والجبال والأودية والصحارى المسمّاة على
+beta map|מפת הבטא|الخريطة التجريبية
+. Each is listed under its usual English name, with the other names it has had and who used them. Click “On the map” to see it there.|. כל אחד מופיע בשמו המקובל, ולצידו השמות האחרים שניתנו לו ומי השתמש בהם. לחצו על ״על המפה״ כדי לראות אותו שם.|. يظهر كل منها باسمه المعتاد، مع الأسماء الأخرى التي أُطلقت عليه ومن استعملها. انقروا على «على الخريطة» لرؤيته هناك.
+Ancient names:|שמות עתיקים:|الأسماء القديمة:
+Names from 1850 on:|שמות מ־1850 ואילך:|الأسماء منذ 1850:
+Search|חיפוש|بحث
+Everywhere|בכל האזורים|كل المناطق
+Seas and lakes|ימים ואגמים|البحار والبحيرات
+Rivers and streams|נהרות ונחלים|الأنهار والأودية
+Mountains|הרים|الجبال
+Valleys, plains and deserts|עמקים, מישורים ומדבריות|الأودية والسهول والصحارى
+On the map →|על המפה ←|على الخريطة ←
+How it changed.|כיצד השתנה.|كيف تغيّر.
+This is an early beta, built in the open; features are added as the map grows and appear here by themselves. River and lake shapes on the map are from OpenStreetMap (© OpenStreetMap contributors, ODbL). If you see a problem, know a better source, or want to take part, write to|זוהי גרסת בטא מוקדמת, הנבנית לעיני הציבור; פריטים מתווספים ככל שהמפה גדלה ומופיעים כאן מאליהם. תוואי הנהרות והאגמים במפה לקוחים מ־OpenStreetMap (© OpenStreetMap contributors, ODbL). אם מצאתם בעיה, אם אתם מכירים מקור טוב יותר או רוצים להשתתף, כתבו אל|هذه نسخة تجريبية مبكرة تُبنى علنًا؛ تُضاف المعالم مع نمو الخريطة وتظهر هنا تلقائيًا. أشكال الأنهار والبحيرات على الخريطة مأخوذة من OpenStreetMap (© OpenStreetMap contributors, ODbL). إن لاحظتم مشكلة أو كنتم تعرفون مصدرًا أفضل أو أردتم المشاركة، فاكتبوا إلى
+Search a name in any language: Kinneret, Baḥr Lūṭ, ירדן…|חיפוש שם בכל שפה: ירדן, Kinneret, بحر لوط…|ابحثوا عن اسم بأي لغة: بحر لوط، Kinneret، ירדן…
+Nothing matches. Try another spelling, or choose “Everywhere”.|אין התאמה. נסו כתיב אחר, או בחרו ״בכל האזורים״.|لا توجد نتائج. جرّبوا تهجئة أخرى، أو اختاروا «كل المناطق».
+The list did not load. Reload the page.|הרשימה לא נטענה. טענו את הדף מחדש.|لم تُحمَّل القائمة. أعيدوا تحميل الصفحة.
+Loading…|טוען…|جارٍ التحميل…
+Loading the places…|טוען את המקומות…|جارٍ تحميل الأماكن…
+Cities and sites|ערים ואתרים|المدن والمواقع
+Every place on the beta map ·|כל מקום במפת הבטא ·|كل مكان على الخريطة التجريبية ·
+An index of every city, town, village and site on the|מפתח של כל עיר, עיירה, כפר ואתר שעל|فهرس لكل مدينة وبلدة وقرية وموقع على
+. Each one is followed through its own periods. Click a name to open it on the map, or a period to open the map in that period.|. כל מקום מוצג לאורך התקופות שלו. לחצו על שם כדי לפתוח אותו במפה, או על תקופה כדי לפתוח את המפה באותה תקופה.|. يُعرض كل مكان عبر فتراته الخاصة. انقروا على اسم لفتحه على الخريطة، أو على فترة لفتح الخريطة في تلك الفترة.
+a period of the place|תקופה בתולדות המקום|فترة من تاريخ المكان
+a single event, such as a conquest, expulsion or flight|אירוע יחיד, כגון כיבוש, גירוש או בריחה|حدث واحد، مثل فتح أو طرد أو نزوح
+Period|תקופה|الفترة
+All periods|כל התקופות|كل الفترات
+Before 2000 BCE|לפני 2000 לפנה״ס|قبل 2000 ق.م
+Middle Bronze Age|תקופת הברונזה התיכונה|العصر البرونزي الأوسط
+Late Bronze Age|תקופת הברונזה המאוחרת|العصر البرونزي المتأخر
+British rule|השלטון הבריטי|الحكم البريطاني
+1948 to today|1948 עד היום|من 1948 حتى اليوم
+By region|לפי אזור|حسب المنطقة
+A–Z|לפי האלף־בית האנגלי|حسب الأبجدية الإنجليزية
+Oldest first|מן העתיק לחדש|الأقدم أولًا
+Order|סדר|الترتيب
+Search a name in any language: Acre, ʿAkkā, עכו…|חיפוש שם בכל שפה: עכו, Acre, عكا…|ابحثوا عن اسم بأي لغة: عكا، Acre، עכו…
+No place matches. Try another spelling, or clear the period.|אין מקום מתאים. נסו כתיב אחר, או בטלו את סינון התקופה.|لا يوجد مكان مطابق. جرّبوا تهجئة أخرى، أو ألغوا تحديد الفترة.
+This is an early beta, built in the open; places are added every day and appear here by themselves. If you see a problem, know a better source, or want to take part, write to|זוהי גרסת בטא מוקדמת, הנבנית לעיני הציבור; מקומות מתווספים מדי יום ומופיעים כאן מאליהם. אם מצאתם בעיה, אם אתם מכירים מקור טוב יותר או רוצים להשתתף, כתבו אל|هذه نسخة تجريبية مبكرة تُبنى علنًا؛ تُضاف الأماكن كل يوم وتظهر هنا تلقائيًا. إن لاحظتم مشكلة أو كنتم تعرفون مصدرًا أفضل أو أردتم المشاركة، فاكتبوا إلى
+What the land was called|כיצד נקראה הארץ|بمَ سُمّيت البلاد
+Names of the land, Bronze Age to today · أسماء البلاد عبر الزمن · שמות הארץ לאורך הדורות|שמות הארץ מתקופת הברונזה ועד היום · Names of the land · أسماء البلاد عبر الزمن|أسماء البلاد من العصر البرونزي حتى اليوم · Names of the land · שמות הארץ לאורך הדורות
+Beta, built one step at a time.|בטא, הנבנית צעד אחר צעד.|نسخة تجريبية تُبنى خطوة خطوة.
+This page lists the names used for the land as a whole, period by period, each with the evidence behind it. Borders come next (which area each name covered); who ruled the land will be a further layer.|בדף זה מובאים השמות ששימשו לארץ בכללותה, תקופה אחר תקופה, וכל אחד עם הראיות שמאחוריו. הגבולות יבואו אחר כך (איזה שטח כיסה כל שם); מי שלט בארץ יהיה שכבה נוספת.|تعرض هذه الصفحة الأسماء التي استُعملت للبلاد ككل، فترة بعد فترة، وكلٌّ منها مع الأدلة التي يستند إليها. تأتي الحدود لاحقًا (المساحة التي شملها كل اسم)؛ أما من حكم البلاد فسيكون طبقة أخرى.
+Every name is somebody's name: its own people's, a neighbour's, an empire's or a traveller's. Each entry says who used it. Where a name is disputed, the different names stand side by side, each in its users' own words.|כל שם הוא שם שמישהו נתן: בני המקום, שכנים, אימפריה או נוסעים. בכל ערך כתוב מי השתמש בשם. במקום שיש בו מחלוקת על השם, השמות השונים עומדים זה לצד זה, כל אחד בלשונם של מי שהשתמשו בו.|كل اسم هو اسم أطلقه أحد ما: أهل البلاد أنفسهم، أو جيرانهم، أو إمبراطورية، أو رحّالة. ويذكر كل مدخل من استعمله. وحيث يكون الاسم موضع خلاف، تُعرض الأسماء المختلفة جنبًا إلى جنب، كلٌّ منها بكلمات من استعملوه.
+a primary source that uses the name|מקור ראשוני המשתמש בשם|مصدر أولي يستعمل الاسم
+(from 1900 on)|(משנת 1900 ואילך)|(منذ عام 1900)
+flagged for discussion|מסומן לדיון|مُعلَّم للنقاش
+Quotes marked|ציטוטים המסומנים|الاقتباسات المعلَّمة بعبارة
+are draft quotations still to be checked against the published edition.|הם ציטוטי טיוטה שעדיין יש לבדוק מול המהדורה המודפסת.|هي اقتباسات أولية لم تُدقَّق بعد مقابل الطبعة المنشورة.
+This is an early beta. If you see a problem, know a better source, or want to help, write to|זוהי גרסת בטא מוקדמת. אם מצאתם בעיה, אם אתם מכירים מקור טוב יותר או רוצים לעזור, כתבו אל|هذه نسخة تجريبية مبكرة. إن لاحظتم مشكلة أو كنتم تعرفون مصدرًا أفضل أو أردتم المساعدة، فاكتبوا إلى
+Jump to period|מעבר לתקופה|الانتقال إلى فترة
+Used by:|מי השתמש בו:|استعمله:
+Hard case|מקרה קשה|حالة صعبة
+Hard case.|מקרה קשה.|حالة صعبة.
+# names of the land (beta/names)
+No name for the land as a whole|אין שם לארץ בכללותה|لا اسم للبلاد ككل
+Egyptian royal inscriptions|כתובות מלכותיות מצריות|نقوش ملكية مصرية
+No source of the Early Bronze Age names the southern Levant as one land. Egyptian texts name its people instead, as “Sand-dwellers” (ḥryw-šꜥ) or “Asiatics” (ꜥꜣmw).|אין מקור מתקופת הברונזה הקדומה הנוקב בשם דרום הלבנט כארץ אחת. הטקסטים המצריים נוקבים בשם אנשיה, ״יושבי החול״ (ḥryw-šꜥ) או ״אסייתים״ (ꜥꜣmw).|لا يسمّي أي مصدر من العصر البرونزي المبكر جنوبَ بلاد الشام أرضًا واحدة. فالنصوص المصرية تسمّي أهلها، مثل «ساكني الرمال» (ḥryw-šꜥ) أو «الآسيويين» (ꜥꜣmw).
+“His Majesty made war on the Asiatic Sand-dwellers…”|״הוד מלכותו יצא למלחמה על האסייתים יושבי החול…״|«شنّ جلالته الحرب على الآسيويين ساكني الرمال…»
+Autobiography of Weni, Abydos (Cairo CG 1435), reign of Pepi I|האוטוביוגרפיה של וני, אבידוס (קהיר CG 1435), ימי פפי הראשון|سيرة وني الذاتية، أبيدوس (القاهرة CG 1435)، عهد بيبي الأول
+Retjenu|רתנו|رتنو
+Rṯnw|-|-
+Egyptian texts (an outsider's name, for a wide stretch of the Levant)|טקסטים מצריים (שם שנתנו זרים, לשטח נרחב בלבנט)|نصوص مصرية (اسم أطلقه غرباء على رقعة واسعة من المشرق)
+Egyptians of the Middle Kingdom spoke of “Upper Retjenu” (the hill country and inland) and “Lower Retjenu.” The name covers more than the later Canaan, and its edges are vague.|המצרים בתקופת הממלכה התיכונה דיברו על ״רתנו עילית״ (אזור ההר ופנים הארץ) ועל ״רתנו תחתית״. השם מכסה שטח גדול מכנען המאוחרת יותר, ושוליו מעורפלים.|تحدث المصريون في عهد الدولة الوسطى عن «رتنو العليا» (المنطقة الجبلية والداخل) و«رتنو السفلى». ويشمل الاسم أكثر مما شملته كنعان لاحقًا، وحدوده غير واضحة.
+“It was Amunenshi, he was ruler of Upper Retjenu.”|״היה זה עמוננשי, הוא היה שליט רתנו עילית.״|«كان ذلك أموننشي، وكان حاكم رتنو العليا.»
+Story of Sinuhe, lines B 30–31 (Middle Kingdom, c. 1900 BCE)|סיפור סנוהה, שורות B 30–31 (הממלכה התיכונה, בערך 1900 לפנה״ס)|قصة سنوحي، الأسطر B 30–31 (الدولة الوسطى، نحو 1900 ق.م)
+Kinaḫnu / Kinaḫḫi (Akkadian) · pꜣ-Knꜥn (Egyptian)|Kinaḫnu / Kinaḫḫi (אכדית) · pꜣ-Knꜥn (מצרית)|Kinaḫnu / Kinaḫḫi (بالأكدية) · pꜣ-Knꜥn (بالمصرية)
+Mesopotamian and Syrian scribes, the Amarna letters, Egyptian texts|סופרים ממסופוטמיה ומסוריה, מכתבי אל־עמארנה, טקסטים מצריים|كتبة من بلاد الرافدين وسوريا، ورسائل العمارنة، ونصوص مصرية
+The first name in our sources for the land as a whole. Kings writing to Pharaoh in the 14th century BCE call his province in Asia “Canaan.”|השם הראשון במקורותינו לארץ בכללותה. מלכים הכותבים לפרעה במאה ה־14 לפנה״ס מכנים את הפרובינציה שלו באסיה ״כנען״.|أول اسم في مصادرنا للبلاد ككل. فالملوك الذين كتبوا إلى فرعون في القرن الرابع عشر ق.م يسمّون ولايته في آسيا «كنعان».
+“…I went to Ammiya in the land of Canaan.”|״…הלכתי לעמיה שבארץ כנען.״|«…ذهبتُ إلى عمّيا في أرض كنعان.»
+Statue of Idrimi of Alalakh, lines 18–19 (British Museum 130738), c. 15th century BCE|פסל אידרימי מלך אללח׳, שורות 18–19 (המוזיאון הבריטי 130738), בערך המאה ה־15 לפנה״ס|تمثال إدريمي ملك ألالاخ، السطران 18–19 (المتحف البريطاني 130738)، نحو القرن الخامس عشر ق.م
+“Canaan is your land, and its kings are your servants.”|״כנען היא ארצך, ומלכיה הם עבדיך.״|«كنعان أرضك، وملوكها عبيدك.»
+Amarna letter EA 8, line 25 (Burna-Buriash of Babylon to Amenhotep IV), c. 1350 BCE|מכתב אל־עמארנה EA 8, שורה 25 (בורנה־בוריאש מלך בבל אל אמנחתפ הרביעי), בערך 1350 לפנה״ס|رسالة العمارنة EA 8، السطر 25 (من بورنابورياش ملك بابل إلى أمنحتب الرابع)، نحو 1350 ق.م
+“Canaan is plundered with every evil; Ashkelon is carried off; Gezer is seized; Yenoam is made nonexistent; Israel is laid waste, its seed is not.”|״כנען נבזזה בכל רע; אשקלון נלקחה בשבי; גזר נתפסה; ינועם נעשתה כלא הייתה; ישראל שוממה, זרעו איננו.״|«نُهبت كنعان بكل شر؛ وسُبيت عسقلان؛ واستُولي على جازر؛ وصارت ينوعام كأنها لم تكن؛ وأُقفرت إسرائيل، ونسلها لم يعد موجودًا.»
+Merneptah Stele, lines 26–28 (Cairo JE 34025), c. 1208 BCE|אסטלת מרנפתח, שורות 26–28 (קהיר JE 34025), בערך 1208 לפנה״ס|لوحة مرنبتاح، الأسطر 26–28 (القاهرة JE 34025)، نحو 1208 ق.م
+Earlier candidate: a Mari letter of the 18th century BCE naming “Kinaḫnum” people; if it holds, the name reaches back to c. 1750 BCE.|מועמד קדום יותר: מכתב ממארי מן המאה ה־18 לפנה״ס המזכיר אנשי ״Kinaḫnum״; אם הזיהוי יעמוד, השם מוקדם עד בערך 1750 לפנה״ס.|مرشّح أقدم: رسالة من ماري من القرن الثامن عشر ق.م تذكر أهل «Kinaḫnum»؛ فإن صحّ ذلك، يعود الاسم إلى نحو 1750 ق.م.
+Israel and Canaan. The Merneptah Stele names “Israel” beside Canaan, but writes it as a people, not as a land or a city. So the first “Israel” is a group living in Canaan. When “Israel” becomes the name of a land is a later step (Iron Age).|ישראל וכנען. אסטלת מרנפתח מזכירה את ״ישראל״ לצד כנען, אך כותבת אותו כשם של עם, לא של ארץ או של עיר. ״ישראל״ הראשון הוא אפוא קבוצה החיה בכנען. מתי נעשה ״ישראל״ לשמה של ארץ, זהו שלב מאוחר יותר (תקופת הברזל).|إسرائيل وكنعان. تذكر لوحة مرنبتاح «إسرائيل» إلى جانب كنعان، لكنها تكتبه اسمًا لشعب، لا لأرض أو مدينة. فـ«إسرائيل» الأولى جماعة تعيش في كنعان. أما متى صار «إسرائيل» اسمًا لأرض فخطوة لاحقة (العصر الحديدي).
+Ḫꜣrw|-|-
+Egyptian texts of the New Kingdom|טקסטים מצריים מתקופת הממלכה החדשה|نصوص مصرية من عهد الدولة الحديثة
+Used beside “Canaan” for Egypt's Asian province; the name comes from the Hurrians. Its range overlaps Canaan.|שימש לצד ״כנען״ לפרובינציה המצרית באסיה; מקור השם בחורים. תחומו חופף את כנען.|استُعمل إلى جانب «كنعان» اسمًا لولاية مصر في آسيا؛ والاسم مأخوذ من الحوريين. ويتداخل نطاقه مع كنعان.
+Candidate anchor: Papyrus Anastasi I or the Amada stele of Merneptah, where Ḫurru is named.|מועמד לעוגן: פפירוס אנסטסי א׳ או אסטלת מרנפתח מעמדה, שבהם נזכרת ח׳ורו.|مرتكز مرشّح: بردية أنستاسي الأولى أو لوحة مرنبتاح في عمدا، حيث يُذكر اسم خورو.
+Israel (the kingdom)|ישראל (הממלכה)|إسرائيل (المملكة)
+ישראל · yśrʾl|ישראל|ישראל · yśrʾl
+Its own kings' neighbours (Moab, Aram); Assyrians called it “House of Omri”|שכניהם של מלכיה (מואב, ארם); האשורים קראו לה ״בית עמרי״|جيران ملوكها (مؤاب وآرام)؛ وسمّاها الآشوريون «بيت عمري»
+In the 9th century BCE “Israel” is the name of a kingdom in the north and centre of the hill country. It is one of several kingdoms in the land, not a name for all of it.|במאה ה־9 לפנה״ס ״ישראל״ הוא שמה של ממלכה בצפון אזור ההר ובמרכזו. היא אחת מכמה ממלכות בארץ, ולא שם לארץ כולה.|في القرن التاسع ق.م كان «إسرائيل» اسم مملكة في شمال المنطقة الجبلية ووسطها. وهي واحدة من عدة ممالك في البلاد، لا اسمًا للبلاد كلها.
+“Omri was king of Israel, and he oppressed Moab many days.”|״עמרי מלך ישראל, ויענה את מואב ימים רבים.״|«كان عمري ملك إسرائيل، وقد أذلّ مؤاب أيامًا كثيرة.»
+Mesha Stele, lines 4–5 (Louvre AO 5066), c. 840 BCE|מצבת מישע, שורות 4–5 (לובר AO 5066), בערך 840 לפנה״ס|مسلة ميشع، السطران 4–5 (اللوفر AO 5066)، نحو 840 ق.م
+“…king of Israel … House of David.”|-|«…ملك إسرائيل … بيت داود.»
+Tel Dan Stele, lines 8–9 (Israel Museum), c. 840–800 BCE|כתובת תל דן, שורות 8–9 (מוזיאון ישראל), בערך 840–800 לפנה״ס|نقش تل دان (تل القاضي)، السطران 8–9 (متحف إسرائيل)، نحو 840–800 ق.م
+Israel, Judah, Canaan. In this period the land has no single name used by everyone. Israel and Judah are two kingdoms; Philistia, Ammon, Moab and Edom are others. The Bible's “land of Canaan” (for the land promised to Israel) and its later “land of Israel” are names that reach back over the whole area. The map will need to show the kingdoms and the larger, ideal land as different things.|ישראל, יהודה, כנען. בתקופה זו אין לארץ שם אחד שהכול משתמשים בו. ישראל ויהודה הן שתי ממלכות; פלשת, עמון, מואב ואדום הן ממלכות אחרות. ״ארץ כנען״ שבמקרא (לארץ המובטחת לישראל) ו״ארץ ישראל״ המאוחרת ממנה הם שמות החלים לאחור על השטח כולו. המפה תצטרך להציג את הממלכות ואת הארץ הגדולה, האידאלית, כשני דברים שונים.|إسرائيل ويهوذا وكنعان. في هذه الفترة لا اسم واحدًا للبلاد يستعمله الجميع. فإسرائيل ويهوذا مملكتان؛ وفلستيا وعمّون ومؤاب وأدوم ممالك أخرى. و«أرض كنعان» في الكتاب المقدس العبري (للأرض الموعودة لإسرائيل) و«أرض إسرائيل» اللاحقة فيه اسمان يشملان المنطقة كلها بأثر رجعي. وسيكون على الخريطة أن تعرض الممالك والأرض الأوسع المثالية كشيئين مختلفين.
+יהודה · KUR Ia-ú-da-a-a|יהודה · KUR Ia-ú-da-a-a|יהודה · KUR Ia-ú-da-a-a
+Its own scribes; Assyrian and Babylonian kings|הסופרים שלה עצמה; מלכי אשור ובבל|كتبتها أنفسهم؛ وملوك آشور وبابل
+“As for Hezekiah the Judahite, who had not submitted to my yoke…”|״ואשר לחזקיהו היהודי, שלא נכנע לעולי…״|«أما حزقيا اليهوذي الذي لم يخضع لنيري…»
+Annals of Sennacherib (Taylor Prism, British Museum 91032), col. iii, 701 BCE|האנאלים של סנחריב (מנסרת טיילור, המוזיאון הבריטי 91032), טור iii, 701 לפנה״ס|حوليات سنحاريب (موشور تايلور، المتحف البريطاني 91032)، العمود iii، 701 ق.م
+פלשת · Peleset · KUR Pa-la-as-tu|פלשת · Peleset · KUR Pa-la-as-tu|פלשת · Peleset · KUR Pa-la-as-tu
+Egyptians (the people Peleset), the Bible, Assyrian kings|המצרים (העם פלסת), המקרא, מלכי אשור|المصريون (شعب بلست)، والكتاب المقدس العبري، وملوك آشور
+The southern coastal plain of the Philistine cities (Gaza, Ashkelon, Ashdod, Ekron, Gath). This name is the root of the later Greek “Palaistinē.”|מישור החוף הדרומי של ערי הפלשתים (עזה, אשקלון, אשדוד, עקרון, גת). שם זה הוא השורש של השם היווני המאוחר יותר Palaistinē.|السهل الساحلي الجنوبي الذي تقع فيه مدن الفلسطيين (غزة وعسقلان وأسدود وعقرون وجت). ومن هذا الاسم جاء الاسم اليوناني اللاحق «Palaistinē».
+“…Tyre, Sidon, Ḫumri [Israel], Edom, Palastu [Philistia], as far as the Great Sea of the setting sun.”|״…צור, צידון, Ḫumri [ישראל], אדום, Palastu [פלשת], עד הים הגדול של מבוא השמש.״|«…صور، وصيدا، وḪumri [إسرائيل]، وأدوم، وPalastu [فلستيا]، حتى البحر الكبير حيث تغرب الشمس.»
+Nimrud slab of Adad-nirari III, c. 800 BCE|לוח מנמרוד של אדד־ניררי השלישי, בערך 800 לפנה״ס|لوح نمرود لأدد نيراري الثالث، نحو 800 ق.م
+“The peoples heard, they trembled; anguish seized the dwellers of Philistia.”|-|«سمعت الشعوب فارتعدت؛ وأخذ الوجع سكان فلستيا.»
+Hebrew Bible, Exodus 15:14|המקרא, שמות טו יד|الكتاب المقدس العبري، سفر الخروج 15:14
+Philistia and Palestine. The later name “Palestine” grows out of “Philistia.” But Philistia was only the southern coast. When and how the name came to cover the whole land is the next step (Herodotus, below), and it should not be read back into the Iron Age.|פלשת ופלשתינה. השם המאוחר ״פלשתינה״ צמח מן השם ״פלשת״. אבל פלשת הייתה רק החוף הדרומי. מתי וכיצד נעשה השם שם לארץ כולה, זהו השלב הבא (הרודוטוס, להלן), ואין לקרוא אותו לאחור אל תקופת הברזל.|فلستيا وفلسطين. اسم «فلسطين» اللاحق نشأ من «فلستيا». لكن فلستيا كانت الساحل الجنوبي وحده. أما متى صار الاسم يشمل البلاد كلها وكيف فهي الخطوة التالية (هيرودوت، أدناه)، ولا ينبغي إسقاطها على العصر الحديدي.
+by c. 600–400 BCE (when the texts were written)|עד בערך 600–400 לפנה״ס (זמן כתיבת הטקסטים)|بحلول نحو 600–400 ق.م (زمن كتابة النصوص)
+Land of Israel|ארץ ישראל|أرض إسرائيل
+The Hebrew Bible|המקרא|الكتاب المقدس العبري
+A name for the whole land as the land of the people Israel, not of one kingdom. The Bible uses it alongside “the land of Canaan.” The texts set the name in earlier times (Moses, Saul); that setting is their story, not a date for the name. The dates here are those of the writing, which are themselves debated.|שם לארץ כולה כארצו של עם ישראל, ולא של ממלכה אחת. המקרא משתמש בו לצד ״ארץ כנען״. הטקסטים מניחים את השם בפי בני תקופות קדומות יותר (משה, שאול); זהו הסיפור שלהם, לא תאריך לשם. התאריכים כאן הם של הכתיבה, וגם הם שנויים במחלוקת.|اسم للبلاد كلها بوصفها أرض شعب إسرائيل، لا أرض مملكة واحدة. ويستعمله الكتاب المقدس العبري إلى جانب «أرض كنعان». وتضع النصوص الاسم في أزمنة أقدم (موسى وشاول)؛ وذلك الإطار هو روايتها، لا تاريخ للاسم. أما التواريخ هنا فهي تواريخ الكتابة، وهي نفسها موضع نقاش.
+“Now no smith was to be found in all the land of Israel.”|-|«ولم يوجد صانع في كل أرض إسرائيل.»
+1 Samuel 13:19|שמואל א יג יט|صموئيل الأول 13:19
+“This is the land that shall fall to you as an inheritance, the land of Canaan according to its borders.”|-|«هذه هي الأرض التي تقع لكم نصيبًا، أرض كنعان بحدودها.»
+Numbers 34:2|במדבר לד ב|سفر العدد 34:2
+Dating biblical texts is itself debated. The anchor shows the name exists in the Hebrew Bible; when a given verse was written is a scholarly question for “Read more.”|תיארוך הטקסטים המקראיים עצמו שנוי במחלוקת. העוגן מראה שהשם קיים במקרא; מתי נכתב פסוק מסוים, זו שאלה מחקרית ל״לקריאה נוספת״.|تأريخ نصوص الكتاب المقدس العبري نفسه موضع نقاش. فالمرتكز يبيّن أن الاسم موجود فيه؛ أما متى كُتبت آية بعينها فسؤال بحثي مكانه «لمزيد من القراءة».
+Beyond the River; Yehud|עבר הנהר; יהד|عبر النهر؛ يهود
+Persian administration (Aramaic); local coins|הממשל הפרסי (ארמית); מטבעות מקומיים|الإدارة الفارسية (بالآرامية)؛ ومسكوكات محلية
+The land is part of the Persian satrapy “Beyond the River” (west of the Euphrates). Jerusalem's small province is Yehud; Samaria, Ashdod and Idumea are others.|הארץ היא חלק מן הסטרפיה הפרסית ״עבר הנהר״ (ממערב לפרת). הפרובינציה הקטנה של ירושלים היא יהד; שומרון, אשדוד ואדומיאה הן פרובינציות אחרות.|كانت البلاد جزءًا من المرزبانية الفارسية «عبر النهر» (غرب الفرات). ومقاطعة أورشليم الصغيرة هي يهود؛ والسامرة وأسدود وإدوميا مقاطعات أخرى.
+“…in the city of Samaria and the rest of Beyond the River.”|״…בעיר שומרון ובשאר עבר הנהר.״|«…في مدينة السامرة وسائر عبر النهر.»
+Ezra 4:10 (Aramaic)|עזרא ד י (ארמית)|سفر عزرا 4:10 (بالآرامية)
+“Yehud”, struck on small silver coins.|״יהד״, טבוע על מטבעות כסף קטנים.|«يهود»، مسكوكة على قطع نقدية فضية صغيرة.
+Yehud coins, 4th century BCE (image to come)|מטבעות יהד, המאה ה־4 לפנה״ס (תמונה תתווסף)|مسكوكات يهود، القرن الرابع ق.م (الصورة لاحقًا)
+Palestine (Syria called Palestine)|פלשתינה (סוריה הקרויה פלשתינה)|فلسطين (سوريا المسمّاة فلسطين)
+Greek writers (an outsider's name)|סופרים יוונים (שם שנתנו זרים)|كتّاب يونانيون (اسم أطلقه غرباء)
+Herodotus is the first writer we have who uses “Palaistinē” for a wide area: the coast and land between Phoenicia and Egypt, and apparently inland as well.|הרודוטוס הוא הסופר הראשון הידוע לנו המשתמש בשם Palaistinē לשטח נרחב: החוף והארץ שבין פיניקיה למצרים, וככל הנראה גם פנים הארץ.|هيرودوت أول كاتب نعرفه يستعمل «Palaistinē» لمنطقة واسعة: الساحل والأرض بين فينيقيا ومصر، ويبدو أنها تشمل الداخل أيضًا.
+“In this province are all Phoenicia, the Syria that is called Palestine, and Cyprus. This is the fifth province.”|״בפרובינציה זו נמצאות פיניקיה כולה, סוריה הקרויה פלשתינה, וקפריסין. זו הפרובינציה החמישית.״|«في هذه الولاية فينيقيا كلها، وسوريا المسمّاة فلسطين، وقبرص. وهذه هي الولاية الخامسة.»
+Herodotus, Histories 3.91|הרודוטוס, היסטוריות 3.91|هيرودوت، التواريخ 3.91
+“This part of Syria, and all of it as far as Egypt, is called Palestine.”|״חלק זה של סוריה, וכל מה שממנו ועד מצרים, קרוי פלשתינה.״|«هذا الجزء من سوريا، وكل ما يليه حتى مصر، يُسمّى فلسطين.»
+Herodotus, Histories 7.89|הרודוטוס, היסטוריות 7.89|هيرودوت، التواريخ 7.89
+Palestine (provisional). How far inland Herodotus' Palestine reaches, and whether he includes the Judeans, is debated. Provisional note only; the meaning of Palestine and Palestinian is a topic Zev will plan on its own.|פלשתינה (זמני). עד כמה מגיעה פלשתינה של הרודוטוס אל פנים הארץ, ואם הוא כולל בה את היהודים, על כך חלוקות הדעות. הערה זמנית בלבד; משמעותם של ״פלשתינה״ ו״פלסטיני״ היא נושא שזאב יתכנן בנפרד.|فلسطين (ملاحظة مؤقتة). إلى أي مدى تصل فلسطين هيرودوت في الداخل، وهل يُدخل اليهوذيين فيها، أمران موضع نقاش. هذه ملاحظة مؤقتة فقط؛ ومعنى فلسطين والفلسطيني موضوع سيخطط له زئيف على حدة.
+Coele-Syria and Phoenicia; Judea|קוילה־סוריה ופיניקיה; יהודה|سوريا الجوفاء وفينيقيا؛ يهودا
+Ptolemaic and Seleucid administration; Jewish writers in Greek|הממשל התלמיי והסלאוקי; סופרים יהודים שכתבו ביוונית|الإدارة البطلمية والسلوقية؛ وكتّاب يهود كتبوا باليونانية
+Under the Ptolemies and Seleucids the land sits in a province called “Coele-Syria and Phoenicia.” Judea (Ioudaia) is the Jewish district around Jerusalem, which the Hasmoneans later grow into a kingdom.|תחת התלמיים והסלאוקים הארץ היא חלק מפרובינציה הקרויה ״קוילה־סוריה ופיניקיה״. יהודה (Ioudaia) היא המחוז היהודי שסביב ירושלים, שהחשמונאים מרחיבים אחר כך לממלכה.|في عهد البطالمة والسلوقيين تقع البلاد في ولاية تُسمّى «سوريا الجوفاء وفينيقيا». أما يهودا (Ioudaia) فهي المنطقة اليهودية حول أورشليم، التي وسّعها الحشمونيون لاحقًا إلى مملكة.
+“…Apollonius son of Tharseas, who at that time was governor of Coele-Syria and Phoenicia.”|״…אפולוניוס בן תרסיאס, שהיה באותה העת מושל קוילה־סוריה ופיניקיה.״|«…أبولونيوس بن ثرسياس، الذي كان في ذلك الوقت والي سوريا الجوفاء وفينيقيا.»
+2 Maccabees 3:5|מקבים ב 3:5|المكابيين الثاني 3:5
+Judaea|יודיאה (פרובינקיה יהודה)|يهودا (Judaea)
+IVDAEA · Ἰουδαία|-|-
+Roman administration; Jewish and Greek writers|הממשל הרומי; סופרים יהודים ויוונים|الإدارة الرومانية؛ وكتّاب يهود ويونانيون
+Rome's name for the Jewish kingdom (under Herod) and then the province. Galilee, Samaria and Idumea are regions within it.|השם שנתנה רומא לממלכה היהודית (בימי הורדוס) ואחר כך לפרובינציה. הגליל, שומרון ואדומיאה הם חבלים בתוכה.|اسم روما للمملكة اليهودية (في عهد هيرودس) ثم للولاية. والجليل والسامرة وإدوميا مناطق فيها.
+“Judaea captured.” Struck on coins after the fall of Jerusalem.|״יהודה השבויה.״ טבוע על מטבעות אחרי נפילת ירושלים.|«يهودا المأسورة.» عبارة سُكّت على النقود بعد سقوط أورشليم.
+Bronze sestertius of Vespasian, Rome, 71 CE (image to come)|ססטרטיוס ברונזה של אספסיאנוס, רומא, 71 לספירה (תמונה תתווסף)|سسترتيوس برونزي لفسباسيان، روما، 71 م (الصورة لاحقًا)
+After the Bar Kokhba revolt the province of Judaea is renamed Syria Palaestina. No decree survives; the date comes from inscriptions and military documents of the 130s.|אחרי מרד בר כוכבא מוחלף שמה של פרובינקיה יהודה לסוריה פלשתינה. לא שרד צו על כך; התאריך נלמד מכתובות וממסמכים צבאיים משנות השלושים של המאה ה־2.|بعد ثورة بار كوخبا غُيّر اسم ولاية يهودا إلى سوريا فلسطين. لم يصلنا أي مرسوم بذلك؛ والتاريخ مستفاد من نقوش ووثائق عسكرية من ثلاثينيات القرن الثاني.
+Candidate anchor: Roman military diploma of 139 CE (CIL XVI 87), usually cited as the earliest dated use; photo and line to transcribe.|מועמד לעוגן: דיפלומה צבאית רומית משנת 139 לספירה (CIL XVI 87), שמובאת לרוב כשימוש המתוארך הקדום ביותר; יש להעתיק תצלום ושורה.|مرتكز مرشّح: شهادة تسريح عسكرية رومانية من عام 139 م (CIL XVI 87)، تُذكر عادةً بوصفها أقدم استعمال مؤرَّخ؛ يلزم نسخ الصورة والسطر.
+Palestine (provisional), told two ways. Many historians read the renaming as a punishment meant to erase Judea's name after the revolt; others point out that “Palaestina” was already the usual Greek name for the area (Herodotus, Philo, Josephus) and see an administrative step. Both readings to be set out in their own words, with sources, in Read more.|פלשתינה (זמני), בשתי גרסאות. היסטוריונים רבים רואים בשינוי השם עונש שנועד למחוק את שמה של יהודה אחרי המרד; אחרים מציינים ש־Palaestina כבר היה השם היווני המקובל לאזור (הרודוטוס, פילון, יוספוס) ורואים בכך צעד מנהלי. שתי הקריאות יובאו בלשונן, עם מקורות, ב״לקריאה נוספת״.|فلسطين (ملاحظة مؤقتة)، بروايتين. يرى مؤرخون كثيرون في تغيير الاسم عقوبة قُصد بها محو اسم يهودا بعد الثورة؛ ويشير آخرون إلى أن «Palaestina» كان أصلًا الاسم اليوناني المعتاد للمنطقة (هيرودوت وفيلون ويوسيفوس) ويرون فيه خطوة إدارية. ستُعرض القراءتان بكلمات أصحابهما، مع المصادر، في «لمزيد من القراءة».
+c. 200 CE onward|מ־200 לספירה בערך ואילך|منذ نحو 200 م
+Land of Israel (in rabbinic usage)|ארץ ישראל (בלשון חז״ל)|أرض إسرائيل (في استعمال الحاخامات القدامى)
+Jewish sages (an insider's name)|חכמי ישראל (שם שנתנו בני המקום)|حكماء اليهود (اسم من داخل الجماعة)
+“There are ten degrees of holiness. The Land of Israel is holier than all other lands.”|-|«هناك عشر درجات من القداسة. أرض إسرائيل أقدس من سائر الأراضي.»
+Mishnah Kelim 1:6, c. 200 CE|משנה כלים א ו, בערך 200 לספירה|المشناه، كيليم 1:6، نحو 200 م
+Palaestina Prima, Secunda, Tertia|פלשתינה הראשונה, השנייה והשלישית|فلسطين الأولى والثانية والثالثة
+Roman (Byzantine) administration; Church councils|הממשל הרומי (הביזנטי); ועידות הכנסייה|الإدارة الرومانية (البيزنطية)؛ والمجامع الكنسية
+The province is split into three: First Palestine (Caesarea, Jerusalem, the coast), Second Palestine (Scythopolis/Beth-Shean, Galilee) and Third Palestine (the Negev and south of the Dead Sea). “The Holy Land” becomes a common Christian name.|הפרובינציה נחלקת לשלוש: פלשתינה הראשונה (קיסריה, ירושלים, החוף), פלשתינה השנייה (סקיתופוליס/בית שאן, הגליל) ופלשתינה השלישית (הנגב ומדרום לים המלח). ״ארץ הקודש״ נעשה שם נוצרי נפוץ.|قُسّمت الولاية إلى ثلاث: فلسطين الأولى (قيسارية وأورشليم والساحل)، وفلسطين الثانية (سكيثوبوليس/بيسان والجليل)، وفلسطين الثالثة (النقب وجنوب البحر الميت). وصار «الأرض المقدسة» اسمًا مسيحيًا شائعًا.
+Candidate anchors: Theodosian Code 7.4.30 (409 CE), Hierocles' Synecdemus (c. 527), Notitia Dignitatum; Madaba map (image).|מועמדים לעוגן: הקודקס התאודוסיאני 7.4.30 (409 לספירה), הסינקדמוס של היירוקלס (בערך 527), Notitia Dignitatum; מפת מידבא (תמונה).|مرتكزات مرشّحة: مدونة ثيودوسيوس 7.4.30 (409 م)، وسينيكديموس لهيروكليس (نحو 527)، وNotitia Dignitatum؛ وخريطة مادبا (صورة).
+Jund Filasṭīn and Jund al-Urdunn|ג׳ונד פלסטין וג׳ונד אל־אורדון|جند فلسطين وجند الأردن
+Umayyad and Abbasid administration; Arab geographers|הממשל האומיי והעבאסי; גאוגרפים ערבים|الإدارة الأموية والعباسية؛ والجغرافيون العرب
+The new rulers keep the Byzantine shape: “Filasṭīn” (capital first Lydda, then Ramla) roughly matches First Palestine, and “al-Urdunn” (the Jordan; capital Tiberias) roughly Second Palestine. Both are districts of al-Shām (greater Syria).|השליטים החדשים שומרים על החלוקה הביזנטית: ״פלסטין״ (שבירתה תחילה לוד ואחר כך רמלה) מקבילה בקירוב לפלשתינה הראשונה, ו״אל־אורדון״ (הירדן; בירתה טבריה) בקירוב לפלשתינה השנייה. שניהם מחוזות של א־שאם (סוריה הגדולה).|أبقى الحكام الجدد على التقسيم البيزنطي: فـ«فلسطين» (وعاصمتها اللد أولًا ثم الرملة) تقابل تقريبًا فلسطين الأولى، و«الأردن» (وعاصمتها طبرية) تقابل تقريبًا فلسطين الثانية. وكلاهما من أجناد الشام.
+Candidate anchors: al-Muqaddasī, Aḥsan al-taqāsīm (985), the chapter on the districts of al-Shām; Umayyad copper coins naming the mint “Filasṭīn”; al-Yaʿqūbī, Kitāb al-buldān (891).|מועמדים לעוגן: אל־מוקדסי, אחסן א־תקאסים (985), הפרק על מחוזות א־שאם; מטבעות נחושת אומייים הנוקבים בשם בית המטבעה ״פלסטין״; אל־יעקובי, כתאב אל־בלדאן (891).|مرتكزات مرشّحة: المقدسي، «أحسن التقاسيم» (985)، فصل أجناد الشام؛ وفلوس أموية نحاسية تذكر دار الضرب «فلسطين»؛ واليعقوبي، «كتاب البلدان» (891).
+7th century onward|מן המאה ה־7 ואילך|منذ القرن السابع
+The Holy Land|ארץ הקודש|الأرض المقدسة
+الأرض المقدسة · אַדְמַת הַקֹּדֶשׁ · Terra Sancta|אַדְמַת הַקֹּדֶשׁ · الأرض المقدسة · Terra Sancta|الأرض المقدسة · אַדְמַת הַקֹּדֶשׁ · Terra Sancta
+Jewish, Christian and Muslim scripture and tradition|כתבי הקודש והמסורת של היהודים, הנוצרים והמוסלמים|النصوص المقدسة والتقاليد اليهودية والمسيحية والإسلامية
+A name shared by all three traditions, each in its own words.|שם המשותף לשלוש המסורות, כל אחת בלשונה.|اسم تشترك فيه التقاليد الثلاثة، كلٌّ بكلماته.
+“O my people, enter the Holy Land which God has ordained for you.” (Moses to the Israelites)|״הוי בני עמי, היכנסו אל ארץ הקודש אשר ייעד אלוהים לכם.״ (משה אל בני ישראל)|(موسى مخاطبًا بني إسرائيل)
+Qurʾān 5:21|הקוראן 5:21|القرآن، سورة المائدة 5:21
+“The LORD will inherit Judah as his portion in the holy land.”|-|«ويرث الرب يهوذا نصيبًا له في الأرض المقدسة.»
+Zechariah 2:16 (2:12 in English Bibles)|זכריה ב טז|سفر زكريا 2:16 (2:12 في الترجمات الإنجليزية)
+Kingdom of Jerusalem; Outremer|ממלכת ירושלים; אוטרמר|مملكة القدس؛ أوترمير
+Regnum Hierosolymitanum · Outremer|Regnum Hierosolymitanum · Outremer|Regnum Hierosolymitanum · Outremer
+Latin rulers and settlers; Europe (“the land beyond the sea”)|השליטים והמתיישבים הלטינים; אירופה (״הארץ שמעבר לים״)|الحكام والمستوطنون اللاتين؛ وأوروبا («الأرض وراء البحر»)
+The Frankish state takes its name from its capital. Latin writers still call the land “Palaestina” and its settlers sometimes “Palestinians.”|המדינה הפרנקית נקראת על שם בירתה. סופרים לטינים ממשיכים לקרוא לארץ Palaestina, ולמתיישביה לפעמים ״פלשתינאים״.|أخذت دولة الفرنجة اسمها من عاصمتها. وظل الكتّاب اللاتين يسمّون البلاد «Palaestina»، ويسمّون مستوطنيها أحيانًا «فلسطينيين».
+Fulcher of Chartres, Historia Hierosolymitana III.37, c. 1125|פולשר משארטר, Historia Hierosolymitana III.37, בערך 1125|فوشيه الشارتري، Historia Hierosolymitana III.37، نحو 1125
+Palestinian (provisional). Here “Palestinian” names a Frankish settler. One of many meanings of the word over time, all for the separate topic.|״פלשתינאי״ (זמני). כאן השם ״פלשתינאי״ מציין מתיישב פרנקי. זו אחת ממשמעויותיה הרבות של המילה לאורך הזמן, וכולן שייכות לנושא הנפרד.|«فلسطيني» (ملاحظة مؤقتة). هنا يدلّ «فلسطيني» على مستوطن من الفرنجة. وهو واحد من معانٍ كثيرة للكلمة عبر الزمن، وكلها للموضوع المستقل.
+Part of al-Shām; “Filasṭīn” as a region|חלק מא־שאם; ״פלסטין״ כשם של חבל ארץ|جزء من الشام؛ «فلسطين» اسمًا لإقليم
+Arab geographers and historians; Mamluk administration (by provinces of Gaza, Safad, Damascus, Jerusalem)|גאוגרפים והיסטוריונים ערבים; הממשל הממלוכי (לפי הנפות עזה, צפת, דמשק, ירושלים)|الجغرافيون والمؤرخون العرب؛ والإدارة المملوكية (بحسب نيابات غزة وصفد ودمشق والقدس)
+Mamluk government divides the land into provinces named for their cities. “Filasṭīn” lives on in geography books as the southern part of al-Shām.|השלטון הממלוכי מחלק את הארץ לנפות הנקראות על שם עריהן. ״פלסטין״ ממשיכה להתקיים בספרי הגאוגרפיה כחלקה הדרומי של א־שאם.|قسّم الحكم المملوكي البلاد إلى نيابات سُميت بأسماء مدنها. وبقيت «فلسطين» في كتب الجغرافيا اسمًا للجزء الجنوبي من الشام.
+Candidate anchors: Yāqūt, Muʿjam al-buldān, entry “Filasṭīn” (c. 1225); al-ʿUmarī or al-Qalqashandī on the Mamluk provinces; Mujīr al-Dīn, al-Uns al-jalīl (1496).|מועמדים לעוגן: יאקות, מועג׳ם אל־בלדאן, ערך ״פלסטין״ (בערך 1225); אל־עומרי או אל־קלקשנדי על הנפות הממלוכיות; מוג׳יר א־דין, אל־אונס אל־ג׳ליל (1496).|مرتكزات مرشّحة: ياقوت، «معجم البلدان»، مادة «فلسطين» (نحو 1225)؛ والعمري أو القلقشندي في النيابات المملوكية؛ ومجير الدين، «الأنس الجليل» (1496).
+Sanjaks of al-Shām; the Holy Land; “Palestine” in Europe|הסנג׳קים של א־שאם; ארץ הקודש; ״פלשתינה״ באירופה|سناجق الشام؛ الأرض المقدسة؛ «فلسطين» في أوروبا
+Kudüs-i Şerif · Arz-ı Filistin · Palestine|Kudüs-i Şerif · Arz-ı Filistin · Palestine|Kudüs-i Şerif · Arz-ı Filistin · Palestine
+Ottoman administration (by districts); European travellers and mapmakers (“Palestine”); local writers|הממשל העות׳מאני (לפי מחוזות); נוסעים ומכיני מפות אירופים (״פלשתינה״); סופרים מקומיים|الإدارة العثمانية (بحسب الألوية)؛ ورحالة وصانعو خرائط أوروبيون («Palestine»)؛ وكتّاب محليون
+There is no Ottoman province named Palestine. The land is split into districts (sanjaks) of Jerusalem, Gaza, Nablus, Safed and Acre, under Damascus or Sidon/Beirut. From 1872 Jerusalem is its own district answering to Istanbul. Europeans call the whole “Palestine” or “the Holy Land.”|אין פרובינציה עות׳מאנית בשם פלשתינה. הארץ מחולקת למחוזות (סנג׳קים): ירושלים, עזה, שכם, צפת ועכו, הכפופים לדמשק או לצידון/ביירות. משנת 1872 ירושלים היא מחוז לעצמו הכפוף לאיסטנבול. האירופים קוראים לכול ״פלשתינה״ או ״ארץ הקודש״.|لا توجد ولاية عثمانية باسم فلسطين. فالبلاد مقسّمة إلى ألوية (سناجق): القدس وغزة ونابلس وصفد وعكا، تتبع دمشق أو صيدا/بيروت. ومنذ عام 1872 صارت القدس لواءً مستقلًا يتبع إسطنبول. أما الأوروبيون فيسمّون الكل «فلسطين» أو «الأرض المقدسة».
+…for the purpose of investigating the Archaeology, Geography, Geology and Natural History of Palestine.|…לשם חקירת הארכאולוגיה, הגאוגרפיה, הגאולוגיה ותולדות הטבע של פלשתינה.|…بغرض دراسة آثار فلسطين وجغرافيتها وجيولوجيتها وتاريخها الطبيعي.
+Founding resolution of the Palestine Exploration Fund, London, 1865|החלטת הייסוד של הקרן לחקר ארץ ישראל (Palestine Exploration Fund), לונדון, 1865|قرار تأسيس صندوق استكشاف فلسطين، لندن، 1865
+Ottoman anchors to find: an Ottoman document using “Arz-ı Filistin”; the 1872 order making Jerusalem an independent sanjak.|עוגנים עות׳מאניים שיש למצוא: מסמך עות׳מאני המשתמש ב־Arz-ı Filistin; הצו משנת 1872 שעשה את ירושלים לסנג׳ק עצמאי.|مرتكزات عثمانية مطلوبة: وثيقة عثمانية تستعمل «Arz-ı Filistin»؛ والأمر الصادر عام 1872 الذي جعل القدس سنجقًا مستقلًا.
+Palestine (provisional). Was “Filasṭīn” a living local name in the Ottoman centuries, or mainly a European and learned one? Sources on both sides to be gathered for the separate topic.|פלשתינה (זמני). האם ״פלסטין״ היה שם מקומי חי במאות העות׳מאניות, או בעיקר שם אירופי ומלומד? המקורות לשני הצדדים ייאספו במסגרת הנושא הנפרד.|فلسطين (ملاحظة مؤقتة). هل كان «فلسطين» اسمًا محليًا حيًّا في القرون العثمانية، أم كان في الأساس اسمًا أوروبيًا وعلميًا؟ ستُجمع مصادر الجانبين للموضوع المستقل.
+Filasṭīn (a newspaper's name)|פלסטין (שמו של עיתון)|فلسطين (اسم صحيفة)
+Arab Christian journalists in Jaffa|עיתונאים ערבים נוצרים ביפו|صحفيون عرب مسيحيون في يافا
+The newspaper Filasṭīn is founded in Jaffa in 1911.|העיתון ״פלסטין״ נוסד ביפו ב־1911.|تأسست صحيفة «فلسطين» في يافا عام 1911.
+Anchor: masthead of an early issue (scans exist).|עוגן: כותרת השער של גיליון מוקדם (קיימות סריקות).|مرتكز: ترويسة عدد مبكر (توجد نسخ ممسوحة ضوئيًا).
+Palestine (provisional). One marker in the growth of a local Arab Palestinian identity; for the separate topic.|פלשתינה (זמני). ציון דרך אחד בצמיחתה של זהות ערבית פלסטינית מקומית; לנושא הנפרד.|فلسطين (ملاحظة مؤقتة). إحدى العلامات في نمو هوية عربية فلسطينية محلية؛ للموضوع المستقل.
+Palestine (Mandate)|פלשתינה (המנדט)|فلسطين (الانتداب)
+British administration; League of Nations; all residents in official life|הממשל הבריטי; חבר הלאומים; כלל התושבים בחיים הרשמיים|الإدارة البريطانية؛ وعصبة الأمم؛ وجميع السكان في الحياة الرسمية
+For the first time in modern history, “Palestine” is the official name of a defined country. Its Hebrew form adds “(E.I.)”, Eretz Israel. Transjordan, east of the Jordan, is split off under the same mandate. In these years both Jews and Arabs of the country are “Palestinians” in law.|לראשונה בהיסטוריה המודרנית ״פלשתינה״ היא שמה הרשמי של ארץ מוגדרת. לצורה העברית מוסיפים ״(א״י)״, ארץ ישראל. עבר הירדן, ממזרח לירדן, מופרד תחת אותו מנדט. בשנים אלה גם יהודי הארץ וגם ערביי הארץ הם ״פלשתינאים״ לפי החוק.|لأول مرة في التاريخ الحديث صار «فلسطين» الاسم الرسمي لبلد محدد. وتضيف الصيغة العبرية «(א״י)»، أي أرض إسرائيل. أما شرق الأردن، الواقع شرق النهر، ففُصل تحت الانتداب نفسه. وفي هذه السنوات كان يهود البلاد وعربها معًا «فلسطينيين» في القانون.
+English, Arabic and Hebrew shall be the official languages of Palestine. Any statement or inscription in Arabic on stamps or money in Palestine shall be repeated in Hebrew and any statement or inscription in Hebrew shall be repeated in Arabic.|אנגלית, ערבית ועברית יהיו השפות הרשמיות של פלשתינה. כל הודעה או כתובת בערבית על בולים או על מטבעות בפלשתינה תבוא גם בעברית, וכל הודעה או כתובת בעברית תבוא גם בערבית.|تكون الإنجليزية والعربية والعبرية اللغات الرسمية لفلسطين. وكل بيان أو كتابة بالعربية على الطوابع أو النقود في فلسطين يُكرَّر بالعبرية، وكل بيان أو كتابة بالعبرية يُكرَّر بالعربية.
+Mandate for Palestine, Article 22, League of Nations, 24 July 1922|המנדט על פלשתינה, סעיף 22, חבר הלאומים, 24 ביולי 1922|صك الانتداب على فلسطين، المادة 22، عصبة الأمم، 24 تموز/يوليو 1922
+Image anchor to add: a Palestine Mandate coin or stamp with the three-language legend.|עוגן תמונה להוספה: מטבע או בול של פלשתינה המנדטורית עם הכיתוב בשלוש השפות.|مرتكز مصوّر للإضافة: قطعة نقدية أو طابع من فلسطين الانتدابية بكتابة باللغات الثلاث.
+Palestine and Palestinian (provisional). Under the Mandate “Palestinian” is a legal nationality held by Jews and Arabs alike (e.g. The Palestine Post, the Palestine Philharmonic). Core material for the separate topic.|פלשתינה ופלשתינאי (זמני). תחת המנדט ״פלשתינאי״ הוא נתינות חוקית המשותפת ליהודים ולערבים (למשל The Palestine Post, התזמורת הפילהרמונית הארץ־ישראלית, ששמה באנגלית Palestine Philharmonic). חומר מרכזי לנושא הנפרד.|فلسطين والفلسطيني (ملاحظة مؤقتة). في عهد الانتداب كانت «فلسطيني» جنسية قانونية يحملها اليهود والعرب على السواء (مثل صحيفة The Palestine Post وأوركسترا فلسطين الفيلهارمونية). مادة أساسية للموضوع المستقل.
+1948 onward|מ־1948 ואילך|منذ 1948
+14 May 1948 –|14 במאי 1948 –|14 أيار/مايو 1948 –
+Israel; Land of Israel|ישראל; ארץ ישראל|إسرائيل؛ أرض إسرائيل
+The State of Israel|מדינת ישראל|دولة إسرائيل
+“We hereby declare the establishment of a Jewish state in Eretz-Israel, to be known as the State of Israel.”|-|«نعلن بهذا قيام دولة يهودية في أرض إسرائيل، هي دولة إسرائيل.»
+Declaration of the Establishment of the State of Israel, Tel Aviv, 14 May 1948|ההכרזה על הקמת מדינת ישראל, תל אביב, 14 במאי 1948|إعلان قيام دولة إسرائيل، تل أبيب، 14 أيار/مايو 1948
+West Bank; Gaza Strip|הגדה המערבית; רצועת עזה|الضفة الغربية؛ قطاع غزة
+Jordan (which annexed the West Bank in 1950) and Egypt (which held Gaza)|ירדן (שסיפחה את הגדה המערבית ב־1950) ומצרים (שהחזיקה בעזה)|الأردن (الذي ضمّ الضفة الغربية عام 1950) ومصر (التي سيطرت على غزة)
+The rest of Mandate Palestine is held by Jordan and Egypt. In Gaza, an “All-Palestine Government” is declared in 1948 under Egyptian protection.|שאר פלשתינה המנדטורית מוחזק בידי ירדן ומצרים. בעזה מוכרזת ב־1948 ״ממשלת כל פלסטין״ בחסות מצרית.|كانت بقية فلسطين الانتدابية في يد الأردن ومصر. وفي غزة أُعلنت عام 1948 «حكومة عموم فلسطين» برعاية مصرية.
+Anchors: Jordan's parliament resolution of 24 April 1950; the All-Palestine Government's declaration of 1 October 1948.|עוגנים: החלטת הפרלמנט הירדני מ־24 באפריל 1950; הכרזת ממשלת כל פלסטין מ־1 באוקטובר 1948.|مرتكزات: قرار البرلمان الأردني في 24 نيسان/أبريل 1950؛ وإعلان حكومة عموم فلسطين في 1 تشرين الأول/أكتوبر 1948.
+Judea and Samaria; occupied territories; West Bank|יהודה ושומרון; השטחים הכבושים; הגדה המערבית|يهودا والسامرة؛ الأراضي المحتلة؛ الضفة الغربية
+Israel (“Judea and Samaria,” “the territories”); the UN and most states (“occupied territories”); Palestinians (“occupied Palestinian territory,” “the West Bank”)|ישראל (״יהודה ושומרון״, ״השטחים״); האו״ם ורוב המדינות (״השטחים הכבושים״); הפלסטינים (״השטח הפלסטיני הכבוש״, ״הגדה המערבית״)|إسرائيل («يهودا والسامرة»، «المناطق»)؛ والأمم المتحدة ومعظم الدول («الأراضي المحتلة»)؛ والفلسطينيون («الأرض الفلسطينية المحتلة»، «الضفة الغربية»)
+After the 1967 war Israel holds the West Bank, Gaza, Sinai and the Golan. The same land is named in different ways, each name carrying a view of its status.|אחרי מלחמת 1967 ישראל מחזיקה בגדה המערבית, בעזה, בסיני ובגולן. אותה ארץ נקראת בשמות שונים, וכל שם נושא עמו השקפה על מעמדה.|بعد حرب 1967 سيطرت إسرائيل على الضفة الغربية وغزة وسيناء والجولان. وتُسمّى الأرض نفسها بأسماء مختلفة، يحمل كلٌّ منها رأيًا في وضعها.
+Withdrawal of Israel armed forces from territories occupied in the recent conflict|נסיגת כוחות מזוינים ישראליים משטחים שנכבשו בסכסוך האחרון|انسحاب القوات المسلحة الإسرائيلية من أراضٍ احتُلت في النزاع الأخير
+UN Security Council Resolution 242, 22 November 1967, para. 1(i)|החלטה 242 של מועצת הביטחון של האו״ם, 22 בנובמבר 1967, סעיף 1(i)|قرار مجلس الأمن الدولي 242، 22 تشرين الثاني/نوفمبر 1967، الفقرة 1(i)
+Anchors to add side by side: the Israeli military order of 1968 naming the “Judea and Samaria” region; a Palestinian text of the period in its own words.|עוגנים להוספה זה לצד זה: הצו הצבאי הישראלי משנת 1968 הנוקב בשם אזור ״יהודה ושומרון״; טקסט פלסטיני בן התקופה בלשונו.|مرتكزات تُضاف جنبًا إلى جنب: الأمر العسكري الإسرائيلي لعام 1968 الذي يسمّي منطقة «يهودا والسامرة»؛ ونص فلسطيني من تلك الفترة بكلماته.
+Contested. Each side's name for this land states a claim. The card should set the names side by side, each in its users' own words, without choosing between them.|שנוי במחלוקת. השם שכל צד נותן לארץ זו מביע תביעה. על הכרטיס להציב את השמות זה לצד זה, כל אחד בלשונם של המשתמשים בו, בלי לבחור ביניהם.|موضع خلاف. اسم كل طرف لهذه الأرض يعبّر عن مطالبة. وعلى البطاقة أن تضع الأسماء جنبًا إلى جنب، كلٌّ منها بكلمات من يستعملونه، من دون الاختيار بينها.
+State of Palestine|מדינת פלסטין|دولة فلسطين
+The PLO and the Palestinian Authority; states that recognize it|אש״ף והרשות הפלסטינית; מדינות המכירות בה|منظمة التحرير الفلسطينية والسلطة الفلسطينية؛ والدول التي تعترف بها
+(English text; Arabic original to add)|(תרגום מן הנוסח האנגלי; המקור הערבי יתווסף)|(ترجمة عن النص الإنجليزي؛ يُضاف الأصل العربي لاحقًا)
+The Palestine National Council… hereby proclaims the establishment of the State of Palestine on our Palestinian territory with its capital Holy Jerusalem (Al-Quds Ash-Sharif).|המועצה הלאומית הפלסטינית… מכריזה בזאת על הקמת מדינת פלסטין על אדמתנו הפלסטינית ובירתה ירושלים הקדושה (אל־קודס א־שריף).|يعلن المجلس الوطني الفلسطيني… قيام دولة فلسطين على أرضنا الفلسطينية وعاصمتها القدس الشريف.
+Palestinian Declaration of Independence, Algiers, 15 November 1988|הכרזת העצמאות הפלסטינית, אלג׳יר, 15 בנובמבר 1988|إعلان الاستقلال الفلسطيني، الجزائر، 15 تشرين الثاني/نوفمبر 1988
+Add side by side: UN General Assembly Resolution 67/19 (29 November 2012), non-member observer State status.|להוסיף לצד זה: החלטה 67/19 של עצרת האו״ם (29 בנובמבר 2012), מעמד של מדינה משקיפה שאינה חברה.|يُضاف إلى جانبه: قرار الجمعية العامة للأمم المتحدة 67/19 (29 تشرين الثاني/نوفمبر 2012)، صفة دولة مراقبة غير عضو.
+Contested. What territory the name covers, and whether it is a state, are disputed; show the declaration, the recognitions and the objections each in their own words.|שנוי במחלוקת. איזה שטח מכסה השם, ואם זו מדינה, על כך יש מחלוקת; יש להציג את ההכרזה, את ההכרות ואת ההתנגדויות, כל אחת בלשונה.|موضع خلاف. ما الأرض التي يشملها الاسم، وهل هي دولة، أمران مختلف فيهما؛ تُعرض الإعلانات والاعترافات والاعتراضات كلٌّ بكلماته.
+Names in use today, side by side|השמות הנהוגים כיום, זה לצד זה|الأسماء المستعملة اليوم، جنبًا إلى جنب
+Israel · ארץ ישראל · Palestine · فلسطين · the Holy Land|ישראל · ארץ ישראל · Palestine · فلسطين · ארץ הקודש|إسرائيل · ארץ ישראל · Palestine · فلسطين · الأرض المقدسة
+Everyone, often for overlapping areas|כולם, ולעיתים קרובות לשטחים חופפים|الجميع، وغالبًا لمساحات متداخلة
+The same land is called Israel, the Land of Israel, Palestine, historic Palestine, the Holy Land, Israel and the Palestinian territories, and more. Which area each name covers is the subject of the next layer (borders).|אותה ארץ נקראת ישראל, ארץ ישראל, פלסטין, פלסטין ההיסטורית, ארץ הקודש, ישראל והשטחים הפלסטיניים, ועוד. איזה שטח מכסה כל שם, זה נושאה של השכבה הבאה (הגבולות).|تُسمّى الأرض نفسها إسرائيل، وأرض إسرائيل، وفلسطين، وفلسطين التاريخية، والأرض المقدسة، وإسرائيل والأراضي الفلسطينية، وغير ذلك. أما المساحة التي يشملها كل اسم فموضوع الطبقة التالية (الحدود).

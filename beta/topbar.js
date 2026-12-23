@@ -14,7 +14,8 @@
     ["peoples", "Peoples", "../peoples/"],
     ["terms", "Terms", "../terms/"]
   ];
-  const TRANSLATED = {terms: "all", map: "labels"}, I18N_V = 2;
+  // "all" = the page calls T() itself; "auto" = i18n.js translates whatever text appears on it; "labels" = the map.
+  const TRANSLATED = {terms: "all", map: "labels", cities: "auto", geography: "auto", names: "auto"}, I18N_V = 2;
   const LANGS = [["en", "EN", "English"], ["he", "עב", "עברית"], ["ar", "عر", "العربية"]];
   const me = document.currentScript, page = me.dataset.page;
   const url = new URL(location.href), asked = url.searchParams.get("lang"), known = l => LANGS.some(x => x[0] === l);
@@ -58,7 +59,7 @@
 .i18n-strip{flex:0 0 auto;padding:7px 18px;background:#f3ead7;color:#5c4a1e;border-bottom:1px solid #e0cfa6;font-family:"Figtree",var(--alt-body,"Segoe UI"),system-ui,sans-serif;font-size:13.5px;line-height:1.45}
 .i18n-strip a{color:#2e4a7a}
 @media (max-width:1100px){ .topbar .tb-more{display:none} }
-@media (max-width:860px){ .topbar{gap:14px} .topbar nav a{padding:0 9px} }
+@media (max-width:930px){ .topbar{gap:14px} .topbar nav a{padding:0 9px} }
 @media (max-width:760px){
   .topbar{flex-wrap:wrap;gap:0;padding:10px 12px 0}
   .topbar .tb-brand{font-size:17px}
@@ -116,10 +117,10 @@
   font.href = "https://fonts.googleapis.com/css2?family=" + (lang === "he" ? "Frank+Ruhl+Libre:wght@400;600&family=Heebo:wght@400;500;600" : "Noto+Naskh+Arabic:wght@400;600&family=Noto+Sans+Arabic:wght@400;500;600") + "&display=swap";
   document.head.appendChild(font);
   // A page that is translated in full turns right-to-left. The map keeps its layout; its translated texts turn one by one.
-  if (TRANSLATED[page] === "all"){ document.documentElement.lang = lang; document.documentElement.dir = "rtl"; }
+  if (TRANSLATED[page] === "all" || TRANSLATED[page] === "auto"){ document.documentElement.lang = lang; document.documentElement.dir = "rtl"; }
   window.ATLAS_BAR = () => {
     build();
-    if (TRANSLATED[page] === "labels" && window.I18N) I18N.auto(document.body);
+    if (TRANSLATED[page] && TRANSLATED[page] !== "all" && window.I18N) I18N.auto(document.body);
   };
   // document.write keeps the order: the dictionary, then T(), then the bar, and only then the rest of the page.
   document.write(`<script src="../i18n/${lang}.js?v=${I18N_V}"><\/script><script src="../i18n/i18n.js?v=${I18N_V}"><\/script><script>ATLAS_BAR()<\/script>`);

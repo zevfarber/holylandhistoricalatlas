@@ -9,8 +9,16 @@
   // Years: "c. 1200–1000 BCE", "1517–1918 CE", "701 BCE", "1967 to today"
   const W = he ? {c: "בערך ", b: " לפנה״ס", e: " לספירה", t: " עד היום"} : {c: "نحو ", b: " ق.م", e: " م", t: " حتى اليوم"};
   function years(s){
+    if (s.includes("; ")){ const v = s.split("; ").map(years); return v.every(Boolean) ? v.join(he ? "; " : "؛ ") : null; }
     if (!/^(c\. )?\d+( BCE| CE)?(( ?– ?)(c\. )?\d+( BCE| CE)?| to today)?$/.test(s) || !/[a-z]|CE/.test(s)) return null;
     return s.replace(/c\. /g, W.c).replace(/ BCE/g, W.b).replace(/ CE/g, W.e).replace(/ to today/, W.t);
+  }
+  // Decades: "1920s", "c. 1830s"
+  const DEC = he ? ["ה־10", "ה־20", "ה־30", "ה־40", "ה־50", "ה־60", "ה־70", "ה־80", "ה־90"] : ["عشر", "عشرينيات", "ثلاثينيات", "أربعينيات", "خمسينيات", "ستينيات", "سبعينيات", "ثمانينيات", "تسعينيات"];
+  const CENT = {15: "السادس عشر", 16: "السابع عشر", 17: "الثامن عشر", 18: "التاسع عشر", 19: "العشرين"};
+  function decade(s){
+    const m = /^(c\. )?(1[5-9])([2-9])0s$/.exec(s); if (!m) return null;
+    return (m[1] ? W.c : "") + (he ? "שנות " + DEC[m[3] - 1] + " של המאה ה־" + (+m[2] + 1) : DEC[m[3] - 1] + " القرن " + CENT[m[2]]);
   }
   // Dates with a month: "December 1110", "29 Nov 1947", "Aug–Sept 1950"
   const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -24,7 +32,7 @@
   }
   function find(s){
     if (has(s)) return D.t[s].replace(/^=/, "");
-    const y = years(s) || dates(s); if (y) return y;
+    const y = years(s) || dates(s) || decade(s); if (y) return y;
     // "Akko · Acre": each name on its own; two that come out the same are shown once. All must be known.
     if (s.includes(" · ")){
       const v = s.split(" · ").map(x => /[A-Za-z]/.test(x) ? find(x.trim()) : x);
@@ -43,24 +51,25 @@
   const quote = s => has(s) ? {text: D.t[s].replace(/^=/, ""), original: D.t[s][0] === "="} : null;
 
   // Spaced-out letters are a Latin habit: they tear Arabic words apart and look odd in Hebrew.
-  const css = document.createElement("style"); css.textContent = `[lang="${lang}"],[lang="${lang}"] *{letter-spacing:0 !important}`; document.head.append(css);
+  const css = document.createElement("style"); css.textContent = `[lang="${lang}"],[lang="${lang}"] *{letter-spacing:0 !important} #cm ol.names{direction:rtl;text-align:right;padding:0 18px 0 0}`; document.head.append(css);
 
-  const ATTR = ["title", "aria-label"], SKIP = {SCRIPT: 1, STYLE: 1, TEXTAREA: 1};
+  const ATTR = ["title", "aria-label", "placeholder", "alt"], SKIP = {SCRIPT: 1, STYLE: 1, TEXTAREA: 1};
+  const done = new WeakMap();   // what was written here, so that the observer does not translate a translation again
   function node(n){
     const p = n.parentElement; if (!p || SKIP[p.tagName] || p.closest(".topbar,.i18n-strip")) return;
-    const raw = n.data, s = raw.trim(); if (!/[A-Za-z]|\d/.test(s)) return;
+    const raw = n.data, s = raw.trim(); if (done.get(n) === raw || !/[A-Za-z]|\d/.test(s)) return;
     const v = find(s); if (v == null || v === s) return;
-    n.data = raw.match(/^\s*/)[0] + (v === "-" ? "" : v) + raw.match(/\s*$/)[0];
+    done.set(n, n.data = raw.match(/^\s*/)[0] + (v === "-" ? "" : v) + raw.match(/\s*$/)[0]);
     if (p.classList.contains("tag")) return;   // a few words at the end of an English line keep its direction
     if (p.matches("#bgera, #bgera *, figcaption, .see")){   // a translated text among English ones: turn only itself
       const s = document.createElement("span"); s.lang = lang; s.dir = "rtl"; n.replaceWith(s); s.append(n);
     } else { p.lang = lang; p.dir = "rtl"; }
   }
-  function attrs(e){ if (e.closest(".topbar")) return; for (const a of ATTR){ const s = e.getAttribute(a); if (!s) continue; const v = find(s.trim()); if (v != null && v !== s) e.setAttribute(a, v); } }
+  function attrs(e){ if (e.closest(".topbar")) return; for (const a of ATTR){ const s = e.getAttribute(a); if (!s || s === (done.get(e) || {})[a]) continue; const v = find(s.trim()); if (v != null && v !== s){ done.set(e, Object.assign(done.get(e) || {}, {[a]: v})); e.setAttribute(a, v); } } }
   function walk(r){
     if (r.nodeType === 3) return node(r);
     if (r.nodeType !== 1 || SKIP[r.tagName]) return;
-    attrs(r); r.querySelectorAll("[title],[aria-label]").forEach(attrs);
+    attrs(r); r.querySelectorAll("[title],[aria-label],[placeholder],[alt]").forEach(attrs);
     const w = document.createTreeWalker(r, NodeFilter.SHOW_TEXT), all = []; while (w.nextNode()) all.push(w.currentNode);
     all.forEach(node);
   }

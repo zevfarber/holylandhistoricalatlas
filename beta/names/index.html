@@ -28,16 +28,16 @@ nav.eras{position:sticky;top:0;z-index:2;background:var(--paper);padding:8px 0;b
 nav.eras a{font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:999px;border:1.5px solid var(--accent);text-decoration:none}
 nav.eras a:hover{background:var(--accent);color:#fff}
 h2.era{font-family:var(--display);font-weight:600;font-size:22px;margin:28px 0 6px;scroll-margin-top:56px}
-.line{position:relative;border-left:2px solid var(--rule);margin-left:8px;padding-left:20px}
+.line{position:relative;border-inline-start:2px solid var(--rule);margin-inline-start:8px;padding-inline-start:20px}
 .entry{position:relative;background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:12px 16px;margin:12px 0;box-shadow:0 2px 10px rgba(44,41,36,.06)}
-.entry::before{content:"";position:absolute;left:-28px;top:18px;width:12px;height:12px;border-radius:50%;background:var(--panel);border:2.5px solid var(--accent)}
+.entry::before{content:"";position:absolute;inset-inline-start:-28px;top:18px;width:12px;height:12px;border-radius:50%;background:var(--panel);border:2.5px solid var(--accent)}
 .entry .dates{font-size:13px;color:var(--ink-soft);font-variant-numeric:tabular-nums}
 .entry h3{font-family:var(--display);font-weight:600;font-size:21px;margin:0;line-height:1.2}
 .entry .orig{font-family:var(--display);font-size:16px;color:var(--ink-soft);margin-top:1px}
 .entry .used{font-size:13px;margin-top:4px}.entry .used b{font-weight:600}
 .entry p.note{margin:8px 0 0;font-size:14.5px}
 .chips{margin-top:8px;display:flex;gap:6px;flex-wrap:wrap}
-.anchor{margin-top:10px;padding:10px 12px;border-left:3px solid var(--accent);background:rgba(46,74,122,.05);border-radius:0 4px 4px 0;font-size:13.5px}
+.anchor{margin-top:10px;padding:10px 12px;border-inline-start:3px solid var(--accent);background:rgba(46,74,122,.05);border-radius:0 4px 4px 0;font-size:13.5px}
 .anchor .label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);font-weight:600;margin:0 0 6px}
 .anchor .piece+.piece{margin-top:10px;padding-top:10px;border-top:1px solid rgba(46,74,122,.18)}
 .anchor .q{font-family:var(--display);font-size:16px;margin:0}

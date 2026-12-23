@@ -10,10 +10,14 @@ const fs = require("fs"), path = require("path"), D = __dirname;
 const rows = f => fs.readFileSync(path.join(D, f), "utf8").split("\n").filter(l => l && !l.startsWith("#")).map(l => {
   const p = l.split("|"); if (p.length !== 3) throw new Error(f + ": not three parts: " + l.slice(0, 80)); return p; });
 // HOLD: translated, but not yet through both Gemini passes, so not built (ATLAS_HOLD=0 builds them too, for a local look).
-const CONTENT = ["terms.txt", "names.txt", "eras.txt", "removals.txt", "stops.txt", "rulers.txt", "places.txt", "areas.txt", "areanotes.txt", "debates.txt", "mapquotes.txt", "blurbs.txt", "citynames.txt"];
-const HOLD = process.env.ATLAS_HOLD === "0" ? [] : ["names.txt", "stops.txt", "rulers.txt", "places.txt", "areas.txt", "areanotes.txt", "debates.txt", "mapquotes.txt", "blurbs.txt", "citynames.txt"];
+const CONTENT = ["terms.txt", "names.txt", "eras.txt", "removals.txt", "stops.txt", "rulers.txt", "places.txt", "areas.txt", "areanotes.txt", "debates.txt", "mapquotes.txt", "blurbs.txt", "citynames.txt", "geo.txt", "pages.txt"];
+const HOLD = process.env.ATLAS_HOLD === "0" ? [] : ["names.txt", "stops.txt", "rulers.txt", "places.txt", "areas.txt", "areanotes.txt", "debates.txt", "mapquotes.txt", "blurbs.txt", "citynames.txt", "geo.txt", "pages.txt"];
+const FRONT = process.env.ATLAS_HOLD === "0" ? [] : ["front.txt"];   // the front page's texts, held in the same way
 const text = ["ui.txt", ...CONTENT.filter(f => !HOLD.includes(f))].flatMap(rows), pats = rows("patterns.txt");
 [["he", 1], ["ar", 2]].forEach(([lang, i]) => {
+  const front = FRONT.length ? [] : rows("front.txt");
+  if (front.length) fs.writeFileSync(path.join(D, "..", "front-" + lang + ".js"), "// Built by src/build.js from front.txt; do not edit by hand.\nwindow.I18N_DATA = " +
+    JSON.stringify({t: Object.fromEntries(front.map(r => [r[0].trim(), r[i].trim()])), p: []}).replace(/","/g, '",\n"') + ";\n");
   const t = {}; text.forEach(r => { t[r[0].trim()] = r[i].trim(); });
   fs.writeFileSync(path.join(D, "..", lang + ".js"), "// Built by src/build.js; do not edit by hand.\nwindow.I18N_DATA = " +
     JSON.stringify({t, p: pats.map(r => [r[0], r[i]])}, null, 0).replace(/","/g, '",\n"') + ";\n");

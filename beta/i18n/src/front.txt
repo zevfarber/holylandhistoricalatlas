@@ -1,0 +1,113 @@
+# the front page (/index.html). Built into front-he.js and front-ar.js, not into he.js and ar.js.
+HolyLand Historical Atlas|האטלס ההיסטורי של ארץ הקודש|الأطلس التاريخي للأرض المقدسة
+Beta preview|תצוגת בטא|معاينة تجريبية
+HolyLand|האטלס ההיסטורי|الأطلس التاريخي
+Historical Atlas|של ארץ הקודש|للأرض المقدسة
+A map of the Holy Land’s history in English, Arabic and Hebrew. Every claim on it is tied to a source you can open and read.|מפה של תולדות ארץ הקודש באנגלית, בערבית ובעברית. כל טענה בה קשורה למקור שאפשר לפתוח ולקרוא.|خريطة لتاريخ الأرض المقدسة بالإنجليزية والعربية والعبرية. كل قول فيها مرتبط بمصدر يمكنكم فتحه وقراءته.
+New: a beta preview.|חדש: תצוגת בטא.|جديد: معاينة تجريبية.
+A first working map of borders and places through time is open to explore. It is built in the open and has not yet been reviewed by scholars.|מפה פעילה ראשונה של גבולות ומקומות לאורך הזמן פתוחה לעיון. היא נבנית לעיני הציבור, וחוקרים עדיין לא בדקו אותה.|خريطة عاملة أولى للحدود والأماكن عبر الزمن مفتوحة للاستكشاف. تُبنى علنًا ولم يراجعها باحثون بعد.
+Explore the beta map|למפת הבטא|استكشفوا الخريطة التجريبية
+Get involved|הצטרפו|شاركوا
+How truth anchors work →|איך פועלים עוגני האמת ←|كيف تعمل مرتكزات الحقيقة ←
+The beta map|מפת הבטא|الخريطة التجريبية
+The beta map, live|מפת הבטא, כפי שהיא עכשיו|الخريطة التجريبية، مباشرة
+Choose a period|בחירת תקופה|اختيار فترة
+Explore the map →|למפה ←|استكشفوا الخريطة ←
+Middle Bronze Age, c. 2000–1550 BCE: the great Canaanite city-states, each with its own soft-edged land. Click any area for its sources.|תקופת הברונזה התיכונה, בערך 2000–1550 לפנה״ס: ערי המדינה הכנעניות הגדולות, וסביב כל אחת אדמותיה בשוליים מטושטשים. לחצו על כל שטח כדי לראות את מקורותיו.|العصر البرونزي الأوسط، نحو 2000–1550 ق.م: دول المدن الكنعانية الكبرى، ولكلٍّ منها أرضها ذات الحواف المموّهة. انقروا على أي منطقة لرؤية مصادرها.
+The Crusader kingdom, 1099–1187: a patchwork of royal lands and lordships, with Saladin's lands around it.|הממלכה הצלבנית, 1099–1187: פסיפס של אדמות המלך ושל סניוריות, וסביבו ארצותיו של צלאח א־דין.|المملكة الصليبية، 1099–1187: فسيفساء من أراضي الملك والإقطاعيات، ومن حولها أراضي صلاح الدين.
+The armistice lines, 1949–1967: the first firm borders on the map, with the events of 1947–49 each as its own stop.|קווי שביתת הנשק, 1949–1967: הגבולות החדים הראשונים במפה, ואירועי 1947–49 כל אחד בתחנה משלו.|خطوط الهدنة، 1949–1967: أول حدود محددة على الخريطة، وأحداث 1947–49 لكلٍّ منها محطته الخاصة.
+In the beta now|מה יש בבטא עכשיו|في النسخة التجريبية الآن
+One map, one timeline, a source behind every claim|מפה אחת, ציר זמן אחד, ומקור מאחורי כל טענה|خريطة واحدة، وخط زمني واحد، ومصدر وراء كل قول
+The beta is being built in the open, one place and one period at a time. It has not yet been reviewed by scholars, and it is shared now so that experts and readers can help correct and improve it.|גרסת הבטא נבנית לעיני הציבור, מקום אחר מקום ותקופה אחר תקופה. חוקרים עדיין לא בדקו אותה, והיא מוצגת כבר עכשיו כדי שמומחים וקוראים יוכלו לעזור לתקן ולשפר אותה.|تُبنى النسخة التجريبية علنًا، مكانًا بعد مكان وفترة بعد فترة. لم يراجعها باحثون بعد، وهي تُعرض الآن ليتمكن الخبراء والقراء من المساعدة في تصحيحها وتحسينها.
+Explore the beta map →|למפת הבטא ←|استكشفوا الخريطة التجريبية ←
+Or look a place up:|או חפשו מקום:|أو ابحثوا عن مكان:
+all cities and sites|כל הערים והאתרים|جميع المدن والمواقع
+seas, rivers and mountains|ימים, נהרות והרים|البحار والأنهار والجبال
+names of the land|שמות הארץ|أسماء البلاد
+peoples of the land|עמי הארץ|شعوب البلاد
+key terms|מונחי מפתח|مصطلحات أساسية
+82 moments on one timeline|82 רגעים על ציר זמן אחד|82 لحظة على خط زمني واحد
+Slide from the Canaanite city-states of c. 1750 BCE to the lines of December 2026. The borders change under you.|החליקו מערי המדינה הכנעניות של בערך 1750 לפנה״ס אל הקווים של דצמבר 2026. הגבולות משתנים לנגד עיניכם.|تنقّلوا من دول المدن الكنعانية نحو 1750 ق.م إلى خطوط كانون الأول/ديسمبر 2026. تتغير الحدود أمامكم.
+55 cities and sites|55 ערים ואתרים|55 مدينة وموقعًا
+Enter a city and follow it through its own periods: Akko, Gaza, Jerusalem, Hebron, Nablus, Petra, Tyre and more.|היכנסו אל עיר ועקבו אחריה לאורך תקופותיה: עכו, עזה, ירושלים, חברון, שכם, פטרה, צור ועוד.|ادخلوا إلى مدينة وتابعوها عبر فتراتها: عكا وغزة والقدس والخليل ونابلس والبتراء وصور وغيرها.
+Every removal of a people is its own stop|כל הרחקה של עם היא תחנה בפני עצמה|كل إبعاد لشعب محطة قائمة بذاتها
+From the Assyrian deportations to 1948, 1967 and 2005: each expulsion, flight or ban is marked on the timeline.|מן ההגליות האשוריות ועד 1948, 1967 ו־2005: כל גירוש, בריחה או איסור מסומן על ציר הזמן.|من عمليات الترحيل الآشورية إلى 1948 و1967 و2005: كل طرد أو نزوح أو منع معلَّم على الخط الزمني.
+The evidence, right on the card|הראיות, על הכרטיס עצמו|الأدلة، على البطاقة نفسها
+Each anchor shows the source itself: the quote in its own language, a translation and where to find it.|כל עוגן מראה את המקור עצמו: הציטוט בלשונו, תרגום והיכן למצוא אותו.|يعرض كل مرتكز المصدر نفسه: الاقتباس بلغته، وترجمة له، وأين يوجد.
+The problem|הבעיה|المشكلة
+Everyone argues about this land’s history. Few can check the sources.|כולם מתווכחים על תולדות הארץ הזאת. מעטים יכולים לבדוק את המקורות.|الجميع يجادلون في تاريخ هذه البلاد. وقليلون يستطيعون التحقق من المصادر.
+People argue about the Holy Land’s past in newspapers, classrooms, parliaments and at the dinner table.|אנשים מתווכחים על עברה של ארץ הקודש בעיתונים, בכיתות, בפרלמנטים וליד שולחן האוכל.|يتجادل الناس في ماضي الأرض المقدسة في الصحف والصفوف والبرلمانات وعلى مائدة العشاء.
+The evidence they argue over is scattered across archives, excavation reports and libraries on three continents, and written in Hebrew, Arabic, Greek, Latin, Aramaic, Syriac, Ottoman Turkish and more. Most readers meet it secondhand, already arranged to support a side.|הראיות שעליהן מתווכחים מפוזרות בארכיונים, בדוחות חפירה ובספריות בשלוש יבשות, וכתובות בעברית, בערבית, ביוונית, בלטינית, בארמית, בסורית, בטורקית עות׳מאנית ועוד. רוב הקוראים פוגשים אותן מיד שנייה, כשהן כבר מסודרות לטובת צד אחד.|الأدلة التي يتجادلون فيها متناثرة في محفوظات وتقارير تنقيب ومكتبات في ثلاث قارات، ومكتوبة بالعبرية والعربية واليونانية واللاتينية والآرامية والسريانية والتركية العثمانية وغيرها. ومعظم القراء يلتقون بها نقلًا عن غيرهم، وقد رُتّبت سلفًا لتؤيد طرفًا.
+The Atlas puts the evidence itself on a map, where anyone can find it.|האטלס מציב את הראיות עצמן על מפה, במקום שבו כל אחד יכול למצוא אותן.|يضع الأطلس الأدلة نفسها على خريطة، حيث يستطيع أي شخص أن يجدها.
+The core|הליבה|الجوهر
+Truth anchors|עוגני אמת|مرتكزات الحقيقة
+A truth anchor is one fact about one place at one time: who lived there, who ruled it, what it was called, what stood there.|עוגן אמת הוא עובדה אחת על מקום אחד בזמן אחד: מי חי שם, מי שלט בו, כיצד נקרא ומה עמד בו.|مرتكز الحقيقة حقيقة واحدة عن مكان واحد في زمن واحد: من عاش فيه، ومن حكمه، وبمَ سُمّي، وما الذي كان قائمًا فيه.
+Each anchor sits on the map with the evidence that demonstrates it: the source in its original language, a translation, and a citation. An anchor holds what the evidence can show and what scholars from every community can agree on. Scholars review each one before it goes up.|כל עוגן מוצב על המפה עם הראיות התומכות בו: המקור בלשון המקור, תרגום והפניה. עוגן מכיל את מה שהראיות יכולות להראות ושחוקרים מכל קהילה יכולים להסכים עליו. חוקרים בודקים כל עוגן לפני שהוא עולה.|يوضع كل مرتكز على الخريطة مع الأدلة التي تثبته: المصدر بلغته الأصلية، وترجمة، وإحالة. ويضمّ المرتكز ما تستطيع الأدلة إظهاره وما يمكن أن يتفق عليه باحثون من كل جماعة. ويراجع الباحثون كل مرتكز قبل نشره.
+Stage one|שלב ראשון|المرحلة الأولى
+Build the anchors|בניית העוגנים|بناء المرتكزات
+Sourced facts, laid out across place, time and peoples. This is the Atlas itself, and the heart of the project.|עובדות המבוססות על מקורות, פרוסות על פני מקום, זמן ועמים. זהו האטלס עצמו, ולב המיזם.|حقائق موثّقة بمصادرها، موزّعة على المكان والزمان والشعوب. هذا هو الأطلس نفسه، وقلب المشروع.
+Stage two|שלב שני|المرحلة الثانية
+Write from the anchors|כתיבה מתוך העוגנים|الكتابة انطلاقًا من المرتكزات
+Essays, symposia and longer studies take up the hard questions. Every claim in them links back to an anchor, so a reader can check each step of the argument.|מסות, רבי־שיח ומחקרים ארוכים יותר עוסקים בשאלות הקשות. כל טענה בהם מקושרת לעוגן, כך שהקורא יכול לבדוק כל שלב בטיעון.|تتناول المقالات والندوات والدراسات الأطول الأسئلة الصعبة. وكل قول فيها مرتبط بمرتكز، فيستطيع القارئ أن يتحقق من كل خطوة في الحجة.
+What you could trace|אחרי מה תוכלו לעקוב|ما يمكنكم تتبّعه
+Questions people ask, followed through the sources|שאלות שאנשים שואלים, במעקב אחר המקורות|أسئلة يطرحها الناس، نتتبعها عبر المصادر
+Some questions come from one community and some from another. The Atlas answers each the same way: place by place and period by period, with the evidence attached.|יש שאלות שבאות מקהילה אחת ויש שבאות מאחרת. האטלס משיב על כולן באותה דרך: מקום אחר מקום ותקופה אחר תקופה, עם הראיות.|بعض الأسئلة يأتي من جماعة وبعضها من أخرى. ويجيب الأطلس عنها جميعًا بالطريقة نفسها: مكانًا بعد مكان وفترة بعد فترة، مع الأدلة.
+Jewish communities in Gaza|קהילות יהודיות בעזה|الجماعات اليهودية في غزة
+From antiquity through the medieval and Ottoman periods to 1929, and from Gush Katif to 2005.|מן העת העתיקה, דרך ימי הביניים והתקופה העות׳מאנית ועד 1929, ומגוש קטיף ועד 2005.|من العصور القديمة مرورًا بالعصور الوسطى والعهد العثماني حتى 1929، ومن غوش قطيف حتى 2005.
+The Arab villages emptied in 1947–49|הכפרים הערביים שהתרוקנו ב־1947–49|القرى العربية التي أُفرغت في 1947–49
+When each was emptied, what the sources record about how, and what stands there today.|מתי התרוקן כל אחד, מה מתעדים המקורות על הדרך שבה זה קרה, ומה עומד שם היום.|متى أُفرغت كلٌّ منها، وما الذي تسجله المصادر عن كيفية ذلك، وما القائم هناك اليوم.
+How the Arab population of the land grew|כיצד גדלה האוכלוסייה הערבית בארץ|كيف نما السكان العرب في البلاد
+From the Nabataeans and Ghassanids before Islam, through the conquest and the Ottoman era, to the British Mandate.|מן הנבטים והע׳סאנים שלפני האסלאם, דרך הכיבוש והתקופה העות׳מאנית, ועד המנדט הבריטי.|من الأنباط والغساسنة قبل الإسلام، مرورًا بالفتح والعهد العثماني، إلى الانتداب البريطاني.
+The name “Palestine”|השם ״פלשתינה״|اسم «فلسطين»
+From Herodotus and the Roman province to the Islamic district of Filastin, the Mandate, and today.|מהרודוטוס ומן הפרובינציה הרומית אל המחוז המוסלמי פלסטין, המנדט וימינו.|من هيرودوت والولاية الرومانية إلى جند فلسطين الإسلامي، والانتداب، واليوم.
+Jewish life between the Romans and Zionism|חיים יהודיים בין הרומאים לציונות|الحياة اليهودية بين الرومان والصهيونية
+Safed, Tiberias, Hebron, Peki’in and Jerusalem across seventeen centuries.|צפת, טבריה, חברון, פקיעין וירושלים לאורך שבע־עשרה מאות שנים.|صفد وطبريا والخليل والبقيعة والقدس عبر سبعة عشر قرنًا.
+Christian Bethlehem|בית לחם הנוצרית|بيت لحم المسيحية
+The town’s churches, pilgrims and Christian families over the past century.|הכנסיות, עולי הרגל והמשפחות הנוצריות של העיר במאה השנים האחרונות.|كنائس المدينة وحجاجها وعائلاتها المسيحية خلال القرن الماضي.
+Jerusalem’s quarters|הרבעים של ירושלים|أحياء القدس
+Who lived where, including the Jewish Quarter after 1948 and the Mughrabi Quarter in 1967.|מי גר היכן, כולל הרובע היהודי אחרי 1948 ורובע המוגרבים ב־1967.|من سكن أين، بما في ذلك الحي اليهودي بعد 1948 وحارة المغاربة في 1967.
+One place, many names|מקום אחד, שמות רבים|مكان واحد، أسماء كثيرة
+Shechem, Neapolis and Nablus; Beit She’an, Scythopolis and Beisan.|שכם, נאפוליס ונאבלוס; בית שאן, סקיתופוליס וביסאן.|شكيم ونيابوليس ونابلس؛ بيت شان وسكيثوبوليس وبيسان.
+Three ways in|שלוש דרכי כניסה|ثلاثة مداخل
+Place|מקום|المكان
+Zoom|התקרבות|التقريب
+Move from the whole region to a valley, a city, a single site. Each level brings its own detail and its own stories.|עברו מן האזור כולו אל עמק, אל עיר, אל אתר יחיד. כל רמה מביאה עמה פרטים וסיפורים משלה.|انتقلوا من المنطقة كلها إلى وادٍ، إلى مدينة، إلى موقع واحد. ولكل مستوى تفاصيله وقصصه.
+Time|זמן|الزمان
+Move through the periods|מעבר בין התקופות|التنقل بين الفترات
+Keep the same landscape and change the century. Watch who lived there, who ruled it, and what it was called.|השאירו את אותו הנוף והחליפו את המאה. ראו מי חי שם, מי שלט בו וכיצד נקרא.|أبقوا على المشهد نفسه وغيّروا القرن. وشاهدوا من عاش هناك، ومن حكمه، وبمَ سُمّي.
+Peoples|עמים|الشعوب
+Follow a community|מעקב אחר קהילה|تتبّع جماعة
+Choose Jews, Arabs, Samaritans, Druze, Christians, Circassians or a people of the past, and the map traces where they lived and moved.|בחרו יהודים, ערבים, שומרונים, דרוזים, נוצרים, צ׳רקסים או עם מן העבר, והמפה תראה היכן חיו ולאן נעו.|اختاروا اليهود أو العرب أو السامريين أو الدروز أو المسيحيين أو الشركس أو شعبًا من الماضي، فتتتبع الخريطة أين عاشوا وإلى أين انتقلوا.
+Who builds it|מי בונה אותו|من يبنيه
+Scholars from every community|חוקרים מכל קהילה|باحثون من كل جماعة
+The Atlas is founded by Zev Farber, a scholar of the Bible and the ancient Near East and Senior Editor at TheTorah.com.|האטלס נוסד בידי זאב פרבר, חוקר המקרא והמזרח הקדום ועורך בכיר ב־TheTorah.com.|أسّس الأطلس زئيف فاربر، وهو باحث في الكتاب المقدس العبري والشرق الأدنى القديم ومحرر أول في TheTorah.com.
+It will be built by historians, archaeologists and philologists of every background, Jewish, Muslim, Christian, Druze and others, working in the region and beyond it. Each period gets its own coordinator. Native speakers edit the Arabic and Hebrew editions. A scholarly board decides which sources ground the Atlas and how its peoples are described.|יבנו אותו היסטוריונים, ארכאולוגים ופילולוגים מכל רקע, יהודים, מוסלמים, נוצרים, דרוזים ואחרים, הפועלים באזור ומחוצה לו. לכל תקופה יהיה רכז משלה. דוברי ערבית ועברית כשפת אם יערכו את המהדורות בשפות אלה. ועדה אקדמית תחליט על אילו מקורות יושתת האטלס וכיצד יתוארו העמים שבו.|سيبنيه مؤرخون وعلماء آثار وعلماء لغات من كل خلفية، يهود ومسلمون ومسيحيون ودروز وغيرهم، يعملون في المنطقة وخارجها. ولكل فترة منسّقها. ويحرر الطبعتين العربية والعبرية متحدثون أصليون. وتقرر هيئة علمية أي المصادر يقوم عليها الأطلس وكيف توصف شعوبه.
+Where things stand|היכן הדברים עומדים|أين وصلت الأمور
+The project is at its starting line|המיזם עומד על קו הזינוק|المشروع عند خط البداية
+Exists now|קיים עכשיו|موجود الآن
+The idea, a written design, a|הרעיון, תכנון כתוב,|الفكرة، وتصميم مكتوب، و
+beta preview of the map|תצוגת בטא של המפה|معاينة تجريبية للخريطة
+, and scholars and institutions who want to take part.|, וחוקרים ומוסדות שרוצים להשתתף.|، وباحثون ومؤسسات يريدون المشاركة.
+Missing|חסר|ناقص
+Funding. The project has none yet and no staff.|מימון. למיזם אין עדיין מימון ואין צוות.|التمويل. ليس للمشروع تمويل بعد ولا طاقم.
+Next|השלב הבא|التالي
+A founding grant, a small team, and scholarly review of the beta’s anchors.|מענק ייסוד, צוות קטן ובדיקה מדעית של עוגני הבטא.|منحة تأسيسية، وفريق صغير، ومراجعة علمية لمرتكزات النسخة التجريبية.
+Three ways to take part|שלוש דרכים להשתתף|ثلاث طرق للمشاركة
+Fund it|מימון|التمويل
+Support the founding stage|תמכו בשלב הייסוד|ادعموا مرحلة التأسيس
+A founding grant pays for the first team and the first anchors. Early funders shape what gets built first.|מענק ייסוד יממן את הצוות הראשון ואת העוגנים הראשונים. המממנים הראשונים ישפיעו על מה שייבנה תחילה.|تموّل المنحة التأسيسية الفريق الأول والمرتكزات الأولى. ويؤثر الممولون الأوائل في ما يُبنى أولًا.
+Talk about funding|לשיחה על מימון|للحديث عن التمويل
+Ask for the full plan →|לבקשת התוכנית המלאה ←|لطلب الخطة الكاملة ←
+Partner with it|שותפות|الشراكة
+Bring your scholars and collections|הביאו את החוקרים ואת האוספים שלכם|شاركوا بباحثيكم ومجموعاتكم
+Universities, libraries, museums and archives: join as a research partner, contribute sources, or host a stage of the work.|אוניברסיטאות, ספריות, מוזאונים וארכיונים: הצטרפו כשותפי מחקר, תרמו מקורות או ארחו שלב של העבודה.|الجامعات والمكتبات والمتاحف ودور المحفوظات: انضموا شركاءَ في البحث، أو ساهموا بمصادر، أو استضيفوا مرحلة من العمل.
+The atlas will be in English, Hebrew and Arabic. Beside scholars, we are looking for language partners, Arabic first, to read and correct the translations, and for other kinds of help too.|האטלס יהיה באנגלית, בעברית ובערבית. לצד חוקרים אנו מחפשים שותפים לשוניים, ובראש ובראשונה לערבית, שיקראו את התרגומים ויתקנו אותם, וגם עזרה מסוגים אחרים.|سيكون الأطلس بالإنجليزية والعبرية والعربية. وإلى جانب الباحثين نبحث عن شركاء لغويين، وللعربية أولًا، يقرؤون الترجمات ويصححونها، وعن أنواع أخرى من المساعدة أيضًا.
+Propose a partnership|הציעו שותפות|اقترحوا شراكة
+Follow it|מעקב|المتابعة
+Hear when the first anchors go up|קבלו הודעה כשיעלו העוגנים הראשונים|اعرفوا متى تُنشر المرتكزات الأولى
+Tell me what you would want to trace. The questions people send help set what we build first.|ספרו לי אחרי מה הייתם רוצים לעקוב. השאלות שאנשים שולחים עוזרות לקבוע מה נבנה תחילה.|أخبروني بما تودّون تتبّعه. فالأسئلة التي يرسلها الناس تساعد في تحديد ما نبنيه أولًا.
+Join the list|הצטרפו לרשימה|انضموا إلى القائمة
+Send a question →|שלחו שאלה ←|أرسلوا سؤالًا ←
+© 2026 HolyLand Historical Atlas, in planning · Founded by Zev I. Farber ·|© 2026 האטלס ההיסטורי של ארץ הקודש, בתכנון · נוסד בידי זאב פרבר ·|© 2026 الأطلس التاريخي للأرض المقدسة، قيد التخطيط · أسّسه زئيف فاربر ·
+Language|שפה|اللغة
+Translated and cross-checked by AI; not yet reviewed by a native reader.|תורגם ונבדק בהצלבה בידי בינה מלאכותית; טרם נבדק בידי קורא ששפת אמו עברית.|ترجمه الذكاء الاصطناعي وراجعه ذكاء اصطناعي آخر؛ ولم يراجعه بعد قارئ لغته الأم العربية.
