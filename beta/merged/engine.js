@@ -180,7 +180,7 @@ function setWide(e, on){
   if (on && e.wide) frame([{ring: e.wide.ring, kind:"unit"}]);
   if (e._wideLab) e._wideLab.classList.toggle("on", on);
 }
-function showDetail(f){
+function showDetail(f, keep){   // keep: do not zoom out to show the whole area
   selected = f;
   document.querySelectorAll(".alab.sel").forEach(x => x.classList.remove("sel"));
   if (f && f._lab) f._lab.classList.add("sel");
@@ -198,7 +198,7 @@ function showDetail(f){
   if (f.more) h += `<details class="more"><summary>Read more</summary><p>${esc(f.more)}</p></details>`;
   if (f.future) h += `<div class="future">To come: ${esc(f.future)}</div>`;
   d.innerHTML = h; d.hidden = false; $("era").hidden = true;
-  if (f.kind !== "wash") frame([f]);
+  if (f.kind !== "wash") frame([f], 0, keep);
   if (window.CITIES) CITIES.areaHook(f, d);   // MERGED: a city-state's card offers to enter the city
   $("back").addEventListener("click", () => showDetail(null));
   d.parentElement.scrollTop = 0;
@@ -217,23 +217,28 @@ function bbox(fs){
   fs.forEach(f => RINGS(f).flat().forEach(([x, y]) => { if (fs.length > 1 && edge([x, y])) return; b[0] = Math.min(b[0], x); b[1] = Math.min(b[1], y); b[2] = Math.max(b[2], x); b[3] = Math.max(b[3], y); }));
   return [[Math.max(b[0], 30.3), Math.max(b[1], 27.3)], [Math.min(b[2], 41.7), Math.min(b[3], 36.7)]];
 }
-function frame(fs, mz){
+// keep = true: never pull a reader who has zoomed in back out to a wider view (a click on the ground, "Hide text")
+const wouldZoomOut = (b, mz) => { const c = map.cameraForBounds(b, {padding: pad(), maxZoom: mz}); return !!c && c.zoom < map.getZoom() - .1; };
+function frame(fs, mz, keep){
   if (!map || !fs.length) return;
-  try { map.fitBounds(bbox(fs), {padding: pad(), duration: 900, maxZoom: mz || 9}); } catch(err){ console.error("frame", err.message); }
+  try {
+    if (keep && wouldZoomOut(bbox(fs), mz || 9)) return;
+    map.fitBounds(bbox(fs), {padding: pad(), duration: 900, maxZoom: mz || 9}); } catch(err){ console.error("frame", err.message); }
 }
 // The era's own areas (not the empire wash or neighbours) decide the view; if it has none, all of them.
-function frameEra(e){
+function frameEra(e, keep){
   // an event with places: zoom to them, so the reader sees where it happened
   if (e.kind === "event" && e.at && e.at.length && map){
     let b = [180, 90, -180, -90];
     e.at.forEach(({ll: [x, y]}) => { b[0] = Math.min(b[0], x); b[1] = Math.min(b[1], y); b[2] = Math.max(b[2], x); b[3] = Math.max(b[3], y); });
     const m = 0.6;
+    if (keep && wouldZoomOut([[b[0] - m, b[1] - m], [b[2] + m, b[3] + m]], 8.3)) return;
     try { map.fitBounds([[b[0] - m, b[1] - m], [b[2] + m, b[3] + m]], {padding: pad(), duration: 900, maxZoom: 8.3}); } catch(err){ console.error("frame", err.message); }
     return;
   }
   let fs = e.features.filter(f => f.kind === "unit" || f.kind === "city" || f.edge === "dotted");
   if (!fs.length) fs = e.features.filter(f => f.kind !== "wash");
-  frame(fs, 7.6);
+  frame(fs, 7.6, keep);
 }
 $("textbtn").addEventListener("click", () => {
   bare = !bare;
@@ -241,7 +246,7 @@ $("textbtn").addEventListener("click", () => {
   $("textbtn").textContent = bare ? "Show text" : "Hide text";
   $("textbtn").setAttribute("aria-pressed", bare);
   if (window.CITIES && CITIES.inside()) return;
-  if (selected) frame([selected]); else frameEra(ERAS[eraIx]);
+  if (selected) frame([selected], 0, true); else frameEra(ERAS[eraIx], true);
 });
 
 // ---------- time ----------
@@ -271,7 +276,7 @@ function setEra(i, quiet){
   ERAS.forEach((e, k) => {
     const on = k === i;
     e.features.forEach(f => f._lab && f._lab.classList.toggle("on", on));
-    (e._arrows || []).forEach(a => a.classList.toggle("on", on));
+    (e._arrows || []).forEach(a => { a.classList.toggle("on", on); if (a.getAttribute("role")) a.tabIndex = on ? 0 : -1; });
     if (!map || !ready) return;
     if (on) softOn(e);
     for (const [id, prop, val] of LAYERS(e)) if (map.getLayer(id)) map.setPaintProperty(id, prop, on ? val : 0);
@@ -383,11 +388,14 @@ function softTrim(){
 // ---------- map ----------
 let map = null, ready = false;
 const MODERN = /transport|road|rail|street|highway|aeroway|airport|building|boundary|admin|poi|place|housenumber|bridge|tunnel|aerialway|ferry|path|pier|landuse|residential|urban|industrial|commercial|label|shield/i;
+// The colours are strongest at the wide view and fade as you zoom in, so that up close the terrain shows
+// (23 Dec 2026). Documented areas and lines keep more of their strength than approximate ones.
+const FADE = (...zv) => ["interpolate", ["linear"], ["zoom"], ...zv];
 // The opacity each layer has when its era is showing.
 const LAYERS = e => [
-  [e.id + "-softr", "raster-opacity", 1], [e.id + "-wash", "fill-opacity", 0],
-  [e.id + "-nb", "fill-opacity", .38], [e.id + "-unit", "fill-opacity", .5],
-  [e.id + "-firm", "line-opacity", .8], [e.id + "-dash", "line-opacity", .95], [e.id + "-dot", "line-opacity", .95], [e.id + "-plan", "fill-opacity", .32], [e.id + "-sel", "line-opacity", .95], [e.id + "-lead", "line-opacity", .85] ];
+  [e.id + "-softr", "raster-opacity", FADE(7.6, 1, 9, .55, 10.5, .3, 12, .2)], [e.id + "-wash", "fill-opacity", 0],
+  [e.id + "-nb", "fill-opacity", .38], [e.id + "-unit", "fill-opacity", FADE(7.6, .5, 9, .38, 11, .25)],
+  [e.id + "-firm", "line-opacity", FADE(7.6, .8, 9.5, .6)], [e.id + "-dash", "line-opacity", .95], [e.id + "-dot", "line-opacity", .95], [e.id + "-plan", "fill-opacity", .32], [e.id + "-sel", "line-opacity", .95], [e.id + "-lead", "line-opacity", .85] ];
 
 // Names must never sit on top of each other. Show them in order of importance (the land's units,
 // then places, then empires and neighbours); a name that would overlap one already shown first drops
@@ -469,7 +477,7 @@ function startMap(){
       add("-plan", "fill", ["==", ["get","edge"], "plan"], {"fill-color":["get","color"]});
       add("-dash", "line", ["match", ["get","edge"], ["dashed","plan"], true, false], {"line-color":["get","color"], "line-width":["interpolate", ["linear"], ["zoom"], 6, 2, 10, 3.5], "line-dasharray":[3, 2]});
       add("-dot", "line", ["==", ["get","edge"], "dotted"], {"line-color":["get","color"], "line-width":["interpolate", ["linear"], ["zoom"], 6, 2, 10, 3.5], "line-dasharray":[0.6, 2.2]});
-      map.addLayer({id: e.id + "-firm", type:"line", source: e.id + "-lines", layout:{"line-join":"round"}, paint:{"line-opacity":0, "line-opacity-transition":T, "line-color":"#3b3a36", "line-width":["interpolate", ["linear"], ["zoom"], 6, 1.2, 10, 2.4]}}, before);
+      map.addLayer({id: e.id + "-firm", type:"line", source: e.id + "-lines", layout:{"line-join":"round"}, paint:{"line-opacity":0, "line-opacity-transition":T, "line-color":"#3b3a36", "line-width":["interpolate", ["linear"], ["zoom"], 6, 1, 10, 1.4, 13, 1.8]}}, before);
       if (e.wide){
         map.addSource(e.id + "-wide", {type:"geojson", data:{type:"Feature", properties:{}, geometry:{type:"LineString", coordinates:e.wide.ring.concat([e.wide.ring[0]])}}});
         map.addLayer({id: e.id + "-wide", type:"line", source: e.id + "-wide", layout:{visibility:"none", "line-join":"round"},
@@ -492,7 +500,7 @@ function startMap(){
       const hits = map.queryRenderedFeatures(ev.point, {layers:[e.id + "-hit"]});
       if (!hits.length){ showDetail(null); return; }
       hits.sort((a, b) => RANK[a.properties.kind] - RANK[b.properties.kind]);
-      showDetail(e.features.find(f => f.id === hits[0].properties.id));
+      showDetail(e.features.find(f => f.id === hits[0].properties.id), true);
     });
     map.on("mousemove", ev => {
       const e = ERAS[eraIx];
@@ -525,12 +533,12 @@ function startMap(){
       }
       d.innerHTML = h;
       d.setAttribute("aria-label", f.title);
-      const go = ev => { ev.stopPropagation(); showDetail(f); };
+      const go = ev => { ev.stopPropagation(); showDetail(f, true); };
       d.addEventListener("click", go);
       d.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " "){ ev.preventDefault(); go(ev); } });
       f._lab = d;
       const w = document.createElement("div"); w.appendChild(d);   // MapLibre sets the wrapper's opacity; ours fades the inner element
-      new maplibregl.Marker({element: w, anchor: "center"}).setLngLat(f.label.at).addTo(map);
+      f._mk = new maplibregl.Marker({element: w, anchor: "center"}).setLngLat(f.label.at).addTo(map);
     });
     // an event's places: a red ring with the place's name
     (e.at || []).forEach(a => (e.arrows = e.arrows || []).push({at: a.ll, text: a.n, cls: a.side === "left" ? "evpin evl" : "evpin"}));
@@ -538,6 +546,12 @@ function startMap(){
       const d = document.createElement("div"); d.className = "arrow" + (a.cls ? " " + a.cls : ""); d.textContent = a.text;
       const w = document.createElement("div"); w.appendChild(d);
       new maplibregl.Marker({element: w, anchor: a.cls === "evpin" ? "left" : a.cls === "evpin evl" ? "right" : "center"}).setLngLat(a.at).addTo(map);
+      if (/^evpin/.test(a.cls || "")){   // the ring opens the card of its place
+        d.setAttribute("role", "button"); d.tabIndex = 0;
+        const go = ev => { ev.stopPropagation(); if (window.CITIES) CITIES.openPlace(e, a); };
+        d.addEventListener("click", go);
+        d.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " "){ ev.preventDefault(); go(ev); } });
+      }
       return d;
     });
   });

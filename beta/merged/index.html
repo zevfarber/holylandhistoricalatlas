@@ -304,6 +304,53 @@ ul.ev{margin:4px 0 0;padding-left:18px;font-size:13.5px;display:flex;flex-direct
 .leavebtn .k{font-weight:400;font-size:12px;opacity:.8;margin-inline-start:8px}
 @media (max-width:760px){ .leavebtn{position:fixed;top:auto;bottom:16px} }
 @media (max-width:760px){ .title{max-height:none} .cstops{margin-left:0} .cstops button{font-size:0} .cstops button.on{font-size:11px;flex:0 0 auto;padding:5px 8px} .cstops button:not(.on) .rg{display:none} }
+/* ---------- 23 Dec 2026: a blue dot has an anchor to open; a small hollow one does not yet ---------- */
+.keyh{margin:8px 0 0;font-size:14px;font-weight:600}
+.phkey{display:none}
+@media (max-width:760px){ .phkey{order:0;display:flex;align-items:center;gap:8px;margin:0 16px;font-size:14px;font-weight:600} .title .keyh{display:none} }
+.dkey{list-style:none;margin:6px 0 0;padding:0;font-size:13px;display:flex;flex-wrap:wrap;gap:4px 16px}
+.dkey li{display:flex;align-items:center;gap:8px}
+.dk{width:8px;height:8px;margin:0 2px;border-radius:50%;background:#fbf7ee;border:1.5px solid #8b8272;flex:none}
+.dk.has{width:12px;height:12px;margin:0;background:var(--accent);border:2px solid #fbf7ee;box-shadow:0 0 0 1px var(--accent)}
+.tmore{margin-top:8px;border-top:1px solid var(--rule);padding-top:8px}
+.tmore summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:13px}
+.tmore summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+.tmore .mock{border-top:0;padding-top:0}
+.cmk .cd,.cmk.main .cd{width:8px;height:8px;background:#fbf7ee;border:1.5px solid #8b8272;box-shadow:none}
+.cmk.has .cd{width:12px;height:12px;background:var(--accent);border:2px solid #fbf7ee;box-shadow:0 0 0 1px var(--accent)}
+.cmk.has .cl{left:16px}.cmk.has.pl .cl{left:auto;right:16px}.cmk.has.pt .cl,.cmk.has.pb .cl{left:50%}
+.cmk.ruin:not(.has) .cd{background:transparent;border-style:dotted}
+.cmk.ev:not(.has) .cd,.cmk.ev.main:not(.has) .cd{background:#fbf7ee;border-color:#8a2f2f;box-shadow:none}
+.cmk.ev.has .cd,.cmk.ev.main.has .cd{background:var(--accent);border-color:#fbf7ee;box-shadow:0 0 0 2px #8a2f2f}
+/* The wrappers of every period's names lie on the map even when their names are hidden, and used to catch clicks
+   meant for a dot or ring beneath them. Only what is showing takes clicks (each .on rule turns them back on). */
+.maplibregl-marker{pointer-events:none}
+.cmk::before,.site::before{content:"";position:absolute;inset:-7px;border-radius:50%}   /* easier to hit than the dot itself */
+.cmk:hover .cd,.site:hover .dot{transform:scale(1.25)}
+.cmk .cd,.site .dot{transition:transform .15s ease}
+.alab.above{transform:translateY(-17px)}
+.arrow.evpin.on{pointer-events:auto;cursor:pointer}
+.arrow.evpin.on:hover{text-decoration:underline dotted;text-underline-offset:4px}
+.arrow.evpin:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.site .dot,.site.ruin .dot{width:10px;height:10px;margin:2px;background:#fbf7ee;border:1.5px solid #8b8272}
+.site.ruin .dot{border-style:dotted}
+.site.has .dot{width:14px;height:14px;margin:0;background:var(--accent);border:2px solid #fbf7ee;box-shadow:0 0 0 1px var(--accent)}
+.site.sel .dot{box-shadow:0 0 0 2px #fbf7ee,0 0 0 4px var(--accent)}
+#cm .sites .d,.clist .d,.clist .main .d,.clist .ev.main .d{width:8px;height:8px;background:#fbf7ee;border:1.5px solid #8b8272}
+#cm .sites .has .d,.clist .has .d,.clist .main.has .d,.clist .ev.main.has .d{background:var(--accent);border:1.5px solid var(--accent)}
+.cpop .tease{all:unset;box-sizing:border-box;display:block;width:100%;cursor:pointer;margin-top:10px;padding:8px 10px;border-left:3px solid var(--accent);background:rgba(46,74,122,.06);border-radius:0 4px 4px 0}
+.cpop .tease:hover{background:rgba(46,74,122,.12)}
+.cpop .tease:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.cpop .tease>*{display:block}
+.cpop .tease .label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);font-weight:600}
+.cpop .tease .role{margin-top:4px;font-size:11px;font-weight:600;color:#7a5a1c;line-height:1.3}
+.cpop .tease img{width:100%;height:96px;object-fit:cover;border-radius:3px;margin-top:5px;background:#e9e4da}
+.cpop .tease .q{font-family:var(--display);font-size:14.5px;line-height:1.35;margin-top:3px}
+.cpop .tease .cap{font-size:12px;color:var(--ink-soft);line-height:1.35;margin-top:4px}
+.cpop .tease .go{font-size:12.5px;font-weight:600;color:var(--accent);margin-top:5px}
+.maplibregl-popup.cpop{z-index:3}   /* above the map credits and buttons */
+@media (max-width:760px){ .cpop .tease img{height:64px} }
+.cpop .tocome{font-size:12px;color:var(--ink-soft);font-style:italic;margin:6px 0 0}
 </style>
 </head>
 <body>
@@ -311,9 +358,16 @@ ul.ev{margin:4px 0 0;padding-left:18px;font-size:13.5px;display:flex;flex-direct
 <div class="app">
 <div id="map" role="application" aria-label="Map of the region with the borders and the cities of the year chosen on the time slider"></div>
 
+<p class="phkey"><span class="dk has"></span><span>Click a blue dot for its anchor, the source itself.</span></p>
 <header class="panel title">
   <div id="maptitle">
     <h1>The Holy Land through time</h1>
+    <p class="keyh">Click a blue dot for its anchor, the source itself.</p>
+    <ul class="dkey">
+      <li><span class="dk has"></span>Has an anchor</li>
+      <li><span class="dk"></span>Anchor still to come</li>
+    </ul>
+    <details class="tmore"><summary>About this map and its colours</summary>
     <p class="mock"><b>Beta map.</b> Borders and cities on one map and one year. The main cities of each period are shown; zoom in for more. Click a city to enter it. Borders are approximate; click any area or name for the reasoning and the evidence.</p>
     <ul class="legend">
       <li><span class="k soft"></span>Approximate: no line known, so the colour fades out</li>
@@ -321,7 +375,10 @@ ul.ev{margin:4px 0 0;padding-left:18px;font-size:13.5px;display:flex;flex-direct
       <li><span class="k wash"></span>An empire over the whole region</li>
       <li><span class="k nb"></span>Neighbouring lands, in muted colours</li>
     </ul>
+    </details>
+    <details class="tmore"><summary id="clisth">Cities</summary>
     <div class="clist" id="clist"></div>
+    </details>
   </div>
   <div id="citytitle" hidden></div>
 </header>
@@ -369,7 +426,7 @@ function oval(cx, cy, rx, ry){
     const cities = [...ai.matchAll(/<script src="(cities\/[^"]+)"/g)].map(m => "../atlas/" + m[1]);
     // All files download at once; async=false keeps them running in this order.
     const data = ["../borders/" + bv, ...cities].map(s => load(s).catch(err => console.error("not loaded:", err.message)));
-    const own = ["main-cities.js?v=5", "engine.js?v=16", "../atlas/city-photos.js?v=1", "cities.js?v=12", "geo-shapes.js?v=1", "geo-data.js?v=2", "geo.js?v=4"].map(load);
+    const own = ["main-cities.js?v=5", "engine.js?v=17", "../atlas/city-photos.js?v=1", "cities.js?v=14", "geo-shapes.js?v=1", "geo-data.js?v=2", "geo.js?v=4"].map(load);
     await Promise.all(data);
     if (!window.BORDERS) throw new Error("borders.js");
     await Promise.all(own);
