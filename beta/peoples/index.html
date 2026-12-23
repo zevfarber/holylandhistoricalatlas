@@ -69,8 +69,8 @@ section.people h2{margin:14px 0 2px;font-size:28px}
 .nm .by{font-size:12.5px;color:var(--ink-soft)}
 .nm .by b{color:var(--ink);font-weight:600}
 .nm.own .n{color:var(--accent)}
-.anchor{margin-top:8px;padding:8px 10px;border-left:3px solid var(--accent);background:rgba(46,74,122,.05);border-radius:0 4px 4px 0;font-size:13.5px}
-.anchor.sci{border-left-color:#5d6b3a;background:rgba(93,107,58,.06)}
+.anchor{margin-top:8px;padding:8px 10px;border-inline-start:3px solid var(--accent);background:rgba(46,74,122,.05);border-start-end-radius:4px;border-end-end-radius:4px;font-size:13.5px}
+.anchor.sci{border-inline-start-color:#5d6b3a;background:rgba(93,107,58,.06)}
 .anchor .label{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);font-weight:600;margin:0 0 3px}
 .anchor .o{font-family:var(--display);font-size:15.5px;margin:0}
 .anchor .t{margin:2px 0 0}
@@ -79,7 +79,7 @@ section.people h2{margin:14px 0 2px;font-size:28px}
 details.more{margin-top:6px;font-size:13px}
 details.more summary{cursor:pointer;color:var(--accent);font-weight:600}
 table.pop{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:6px}
-table.pop th{text-align:left;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);font-weight:600;border-bottom:1px solid var(--rule);padding:4px 6px}
+table.pop th{text-align:start;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);font-weight:600;border-bottom:1px solid var(--rule);padding:4px 6px}
 table.pop td{border-bottom:1px solid var(--rule);padding:6px;vertical-align:top}
 table.pop td.v{font-weight:600}
 table.pop .src{font-size:12.5px;color:var(--ink-soft)}
@@ -95,11 +95,18 @@ table.pop .src{font-size:12.5px;color:var(--ink-soft)}
 .town{display:flex;align-items:center;gap:4px;font-size:12px;font-weight:600;color:var(--ink);text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 2px #fff;white-space:nowrap;pointer-events:none}
 .town i{width:7px;height:7px;border-radius:50%;background:var(--ink);border:1.5px solid #fff;display:inline-block;flex:none}
 .todo{font-size:13px;color:var(--ink-soft);background:rgba(44,41,36,.05);border-radius:5px;padding:8px 12px;margin-top:12px}
-.todo ul{margin:4px 0 0;padding-left:18px}
+.todo ul{margin:4px 0 0;padding-inline-start:18px}
 .related{font-size:13.5px;margin-top:8px}
 .next{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
 .next .card{background:var(--panel);border:1px dashed var(--rule);border-radius:6px;padding:10px 12px;font-size:13.5px}
 .next .card b{font-family:var(--display);font-size:16px}
+/* the time lines run left to right in every language; only the words in them turn */
+.ov>svg,.band svg{direction:ltr}
+.ov text,.band text{unicode-bidi:plaintext}
+.mapwrap{direction:ltr}
+html:not([lang="en"]) .ov text.nx{font-size:11px}
+html[lang="he"] .band text{font-size:10px}
+html[lang="he"] .band text[font-weight]{font-size:12.5px}
 footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid var(--rule);padding-top:12px}
 </style>
 </head>
@@ -268,7 +275,7 @@ function familyChart(p, host){
     link(svg, X(p.from.y), top + k * RH + RH/2, top + i * RH + RH/2, p.color, 3); });
   NEXT.forEach((n, j) => {
     const y = top + (P.length + j) * RH;
-    const t = el("text", {x:L - 10, y:y + RH/2 + 4, "text-anchor":"end", "font-size":13.5, fill:"#9a9080"}, svg); t.textContent = n.name;
+    const t = el("text", {x:L - 10, y:y + RH/2 + 4, "text-anchor":"end", "font-size":13.5, fill:"#9a9080", class:"nx"}, svg); t.textContent = n.name;
     const s = el("text", {x:L + 6, y:y + RH/2 + 4, "font-size":12, "font-style":"italic", fill:"#9a9080"}, svg); s.textContent = "not yet researched";
   });
 })();

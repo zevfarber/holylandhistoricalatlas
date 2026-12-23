@@ -48,3 +48,11 @@
 ^— (.+)$|!— $1|!— $1
 # a list of known names: "Galilee and the north, Jordan valley"
 ^(.+), ([^,]+)$|!$1, $2|!$1، $2
+# the peoples page
+^More anchors \((\d+)\)$|עוגנים נוספים ($1)|مرتكزات أخرى ($1)
+^Anchors \((\d+)\)$|עוגנים ($1)|المرتكزات ($1)
+^Point at a mark on the line to read the event\. The dotted line: (.+)\.$|הצביעו על סימן בקו כדי לקרוא על האירוע. הקו המנוקד: $1.|أشيروا إلى علامة على الخط لقراءة الحدث. الخط المنقّط: $1.
+^(.+) over time$|$1 לאורך הזמן|$1 عبر الزمن
+^(.+) and the peoples that grew out of it$|$1 והעמים שצמחו מהם|$1 والشعوب التي نشأت منهم
+^(.+?): (.+)$|!$1: $2|!$1: $2
+^(.+)\.$|!$1.|!$1.
