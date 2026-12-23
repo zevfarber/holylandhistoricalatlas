@@ -64,6 +64,10 @@
     if (p.matches("#bgera, #bgera *, figcaption, .see")){   // a translated text among English ones: turn only itself
       const s = document.createElement("span"); s.lang = lang; s.dir = "rtl"; n.replaceWith(s); s.append(n);
     } else { p.lang = lang; p.dir = "rtl"; }
+    // A source whose words the atlas gives in English: say that this is a translation of them, not the source itself.
+    if (p.matches(".quote .orig, .anchor p.quote") && v !== "-" && D.t[s] && D.t[s][0] !== "="){
+      const note = document.createElement("small"); note.textContent = lang === "he" ? " [תורגם כאן מאנגלית]" : " [تُرجم هنا عن الإنجليزية]"; p.append(note);
+    }
   }
   function attrs(e){ if (e.closest(".topbar")) return; for (const a of ATTR){ const s = e.getAttribute(a); if (!s || s === (done.get(e) || {})[a]) continue; const v = find(s.trim()); if (v != null && v !== s){ done.set(e, Object.assign(done.get(e) || {}, {[a]: v})); e.setAttribute(a, v); } } }
   function walk(r){
