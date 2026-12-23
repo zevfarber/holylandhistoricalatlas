@@ -6,7 +6,7 @@
 
 const STOPS = [
   {name:"Hellenistic Gadara", from:-300, to:-63, ruler:"The Ptolemies, the Seleucids, then the Hasmoneans", tint:"#d2c4a8", note:"A fortified Hellenistic town; Antiochus III takes it in 218 BCE (Polybius), and Alexander Jannaeus after a ten-month siege (Josephus, to anchor). The Cynic Menippus and the poet Meleager come from Gadara (to anchor)."},
-  {name:"Decapolis city", from:-63, to:324, ruler:"Rome (the Decapolis)", tint:"#d2c4a8", note:"Pompey restores Gadara; it is a city of the Decapolis with theatres, baths and a colonnaded street (excavations, to anchor). The philosopher Philodemus is from here. The Gospels set the healing of a possessed man ‘in the country of the Gadarenes’ (Matthew 8:28)."},
+  {name:"Decapolis city", from:-63, to:324, ruler:"Rome (the Decapolis)", tint:"#d2c4a8", note:"Pompey restores Gadara; it is a city of the Decapolis with theatres, baths and a colonnaded street (excavations, to anchor). The philosopher Philodemus is from here. The Gospels set the healing of a possessed man ‘in the country of the Gadarenes’ (Matthew 8:28). In 66 CE, Josephus says, Gadara and Hippos killed the boldest of their Jews and imprisoned the rest."},
   {name:"Byzantine town", from:324, to:636, ruler:"The Byzantine Empire", tint:"#d2c4a8", note:"A bishopric with a five-aisled church and a church on a terrace (excavations, to anchor)."},
   {name:"Early Islamic", from:636, to:749, ruler:"The caliphates", tint:"#cdb8a2", note:"The town goes on until the earthquake of 749 (excavations, to anchor)."},
   {name:"Village of Umm Qays", from:749, to:1921, ruler:"The Abbasids, Fatimids, Ayyubids, Mamluks, then the Ottoman Empire", tint:"#cdb8a2", note:"A smaller settlement; in the Ottoman period the village of Umm Qays is built on the acropolis from the ancient stones (to anchor). Seetzen identifies Gadara here in 1806 (to anchor)."},
@@ -26,6 +26,7 @@ function perPeriod(from, to, f){
 }
 
 const PERIOD_ANCHORS = STOPS.map(() => null);
+PERIOD_ANCHORS[1] = {"site": "acropolis", "status": "draft", "claim": "In 66 CE, as cities across Syria turned on their Jews, Hippos and Gadara killed the boldest and held the rest in custody, as Josephus tells.", "quote": "moreover, those of Hippos, and those of Gadara, did the like while they put to death the boldest of the Jews, but kept those of whom they were afraid in custody", "where": "Josephus, The Jewish War 2.18.5 (2.478), tr. W. Whiston (Project Gutenberg 2850), on the cities' attacks on their Jews in 66 CE after the killings at Caesarea and Scythopolis."};
 
 const SITES = [
   {id:"acropolis", at:[35.6860, 32.6556], side:"left", phases:[
