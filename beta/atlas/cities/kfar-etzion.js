@@ -14,7 +14,7 @@ const STOPS = [
   {name:"January 1948", from:1948, to:1949, exact:true, ruler:"The British Mandate (war)", tint:"#d6c2a0", note:"Under siege, the bloc's mothers and children are taken out to Jerusalem in a British-escorted convoy in January 1948 (to anchor). The same month a relief force of 35 is killed on the way (to anchor). Each side's account is still being gathered."},
   {name:"May 1948", from:1948, to:1949, exact:true, ruler:"War; then Jordan", tint:"#d6c2a0", note:"On 12–14 May 1948 the Arab Legion and local fighters take the Etzion Bloc; many of Kfar Etzion's defenders are killed, and the other three villages surrender and their people are taken prisoner. What happened at Kfar Etzion after it fell is among the most contested events of the war; each side's accounts are being gathered, and nothing more is shown until every account is anchored in its own words."},
   {name:"Jordanian rule", from:1949, to:1967, ruler:"Jordan (the West Bank, annexed 1950; contested)", tint:"#c8b9a8", note:"The ruins lie in the Jordanian-ruled West Bank; an Arab Legion camp stands nearby (to anchor)."},
-  {name:"Refounded", from:1967, to:2026, ruler:"Israel (military government; contested)", tint:"#c9c0d8", note:"In September 1967 children of the bloc's founders resettle Kfar Etzion, the first Israeli settlement in the West Bank after the war (to anchor). The Gush Etzion settlements grow around it. Their status and the terms used for this rule are contested. Popular culture and memory, on every side (to anchor)."}
+  {name:"Refounded", from:1967, to:2026, ruler:"Israel (military government; contested)", tint:"#c9c0d8", note:"On 27–28 September 1967 young settlers, most of them children of the bloc's founders, move into the former Arab Legion camp on the site and refound Kfar Etzion, the first Israeli settlement in the West Bank after the war; Israeli spokesmen call it a Nahal outpost for security. Jordanian and Palestinian words on it are still to come. The Gush Etzion settlements grow around it. Their status and the terms used for this rule are contested. Popular culture and memory, on every side (to anchor)."}
 ];
 
 function perPeriod(from, to, f){
@@ -29,15 +29,17 @@ function perPeriod(from, to, f){
 
 const PERIOD_ANCHORS = STOPS.map(() => null);
 
+PERIOD_ANCHORS[8] = {"site": "kibbutz", "status": "draft", "claim": "The Jewish Telegraphic Agency's report on the day of the refounding, with the Israeli government's framing. Jordanian and Palestinian words are still to come.", "quote": "An advance party of young settlers moved this morning into the former Jordanian Arab Legion camp on the site of Kfar Etzion and formally reestablished the Jewish settlement there which the Jordanians destroyed in 1948.", "where": "Jewish Telegraphic Agency, 28 Sep 1967 (jta.org archive).", "more": ["Same report: 'official spokesmen reiterated that establishment of Nahal outposts in the territories occupied by Israel was for security reasons and did not prejudice a future political settlement.'"]};
+
 const SITES = [
-  {id:"kibbutz", at:[35.1150, 31.6480], side:"right", phases:[
+  {id:"kibbutz", at:[35.1150, 31.6487], side:"right", phases:[
     ...perPeriod(1927, 1929, {name:"Migdal Eder", state:"active", blurb:"The first village. Position approximate (same hills).", known:"general", basis:"To anchor."}),
     ...perPeriod(1929, 1930, {name:"Migdal Eder (abandoned)", state:"ruin", blurb:"See the 1929 stop.", known:"general", basis:"To anchor."}),
     ...perPeriod(1930, 1936, {name:"Kfar Etzion", state:"active", blurb:"The first Kfar Etzion. Position approximate.", known:"general", basis:"To anchor."}),
     ...perPeriod(1936, 1937, {name:"Kfar Etzion (abandoned)", state:"ruin", blurb:"See the 1936 stop.", known:"general", basis:"To anchor."}),
     ...perPeriod(1937, 1948, {name:"Kfar Etzion", state:"active", blurb:"Kibbutz from 1943. Position approximate.", known:"general", basis:"To anchor."}),
     ...perPeriod(1948, 1967, {name:"Kfar Etzion (ruins)", state:"ruin", blurb:"See the May 1948 stop.", known:"general", basis:"To anchor."}),
-    ...perPeriod(1967, 2027, {name:"Kfar Etzion", state:"active", blurb:"Kibbutz refounded 1967. Status contested. Position approximate.", known:"general", basis:"To anchor."})
+    ...perPeriod(1967, 2027, {name:"Kfar Etzion", state:"active", blurb:"Kibbutz refounded 1967. Status contested. Position: OpenStreetMap.", known:"general", basis:"To anchor."})
   ]}
 ];
 
