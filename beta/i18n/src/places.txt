@@ -59,7 +59,7 @@ Shechem (Sekmem)|שכם (סכמם)|شكيم (سكمم)
 Shechem (destroyed)|שכם (חרבה)|شكيم (مدمَّرة)
 Shechem (almost empty)|שכם (ריקה כמעט)|شكيم (شبه خالية)
 Sikima (Shechem)|סיקימה (שכם)|سيكيما (شكيم)
-Shechem (taken)|שכם (נכבשה)|شكيم (أُخذت)
+Shechem (taken)|שכם (נכבשה)|شكيم (استُولي عليها)
 Shechem (ruin)|שכם (חורבה)|شكيم (خربة)
 Tell Balata (ancient Shechem)|תל בלאטה (שכם הקדומה)|تل بلاطة (شكيم القديمة)
 Flavia Neapolis|פלביה ניאפוליס|فلافيا نيابوليس
@@ -167,7 +167,7 @@ Berosaba (village and garrison)|ברוסבה (כפר וחיל מצב)|بيروس
 Bir al-Sabʿ (ruins)|ביר א־סבע (חורבות)|بئر السبع (أطلال)
 Bir al-Sabʿ (Ottoman town)|ביר א־סבע (עיר עות׳מאנית)|بئر السبع (بلدة عثمانية)
 Beersheba / Bir al-Sabʿ|באר שבע / ביר א־סבע|بئر السبع
-Bir al-Sabʿ / Beersheba (taken 21 October 1948)|ביר א־סבע / באר שבע (נכבשה ב־21 באוקטובר 1948)|بئر السبع (أُخذت في 21 تشرين الأول/أكتوبر 1948)
+Bir al-Sabʿ / Beersheba (taken 21 October 1948)|ביר א־סבע / באר שבע (נכבשה ב־21 באוקטובר 1948)|بئر السبع (استُولي عليها في 21 تشرين الأول/أكتوبر 1948)
 Beersheba (Be'er Sheva)|באר שבע|بئر السبع (بئير شيفع)
 The wells of Bir es-Sabʿ|בארות ביר א־סבע|آبار بئر السبع
 Abraham's Well (visitor centre)|באר אברהם (מרכז מבקרים)|بئر إبراهيم (مركز زوار)
@@ -182,7 +182,7 @@ Acropolis of Scythopolis|האקרופוליס של סקיתופוליס|أكرو
 Acropolis of Scythopolis (round church)|האקרופוליס של סקיתופוליס (הכנסייה העגולה)|أكروبوليس سكيثوبوليس (الكنيسة المستديرة)
 The mound (Baysān)|התל (ביסאן)|التل (بيسان)
 Tell el-Ḥuṣn (ruin)|תל אל־חוצן (חורבה)|تل الحصن (خربة)
-Tell el-Ḥuṣn (taken 11 May 1948)|תל אל־חוצן (נכבש ב־11 במאי 1948)|تل الحصن (أُخذ في 11 أيار/مايو 1948)
+Tell el-Ḥuṣn (taken 11 May 1948)|תל אל־חוצן (נכבש ב־11 במאי 1948)|تل الحصن (استُولي عليه في 11 أيار/مايو 1948)
 Tel Beth Shean (national park)|תל בית שאן (גן לאומי)|تل بيت شان (متنزه وطني)
 Nysa-Scythopolis (Tel Iztabba)|ניסה־סקיתופוליס (תל אצטבה)|نيسا–سكيثوبوليس (تل المصطبة)
 Tel Iztabba|תל אצטבה|تل المصطبة
@@ -207,7 +207,7 @@ Tel Arad (unrecognised Bedouin village)|תל ערד (כפר בדואי לא מו
 Ashkelon (Canaanite city)|אשקלון (עיר כנענית)|عسقلان (مدينة كنعانية)
 Ashkelon (Canaanite city under Egypt)|אשקלון (עיר כנענית תחת מצרים)|عسقلان (مدينة كنعانية تحت حكم مصر)
 Ashkelon (Philistine city)|אשקלון (עיר פלשתית)|عسقلان (مدينة فلستية)
-Ashkelon (Phoenician harbour town)|אשקלון (עיר נמל פיניקית)|عسقلان (بلدة ميناء فينيقية)
+Ashkelon (Phoenician harbour town)|אשקלון (עיר נמל פיניקית)|عسقلان (بلدة مرفئية فينيقية)
 Askalon (Greek and Roman city)|אסקלון (עיר יוונית ורומית)|أسكالون (مدينة يونانية ورومانية)
 Askalon (Byzantine city)|אסקלון (עיר ביזנטית)|أسكالون (مدينة بيزنطية)
 ʿAsqalān (walled frontier fortress)|עסקלאן (מבצר גבול מוקף חומה)|عسقلان (حصن حدودي مسوّر)
@@ -247,7 +247,7 @@ Lydda (town)|לוד (עיר)|اللد (بلدة)
 Lydda (July 1948)|לוד (יולי 1948)|اللد (تموز/يوليو 1948)
 Jisr Jindās (Baybars' bridge)|ג׳סר ג׳נדאס (גשר ביברס)|جسر جنداس (جسر بيبرس)
 Lydda Airport|שדה התעופה לוד|مطار اللد
-Lydda Airport (taken)|שדה התעופה לוד (נכבש)|مطار اللد (أُخذ)
+Lydda Airport (taken)|שדה התעופה לוד (נכבש)|مطار اللد (استُولي عليه)
 Lod Airport (Ben Gurion Airport)|נמל התעופה לוד (נמל התעופה בן גוריון)|مطار اللد (مطار بن غوريون)
 # ramla
 The White Mosque (al-Jāmiʿ al-Abyaḍ)|המסגד הלבן (אל־ג׳אמע אל־אביד)|الجامع الأبيض
@@ -298,7 +298,7 @@ Tel Shikmona (Tell es-Samak)|תל שקמונה (תל א־סמכ)|تل شكمون
 Tel Shikmona — Sycaminum? Porphyreon?|תל שקמונה — סיקמינום? פורפיריאון?|تل شكمونا — سيكامينوم؟ بورفيريون؟
 Tel Shikmona (ruin)|תל שקמונה (חורבה)|تل شكمونا (خربة)
 Ḥayfā (village, then walled town)|חיפא (כפר, ואחר כך עיר מוקפת חומה)|حيفا (قرية، ثم بلدة مسوّرة)
-Cayphas (taken by the Crusaders)|קאיפס (נכבשה בידי הצלבנים)|كايفاس (أخذها الصليبيون)
+Cayphas (taken by the Crusaders)|קאיפס (נכבשה בידי הצלבנים)|كايفاس (استولى عليها الصليبيون)
 Caiphas (Crusader port)|קאיפה (נמל צלבני)|كايفا (ميناء صليبي)
 Ḥayfā (destroyed by Baybars)|חיפא (נהרסה בידי ביברס)|حيفا (دمّرها بيبرس)
 Caiphas (Frankish again)|קאיפה (שוב בידי הפרנקים)|كايفا (فرنجية مجددًا)

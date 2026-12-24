@@ -97,7 +97,7 @@ Held by Egypt, then taken by Israel in November 1948; the Arabs who stay live in
 The remaining Arab inhabitants are moved to the Gaza Strip. Contested: see the 1950 stop.|התושבים הערבים שנותרו מועברים לרצועת עזה. שנוי במחלוקת: ראו את תחנת 1950.|يُنقل من بقي من السكان العرب إلى قطاع غزة. مختلف فيه: انظر محطة 1950.
 The old market town, now the Migdal quarter of Ashkelon; the old mosque is a museum.|עיר השוק הישנה, היום רובע מגדל של אשקלון; המסגד הישן הוא מוזאון.|بلدة السوق القديمة، وهي اليوم حي مجدال في أشكلون؛ والمسجد القديم متحف.
 The Israeli city, from Migdal and the new quarters toward the sea.|העיר הישראלית, ממגדל ומן השכונות החדשות לעבר הים.|المدينة الإسرائيلية، من مجدال والأحياء الجديدة باتجاه البحر.
-Harbour town on the cape. Position approximate.|עיר נמל על הכף. המיקום משוער.|بلدة ميناء على الرأس. الموقع تقريبي.
+Harbour town on the cape. Position approximate.|עיר נמל על הכף. המיקום משוער.|بلدة مرفئية على الرأس. الموقع تقريبي.
 Templar castle on the cape. Position approximate.|מצודה טמפלרית על הכף. המיקום משוער.|قلعة لفرسان الهيكل على الرأس. الموقع تقريبي.
 Arab village among the ruins. Position approximate.|כפר ערבי בין החורבות. המיקום משוער.|قرية عربية بين الأطلال. الموقع تقريبي.
 Closed military area. Position approximate.|שטח צבאי סגור. המיקום משוער.|منطقة عسكرية مغلقة. الموقع تقريبي.
@@ -169,7 +169,7 @@ The old acropolis of the Umayyad town.|האקרופוליס הישן של העי
 The ruined mound above the ruins of Scythopolis: ‘the hill of the fort’.|התל החרב מעל חורבות סקיתופוליס: ׳גבעת המבצר׳.|التل الخرب فوق أطلال سكيثوبوليس: ‹تل الحصن›.
 Taken by the Haganah on the night of 11 May 1948, the day before the town surrendered (see the 1948 card).|נכבש בידי ההגנה בליל 11 במאי 1948, יום לפני כניעת העיר (ראו את כרטיס 1948).|استولت عليه الهاغاناه ليلة 11 أيار/مايو 1948، قبل يوم من استسلام البلدة (انظر بطاقة 1948).
 The excavated mound, part of Beit She'an National Park.|התל החפור, חלק מגן לאומי בית שאן.|التل المنقَّب، جزء من متنزه بيت شآن الوطني.
-The Hellenistic city on the hill north of the stream; abandoned when the Hasmoneans took it, about 107 BCE. Position: Tel Iztabba.|העיר ההלניסטית על הגבעה מצפון לנחל; ננטשה כשלקחו אותה החשמונאים, בערך 107 לפנה״ס. מיקום: תל איצטבה.|المدينة الهلنستية على التل شمالي الوادي؛ هُجرت حين أخذها الحشمونائيون نحو 107 ق.م. الموقع: تل إصطبة.
+The Hellenistic city on the hill north of the stream; abandoned when the Hasmoneans took it, about 107 BCE. Position: Tel Iztabba.|העיר ההלניסטית על הגבעה מצפון לנחל; ננטשה כשלקחו אותה החשמונאים, בערך 107 לפנה״ס. מיקום: תל איצטבה.|المدينة الهلنستية على التل شمالي الوادي؛ هُجرت حين استولى عليها الحشمونائيون نحو 107 ق.م. الموقع: تل إصطبة.
 The hill north of the stream: the Hellenistic city, then a cemetery and a monastery (Lady Mary, to check).|הגבעה מצפון לנחל: העיר ההלניסטית, אחר כך בית קברות ומנזר (הגבירה מריה, לבדיקה).|التل شمالي الوادي: المدينة الهلنستية، ثم مقبرة ودير (السيدة مريم، قيد التحقق).
 The Roman city in the valley below the mound: theatre, baths, temples, colonnaded streets. Position: the city centre in the national park.|העיר הרומית בעמק שמתחת לתל: תיאטרון, בתי מרחץ, מקדשים, רחובות עמודים. מיקום: מרכז העיר בגן הלאומי.|المدينة الرومانية في الوادي تحت التل: مسرح وحمامات ومعابد وشوارع معمّدة. الموقع: وسط المدينة في المتنزه الوطني.
 The Byzantine capital of Palaestina Secunda, walled, with many churches.|הבירה הביזנטית של פלשתינה השנייה, מוקפת חומה, ובה כנסיות רבות.|العاصمة البيزنطية لفلسطين الثانية، مسوّرة، فيها كنائس كثيرة.
@@ -319,7 +319,7 @@ The historic core of Gaza City.|הגרעין ההיסטורי של העיר עז
 The church of the Frankish city.|כנסיית העיר הפרנקית.|كنيسة المدينة الإفرنجية.
 The church, rebuilt as the city's main mosque.|הכנסייה, שנבנתה מחדש כמסגד הראשי של העיר.|الكنيسة، أُعيد بناؤها مسجدًا رئيسيًا للمدينة.
 Heavily damaged in an Israeli strike in December 2023.|נפגע קשות בתקיפה ישראלית בדצמבר 2023.|أُصيب بأضرار جسيمة في غارة إسرائيلية في كانون الأول/ديسمبر 2023.
-Gaza's harbour town on the coast; made a separate city, Constantia, under Constantine. Position on the map is approximate.|עיר הנמל של עזה על החוף; נעשתה עיר נפרדת, קונסטנטיה, בימי קונסטנטינוס. המיקום על המפה משוער.|بلدة ميناء غزة على الساحل؛ صارت مدينة مستقلة، قسطنطيا، في عهد قسطنطين. الموقع على الخريطة تقريبي.
+Gaza's harbour town on the coast; made a separate city, Constantia, under Constantine. Position on the map is approximate.|עיר הנמל של עזה על החוף; נעשתה עיר נפרדת, קונסטנטיה, בימי קונסטנטינוס. המיקום על המפה משוער.|بلدة مرفئية غزة على الساحل؛ صارت مدينة مستقلة، قسطنطيا، في عهد قسطنطين. الموقع على الخريطة تقريبي.
 The city on the hill. Position approximate.|העיר שעל הגבעה. המיקום משוער.|المدينة على التل. الموقع تقريبي.
 Village at the foot of the tell. Position approximate.|כפר למרגלות התל. המיקום משוער.|قرية عند سفح التل. الموقع تقريبي.
 See the 1948 stop. Position approximate.|ראו את תחנת 1948. המיקום משוער.|انظر محطة 1948. الموقع تقريبي.
@@ -432,13 +432,13 @@ The ruined city. Position approximate.|העיר החרבה. המיקום משו�
 Kibbutz founded 1937. Position approximate.|קיבוץ שנוסד בשנת 1937. המיקום משוער.|كيبوتس أُسس سنة 1937. الموقع تقريبي.
 A fortified Canaanite town on the hill above the shore.|עיר כנענית מבוצרת על הגבעה שמעל החוף.|بلدة كنعانية محصّنة على التل فوق الشاطئ.
 An Egyptian fortress on the hill, with its gate.|מבצר מצרי על הגבעה, ושערו.|حصن مصري على التل، مع بوابته.
-A port town of the coast.|עיר נמל לאורך החוף.|بلدة ميناء على الساحل.
+A port town of the coast.|עיר נמל לאורך החוף.|بلدة مرفئية على الساحل.
 A Phoenician port of the Sidonians.|נמל פיניקי של הצידונים.|ميناء فينيقي للصيداويين.
-A Greek port town on the hill.|עיר נמל יוונית על הגבעה.|بلدة ميناء يونانية على التل.
-A harbour town of Judaea.|עיר נמל של יהודה.|بلدة ميناء لليهودية.
-A Christian port town and bishop's seat.|עיר נמל נוצרית ומושב בישוף.|بلدة ميناء مسيحية ومقر أسقف.
+A Greek port town on the hill.|עיר נמל יוונית על הגבעה.|بلدة مرفئية يونانية على التل.
+A harbour town of Judaea.|עיר נמל של יהודה.|بلدة مرفئية لليهودية.
+A Christian port town and bishop's seat.|עיר נמל נוצרית ומושב בישוף.|بلدة مرفئية مسيحية ومقر أسقف.
 The walled port of Ramla.|נמלה המבוצר של רמלה.|ميناء الرملة المسوّر.
-The crusaders' port town and county seat, walled.|עיר הנמל של הצלבנים ומושב הרוזנות, מוקפת חומה.|بلدة ميناء الصليبيين ومقر الكونتية، مسوّرة.
+The crusaders' port town and county seat, walled.|עיר הנמל של הצלבנים ומושב הרוזנות, מוקפת חומה.|بلدة مرفئية الصليبيين ومقر الكونتية، مسوّرة.
 A small town at the anchorage, its citadel pulled down in 1268.|עיר קטנה ליד המעגן, שמצודתה נהרסה בשנת 1268.|بلدة صغيرة عند المرسى، هُدمت قلعتها سنة 1268.
 The old town on its hill above the port.|העיר הישנה על גבעתה מעל הנמל.|البلدة القديمة على تلّها فوق الميناء.
 The old city at the heart of a large Arab town.|העיר העתיקה בלב עיר ערבית גדולה.|البلدة القديمة في قلب مدينة عربية كبيرة.
@@ -860,7 +860,7 @@ The Arab village at the mountain's western foot keeps a name like Daberath of Jo
 Village at the mountain's western foot.|כפר למרגלותיו המערביות של ההר.|قرية عند السفح الغربي للجبل.
 Bedouin settlement on the mountain's slopes; today Shibli–Umm al-Ghanam. When the tribe settled here is to anchor.|יישוב בדואי על מדרונות ההר; היום שיבלי–אום אל־ע׳נם. מועד התיישבות השבט כאן טעון עיגון.|سكن بدوي على سفوح الجبل؛ وهو اليوم الشبلي–أم الغنم. وتاريخ استقرار القبيلة هنا بحاجة إلى مرتكز.
 Jewish village east of the mountain, founded as Mesḥa in 1901 (to anchor).|יישוב יהודי ממזרח להר, נוסד בשם מסחה בשנת 1901 (טעון עיגון).|قرية يهودية شرقي الجبل، أُسست باسم مسحة سنة 1901 (بحاجة إلى مرتكز).
-Port town with a Philistine temple, on the Yarkon. Position approximate.|עיר נמל ובה מקדש פלשתי, על הירקון. המיקום משוער.|بلدة ميناء فيها معبد فلستي، على نهر العوجا (اليركون). الموقع تقريبي.
+Port town with a Philistine temple, on the Yarkon. Position approximate.|עיר נמל ובה מקדש פלשתי, על הירקון. המיקום משוער.|بلدة مرفئية فيها معبد فلستي، على نهر العوجا (اليركون). الموقع تقريبي.
 Settlements and works on the hill in many periods, with gaps.|יישובים ומתקנים על הגבעה בתקופות רבות, עם הפסקות.|سكن ومنشآت على التل في فترات كثيرة، مع انقطاعات.
 A low mound on the north bank of the Yarkon.|תל נמוך בגדה הצפונית של הירקון.|تل منخفض على الضفة الشمالية لنهر العوجا (اليركون).
 Excavated from 1948; now inside the grounds of the Eretz Israel Museum.|נחפר מ־1948; היום בתוך שטח מוזאון ארץ ישראל.|نُقّب منذ 1948؛ وهو اليوم داخل أرض متحف أرض إسرائيل.
