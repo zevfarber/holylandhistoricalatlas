@@ -505,10 +505,10 @@ Palastu|פלסתו|بلستو
 Tyre and Sidon|צור וצידון|صور وصيدا
 Phoenicia|פיניקיה|فينيقيا
 Aram|ארם|آرام
-Ša-imērišu|שא־אמרישו|شا إميريشو
+Ša-imērišu|שא־אימרישו|شا إميريشو
 Udumu|אודומו|أودومو
 the land of Aššur|ארץ אשור|أرض آشور
-Magiddu|מגידו (באשורית)|مجيدو
+Magiddu|מגידו|مجيدو
 Duʾru|דוארו|دوءرو
 Gilead|גלעד|جلعاد
 Dimašqa|דימשקה|ديمشقا
@@ -525,7 +525,7 @@ Ioudaia|יודיאה|يودايا
 Samareia|סמריה|ساماريا
 Galilaia|גלילאיה|غاليلايا
 Idoumaia|אידומאיה|إيدومايا
-Gaza, Ascalon, Joppa, Dor, Ptolemais|עזה, אשקלון, יופה, דור, פטולמאיס|غزة، عسقلان، يوبا، دور، بطلمية
+Gaza, Ascalon, Joppa, Dor, Ptolemais|עזה, אשקלון, יופה, דור, פטולמאיס|غزة، عسقلان، يوبا، دور، بطلمايس
 Ammanitis|עמניטיס|عمّانيتس
 Nabataeans|נבטים|الأنباط
 the Seleucids|הסלאוקים|السلوقيون
@@ -534,7 +534,7 @@ Judea|יהודה|اليهودية
 Gaza, Ascalon, Azotus|עזה, אשקלון, אזוטוס|غزة، عسقلان، أزوتوس
 Gaza, Ascalon|עזה, אשקלון|غزة، عسقلان
 Itureans|יטורים|الإيطوريون
-Gadara, Pella, Gerasa|גדר, פלה, גרש|جدارا، بيلا، جراسا
+Gadara, Pella, Gerasa|גדרה, פלה, גרסה|جدارا، بيلا، جراسا
 Itureans; Nabataeans in Damascus|יטורים; נבטים בדמשק|الإيطوريون؛ والأنباط في دمشق
 Peraia|פראיה|بيرايا
 Gaza, Azotus, Joppa, Dor, Strato's Tower|עזה, אזוטוס, יופה, דור, מגדל סטרטון|غزة، أزوتوس، يوبا، دور، برج ستراتون
@@ -542,9 +542,9 @@ Decapolis|דקפוליס|ديكابوليس
 Rome|רומא|روما
 the kingdom of Herod|ממלכת הורדוס|مملكة هيرودس
 Province of Syria; Egypt|פרובינקיית סוריה; מצרים|ولاية سوريا؛ مصر
-Iudaea|יודיאה|يودايا (باللاتينية)
-Gaulanitis, Batanea, Trachonitis, Auranitis|גולן, בשן, טרכון, חורן|الجولان، البثنية، اللجاة، حوران
-Ituraea and Trachonitis|יטור וטרכון|إيطورية وتراخونيتس
+Iudaea|יודיאה|يودايا
+Gaulanitis, Batanea, Trachonitis, Auranitis|גולניטיס, בטניאה, טרכוניטיס, אורניטיס|جولانيتس، باتانيا، تراخونيتس، أورانيتس
+Ituraea and Trachonitis|יטוריאה וטרכוניטיס|إيطورية وتراخونيتس
 Gaza; Ashkelon|עזה; אשקלון|غزة؛ عسقلان
 Arabia|ערביה|العربية
 the kingdom of Agrippa|ממלכת אגריפס|مملكة أغريباس
@@ -553,18 +553,18 @@ Romans|רומאים|الرومان
 First Palestine|פלשתינה הראשונה|فلسطين الأولى
 Second Palestine|פלשתינה השנייה|فلسطين الثانية
 Palaestina Salutaris|פלשתינה סלוטריס|باليستينا سالوتاريس
-Phoenice|פויניקה|فينيقي
+Phoenice|פויניקה|فينيقيا
 Ērānšahr|אראנשהר|إيرانشهر
 Dāthin|דאת׳ין|داثن
 Dathesmos|דתסמוס|داثسموس
 Ajnādayn|אג׳נאדין|أجنادين
 Bilād al-Shām|בלאד א־שאם|بلاد الشام
-Rhōmaioi (Romans)|רומיוי (רומאים)|رومايوي (الروم)
-Rhōmaioi|רומיוי|رومايوي
+Rhōmaioi (Romans)|רומאיוי (רומאים)|رومايوي (الروم)
+Rhōmaioi|רומאיוי|رومايوي
 Faḥl, 635|פחל, 635|فحل، 635
 al-Yarmūk|אל־ירמוכ|اليرموك
 Hiermouchthas|היירמוכתס|هيرموختاس
-Īliyāʾ|איליאא׳|إيلياء
+Īliyāʾ|איליא|إيلياء
 Bayt al-Maqdis|בית אל־מקדס|بيت المقدس
 the caliphate|הח׳ליפות|الخلافة
 Qaysāriyya|קיסאריה|قيسارية
@@ -592,7 +592,7 @@ Niyābat Ṣafad|ניאבת צפד|نيابة صفد
 Niyābat Ghazza|ניאבת ע׳זה|نيابة غزة
 Niyābat al-Quds|ניאבת אל־קודס|نيابة القدس
 Niyābat Dimashq|ניאבת דמשק|نيابة دمشق
-Niyābat Ṭarābulus|ניאבת טראבלס|نيابة طرابلس
+Niyābat Ṭarābulus|ניאבת טראבולוס|نيابة طرابلس
 Niyābat al-Karak|ניאבת אל־כרכ|نيابة الكرك
 Sultan of the Rūm, the Arabs and the Persians|סולטאן הרום, הערבים והפרסים|سلطان الروم والعرب والعجم
 Ṣafed sancağı|סנג׳ק צפד|سنجق صفد
@@ -608,16 +608,16 @@ Palestine|פלשתינה|فلسطين
 Balqa|אל־בלקא|البلقاء
 Nablus; Jabal Nablus|נאבלוס; ג׳בל נאבלוס|نابلس؛ جبل نابلس
 Akka|עכא|عكا
-Suriye|סורייה (בעות׳מאנית)|سورية
+Suriye|סורייה|سورية
 Palestina (E.Y.)|=פלשתינה (א״י)|فلسطين (أ.إ.)
 Eretz Yisrael|=ארץ ישראל|إيرتس يسرائيل (أرض إسرائيل)
 Emirate of East Jordan|אמירות מזרח הירדן|إمارة شرق الأردن
 Greater Lebanon|לבנון הגדולה|لبنان الكبير
 Kingdom of Egypt|ממלכת מצרים|المملكة المصرية
 Under the French mandate|תחת המנדט הצרפתי|تحت الانتداب الفرنسي
-Jewish State|מדינה יהודית|الدولة اليهودية
-Arab State|מדינה ערבית|الدولة العربية
-Corpus separatum|קורפוס ספרטום|كيان منفصل
+Jewish State|מדינה יהודית|دولة يهودية
+Arab State|מדינה ערבית|دولة عربية
+Corpus separatum|קורפוס ספרטום|كيان منفصل (كوربوس سيباراتوم)
 Hashemite Kingdom of Transjordan|הממלכה ההאשמית של עבר הירדן|مملكة شرق الأردن الهاشمية
 the Hashemite Jordanian Kingdom|הממלכה הירדנית ההאשמית|المملكة الأردنية الهاشمية
 Hashemite Kingdom of Jordan|הממלכה הירדנית ההאשמית|المملكة الأردنية الهاشمية
@@ -625,7 +625,7 @@ West Bank|הגדה המערבית|الضفة الغربية
 Gaza Strip|רצועת עזה|قطاع غزة
 Judea and Samaria|=יהודה ושומרון|يهودا والسامرة
 territories occupied in the recent conflict|שטחים שנכבשו בסכסוך האחרון|أراضٍ احتُلّت في النزاع الأخير
-Arab territories occupied since 1967, including Jerusalem|שטחים ערביים הכבושים מאז 1967, ובכלל זה ירושלים|الأراضي العربية المحتلة منذ 1967، بما فيها القدس
+Arab territories occupied since 1967, including Jerusalem|שטחים ערביים שנכבשו מאז 1967, ובכלל זה ירושלים|أراضٍ عربية محتلة منذ 1967، بما فيها القدس
 the West Bank of the Hashemite Kingdom of Jordan|הגדה המערבית של הממלכה הירדנית ההאשמית|الضفة الغربية للمملكة الأردنية الهاشمية
 Sinai|סיני|سيناء
 Golan Heights|רמת הגולן|هضبة الجولان
@@ -634,7 +634,7 @@ Ramat HaGolan|=רמת הגולן|رمات هغولان
 United Arab Republic|הרפובליקה הערבית המאוחדת|الجمهورية العربية المتحدة
 occupied territories|שטחים כבושים|أراضٍ محتلة
 the canal crossing|חציית התעלה|عبور القناة
-the salient (“the Bulge”)|המובלעת|الجيب («النتوء»)
+the salient (“the Bulge”)|המובלעת (״הבליטה״)|الجيب («النتوء»)
 Area of Separation|אזור ההפרדה|منطقة الفصل
 Zone of disengagement|אזור הפרדת הכוחות|منطقة فصل القوات
 Buffer zone|אזור חיץ|منطقة عازلة
@@ -643,7 +643,7 @@ Gush Katif|=גוש קטיף|غوش قطيف
 Area C|שטח C|المنطقة ج
 Area B|שטח B|المنطقة ب
 Area A|שטח A|المنطقة أ
-H1|H1|خ1
+H1|H1|H1
 Yellow Line|הקו הצהוב|الخط الأصفر
 buffer zone / security zone|אזור חיץ / אזור ביטחון|منطقة عازلة / منطقة أمنية
 occupied territory|שטח כבוש|أرض محتلة
@@ -651,15 +651,15 @@ Forward Defense Line|קו ההגנה הקדמי|خط الدفاع الأمامي
 # map: who used the name
 (local kings)|(מלכים מקומיים)|(ملوك محليون)
 (Egypt)|(מצרים)|(مصر)
-(the Bible)|(המקרא)|(الكتاب المقدس)
-(its own name)|(שמה העצמי)|(اسمها عند أهلها)
+(the Bible)|(המקרא)|(الكتاب المقدس العبري)
+(its own name)|(שמה העצמי)|(اسمها لنفسها)
 (archaeologists' term)|(מונח של ארכאולוגים)|(مصطلح علماء الآثار)
 (modern name)|(שם מודרני)|(اسم حديث)
 (Assyria)|(אשור)|(آشور)
 (Aram)|(ארם)|(آرام)
 (their own names)|(שמותיהם העצמיים)|(أسماؤهم عند أنفسهم)
 (the Greeks' name for them, used later)|(השם שנתנו להם היוונים, בשימוש מאוחר יותר)|(اسمهم عند اليونانيين، استُعمل لاحقًا)
-(itself)|(בלשונה)|(بلسانها)
+(itself)|(שמה בפיה)|(اسمها لنفسها)
 (Hebrew)|(עברית)|(بالعبرية)
 (Babylon)|(בבל)|(بابل)
 (Aramaic and Hebrew)|(ארמית ועברית)|(بالآرامية والعبرية)
@@ -683,7 +683,7 @@ Forward Defense Line|קו ההגנה הקדמי|خط الدفاع الأمامي
 (its seat)|(מקום מושבה)|(مقرّها)
 (French)|(צרפתית)|(بالفرنسية)
 (Arabic)|(ערבית)|(بالعربية)
-(its own name, kept as a claim)|(שמה העצמי, שנשמר כתביעה)|(اسمها عند أهلها، أُبقي بوصفه مطالبة)
+(its own name, kept as a claim)|(שמה העצמי, שנשמר כתביעה)|(اسمها لنفسها، أُبقي بوصفه مطالبة)
 (historians)|(היסטוריונים)|(المؤرخون)
 (Ottoman)|(עות׳מאנית)|(بالعثمانية)
 (European travellers)|(נוסעים אירופים)|(رحالة أوروبيون)
@@ -703,11 +703,11 @@ Forward Defense Line|קו ההגנה הקדמי|خط الدفاع الأمامي
 (Jordan)|(ירדן)|(الأردن)
 (Syria)|(סוריה)|(سوريا)
 (Israel)|(ישראל)|(إسرائيل)
-(its own name, 1958–1971)|(שמה העצמי, 1958–1971)|(اسمها الرسمي، 1958–1971)
+(its own name, 1958–1971)|(שמה העצמי, 1958–1971)|(اسمها لنفسها، 1958–1971)
 (UN usage)|(שימוש האו״ם)|(استعمال الأمم المتحدة)
 (Israeli usage)|(שימוש ישראלי)|(استعمال إسرائيلي)
 (the agreement's term)|(לשון ההסכם)|(مصطلح الاتفاق)
-(its own name from 1971)|(שמה העצמי מאז 1971)|(اسمها الرسمي منذ 1971)
+(its own name from 1971)|(שמה העצמי מאז 1971)|(اسمها لنفسها منذ 1971)
 (Israel, official)|(ישראל, רשמי)|(إسرائيل، رسمي)
 # map: places of an event
 Mizpah (Tell en-Nasbeh?)|מצפה (תל א־נצבה?)|المصفاة (تل النصبة؟)
@@ -758,15 +758,15 @@ Jezreel Valley|עמק יזרעאל|مرج ابن عامر
 Arabah|הערבה|وادي عربة
 Jordan Valley|בקעת הירדן|غور الأردن
 Golan|הגולן|الجولان
-Judaean Desert|מדבר יהודה|برية القدس والخليل (صحراء يهودا)
+Judaean Desert|מדבר יהודה|صحراء يهودا (برية القدس والخليل)
 Negev|הנגב|النقب
-Ramon Crater|מכתש רמון|وادي الرمان (فوهة رامون)
-Shephelah|השפלה|السهول الداخلية (شفيلة)
+Ramon Crater|מכתש רמון|فوهة رامون (وادي الرمان)
+Shephelah|השפלה|الشفيلة (التلال المنخفضة)
 Sharon|השרון|سهل الشارون
 Beqaa|הבקאע|البقاع
 # cities: the usual names
 Bethlehem|בית לחם|بيت لحم
-Shechem–Nablus|שכם|شكيم – نابلس
+Shechem–Nablus|שכם–נאבלוס|شكيم – نابلس
 Kiryat Shmona / al-Khalisa|קריית שמונה / אל־ח׳אלצה|كريات شمونة / الخالصة
 Beersheba|באר שבע|بئر السبع
 Beth-Shean|בית שאן|بيسان
@@ -809,7 +809,7 @@ Hadera|חדרה|الخضيرة
 Heftziba|חפציבה|حفتسيبا
 # cities: the names of each period
 Ake|אקה|عكي
-Ptolemais|פטולמאיס|بطلمية
+Ptolemais|פטולמאיס|بطلمايس
 ʿAkkā|עכא|عكّا
 Acre|עכו|عكا
 Ghazza|ע׳זה|غزة
@@ -829,7 +829,7 @@ Nābulus|נאבלוס|نابلس
 Naples|נאפל|نابل
 Nablus|נאבלוס|نابلس
 Shkhem|שכם|شخيم
-Hebron (Tel Rumeida)|חברון (תל רומיידה)|الخليل (تل الرميدة)
+Hebron (Tel Rumeida)|חברון (תל רומיידה)|حبرون (تل الرميدة)
 Hebron · Kiriath-arba|חברון · קריית ארבע|حبرون · قرية أربع
 Kiriath-arba|קריית ארבע|قرية أربع
 Chebrōn|כברון|خبرون
@@ -841,7 +841,7 @@ Saint Abraham|סן אברהם|القديس إبراهيم
 Hebron · al-Khalīl · Ḥevron|חברון · אל־ח׳ליל|الخليل · حفرون
 Ḥevron|חברון|حفرون
 Hammath|חמת|حمّة
-Ṭabariyya|טבריא (בערבית)|طبرية
+Ṭabariyya|טבריא|طبرية
 Tveria|טבריה|تفيريا
 Tverya|טבריה|تفيريا
 Rušalimum|רושלימום|روشليموم
@@ -849,12 +849,12 @@ Urusalim|אורוסלים|أوروسليم
 Yerushalayim|ירושלים|يروشلايم
 Ursalimmu|אורסלימו|أورسليمو
 Hierosolyma|הירוסולימה|هيروسوليما
-Hierousalēm|הירוסלים|هيروساليم
+Hierousalēm|הירוסאלים|هيروساليم
 Aelia|איליה|إيليا
 al-Quds|אל־קודס|القدس
 Magidda|מגידה|مجيدا
 Magidu|מגידו|مجيدو
-Megiddo in ruins|מגידו בחורבנה|مجدو أطلال
+Megiddo in ruins|מגידו בחורבנה|مجدو (أطلال)
 Legio|לגיו|ليجيو
 Kefar Othnai|כפר עותנאי|كفر عوتناي
 al-Lajjūn|אל־לג׳ון|اللجون
@@ -864,13 +864,13 @@ Halsa|חלסה|حلسا
 al-Khāliṣa (depopulated)|אל־ח׳אלצה (התרוקנה מתושביה)|الخالصة (أُفرغت من أهلها)
 Kiryat Shmona|קריית שמונה|كريات شمونة
 Beersheba villages|כפרי באר שבע|قرى بئر السبع
-no town|אין עיר|لا مدينة
+no town|אין עיר|بلا بلدة
 Bersabee|ברסבה|برسابي
 Berosaba|ברוסבה|بيروسابا
 Bir al-Sabʿ (wells and ruins)|ביר א־סבע (בארות וחורבות)|بئر السبع (آبار وأطلال)
 Bir al-Sabʿ|ביר א־סבע|بئر السبع
 Be'er Sheva|באר שבע|بئير شيفع
-the mound of Beth-shean|תל בית שאן|تل بيسان
+the mound of Beth-shean|תל בית שאן|تل بيت شان
 Beth-shean|בית שאן|بيت شان
 Scythopolis|סקיתופוליס|سكيثوبوليس
 Nysa|ניסה|نيسا
@@ -891,7 +891,7 @@ Azotus|אזוטוס|أزوتوس
 Isdūd|אסדוד|إسدود
 Isdūd emptied|אסדוד התרוקנה|إسدود وقد أُفرغت
 Diospolis|דיוספוליס|ديوسبوليس
-al-Ludd|א־לוד|اللد
+al-Ludd|אל־לוד|اللد
 Rames|ראמס|رامس
 Rām Allāh|ראם אללה|رام الله
 Bronze Age town|עיר מתקופת הברונזה|مدينة من العصر البرونزي
@@ -903,7 +903,7 @@ Shikmona?|שקמונה?|شكمونا؟
 Shikmona|שקמונה|شكمونا
 Sycaminum|סיקמינום|سيكامينوم
 Ḥayfā|חיפא|حيفا
-Caiphas|קאיפה|كايفا
+Caiphas|קאיפס|كايفاس
 Elath?|אילת?|أيلة؟
 Ezion-geber?|עציון גבר?|عصيون جابر؟
 Aila|אילה|أيلا
@@ -918,7 +918,7 @@ Dāliyat al-Karmil|דאלית אל־כרמל|دالية الكرمل
 Kiryat Yeʿarim|קריית יערים|قرية يعاريم
 Qaryat al-ʿInab|קרית אל־ענב|قرية العنب
 Emmaus (Crusader)|אמאוס (הצלבנית)|عمواس (الصليبية)
-early village|כפר קדום|قرية مبكرة
+early village|כפר קדום|قرية من فترة مبكرة
 Bedouin land|אדמות בדואים|أراضي البدو
 Tell el-Qedah|תל אל־קדח|تل القدح
 Tel Hazor|תל חצור|تل حاصور
@@ -926,7 +926,7 @@ Straton's Tower|מגדל סטרטון|برج ستراتون
 Qayṣariyya|קיסאריה|قيسارية
 Qayṣariyya, ruin|קיסאריה, חורבה|قيسارية، أطلال
 Qisarya|קיסאריה|قيسارية
-Caesarea · Qisarya|קיסריה|قيسارية
+Caesarea · Qisarya|קיסריה · קיסאריה|قيسارية
 Tsfat|צפת|تسفات
 Saphet|ספט|سافيت
 Ṣafad|צפד|صفد
@@ -956,7 +956,7 @@ Biruta|בירותה|بيروتا
 Laodicea in Phoenicia|לאודיקיאה שבפיניקיה|لاوديكيا في فينيقيا
 Berytus|בריטוס|بيريتوس
 Bayrūt|ביירות|بيروت
-Baruth|בארות (בפי הפרנקים)|باروث
+Baruth|בארות|باروث
 Dor (Duʾru)|דור (דוארו)|دور (دوءرو)
 Dora|דורה|دورا
 Dor|דור|دور
@@ -980,7 +980,7 @@ Tell en-Nasbeh|תל א־נצבה|تل النصبة
 Saint Samuel|סנט סמואל|القديس صموئيل
 Montjoie|מונז׳ואה|مونجوا
 al-Nabi Samwil|א־נבי סמוויל|النبي صموئيل
-Makhtesh Ramon|מכתש רמון|وادي الرمان (فوهة رامون)
+Makhtesh Ramon|מכתש רמון|مختش رامون (وادي الرمان)
 Mikhmas?|מכמש?|مخماس؟
 Mukhmas|מוח׳מאס|مخماس
 Gibeon?|גבעון?|جبعون؟
