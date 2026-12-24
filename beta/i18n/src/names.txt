@@ -244,7 +244,7 @@ Ashkelon|אשקלון|عسقلان
 Jericho|יריחו|أريحا
 Pella|פלה (פחל)|بيلا (فحل)
 Tyre|צור|صور
-Egypt's province in Asia|הפרובינציה המצרית באסיה|ولاية مصر في آسيا
+Egypt's province in Asia|הפרובינציה המצרית באסיה|الولاية المصرية في آسيا
 Seir: lands of the Shasu|שעיר: ארצות השאסו|سعير: أراضي الشاسو
 Shechem: the land of Labʾayu|שכם: ארצו של לבאיו|شكيم: أرض لابايو
 Lachish|לכיש|لخيش
@@ -252,18 +252,18 @@ Gaza: Egypt's base|עזה: הבסיס המצרי|غزة: قاعدة مصر
 Gaza|עזה|غزة
 Damascus: the land of Upe|דמשק: ארץ אופה|دمشق: أرض أوبي
 Damascus|דמשק|دمشق
-Jerusalem and its hills|ירושלים והריה|القدس وجبالها
-The kingdom of Israel, as the Bible describes it|ממלכת ישראל, כפי שהמקרא מתאר אותה|مملكة إسرائيل كما يصفها الكتاب المقدس
+Jerusalem and its hills|ירושלים והריה|أورشليم (القدس) وجبالها
+The kingdom of Israel, as the Bible describes it|ממלכת ישראל, כפי שהמקרא מתאר אותה|مملكة إسرائيل كما يصفها الكتاب المقدس العبري
 Philistia|פלשת|فلستيا
-Aram-Damascus, a vassal in the Bible's account|ארם דמשק, וסל לפי המקרא|آرام دمشق، تابعة بحسب رواية الكتاب المقدس
-Ammon, conquered in the Bible's account|עמון, שנכבשה לפי המקרא|عمّون، مغلوبة بحسب رواية الكتاب المقدس
-Moab, a tribute-payer in the Bible's account|מואב, מעלה מס לפי המקרא|موآب، دافعة جزية بحسب رواية الكتاب المقدس
-Edom, garrisoned in the Bible's account|אדום, שהוצבו בה נציבים לפי המקרא|أدوم، فيها حاميات بحسب رواية الكتاب المقدس
+Aram-Damascus, a vassal in the Bible's account|ארם־דמשק, וסל לפי תיאור המקרא|آرام دمشق، تابعة بحسب رواية الكتاب المقدس
+Ammon, conquered in the Bible's account|עמון, שנכבשה לפי תיאור המקרא|عمّون، مستولى عليها بحسب رواية الكتاب المقدس
+Moab, a tribute-payer in the Bible's account|מואב, מעלה מס לפי תיאור המקרא|موآب، دافعة جزية بحسب رواية الكتاب المقدس
+Edom, garrisoned in the Bible's account|אדום, שהוצבו בה חילות מצב לפי תיאור המקרא|أدوم، فيها حاميات بحسب رواية الكتاب المقدس
 The Negev highland sites (10th century BCE)|אתרי הר הנגב (המאה ה־10 לפנה״ס)|مواقع مرتفعات النقب (القرن العاشر ق.م)
 Ezion-geber: Solomon's port in 1 Kings|עציון גבר: נמלו של שלמה בספר מלכים א׳|عصيون جابر: ميناء سليمان في سفر الملوك الأول
 Ezion-geber|עציון גבר|عصيون جابر
-Timna: copper mines of the 10th century BCE|תמנע: מכרות נחושת מן המאה ה־10 לפנה״ס|تمنة: مناجم نحاس من القرن العاشر ق.م
-Timna|תמנע|تمنة
+Timna: copper mines of the 10th century BCE|תמנע: מכרות נחושת מן המאה ה־10 לפנה״ס|تمنع: مناجم نحاس من القرن العاشر ق.م
+Timna|תמנע|تمنع
 Israel|ישראל|إسرائيل
 Judah|יהודה|يهوذا
 Phoenicia: Tyre and Sidon|פיניקיה: צור וצידון|فينيقيا: صور وصيدا
@@ -273,17 +273,17 @@ Moab|מואב|موآب
 Edom|אדום|أدوم
 Assyrian Empire|האימפריה האשורית|الإمبراطورية الآشورية
 Province of Megiddo (Galilee)|פחוות מגידו (הגליל)|ولاية مجدو (الجليل)
-Province of Dor (the coast)|פחוות דאר (החוף)|ولاية دور (الساحل)
+Province of Dor (the coast)|פחוות דור (החוף)|ولاية دور (الساحل)
 Province of Gilead|פחוות גלעד|ولاية جلعاد
 Province of Damascus|פחוות דמשק|ولاية دمشق
-Israel, reduced to the hills of Samaria|ישראל, מצומצמת להרי שומרון|إسرائيل، مقلَّصة إلى جبال السامرة
+Israel, reduced to the hills of Samaria|ישראל, שצומצמה להרי שומרון|إسرائيل بعد تقلّصها إلى جبال السامرة
 Province of Samaria|פחוות שומרון|ولاية السامرة
 Judah after 701 BCE|יהודה אחרי 701 לפנה״ס|يهوذا بعد 701 ق.م
 Philistine kingdoms, enlarged|ממלכות פלשת, מורחבות|ممالك الفلستيين، موسَّعة
 Babylonian Empire|האימפריה הבבלית|الإمبراطورية البابلية
-Judah under Babylon (governed from Mizpah)|יהודה תחת בבל (מושב השלטון במצפה)|يهوذا تحت حكم بابل (تُحكم من المصفاة)
-Edom, moving into the Negev|אדום, מתפשטת אל הנגב|أدوم، تمتد إلى النقب
-Philistine coast, ravaged|חוף פלשת, חרב|ساحل الفلستيين، مخرَّب
+Judah under Babylon (governed from Mizpah)|יהודה תחת בבל (מושב השלטון במצפה)|يهوذا تحت حكم بابل (مقر الحكم في المصفاة)
+Edom, moving into the Negev|אדום, נעה אל הנגב|أدوم، تتجه نحو النقب
+Philistine coast, ravaged|חוף פלשת, הרוס|ساحل الفلستيين، مدمَّر
 Persian Empire|האימפריה הפרסית|الإمبراطورية الفارسية
 Yehud|יהוד|يِهود (المقاطعة)
 Samaria|שומרון|السامرة
@@ -293,7 +293,7 @@ Ashdod|אשדוד|أشدود
 The Phoenician coast (Sidon and Tyre)|החוף הפיניקי (צידון וצור)|الساحل الفينيقي (صيدا وصور)
 Arabs (Qedar) and Gaza|הערבים (קדר) ועזה|العرب (قيدار) وغزة
 The Ptolemaic kingdom|הממלכה התלמיית|المملكة البطلمية
-Judea (Ioudaia)|יהודה (יודאיה)|اليهودية (يودايا)
+Judea (Ioudaia)|יהודה (יודיאה)|اليهودية (يودايا)
 Samaria (Samareia)|שומרון (סמריה)|السامرة (ساماريا)
 Galilee|הגליל|الجليل
 The coastal cities|ערי החוף|المدن الساحلية
@@ -301,7 +301,7 @@ Ammanitis and the Tobiads|עמניטיס ובית טוביה|عمّانيتس و
 The Nabataeans|הנבטים|الأنباط
 The Seleucid kingdom|הממלכה הסלאוקית|المملكة السلوقية
 Ptolemaic Egypt|מצרים התלמיית|مصر البطلمية
-The Seleucid kingdom, weakening|הממלכה הסלאוקית, בהיחלשה|المملكة السلوقية في ضعفها
+The Seleucid kingdom, weakening|הממלכה הסלאוקית, הולכת ונחלשת|المملكة السلوقية، آخذة في الضعف
 Hasmonean Judea|יהודה החשמונאית|اليهودية الحشمونية
 Ascalon, Gaza and the southern coast|אשקלון, עזה והחוף הדרומי|عسقلان وغزة والساحل الجنوبي
 Ammanitis and Gilead|עמניטיס והגלעד|عمّانيتس وجلعاد
@@ -313,17 +313,17 @@ Ascalon|אשקלון|عسقلان
 Itureans and Damascus|היטורים ודמשק|الإيطوريون ودمشق
 Rome (province of Syria)|רומא (פרובינקיית סוריה)|روما (ولاية سوريا)
 Judea (with Idumea)|יהודה (עם אידומיאה)|اليهودية (مع إيدوميا)
-Perea|פריאה (עבר הירדן)|بيريا
+Perea|פריאה|بيريا
 The freed coastal cities|ערי החוף שקיבלו חירות|المدن الساحلية التي مُنحت الحرية
 The Decapolis|הדקפוליס|الديكابوليس (المدن العشر)
 The Roman Empire|האימפריה הרומית|الإمبراطورية الرومانية
 Herod's kingdom|ממלכת הורדוס|مملكة هيرودس
 Province of Syria|פרובינקיית סוריה|ولاية سوريا
 Judaea (with Samaria and Idumea)|יודיאה (עם שומרון ואידומיאה)|اليهودية (مع السامرة وإيدوميا)
-Galilee (tetrarchy of Herod Antipas)|הגליל (הטטרארכיה של הורדוס אנטיפס)|الجليل (ربع هيرودس أنتيباس)
+Galilee (tetrarchy of Herod Antipas)|הגליל (הטטרארכיה של הורדוס אנטיפס)|الجليل (تتراركية هيرودس أنتيباس)
 Perea (also Herod Antipas)|פריאה (גם היא של הורדוס אנטיפס)|بيريا (أيضًا لهيرودس أنتيباس)
-Tetrarchy of Philip|הטטרארכיה של פיליפוס|ربع فيلبس
-Province of Syria (Ptolemais, Tyre, Sidon, Damascus)|פרובינקיית סוריה (פטולמאיס, צור, צידון, דמשק)|ولاية سوريا (بطلمية، صور، صيدا، دمشق)
+Tetrarchy of Philip|הטטרארכיה של פיליפוס|تتراركية فيلبس
+Province of Syria (Ptolemais, Tyre, Sidon, Damascus)|פרובינקיית סוריה (פטולמאיס, צור, צידון, דמשק)|ولاية سوريا (بطلمايس، صور، صيدا، دمشق)
 Gaza and Ashkelon|עזה ואשקלון|غزة وعسقلان
 The Nabataean kingdom|הממלכה הנבטית|المملكة النبطية
 Province of Judaea|פרובינקיית יודיאה|ولاية اليهودية
@@ -334,14 +334,14 @@ Eastern Roman (Byzantine) Empire|האימפריה הרומית המזרחית (�
 Palaestina Prima|פלשתינה פרימה|باليستينا بريما
 Palaestina Secunda|פלשתינה סקונדה|باليستينا سكوندا
 Palaestina Tertia|פלשתינה טרטיה|باليستينا تيرتيا
-Phoenice (Tyre) and Phoenice Libanensis (Emesa, Damascus)|פויניקה (צור) ופויניקה הלבנונית (אמסה, דמשק)|فينيقيا (صور) وفينيقيا اللبنانية (حمص، دمشق)
+Phoenice (Tyre) and Phoenice Libanensis (Emesa, Damascus)|פויניקה (צור) ופויניקה הלבנונית (אמסה, דמשק)|فينيقيا (صور) وفينيقيا اللبنانية (إيميسا، دمشق)
 The Sasanian Persian Empire|האימפריה הפרסית הסאסאנית|الإمبراطورية الفارسية الساسانية
 Dathin: the first battle (early 634)|דאת׳ין: הקרב הראשון (ראשית 634)|داثن: المعركة الأولى (أوائل 634)
 Dathin|דאת׳ין|داثن
 Ajnadayn: the first great battle (634)|אג׳נאדין: הקרב הגדול הראשון (634)|أجنادين: المعركة الكبرى الأولى (634)
 Ajnadayn|אג׳נאדין|أجنادين
 Under the Muslim armies (c. 636)|בשליטת הצבאות המוסלמיים (בערך 636)|تحت سيطرة الجيوش الإسلامية (نحو 636)
-Still Byzantine to the north|הצפון עדיין ביזנטי|لا يزال بيزنطيًا في الشمال
+Still Byzantine to the north|הצפון עדיין ביזנטי|الشمال لا يزال بيزنطيًا
 Jerusalem: still Byzantine|ירושלים: עדיין ביזנטית|القدس: لا تزال بيزنطية
 Caesarea: still Byzantine|קיסריה: עדיין ביזנטית|قيسارية: لا تزال بيزنطية
 Caesarea|קיסריה|قيسارية
@@ -351,9 +351,9 @@ Fahl (Pella)|פחל (פלה)|فحل (بيلا)
 The Yarmuk: battle, August 636|הירמוך: קרב, אוגוסט 636|اليرموك: معركة، آب/أغسطس 636
 The Yarmuk|הירמוך|اليرموك
 Under the caliphate (c. 638)|תחת הח׳ליפות (בערך 638)|تحت الخلافة (نحو 638)
-Jerusalem (Īliyāʾ): surrendered c. 636–638|ירושלים (איליאא׳): נכנעה בערך 636–638|القدس (إيلياء): استسلمت نحو 636–638
-Jerusalem (Īliyāʾ)|ירושלים (איליאא׳)|القدس (إيلياء)
-The north, being conquered|הצפון, בתהליך כיבוש|الشمال، قيد الفتح
+Jerusalem (Īliyāʾ): surrendered c. 636–638|ירושלים (איליא): נכנעה בערך 636–638|القدس (إيلياء): استسلمت نحو 636–638
+Jerusalem (Īliyāʾ)|ירושלים (איליא)|القدس (إيلياء)
+The north, being conquered|הצפון, בתהליך כיבוש|الشمال، يجري الاستيلاء عليه
 The caliphate|הח׳ליפות|الخلافة
 Caesarea (Qaysāriyya): fell 640/641|קיסריה (קיסאריה): נפלה ב־640/641|قيسارية: سقطت 640/641
 Caesarea (Qaysāriyya)|קיסריה (קיסאריה)|قيسارية
@@ -361,7 +361,7 @@ The Umayyad caliphate|הח׳ליפות האומיית|الخلافة الأمو�
 Jund Filasṭīn|ג׳ונד פלסטין|جند فلسطين
 Jund al-Urdunn|ג׳ונד אל־אורדון|جند الأردن
 Jund Dimashq|ג׳ונד דמשק|جند دمشق
-The coast to the north|החוף הצפוני|الساحل شمالًا
+The coast to the north|החוף מצפון|الساحل شمالًا
 Ramla: the new capital|רמלה: הבירה החדשה|الرملة: العاصمة الجديدة
 Ramla|רמלה|الرملة
 Kingdom of Jerusalem|ממלכת ירושלים|مملكة بيت المقدس (الصليبية)
@@ -429,7 +429,7 @@ Syria|סוריה|سوريا
 Transjordan|עבר הירדן|شرق الأردن
 Saudi Arabia|ערב הסעודית|المملكة العربية السعودية
 West Bank (held by Jordan)|הגדה המערבית (בידי ירדן)|الضفة الغربية (في يد الأردن)
-Gaza Strip (under Egypt)|רצועת עזה (תחת מצרים)|قطاع غزة (تحت إدارة مصر)
+Gaza Strip (under Egypt)|רצועת עזה (בשליטת מצרים)|قطاع غزة (تحت السيطرة المصرية)
 Jordan|ירדן|الأردن
 Israel (inside the 1949 lines)|ישראל (בתוך קווי 1949)|إسرائيل (داخل خطوط 1949)
 West Bank (held by Israel from June 1967)|הגדה המערבית (בידי ישראל מיוני 1967)|الضفة الغربية (في يد إسرائيل منذ حزيران/يونيو 1967)
@@ -446,36 +446,36 @@ Israeli salient east of the Golan line|מובלעת ישראלית ממזרח ל
 West Bank (held by Israel)|הגדה המערבית (בידי ישראל)|الضفة الغربية (في يد إسرائيل)
 Gaza Strip (held by Israel)|רצועת עזה (בידי ישראל)|قطاع غزة (في يد إسرائيل)
 Sinai (held by Israel up to the disengagement lines)|סיני (בידי ישראל עד קווי הפרדת הכוחות)|سيناء (في يد إسرائيل حتى خطوط فصل القوات)
-UN zone on the Golan (UNDOF)|אזור האו״ם בגולן (אונדו״ף)|منطقة الأمم المتحدة في الجولان (أوندوف)
+UN zone on the Golan (UNDOF)|אזור האו״ם בגולן (UNDOF)|منطقة الأمم المتحدة في الجولان (UNDOF)
 Egypt's strip east of the canal|הרצועה המצרית ממזרח לתעלה|الشريط المصري شرقي القناة
 UN buffer zones in Sinai (UNEF II)|אזורי החיץ של האו״ם בסיני (UNEF II)|مناطق الأمم المتحدة العازلة في سيناء (UNEF II)
 Golan Heights (held by Israel since 1967)|רמת הגולן (בידי ישראל מאז 1967)|هضبة الجولان (في يد إسرائيل منذ 1967)
 Egypt (with all of Sinai)|מצרים (עם סיני כולה)|مصر (مع سيناء كلها)
 Gaza Strip: Palestinian Authority|רצועת עזה: הרשות הפלסטינית|قطاع غزة: السلطة الفلسطينية
-Settlements kept by Israel (Gush Katif and others)|התנחלויות שנשארו בידי ישראל (גוש קטיף ואחרות)|مستوطنات أبقتها إسرائيل (غوش قطيف وغيرها)
+Settlements kept by Israel (Gush Katif and others)|התנחלויות שישראל החזיקה בהן (גוש קטיף ואחרות)|مستوطنات أبقتها إسرائيل (غوش قطيف وغيرها)
 Jericho area: Palestinian Authority|אזור יריחו: הרשות הפלסטינית|منطقة أريحا: السلطة الفلسطينية
 West Bank: Area C (Israeli control)|הגדה המערבית: שטח C (שליטה ישראלית)|الضفة الغربية: المنطقة ج (سيطرة إسرائيلية)
 Area B (Palestinian civil control, Israeli security control)|שטח B (שליטה אזרחית פלסטינית, שליטה ביטחונית ישראלית)|المنطقة ب (سيطرة مدنية فلسطينية، سيطرة أمنية إسرائيلية)
 Area A (full Palestinian control)|שטח A (שליטה פלסטינית מלאה)|المنطقة أ (سيطرة فلسطينية كاملة)
-Area C (Israeli control), and H2 in Hebron|שטח C (שליטה ישראלית), ו־H2 בחברון|المنطقة ج (سيطرة إسرائيلية)، وخ2 في الخليل
-Area A (full Palestinian control), and H1 in Hebron|שטח A (שליטה פלסטינית מלאה), ו־H1 בחברון|المنطقة أ (سيطرة فلسطينية كاملة)، وخ1 في الخليل
-Gaza Strip: Hamas-controlled side|רצועת עזה: הצד שבשליטת חמאס|قطاع غزة: الجانب الخاضع لسيطرة حماس
-Gaza: Israeli-held side of the “Yellow Line”|עזה: הצד של ״הקו הצהוב״ שבידי ישראל|غزة: جانب «الخط الأصفر» الذي في يد إسرائيل
-Gaza: Israeli-held side of the Yellow Line|עזה: הצד של הקו הצהוב שבידי ישראל|غزة: جانب الخط الأصفر الذي في يد إسرائيل
+Area C (Israeli control), and H2 in Hebron|שטח C (שליטה ישראלית), ו־H2 בחברון|المنطقة ج (سيطرة إسرائيلية)، وH2 في الخليل
+Area A (full Palestinian control), and H1 in Hebron|שטח A (שליטה פלסטינית מלאה), ו־H1 בחברון|المنطقة أ (سيطرة فلسطينية كاملة)، وH1 في الخليل
+Gaza Strip: Hamas-controlled side|רצועת עזה: הצד שבשליטת חמאס|قطاع غزة: الجانب الذي تسيطر عليه حماس
+Gaza: Israeli-held side of the “Yellow Line”|עזה: הצד של ״הקו הצהוב״ שבידי ישראל|غزة: الجانب الذي في يد إسرائيل من «الخط الأصفر»
+Gaza: Israeli-held side of the Yellow Line|עזה: הצד של הקו הצהוב שבידי ישראל|غزة: الجانب الذي في يد إسرائيل من الخط الأصفر
 The 1974 UN buffer zone (held by Israel since December 2024)|אזור החיץ של האו״ם משנת 1974 (בידי ישראל מאז דצמבר 2024)|منطقة الأمم المتحدة العازلة لعام 1974 (في يد إسرائيل منذ كانون الأول/ديسمبر 2024)
 Syria: zone held by Israel since December 2024|סוריה: אזור שבידי ישראל מאז דצמבר 2024|سوريا: منطقة في يد إسرائيل منذ كانون الأول/ديسمبر 2024
 South Lebanon: zone held by Israel since 2026|דרום לבנון: אזור שבידי ישראל מאז 2026|جنوب لبنان: منطقة في يد إسرائيل منذ 2026
 “From Dan to Beersheba”|״מדן ועד באר שבע״|«من دان إلى بئر السبع»
 Negev highland sites|אתרי הר הנגב|مواقع مرتفعات النقب
 Ezion-geber? (1 Kings 9)|עציון גבר? (מלכים א׳ ט)|عصيون جابر؟ (الملوك الأول 9)
-Timna copper mines|מכרות הנחושת בתמנע|مناجم النحاس في تمنة
+Timna copper mines|מכרות הנחושת בתמנע|مناجم النحاس في تمنع
 Dathin, 634|דאת׳ין, 634|داثن، 634
 Ajnadayn, 634|אג׳נאדין, 634|أجنادين، 634
 Fahl, 635|פחל, 635|فحل، 635
 Yarmuk, 636|הירמוך, 636|اليرموك، 636
 Jerusalem, c. 638|ירושלים, בערך 638|القدس، نحو 638
 Caesarea, 640/641|קיסריה, 640/641|قيسارية، 640/641
-Kingdom of Jerusalem (based at Akko)|ממלכת ירושלים (מושבה בעכו)|مملكة بيت المقدس الصليبية (مقرّها عكا)
+Kingdom of Jerusalem (based at Akko)|ממלכת ירושלים (מרכזה בעכו)|مملكة بيت المقدس الصليبية (مقرّها عكا)
 Kingdom of Jerusalem (capital Akko)|ממלכת ירושלים (בירתה עכו)|مملكة بيت المقدس الصليبية (عاصمتها عكا)
 Palestine (British)|פלשתינה (הבריטית)|فلسطين (تحت الحكم البريطاني)
 French until 1923|צרפתי עד 1923|فرنسي حتى 1923
@@ -521,11 +521,11 @@ Sidon|צידון|صيدا
 Qedar|קדר|قيدار
 the Arabs|הערבים|العرب
 Syria and Phoenicia|סוריה ופיניקיה|سوريا وفينيقيا
-Ioudaia|יודאיה|يودايا
+Ioudaia|יודיאה|يودايا
 Samareia|סמריה|ساماريا
 Galilaia|גלילאיה|غاليلايا
 Idoumaia|אידומאיה|إيدومايا
-Gaza, Ascalon, Joppa, Dor, Ptolemais|עזה, אשקלון, יופה, דאר, פטולמאיס|غزة، عسقلان، يوبا، دور، بطلمية
+Gaza, Ascalon, Joppa, Dor, Ptolemais|עזה, אשקלון, יופה, דור, פטולמאיס|غزة، عسقلان، يوبا، دور، بطلمية
 Ammanitis|עמניטיס|عمّانيتس
 Nabataeans|נבטים|الأنباط
 the Seleucids|הסלאוקים|السلوقيون
@@ -537,7 +537,7 @@ Itureans|יטורים|الإيطوريون
 Gadara, Pella, Gerasa|גדר, פלה, גרש|جدارا، بيلا، جراسا
 Itureans; Nabataeans in Damascus|יטורים; נבטים בדמשק|الإيطوريون؛ والأنباط في دمشق
 Peraia|פראיה|بيرايا
-Gaza, Azotus, Joppa, Dor, Strato's Tower|עזה, אזוטוס, יופה, דאר, מגדל סטרטון|غزة، أزوتوس، يوبا، دور، برج ستراتون
+Gaza, Azotus, Joppa, Dor, Strato's Tower|עזה, אזוטוס, יופה, דור, מגדל סטרטון|غزة، أزوتوس، يوبا، دور، برج ستراتون
 Decapolis|דקפוליס|ديكابوليس
 Rome|רומא|روما
 the kingdom of Herod|ממלכת הורדוס|مملكة هيرودس
@@ -957,7 +957,7 @@ Laodicea in Phoenicia|לאודיקיאה שבפיניקיה|لاوديكيا ف�
 Berytus|בריטוס|بيريتوس
 Bayrūt|ביירות|بيروت
 Baruth|בארות (בפי הפרנקים)|باروث
-Dor (Duʾru)|דאר (דוארו)|دور (دوءرو)
+Dor (Duʾru)|דור (דוארו)|دور (دوءرو)
 Dora|דורה|دورا
 Dor|דור|دور
 al-Ṭanṭūra|א־טנטורה|الطنطورة
@@ -1151,8 +1151,8 @@ Early mining|כרייה קדומה|تعدين مبكر
 Egyptian mines|מכרות מצריים|مناجم مصرية
 Iron Age copper industry|תעשיית הנחושת בתקופת הברזל|صناعة النحاس في العصر الحديدي
 Later use|שימוש מאוחר יותר|استعمال لاحق
-Timna copper mine|מכרה הנחושת תמנע|منجم نحاس تمنة
-Timna Park|פארק תמנע|متنزه تمنة
+Timna copper mine|מכרה הנחושת תמנע|منجم نحاس تمنع
+Timna Park|פארק תמנע|متنزه تمنع
 Late Roman and Byzantine|התקופות הרומית המאוחרת והביזנטית|العصران الروماني المتأخر والبيزنطي
 Village of Sussia, then ruins|הכפר סוסיא, ואחריו חורבות|قرية سوسيا، ثم أطلال
 Early Roman|התקופה הרומית הקדומה|العصر الروماني المبكر
