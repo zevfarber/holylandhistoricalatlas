@@ -7222,8 +7222,15 @@ window.BORDERS = { eras:[
       removal:{ who:"The Jewish settlers of Tel Hai, Kfar Giladi and Metula",
         by:"Contested: still being researched",
         to:"South, into the British zone; they came back later",
-        text:"This stop shows only the bare frame for now. What happened at Tel Hai, and who the attackers were, is told differently in the Jewish and Arab accounts; each will appear here in its own words once anchored.",
-        anchors:[] } },
+        text:"Metula: a Shiʿi diarist in Nabatiyeh records Jews of al-Mutilla fleeing the rebels on 3 March 1920, and the rebels occupying and burning it; the settlers began returning in October. Jewish records cited by N. Rogel date the first flight to 4 January 1920 and the last departure to 3 March (Cathedra 21, 1981, p. 135; 22, 1982, p. 155). Tel Hai and Kfar Giladi, in each side's own words: anchor to come.",
+        anchors:[
+          { orig:"مساء أمس الأربعاء، مرّ بالنبطية في طريقهم إلى صيدا، جماعة من يهود المطلة ومتطوعة الصهيونيين، هاربين من وجه الثوار.",
+            trans:"“Yesterday evening, Wednesday, a group of the Jews of al-Mutilla and Zionist volunteers passed through Nabatiyeh on their way to Sidon, fleeing the rebels.” On pp. 90–91 he records that the rebels occupied al-Mutilla and set it on fire.",
+            where:"Shaykh Aḥmad Riḍā al-ʿĀmilī, Mudhakkirāt li-l-tārīkh: Ḥawādith Jabal ʿĀmil 1914–1922, ed. M. M. Jābir (Beirut 2009), p. 90, entry of 4 March 1920 (AI translation (Grok), not yet checked against the edition)" },
+          { orig:"בימים האחרונים התחילו חוזרים החיים אל המושבה. כשלושים אכרים כבר שבו אליה.",
+            trans:"On Metula: “In recent days life has begun to return to the colony. About thirty farmers have already returned to it.”",
+            where:"A. L. Yaffe, Haaretz, 31 Oct 1920, quoted in N. Rogel, Cathedra 22 (1982), p. 159 (AI translation (Grok), not yet checked against the edition)" }
+        ] } },
     { id:"dep1921",
       at:[
         { ll:[34.752,32.054],
