@@ -18,7 +18,8 @@ const approx = y => { if (y >= 1000) return y; const r = Math.round(y / 50) * 50
 function rangeText(a, b, exA, exB){
   if (exB === undefined) exB = exA;
   if (a >= 1800) exA = true; if (b >= 1800) exB = true;
-  const A = exA ? a : approx(a), B = b >= 2026 ? null : (exB ? b : approx(b));
+  const same = !exA && !exB && approx(a) === approx(b);   // a short span: rounding would give "c. 650–650"
+  const A = exA || same ? a : approx(a), B = b >= 2026 ? null : (exB || same ? b : approx(b));
   const cA = exA ? "" : "c. ", cB = exB ? "" : "c. ";
   if (B === null) return cA + fmtY(A) + " to today";
   if (A < 0 && B < 0) return cA + (-A) + "–" + (exA === exB ? "" : cB) + (-B) + " BCE";
@@ -38,7 +39,11 @@ function firstAnchor(c, y){
   const m = c.anchors[i];
   return xs.find(x => m && x.site === m.site) || xs[0] || null;
 }
-const isEvent = s => !!s.exact && s.to - s.from <= 3;
+// A one-off event, not a period: a short stop with exact dates, or one named by its date ("1099", "c. 722 BCE").
+// A stop can say so itself with event:true or event:false.
+const DATED = /^(c\. )?\d/;
+const isEvent = s => s.event != null ? s.event : (!!s.exact && s.to - s.from <= 3) || (DATED.test(s.name) && s.to - s.from <= 6);
+const stopSpan = s => isEvent(s) && DATED.test(s.name) ? s.name : spanOf(s);
 
 // ---------- a city in a given year ----------
 function stopAt(c, y){
@@ -76,6 +81,24 @@ function mainList(e){
   return [];
 }
 
+// ---------- which city a place on the borders map is ----------
+// By name, never by nearness alone: Pella is not Beth-Shean though they lie 13 km apart (24 Dec 2026). A place whose
+// name is not one of a city's own names (or, with spots, of a spot on that city's page) has no city here.
+const NEAR = 0.2;   // degrees: keeps apart places that share a name
+const ALIAS = {ashkelon: ["Ascalon"], metulla: ["Metula"], yamit: ["1972 removal"]};   // names used only on the borders map
+const plain = s => s.normalize("NFD").replace(/[\u0300-\u036fʿʾ'’‘?]/g, "").toLowerCase();
+const words = s => " " + plain(s).replace(/[^\p{L}\p{N}]+/gu, " ").trim() + " ";
+const parts = xs => [...new Set(xs.filter(Boolean).flatMap(x => x.split(/[·/,;()]|–(?=\p{Lu})/u)).map(words).filter(x => x.trim().length > 2))];
+CITY.forEach(c => {
+  c._own = parts([c.name, c.namesLine, ...c.cityNames.map(n => n.name), ...(ALIAS[c.id] || [])]);
+  c._spots = parts(c.sites.flatMap(s => s.phases.map(p => p.name)));
+});
+function cityOf(text, at, spots){
+  const t = words(text), far = n => Math.hypot((n.c.mapAt || n.c.center)[0] - at[0], (n.c.mapAt || n.c.center)[1] - at[1]);
+  const pick = key => now.filter(n => far(n) < NEAR && n.c[key].some(x => t.includes(x))).sort((p, q) => far(p) - far(q))[0];
+  return pick("_own") || (spots && pick("_spots")) || null;
+}
+
 // ---------- state ----------
 let now = [];            // [{c, at}] for the current borders stop
 let popup = null, inCity = null;
@@ -85,15 +108,16 @@ function compute(){
   const e = ERAS[eraIx], y = e._y, main = mainList(e);
   // A city the borders map already names as a city-state in this stop keeps only its dot here (no second name).
   // The area's name then sits just above that dot.
-  const named = e.features.filter(f => f.kind === "city" && f.label).map(f => ({f, at: f._at0 || (f._at0 = f.label.at)}));
   now = CITY.map(c => {
     const at = cityAt(c, y); if (!at) return null;
     at.main = main.includes(c.id) || at.event;
-    const n = named.find(({at: [x, yy]}) => Math.abs(x - (c.mapAt || c.center)[0]) < 0.12 && Math.abs(yy - (c.mapAt || c.center)[1]) < 0.12);
-    at.dup = !!n;
-    if (n && n.f._mk){ n.f._mk.setLngLat(c.mapAt || c.center); n.f._lab.classList.add("above"); }
     return {c, at};
   }).filter(Boolean);
+  e.features.filter(f => f.kind === "city" && f.label).forEach(f => {
+    const n = cityOf(f.title, f.label.at); if (!n) return;
+    n.at.dup = true;
+    if (f._mk){ f._mk.setLngLat(n.c.mapAt || n.c.center); f._lab.classList.add("above"); }
+  });
 }
 
 // ---------- markers ----------
@@ -180,7 +204,7 @@ function openCard(c){
   const d = mk("div");
   d.append(mk("h3", null, at.name));
   if (at.name !== c.name) d.append(mk("div", "usual", "Today: " + c.name));
-  d.append(mk("div", "per", at.stop.name + " · " + spanOf(at.stop)));
+  d.append(mk("div", "per", stopSpan(at.stop) === at.stop.name ? at.stop.name : at.stop.name + " · " + stopSpan(at.stop)));
   const first = (at.stop.note || "").split(/(?<=[.!?])\s+/)[0];
   d.append(mk("p", "one", first));
   if (at.ruin) d.append(mk("div", "rn", "In ruins in this period."));
@@ -234,8 +258,7 @@ function anchorTeaser(a, open){
 }
 // A red event ring: the card of the city there, or, where the atlas has no city, a short note on the event.
 function openPlace(e, a){
-  const hit = now.filter(n => Math.hypot((n.c.mapAt || n.c.center)[0] - a.at[0], (n.c.mapAt || n.c.center)[1] - a.at[1]) < 0.08)
-    .sort((p, q) => Math.hypot((p.c.mapAt || p.c.center)[0] - a.at[0], (p.c.mapAt || p.c.center)[1] - a.at[1]) - Math.hypot((q.c.mapAt || q.c.center)[0] - a.at[0], (q.c.mapAt || q.c.center)[1] - a.at[1]))[0];
+  const hit = cityOf(a.text, a.at, true);
   if (hit){ openCard(hit.c); return; }
   const d = mk("div");
   d.append(mk("h3", null, a.text), mk("div", "per", e.title + " · " + e.year), mk("p", "one", (e.note || "").split(/(?<=[.!?])\s+/)[0]));
@@ -264,23 +287,25 @@ function mapReady(){
   setTimeout(() => {
     if (ym){
       const y = +ym[1], s = stopAt(c, y); if (!s) return;
-      const k = eraFor(y, s); slider.value = k; setEra(k, true); enter(c, y); return;
+      const k = eraFor(y, s); setEra(k, true); enter(c, y); return;
     }
-    if (parts[1]){ if (cityAt(c, ERAS[eraIx]._y)) enter(c, ERAS[eraIx]._y); return; }
+    if (parts[1]){ if (cityAt(c, ERAS[eraIx]._y)){ enter(c, ERAS[eraIx]._y); return; }
+      // the city begins later within this era (e.g. a village from c. 1600 in "Ottoman, 1520–1860"): enter at its first period there
+      const s = c.stops.find(s => eraFor(s.from, s) === eraIx); if (s) enter(c, s.from); return; }
     const v = c.start != null ? c.start : 0.5, i = Math.min(Math.floor(v), c.stops.length - 1), s = c.stops[i];
     const y = Math.round(s.from + (v - i) * (s.to - s.from)), k = eraFor(y, s);
-    slider.value = k; setEra(k, true); enter(c, y);
+    setEra(k, true); enter(c, y);
   }, 300);
 }
 function areaHook(f, d){
   if (f.kind !== "city" || !f.label) return;
-  const [x, y] = f.label.at, hit = now.find(n => Math.abs(x - (n.c.mapAt || n.c.center)[0]) < 0.12 && Math.abs(y - (n.c.mapAt || n.c.center)[1]) < 0.12);
+  const hit = cityOf(f.title, f.label.at, true);
   if (!hit) return;
   const b = mk("button", "debatebtn", "Enter " + hit.c.name + " in this period →"); b.type = "button";
   b.addEventListener("click", () => enter(hit.c, ERAS[eraIx]._y));
   const h3 = d.querySelector("h3"); h3.after(b);
 }
-window.CITIES = {onEra, areaHook, openPlace, mapReady, labels: () => { if (!inCity) labels(); }, inside: () => !!inCity};
+window.CITIES = {onEra, areaHook, openPlace, mapReady, labels: () => { if (!inCity) labels(); }, inside: () => inCity, eventCount: () => evs.length, eventsToggled};
 onEra(true);
 if (ready) mapReady();
 
@@ -296,21 +321,28 @@ const cs = $("ct");
 let cur = null, selected = null, lastSig = "", lastStop = -1, back = null, siteEls = {}, siteMarkers = [], extIds = [];
 
 function shownYear(y, s){ return s && s.exact && s.to - s.from <= 5 ? fmtY(y) : "c. " + fmtY(approx(y)); }
-function yearOf(v){
-  const st = cur.stops, i = Math.min(Math.floor(v), st.length - 1), f = Math.min(v - i, 1), s = st[i];
-  const y = Math.round(s.from + f * (s.to - s.from));
+// The slider runs over the city's periods only (per); an event (evs) is chosen from its own bar and held in evSel.
+let per = [], evs = [], evSel = -1, stopBtns = [];
+function nowAt(){   // the stop and year shown: {i, year}
+  const st = cur.stops;
+  if (evSel >= 0){ const s = st[evSel]; return {i: evSel, year: Math.min(Math.round((s.from + s.to) / 2), s.to - 1)}; }
+  const v = parseFloat(cs.value), k = Math.min(Math.floor(v), per.length - 1), i = per[k], s = st[i];
+  const y = Math.round(s.from + Math.min(v - k, 1) * (s.to - s.from));
   return {i, year: Math.min(i < st.length - 1 ? Math.min(y, s.to - 1) : y, 2026)};
 }
-function valueFor(c, year){
-  const st = c.stops;
-  if (year < st[0].from) return 0;
-  for (let i = 0; i < st.length; i++){ const s = st[i]; if (year >= s.from && year < s.to) return i + (year - s.from) / (s.to - s.from); }
-  return st.length - 0.001;
+function goEvent(i){ evSel = i; cs.value = per.filter(k => k < i).length; }   // the thumb waits where the event falls
+function goYear(year){
+  const i = cur.stops.findIndex(s => year >= s.from && year < s.to);
+  if (evs.includes(i)) return goEvent(i);
+  evSel = -1;
+  if (i >= 0){ const s = cur.stops[i]; cs.value = per.indexOf(i) + (year - s.from) / (s.to - s.from); return; }
+  const k = per.filter(j => cur.stops[j].from <= year).length;   // no stop covers it: the end of the period before
+  cs.value = k ? k - 0.001 : 0;
 }
 // The borders stop that goes with a year in a city: for a one-off event stop, the borders event of that year if
 // there is one; otherwise the latest ordinary borders stop at or before the year.
 function eraFor(year, stop){
-  if (stop && isEvent(stop)){
+  if (stop && isEvent(stop) && stop.to - stop.from <= 6){
     const k = ERAS.findIndex(e => e.kind === "event" && e._y >= stop.from && e._y < stop.to);
     if (k >= 0) return k;
   }
@@ -358,15 +390,16 @@ function enter(c, year){
   }
   t.append(bg);
   // the city's own periods
-  $("ctname").textContent = c.name;
-  const stops = $("cstops"); stops.textContent = "";
-  c.stops.forEach((s, i) => {
-    const b = mk("button", isEvent(s) ? "ev" : "map", s.name); b.type = "button"; b.title = s.name + ", " + spanOf(s);
-    b.append(mk("span", "rg", spanOf(s)));
-    b.addEventListener("click", () => { cs.value = i + 0.5; update(); });
-    stops.append(b);
+  $("cstops").textContent = $("cevstops").textContent = "";
+  evs = c.stops.map((s, i) => i).filter(i => isEvent(c.stops[i])); per = c.stops.map((s, i) => i).filter(i => !evs.includes(i));
+  if (!per.length){ per = evs; evs = []; }
+  stopBtns = c.stops.map((s, i) => {
+    const ev = evs.includes(i), b = stopButton(ev, s.name, stopSpan(s), () => { if (ev) goEvent(i); else { evSel = -1; cs.value = per.indexOf(i) + 0.5; } update(); });
+    b.title = s.name === stopSpan(s) ? s.name : s.name + ", " + stopSpan(s);
+    $(ev ? "cevstops" : "cstops").append(b);
+    return b;
   });
-  cs.max = c.stops.length; cs.value = valueFor(c, year);
+  cs.max = per.length; goYear(year);
   // town outlines and spots
   const before = beforeLayer();
   c.extents.forEach((e, k) => {
@@ -396,7 +429,7 @@ function enter(c, year){
 
 function leave(silent){
   if (!inCity) return;
-  const c = cur, {year, i} = yearOf(parseFloat(cs.value)), stop = c.stops[i];
+  const c = cur, {year, i} = nowAt(), stop = c.stops[i];
   siteMarkers.forEach(m => m.remove()); siteMarkers = []; siteEls = {};
   extIds.forEach(id => { [id + "-f", id + "-l"].forEach(l => map.getLayer(l) && map.removeLayer(l)); if (map.getSource(id)) map.removeSource(id); });
   extIds = [];
@@ -408,7 +441,7 @@ function leave(silent){
   // Same period as when you entered: back to that borders stop and the same view. Moved in time: the stop of that year.
   const same = stop === back.stop;
   const k = same ? back.era : eraFor(year, stop);
-  slider.value = k; setEra(k);
+  setEra(k);
   if (same){ map.stop(); map.flyTo({center: back.center, zoom: back.zoom, speed: 1.1, curve: 1.5, essential: true}); }
   map.once("moveend", () => { labels(); const b = marks[c.id]; if (b && b.classList.contains("on")) openCard(c); });
 }
@@ -427,14 +460,16 @@ document.addEventListener("keydown", ev => {
 });
 
 function update(){
-  const {i, year} = yearOf(parseFloat(cs.value)), stop = cur.stops[i];
+  const {i, year} = nowAt(), stop = cur.stops[i];
   const box = $("cm");
   if (i !== lastStop){
     lastStop = i;
-    [...$("cstops").children].forEach((b, k) => b.classList.toggle("on", k === i));
+    if (evs.includes(i)) evOpen = true;
+    cs.classList.toggle("atev", evSel >= 0);
+    timeBar(); markStops(stopBtns, i, nearStops(i));
     // the borders map underneath follows the year
     const k = eraFor(year, stop);
-    if (k !== eraIx){ slider.value = k; setEra(k, true); }
+    if (k !== eraIx){ setEra(k, true); }
     const e = ERAS[eraIx];
     // what the lines and colours underneath are: no names are drawn on the map inside a city
     const sw = f => {
@@ -450,7 +485,7 @@ function update(){
       (e.debate ? `<div style="margin-top:6px">Debated by historians: “${esc(e.debate.title || "The debate")}” on the whole map gives each view.</div>` : "");
     try { history.replaceState({city: cur.id}, "", "#" + e.id + "/" + cur.id); } catch(err){}
   }
-  cs.setAttribute("aria-valuetext", fmtY(year) + ", " + stop.name);
+  cs.setAttribute("aria-valuetext", (isEvent(stop) ? stopSpan(stop) : fmtY(year)) + ", " + stop.name);
   cur.extents.forEach((e, k) => {
     const on = year >= e.from && year < e.to, p = EXT_PAINT[e.cls], id = "cx-" + cur.id + "-" + k;
     if (e.on === on) return; e.on = on;
@@ -474,8 +509,8 @@ function update(){
   box.textContent = "";
   // A period shows its range, an event its date (Zev, 16 Dec 2026): a single year picked off the slider means nothing.
   box.append(mk("p", "kindl" + (isEvent(stop) ? " ev" : ""), isEvent(stop) ? "Event" : "Period"));
-  box.append(mk("div", "year", spanOf(stop)));
-  box.append(mk("div", "period", ((cn && cn.name) || cur.name) + " · " + stop.name));
+  box.append(mk("div", "year", stopSpan(stop)));
+  box.append(mk("div", "period", ((cn && cn.name) || cur.name) + (stopSpan(stop) === stop.name ? "" : " · " + stop.name)));
   const r = mk("div", "ruler"), sw = mk("span", "swatch"); sw.style.background = stop.tint; r.append(sw, mk("span", null, stop.ruler)); box.append(r);
   box.append(mk("p", "note", stop.note));
   box.append(mk("h2", null, isEvent(stop) ? "On the map at this time" : "On the map in this period"));
@@ -489,16 +524,26 @@ function update(){
     b.append(mk("span", "d"), nm); b.addEventListener("click", () => select(s.id, true));
     li.appendChild(b); ul.appendChild(li);
   });
-  box.append(ul);
+  box.append(visible.length ? ul : mk("p", "note", "No spot is marked for this period yet."));
   const det = mk("div", "detail"); det.hidden = true; box.append(det);
   renderDetail(det, year, i);
 }
-cs.addEventListener("input", update);
+cs.addEventListener("input", () => { evSel = -1; update(); });
+// The events that fall in, or right after, a period; for an event, the period before it.
+function nearStops(i){
+  if (evs.includes(i)) return per.filter(k => k < i).slice(-1);
+  const next = per[per.indexOf(i) + 1];
+  return evs.filter(k => k > i && (next == null || k < next));
+}
+function eventsToggled(on){
+  if (!on && evSel >= 0){ cs.value = Math.max(0, per.filter(k => k < evSel).length - 0.5); evSel = -1; update(); return; }
+  const i = nowAt().i; markStops(stopBtns, i, nearStops(i));
+}
 
 function declutter(){
   if (!cur) return;
   const on = cur.sites.map(s => ({s, e: siteEls[s.id]})).filter(x => x.e && x.e.classList.contains("on"));
-  const pa = cur.anchors[yearOf(parseFloat(cs.value)).i], mainId = pa && pa.site;
+  const pa = cur.anchors[nowAt().i], mainId = pa && pa.site;
   const rank = x => (x.s.id === selected ? 2 : 0) + (x.s.id === mainId ? 1 : 0) + (x.e.classList.contains("has") ? .5 : 0);
   on.sort((a, b) => rank(b) - rank(a));
   const pad = 3, boxes = [];
@@ -581,7 +626,7 @@ function renderDetail(box, year, pi){
 function goSite(cityId, siteId){
   if (cur && cur.id === cityId){ selected = null; select(siteId, true); return; }
   const c = CITY.find(x => x.id === cityId); if (!c) return;
-  enter(c, yearOf(+cs.value).year); setTimeout(() => { selected = null; select(siteId, true); }, 500);
+  enter(c, nowAt().year); setTimeout(() => { selected = null; select(siteId, true); }, 500);
 }
 
 function renderNames(box){

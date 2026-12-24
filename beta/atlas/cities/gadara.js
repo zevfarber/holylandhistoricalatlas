@@ -11,7 +11,7 @@ const STOPS = [
   {name:"Early Islamic", from:636, to:749, ruler:"The caliphates", tint:"#cdb8a2", note:"The town goes on until the earthquake of 749 (excavations, to anchor)."},
   {name:"Village of Umm Qays", from:749, to:1921, ruler:"The Abbasids, Fatimids, Ayyubids, Mamluks, then the Ottoman Empire", tint:"#cdb8a2", note:"A smaller settlement; in the Ottoman period the village of Umm Qays is built on the acropolis from the ancient stones (to anchor). Seetzen identifies Gadara here in 1806 (to anchor)."},
   {name:"Jordanian village", from:1921, to:1980, ruler:"The Emirate of Transjordan, then Jordan", tint:"#c8b9a8", note:"Umm Qays looks across the Yarmuk to the Golan and the Sea of Galilee; after 1967 it faces Israeli-held land (to anchor)."},
-  {name:"1980s", from:1980, to:1990, exact:true, ruler:"Jordan", tint:"#d6c2a0", note:"In the 1980s the Jordanian government moves the people of the old village out to a new village nearby so the site can become an archaeological park (to anchor). How, with what compensation and with what consent is still being researched; each side's words are being gathered."},
+  {name:"1980s", from:1980, to:1990, exact:true, event:true, ruler:"Jordan", tint:"#d6c2a0", note:"In the 1980s the Jordanian government moves the people of the old village out to a new village nearby so the site can become an archaeological park (to anchor). How, with what compensation and with what consent is still being researched; each side's words are being gathered."},
   {name:"Archaeological park", from:1990, to:2026, ruler:"Jordan", tint:"#c8b9a8", note:"The old Ottoman houses are restored as a museum and a rest house; German and Danish teams excavate (to anchor). Popular culture and memory (to anchor)."}
 ];
 

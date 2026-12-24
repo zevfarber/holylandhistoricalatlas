@@ -14,7 +14,9 @@ const rows = f => fs.readFileSync(path.join(D, f), "utf8").split("\n").filter(l 
 const CONTENT = ["terms.txt", "names.txt", "eras.txt", "removals.txt", "stops.txt", "rulers.txt", "places.txt", "areas.txt", "areanotes.txt", "debates.txt", "mapquotes.txt", "blurbs.txt", "citynames.txt", "geo.txt", "pages.txt", "peoples.txt", "anchors.txt", "anchorquotes.txt", "anchormore.txt", "anchoralt.txt", "anchorwhere.txt", "anchoralsowhere.txt", "anchorsmall.txt", "anchorenquotes.txt", "mapenquotes.txt", "late.txt", "uinew.txt"];
 const HOLD = process.env.ATLAS_HOLD === "0" ? [] : ["names.txt", "stops.txt", "rulers.txt", "places.txt", "areas.txt", "areanotes.txt", "debates.txt", "mapquotes.txt", "blurbs.txt", "citynames.txt", "geo.txt", "pages.txt", "peoples.txt", "anchors.txt", "anchorquotes.txt", "anchormore.txt", "anchoralt.txt", "anchorwhere.txt", "anchoralsowhere.txt", "anchorsmall.txt", "anchorenquotes.txt", "mapenquotes.txt", "late.txt", "uinew.txt"];
 const FRONT = process.env.ATLAS_HOLD === "0" ? [] : ["front.txt"];   // the front page's texts, held in the same way
-const text = ["ui.txt", ...CONTENT.filter(f => !HOLD.includes(f))].flatMap(rows), pats = rows("patterns.txt");
+// held-texts.json: single texts (by their English) of a file that is otherwise checked, still waiting for Gemini.
+const WAIT = new Set(process.env.ATLAS_HOLD === "0" ? [] : JSON.parse(fs.readFileSync(path.join(D, "held-texts.json"), "utf8")));
+const text = ["ui.txt", ...CONTENT.filter(f => !HOLD.includes(f))].flatMap(rows).filter(r => !WAIT.has(r[0])), pats = rows("patterns.txt").filter(r => !WAIT.has(r[0]));
 [["he", 1], ["ar", 2]].forEach(([lang, i]) => {
   const front = FRONT.length ? [] : rows("front.txt");
   if (front.length) fs.writeFileSync(path.join(D, "..", "front-" + lang + ".js"), "// Built by src/build.js from front.txt; do not edit by hand.\nwindow.I18N_DATA = " +

@@ -6,7 +6,7 @@
 
 const STOPS = [
   {name:"Frankish castle", from:1140, to:1187, ruler:"The Crusader Kingdom of Jerusalem (the Hospitallers from 1168)", tint:"#e5c686", note:"A Frankish lord builds a tower here; in 1168 it is sold to the Knights Hospitaller, who build a concentric castle, Belvoir, ‘fair view’ (to anchor)."},
-  {name:"Siege", from:1187, to:1189, ruler:"The Hospitallers, besieged by Saladin", tint:"#d8a898", note:"After Ḥaṭṭīn, Saladin's forces besiege the castle for about a year and a half; the garrison surrenders in January 1189 and leaves for Tyre (to anchor)."},
+  {name:"Siege", from:1187, to:1189, event:true, ruler:"The Hospitallers, besieged by Saladin", tint:"#d8a898", note:"After Ḥaṭṭīn, Saladin's forces besiege the castle for about a year and a half; the garrison surrenders in January 1189 and leaves for Tyre (to anchor)."},
   {name:"Ayyubid fort, then ruin", from:1189, to:1550, ruler:"The Ayyubids, then the Mamluks", tint:"#cdb8a2", note:"The Ayyubids hold it and dismantle it about 1219 for fear of the Fifth Crusade (to anchor). The Franks get it back by treaty in 1241 but do not rebuild it (to anchor)."},
   {name:"Kawkab al-Hawa", from:1550, to:1948, ruler:"The Ottoman Empire, then the British Mandate", tint:"#cdb8a2", note:"An Arab village grows in the castle ruins, Kawkab al-Hawa, ‘star of the wind’ (Ottoman register and later counts, to anchor)."},
   {name:"1948", from:1948, to:1949, exact:true, ruler:"War", tint:"#d6c2a0", note:"The people of Kawkab al-Hawa leave or are driven out in 1948. Accounts differ; each side's own words are being gathered."},

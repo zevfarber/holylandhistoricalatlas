@@ -9,7 +9,7 @@ after 586 BCE (c. 582?)|אחרי 586 לפנה״ס (בערך 582?)|بعد 586 ق.
 after 614|אחרי 614|بعد 614
 Oct 1973–1974|אוקטובר 1973–1974|تشرين الأول/أكتوبر 1973–1974
 from 7 October 2023|מ־7 באוקטובר 2023|منذ 7 تشرين الأول/أكتوبر 2023
-since Oct 2023 (as of Dec 2026)|מאז אוקטובר 2023 (נכון לדצמבר 2026)|منذ تشرين الأول/أكتوبر 2023 (حتى كانون الأول/ديسمبر 2026)
+since Oct 2023 (as of Dec 2026)|מאז אוקטובר 2023 (נכון לדצמבר 2026)|منذ تشرين الأول/أكتوبر 2023 (الوضع في كانون الأول/ديسمبر 2026)
 1760s|שנות ה־60 של המאה ה־18|ستينيات القرن الثامن عشر
 Since 1967|מאז 1967|منذ 1967
 Since 1971|מאז 1971|منذ 1971
@@ -200,7 +200,7 @@ Susya: demolitions and removal after a killing|סוסיא: הריסות והרח
 Israel removes its settlements from Gaza|ישראל מפנה את התנחלויותיה מעזה|إسرائيل تزيل مستوطناتها من غزة
 Israel leaves Gaza|ישראל יוצאת מעזה|إسرائيل تخرج من غزة
 Hamas takes Gaza|חמאס משתלט על עזה|حماس تسيطر على غزة
-War: displacement in Gaza, Israelis evacuated from the borders|מלחמה: עקירה של תושבים בעזה, פינוי ישראלים מאזורי הגבול|حرب: تهجير سكان في غزة، وإجلاء إسرائيليين من مناطق الحدود
+War: displacement in Gaza, Israelis evacuated from the borders|מלחמה: עקירה של תושבים בעזה, פינוי ישראלים מאזורי הגבול|حرب: نزوح سكان في غزة، وإجلاء إسرائيليين من مناطق الحدود
 Who holds what today (December 2026)|מי מחזיק במה היום (דצמבר 2026)|من يسيطر على ماذا اليوم (كانون الأول/ديسمبر 2026)
 # map: headings and tags
 Places in the debate|מקומות שבמחלוקת|أماكن في صلب الجدل
@@ -1201,7 +1201,7 @@ Byzantine and early Islamic|התקופות הביזנטית והמוסלמית �
 Crusader abbey|מנזר צלבני|دير صليبي
 Ayyubid fortress|מבצר איובי|حصن أيوبي
 Battle of Mount Tabor|קרב הר תבור|معركة جبل الطور (طابور)
-Late Bronze city|עיר מתקופת הברונזה המאוחרת|مدينة من البرونزي المتأخر
+Late Bronze city|עיר מתקופת הברונזה המאוחרת|مدينة من العصر البرونزي المتأخر
 Iron Age city|עיר מתקופת הברזל|مدينة من العصر الحديدي
 After the city|אחרי העיר|بعد المدينة
 Roman and Byzantine Rehob|רחוב הרומית והביזנטית|رحوب الرومانية والبيزنطية
@@ -1248,18 +1248,18 @@ Masada|מצדה|مسعدة (متسادا)
 Degania|דגניה|دغانيا
 Kafr Birʿim|כפר ברעם|كفر برعم
 Shiloh|שילה|شيلوه (سيلون)
-Emmaus–ʿImwas|אמאוס–עמואס|عمواس
+Emmaus–ʿImwas|אמאוס–עמואס|إماوس–عمواس
 Banias|בניאס|بانياس
 Kfar Etzion|כפר עציון|كفار عتصيون
 Capernaum|כפר נחום|كفر ناحوم
 Jenin|ג׳נין|جنين
 Jerash|ג׳רש|جرش
-Gadara|גדר (גדרה)|جدارا (أم قيس)
+Gadara|גדר|جدارا (أم قيس)
 Hippos|היפוס (סוסיתא)|هيبوس (سوسية)
 Byblos|גבל (ביבלוס)|جبيل (بيبلوس)
 Dibon|דיבון|ذيبان (ديبون)
 Tel Dan|תל דן|تل القاضي (تل دان)
-Shivta|שבטה|سبيطة (شفطا)
+Shivta|שבטה|سبيطة (شبطا)
 Kerak|כרכ|الكرك
 Ein Hod / ʿAyn Hawd|עין הוד / עין חוד|عين هود / عين حوض
 Bethel|בית אל|بيت إيل
@@ -1274,7 +1274,7 @@ Shiloh (Khirbet Seilun)|שילה (ח׳רבת סיילון)|شيلوه (خربة 
 Emmaus|אמאוס|إماوس
 Nicopolis|ניקופוליס|نيكوبوليس
 ʿImwas|עמואס|عمواس
-Paneas|פניאס|بانياس (بانيون)
+Paneas|פניאס|بانياس
 Caesarea Philippi|קיסריה של פיליפוס|قيصرية فيلبس
 Migdal Eder|מגדל עדר|مجدال عيدر
 Gazara|גזרה|جازارا
@@ -1286,7 +1286,7 @@ Fahl|פחל|فحل
 Gerasa|גרסה|جراسا
 Umm Qays|אום קייס|أم قيس
 Hippos (Sussita)|היפוס (סוסיתא)|هيبوس (سوسية)
-Gubla|גובלה|جبلا
+Gubla|גובלה|جوبلا
 Jubayl|ג׳ובייל|جبيل
 Dhiban|ד׳יבאן|ذيبان
 Laish|ליש|لايش
@@ -1305,7 +1305,7 @@ Crusader castle|מבצר צלבני|قلعة صليبية
 Village of Umm Khalid|הכפר אום ח׳אלד|قرية أم خالد
 Netanya founded|ייסוד נתניה|تأسيس نتانيا
 Rishon LeZion founded|ייסוד ראשון לציון|تأسيس ريشون لتسيون
-Capital of Israel|בירת ישראל (הממלכה)|عاصمة مملكة إسرائيل
+Capital of Israel|בירת ממלכת ישראל|عاصمة مملكة إسرائيل
 Provincial capital|בירת פחווה|عاصمة ولاية
 Hellenistic city|עיר הלניסטית|مدينة هلنستية
 Village of Nabi Yahya|כפר נבי יחיא|قرية النبي يحيى
@@ -1317,18 +1317,18 @@ Roman garrison|חיל מצב רומי|حامية رومانية
 Monastery of Marda|מנזר מרדא|دير مردا
 Empty rock|סלע ריק|صخرة خالية
 Rediscovered|גילוי מחדש|إعادة الاكتشاف
-Excavated; a symbol|חפירות; סמל|تنقيب؛ ورمز
+Excavated; a symbol|חפירות; סמל|تنقيب؛ رمز
 Ancient harbour|נמל קדום|ميناء قديم
 Village in the ruins|כפר בין החורבות|قرية بين الأطلال
 Moshava and camp|מושבה ומחנה|موشافا ومعسكر
 Degania founded|ייסוד דגניה|تأسيس دغانيا
-The kvutza|הקבוצה|الكفوتساه (الجماعة التعاونية)
+The kvutza|הקבוצה|الكفوتسا (الجماعة التعاونية)
 Ancient village|כפר קדום|قرية قديمة
 Waiting to return|ממתינים לשוב|في انتظار العودة
 Ruins and return camps|חורבות ומחנות שיבה|أطلال ومخيمات عودة
-Middle Bronze town|עיר מתקופת הברונזה התיכונה|بلدة من البرونزي الأوسط
-Late Bronze shrine|מקום פולחן מתקופת הברונזה המאוחרת|مزار من البرونزي المتأخر
-Iron Age I: the sanctuary|תקופת הברזל I: המשכן|العصر الحديدي الأول: المقدس
+Middle Bronze town|עיר מתקופת הברונזה התיכונה|بلدة من العصر البرونزي الأوسط
+Late Bronze shrine|מקום פולחן מתקופת הברונזה המאוחרת|مزار من العصر البرونزي المتأخر
+Iron Age I: the sanctuary|תקופת הברזל I: מקום הפולחן|العصر الحديدي الأول: المعبد
 Byzantine churches|כנסיות ביזנטיות|كنائس بيزنطية
 Khirbet Seilun|ח׳רבת סיילון|خربة سيلون
 Hellenistic town|עיר הלניסטית|بلدة هلنستية
@@ -1344,7 +1344,7 @@ Syrian village|כפר סורי|قرية سورية
 Nature reserve|שמורת טבע|محمية طبيعية
 Kfar Etzion (first)|כפר עציון (הראשון)|كفار عتصيون (الأولى)
 The Etzion Bloc|גוש עציון|كتلة عتصيون
-Middle Bronze city|עיר מתקופת הברונזה התיכונה|مدينة من البرونزي الأوسط
+Middle Bronze city|עיר מתקופת הברונזה התיכונה|مدينة من العصر البرونزي الأوسط
 Ruin and village|חורבה וכפר|خربة وقرية
 Fishing village|כפר דייגים|قرية صيادين
 Synagogue and church|בית כנסת וכנסייה|كنيس وكنيسة
@@ -1373,13 +1373,13 @@ Archaeological park|פארק ארכאולוגי|متنزه أثري
 Antiochia Hippos|אנטיוכיה היפוס|أنطيوخيا هيبوس
 Ruin of Qalʿat al-Ḥuṣn|חורבת קלעת אל־חוסן|خربة قلعة الحصن
 Outpost and dig|מוצב וחפירה|موقع عسكري وتنقيب
-Rib-Hadda's city|עירו של רב־הדה|مدينة رِب حدّا
+Rib-Hadda's city|עירו של ריב־הדה|مدينة رِب حدّا
 Phoenician Byblos|גבל הפיניקית|جبيل الفينيقية
 Greek and Roman Byblos|ביבלוס היוונית והרומית|بيبلوس اليونانية والرومانية
 Gibelet|ז׳יבלה|جيبليه
 Mamluk and Ottoman town|עיירה ממלוכית ועות׳מאנית|بلدة مملوكية وعثمانية
 Lebanese town|עיירה לבנונית|بلدة لبنانية
-Early town|עיר קדומה|بلدة مبكرة
+Early town|עיר קדומה|بلدة من فترة مبكرة
 Mesha's capital|בירתו של מישע|عاصمة ميشع
 After Moab|אחרי מואב|بعد موآب
 Shrine town|עיר מקדש|بلدة ذات معبد
@@ -1394,10 +1394,10 @@ Ayyubid and Mamluk citadel|מצודה איובית וממלוכית|قلعة أ�
 Late Ottoman town|עיירה בשלהי התקופה העות׳מאנית|بلدة في أواخر العهد العثماني
 Jordanian city|עיר ירדנית|مدينة أردنية
 Dunes by Khan Yunis|חולות סמוך לח׳אן יונס|كثبان قرب خان يونس
-Gaza Strip under Egypt|רצועת עזה תחת מצרים|قطاع غزة تحت إدارة مصر
+Gaza Strip under Egypt|רצועת עזה בשליטת מצרים|قطاع غزة تحت السيطرة المصرية
 After disengagement|אחרי ההתנתקות|بعد فك الارتباط
 Two villages|שני כפרים|قريتان
 Recognition|הכרה|الاعتراف
 Israel's shrine|מקום הפולחן של ישראל|معبد إسرائيل
 Judah and after|יהודה ואחריה|يهوذا وما بعدها
-Under Israel|תחת ישראל|تحت إسرائيل
+Under Israel|בשליטת ישראל|تحت السيطرة الإسرائيلية

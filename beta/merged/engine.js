@@ -132,7 +132,7 @@ function eraCard(){
   });
   h += `</div></div><p class="hint">Or click an area or a name on the map.</p>`;
   $("era").innerHTML = h;
-  $("era").querySelectorAll(".evgo").forEach(b => b.addEventListener("click", () => { slider.value = +b.dataset.k; setEra(+b.dataset.k); }));
+  $("era").querySelectorAll(".evgo").forEach(b => b.addEventListener("click", () => setEra(+b.dataset.k)));
   if (e.debate) $("debatebtn").addEventListener("click", () => showDebate(e));
   $("era").querySelectorAll(".abtn").forEach(b => b.addEventListener("click", () => showDetail(e.features.find(f => f.id === b.dataset.id))));
 }
@@ -209,7 +209,7 @@ let bare = false;
 function pad(){
   const w = innerWidth, narrow = w < 760;
   if (narrow) return {top:20, bottom:20, left:20, right:20};
-  return {top:40, bottom:150, left: bare ? 30 : 370, right: bare ? 60 : 410};
+  return {top:40, bottom:$("time").offsetHeight + 44, left: bare ? 30 : 370, right: bare ? 60 : 410};
 }
 function bbox(fs){
   let b = [180, 90, -180, -90];
@@ -250,28 +250,74 @@ $("textbtn").addEventListener("click", () => {
 });
 
 // ---------- time ----------
-const slider = $("t");
-ERAS.forEach((e, i) => {
-  const b = document.createElement("button"); b.type = "button";
-  b.innerHTML = `${esc(e.tick)}<span>${esc(e.kind === "event" ? e.year : (e.range || e.year))}</span>`;
-  b.classList.add(e.kind === "event" ? "ev" : "map");
-  b.addEventListener("click", () => { slider.value = i; setEra(i); });
-  $("stops").appendChild(b);
-});
-slider.max = ERAS.length - 1;
-slider.addEventListener("input", () => setEra(+slider.value));
-
-// Centre a stop by moving the strip only. scrollIntoView also moved the whole page, so phones opened past the top.
-function stripTo(b){
-  const s = $("stops"), r = b.getBoundingClientRect(), q = s.getBoundingClientRect();
-  s.scrollTo({left: s.scrollLeft + r.left - q.left - (q.width - r.width) / 2, behavior: "smooth"});
+// Two bars (Zev, 24 Dec 2026): the periods are always open and the slider moves over them only; the one-off events
+// (destructions, removals, conquests) sit in a bar of their own, opened with a button. On a phone there is room for
+// one, so it is either the periods or the events. The same buttons serve the city view (cities.js).
+const slider = $("t"), PERIODS = ERAS.map((e, i) => i).filter(isMap);
+const shownMap = i => isMap(i) ? i : mapBefore(i) >= 0 ? mapBefore(i) : mapAfter(i);   // the border map drawn for a stop
+// One button of a bar. A stop whose name is its date shows it once.
+function stopButton(ev, name, when, go){
+  const b = document.createElement("button"); b.type = "button"; b.className = ev ? "ev" : "map";
+  const n = document.createElement("span"); n.className = "nm"; n.textContent = name; b.append(n);
+  if (when && when !== name){ const w = document.createElement("span"); w.className = "rg"; w.textContent = when; b.append(w); }
+  b.addEventListener("click", go);
+  return b;
 }
+const eraBtn = ERAS.map((e, i) => {
+  const ev = !isMap(i), b = stopButton(ev, e.tick, ev ? e.year : (e.range || e.year), () => setEra(i));
+  $(ev ? "evstops" : "stops").appendChild(b);
+  return b;
+});
+slider.max = PERIODS.length - 1;
+slider.addEventListener("input", () => setEra(PERIODS[+slider.value]));
+
+let evOpen = false;
+function timeBar(){   // the buttons, for the whole map or for the city one is in
+  const inC = !!(window.CITIES && CITIES.inside()), n = inC ? CITIES.eventCount() : ERAS.length - PERIODS.length, open = evOpen && n > 0;
+  $("time").classList.toggle("evopen", open);
+  $("tname").textContent = inC ? CITIES.inside().name : "Periods";
+  $("tname").classList.toggle("city", inC);
+  $("evtoggle").hidden = $("tabs").hidden = !n;
+  $("evtoggle").setAttribute("aria-expanded", open);
+  $("evword").textContent = open ? "Hide events" : "Show events";
+  $("evcount").textContent = $("evcount2").textContent = n;
+  $("tabper").setAttribute("aria-pressed", !open); $("tabev").setAttribute("aria-pressed", open);
+}
+function showEvents(on){
+  if (on === evOpen) return;
+  evOpen = on; timeBar();
+  // closing the events while on one: back to the period it falls in
+  if (window.CITIES && CITIES.inside()) CITIES.eventsToggled(on);
+  else if (!on && !isMap(eraIx)) setEra(shownMap(eraIx));
+  else markStops(eraBtn, eraIx, nearEra(eraIx));
+}
+$("evtoggle").addEventListener("click", () => showEvents(!evOpen));
+$("tabper").addEventListener("click", () => showEvents(false));
+$("tabev").addEventListener("click", () => showEvents(true));
+// The bar's height, so the text panels end above it.
+if (window.ResizeObserver) new ResizeObserver(() => document.querySelector(".app").style.setProperty("--tb", $("time").offsetHeight + 34 + "px")).observe($("time"));
+
+// Centre a stop by moving its strip only. scrollIntoView also moved the whole page, so phones opened past the top.
+function stripTo(b){
+  const s = b.parentNode, r = b.getBoundingClientRect(), q = s.getBoundingClientRect();
+  if (q.width) s.scrollTo({left: s.scrollLeft + r.left - q.left - (q.width - r.width) / 2, behavior: "smooth"});
+}
+// Mark the chosen stop (i). near: for a period, the events in it; for an event, the period it falls in.
+function markStops(btns, i, near){
+  btns.forEach((b, k) => { b.classList.toggle("on", k === i); b.classList.toggle("near", near.includes(k)); b.setAttribute("aria-current", k === i); });
+  stripTo(btns[i]);
+  if (near.length) stripTo(btns[near[0]]);
+}
+const nearEra = i => isMap(i) ? eventsOf(i) : [shownMap(i)];
 
 function setEra(i, quiet){
   if (wide) setWide(ERAS[eraIx], false);
   eraIx = i;
   if (!quiet){ showDetail(null); eraCard(); }   // MERGED: quiet = only the map changes (inside a city)
-  [...$("stops").children].forEach((b, k) => { b.classList.toggle("on", k === i); if (k === i) stripTo(b); });
+  slider.value = PERIODS.indexOf(shownMap(i)); slider.classList.toggle("atev", !isMap(i));
+  if (!quiet && !isMap(i)) evOpen = true;   // an event is chosen from a card, a link or the map: show its bar
+  timeBar();
+  markStops(eraBtn, i, nearEra(i));
   if (!quiet) try { history.replaceState(null, "", "#" + ERAS[i].id); } catch(err){}
   ERAS.forEach((e, k) => {
     const on = k === i;
@@ -421,6 +467,42 @@ function zoomLabels(){
   if (window.GEO) GEO.labels();   // MERGED: geographic feature names (geo.js) go last
 }
 
+// The base map colours the ground by today's land use: planted forests, fields, parks, gardens, fishponds.
+// At the wide view that reads as terrain; up close it is a patchwork of modern plots, wrong for the past and
+// blotchy to look at (24 Dec 2026). So it fades out from zoom 9 to 12, and the relief carries the picture.
+function quietGround(layers){
+  const fadeTo0 = at9 => ["interpolate", ["linear"], ["zoom"], 9, at9, 12, 0];
+  layers.forEach(l => {
+    if (!/^(landcover|nature-reserve|landuse-greenspace|landuse-pitch|wetland)/.test(l.id) || !/^(fill|line)$/.test(l.type)) return;
+    const at9 = /^landcover-low$/.test(l.id) ? .55 : /^landcover-low/.test(l.id) ? .4 : l.id === "landcover" ? .65 : l.id === "nature-reserve" ? .5 : .8;
+    map.setPaintProperty(l.id, l.type + "-opacity", fadeTo0(at9));
+    if (/^landcover-low/.test(l.id)) map.setFilter(l.id, ["!=", ["get", "class"], "urban"]);   // today's built-up areas
+  });
+  const has = id => map.getLayer(id);
+  if (has("land")) map.setPaintProperty("land", "background-color", "hsl(64,38%,82%)");
+  if (has("hillshade")){   // the same relief, a little warmer and deeper once the ground colours are gone
+    const byZoom = (a, b) => ["interpolate", ["linear"], ["zoom"], 9, a, 12, b];
+    map.setPaintProperty("hillshade", "hillshade-shadow-color", byZoom("hsl(115,0%,25%)", "hsl(88,22%,30%)"));
+    map.setPaintProperty("hillshade", "hillshade-highlight-color", byZoom("hsla(48,70%,94%,0)", "hsla(48,70%,94%,.55)"));
+    map.setPaintProperty("hillshade", "hillshade-accent-color", byZoom("hsla(80,30%,45%,0)", "hsla(80,30%,45%,.35)"));
+    map.setPaintProperty("hillshade", "hillshade-exaggeration", byZoom(.6, .7));
+  }
+  // Water: the sea, rivers and streams, and the two old lakes. Not today's fishponds, reservoirs, pools, canals or drains.
+  // A lake shape is kept if it touches the Sea of Galilee, the Dead Sea or its former southern basin.
+  const SH = window.GEOSHAPES || {}, ring = id => SH[id] && SH[id][0];
+  const lakes = [ring("8630890"), ring("9351124"), [[35.36, 31.0], [35.47, 31.0], [35.47, 31.3], [35.36, 31.3], [35.36, 31.0]]];
+  if (lakes.every(Boolean)){
+    const keep = ["any", ["match", ["get", "class"], ["ocean", "river"], true, false],
+      ["all", ["==", ["get", "class"], "lake"], ["<", ["distance", {type:"MultiPolygon", coordinates: lakes.map(r => [r])}], 800]]];
+    ["water", "water-shadow"].filter(has).forEach(id => map.setFilter(id, keep));
+  }
+  layers.filter(l => l["source-layer"] === "waterway" && l.type === "line").forEach(l => {
+    map.setFilter(l.id, ["match", ["get", "class"], ["river", "stream"], true, false]);
+    if (l.id === "waterway") map.setPaintProperty(l.id, "line-opacity", ["interpolate", ["linear"], ["zoom"], 10, 1, 13, .6]);
+    if (l.id === "waterway-shadow") map.setPaintProperty(l.id, "line-opacity", ["interpolate", ["linear"], ["zoom"], 6, .6, 9, 1, 13, .3]);
+  });
+}
+
 function startMap(){
   if (typeof maplibregl === "undefined"){ $("err").textContent = "The map library did not load. Check the internet connection and reload."; $("err").hidden = false; return; }
   map = new maplibregl.Map({
@@ -441,6 +523,7 @@ function startMap(){
       if (l.type === "symbol" || MODERN.test(sl) || (l.type !== "raster" && l.type !== "hillshade" && l.type !== "background" && MODERN.test(l.id)))
         map.setLayoutProperty(l.id, "visibility", "none");
     });
+    quietGround(layers);
     // Our areas go just beneath the water, so the coast and the lakes trim them.
     const water = layers.find(l => /water|ocean|sea/i.test(l["source-layer"] || "") && l.type === "fill")
                || layers.find(l => /water|ocean/i.test(l.id) && l.type === "fill");
@@ -558,6 +641,6 @@ function startMap(){
 }
 
 const start = Math.max(0, ERAS.findIndex(e => e.id === location.hash.slice(1).split("/")[0]));
-slider.value = start; eraIx = start; eraCard();
+eraIx = start; eraCard();
 startMap();
 setEra(start);

@@ -5,3 +5,7 @@ Anchor still to come|עוגן עוד יתווסף|المرتكز سيُضاف ل
 Anchor still to come.|עוגן עוד יתווסף.|المرتكز سيُضاف لاحقًا.
 About this map and its colours|על המפה הזאת ועל צבעיה|عن هذه الخريطة وألوانها
 Open the anchor →|פתיחת העוגן ←|فتح المرتكز ←
+Periods|תקופות|الفترات
+Events|אירועים|الأحداث
+Show events|הצגת האירועים|إظهار الأحداث
+Hide events|הסתרת האירועים|إخفاء الأحداث
