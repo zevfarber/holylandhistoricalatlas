@@ -479,13 +479,13 @@ function quietGround(layers){
     if (/^landcover-low/.test(l.id)) map.setFilter(l.id, ["!=", ["get", "class"], "urban"]);   // today's built-up areas
   });
   const has = id => map.getLayer(id);
-  if (has("land")) map.setPaintProperty("land", "background-color", "hsl(64,38%,82%)");
+  if (has("land")) map.setPaintProperty("land", "background-color", ["interpolate", ["linear"], ["zoom"], 9, "hsl(64,38%,82%)", 12, "hsl(52,50%,88%)"]);
   if (has("hillshade")){   // the same relief, a little warmer and deeper once the ground colours are gone
     const byZoom = (a, b) => ["interpolate", ["linear"], ["zoom"], 9, a, 12, b];
     map.setPaintProperty("hillshade", "hillshade-shadow-color", byZoom("hsl(115,0%,25%)", "hsl(88,22%,30%)"));
     map.setPaintProperty("hillshade", "hillshade-highlight-color", byZoom("hsla(48,70%,94%,0)", "hsla(48,70%,94%,.55)"));
     map.setPaintProperty("hillshade", "hillshade-accent-color", byZoom("hsla(80,30%,45%,0)", "hsla(80,30%,45%,.35)"));
-    map.setPaintProperty("hillshade", "hillshade-exaggeration", byZoom(.6, .7));
+    map.setPaintProperty("hillshade", "hillshade-exaggeration", ["interpolate", ["linear"], ["zoom"], 9, .6, 12, .7, 13.5, .5, 15, .38]);   // weaker up close, where it is stretched
   }
   // Water: the sea, rivers and streams, and the two old lakes. Not today's fishponds, reservoirs, pools, canals or drains.
   // A lake shape is kept if it touches the Sea of Galilee, the Dead Sea or its former southern basin.
@@ -501,6 +501,27 @@ function quietGround(layers){
     if (l.id === "waterway") map.setPaintProperty(l.id, "line-opacity", ["interpolate", ["linear"], ["zoom"], 10, 1, 13, .6]);
     if (l.id === "waterway-shadow") map.setPaintProperty(l.id, "line-opacity", ["interpolate", ["linear"], ["zoom"], 6, .6, 9, 1, 13, .3]);
   });
+}
+
+// The height data has a point about every 30 m, so close up the hill shading can only be a blur. Contour lines,
+// computed in the browser from the same height tiles (maplibre-contour), stay sharp at any zoom (24 Dec 2026).
+// Without the library, or if it fails, the map simply has no contours.
+function contours(layers){
+  if (typeof mlcontour === "undefined") return;
+  try {
+    const dem = new mlcontour.DemSource({url: "https://tiles.stadiamaps.com/data/terrarium/{z}/{x}/{y}.png", encoding: "terrarium", maxzoom: 13, worker: true, cacheSize: 60, timeoutMs: 15000});
+    dem.setupMaplibre(maplibregl);
+    // [every n metres, a stronger line every n metres], from that zoom on
+    map.addSource("contours", {type: "vector", maxzoom: 15, tiles: [dem.contourProtocolUrl({
+      thresholds: {11: [100, 500], 12: [50, 250], 13: [20, 100], 14: [10, 50]}, contourLayer: "contours", elevationKey: "ele", levelKey: "level", overzoom: 1})]});
+    const water = layers.find(l => /water/.test(l["source-layer"] || "") && l.type === "fill"), strong = ["==", ["get", "level"], 1];
+    map.addLayer({id: "contours", type: "line", source: "contours", "source-layer": "contours", minzoom: 11,
+      // on the flat coast (0-20 m) the lines only trace noise in the data
+      filter: ["any", ["<", ["get", "ele"], 0], [">", ["get", "ele"], 20]],
+      layout: {"line-join": "round", "line-cap": "round"},
+      paint: {"line-color": "#8a6a3c", "line-width": ["case", strong, 1.2, .7],
+        "line-opacity": ["interpolate", ["linear"], ["zoom"], 11, 0, 12.5, ["case", strong, .7, .45]]}}, water && water.id);
+  } catch(err){ console.error("contours", err.message); }
 }
 
 function startMap(){
@@ -524,6 +545,7 @@ function startMap(){
         map.setLayoutProperty(l.id, "visibility", "none");
     });
     quietGround(layers);
+    contours(layers);
     // Our areas go just beneath the water, so the coast and the lakes trim them.
     const water = layers.find(l => /water|ocean|sea/i.test(l["source-layer"] || "") && l.type === "fill")
                || layers.find(l => /water|ocean/i.test(l.id) && l.type === "fill");
