@@ -421,6 +421,42 @@ function zoomLabels(){
   if (window.GEO) GEO.labels();   // MERGED: geographic feature names (geo.js) go last
 }
 
+// The base map colours the ground by today's land use: planted forests, fields, parks, gardens, fishponds.
+// At the wide view that reads as terrain; up close it is a patchwork of modern plots, wrong for the past and
+// blotchy to look at (24 Dec 2026). So it fades out from zoom 9 to 12, and the relief carries the picture.
+function quietGround(layers){
+  const fadeTo0 = at9 => ["interpolate", ["linear"], ["zoom"], 9, at9, 12, 0];
+  layers.forEach(l => {
+    if (!/^(landcover|nature-reserve|landuse-greenspace|landuse-pitch|wetland)/.test(l.id) || !/^(fill|line)$/.test(l.type)) return;
+    const at9 = /^landcover-low$/.test(l.id) ? .55 : /^landcover-low/.test(l.id) ? .4 : l.id === "landcover" ? .65 : l.id === "nature-reserve" ? .5 : .8;
+    map.setPaintProperty(l.id, l.type + "-opacity", fadeTo0(at9));
+    if (/^landcover-low/.test(l.id)) map.setFilter(l.id, ["!=", ["get", "class"], "urban"]);   // today's built-up areas
+  });
+  const has = id => map.getLayer(id);
+  if (has("land")) map.setPaintProperty("land", "background-color", "hsl(64,38%,82%)");
+  if (has("hillshade")){   // the same relief, a little warmer and deeper once the ground colours are gone
+    const byZoom = (a, b) => ["interpolate", ["linear"], ["zoom"], 9, a, 12, b];
+    map.setPaintProperty("hillshade", "hillshade-shadow-color", byZoom("hsl(115,0%,25%)", "hsl(88,22%,30%)"));
+    map.setPaintProperty("hillshade", "hillshade-highlight-color", byZoom("hsla(48,70%,94%,0)", "hsla(48,70%,94%,.55)"));
+    map.setPaintProperty("hillshade", "hillshade-accent-color", byZoom("hsla(80,30%,45%,0)", "hsla(80,30%,45%,.35)"));
+    map.setPaintProperty("hillshade", "hillshade-exaggeration", byZoom(.6, .7));
+  }
+  // Water: the sea, rivers and streams, and the two old lakes. Not today's fishponds, reservoirs, pools, canals or drains.
+  // A lake shape is kept if it touches the Sea of Galilee, the Dead Sea or its former southern basin.
+  const SH = window.GEOSHAPES || {}, ring = id => SH[id] && SH[id][0];
+  const lakes = [ring("8630890"), ring("9351124"), [[35.36, 31.0], [35.47, 31.0], [35.47, 31.3], [35.36, 31.3], [35.36, 31.0]]];
+  if (lakes.every(Boolean)){
+    const keep = ["any", ["match", ["get", "class"], ["ocean", "river"], true, false],
+      ["all", ["==", ["get", "class"], "lake"], ["<", ["distance", {type:"MultiPolygon", coordinates: lakes.map(r => [r])}], 800]]];
+    ["water", "water-shadow"].filter(has).forEach(id => map.setFilter(id, keep));
+  }
+  layers.filter(l => l["source-layer"] === "waterway" && l.type === "line").forEach(l => {
+    map.setFilter(l.id, ["match", ["get", "class"], ["river", "stream"], true, false]);
+    if (l.id === "waterway") map.setPaintProperty(l.id, "line-opacity", ["interpolate", ["linear"], ["zoom"], 10, 1, 13, .6]);
+    if (l.id === "waterway-shadow") map.setPaintProperty(l.id, "line-opacity", ["interpolate", ["linear"], ["zoom"], 6, .6, 9, 1, 13, .3]);
+  });
+}
+
 function startMap(){
   if (typeof maplibregl === "undefined"){ $("err").textContent = "The map library did not load. Check the internet connection and reload."; $("err").hidden = false; return; }
   map = new maplibregl.Map({
@@ -441,6 +477,7 @@ function startMap(){
       if (l.type === "symbol" || MODERN.test(sl) || (l.type !== "raster" && l.type !== "hillshade" && l.type !== "background" && MODERN.test(l.id)))
         map.setLayoutProperty(l.id, "visibility", "none");
     });
+    quietGround(layers);
     // Our areas go just beneath the water, so the coast and the lakes trim them.
     const water = layers.find(l => /water|ocean|sea/i.test(l["source-layer"] || "") && l.type === "fill")
                || layers.find(l => /water|ocean/i.test(l.id) && l.type === "fill");

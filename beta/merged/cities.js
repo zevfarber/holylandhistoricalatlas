@@ -284,7 +284,9 @@ function mapReady(){
       const y = +ym[1], s = stopAt(c, y); if (!s) return;
       const k = eraFor(y, s); slider.value = k; setEra(k, true); enter(c, y); return;
     }
-    if (parts[1]){ if (cityAt(c, ERAS[eraIx]._y)) enter(c, ERAS[eraIx]._y); return; }
+    if (parts[1]){ if (cityAt(c, ERAS[eraIx]._y)){ enter(c, ERAS[eraIx]._y); return; }
+      // the city begins later within this era (e.g. a village from c. 1600 in "Ottoman, 1520–1860"): enter at its first period there
+      const s = c.stops.find(s => eraFor(s.from, s) === eraIx); if (s) enter(c, s.from); return; }
     const v = c.start != null ? c.start : 0.5, i = Math.min(Math.floor(v), c.stops.length - 1), s = c.stops[i];
     const y = Math.round(s.from + (v - i) * (s.to - s.from)), k = eraFor(y, s);
     slider.value = k; setEra(k, true); enter(c, y);
@@ -507,7 +509,7 @@ function update(){
     b.append(mk("span", "d"), nm); b.addEventListener("click", () => select(s.id, true));
     li.appendChild(b); ul.appendChild(li);
   });
-  box.append(ul);
+  box.append(visible.length ? ul : mk("p", "note", "No spot is marked for this period yet."));
   const det = mk("div", "detail"); det.hidden = true; box.append(det);
   renderDetail(det, year, i);
 }
