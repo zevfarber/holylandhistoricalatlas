@@ -35,8 +35,8 @@ const SITES = [
     ...perPeriod(-200, 1967, {name:"Banias", state:"active", blurb:"Cave of Pan, spring and town. Position approximate.", known:"consensus", basis:"Excavations (to cite)."}),
     ...perPeriod(1967, 2027, {name:"Banias (ruins and spring)", state:"ruin", blurb:"Nature reserve. Position approximate.", known:"general", basis:"To anchor."})
   ]},
-  {id:"subayba", at:[35.7144, 33.2524], side:"right", phases:[
-    ...perPeriod(1225, 1517, {name:"Qalʿat al-Subayba (Nimrod's Fortress)", state:"active", blurb:"Ayyubid and Mamluk castle. Position approximate.", known:"consensus", basis:"Inscriptions (to cite)."}),
+  {id:"subayba", at:[35.7149, 33.2527], side:"right", phases:[
+    ...perPeriod(1225, 1517, {name:"Qalʿat al-Subayba (Nimrod's Fortress)", state:"active", blurb:"Ayyubid and Mamluk castle. Position: OpenStreetMap.", known:"consensus", basis:"Inscriptions (to cite)."}),
     ...perPeriod(1517, 2027, {name:"Nimrod's Fortress (ruins)", state:"ruin", blurb:"The castle ruins. Position approximate.", known:"consensus", basis:"To cite."})
   ]}
 ];
