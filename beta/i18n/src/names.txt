@@ -37,7 +37,7 @@ Tyre 332|צור 332|صور 332
 Ptolemaic|התקופה התלמיית|العصر البطلمي
 Seleucid|התקופה הסלאוקית|العصر السلوقي
 Hasmoneans|החשמונאים|الحشمونيون
-Idumeans|האדומים|الأدوميون
+Idumeans|האידומיאים|الأدوميون
 Gerizim and Samaria|גריזים ושומרון|جرزيم والسامرة
 Hyrcanus|הורקנוס|هركانوس
 Gaza destroyed|חורבן עזה|تدمير غزة
@@ -50,11 +50,11 @@ Jerusalem destroyed|חורבן ירושלים|تدمير أورشليم (الق�
 After 70|אחרי שנת 70|بعد سنة 70
 After Bar Kokhba|אחרי בר כוכבא|بعد بار كوخبا
 Syria Palaestina|סוריה פלשתינה|سوريا فلسطين
-Gerizim taken|לקיחת הר גריזים|الاستيلاء على جرزيم
+Gerizim taken|כיבוש הר גריזים|الاستيلاء على جرزيم
 Samaritan revolt|מרד השומרונים|ثورة السامريين
 Byzantine|התקופה הביזנטית|العصر البيزنطي
 Persians take Jerusalem|הפרסים כובשים את ירושלים|الفرس يستولون على القدس
-Jews driven out|גירוש היהודים מן העיר|إخراج اليهود
+Jews driven out|גירוש היהודים|طرد اليهود
 Persian rule|שלטון פרסי|الحكم الفارسي
 Jews expelled|היהודים מגורשים|طرد اليهود
 Arab armies arrive|בוא צבאות הערבים|وصول الجيوش العربية
@@ -113,10 +113,10 @@ Today|היום|اليوم
 # map: titles of the periods
 Middle Bronze Age: the great Canaanite city-states|תקופת הברונזה התיכונה: ערי־המדינה הכנעניות הגדולות|العصر البرونزي الأوسط: دول المدن الكنعانية الكبرى
 Late Bronze Age: Egypt's province in Canaan|תקופת הברונזה המאוחרת: הפרובינציה המצרית בכנען|العصر البرونزي المتأخر: ولاية مصر في كنعان
-David and Solomon: a debated kingdom|דוד ושלמה: ממלכה השנויה במחלוקת|داود وسليمان: مملكة موضع جدل
+David and Solomon: a debated kingdom|דוד ושלמה: ממלכה שנויה במחלוקת|داود وسليمان: مملكة موضع جدل
 Iron Age II: kingdoms side by side|תקופת הברזל II: ממלכות זו לצד זו|العصر الحديدي الثاني: ممالك متجاورة
 Galilee and Gilead deported|תושבי הגליל והגלעד מוגלים|ترحيل أهل الجليل وجلعاد
-After Tiglath-pileser III: Israel cut down|אחרי תגלת־פלאסר השלישי: ישראל מצטמצמת|بعد تغلث فلاسر الثالث: تقلّص إسرائيل
+After Tiglath-pileser III: Israel cut down|אחרי תגלת־פלאסר השלישי: ישראל מצומצמת|بعد تغلث فلاسر الثالث: تقليص إسرائيل
 Samaria falls; Israel deported, others brought in|נפילת שומרון; ישראל מוגלית, ואחרים מובאים במקומה|سقوط السامرة؛ ترحيل إسرائيل وجلب آخرين
 After Sargon II: the kingdom of Israel is gone|אחרי סרגון השני: ממלכת ישראל איננה עוד|بعد سرجون الثاني: زوال مملكة إسرائيل
 Sennacherib in Judah: Lachish falls|סנחריב ביהודה: נפילת לכיש|سنحاريب في يهوذا: سقوط لخيش
@@ -129,20 +129,20 @@ Alexander takes Tyre and sells its people|אלכסנדר כובש את צור ו
 Ptolemaic rule: a province of Egypt's Greek kings|שלטון תלמי: פרובינציה של מלכי מצרים היוונים|الحكم البطلمي: ولاية لملوك مصر اليونانيين
 Seleucid rule: the land changes masters|שלטון סלאוקי: הארץ מחליפה אדונים|الحكم السلوقي: البلاد تنتقل من سيد إلى سيد
 The Hasmonean state begins|ראשית המדינה החשמונאית|بداية الدولة الحشمونية
-John Hyrcanus conquers Idumea|יוחנן הורקנוס כובש את אדום (אידומיאה)|يوحنا هركانوس يستولي على أدوم (إيدوميا)
+John Hyrcanus conquers Idumea|יוחנן הורקנוס כובש את אידומיאה|يوحنا هركانوس يستولي على إيدوميا
 John Hyrcanus takes Gerizim; Samaria razed|יוחנן הורקנוס כובש את הר גריזים; שומרון נהרסת עד היסוד|يوحنا هركانوس يستولي على جرزيم؛ والسامرة تُسوّى بالأرض
-After John Hyrcanus: Idumea and Samaria joined to Judea|אחרי יוחנן הורקנוס: אידומיאה ושומרון מסופחות ליהודה|بعد يوحنا هركانوس: ضمّ إيدوميا والسامرة إلى اليهودية
+After John Hyrcanus: Idumea and Samaria joined to Judea|אחרי יוחנן הורקנוס: אידומיאה ושומרון מצורפות ליהודה|بعد يوحنا هركانوس: إلحاق إيدوميا والسامرة بمنطقة اليهودية
 Alexander Jannaeus takes and destroys Gaza|אלכסנדר ינאי כובש את עזה ומחריב אותה|الإسكندر ينّاي يستولي على غزة ويدمّرها
 The Hasmonean kingdom at its height|הממלכה החשמונאית בשיא התפשטותה|المملكة الحشمونية في أوج اتساعها
-Pompey: Judea cut down, under Rome|פומפיוס: יהודה מצטמצמת, תחת רומא|بومبيوس: تقليص اليهودية وخضوعها لروما
+Pompey: Judea cut down, under Rome|פומפיוס: יהודה מצומצמת, תחת שלטון רומא|بومبيوس: تقليص منطقة اليهودية، تحت حكم روما
 Herod's kingdom, a client of Rome|ממלכת הורדוס, בת חסות של רומא|مملكة هيرودس، التابعة لروما
 Revolts after Herod's death; Sepphoris taken|מרידות אחרי מות הורדוס; ציפורי נכבשת|ثورات بعد موت هيرودس؛ الاستيلاء على صفورية
 Roman period: one empire, many units|התקופה הרומית: אימפריה אחת, יחידות רבות|العصر الروماني: إمبراطورية واحدة ووحدات كثيرة
 The Temple and Jerusalem destroyed|חורבן המקדש וירושלים|تدمير الهيكل وأورشليم (القدس)
 After the revolt: a Roman province with a legion|אחרי המרד: פרובינציה רומית ובה לגיון|بعد الثورة: ولاية رومانية فيها فيلق
-After the Bar Kokhba revolt: Judea emptied, Jews barred from Jerusalem|אחרי מרד בר כוכבא: יהודה מתרוקנת, והכניסה לירושלים נאסרת על יהודים|بعد ثورة بار كوخبا: إفراغ اليهودية ومنع اليهود من دخول القدس
+After the Bar Kokhba revolt: Judea emptied, Jews barred from Jerusalem|אחרי מרד בר כוכבא: יהודה מתרוקנת, והכניסה לירושלים נאסרת על יהודים|بعد ثورة بار كوخبا: إفراغ منطقة اليهودية ومنع اليهود من دخول القدس
 Syria Palaestina and Aelia Capitolina|סוריה פלשתינה ואיליה קפיטולינה|سوريا فلسطين وإيليا كابيتولينا
-The Samaritans driven off Mount Gerizim|השומרונים מגורשים מהר גריזים|إخراج السامريين من جبل جرزيم
+The Samaritans driven off Mount Gerizim|השומרונים מגורשים מהר גריזים|طرد السامريين من جبل جرزيم
 The Samaritan revolt is crushed|מרד השומרונים מדוכא|سحق ثورة السامريين
 Byzantine period: the three Palestines|התקופה הביזנטית: שלוש הפלשתינות|العصر البيزنطي: فلسطين الأولى والثانية والثالثة
 The Persians take Jerusalem|הפרסים כובשים את ירושלים|الفرس يستولون على القدس
@@ -151,7 +151,7 @@ Fifteen years of Persian rule|חמש־עשרה שנות שלטון פרסי|خم
 Heraclius restores the Cross; Jews expelled from Jerusalem|הרקליוס משיב את הצלב; היהודים מגורשים מירושלים|هرقل يعيد الصليب؛ طرد اليهود من القدس
 The Arab armies arrive|צבאות הערבים מגיעים|وصول الجيوش العربية
 After the Yarmuk: the country falls, the cities hold out|אחרי הירמוך: הארץ נופלת, הערים מחזיקות מעמד|بعد اليرموك: البلاد تسقط والمدن تصمد
-Byzantine officials, troops and some townspeople leave|פקידים וחיילים ביזנטים וכמה מתושבי הערים עוזבים|رحيل الموظفين والجنود البيزنطيين وبعض أهل المدن
+Byzantine officials, troops and some townspeople leave|פקידים וחיילים ביזנטים וחלק מתושבי הערים עוזבים|رحيل الموظفين والجنود البيزنطيين وبعض أهل المدن
 Jerusalem surrenders to the caliph Umar|ירושלים נכנעת לח׳ליף עומר|القدس تستسلم للخليفة عمر
 The last Byzantine stronghold falls|נפילת המעוז הביזנטי האחרון|سقوط آخر معقل بيزنطي
 Early Islamic provinces: the junds|מחוזות התקופה המוסלמית הקדומה: הג׳ונדים|ولايات العصر الإسلامي المبكر: الأجناد
@@ -159,8 +159,8 @@ Sidon surrenders; many of its people leave|צידון נכנעת; רבים מת�
 Tyre surrenders; its Muslim people leave|צור נכנעת; תושביה המוסלמים עוזבים|صور تستسلم؛ وأهلها المسلمون يغادرون
 Crusader period: a kingdom of lordships|התקופה הצלבנית: ממלכה של סניוריות|العصر الصليبي: مملكة من الإقطاعيات
 Saladin takes Jerusalem; the Franks must leave|צלאח א־דין כובש את ירושלים; על הפרנקים לעזוב|صلاح الدين يستولي على القدس؛ وعلى الفرنجة الرحيل
-Saladin empties Ramla and Lydda before the Third Crusade|צלאח א־דין מרוקן את רמלה ואת לוד לפני מסע הצלב השלישי|صلاح الدين يُخلي الرملة واللد قبل الحملة الصليبية الثالثة
-Saladin's realm and the Crusader coast|ממלכת צלאח א־דין והחוף הצלבני|مملكة صلاح الدين والساحل الصليبي
+Saladin empties Ramla and Lydda before the Third Crusade|צלאח א־דין מרוקן את רמלה ואת לוד לפני מסע הצלב השלישי|صلاح الدين يُفرغ الرملة واللد قبل الحملة الصليبية الثالثة
+Saladin's realm and the Crusader coast|תחום שלטונו של צלאח א־דין והחוף הצלבני|دولة صلاح الدين والساحل الصليبي
 Jerusalem returned by treaty|ירושלים מוחזרת בהסכם|إعادة القدس بمعاهدة
 Khwarazmian troops sack Jerusalem|חיילים ח׳ווארזמים בוזזים את ירושלים|جنود خوارزميون ينهبون القدس
 The Mamluks stop the Mongols|הממלוכים בולמים את המונגולים|المماليك يوقفون المغول
@@ -176,10 +176,10 @@ Military rule, then the first Mandate lines|שלטון צבאי, ואחריו ק
 Tel Hai falls; the Jews of the Upper Galilee leave|תל חי נופלת; יהודי הגליל העליון עוזבים|سقوط تل حاي؛ يهود الجليل الأعلى يغادرون
 The Jaffa riots; Jews leave Jaffa, Kfar Saba and Ein Hai|המהומות ביפו; יהודים עוזבים את יפו, את כפר סבא ואת עין חי|اضطرابات يافا؛ يهود يغادرون يافا وكفار سابا وعين حاي
 The British Mandate|המנדט הבריטי|الانتداب البريطاني
-Jews leave Hebron and Gaza|היהודים עוזבים את חברון ואת עזה|اليهود يغادرون الخليل وغزة
+Jews leave Hebron and Gaza|יהודים עוזבים את חברון ואת עזה|يهود يغادرون الخليل وغزة
 Houses in Jaffa's old city demolished|הריסת בתים בעיר העתיקה של יפו|هدم بيوت في البلدة القديمة في يافا
 The UN partition plan|תוכנית החלוקה של האו״ם|خطة الأمم المتحدة للتقسيم
-Arabs of the areas that became Israel leave their homes|הערבים בשטחים שנעשו לישראל עוזבים את בתיהם|العرب في المناطق التي أصبحت إسرائيل يغادرون بيوتهم
+Arabs of the areas that became Israel leave their homes|הערבים בשטחים שהיו לישראל עוזבים את בתיהם|العرب في المناطق التي أصبحت إسرائيل يغادرون بيوتهم
 Jewish communities in areas taken by Arab forces are emptied|יישובים יהודיים בשטחים שכבשו כוחות ערביים מתרוקנים|إفراغ التجمعات اليهودية في المناطق التي استولت عليها القوات العربية
 The armistice lines|קווי שביתת הנשק|خطوط الهدنة
 ʿAzāzma Bedouin driven into Sinai|בדואים משבט עזאזמה מגורשים לסיני|طرد بدو العزازمة إلى سيناء
@@ -189,21 +189,21 @@ Bedouin removed from the Rafah approaches|הרחקת בדואים מפתחת ר�
 The October 1973 ceasefire lines|קווי הפסקת האש של אוקטובר 1973|خطوط وقف إطلاق النار في تشرين الأول/أكتوبر 1973
 After the 1973 war: the disengagement lines|אחרי מלחמת 1973: קווי הפרדת הכוחות|بعد حرب 1973: خطوط فصل القوات
 After the peace with Egypt|אחרי השלום עם מצרים|بعد السلام مع مصر
-Israeli settlers removed from Sinai|הוצאת המתיישבים הישראלים מסיני|إخراج المستوطنين الإسرائيليين من سيناء
+Israeli settlers removed from Sinai|הרחקת המתיישבים הישראלים מסיני|إبعاد المستوطنين الإسرائيليين من سيناء
 The Bdul moved out of Petra's caves|בני הבדול מועברים ממערות פטרה|نقل البدول من كهوف البتراء
-Susya: the ancient site expropriated and its cave-dwellers removed|סוסיא: האתר העתיק מופקע ושוכני המערות שבו מורחקים|سوسيا: مصادرة الموقع الأثري وإبعاد سكان كهوفه
+Susya: the ancient site expropriated and its cave-dwellers removed|סוסיא: האתר העתיק מופקע ושוכני המערות שבו מורחקים|سوسيا: استملاك الموقع الأثري وإبعاد سكان كهوفه
 Oslo I: Gaza and Jericho first|אוסלו א׳: עזה ויריחו תחילה|أوسلو الأول: غزة وأريحا أولًا
 Oslo II: Areas A, B and C|אוסלו ב׳: שטחי A,‏ B ו־C|أوسلو الثاني: المناطق أ وب وج
-The Hebron Protocol and the Wye River Memorandum|פרוטוקול חברון ומזכר נהר ואי|بروتوكول الخليل ومذكرة واي ريفر
-The West Bank map that has held since 2000|מפת הגדה המערבית שבתוקף מאז 2000|خريطة الضفة الغربية القائمة منذ 2000
-Susya: demolitions and removal after a killing|סוסיא: הריסות והרחקה אחרי הריגה|سوسيا: هدم وإبعاد بعد حادثة قتل
+The Hebron Protocol and the Wye River Memorandum|פרוטוקול חברון ומזכר ואי|بروتوكول الخليل ومذكرة واي ريفر
+The West Bank map that has held since 2000|מפת הגדה המערבית שעומדת בעינה מאז 2000|خريطة الضفة الغربية القائمة منذ 2000
+Susya: demolitions and removal after a killing|סוסיא: הריסות והרחקה אחרי מעשה הרג|سوسيا: هدم وإبعاد بعد عملية قتل
 Israel removes its settlements from Gaza|ישראל מפנה את התנחלויותיה מעזה|إسرائيل تزيل مستوطناتها من غزة
 Israel leaves Gaza|ישראל יוצאת מעזה|إسرائيل تخرج من غزة
 Hamas takes Gaza|חמאס משתלט על עזה|حماس تسيطر على غزة
 War: displacement in Gaza, Israelis evacuated from the borders|מלחמה: עקירה של תושבים בעזה, פינוי ישראלים מאזורי הגבול|حرب: نزوح سكان في غزة، وإجلاء إسرائيليين من مناطق الحدود
 Who holds what today (December 2026)|מי מחזיק במה היום (דצמבר 2026)|من يسيطر على ماذا اليوم (كانون الأول/ديسمبر 2026)
 # map: headings and tags
-Places in the debate|מקומות שבמחלוקת|أماكن في صلب الجدل
+Places in the debate|מקומות שבוויכוח|أماكن في الجدل
 Places|מקומות|أماكن
 Caliphate|ח׳ליפות|خلافة
 Kingdom|ממלכה|مملكة
@@ -214,8 +214,8 @@ Qatna, Yamhad (Aleppo) and Mari ↑|קטנה, ימחד (חלב) ומארי ↑|�
 ← Egypt|← מצרים|← مصر
 Hittite kingdom, and the lands it took from Egypt ↑|ממלכת החתים, והארצות שלקחה ממצרים ↑|مملكة الحثيين، والبلاد التي أخذتها من مصر ↑
 ↑ Hamath: King Toi sends gifts (2 Samuel 8)|↑ חמת: המלך תועי שולח מתנות (שמואל ב׳ ח)|↑ حماة: الملك توعي يرسل هدايا (صموئيل الثاني 8)
-The Bible's widest picture: “from the River” (1 Kings 5)|התמונה הרחבה ביותר במקרא: ״מן הנהר״ (מלכים א׳ ה)|أوسع صورة في الكتاب المقدس: «من النهر» (الملوك الأول 5)
-Assyria ↗ (conquest from c. 734 BCE)|אשור ↗ (כיבוש מבערך 734 לפנה״ס)|آشور ↗ (الغزو منذ نحو 734 ق.م)
+The Bible's widest picture: “from the River” (1 Kings 5)|התמונה הרחבה ביותר במקרא: ״מן הנהר״ (מלכים א׳ ה)|أوسع صورة في الكتاب المقدس العبري: «من النهر» (الملوك الأول 5 بترقيم الكتاب المقدس العبري، 4 في الترجمات العربية)
+Assyria ↗ (conquest from c. 734 BCE)|אשור ↗ (כיבוש משנת 734 לפנה״ס בערך)|آشور ↗ (الغزو منذ نحو 734 ق.م)
 Deported to Assyria →|מוגלים לאשור →|ترحيل إلى آشور →
 Nineveh and Calah →|נינוה וכלח →|نينوى وكالح →
 Deported to Assyria and Media →|מוגלים לאשור ולמדי →|ترحيل إلى آشور وميديا →
@@ -224,7 +224,7 @@ Nineveh and Dur-Sharrukin →|נינוה ודור־שרוכין →|نينوى �
 Exiled to Babylonia →|גולים לבבל →|سبي إلى بابل →
 ← Flight to Egypt|← בריחה למצרים|← هروب إلى مصر
 ← Persian Egypt|← מצרים הפרסית|← مصر الفارسية
-Persepolis and Susa →|פרספוליס ושושן →|برسبوليس وسوسة →
+Persepolis and Susa →|פרספוליס ושושן →|برسبوليس والسوس →
 ← Roman Egypt|← מצרים הרומית|← مصر الرومانية
 Antioch, seat of the governor of Syria ↑|אנטיוכיה, מושב נציב סוריה ↑|أنطاكية، مقرّ حاكم سوريا ↑
 ← Egypt (Byzantine)|← מצרים (הביזנטית)|← مصر (البيزنطية)
