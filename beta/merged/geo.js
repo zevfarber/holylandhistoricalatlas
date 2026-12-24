@@ -9,6 +9,9 @@
 (function(){
 const FS = window.GEOFEATURES || [], SH = window.GEOSHAPES || {};
 const yearNow = () => (ERAS[eraIx] && ERAS[eraIx]._y != null) ? ERAS[eraIx]._y : 2026;
+// On the Hebrew or Arabic map a name that was written in the reader's own letters shows in them.
+const T = window.T || (s => s), LETTERS = {he: /[\u05d0-\u05ea]/, ar: /[\u0621-\u064a]/}[window.ATLAS_LANG];
+const own = n => LETTERS && LETTERS.test(n.orig || "") ? n.orig : null;
 const inUse = (n, y) => (n.when || []).some(([a, b]) => y >= a && y <= b);
 const fmtY = y => y < 0 ? (-y) + " BCE" : y + " CE";
 const KIND = {sea:"Sea", lake:"Lake", river:"River", wadi:"Wadi (seasonal stream)", peak:"Mountain", range:"Mountain range",
@@ -70,7 +73,7 @@ function names(){
   const y = yearNow();
   FS.forEach(f => {
     // at most three, never the English label again
-    const cur = f.names.filter(n => inUse(n, y)).map(n => n.n).filter(n => !n.includes(f.en) && !f.en.includes(n.split(" / ")[0])).slice(0, 3);
+    const cur = f.names.filter(n => inUse(n, y)).map(n => own(n) || n.n).filter(n => n !== T(f.en) && !n.includes(f.en) && !f.en.includes(n.split(" / ")[0])).slice(0, 3);
     f._el.querySelector(".ga").textContent = cur.join(" · ");
   });
 }

@@ -1,0 +1,1403 @@
+# Names on the map: period names, place names, dates (second round, 22 Dec 2026).
+# Rule for place names: where the English gives the usual name, the usual name in Hebrew / Arabic; where it gives a
+# period's own name (Rušalimum, Ptolemais, al-Quds), that name written out in the reader's letters, so the change of
+# names over time stays visible. "A · B" needs no line of its own: each part is looked up, and equal parts show once.
+# dates
+677/676 BCE|677/676 לפנה״ס|677/676 ق.م
+640/641|640/641|640/641
+after 586 BCE (c. 582?)|אחרי 586 לפנה״ס (בערך 582?)|بعد 586 ق.م (نحو 582؟)
+after 614|אחרי 614|بعد 614
+Oct 1973–1974|אוקטובר 1973–1974|تشرين الأول/أكتوبر 1973–1974
+from 7 October 2023|מ־7 באוקטובר 2023|منذ 7 تشرين الأول/أكتوبر 2023
+since Oct 2023 (as of Dec 2026)|מאז אוקטובר 2023 (נכון לדצמבר 2026)|منذ تشرين الأول/أكتوبر 2023 (الوضع في كانون الأول/ديسمبر 2026)
+1760s|שנות ה־60 של המאה ה־18|ستينيات القرن الثامن عشر
+Since 1967|מאז 1967|منذ 1967
+Since 1971|מאז 1971|منذ 1971
+Since 1973|מאז 1973|منذ 1973
+Since 2001|מאז 2001|منذ 2001
+Since 2025|מאז 2025|منذ 2025
+# map: short period names
+Middle Bronze|הברונזה התיכונה|البرونزي الأوسط
+Late Bronze|הברונזה המאוחרת|البرونزي المتأخر
+Early Bronze|הברונזה הקדומה|البرونزي المبكر
+Bronze Age|תקופת הברונזה|العصر البرونزي
+Iron Age|תקופת הברזל|العصر الحديدي
+Iron Age II|תקופת הברזל II|العصر الحديدي الثاني
+United Monarchy|הממלכה המאוחדת|المملكة المتحدة (داود وسليمان)
+Deportation|הגליה|ترحيل
+After Tiglath-pileser III|אחרי תגלת־פלאסר השלישי|بعد تغلث فلاسر الثالث
+After Sargon II|אחרי סרגון השני|بعد سرجون الثاني
+Sennacherib|סנחריב|سنحاريب
+Sidon 677|צידון 677|صيدا 677
+Babylon|בבל|بابل
+Flight to Egypt|הבריחה למצרים|الهروب إلى مصر
+Persian|התקופה הפרסית|العصر الفارسي
+Sidon 345|צידון 345|صيدا 345
+Tyre 332|צור 332|صور 332
+Ptolemaic|התקופה התלמיית|العصر البطلمي
+Seleucid|התקופה הסלאוקית|العصر السلوقي
+Hasmoneans|החשמונאים|الحشمونيون
+Idumeans|האידומיאים|الأدوميون
+Gerizim and Samaria|גריזים ושומרון|جرزيم والسامرة
+Hyrcanus|הורקנוס|هركانوس
+Gaza destroyed|חורבן עזה|تدمير غزة
+Jannaeus|ינאי|ينّاي
+Pompey|פומפיוס|بومبيوس
+Herod|הורדוס|هيرودس
+Sepphoris|ציפורי|صفورية
+Roman|התקופה הרומית|العصر الروماني
+Jerusalem destroyed|חורבן ירושלים|تدمير أورشليم (القدس)
+After 70|אחרי שנת 70|بعد سنة 70
+After Bar Kokhba|אחרי בר כוכבא|بعد بار كوخبا
+Syria Palaestina|סוריה פלשתינה|سوريا فلسطين
+Gerizim taken|כיבוש הר גריזים|الاستيلاء على جرزيم
+Samaritan revolt|מרד השומרונים|ثورة السامريين
+Byzantine|התקופה הביזנטית|العصر البيزنطي
+Persians take Jerusalem|הפרסים כובשים את ירושלים|الفرس يستولون على القدس
+Jews driven out|גירוש היהודים|طرد اليهود
+Persian rule|שלטון פרסי|الحكم الفارسي
+Jews expelled|היהודים מגורשים|طرد اليهود
+Arab armies arrive|בוא צבאות הערבים|وصول الجيوش العربية
+Yarmuk|הירמוך|اليرموك
+Byzantines leave|הביזנטים עוזבים|البيزنطيون يغادرون
+Jerusalem surrenders|כניעת ירושלים|استسلام القدس
+Caesarea falls|נפילת קיסריה|سقوط قيسارية
+Junds|הג׳ונדים|الأجناد
+Sidon 1110|צידון 1110|صيدا 1110
+Tyre 1124|צור 1124|صور 1124
+Crusader|התקופה הצלבנית|العصر الصليبي
+Franks leave Jerusalem|הפרנקים עוזבים את ירושלים|الفرنجة يغادرون القدس
+Ramla and Lydda emptied|רמלה ולוד מתרוקנות|إفراغ الرملة واللد
+After Saladin|אחרי צלאח א־דין|بعد صلاح الدين
+Frederick II|פרידריך השני|فريدريك الثاني
+Jerusalem sacked|ביזת ירושלים|نهب القدس
+Mamluks|הממלוכים|المماليك
+Baybars' campaigns|מסעות ביברס|حملات بيبرس
+Baybars|ביברס|بيبرس
+Akko falls|נפילת עכו|سقوط عكا
+Mamluk provinces|הנציבויות הממלוכיות|النيابات المملوكية
+Ottoman conquest|הכיבוש העות׳מאני|الاستيلاء العثماني
+Ottoman sanjaks|הסנג׳קים העות׳מאניים|السناجق العثمانية
+Late Ottoman|שלהי התקופה העות׳מאנית|أواخر العهد العثماني
+1917 evacuations|הפינויים של 1917|إخلاءات 1917
+First lines|הקווים הראשונים|الخطوط الأولى
+Tel Hai 1920|תל חי 1920|تل حاي 1920
+Jaffa 1921|יפו 1921|يافا 1921
+British Mandate|המנדט הבריטי|الانتداب البريطاني
+1929: Hebron, Gaza|1929: חברון, עזה|1929: الخليل، غزة
+Jaffa 1936|יפו 1936|يافا 1936
+UN partition plan|תוכנית החלוקה של האו״ם|خطة الأمم المتحدة للتقسيم
+Arab flight and expulsion|בריחה וגירוש של ערבים|نزوح العرب وطردهم
+Jewish communities emptied|יישובים יהודיים מתרוקנים|إفراغ تجمعات يهودية
+After 1949|אחרי 1949|بعد 1949
+ʿAzāzma 1950|עזאזמה 1950|العزازمة 1950
+Flight in 1967|הבריחה ב־1967|النزوح في 1967
+After 1967|אחרי 1967|بعد 1967
+Rafah 1972|רפיח 1972|رفح 1972
+Ceasefire 1973|הפסקת האש 1973|وقف إطلاق النار 1973
+After 1973|אחרי 1973|بعد 1973
+Sinai returned|השבת סיני|إعادة سيناء
+Yamit evacuated|פינוי ימית|إخلاء ياميت
+Petra 1985|פטרה 1985|البتراء 1985
+Susya 1986|סוסיא 1986|سوسيا 1986
+Oslo I|אוסלו א׳|أوسلو الأول
+Oslo II|אוסלו ב׳|أوسلو الثاني
+Hebron 1997, Wye 1998|חברון 1997, ואי 1998|الخليل 1997، واي 1998
+A, B and C|שטחי A,‏ B ו־C|المناطق أ وب وج
+Susya 2001|סוסיא 2001|سوسيا 2001
+Gaza disengagement|ההתנתקות מעזה|فك الارتباط عن غزة
+After 2005|אחרי 2005|بعد 2005
+Hamas in Gaza|חמאס בעזה|حماس في غزة
+October 2023|אוקטובר 2023|تشرين الأول/أكتوبر 2023
+Today|היום|اليوم
+# map: titles of the periods
+Middle Bronze Age: the great Canaanite city-states|תקופת הברונזה התיכונה: ערי־המדינה הכנעניות הגדולות|العصر البرونزي الأوسط: دول المدن الكنعانية الكبرى
+Late Bronze Age: Egypt's province in Canaan|תקופת הברונזה המאוחרת: הפרובינציה המצרית בכנען|العصر البرونزي المتأخر: ولاية مصر في كنعان
+David and Solomon: a debated kingdom|דוד ושלמה: ממלכה שנויה במחלוקת|داود وسليمان: مملكة موضع جدل
+Iron Age II: kingdoms side by side|תקופת הברזל II: ממלכות זו לצד זו|العصر الحديدي الثاني: ممالك متجاورة
+Galilee and Gilead deported|תושבי הגליל והגלעד מוגלים|ترحيل أهل الجليل وجلعاد
+After Tiglath-pileser III: Israel cut down|אחרי תגלת־פלאסר השלישי: ישראל מצומצמת|بعد تغلث فلاسر الثالث: تقليص إسرائيل
+Samaria falls; Israel deported, others brought in|נפילת שומרון; ישראל מוגלית, ואחרים מובאים במקומה|سقوط السامرة؛ ترحيل إسرائيل وجلب آخرين
+After Sargon II: the kingdom of Israel is gone|אחרי סרגון השני: ממלכת ישראל איננה עוד|بعد سرجون الثاني: زوال مملكة إسرائيل
+Sennacherib in Judah: Lachish falls|סנחריב ביהודה: נפילת לכיש|سنحاريب في يهوذا: سقوط لخيش
+Esarhaddon destroys Sidon and deports its people|אסרחדון מחריב את צידון ומגלה את תושביה|أسرحدون يدمّر صيدا ويرحّل أهلها
+Babylon destroys Jerusalem: the exile of Judah|בבל מחריבה את ירושלים: גלות יהודה|بابل تدمّر أورشليم (القدس): سبي يهوذا
+After Gedaliah's murder, the remnant flees to Egypt|אחרי רצח גדליהו השארית בורחת למצרים|بعد مقتل جدليا، البقية تهرب إلى مصر
+Persian period: small provinces of a vast empire|התקופה הפרסית: פחוות קטנות באימפריה עצומה|العصر الفارسي: ولايات صغيرة في إمبراطورية شاسعة
+Artaxerxes III destroys Sidon|ארתחשסתא השלישי מחריב את צידון|أرتحششتا الثالث يدمّر صيدا
+Alexander takes Tyre and sells its people|אלכסנדר כובש את צור ומוכר את תושביה לעבדות|الإسكندر يستولي على صور ويبيع أهلها عبيدًا
+Ptolemaic rule: a province of Egypt's Greek kings|שלטון תלמי: פרובינציה של מלכי מצרים היוונים|الحكم البطلمي: ولاية لملوك مصر اليونانيين
+Seleucid rule: the land changes masters|שלטון סלאוקי: הארץ מחליפה אדונים|الحكم السلوقي: البلاد تنتقل من سيد إلى سيد
+The Hasmonean state begins|ראשית המדינה החשמונאית|بداية الدولة الحشمونية
+John Hyrcanus conquers Idumea|יוחנן הורקנוס כובש את אידומיאה|يوحنا هركانوس يستولي على إيدوميا
+John Hyrcanus takes Gerizim; Samaria razed|יוחנן הורקנוס כובש את הר גריזים; שומרון נהרסת עד היסוד|يوحنا هركانوس يستولي على جرزيم؛ والسامرة تُسوّى بالأرض
+After John Hyrcanus: Idumea and Samaria joined to Judea|אחרי יוחנן הורקנוס: אידומיאה ושומרון מצורפות ליהודה|بعد يوحنا هركانوس: إلحاق إيدوميا والسامرة بمنطقة اليهودية
+Alexander Jannaeus takes and destroys Gaza|אלכסנדר ינאי כובש את עזה ומחריב אותה|الإسكندر ينّاي يستولي على غزة ويدمّرها
+The Hasmonean kingdom at its height|הממלכה החשמונאית בשיא התפשטותה|المملكة الحشمونية في أوج اتساعها
+Pompey: Judea cut down, under Rome|פומפיוס: יהודה מצומצמת, תחת שלטון רומא|بومبيوس: تقليص منطقة اليهودية، تحت حكم روما
+Herod's kingdom, a client of Rome|ממלכת הורדוס, בת חסות של רומא|مملكة هيرودس، التابعة لروما
+Revolts after Herod's death; Sepphoris taken|מרידות אחרי מות הורדוס; ציפורי נכבשת|ثورات بعد موت هيرودس؛ الاستيلاء على صفورية
+Roman period: one empire, many units|התקופה הרומית: אימפריה אחת, יחידות רבות|العصر الروماني: إمبراطورية واحدة ووحدات كثيرة
+The Temple and Jerusalem destroyed|חורבן המקדש וירושלים|تدمير الهيكل وأورشليم (القدس)
+After the revolt: a Roman province with a legion|אחרי המרד: פרובינציה רומית ובה לגיון|بعد الثورة: ولاية رومانية فيها فيلق
+After the Bar Kokhba revolt: Judea emptied, Jews barred from Jerusalem|אחרי מרד בר כוכבא: יהודה מתרוקנת, והכניסה לירושלים נאסרת על יהודים|بعد ثورة بار كوخبا: إفراغ منطقة اليهودية ومنع اليهود من دخول القدس
+Syria Palaestina and Aelia Capitolina|סוריה פלשתינה ואיליה קפיטולינה|سوريا فلسطين وإيليا كابيتولينا
+The Samaritans driven off Mount Gerizim|השומרונים מגורשים מהר גריזים|طرد السامريين من جبل جرزيم
+The Samaritan revolt is crushed|מרד השומרונים מדוכא|سحق ثورة السامريين
+Byzantine period: the three Palestines|התקופה הביזנטית: שלוש הפלשתינות|العصر البيزنطي: فلسطين الأولى والثانية والثالثة
+The Persians take Jerusalem|הפרסים כובשים את ירושלים|الفرس يستولون على القدس
+The Persian king orders the Jews out of Jerusalem|מלך פרס מצווה להוציא את היהודים מירושלים|ملك الفرس يأمر بإخراج اليهود من القدس
+Fifteen years of Persian rule|חמש־עשרה שנות שלטון פרסי|خمسة عشر عامًا من الحكم الفارسي
+Heraclius restores the Cross; Jews expelled from Jerusalem|הרקליוס משיב את הצלב; היהודים מגורשים מירושלים|هرقل يعيد الصليب؛ طرد اليهود من القدس
+The Arab armies arrive|צבאות הערבים מגיעים|وصول الجيوش العربية
+After the Yarmuk: the country falls, the cities hold out|אחרי הירמוך: הארץ נופלת, הערים מחזיקות מעמד|بعد اليرموك: البلاد تسقط والمدن تصمد
+Byzantine officials, troops and some townspeople leave|פקידים וחיילים ביזנטים וחלק מתושבי הערים עוזבים|رحيل الموظفين والجنود البيزنطيين وبعض أهل المدن
+Jerusalem surrenders to the caliph Umar|ירושלים נכנעת לח׳ליף עומר|القدس تستسلم للخليفة عمر
+The last Byzantine stronghold falls|נפילת המעוז הביזנטי האחרון|سقوط آخر معقل بيزنطي
+Early Islamic provinces: the junds|מחוזות התקופה המוסלמית הקדומה: הג׳ונדים|ولايات العصر الإسلامي المبكر: الأجناد
+Sidon surrenders; many of its people leave|צידון נכנעת; רבים מתושביה עוזבים|صيدا تستسلم؛ وكثير من أهلها يغادرون
+Tyre surrenders; its Muslim people leave|צור נכנעת; תושביה המוסלמים עוזבים|صور تستسلم؛ وأهلها المسلمون يغادرون
+Crusader period: a kingdom of lordships|התקופה הצלבנית: ממלכה של סניוריות|العصر الصليبي: مملكة من الإقطاعيات
+Saladin takes Jerusalem; the Franks must leave|צלאח א־דין כובש את ירושלים; על הפרנקים לעזוב|صلاح الدين يستولي على القدس؛ وعلى الفرنجة الرحيل
+Saladin empties Ramla and Lydda before the Third Crusade|צלאח א־דין מרוקן את רמלה ואת לוד לפני מסע הצלב השלישי|صلاح الدين يُفرغ الرملة واللد قبل الحملة الصليبية الثالثة
+Saladin's realm and the Crusader coast|תחום שלטונו של צלאח א־דין והחוף הצלבני|دولة صلاح الدين والساحل الصليبي
+Jerusalem returned by treaty|ירושלים מוחזרת בהסכם|إعادة القدس بمعاهدة
+Khwarazmian troops sack Jerusalem|חיילים ח׳ווארזמים בוזזים את ירושלים|جنود خوارزميون ينهبون القدس
+The Mamluks stop the Mongols|הממלוכים בולמים את המונגולים|المماليك يوقفون المغول
+Baybars takes the Frankish towns|ביברס כובש את הערים הפרנקיות|بيبرس يستولي على مدن الفرنجة
+The last Frankish strip|הרצועה הפרנקית האחרונה|آخر شريط للفرنجة
+Akko falls; the Franks leave the coast for good|נפילת עכו; הפרנקים עוזבים את החוף לתמיד|سقوط عكا؛ الفرنجة يغادرون الساحل نهائيًا
+Mamluk rule: the land in provinces|השלטון הממלוכי: הארץ מחולקת לנציבויות|الحكم المملوكي: البلاد مقسّمة إلى نيابات
+The Ottomans take the land|העות׳מאנים כובשים את הארץ|العثمانيون يستولون على البلاد
+Early Ottoman districts (sanjaks)|המחוזות העות׳מאניים הראשונים (סנג׳קים)|الألوية العثمانية الأولى (السناجق)
+Late Ottoman: districts of a great empire|שלהי התקופה העות׳מאנית: מחוזות של אימפריה גדולה|أواخر العهد العثماني: ألوية في إمبراطورية كبيرة
+Gaza and Jaffa emptied in the war|עזה ויפו מתרוקנות במלחמה|إفراغ غزة ويافا في الحرب
+Military rule, then the first Mandate lines|שלטון צבאי, ואחריו קווי המנדט הראשונים|حكم عسكري، ثم خطوط الانتداب الأولى
+Tel Hai falls; the Jews of the Upper Galilee leave|תל חי נופלת; יהודי הגליל העליון עוזבים|سقوط تل حاي؛ يهود الجليل الأعلى يغادرون
+The Jaffa riots; Jews leave Jaffa, Kfar Saba and Ein Hai|המהומות ביפו; יהודים עוזבים את יפו, את כפר סבא ואת עין חי|اضطرابات يافا؛ يهود يغادرون يافا وكفار سابا وعين حاي
+The British Mandate|המנדט הבריטי|الانتداب البريطاني
+Jews leave Hebron and Gaza|יהודים עוזבים את חברון ואת עזה|يهود يغادرون الخليل وغزة
+Houses in Jaffa's old city demolished|הריסת בתים בעיר העתיקה של יפו|هدم بيوت في البلدة القديمة في يافا
+The UN partition plan|תוכנית החלוקה של האו״ם|خطة الأمم المتحدة للتقسيم
+Arabs of the areas that became Israel leave their homes|הערבים בשטחים שהיו לישראל עוזבים את בתיהם|العرب في المناطق التي أصبحت إسرائيل يغادرون بيوتهم
+Jewish communities in areas taken by Arab forces are emptied|יישובים יהודיים בשטחים שכבשו כוחות ערביים מתרוקנים|إفراغ التجمعات اليهودية في المناطق التي استولت عليها القوات العربية
+The armistice lines|קווי שביתת הנשק|خطوط الهدنة
+ʿAzāzma Bedouin driven into Sinai|בדואים משבט עזאזמה מגורשים לסיני|طرد بدو العزازمة إلى سيناء
+Flight from the West Bank and the Golan|הבריחה מן הגדה המערבית ומן הגולן|النزوح من الضفة الغربية والجولان
+After the Six-Day War|אחרי מלחמת ששת הימים|بعد حرب حزيران/يونيو 1967
+Bedouin removed from the Rafah approaches|הרחקת בדואים מפתחת רפיח|إبعاد البدو عن مشارف رفح
+The October 1973 ceasefire lines|קווי הפסקת האש של אוקטובר 1973|خطوط وقف إطلاق النار في تشرين الأول/أكتوبر 1973
+After the 1973 war: the disengagement lines|אחרי מלחמת 1973: קווי הפרדת הכוחות|بعد حرب 1973: خطوط فصل القوات
+After the peace with Egypt|אחרי השלום עם מצרים|بعد السلام مع مصر
+Israeli settlers removed from Sinai|הרחקת המתיישבים הישראלים מסיני|إبعاد المستوطنين الإسرائيليين من سيناء
+The Bdul moved out of Petra's caves|בני הבדול מועברים ממערות פטרה|نقل البدول من كهوف البتراء
+Susya: the ancient site expropriated and its cave-dwellers removed|סוסיא: האתר העתיק מופקע ושוכני המערות שבו מורחקים|سوسيا: استملاك الموقع الأثري وإبعاد سكان كهوفه
+Oslo I: Gaza and Jericho first|אוסלו א׳: עזה ויריחו תחילה|أوسلو الأول: غزة وأريحا أولًا
+Oslo II: Areas A, B and C|אוסלו ב׳: שטחי A,‏ B ו־C|أوسلو الثاني: المناطق أ وب وج
+The Hebron Protocol and the Wye River Memorandum|פרוטוקול חברון ומזכר ואי|بروتوكول الخليل ومذكرة واي ريفر
+The West Bank map that has held since 2000|מפת הגדה המערבית שעומדת בעינה מאז 2000|خريطة الضفة الغربية القائمة منذ 2000
+Susya: demolitions and removal after a killing|סוסיא: הריסות והרחקה אחרי מעשה הרג|سوسيا: هدم وإبعاد بعد عملية قتل
+Israel removes its settlements from Gaza|ישראל מפנה את התנחלויותיה מעזה|إسرائيل تزيل مستوطناتها من غزة
+Israel leaves Gaza|ישראל יוצאת מעזה|إسرائيل تخرج من غزة
+Hamas takes Gaza|חמאס משתלט על עזה|حماس تسيطر على غزة
+War: displacement in Gaza, Israelis evacuated from the borders|מלחמה: עקירה של תושבים בעזה, פינוי ישראלים מאזורי הגבול|حرب: نزوح سكان في غزة، وإجلاء إسرائيليين من مناطق الحدود
+Who holds what today (December 2026)|מי מחזיק במה היום (דצמבר 2026)|من يسيطر على ماذا اليوم (كانون الأول/ديسمبر 2026)
+# map: headings and tags
+Places in the debate|מקומות שבוויכוח|أماكن في الجدل
+Places|מקומות|أماكن
+Caliphate|ח׳ליפות|خلافة
+Kingdom|ממלכה|مملكة
+Sultanate|סולטנות|سلطنة
+# map: arrows
+← Egypt (and, later, the Hyksos kings of Avaris)|← מצרים (ואחר כך מלכי החיקסוס באוואריס)|← مصر (ولاحقًا ملوك الهكسوس في أواريس)
+Qatna, Yamhad (Aleppo) and Mari ↑|קטנה, ימחד (חלב) ומארי ↑|قطنا ويمحاض (حلب) وماري ↑
+← Egypt|← מצרים|← مصر
+Hittite kingdom, and the lands it took from Egypt ↑|ממלכת החתים, והארצות שלקחה ממצרים ↑|مملكة الحثيين، والبلاد التي أخذتها من مصر ↑
+↑ Hamath: King Toi sends gifts (2 Samuel 8)|↑ חמת: המלך תועי שולח מתנות (שמואל ב׳ ח)|↑ حماة: الملك توعي يرسل هدايا (صموئيل الثاني 8)
+The Bible's widest picture: “from the River” (1 Kings 5)|התמונה הרחבה ביותר במקרא: ״מן הנהר״ (מלכים א׳ ה)|أوسع صورة في الكتاب المقدس العبري: «من النهر» (الملوك الأول 5 بترقيم الكتاب المقدس العبري، 4 في الترجمات العربية)
+Assyria ↗ (conquest from c. 734 BCE)|אשור ↗ (כיבוש משנת 734 לפנה״ס בערך)|آشور ↗ (الغزو منذ نحو 734 ق.م)
+Deported to Assyria →|מוגלים לאשור →|ترحيل إلى آشور →
+Nineveh and Calah →|נינוה וכלח →|نينوى وكالح →
+Deported to Assyria and Media →|מוגלים לאשור ולמדי →|ترحيل إلى آشور وميديا →
+← New settlers brought in|← מתיישבים חדשים מובאים|← جلب مستوطنين جدد
+Nineveh and Dur-Sharrukin →|נינוה ודור־שרוכין →|نينوى ودور شروكين →
+Exiled to Babylonia →|גולים לבבל →|سبي إلى بابل →
+← Flight to Egypt|← בריחה למצרים|← هروب إلى مصر
+← Persian Egypt|← מצרים הפרסית|← مصر الفارسية
+Persepolis and Susa →|פרספוליס ושושן →|برسبوليس والسوس →
+← Roman Egypt|← מצרים הרומית|← مصر الرومانية
+Antioch, seat of the governor of Syria ↑|אנטיוכיה, מושב נציב סוריה ↑|أنطاكية، مقرّ حاكم سوريا ↑
+← Egypt (Byzantine)|← מצרים (הביזנטית)|← مصر (البيزنطية)
+Sasanian Persia, beyond the desert →|פרס הסאסאנית, מעבר למדבר →|فارس الساسانية، وراء الصحراء →
+↑ armies from Arabia|↑ צבאות מחצי האי ערב|↑ جيوش من جزيرة العرب
+Istanbul ↑|איסטנבול ↑|إسطنبول ↑
+League of Nations mandates: Britain (Palestine, Transjordan), France (Syria, Lebanon)|מנדטים מטעם חבר הלאומים: בריטניה (פלשתינה, עבר הירדן), צרפת (סוריה, לבנון)|انتدابات عصبة الأمم: بريطانيا (فلسطين، شرق الأردن)، فرنسا (سوريا، لبنان)
+# map: areas and places
+Hazor|חצור|حاصور
+Laish (later Dan)|ליש (לימים דן)|لايش (دان لاحقًا)
+Akko|עכו|عكا
+Megiddo|מגידו|مجدو
+Shechem|שכם|شكيم
+Jerusalem|ירושלים|القدس
+Gezer|גזר|جازر
+Ashkelon|אשקלון|عسقلان
+Jericho|יריחו|أريحا
+Pella|פלה (פחל)|بيلا (فحل)
+Tyre|צור|صور
+Egypt's province in Asia|הפרובינציה המצרית באסיה|الولاية المصرية في آسيا
+Seir: lands of the Shasu|שעיר: ארצות השאסו|سعير: أراضي الشاسو
+Shechem: the land of Labʾayu|שכם: ארצו של לבאיו|شكيم: أرض لابايو
+Lachish|לכיש|لخيش
+Gaza: Egypt's base|עזה: הבסיס המצרי|غزة: قاعدة مصر
+Gaza|עזה|غزة
+Damascus: the land of Upe|דמשק: ארץ אופה|دمشق: أرض أوبي
+Damascus|דמשק|دمشق
+Jerusalem and its hills|ירושלים והריה|أورشليم (القدس) وجبالها
+The kingdom of Israel, as the Bible describes it|ממלכת ישראל, כפי שהמקרא מתאר אותה|مملكة إسرائيل كما يصفها الكتاب المقدس العبري
+Philistia|פלשת|فلستيا
+Aram-Damascus, a vassal in the Bible's account|ארם־דמשק, וסל לפי תיאור המקרא|آرام دمشق، تابعة بحسب رواية الكتاب المقدس
+Ammon, conquered in the Bible's account|עמון, שנכבשה לפי תיאור המקרא|عمّون، مستولى عليها بحسب رواية الكتاب المقدس
+Moab, a tribute-payer in the Bible's account|מואב, מעלה מס לפי תיאור המקרא|موآب، دافعة جزية بحسب رواية الكتاب المقدس
+Edom, garrisoned in the Bible's account|אדום, שהוצבו בה חילות מצב לפי תיאור המקרא|أدوم، فيها حاميات بحسب رواية الكتاب المقدس
+The Negev highland sites (10th century BCE)|אתרי הר הנגב (המאה ה־10 לפנה״ס)|مواقع مرتفعات النقب (القرن العاشر ق.م)
+Ezion-geber: Solomon's port in 1 Kings|עציון גבר: נמלו של שלמה בספר מלכים א׳|عصيون جابر: ميناء سليمان في سفر الملوك الأول
+Ezion-geber|עציון גבר|عصيون جابر
+Timna: copper mines of the 10th century BCE|תמנע: מכרות נחושת מן המאה ה־10 לפנה״ס|تمنع: مناجم نحاس من القرن العاشر ق.م
+Timna|תמנע|تمنع
+Israel|ישראל|إسرائيل
+Judah|יהודה|يهوذا
+Phoenicia: Tyre and Sidon|פיניקיה: צור וצידון|فينيقيا: صور وصيدا
+Aram (Damascus)|ארם (דמשק)|آرام (دمشق)
+Ammon|עמון|عمّون
+Moab|מואב|موآب
+Edom|אדום|أدوم
+Assyrian Empire|האימפריה האשורית|الإمبراطورية الآشورية
+Province of Megiddo (Galilee)|פחוות מגידו (הגליל)|ولاية مجدو (الجليل)
+Province of Dor (the coast)|פחוות דור (החוף)|ولاية دور (الساحل)
+Province of Gilead|פחוות גלעד|ولاية جلعاد
+Province of Damascus|פחוות דמשק|ولاية دمشق
+Israel, reduced to the hills of Samaria|ישראל, שצומצמה להרי שומרון|إسرائيل بعد تقلّصها إلى جبال السامرة
+Province of Samaria|פחוות שומרון|ولاية السامرة
+Judah after 701 BCE|יהודה אחרי 701 לפנה״ס|يهوذا بعد 701 ق.م
+Philistine kingdoms, enlarged|ממלכות פלשת, מורחבות|ممالك الفلستيين، موسَّعة
+Babylonian Empire|האימפריה הבבלית|الإمبراطورية البابلية
+Judah under Babylon (governed from Mizpah)|יהודה תחת בבל (מושב השלטון במצפה)|يهوذا تحت حكم بابل (مقر الحكم في المصفاة)
+Edom, moving into the Negev|אדום, נעה אל הנגב|أدوم، تتجه نحو النقب
+Philistine coast, ravaged|חוף פלשת, הרוס|ساحل الفلستيين، مدمَّر
+Persian Empire|האימפריה הפרסית|الإمبراطورية الفارسية
+Yehud|יהוד|يِهود (المقاطعة)
+Samaria|שומרון|السامرة
+Galilee (district of Megiddo)|הגליל (מחוז מגידו)|الجليل (مقاطعة مجدو)
+Idumea|אידומיאה|إيدوميا
+Ashdod|אשדוד|أشدود
+The Phoenician coast (Sidon and Tyre)|החוף הפיניקי (צידון וצור)|الساحل الفينيقي (صيدا وصور)
+Arabs (Qedar) and Gaza|הערבים (קדר) ועזה|العرب (قيدار) وغزة
+The Ptolemaic kingdom|הממלכה התלמיית|المملكة البطلمية
+Judea (Ioudaia)|יהודה (יודיאה)|اليهودية (يودايا)
+Samaria (Samareia)|שומרון (סמריה)|السامرة (ساماريا)
+Galilee|הגליל|الجليل
+The coastal cities|ערי החוף|المدن الساحلية
+Ammanitis and the Tobiads|עמניטיס ובית טוביה|عمّانيتس والطوبيون
+The Nabataeans|הנבטים|الأنباط
+The Seleucid kingdom|הממלכה הסלאוקית|المملكة السلوقية
+Ptolemaic Egypt|מצרים התלמיית|مصر البطلمية
+The Seleucid kingdom, weakening|הממלכה הסלאוקית, הולכת ונחלשת|المملكة السلوقية، آخذة في الضعف
+Hasmonean Judea|יהודה החשמונאית|اليهودية الحشمونية
+Ascalon, Gaza and the southern coast|אשקלון, עזה והחוף הדרומי|عسقلان وغزة والساحل الجنوبي
+Ammanitis and Gilead|עמניטיס והגלעד|عمّانيتس وجلعاد
+Gaza, Ascalon and the southern coast|עזה, אשקלון והחוף הדרומי|غزة وعسقلان والساحل الجنوبي
+Itureans and the Seleucid remnant|היטורים ושארית הממלכה הסלאוקית|الإيطوريون وبقية المملكة السلوقية
+Greek cities across the Jordan|ערים יווניות בעבר הירדן|مدن يونانية شرقي نهر الأردن
+The Hasmonean kingdom|הממלכה החשמונאית|المملكة الحشمونية
+Ascalon|אשקלון|عسقلان
+Itureans and Damascus|היטורים ודמשק|الإيطوريون ودمشق
+Rome (province of Syria)|רומא (פרובינקיית סוריה)|روما (ولاية سوريا)
+Judea (with Idumea)|יהודה (עם אידומיאה)|اليهودية (مع إيدوميا)
+Perea|פריאה|بيريا
+The freed coastal cities|ערי החוף שקיבלו חירות|المدن الساحلية التي مُنحت الحرية
+The Decapolis|הדקפוליס|الديكابوليس (المدن العشر)
+The Roman Empire|האימפריה הרומית|الإمبراطورية الرومانية
+Herod's kingdom|ממלכת הורדוס|مملكة هيرودس
+Province of Syria|פרובינקיית סוריה|ولاية سوريا
+Judaea (with Samaria and Idumea)|יודיאה (עם שומרון ואידומיאה)|اليهودية (مع السامرة وإيدوميا)
+Galilee (tetrarchy of Herod Antipas)|הגליל (הטטרארכיה של הורדוס אנטיפס)|الجليل (تتراركية هيرودس أنتيباس)
+Perea (also Herod Antipas)|פריאה (גם היא של הורדוס אנטיפס)|بيريا (أيضًا لهيرودس أنتيباس)
+Tetrarchy of Philip|הטטרארכיה של פיליפוס|تتراركية فيلبس
+Province of Syria (Ptolemais, Tyre, Sidon, Damascus)|פרובינקיית סוריה (פטולמאיס, צור, צידון, דמשק)|ولاية سوريا (بطلمايس، صور، صيدا، دمشق)
+Gaza and Ashkelon|עזה ואשקלון|غزة وعسقلان
+The Nabataean kingdom|הממלכה הנבטית|المملكة النبطية
+Province of Judaea|פרובינקיית יודיאה|ولاية اليهودية
+Agrippa II's kingdom|ממלכת אגריפס השני|مملكة أغريباس الثاني
+Aelia Capitolina (Jerusalem)|איליה קפיטולינה (ירושלים)|إيليا كابيتولينا (القدس)
+Province of Arabia|פרובינקיית ערביה|الولاية العربية
+Eastern Roman (Byzantine) Empire|האימפריה הרומית המזרחית (הביזנטית)|الإمبراطورية الرومانية الشرقية (البيزنطية)
+Palaestina Prima|פלשתינה פרימה|باليستينا بريما
+Palaestina Secunda|פלשתינה סקונדה|باليستينا سكوندا
+Palaestina Tertia|פלשתינה טרטיה|باليستينا تيرتيا
+Phoenice (Tyre) and Phoenice Libanensis (Emesa, Damascus)|פויניקה (צור) ופויניקה הלבנונית (אמסה, דמשק)|فينيقيا (صور) وفينيقيا اللبنانية (إيميسا، دمشق)
+The Sasanian Persian Empire|האימפריה הפרסית הסאסאנית|الإمبراطورية الفارسية الساسانية
+Dathin: the first battle (early 634)|דאת׳ין: הקרב הראשון (ראשית 634)|داثن: المعركة الأولى (أوائل 634)
+Dathin|דאת׳ין|داثن
+Ajnadayn: the first great battle (634)|אג׳נאדין: הקרב הגדול הראשון (634)|أجنادين: المعركة الكبرى الأولى (634)
+Ajnadayn|אג׳נאדין|أجنادين
+Under the Muslim armies (c. 636)|בשליטת הצבאות המוסלמיים (בערך 636)|تحت سيطرة الجيوش الإسلامية (نحو 636)
+Still Byzantine to the north|הצפון עדיין ביזנטי|الشمال لا يزال بيزنطيًا
+Jerusalem: still Byzantine|ירושלים: עדיין ביזנטית|القدس: لا تزال بيزنطية
+Caesarea: still Byzantine|קיסריה: עדיין ביזנטית|قيسارية: لا تزال بيزنطية
+Caesarea|קיסריה|قيسارية
+Ascalon: still Byzantine|אשקלון: עדיין ביזנטית|عسقلان: لا تزال بيزنطية
+Fahl (Pella): battle, 635|פחל (פלה): קרב, 635|فحل (بيلا): معركة، 635
+Fahl (Pella)|פחל (פלה)|فحل (بيلا)
+The Yarmuk: battle, August 636|הירמוך: קרב, אוגוסט 636|اليرموك: معركة، آب/أغسطس 636
+The Yarmuk|הירמוך|اليرموك
+Under the caliphate (c. 638)|תחת הח׳ליפות (בערך 638)|تحت الخلافة (نحو 638)
+Jerusalem (Īliyāʾ): surrendered c. 636–638|ירושלים (איליא): נכנעה בערך 636–638|القدس (إيلياء): استسلمت نحو 636–638
+Jerusalem (Īliyāʾ)|ירושלים (איליא)|القدس (إيلياء)
+The north, being conquered|הצפון, בתהליך כיבוש|الشمال، يجري الاستيلاء عليه
+The caliphate|הח׳ליפות|الخلافة
+Caesarea (Qaysāriyya): fell 640/641|קיסריה (קיסאריה): נפלה ב־640/641|قيسارية: سقطت 640/641
+Caesarea (Qaysāriyya)|קיסריה (קיסאריה)|قيسارية
+The Umayyad caliphate|הח׳ליפות האומיית|الخلافة الأموية
+Jund Filasṭīn|ג׳ונד פלסטין|جند فلسطين
+Jund al-Urdunn|ג׳ונד אל־אורדון|جند الأردن
+Jund Dimashq|ג׳ונד דמשק|جند دمشق
+The coast to the north|החוף מצפון|الساحل شمالًا
+Ramla: the new capital|רמלה: הבירה החדשה|الرملة: العاصمة الجديدة
+Ramla|רמלה|الرملة
+Kingdom of Jerusalem|ממלכת ירושלים|مملكة بيت المقدس (الصليبية)
+Lordship of Beirut|סניוריית ביירות|إقطاعية بيروت
+Lordship of Sidon|סניוריית צידון|إقطاعية صيدا
+Royal lands: Tyre and Acre|אדמות הכתר: צור ועכו|أراضي التاج: صور وعكا
+Principality of Galilee|נסיכות הגליל|إمارة الجليل
+Caesarea, Arsuf and the coast|קיסריה, ארסוף והחוף|قيسارية وأرسوف والساحل
+Royal lands: Jerusalem and Nablus|אדמות הכתר: ירושלים ושכם|أراضي التاج: القدس ونابلس
+County of Jaffa and Ascalon|רוזנות יפו ואשקלון|كونتية يافا وعسقلان
+Oultrejordain and St Abraham (Hebron)|עבר הירדן הצלבנית וסן אברהם (חברון)|ما وراء الأردن والقديس إبراهيم (الخليل)
+County of Tripoli|רוזנות טריפולי|كونتية طرابلس
+Saladin's realm: Damascus|ממלכת צלאח א־דין: דמשק|مملكة صلاح الدين: دمشق
+Saladin's realm: Egypt|ממלכת צלאח א־דין: מצרים|مملكة صلاح الدين: مصر
+The Ayyubid realm|הממלכה האיובית|الدولة الأيوبية
+Kingdom of Jerusalem (the coast)|ממלכת ירושלים (החוף)|مملكة بيت المقدس الصليبية (الساحل)
+Jerusalem under Ayyubid rule|ירושלים תחת שלטון איובי|القدس تحت الحكم الأيوبي
+The Mamluk sultanate|הסולטנות הממלוכית|سلطنة المماليك
+The Frankish coast|החוף הפרנקי|ساحل الفرنجة
+ʿAyn Jālūt: battle, 3 September 1260|עין ג׳אלות: קרב, 3 בספטמבר 1260|عين جالوت: معركة، 3 أيلول/سبتمبر 1260
+ʿAyn Jālūt|עין ג׳אלות|عين جالوت
+The Frankish ports|הנמלים הפרנקיים|موانئ الفرنجة
+Safed: a Mamluk stronghold from 1266|צפת: מבצר ממלוכי משנת 1266|صفد: معقل مملوكي منذ 1266
+Safed|צפת|صفد
+Province of Safad|נציבות צפת|نيابة صفد
+Province of Gaza|נציבות עזה|نيابة غزة
+Jerusalem and Hebron|ירושלים וחברון|القدس والخليل
+Province of Tripoli|נציבות טריפולי|نيابة طرابلس
+Province of al-Karak|נציבות אל־כרכ|نيابة الكرك
+The Ottoman Empire|האימפריה העות׳מאנית|الدولة العثمانية
+Ottoman Empire|האימפריה העות׳מאנית|الدولة العثمانية
+Sanjak of Safad|סנג׳ק צפת|سنجق صفد
+Sanjak of Lajjun|סנג׳ק לג׳ון|سنجق اللجون
+Sanjak of Nablus|סנג׳ק שכם|سنجق نابلس
+Sanjak of Jerusalem|סנג׳ק ירושלים|سنجق القدس
+Sanjak of Gaza|סנג׳ק עזה|سنجق غزة
+Sanjak of ʿAjlūn|סנג׳ק עג׳לון|سنجق عجلون
+Damascus and the north|דמשק והצפון|دمشق والشمال
+District of Jerusalem|מחוז ירושלים|متصرفية القدس
+District of Balqa (Nablus)|מחוז אל־בלקא (שכם)|لواء البلقاء (نابلس)
+District of Acre|מחוז עכו|لواء عكا
+Province of Beirut (Tyre, Sidon, Beirut)|וילאיית ביירות (צור, צידון, ביירות)|ولاية بيروت (صور، صيدا، بيروت)
+Mount Lebanon|הר הלבנון|جبل لبنان
+Province of Syria (Damascus)|וילאיית סוריה (דמשק)|ولاية سوريا (دمشق)
+Egypt (under British occupation)|מצרים (תחת כיבוש בריטי)|مصر (تحت الاحتلال البريطاني)
+Palestine under British rule|פלשתינה תחת שלטון בריטי|فلسطين تحت الحكم البريطاني
+Transjordan (emirate from 1921)|עבר הירדן (אמירות משנת 1921)|شرق الأردن (إمارة منذ 1921)
+Syria (French mandate)|סוריה (המנדט הצרפתי)|سوريا (الانتداب الفرنسي)
+Greater Lebanon (French mandate)|לבנון הגדולה (המנדט הצרפתי)|لبنان الكبير (الانتداب الفرنسي)
+Egypt (Sinai)|מצרים (סיני)|مصر (سيناء)
+Hejaz and Nejd (Saudi Arabia from 1932)|חג׳אז ונג׳ד (ערב הסעודית משנת 1932)|الحجاز ونجد (المملكة العربية السعودية منذ 1932)
+French until 1923–24, then Palestine|צרפתי עד 1923–24, ואחר כך פלשתינה|فرنسي حتى 1923–24، ثم فلسطين
+Mandate Palestine|פלשתינה המנדטורית|فلسطين الانتدابية
+Emirate of Transjordan (British mandate)|אמירות עבר הירדן (המנדט הבריטי)|إمارة شرق الأردن (الانتداب البريطاني)
+Jewish State (proposed): eastern Galilee and the Jordan valley|מדינה יהודית (מוצעת): מזרח הגליל ועמק הירדן|الدولة اليهودية (المقترحة): الجليل الشرقي وغور الأردن
+Jewish State (proposed): the coastal plain|מדינה יהודית (מוצעת): מישור החוף|الدولة اليهودية (المقترحة): السهل الساحلي
+Jewish State (proposed): the Negev|מדינה יהודית (מוצעת): הנגב|الدولة اليهودية (المقترحة): النقب
+Arab State (proposed): western Galilee|מדינה ערבית (מוצעת): מערב הגליל|الدولة العربية (المقترحة): الجليل الغربي
+Arab State (proposed): the central hills|מדינה ערבית (מוצעת): ההר המרכזי|الدولة العربية (المقترحة): الجبال الوسطى
+Arab State (proposed): the southern coast|מדינה ערבית (מוצעת): החוף הדרומי|الدولة العربية (المقترحة): الساحل الجنوبي
+Arab State (proposed): Jaffa|מדינה ערבית (מוצעת): יפו|الدولة العربية (المقترحة): يافا
+Jerusalem: an international city (corpus separatum)|ירושלים: עיר בין־לאומית (קורפוס ספרטום)|القدس: مدينة دولية (كيان منفصل)
+Lebanon|לבנון|لبنان
+Syria|סוריה|سوريا
+Transjordan|עבר הירדן|شرق الأردن
+Saudi Arabia|ערב הסעודית|المملكة العربية السعودية
+West Bank (held by Jordan)|הגדה המערבית (בידי ירדן)|الضفة الغربية (في يد الأردن)
+Gaza Strip (under Egypt)|רצועת עזה (בשליטת מצרים)|قطاع غزة (تحت السيطرة المصرية)
+Jordan|ירדן|الأردن
+Israel (inside the 1949 lines)|ישראל (בתוך קווי 1949)|إسرائيل (داخل خطوط 1949)
+West Bank (held by Israel from June 1967)|הגדה המערבית (בידי ישראל מיוני 1967)|الضفة الغربية (في يد إسرائيل منذ حزيران/يونيو 1967)
+Gaza Strip (held by Israel from June 1967)|רצועת עזה (בידי ישראל מיוני 1967)|قطاع غزة (في يد إسرائيل منذ حزيران/يونيو 1967)
+Sinai (held by Israel, 1967–1982)|סיני (בידי ישראל, 1967–1982)|سيناء (في يد إسرائيل، 1967–1982)
+Golan Heights (held by Israel from June 1967)|רמת הגולן (בידי ישראל מיוני 1967)|هضبة الجولان (في يد إسرائيل منذ حزيران/يونيو 1967)
+Egypt|מצרים|مصر
+Sinai (held by Israel)|סיני (בידי ישראל)|سيناء (في يد إسرائيل)
+Golan Heights (held by Israel)|רמת הגולן (בידי ישראל)|هضبة الجولان (في يد إسرائيل)
+Egypt's bridgehead east of the canal (Second Army)|ראש הגשר המצרי ממזרח לתעלה (הארמייה השנייה)|رأس الجسر المصري شرقي القناة (الجيش الثاني)
+Egypt's bridgehead east of the canal (Third Army)|ראש הגשר המצרי ממזרח לתעלה (הארמייה השלישית)|رأس الجسر المصري شرقي القناة (الجيش الثالث)
+Israeli forces west of the canal|כוחות ישראליים ממערב לתעלה|قوات إسرائيلية غربي القناة
+Israeli salient east of the Golan line|מובלעת ישראלית ממזרח לקו הגולן|نتوء إسرائيلي شرقي خط الجولان
+West Bank (held by Israel)|הגדה המערבית (בידי ישראל)|الضفة الغربية (في يد إسرائيل)
+Gaza Strip (held by Israel)|רצועת עזה (בידי ישראל)|قطاع غزة (في يد إسرائيل)
+Sinai (held by Israel up to the disengagement lines)|סיני (בידי ישראל עד קווי הפרדת הכוחות)|سيناء (في يد إسرائيل حتى خطوط فصل القوات)
+UN zone on the Golan (UNDOF)|אזור האו״ם בגולן (UNDOF)|منطقة الأمم المتحدة في الجولان (UNDOF)
+Egypt's strip east of the canal|הרצועה המצרית ממזרח לתעלה|الشريط المصري شرقي القناة
+UN buffer zones in Sinai (UNEF II)|אזורי החיץ של האו״ם בסיני (UNEF II)|مناطق الأمم المتحدة العازلة في سيناء (UNEF II)
+Golan Heights (held by Israel since 1967)|רמת הגולן (בידי ישראל מאז 1967)|هضبة الجولان (في يد إسرائيل منذ 1967)
+Egypt (with all of Sinai)|מצרים (עם סיני כולה)|مصر (مع سيناء كلها)
+Gaza Strip: Palestinian Authority|רצועת עזה: הרשות הפלסטינית|قطاع غزة: السلطة الفلسطينية
+Settlements kept by Israel (Gush Katif and others)|התנחלויות שישראל החזיקה בהן (גוש קטיף ואחרות)|مستوطنات أبقتها إسرائيل (غوش قطيف وغيرها)
+Jericho area: Palestinian Authority|אזור יריחו: הרשות הפלסטינית|منطقة أريحا: السلطة الفلسطينية
+West Bank: Area C (Israeli control)|הגדה המערבית: שטח C (שליטה ישראלית)|الضفة الغربية: المنطقة ج (سيطرة إسرائيلية)
+Area B (Palestinian civil control, Israeli security control)|שטח B (שליטה אזרחית פלסטינית, שליטה ביטחונית ישראלית)|المنطقة ب (سيطرة مدنية فلسطينية، سيطرة أمنية إسرائيلية)
+Area A (full Palestinian control)|שטח A (שליטה פלסטינית מלאה)|المنطقة أ (سيطرة فلسطينية كاملة)
+Area C (Israeli control), and H2 in Hebron|שטח C (שליטה ישראלית), ו־H2 בחברון|المنطقة ج (سيطرة إسرائيلية)، وH2 في الخليل
+Area A (full Palestinian control), and H1 in Hebron|שטח A (שליטה פלסטינית מלאה), ו־H1 בחברון|المنطقة أ (سيطرة فلسطينية كاملة)، وH1 في الخليل
+Gaza Strip: Hamas-controlled side|רצועת עזה: הצד שבשליטת חמאס|قطاع غزة: الجانب الذي تسيطر عليه حماس
+Gaza: Israeli-held side of the “Yellow Line”|עזה: הצד של ״הקו הצהוב״ שבידי ישראל|غزة: الجانب الذي في يد إسرائيل من «الخط الأصفر»
+Gaza: Israeli-held side of the Yellow Line|עזה: הצד של הקו הצהוב שבידי ישראל|غزة: الجانب الذي في يد إسرائيل من الخط الأصفر
+The 1974 UN buffer zone (held by Israel since December 2024)|אזור החיץ של האו״ם משנת 1974 (בידי ישראל מאז דצמבר 2024)|منطقة الأمم المتحدة العازلة لعام 1974 (في يد إسرائيل منذ كانون الأول/ديسمبر 2024)
+Syria: zone held by Israel since December 2024|סוריה: אזור שבידי ישראל מאז דצמבר 2024|سوريا: منطقة في يد إسرائيل منذ كانون الأول/ديسمبر 2024
+South Lebanon: zone held by Israel since 2026|דרום לבנון: אזור שבידי ישראל מאז 2026|جنوب لبنان: منطقة في يد إسرائيل منذ 2026
+“From Dan to Beersheba”|״מדן ועד באר שבע״|«من دان إلى بئر السبع»
+Negev highland sites|אתרי הר הנגב|مواقع مرتفعات النقب
+Ezion-geber? (1 Kings 9)|עציון גבר? (מלכים א׳ ט)|عصيون جابر؟ (الملوك الأول 9)
+Timna copper mines|מכרות הנחושת בתמנע|مناجم النحاس في تمنع
+Dathin, 634|דאת׳ין, 634|داثن، 634
+Ajnadayn, 634|אג׳נאדין, 634|أجنادين، 634
+Fahl, 635|פחל, 635|فحل، 635
+Yarmuk, 636|הירמוך, 636|اليرموك، 636
+Jerusalem, c. 638|ירושלים, בערך 638|القدس، نحو 638
+Caesarea, 640/641|קיסריה, 640/641|قيسارية، 640/641
+Kingdom of Jerusalem (based at Akko)|ממלכת ירושלים (מרכזה בעכו)|مملكة بيت المقدس الصليبية (مقرّها عكا)
+Kingdom of Jerusalem (capital Akko)|ממלכת ירושלים (בירתה עכו)|مملكة بيت المقدس الصليبية (عاصمتها عكا)
+Palestine (British)|פלשתינה (הבריטית)|فلسطين (تحت الحكم البريطاني)
+French until 1923|צרפתי עד 1923|فرنسي حتى 1923
+Jaffa (Arab State)|יפו (המדינה הערבית)|يافا (الدولة العربية)
+Jerusalem (international)|ירושלים (בין־לאומית)|القدس (دولية)
+Egyptian bridgehead|ראש גשר מצרי|رأس جسر مصري
+Israeli pocket|כיס ישראלי|جيب إسرائيلي
+Israeli salient|מובלעת ישראלית|نتوء إسرائيلي
+UN buffer zone (since 1974)|אזור החיץ של האו״ם (מאז 1974)|منطقة الأمم المتحدة العازلة (منذ 1974)
+UN zones|אזורי האו״ם|مناطق الأمم المتحدة
+Gush Katif (Israeli)|גוש קטיף (ישראלי)|غوش قطيف (إسرائيلي)
+1974 UN buffer zone|אזור החיץ של האו״ם מ־1974|منطقة الأمم المتحدة العازلة لعام 1974
+Held by Israel since Dec 2024|בידי ישראל מאז דצמבר 2024|في يد إسرائيل منذ كانون الأول/ديسمبر 2024
+Held by Israel since 2026|בידי ישראל מאז 2026|في يد إسرائيل منذ 2026
+# map: names each side used
+Canaan|כנען|كنعان
+Ḫurru (Kharu)|ח׳ורו (חארו)|خورو (خورو)
+Seir; the Shasu|שעיר; השאסו|سعير؛ الشاسو
+All Israel|כל ישראל|كل إسرائيل
+Aram of Damascus|ארם דמשק|آرام دمشق
+the Ammonites|בני עמון|بنو عمّون
+the Negev highland sites|אתרי הר הנגב|مواقع مرتفعات النقب
+House of Omri|בית עמרי|بيت عمري
+Yaudu|יאודו|ياودو
+House of David|בית דוד|بيت داود
+Palastu|פלסתו|بلستو
+Tyre and Sidon|צור וצידון|صور وصيدا
+Phoenicia|פיניקיה|فينيقيا
+Aram|ארם|آرام
+Ša-imērišu|שא־אימרישו|شا إميريشو
+Udumu|אודומו|أودومو
+the land of Aššur|ארץ אשור|أرض آشور
+Magiddu|מגידו|مجيدو
+Duʾru|דוארו|دوءرو
+Gilead|גלעד|جلعاد
+Dimašqa|דימשקה|ديمشقا
+Samerina|סמרינה|سامرينا
+Akkad|אכד|أكد
+Yaḫudu|יאח׳ודו|ياخودو
+Beyond the River|עבר נהרה|عبر النهر
+Ebir-nāri|אביר נארי|إبير ناري
+Sidon|צידון|صيدا
+Qedar|קדר|قيدار
+the Arabs|הערבים|العرب
+Syria and Phoenicia|סוריה ופיניקיה|سوريا وفينيقيا
+Ioudaia|יודיאה|يودايا
+Samareia|סמריה|ساماريا
+Galilaia|גלילאיה|غاليلايا
+Idoumaia|אידומאיה|إيدومايا
+Gaza, Ascalon, Joppa, Dor, Ptolemais|עזה, אשקלון, יופה, דור, פטולמאיס|غزة، عسقلان، يوبا، دور، بطلمايس
+Ammanitis|עמניטיס|عمّانيتس
+Nabataeans|נבטים|الأنباط
+the Seleucids|הסלאוקים|السلوقيون
+Coele-Syria and Phoenicia|קוילה־סוריה ופיניקיה|سوريا المجوّفة وفينيقيا
+Judea|יהודה|اليهودية
+Gaza, Ascalon, Azotus|עזה, אשקלון, אזוטוס|غزة، عسقلان، أزوتوس
+Gaza, Ascalon|עזה, אשקלון|غزة، عسقلان
+Itureans|יטורים|الإيطوريون
+Gadara, Pella, Gerasa|גדרה, פלה, גרסה|جدارا، بيلا، جراسا
+Itureans; Nabataeans in Damascus|יטורים; נבטים בדמשק|الإيطوريون؛ والأنباط في دمشق
+Peraia|פראיה|بيرايا
+Gaza, Azotus, Joppa, Dor, Strato's Tower|עזה, אזוטוס, יופה, דור, מגדל סטרטון|غزة، أزوتوس، يوبا، دور، برج ستراتون
+Decapolis|דקפוליס|ديكابوليس
+Rome|רומא|روما
+the kingdom of Herod|ממלכת הורדוס|مملكة هيرودس
+Province of Syria; Egypt|פרובינקיית סוריה; מצרים|ولاية سوريا؛ مصر
+Iudaea|יודיאה|يودايا
+Gaulanitis, Batanea, Trachonitis, Auranitis|גולניטיס, בטניאה, טרכוניטיס, אורניטיס|جولانيتس، باتانيا، تراخونيتس، أورانيتس
+Ituraea and Trachonitis|יטוריאה וטרכוניטיס|إيطورية وتراخونيتس
+Gaza; Ashkelon|עזה; אשקלון|غزة؛ عسقلان
+Arabia|ערביה|العربية
+the kingdom of Agrippa|ממלכת אגריפס|مملكة أغريباس
+Aelia Capitolina|איליה קפיטולינה|إيليا كابيتولينا
+Romans|רומאים|الرومان
+First Palestine|פלשתינה הראשונה|فلسطين الأولى
+Second Palestine|פלשתינה השנייה|فلسطين الثانية
+Palaestina Salutaris|פלשתינה סלוטריס|باليستينا سالوتاريس
+Phoenice|פויניקה|فينيقيا
+Ērānšahr|אראנשהר|إيرانشهر
+Dāthin|דאת׳ין|داثن
+Dathesmos|דתסמוס|داثسموس
+Ajnādayn|אג׳נאדין|أجنادين
+Bilād al-Shām|בלאד א־שאם|بلاد الشام
+Rhōmaioi (Romans)|רומאיוי (רומאים)|رومايوي (الروم)
+Rhōmaioi|רומאיוי|رومايوي
+Faḥl, 635|פחל, 635|فحل، 635
+al-Yarmūk|אל־ירמוכ|اليرموك
+Hiermouchthas|היירמוכתס|هيرموختاس
+Īliyāʾ|איליא|إيلياء
+Bayt al-Maqdis|בית אל־מקדס|بيت المقدس
+the caliphate|הח׳ליפות|الخلافة
+Qaysāriyya|קיסאריה|قيسارية
+Kaisareia of Palestine|קיסריה של פלשתינה|قيصرية فلسطين
+the Umayyads|האומיים|الأمويون
+Filasṭīn|פלסטין|فلسطين
+al-Urdunn|אל־אורדון|الأردن
+Dimashq|דמשק|دمشق
+the coast of Damascus|חוף דמשק|ساحل دمشق
+al-Ramla|א־רמלה|الرملة
+Outremer|אוטרמר|أوتريمير (ما وراء البحر)
+the Franks' lands|ארצות הפרנקים|بلاد الإفرنج
+Beirut|ביירות|بيروت
+Acre and Tyre|עכו וצור|عكا وصور
+Tiberias|טבריה|طبرية
+Jaffa and Ascalon|יפו ואשקלון|يافا وعسقلان
+Oultrejordain|אולטרז׳ורדן (עבר הירדן)|أولترجوردان (ما وراء الأردن)
+al-Shām|א־שאם|الشام
+Miṣr|מצר (מצרים)|مصر
+the Ayyubids (Banū Ayyūb)|האיובים (בנו איוב)|الأيوبيون (بنو أيوب)
+Second Kingdom / Kingdom of Acre|הממלכה השנייה / ממלכת עכו|المملكة الثانية / مملكة عكا
+the Turkish Mamluk kings|מלכי התורכים הממלוכים|ملوك الترك المماليك
+ʿAyn Jālūt, 1260|עין ג׳אלות, 1260|عين جالوت، 1260
+Niyābat Ṣafad|ניאבת צפד|نيابة صفد
+Niyābat Ghazza|ניאבת ע׳זה|نيابة غزة
+Niyābat al-Quds|ניאבת אל־קודס|نيابة القدس
+Niyābat Dimashq|ניאבת דמשק|نيابة دمشق
+Niyābat Ṭarābulus|ניאבת טראבולוס|نيابة طرابلس
+Niyābat al-Karak|ניאבת אל־כרכ|نيابة الكرك
+Sultan of the Rūm, the Arabs and the Persians|סולטאן הרום, הערבים והפרסים|سلطان الروم والعرب والعجم
+Ṣafed sancağı|סנג׳ק צפד|سنجق صفد
+Leccun sancağı|סנג׳ק לג׳ון|سنجق اللجون
+Nablus sancağı|סנג׳ק נאבלוס|سنجق نابلس
+Kudüs-i Şerif sancağı|סנג׳ק קודס־י שריף|سنجق القدس الشريف
+Gazze sancağı|סנג׳ק ע׳זה|سنجق غزة
+ʿAclun sancağı|סנג׳ק עג׳לון|سنجق عجلون
+Şam eyaleti (province of Damascus)|שאם איאלתי (מחוז דמשק)|إيالة الشام (ولاية دمشق)
+the Sublime State|המדינה הנעלה|الدولة العلية
+Kudüs-i Şerif|קודס־י שריף|القدس الشريف
+Palestine|פלשתינה|فلسطين
+Balqa|אל־בלקא|البلقاء
+Nablus; Jabal Nablus|נאבלוס; ג׳בל נאבלוס|نابلس؛ جبل نابلس
+Akka|עכא|عكا
+Suriye|סורייה|سورية
+Palestina (E.Y.)|=פלשתינה (א״י)|فلسطين (أ.إ.)
+Eretz Yisrael|=ארץ ישראל|إيرتس يسرائيل (أرض إسرائيل)
+Emirate of East Jordan|אמירות מזרח הירדן|إمارة شرق الأردن
+Greater Lebanon|לבנון הגדולה|لبنان الكبير
+Kingdom of Egypt|ממלכת מצרים|المملكة المصرية
+Under the French mandate|תחת המנדט הצרפתי|تحت الانتداب الفرنسي
+Jewish State|מדינה יהודית|دولة يهودية
+Arab State|מדינה ערבית|دولة عربية
+Corpus separatum|קורפוס ספרטום|كيان منفصل (كوربوس سيباراتوم)
+Hashemite Kingdom of Transjordan|הממלכה ההאשמית של עבר הירדן|مملكة شرق الأردن الهاشمية
+the Hashemite Jordanian Kingdom|הממלכה הירדנית ההאשמית|المملكة الأردنية الهاشمية
+Hashemite Kingdom of Jordan|הממלכה הירדנית ההאשמית|المملكة الأردنية الهاشمية
+West Bank|הגדה המערבית|الضفة الغربية
+Gaza Strip|רצועת עזה|قطاع غزة
+Judea and Samaria|=יהודה ושומרון|يهودا والسامرة
+territories occupied in the recent conflict|שטחים שנכבשו בסכסוך האחרון|أراضٍ احتُلّت في النزاع الأخير
+Arab territories occupied since 1967, including Jerusalem|שטחים ערביים שנכבשו מאז 1967, ובכלל זה ירושלים|أراضٍ عربية محتلة منذ 1967، بما فيها القدس
+the West Bank of the Hashemite Kingdom of Jordan|הגדה המערבית של הממלכה הירדנית ההאשמית|الضفة الغربية للمملكة الأردنية الهاشمية
+Sinai|סיני|سيناء
+Golan Heights|רמת הגולן|هضبة الجولان
+al-Jawlān|אל־ג׳ולאן|الجولان
+Ramat HaGolan|=רמת הגולן|رمات هغولان
+United Arab Republic|הרפובליקה הערבית המאוחדת|الجمهورية العربية المتحدة
+occupied territories|שטחים כבושים|أراضٍ محتلة
+the canal crossing|חציית התעלה|عبور القناة
+the salient (“the Bulge”)|המובלעת (״הבליטה״)|الجيب («النتوء»)
+Area of Separation|אזור ההפרדה|منطقة الفصل
+Zone of disengagement|אזור הפרדת הכוחות|منطقة فصل القوات
+Buffer zone|אזור חיץ|منطقة عازلة
+Arab Republic of Egypt|הרפובליקה הערבית של מצרים|جمهورية مصر العربية
+Gush Katif|=גוש קטיף|غوش قطيف
+Area C|שטח C|المنطقة ج
+Area B|שטח B|المنطقة ب
+Area A|שטח A|المنطقة أ
+H1|H1|H1
+Yellow Line|הקו הצהוב|الخط الأصفر
+buffer zone / security zone|אזור חיץ / אזור ביטחון|منطقة عازلة / منطقة أمنية
+occupied territory|שטח כבוש|أرض محتلة
+Forward Defense Line|קו ההגנה הקדמי|خط الدفاع الأمامي
+# map: who used the name
+(local kings)|(מלכים מקומיים)|(ملوك محليون)
+(Egypt)|(מצרים)|(مصر)
+(the Bible)|(המקרא)|(الكتاب المقدس العبري)
+(its own name)|(שמה העצמי)|(اسمها لنفسها)
+(archaeologists' term)|(מונח של ארכאולוגים)|(مصطلح علماء الآثار)
+(modern name)|(שם מודרני)|(اسم حديث)
+(Assyria)|(אשור)|(آشور)
+(Aram)|(ארם)|(آرام)
+(their own names)|(שמותיהם העצמיים)|(أسماؤهم عند أنفسهم)
+(the Greeks' name for them, used later)|(השם שנתנו להם היוונים, בשימוש מאוחר יותר)|(اسمهم عند اليونانيين، استُعمل لاحقًا)
+(itself)|(שמה בפיה)|(اسمها لنفسها)
+(Hebrew)|(עברית)|(بالعبرية)
+(Babylon)|(בבל)|(بابل)
+(Aramaic and Hebrew)|(ארמית ועברית)|(بالآرامية والعبرية)
+(Akkadian)|(אכדית)|(بالأكدية)
+(its own coins)|(על מטבעותיה)|(على نقودها)
+(Aramaic)|(ארמית)|(بالآرامية)
+(Greek writers)|(סופרים יוונים)|(كتّاب يونانيون)
+(its own kings)|(מלכיה)|(ملوكها)
+(Herodotus)|(הרודוטוס)|(هيرودوت)
+(Rome)|(רומא)|(روما)
+(Josephus)|(יוספוס)|(يوسيفوس)
+(Luke)|(לוקס)|(لوقا)
+(their own name)|(שמם העצמי)|(اسمهم عند أنفسهم)
+(Greeks and Romans)|(יוונים ורומאים)|(اليونانيون والرومان)
+(Latin)|(לטינית)|(باللاتينية)
+(Greek)|(יוונית)|(باليونانية)
+(another Latin name)|(שם לטיני אחר)|(اسم لاتيني آخر)
+(early Arabic)|(ערבית קדומה)|(بالعربية المبكرة)
+(Europe)|(אירופה)|(أوروبا)
+(Arabic writers)|(סופרים בערבית)|(كتّاب بالعربية)
+(its seat)|(מקום מושבה)|(مقرّها)
+(French)|(צרפתית)|(بالفرنسية)
+(Arabic)|(ערבית)|(بالعربية)
+(its own name, kept as a claim)|(שמה העצמי, שנשמר כתביעה)|(اسمها لنفسها، أُبقي بوصفه مطالبة)
+(historians)|(היסטוריונים)|(المؤرخون)
+(Ottoman)|(עות׳מאנית)|(بالعثمانية)
+(European travellers)|(נוסעים אירופים)|(رحالة أوروبيون)
+(local)|(מקומי)|(محلي)
+(Ottoman and Arabic)|(עות׳מאנית וערבית)|(بالعثمانية والعربية)
+(British)|(בריטי)|(بريطاني)
+(Hebrew, official)|(עברית, רשמי)|(بالعبرية، رسمي)
+(Jewish usage)|(שימוש יהודי)|(استعمال يهودي)
+(from 1922)|(משנת 1922)|(منذ 1922)
+(from 1932)|(משנת 1932)|(منذ 1932)
+(the resolution's term)|(לשון ההחלטה)|(مصطلح القرار)
+(English usage)|(שימוש באנגלית)|(الاستعمال الإنجليزي)
+(common usage)|(שימוש רווח)|(استعمال شائع)
+(from 1946)|(משנת 1946)|(منذ 1946)
+(Israel's official term)|(המונח הרשמי של ישראל)|(المصطلح الرسمي الإسرائيلي)
+(UN)|(האו״ם)|(الأمم المتحدة)
+(Jordan)|(ירדן)|(الأردن)
+(Syria)|(סוריה)|(سوريا)
+(Israel)|(ישראל)|(إسرائيل)
+(its own name, 1958–1971)|(שמה העצמי, 1958–1971)|(اسمها لنفسها، 1958–1971)
+(UN usage)|(שימוש האו״ם)|(استعمال الأمم المتحدة)
+(Israeli usage)|(שימוש ישראלי)|(استعمال إسرائيلي)
+(the agreement's term)|(לשון ההסכם)|(مصطلح الاتفاق)
+(its own name from 1971)|(שמה העצמי מאז 1971)|(اسمها لنفسها منذ 1971)
+(Israel, official)|(ישראל, רשמי)|(إسرائيل، رسمي)
+# map: places of an event
+Mizpah (Tell en-Nasbeh?)|מצפה (תל א־נצבה?)|المصفاة (تل النصبة؟)
+Marisa|מרשה|ماريسا
+Adora|אדורה|أدورا
+Mount Gerizim|הר גריזים|جبل جرزيم
+Betar|ביתר|بيتار
+Lydda|לוד|اللد
+Arsuf|ארסוף|أرسوف
+Haifa|חיפה|حيفا
+ʿAtlit|עתלית|عتليت
+Jaffa|יפו|يافا
+Tel Hai|תל חי|تل حاي
+Kfar Giladi|כפר גלעדי|كفار جلعادي
+Metula|מטולה|المطلة
+Kfar Saba|כפר סבא|كفار سابا
+Ein Hai|עין חי|عين حاي
+Petah Tikva|פתח תקווה|بيتح تكفا
+Hebron|חברון|الخليل
+al-ʿAwja (Nitzana)|אל־עוג׳ה (ניצנה)|العوجا (نيتسانا)
+1972 removal|ההרחקה של 1972|إبعاد 1972
+Yamit|ימית|ياميت
+Petra|פטרה|البتراء
+Umm Sayhoun|אום סיחון|أم صيحون
+Susya / Khirbet Susiya|סוסיא / ח׳רבת סוסיא|سوسيا / خربة سوسيا
+# geography
+Mediterranean Sea|הים התיכון|البحر المتوسط
+Dead Sea|ים המלח|البحر الميت
+Sea of Galilee|ים כינרת|بحيرة طبرية
+Hula Valley|עמק החולה|سهل الحولة
+Gulf of Aqaba|מפרץ אילת / עקבה|خليج العقبة
+Jordan River|נהר הירדן|نهر الأردن
+Jabbok / Zarqa|יבוק / זרקא|يبّوق / الزرقاء
+Arnon / Wadi Mujib|ארנון / ואדי מוג׳יב|أرنون / وادي الموجب
+Zered / Wadi al-Hasa|זרד / ואדי אל־חסא|زارد / وادي الحسا
+Yarkon|ירקון|اليركون (نهر العوجا)
+Kishon|קישון|المقطّع (قيشون)
+Besor / Wadi Gaza|הבשור / ואדי עזה|البسور / وادي غزة
+Litani|ליטני|الليطاني
+Mount Hermon|הר החרמון|جبل الشيخ (حرمون)
+Mount Carmel|הר הכרמל|جبل الكرمل
+Mount Tabor|הר תבור|جبل الطور
+Mount Gilboa|הר הגלבוע|جبل فقوعة
+Mount Meron|הר מירון|جبل الجرمق
+Mount Nebo|הר נבו|جبل نيبو
+Anti-Lebanon|מול הלבנון|جبال لبنان الشرقية
+Jezreel Valley|עמק יזרעאל|مرج ابن عامر
+Arabah|הערבה|وادي عربة
+Jordan Valley|בקעת הירדן|غور الأردن
+Golan|הגולן|الجولان
+Judaean Desert|מדבר יהודה|صحراء يهودا (برية القدس والخليل)
+Negev|הנגב|النقب
+Ramon Crater|מכתש רמון|فوهة رامون (وادي الرمان)
+Shephelah|השפלה|الشفيلة (التلال المنخفضة)
+Sharon|השרון|سهل الشارون
+Beqaa|הבקאע|البقاع
+# cities: the usual names
+Bethlehem|בית לחם|بيت لحم
+Shechem–Nablus|שכם–נאבלוס|شكيم – نابلس
+Kiryat Shmona / al-Khalisa|קריית שמונה / אל־ח׳אלצה|كريات شمونة / الخالصة
+Beersheba|באר שבע|بئر السبع
+Beth-Shean|בית שאן|بيسان
+Arad|ערד|عراد
+Lod|לוד|اللد
+Ramallah|רמאללה|رام الله
+Amman|עמאן|عمّان
+Eilat|אילת|إيلات
+Modiʿin|מודיעין|موديعين
+Daliyat al-Carmel|דאלית אל־כרמל|دالية الكرمل
+Abu Ghosh|אבו גוש|أبو غوش
+Rahat|רהט|رهط
+Tel Aviv|תל אביב|تل أبيب
+Lifta|ליפתא|لفتا
+Nazareth|נצרת|الناصرة
+Dor / al-Ṭanṭūra|דור / א־טנטורה|دور / الطنطورة
+Kadesh-barnea|קדש ברנע|قادش برنيع
+Kadesh (wilderness of Zin)|קדש (מדבר צין)|قادش (برية صين)
+Susya|סוסיא|سوسيا
+Herodium|הרודיון|هيروديون
+Tell el-Ful|תל אל־פול|تل الفول
+Sde Boker|שדה בוקר|سديه بوكير
+Majdal Shams|מג׳דל שמס|مجدل شمس
+Sharm el-Sheikh|שארם א־שייח׳|شرم الشيخ
+Mizpah|מצפה|المصفاة
+Nebi Samwil|נבי סמואל|النبي صموئيل
+Mitzpe Ramon|מצפה רמון|متسبيه رامون
+Mikhmas|מכמש|مخماس
+Gibeon|גבעון|جبعون
+Tel Rehov|תל רחוב|تل رحوف
+Zikhron Yaʿakov|זכרון יעקב|زخرون يعكوف
+Beit Shemesh|בית שמש|بيت شيمش
+Qumran|קומראן|قمران
+Baqa al-Gharbiyye|באקה אל־ע׳רבייה|باقة الغربية
+Metulla|מטולה|المطلة
+Jisr az-Zarqa|ג׳סר א־זרקא|جسر الزرقاء
+Fureidis|פוריידיס|الفريديس
+Maʿalot-Tarshiha|מעלות־תרשיחא|معالوت ترشيحا
+Hadera|חדרה|الخضيرة
+Heftziba|חפציבה|حفتسيبا
+# cities: the names of each period
+Ake|אקה|عكي
+Ptolemais|פטולמאיס|بطلمايس
+ʿAkkā|עכא|عكّا
+Acre|עכו|عكا
+Ghazza|ע׳זה|غزة
+Bethlehem?|בית לחם?|بيت لحم؟
+Bayt Laḥm|בית לחם|بيت لحم
+Jaffa (hill)|יפו (התל)|يافا (التل)
+Yapu|יאפו|يابو
+Joppa|יופה|يوبا
+Yafo|יפו|يافو
+Yāfā|יאפא|يافا
+Sekmem (Shechem)|סכמם (שכם)|سكمم (شكيم)
+Šakmu|שכמו|شكمو
+Sikima|סיקימה|سيكيما
+Shechem (ruins)|שכם (חורבות)|شكيم (أطلال)
+Neapolis|ניאפוליס|نيابوليس
+Nābulus|נאבלוס|نابلس
+Naples|נאפל|نابل
+Nablus|נאבלוס|نابلس
+Shkhem|שכם|شخيم
+Hebron (Tel Rumeida)|חברון (תל רומיידה)|حبرون (تل الرميدة)
+Hebron · Kiriath-arba|חברון · קריית ארבע|حبرون · قرية أربع
+Kiriath-arba|קריית ארבע|قرية أربع
+Chebrōn|כברון|خبرون
+Cebron|קברון|كبرون
+Ḥabrā|חברא|حبرى
+al-Khalīl|אל־ח׳ליל|الخليل
+Saint Abraham · Hebron|סן אברהם · חברון|القديس إبراهيم · حبرون
+Saint Abraham|סן אברהם|القديس إبراهيم
+Hebron · al-Khalīl · Ḥevron|חברון · אל־ח׳ליל|الخليل · حفرون
+Ḥevron|חברון|حفرون
+Hammath|חמת|حمّة
+Ṭabariyya|טבריא|طبرية
+Tveria|טבריה|تفيريا
+Tverya|טבריה|تفيريا
+Rušalimum|רושלימום|روشليموم
+Urusalim|אורוסלים|أوروسليم
+Yerushalayim|ירושלים|يروشلايم
+Ursalimmu|אורסלימו|أورسليمو
+Hierosolyma|הירוסולימה|هيروسوليما
+Hierousalēm|הירוסאלים|هيروساليم
+Aelia|איליה|إيليا
+al-Quds|אל־קודס|القدس
+Magidda|מגידה|مجيدا
+Magidu|מגידו|مجيدو
+Megiddo in ruins|מגידו בחורבנה|مجدو (أطلال)
+Legio|לגיו|ليجيو
+Kefar Othnai|כפר עותנאי|كفر عوتناي
+al-Lajjūn|אל־לג׳ון|اللجون
+Tel Megiddo|תל מגידו|تل المتسلم (تل مجدو)
+al-Khāliṣa|אל־ח׳אלצה|الخالصة
+Halsa|חלסה|حلسا
+al-Khāliṣa (depopulated)|אל־ח׳אלצה (התרוקנה מתושביה)|الخالصة (أُفرغت من أهلها)
+Kiryat Shmona|קריית שמונה|كريات شمونة
+Beersheba villages|כפרי באר שבע|قرى بئر السبع
+no town|אין עיר|بلا بلدة
+Bersabee|ברסבה|برسابي
+Berosaba|ברוסבה|بيروسابا
+Bir al-Sabʿ (wells and ruins)|ביר א־סבע (בארות וחורבות)|بئر السبع (آبار وأطلال)
+Bir al-Sabʿ|ביר א־סבע|بئر السبع
+Be'er Sheva|באר שבע|بئير شيفع
+the mound of Beth-shean|תל בית שאן|تل بيت شان
+Beth-shean|בית שאן|بيت شان
+Scythopolis|סקיתופוליס|سكيثوبوليس
+Nysa|ניסה|نيسا
+Baysān|ביסאן|بيسان
+Beisan|בייסאן|بيسان
+Beit She'an|בית שאן|بيت شان
+Arad (ruin)|ערד (חורבה)|عراد (خربة)
+Tell ʿArad (ruin)|תל עראד (חורבה)|تل عراد (خربة)
+Tel Arad|תל ערד|تل عراد
+Ashkelon (destroyed)|אשקלון (חרבה)|عسقلان (مدمَّرة)
+Askalon|אסקלון|أسكالون
+ʿAsqalān|עסקלאן|عسقلان
+al-Majdal|אל־מג׳דל|المجدل
+al-Jūra|אל־ג׳ורה|الجورة
+Majdal|מג׳דל|المجدل
+Migdal Gad|מגדל גד|مجدال جاد
+Azotus|אזוטוס|أزوتوس
+Isdūd|אסדוד|إسدود
+Isdūd emptied|אסדוד התרוקנה|إسدود وقد أُفرغت
+Diospolis|דיוספוליס|ديوسبوليس
+al-Ludd|אל־לוד|اللد
+Rames|ראמס|رامس
+Rām Allāh|ראם אללה|رام الله
+Bronze Age town|עיר מתקופת הברונזה|مدينة من العصر البرونزي
+Rabbah|רבה|ربّة
+Rabbath Ammon|רבת עמון|ربّة عمّون
+Philadelphia|פילדלפיה|فيلادلفيا
+ʿAmmān|עמאן|عمّان
+Shikmona?|שקמונה?|شكمونا؟
+Shikmona|שקמונה|شكمونا
+Sycaminum|סיקמינום|سيكامينوم
+Ḥayfā|חיפא|حيفا
+Caiphas|קאיפס|كايفاس
+Elath?|אילת?|أيلة؟
+Ezion-geber?|עציון גבר?|عصيون جابر؟
+Aila|אילה|أيلا
+Ayla|איילה|أيلة
+ʿAqaba|עקבה|العقبة
+Umm Rashrash|אום רשרש|أم الرشراش
+Jericho (Tell es-Sultan)|יריחו (תל א־סולטאן)|أريحا (تل السلطان)
+Yeriḥo|יריחו|يريحو
+Arīḥā|אריחא|أريحا
+al-Midya|אל־מידיה|المدية
+Dāliyat al-Karmil|דאלית אל־כרמל|دالية الكرمل
+Kiryat Yeʿarim|קריית יערים|قرية يعاريم
+Qaryat al-ʿInab|קרית אל־ענב|قرية العنب
+Emmaus (Crusader)|אמאוס (הצלבנית)|عمواس (الصليبية)
+early village|כפר קדום|قرية من فترة مبكرة
+Bedouin land|אדמות בדואים|أراضي البدو
+Tell el-Qedah|תל אל־קדח|تل القدح
+Tel Hazor|תל חצור|تل حاصور
+Straton's Tower|מגדל סטרטון|برج ستراتون
+Qayṣariyya|קיסאריה|قيسارية
+Qayṣariyya, ruin|קיסאריה, חורבה|قيسارية، أطلال
+Qisarya|קיסאריה|قيسارية
+Caesarea · Qisarya|קיסריה · קיסאריה|قيسارية
+Tsfat|צפת|تسفات
+Saphet|ספט|سافيت
+Ṣafad|צפד|صفد
+Tell Qasile|תל קסילה|تل القصيلة
+Ahuzat Bayit|אחוזת בית|أحوزات بايت
+Tel Aviv–Yafo|תל אביב–יפו|تل أبيب – يافا
+Nephtoah|נפתוח|نفتوح
+spring|מעיין|عين ماء
+Tell ed-Duweir|תל א־דוויר|تل الدوير
+Tel Lachish|תל לכיש|تل لخيش (تل الدوير)
+Diocaesarea|דיוקיסריה|ديوقيصرية
+Ṣaffūriyya|צפוריה|صفورية
+Le Sephorie|לה ספורי|لو سيفوري
+Tzippori|ציפורי|تسيبوري
+an-Nāṣira|א־נאצרה|الناصرة
+Tyre (Ṣur)|צור|صور
+Tyros|טירוס|تيروس
+Ṣūr|צור|صور
+Tyre (Sur)|צור (סור)|صور
+Dimashqa|דימשקה|ديمشقا
+Dammeśeq|דמשק|دمّسق
+ash-Shām|א־שאם|الشام
+Ṣidon|צידון|صيدون
+Ṣaydā|צידא|صيدا
+Sidon (Sagette)|צידון (סז׳ט)|صيدا (ساجيت)
+Biruta|בירותה|بيروتا
+Laodicea in Phoenicia|לאודיקיאה שבפיניקיה|لاوديكيا في فينيقيا
+Berytus|בריטוס|بيريتوس
+Bayrūt|ביירות|بيروت
+Baruth|בארות|باروث
+Dor (Duʾru)|דור (דוארו)|دور (دوءرو)
+Dora|דורה|دورا
+Dor|דור|دور
+al-Ṭanṭūra|א־טנטורה|الطنطورة
+Nahsholim|נחשולים|نحشوليم
+Umm el-Biyara|אום אל־ביארה|أم البيارة
+Raqmu|רקמו|رقمو
+Wadi Musa|ואדי מוסא|وادي موسى
+Kadesh?|קדש?|قادش؟
+Reqem?|רקם?|رقم؟
+ʿAyn Mūsā|עין מוסא|عين موسى
+Khirbet Susya|ח׳רבת סוסיא|خربة سوسيا
+Susiya|סוסיא|سوسيا
+Jabal al-Fureidis|ג׳בל אל־פוריידיס|جبل الفريديس
+Tell el-Ful (Gibeah?)|תל אל־פול (גבעה?)|تل الفول (جبعة؟)
+Central Negev highlands|הר הנגב המרכזי|مرتفعات النقب الأوسط
+Rafah approaches|פתחת רפיח|مشارف رفح
+Ofira|אופירה|أوفيرا
+Mizpah?|מצפה?|المصفاة؟
+Tell en-Nasbeh|תל א־נצבה|تل النصبة
+Saint Samuel|סנט סמואל|القديس صموئيل
+Montjoie|מונז׳ואה|مونجوا
+al-Nabi Samwil|א־נבי סמוויל|النبي صموئيل
+Makhtesh Ramon|מכתש רמון|مختش رامون (وادي الرمان)
+Mikhmas?|מכמש?|مخماس؟
+Mukhmas|מוח׳מאס|مخماس
+Gibeon?|גבעון?|جبعون؟
+al-Jib|אל־ג׳יב|الجيب
+Jabal Faqqūʿa|ג׳בל פקועה|جبل فقوعة
+Tabor|תבור|طابور
+Itabyrion|איטביריון|إيتابيريون
+Jabal al-Ṭūr|ג׳בל א־טור|جبل الطور
+Rehob|רחוב|رحوب
+Farwāna|פרוואנה|فروانة
+Tell es-Sarem|תל א־צארם|تل الصارم
+Rehov|רחוב|رحوف
+Zammarin|זמארין|زمّارين
+Mulabbis|מולאבס|ملبّس
+Beth-Shemesh|בית שמש|بيت شمس
+Beth-Shemesh (mound)|בית שמש (התל)|بيت شمس (التل)
+ʿAyn Shams|עין שמס|عين شمس
+Qumran (Iron Age fort)|קומראן (מצודה מתקופת הברזל)|قمران (حصن من العصر الحديدي)
+Khirbet Qumran|ח׳רבת קומראן|خربة قمران
+Baqa|באקה|باقة
+al-Mutilla|אל־מוטלה|المطلة
+Kabara marshes|ביצות כבארה|مستنقعات كبارة
+al-Fureidis|אל־פוריידיס|الفريديس
+Tarshiha|תרשיחא|ترشيحا
+Tarshiha and Maʿalot|תרשיחא ומעלות|ترشيحا ومعالوت
+al-Khuḍayra|אל־ח׳דיירה|الخضيرة
+Beth Alpha|בית אלפא|بيت ألفا
+# cities: their own periods
+Hellenistic|התקופה ההלניסטית|العصر الهلنستي
+Early Islamic|התקופה המוסלמית הקדומה|العصر الإسلامي المبكر
+Mamluk|התקופה הממלוכית|العصر المملوكي
+Ottoman|התקופה העות׳מאנית|العهد العثماني
+State of Israel|מדינת ישראל|دولة إسرائيل
+Hasmonean|התקופה החשמונאית|العصر الحشموني
+Crusader–Ayyubid|התקופה הצלבנית–האיובית|العصر الصليبي – الأيوبي
+British|השלטון הבריטי|الحكم البريطاني
+Late Mandate|שלהי המנדט|أواخر الانتداب
+Egyptian rule|שלטון מצרי|الحكم المصري
+Israeli rule|שלטון ישראלי|الحكم الإسرائيلي
+Self-rule|שלטון עצמי|الحكم الذاتي
+Ceasefire|הפסקת אש|وقف إطلاق النار
+Babylonian exile|גלות בבל|السبي البابلي
+Jordanian rule|שלטון ירדני|الحكم الأردني
+Palestinian Authority|הרשות הפלסטינית|السلطة الفلسطينية
+Assyrian–Babylonian|התקופה האשורית–הבבלית|العصر الآشوري – البابلي
+Byzantine (after 484)|התקופה הביזנטית (אחרי 484)|العصر البيزنطي (بعد 484)
+Late Byzantine|שלהי התקופה הביזנטית|أواخر العصر البيزنطي
+Ayyubid–Mamluk|התקופה האיובית–הממלוכית|العصر الأيوبي – المملوكي
+Divided city (H1/H2)|עיר מחולקת (H1/H2)|مدينة مقسّمة (H1/H2)
+Closures in H2 (2000s)|סגירת רחובות ב־H2 (שנות ה־2000)|إغلاقات في H2 (العقد الأول من الألفية الثالثة)
+Babylonian–Persian|התקופה הבבלית–הפרסית|العصر البابلي – الفارسي
+Roman (after 70)|התקופה הרומית (אחרי 70)|العصر الروماني (بعد 70)
+Byzantine (restored)|השלטון הביזנטי המחודש|العصر البيزنطي (بعد استعادته)
+Divided city|עיר מחולקת|مدينة مقسّمة
+Persian–Hellenistic|התקופה הפרסית–ההלניסטית|العصر الفارسي – الهلنستي
+Chalcolithic|התקופה הכלקוליתית|العصر الحجري النحاسي
+Wells and ruins|בארות וחורבות|آبار وأطلال
+Ottoman town|עיירה עות׳מאנית|بلدة عثمانية
+Early towns|ערים קדומות|بلدات مبكرة
+Assyrian–Persian|התקופה האשורית–הפרסית|العصر الآشوري – الفارسي
+Roman (after 66)|התקופה הרומית (אחרי 66)|العصر الروماني (بعد 66)
+No town|אין עיר|لا توجد بلدة
+Persian to Roman|מן התקופה הפרסית לרומית|من الفارسي إلى الروماني
+Ruin, name remembered|חורבה; השם נשמר|خربة بقي اسمها محفوظًا
+Ruin and grazing land|חורבה ואדמות מרעה|خربة وأراضي رعي
+Bedouin removals|הרחקת בדואים|إبعاد البدو
+Military rule|ממשל צבאי|الحكم العسكري
+Philistine|התקופה הפלשתית|العصر الفلستي
+Babylonian destruction|החורבן הבבלי|التدمير البابلي
+Hellenistic and Roman|התקופות ההלניסטית והרומית|العصران الهلنستي والروماني
+Early Islamic and Fatimid|התקופות המוסלמית הקדומה והפאטימית|العصران الإسلامي المبكر والفاطمي
+Crusader and Ayyubid|התקופות הצלבנית והאיובית|العصران الصليبي والأيوبي
+Ruined walls|חומות הרוסות|أسوار مهدّمة
+Ruins, villages around|חורבות, וכפרים סביבן|أطلال تحيط بها قرى
+Canaanite|התקופה הכנענית|العصر الكنعاني
+Assyrian|התקופה האשורית|العصر الآشوري
+Babylonian and Persian|התקופות הבבלית והפרסית|العصران البابلي والفارسي
+Roman and Byzantine|התקופות הרומית והביזנטית|العصران الروماني والبيزنطي
+Early Islamic to Mamluk|מן התקופה המוסלמית הקדומה לממלוכית|من الإسلامي المبكر إلى المملوكي
+Iron Age and Persian|תקופת הברזל והתקופה הפרסית|العصران الحديدي والفارسي
+Roman (Hyrcanus II)|התקופה הרומית (הורקנוס השני)|العصر الروماني (هركانوس الثاني)
+Ayyubid and Mamluk|התקופות האיובית והממלוכית|العصران الأيوبي والمملوكي
+Umayyad to Fatimid|מן התקופה האומיית לפאטימית|من الأموي إلى الفاطمي
+Ayyubid|התקופה האיובית|العصر الأيوبي
+Jordanian|התקופה הירדנית|العهد الأردني
+Israeli military rule|ממשל צבאי ישראלי|الحكم العسكري الإسرائيلي
+Ammonite|התקופה העמונית|العصر العمّوني
+Umayyad|התקופה האומיית|العصر الأموي
+Abbasid to Mamluk|מן התקופה העבאסית לממלוכית|من العباسي إلى المملوكي
+Emirate of Transjordan|אמירות עבר הירדן|إمارة شرق الأردن
+Kingdom of Jordan|ממלכת ירדן|المملكة الأردنية
+Hellenistic to Byzantine|מן התקופה ההלניסטית לביזנטית|من الهلنستي إلى البيزنطي
+Frankish again|שוב בידי הפרנקים|في يد الفرنجة من جديد
+Village and ruins|כפר וחורבות|قرية وأطلال
+Zahir's town to Ottoman port|מעיירתו של דאהר לנמל עות׳מאני|من بلدة ظاهر إلى ميناء عثماني
+Judahites driven out|אנשי יהודה מגורשים|طرد أهل يهوذا
+Persian and Nabataean|התקופות הפרסית והנבטית|العصران الفارسي والنبطي
+Crusader to Ottoman|מן התקופה הצלבנית לעות׳מאנית|من الصليبي إلى العثماني
+Neolithic|התקופה הנאוליתית|العصر الحجري الحديث
+Persian and Hasmonean|התקופות הפרסית והחשמונאית|العصران الفارسي والحشموني
+Herodian and Roman|התקופות ההרודיאנית והרומית|العصران الهيرودي والروماني
+Maccabees|המכבים|المكابيون
+Byzantine to Ottoman|מן התקופה הביזנטית לעות׳מאנית|من البيزنطي إلى العثماني
+On the armistice line|על קו שביתת הנשק|على خط الهدنة
+Druze villages|כפרים דרוזיים|قرى درزية
+Villages emptied|כפרים שהתרוקנו|قرى أُفرغت
+Mamluk and Ottoman|התקופות הממלוכית והעות׳מאנית|العصران المملوكي والعثماني
+Farm village|כפר חקלאי|قرية زراعية
+Closed zone|אזור סגור|منطقة مغلقة
+After military rule|אחרי הממשל הצבאי|بعد الحكم العسكري
+Planned town|עיירה מתוכננת|بلدة مخطَّطة
+City|עיר|مدينة
+After the fire|אחרי השרפה|بعد الحريق
+Israelite city|עיר ישראלית קדומה|مدينة بني إسرائيل
+Forts on the mound|מצודות על התל|حصون على التل
+Ruin|חורבה|خربة
+Herod's city|עירו של הורדוס|مدينة هيرودس
+Roman capital|בירה רומית|عاصمة رومانية
+Roman colony|קולוניה רומית|مستعمرة رومانية (كولونيا)
+Bosnian village|כפר בוסני|قرية بوسنية
+Village|כפר|قرية
+Philistine town|עיר פלשתית|بلدة فلستية
+Later settlements|יישובים מאוחרים יותר|مواقع سكن لاحقة
+Dunes and fields|חולות ושדות|كثبان وحقول
+Founding|הייסוד|التأسيس
+Spring of Nephtoah|מעיין מי נפתוח|عين نفتوح
+Spring and fields|מעיין ושדות|عين ماء وحقول
+Ottoman village|כפר עות׳מאני|قرية عثمانية
+Abandoned|נטושה|مهجورة
+Last years of Judah|שנותיה האחרונות של יהודה|السنوات الأخيرة لمملكة يهوذا
+Babylonian conquest|הכיבוש הבבלי|الغزو البابلي
+Persian and Hellenistic|התקופות הפרסית וההלניסטית|العصران الفارسي والهلنستي
+Mound left|התל ננטש|هُجِر التل
+Hasmonean town|עיר חשמונאית|بلدة حشمونية
+Antipas' capital|בירתו של אנטיפס|عاصمة أنتيباس
+Roman city|עיר רומית|مدينة رومانية
+Early Islamic and Crusader|התקופות המוסלמית הקדומה והצלבנית|العصران الإسلامي المبكر والصليبي
+Late Hellenistic and Roman|שלהי התקופה ההלניסטית והתקופה הרומית|أواخر العصر الهلنستي والعصر الروماني
+Phoenician kingdom|ממלכה פיניקית|مملكة فينيقية
+Hellenistic, Roman and Byzantine|התקופות ההלניסטית, הרומית והביזנטית|العصور الهلنستي والروماني والبيزنطي
+French Mandate|המנדט הצרפתי|الانتداب الفرنسي
+Aram-Damascus|ארם דמשק|آرام دمشق
+Assyrian, Babylonian, Persian and Hellenistic|התקופות האשורית, הבבלית, הפרסית וההלניסטית|العصور الآشوري والبابلي والفارسي والهلنستي
+Umayyad capital|בירת האומיים|عاصمة الأمويين
+Late Mamluk and Ottoman|שלהי התקופה הממלוכית והתקופה העות׳מאנית|أواخر العصر المملوكي والعهد العثماني
+Faisal and the French Mandate|פייסל והמנדט הצרפתי|فيصل والانتداب الفرنسي
+Civil war|מלחמת האזרחים|الحرب الأهلية
+After Assad|אחרי אסד|بعد الأسد
+Assyrian and Babylonian|התקופות האשורית והבבלית|العصران الآشوري والبابلي
+Iron Age to Hellenistic|מתקופת הברזל להלניסטית|من الحديدي إلى الهلنستي
+Ayyubid, then Crusader|התקופה האיובית, ואחריה הצלבנית|العصر الأيوبي ثم الصليبي
+Assyrian province|פחווה אשורית|ولاية آشورية
+Early Islamic to Crusader|מן התקופה המוסלמית הקדומה לצלבנית|من الإسلامي المبكر إلى الصليبي
+Edomite|התקופה האדומית|العصر الأدومي
+Persian to early Nabataean|מן התקופה הפרסית ועד ראשית התקופה הנבטית|من العصر الفارسي إلى أوائل العصر النبطي
+Nabataean|התקופה הנבטית|العصر النبطي
+Ayyubid to Ottoman|מן התקופה האיובית לעות׳מאנית|من الأيوبي إلى العثماني
+Transjordan and Jordan|עבר הירדן וירדן|شرق الأردن والأردن
+Kadesh-barnea in the Torah|קדש ברנע בתורה|قادش برنيع في التوراة
+Iron Age fortresses|מצודות מתקופת הברזל|حصون من العصر الحديدي
+Islamic to Ottoman|מן התקופה המוסלמית לעות׳מאנית|من الإسلامي إلى العثماني
+Sinai under Egypt (British era)|סיני בשליטת מצרים (התקופה הבריטית)|سيناء تحت حكم مصر (الحقبة البريطانية)
+Israel holds Sinai|סיני בידי ישראל|سيناء في يد إسرائيل
+Kadesh in the Torah|קדש בתורה|قادش في التوراة
+Reqem|רקם|رَقِم
+Moses' spring|מעיין משה|عين موسى
+Early mining|כרייה קדומה|تعدين مبكر
+Egyptian mines|מכרות מצריים|مناجم مصرية
+Iron Age copper industry|תעשיית הנחושת בתקופת הברזל|صناعة النحاس في العصر الحديدي
+Later use|שימוש מאוחר יותר|استعمال لاحق
+Timna copper mine|מכרה הנחושת תמנע|منجم نحاس تمنع
+Timna Park|פארק תמנע|متنزه تمنع
+Late Roman and Byzantine|התקופות הרומית המאוחרת והביזנטית|العصران الروماني المتأخر والبيزنطي
+Village of Sussia, then ruins|הכפר סוסיא, ואחריו חורבות|قرية سوسيا، ثم أطلال
+Early Roman|התקופה הרומית הקדומה|العصر الروماني المبكر
+First Revolt|המרד הראשון|الثورة الأولى
+Bar Kokhba revolt|מרד בר כוכבא|ثورة بار كوخبا
+Iron Age fort|מצודה מתקופת הברזל|حصن من العصر الحديدي
+Iron Age village|כפר מתקופת הברזל|قرية من العصر الحديدي
+Hellenistic and Hasmonean|התקופות ההלניסטית והחשמונאית|العصران الهلنستي والحشموني
+No known town|לא ידוע על עיר כאן|لا تُعرف بلدة هنا
+Bedouin lands|אדמות בדואים|أراضي البدو
+War of 1948|מלחמת 1948|حرب 1948
+ʿAzāzma expelled to Sinai|גירוש העזאזמה לסיני|طرد العزازمة إلى سيناء
+Kibbutz and Ben-Gurion|הקיבוץ ובן־גוריון|الكيبوتس وبن غوريون
+Ottoman Druze village|כפר דרוזי עות׳מאני|قرية درزية عثمانية
+Arab government and French Mandate|הממשלה הערבית והמנדט הצרפתי|الحكومة العربية والانتداب الفرنسي
+Egyptian Sinai|סיני המצרית|سيناء المصرية
+Israeli occupation|כיבוש ישראלי|الاحتلال الإسرائيلي
+Egypt again|שוב מצרים|مصر من جديد
+Suez War|מלחמת סואץ|حرب السويس
+UN force|כוח האו״ם|قوة الأمم المتحدة
+Egyptian resort city|עיר נופש מצרית|مدينة سياحية مصرية
+Border fortress of Judah|מבצר גבול של יהודה|حصن حدودي ليهوذا
+Gedaliah's Mizpah|המצפה של גדליהו|المِصفاة في عهد جدليا
+Smaller settlement, then ruin|יישוב קטן יותר, ואחריו חורבה|تجمّع أصغر، ثم خربة
+Iron Age settlement|יישוב מתקופת הברזל|موقع سكن من العصر الحديدي
+Stamped jars after 586|קנקנים עם טביעות חותם אחרי 586|جرار مختومة بعد 586
+Persian and Hellenistic village|כפר מהתקופות הפרסית וההלניסטית|قرية من العصرين الفارسي والهلنستي
+Brief use, then resettlement|שימוש קצר, ואחריו יישוב מחדש|استعمال قصير، ثم عودة السكن
+Monastery of Samuel|מנזר שמואל|دير صموئيل
+Shrine and village|מקום קדוש וכפר|مقام وقرية
+Incense Road|דרך הבשמים|طريق البخور
+Not known|לא ידוע|غير معروف
+Israeli Negev|הנגב הישראלי|النقب الإسرائيلي
+Road camp|מחנה סוללי כבישים|معسكر عمال الطرق
+Town|עיירה|بلدة
+Hasmonean seat|מושב החשמונאים|مقرّ الحشمونيين
+Iron Age town|עיר מתקופת הברזל|بلدة من العصر الحديدي
+Little known|הידוע מועט|لا يُعرف إلا القليل
+Assyrian, Babylonian and Persian|התקופות האשורית, הבבלית והפרסית|العصور الآشوري والبابلي والفارسي
+Caliphs and Crusaders|ח׳ליפים וצלבנים|الخلفاء والصليبيون
+Mamluk and Ottoman villages|כפרים מהתקופות הממלוכית והעות׳מאנית|قرى مملوكية وعثمانية
+Divided mountain|הר מחולק|جبل مقسّم
+Assyrian to Hellenistic|מן התקופה האשורית להלניסטית|من الآشوري إلى الهلنستي
+Hasmonean and Roman|התקופות החשמונאית והרומית|العصران الحشموني والروماني
+Byzantine and early Islamic|התקופות הביזנטית והמוסלמית הקדומה|العصران البيزنطي والإسلامي المبكر
+Crusader abbey|מנזר צלבני|دير صليبي
+Ayyubid fortress|מבצר איובי|حصن أيوبي
+Battle of Mount Tabor|קרב הר תבור|معركة جبل الطور (طابور)
+Late Bronze city|עיר מתקופת הברונזה המאוחרת|مدينة من العصر البرونزي المتأخر
+Iron Age city|עיר מתקופת הברזל|مدينة من العصر الحديدي
+After the city|אחרי העיר|بعد المدينة
+Roman and Byzantine Rehob|רחוב הרומית והביזנטית|رحوب الرومانية والبيزنطية
+Caliphs to Ottomans|מן הח׳ליפים לעות׳מאנים|من الخلفاء إلى العثمانيين
+Village of Zammarin|הכפר זמארין|قرية زمّارين
+Rothschild's colony|מושבתו של רוטשילד|مستعمرة روتشيلد
+NILI|ניל״י|نيلي
+First colony|המושבה הראשונה|المستعمرة الأولى
+Refounded|ייסוד מחדש|إعادة التأسيس
+War and Ottoman front|המלחמה והחזית העות׳מאנית|الحرب والجبهة العثمانية
+Canaanite town|עיר כנענית|بلدة كنعانية
+Small settlement|יישוב קטן|تجمّع صغير
+Byzantine monastery|מנזר ביזנטי|دير بيزنطي
+ʿAyn Shams and the villages|עין שמס והכפרים|عين شمس والقرى
+Second Temple settlement|יישוב מימי הבית השני|موقع سكن من زمن الهيكل الثاني
+After the destruction|אחרי חורבן היישוב|بعد التدمير
+War, under the Iraqi army|מלחמה, בשליטת הצבא העיראקי|الحرب، تحت سيطرة الجيش العراقي
+Israel; the line opens|ישראל; הקו נפתח|إسرائيل؛ انفتاح الخط
+The barrier|מכשול ההפרדה|الحاجز الفاصل
+al-Mutilla (Druze village)|אל־מוטלה (כפר דרוזי)|المطلة (قرية درزية)
+Moshava|מושבה|موشافا
+2023 evacuation|הפינוי של 2023|إجلاء 2023
+After the return|אחרי החזרה|بعد العودة
+People of the marshes|אנשי הביצות|أهل المستنقعات
+Tarshiha in Israel|תרשיחא בישראל|ترشيحا في إسرائيل
+Maʿalot founded|ייסוד מעלות|تأسيس معالوت
+One town|יישוב אחד|بلدة واحدة
+Marshes of al-Khuḍayra|ביצות אל־ח׳ודיירה|مستنقعات الخضيرة
+Israeli city|עיר ישראלית|مدينة إسرائيلية
+Byzantine village|כפר ביזנטי|قرية بيزنطية
+British, before the kibbutz|השלטון הבריטי, לפני הקיבוץ|الحكم البريطاني، قبل الكيبوتس
+Kibbutz|קיבוץ|كيبوتس
+Binyamina|בנימינה|بنيامينا
+Kabara|כבארה|كبارة
+Marshes and hills|ביצות וגבעות|مستنقعات وتلال
+Moshava founded|ייסוד המושבה|تأسيس الموشافا
+# added 23 Dec 2026: cities that joined the map
+Nebi Samwil: village houses on the summit demolished|נבי סמואל: הריסת בתי הכפר שעל הפסגה|النبي صموئيل: هدم بيوت القرية على القمة
+Netanya|נתניה|نتانيا
+Rishon LeZion|ראשון לציון|ريشون لتسيون
+Deir Yassin|דיר יאסין|دير ياسين
+Samaria–Sebastia|שומרון–סבסטיה|السامرة – سبسطية
+Masada|מצדה|مسعدة (متسادا)
+Degania|דגניה|دغانيا
+Kafr Birʿim|כפר ברעם|كفر برعم
+Shiloh|שילה|شيلوه (سيلون)
+Emmaus–ʿImwas|אמאוס–עמואס|إماوس–عمواس
+Banias|בניאס|بانياس
+Kfar Etzion|כפר עציון|كفار عتصيون
+Capernaum|כפר נחום|كفر ناحوم
+Jenin|ג׳נין|جنين
+Jerash|ג׳רש|جرش
+Gadara|גדר|جدارا (أم قيس)
+Hippos|היפוס (סוסיתא)|هيبوس (سوسية)
+Byblos|גבל (ביבלוס)|جبيل (بيبلوس)
+Dibon|דיבון|ذيبان (ديبون)
+Tel Dan|תל דן|تل القاضي (تل دان)
+Shivta|שבטה|سبيطة (شبطا)
+Kerak|כרכ|الكرك
+Ein Hod / ʿAyn Hawd|עין הוד / עין חוד|عين هود / عين حوض
+Bethel|בית אל|بيت إيل
+Umm Khalid|אום ח׳אלד|أم خالد
+ʿUyun Qara|עיון קארא|عيون قارة
+Deir Yassin (Kfar Shaul)|דיר יאסין (כפר שאול)|دير ياسين (كفار شاؤول)
+Sebaste|סבסטי|سيباستي
+Sabastiya|סבסטיה|سبسطية
+Castle Pilgrim|מבצר עולי הרגל (שאטו פלרן)|قلعة الحجاج
+Umm Juni|אום ג׳וני|أم جوني
+Shiloh (Khirbet Seilun)|שילה (ח׳רבת סיילון)|شيلوه (خربة سيلون)
+Emmaus|אמאוס|إماوس
+Nicopolis|ניקופוליס|نيكوبوليس
+ʿImwas|עמואס|عمواس
+Paneas|פניאס|بانياس
+Caesarea Philippi|קיסריה של פיליפוס|قيصرية فيلبس
+Migdal Eder|מגדל עדר|مجدال عيدر
+Gazara|גזרה|جازارا
+Gezer (Tell al-Jazari)|גזר (תל אל־ג׳זרי)|جازر (تل الجزري)
+Capernaum (Talḥum)|כפר נחום (תלחום)|كفر ناحوم (تلحوم)
+Ginae|גינאי|جيناي
+Pihil|פיחיל|بيحيل
+Fahl|פחל|فحل
+Gerasa|גרסה|جراسا
+Umm Qays|אום קייס|أم قيس
+Hippos (Sussita)|היפוס (סוסיתא)|هيبوس (سوسية)
+Gubla|גובלה|جوبلا
+Jubayl|ג׳ובייל|جبيل
+Dhiban|ד׳יבאן|ذيبان
+Laish|ליש|لايش
+Dan|דן|دان
+Sobata|סובטה|سوباتا
+Subeita|סובייטה|سبيطة
+Kir-hareseth?|קיר חרשת?|قير حارسة؟
+Characmoba|כרכמובה|خاراكموبا
+Dunes of Khan Yunis|חולות ח׳אן יונס|كثبان خان يونس
+Former Gush Katif|גוש קטיף לשעבר|غوش قطيف سابقًا
+ʿAyn Hawd|עין חוד|عين حوض
+Ein Hod and ʿAyn Hawd|עין הוד ועין חוד|عين هود وعين حوض
+Beitin|ביתין|بيتين
+Ancient remains|שרידים קדומים|بقايا قديمة
+Crusader castle|מבצר צלבני|قلعة صليبية
+Village of Umm Khalid|הכפר אום ח׳אלד|قرية أم خالد
+Netanya founded|ייסוד נתניה|تأسيس نتانيا
+Rishon LeZion founded|ייסוד ראשון לציון|تأسيس ريشون لتسيون
+Capital of Israel|בירת ממלכת ישראל|عاصمة مملكة إسرائيل
+Provincial capital|בירת פחווה|عاصمة ولاية
+Hellenistic city|עיר הלניסטית|مدينة هلنستية
+Village of Nabi Yahya|כפר נבי יחיא|قرية النبي يحيى
+Hasmonean fortress|מבצר חשמונאי|حصن حشموني
+Herod's fortress|מבצרו של הורדוס|حصن هيرودس
+Rebels' stronghold|מעוז המורדים|معقل الثوار
+73 or 74 CE|73 או 74 לספירה|73 أو 74 م
+Roman garrison|חיל מצב רומי|حامية رومانية
+Monastery of Marda|מנזר מרדא|دير مردا
+Empty rock|סלע ריק|صخرة خالية
+Rediscovered|גילוי מחדש|إعادة الاكتشاف
+Excavated; a symbol|חפירות; סמל|تنقيب؛ رمز
+Ancient harbour|נמל קדום|ميناء قديم
+Village in the ruins|כפר בין החורבות|قرية بين الأطلال
+Moshava and camp|מושבה ומחנה|موشافا ومعسكر
+Degania founded|ייסוד דגניה|تأسيس دغانيا
+The kvutza|הקבוצה|الكفوتسا (الجماعة التعاونية)
+Ancient village|כפר קדום|قرية قديمة
+Waiting to return|ממתינים לשוב|في انتظار العودة
+Ruins and return camps|חורבות ומחנות שיבה|أطلال ومخيمات عودة
+Middle Bronze town|עיר מתקופת הברונזה התיכונה|بلدة من العصر البرونزي الأوسط
+Late Bronze shrine|מקום פולחן מתקופת הברונזה המאוחרת|مزار من العصر البرونزي المتأخر
+Iron Age I: the sanctuary|תקופת הברזל I: מקום הפולחן|العصر الحديدي الأول: المعبد
+Byzantine churches|כנסיות ביזנטיות|كنائس بيزنطية
+Khirbet Seilun|ח׳רבת סיילון|خربة سيلون
+Hellenistic town|עיר הלניסטית|بلدة هلنستية
+Town under Herod|עיר בימי הורדוס|بلدة في عهد هيرودس
+Emmaus–Nicopolis|אמאוס–ניקופוליס|إماوس – نيكوبوليس
+Byzantine basilica|בזיליקה ביזנטית|كنيسة بازيليكية بيزنطية
+Village of ʿImwas|הכפר עמואס|قرية عمواس
+Canada Park|פארק קנדה|متنزه كندا
+Paneion|פניון|بانيون
+Frontier town|עיר ספר|بلدة حدودية
+Nimrod's Fortress|מבצר נמרוד|قلعة الصبيبة (نمرود)
+Syrian village|כפר סורי|قرية سورية
+Nature reserve|שמורת טבע|محمية طبيعية
+Kfar Etzion (first)|כפר עציון (הראשון)|كفار عتصيون (الأولى)
+The Etzion Bloc|גוש עציון|كتلة عتصيون
+Middle Bronze city|עיר מתקופת הברונזה התיכונה|مدينة من العصر البرونزي الأوسط
+Ruin and village|חורבה וכפר|خربة وقرية
+Fishing village|כפר דייגים|قرية صيادين
+Synagogue and church|בית כנסת וכנסייה|كنيس وكنيسة
+Ruin of Talḥum|חורבת תלחום|خربة تلحوم
+Franciscans and Orthodox|פרנציסקנים ואורתודוקסים|الفرنسيسكان والأرثوذكس
+Jinin|ג׳ינין|جنين
+War and Jordan|המלחמה וירדן|الحرب والأردن
+The camp|המחנה|المخيم
+Town and camp|העיר והמחנה|المدينة والمخيم
+Hellenistic Pella|פלה ההלניסטית|بيلا الهلنستية
+Decapolis city|עיר מערי הדקפוליס|من مدن الديكابوليس
+Byzantine city|עיר ביזנטית|مدينة بيزنطية
+Ṭabaqat Faḥl|טבקת פחל|طبقة فحل
+Early settlement|יישוב קדום|موقع سكن مبكر
+Antioch on the Chrysorhoas|אנטיוכיה שעל הכריסורואס|أنطاكية على نهر خريسورواس
+Umayyad Jarash|ג׳רש האומיית|جرش الأموية
+Ruins and fort|חורבות ומבצר|أطلال وحصن
+Circassian town|עיירה צ׳רקסית|بلدة شركسية
+Jordanian town|עיירה ירדנית|بلدة أردنية
+Hellenistic Gadara|גדר ההלניסטית|جدارا الهلنستية
+Byzantine town|עיר ביזנטית|بلدة بيزنطية
+Village of Umm Qays|הכפר אום קייס|قرية أم قيس
+Jordanian village|כפר ירדני|قرية أردنية
+1980s|שנות ה־80 של המאה ה־20|ثمانينيات القرن العشرين
+Archaeological park|פארק ארכאולוגי|متنزه أثري
+Antiochia Hippos|אנטיוכיה היפוס|أنطيوخيا هيبوس
+Ruin of Qalʿat al-Ḥuṣn|חורבת קלעת אל־חוסן|خربة قلعة الحصن
+Outpost and dig|מוצב וחפירה|موقع عسكري وتنقيب
+Rib-Hadda's city|עירו של ריב־הדה|مدينة رِب حدّا
+Phoenician Byblos|גבל הפיניקית|جبيل الفينيقية
+Greek and Roman Byblos|ביבלוס היוונית והרומית|بيبلوس اليونانية والرومانية
+Gibelet|ז׳יבלה|جيبليه
+Mamluk and Ottoman town|עיירה ממלוכית ועות׳מאנית|بلدة مملوكية وعثمانية
+Lebanese town|עיירה לבנונית|بلدة لبنانية
+Early town|עיר קדומה|بلدة من فترة مبكرة
+Mesha's capital|בירתו של מישע|عاصمة ميشع
+After Moab|אחרי מואב|بعد موآب
+Shrine town|עיר מקדש|بلدة ذات معبد
+Tell el-Qadi|תל אל־קאדי|تل القاضي
+Kibbutz and reserve|קיבוץ ושמורה|كيبوتس ومحمية
+Nabataean beginnings|ראשית נבטית|بدايات نبطية
+Early Islamic village|כפר מן התקופה המוסלמית הקדומה|قرية من العصر الإسلامي المبكر
+Ruin of Subeita|חורבת סובייטה|خربة سبيطة
+Moabite town|עיר מואבית|بلدة موآبية
+Ayyubid and Mamluk citadel|מצודה איובית וממלוכית|قلعة أيوبية ومملوكية
+1880s|שנות ה־80 של המאה ה־19|ثمانينيات القرن التاسع عشر
+Late Ottoman town|עיירה בשלהי התקופה העות׳מאנית|بلدة في أواخر العهد العثماني
+Jordanian city|עיר ירדנית|مدينة أردنية
+Dunes by Khan Yunis|חולות סמוך לח׳אן יונס|كثبان قرب خان يونس
+Gaza Strip under Egypt|רצועת עזה בשליטת מצרים|قطاع غزة تحت السيطرة المصرية
+After disengagement|אחרי ההתנתקות|بعد فك الارتباط
+Two villages|שני כפרים|قريتان
+Recognition|הכרה|الاعتراف
+Israel's shrine|מקום הפולחן של ישראל|معبد إسرائيل
+Judah and after|יהודה ואחריה|يهوذا وما بعدها
+Under Israel|בשליטת ישראל|تحت السيطرة الإسرائيلية
