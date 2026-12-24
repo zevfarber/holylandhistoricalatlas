@@ -76,6 +76,24 @@ function mainList(e){
   return [];
 }
 
+// ---------- which city a place on the borders map is ----------
+// By name, never by nearness alone: Pella is not Beth-Shean though they lie 13 km apart (24 Dec 2026). A place whose
+// name is not one of a city's own names (or, with spots, of a spot on that city's page) has no city here.
+const NEAR = 0.2;   // degrees: keeps apart places that share a name
+const ALIAS = {ashkelon: ["Ascalon"], metulla: ["Metula"], yamit: ["1972 removal"]};   // names used only on the borders map
+const plain = s => s.normalize("NFD").replace(/[\u0300-\u036fʿʾ'’‘?]/g, "").toLowerCase();
+const words = s => " " + plain(s).replace(/[^\p{L}\p{N}]+/gu, " ").trim() + " ";
+const parts = xs => [...new Set(xs.filter(Boolean).flatMap(x => x.split(/[·/,;()]|–(?=\p{Lu})/u)).map(words).filter(x => x.trim().length > 2))];
+CITY.forEach(c => {
+  c._own = parts([c.name, c.namesLine, ...c.cityNames.map(n => n.name), ...(ALIAS[c.id] || [])]);
+  c._spots = parts(c.sites.flatMap(s => s.phases.map(p => p.name)));
+});
+function cityOf(text, at, spots){
+  const t = words(text), far = n => Math.hypot((n.c.mapAt || n.c.center)[0] - at[0], (n.c.mapAt || n.c.center)[1] - at[1]);
+  const pick = key => now.filter(n => far(n) < NEAR && n.c[key].some(x => t.includes(x))).sort((p, q) => far(p) - far(q))[0];
+  return pick("_own") || (spots && pick("_spots")) || null;
+}
+
 // ---------- state ----------
 let now = [];            // [{c, at}] for the current borders stop
 let popup = null, inCity = null;
@@ -85,15 +103,16 @@ function compute(){
   const e = ERAS[eraIx], y = e._y, main = mainList(e);
   // A city the borders map already names as a city-state in this stop keeps only its dot here (no second name).
   // The area's name then sits just above that dot.
-  const named = e.features.filter(f => f.kind === "city" && f.label).map(f => ({f, at: f._at0 || (f._at0 = f.label.at)}));
   now = CITY.map(c => {
     const at = cityAt(c, y); if (!at) return null;
     at.main = main.includes(c.id) || at.event;
-    const n = named.find(({at: [x, yy]}) => Math.abs(x - (c.mapAt || c.center)[0]) < 0.12 && Math.abs(yy - (c.mapAt || c.center)[1]) < 0.12);
-    at.dup = !!n;
-    if (n && n.f._mk){ n.f._mk.setLngLat(c.mapAt || c.center); n.f._lab.classList.add("above"); }
     return {c, at};
   }).filter(Boolean);
+  e.features.filter(f => f.kind === "city" && f.label).forEach(f => {
+    const n = cityOf(f.title, f.label.at); if (!n) return;
+    n.at.dup = true;
+    if (f._mk){ f._mk.setLngLat(n.c.mapAt || n.c.center); f._lab.classList.add("above"); }
+  });
 }
 
 // ---------- markers ----------
@@ -234,8 +253,7 @@ function anchorTeaser(a, open){
 }
 // A red event ring: the card of the city there, or, where the atlas has no city, a short note on the event.
 function openPlace(e, a){
-  const hit = now.filter(n => Math.hypot((n.c.mapAt || n.c.center)[0] - a.at[0], (n.c.mapAt || n.c.center)[1] - a.at[1]) < 0.08)
-    .sort((p, q) => Math.hypot((p.c.mapAt || p.c.center)[0] - a.at[0], (p.c.mapAt || p.c.center)[1] - a.at[1]) - Math.hypot((q.c.mapAt || q.c.center)[0] - a.at[0], (q.c.mapAt || q.c.center)[1] - a.at[1]))[0];
+  const hit = cityOf(a.text, a.at, true);
   if (hit){ openCard(hit.c); return; }
   const d = mk("div");
   d.append(mk("h3", null, a.text), mk("div", "per", e.title + " · " + e.year), mk("p", "one", (e.note || "").split(/(?<=[.!?])\s+/)[0]));
@@ -274,7 +292,7 @@ function mapReady(){
 }
 function areaHook(f, d){
   if (f.kind !== "city" || !f.label) return;
-  const [x, y] = f.label.at, hit = now.find(n => Math.abs(x - (n.c.mapAt || n.c.center)[0]) < 0.12 && Math.abs(y - (n.c.mapAt || n.c.center)[1]) < 0.12);
+  const hit = cityOf(f.title, f.label.at, true);
   if (!hit) return;
   const b = mk("button", "debatebtn", "Enter " + hit.c.name + " in this period →"); b.type = "button";
   b.addEventListener("click", () => enter(hit.c, ERAS[eraIx]._y));
