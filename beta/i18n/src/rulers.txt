@@ -98,7 +98,7 @@ The Ptolemies, then the Seleucids|התלמיים, ואחר כך הסלאוקים
 The Hasmoneans|החשמונאים|الحشمونيون
 Eastern Roman Empire (capital of Palaestina Secunda)|האימפריה הרומית המזרחית (בירת פלשתינה סקונדה)|الإمبراطورية الرومانية الشرقية (عاصمة باليستينا سكوندا)
 The caliphs (Rashidun, then Umayyad), district of al-Urdunn|הח׳ליפים (הראשידון, ואחר כך האומיים), מחוז אל־אורדון|الخلفاء (الراشدون، ثم الأمويون)، جند الأردن
-The Abbasids and Fatimids, the Crusaders (1099–1187), the Ayyubids and the Mamluks|העבאסים והפאטמים, הצלבנים (1099–1187), האיובים והממלוכים|العباسيون والفاطميون، الصليبيون (1099–1187)، الأيوبيون والمماليك
+The Abbasids and Fatimids, the Crusaders (1099–1187), the Ayyubids and the Mamluks|העבאסים והפאטימים, הצלבנים (1099–1187), האיובים והממלוכים|العباسيون والفاطميون، الصليبيون (1099–1187)، الأيوبيون والمماليك
 War: the Haganah, then the Israel Defense Forces|מלחמה: ההגנה, ואחר כך צבא ההגנה לישראל|حرب: الهاغاناه، ثم جيش الدفاع الإسرائيلي
 A city of its own, trading with Egypt; no ruler's name is known|עיר העומדת ברשות עצמה, סוחרת עם מצרים; לא ידוע שם של שליט|مدينة قائمة بذاتها، تتاجر مع مصر؛ لا يُعرف اسم حاكم
 No town on the site (Canaanite city-states, then Egypt, rule the land)|אין עיר באתר (ערי מדינה כנעניות, ואחר כך מצרים, שולטות בארץ)|لا بلدة في الموقع (تحكم البلاد دول مدن كنعانية ثم مصر)
@@ -115,7 +115,7 @@ The Neo-Babylonian Empire|האימפריה הנאו־בבלית|الإمبراط
 The Persian Empire, through Tyre|האימפריה הפרסית, באמצעות צור|الإمبراطورية الفارسية، عبر صور
 The Ptolemies and Seleucids, a free city from 104 BCE, then Rome|התלמיים והסלאוקים, עיר חופשית משנת 104 לפנה״ס, ואחר כך רומא|البطالمة والسلوقيون، مدينة حرة منذ 104 ق.م، ثم روما
 The Eastern Roman (Byzantine) Empire|האימפריה הרומית המזרחית (הביזנטית)|الإمبراطورية الرومانية الشرقية (البيزنطية)
-The caliphates (Rashidun, Umayyad, Abbasid), then the Fatimids|הח׳ליפויות (הראשידון, האומיים, העבאסים), ואחר כך הפאטמים|دول الخلافة (الراشدون، الأمويون، العباسيون)، ثم الفاطميون
+The caliphates (Rashidun, Umayyad, Abbasid), then the Fatimids|הח׳ליפויות (הראשידון, האומיים, העבאסים), ואחר כך הפאטימים|دول الخلافة (الراشدون، الأمويون، العباسيون)، ثم الفاطميون
 The Kingdom of Jerusalem|ממלכת ירושלים|مملكة بيت المقدس
 The Kingdom of Jerusalem, then Saladin (from 1187)|ממלכת ירושלים, ואחר כך צלאח א־דין (משנת 1187)|مملكة بيت المقدس، ثم صلاح الدين (منذ 1187)
 Saladin (the Ayyubids)|צלאח א־דין (האיובים)|صلاح الدين (الأيوبيون)
@@ -137,12 +137,12 @@ The Ptolemies and Seleucids, then the Hasmoneans (from 145 BCE)|התלמיים �
 Rome, through the high priest Hyrcanus II|רומא, באמצעות הכוהן הגדול הורקנוס השני|روما، عبر الكاهن الأعظم هركانوس الثاني
 Rome (Cassius)|רומא (קסיוס)|روما (كاسيوس)
 Rome (Herod, then the province of Judaea / Syria Palaestina)|רומא (הורדוס, ואחר כך פרובינקיית יהודה / סוריה פלשתינה)|روما (هيرودس، ثم ولاية يهودا / سوريا فلسطين)
-The caliphates (Rashidun, Umayyad, Abbasid, Fatimid)|הח׳ליפויות (הראשידון, האומיים, העבאסים, הפאטמים)|دول الخلافة (الراشدون، الأمويون، العباسيون، الفاطميون)
+The caliphates (Rashidun, Umayyad, Abbasid, Fatimid)|הח׳ליפויות (הראשידון, האומיים, העבאסים, הפאטימים)|دول الخلافة (الراشدون، الأمويون، العباسيون، الفاطميون)
 The Kingdom of Jerusalem (Saladin from 1187)|ממלכת ירושלים (צלאח א־דין משנת 1187)|مملكة بيت المقدس (صلاح الدين منذ 1187)
 The Ayyubids (Saladin), at war with the Third Crusade|האיובים (צלאח א־דין), במלחמה עם מסע הצלב השלישי|الأيوبيون (صلاح الدين)، في حرب مع الحملة الصليبية الثالثة
 The Ayyubids, then the Mamluks|האיובים, ואחר כך הממלוכים|الأيوبيون، ثم المماليك
-The Umayyad, Abbasid, then Fatimid caliphates (capital of the district of Filastin)|הח׳ליפות האומיית, העבאסית, ואחר כך הפאטמית (בירת מחוז פלסטין)|الخلافة الأموية، والعباسية، ثم الفاطمية (عاصمة جند فلسطين)
-The Fatimid caliphate, then the First Crusade|הח׳ליפות הפאטמית, ואחר כך מסע הצלב הראשון|الخلافة الفاطمية، ثم الحملة الصليبية الأولى
+The Umayyad, Abbasid, then Fatimid caliphates (capital of the district of Filastin)|הח׳ליפות האומיית, העבאסית, ואחר כך הפאטימית (בירת מחוז פלסטין)|الخلافة الأموية، والعباسية، ثم الفاطمية (عاصمة جند فلسطين)
+The Fatimid caliphate, then the First Crusade|הח׳ליפות הפאטימית, ואחר כך מסע הצלב הראשון|الخلافة الفاطمية، ثم الحملة الصليبية الأولى
 The Kingdom of Jerusalem (lordship of Ramla)|ממלכת ירושלים (סניוריית רמלה)|مملكة بيت المقدس (إقطاعية الرملة)
 The Ayyubids (Saladin)|האיובים (צלאח א־דין)|الأيوبيون (صلاح الدين)
 The Mamluks|הממלוכים|المماليك
@@ -156,12 +156,12 @@ The Neo-Babylonian, then the Persian Empire|האימפריה הנאו־בבלי�
 The Ptolemies, then the Seleucids, then local rulers|התלמיים, ואחר כך הסלאוקים, ואחר כך שליטים מקומיים|البطالمة، ثم السلوقيون، ثم حكام محليون
 Rome (the Decapolis; the province of Arabia from 106 CE)|רומא (הדקפוליס; פרובינקיה ערביה משנת 106 לספירה)|روما (الديكابوليس؛ الولاية العربية منذ 106 م)
 The Rashidun, then the Umayyad caliphate|הח׳ליפים הראשידון, ואחר כך הח׳ליפות האומיית|الخلفاء الراشدون، ثم الخلافة الأموية
-The Abbasids, Fatimids, Ayyubids, then the Mamluks|העבאסים, הפאטמים, האיובים, ואחר כך הממלוכים|العباسيون، الفاطميون، الأيوبيون، ثم المماليك
+The Abbasids, Fatimids, Ayyubids, then the Mamluks|העבאסים, הפאטימים, האיובים, ואחר כך הממלוכים|العباسيون، الفاطميون، الأيوبيون، ثم المماليك
 Emir Abdullah, under the British Mandate|האמיר עבדאללה, תחת המנדט הבריטי|الأمير عبد الله، تحت الانتداب البريطاني
 The Hashemite Kingdom of Jordan|הממלכה ההאשמית של ירדן|المملكة الأردنية الهاشمية
 Canaanite towns, then Phoenicia, Israel, Assyria, Babylon and Persia in turn|ערים כנעניות, ואחר כך פיניקיה, ישראל, אשור, בבל ופרס, זו אחר זו|بلدات كنعانية، ثم فينيقيا، إسرائيل، آشور، بابل وفارس على التوالي
 The Hellenistic kingdoms, the Hasmoneans, Rome, then the Byzantine Empire|הממלכות ההלניסטיות, החשמונאים, רומא, ואחר כך האימפריה הביזנטית|الممالك الهلنستية، الحشمونيون، روما، ثم الإمبراطورية البيزنطية
-The caliphates (from 969 the Fatimids of Egypt)|הח׳ליפויות (משנת 969 הפאטמים של מצרים)|دول الخلافة (منذ 969 فاطميو مصر)
+The caliphates (from 969 the Fatimids of Egypt)|הח׳ליפויות (משנת 969 הפאטימים של מצרים)|دول الخلافة (منذ 969 فاطميو مصر)
 The Crusaders (the Kingdom of Jerusalem)|הצלבנים (ממלכת ירושלים)|الصليبيون (مملكة بيت المقدس)
 The Crusader Kingdom of Jerusalem (Saladin 1187–1191)|ממלכת ירושלים הצלבנית (צלאח א־דין 1187–1191)|مملكة بيت المقدس الصليبية (صلاح الدين 1187–1191)
 The Franks again by the truce of 1268, beside the Mamluk sultanate|שוב הפרנקים, לפי שביתת הנשק של 1268, לצד הסולטנות הממלוכית|الفرنجة مجددًا بموجب هدنة 1268، إلى جانب سلطنة المماليك
@@ -183,7 +183,7 @@ Babylon (Nebuchadnezzar II)|בבל (נבוכדנצר השני)|بابل (نبو�
 Babylon, Persia, the Hellenistic kingdoms, then the Hasmoneans|בבל, פרס, הממלכות ההלניסטיות, ואחר כך החשמונאים|بابل، فارس، الممالك الهلنستية، ثم الحشمونيون
 Herod, then Rome|הורדוס, ואחר כך רומא|هيرودس، ثم روما
 The Byzantine Empire|האימפריה הביזנטית|الإمبراطورية البيزنطية
-The caliphates (Umayyad, Abbasid, Fatimid)|הח׳ליפויות (האומיים, העבאסים, הפאטמים)|دول الخلافة (الأمويون، العباسيون، الفاطميون)
+The caliphates (Umayyad, Abbasid, Fatimid)|הח׳ליפויות (האומיים, העבאסים, הפאטימים)|دول الخلافة (الأمويون، العباسيون، الفاطميون)
 The Crusader kingdom, Ayyubids, Mamluks, then the Ottoman Empire|הממלכה הצלבנית, האיובים, הממלוכים, ואחר כך האימפריה העות׳מאנית|المملكة الصليبية، الأيوبيون، المماليك، ثم الدولة العثمانية
 War: Jordan, then Israel|מלחמה: ירדן, ואחר כך ישראל|حرب: الأردن، ثم إسرائيل
 The Seleucid Empire, then the Hasmonean kingdom (from c. 140 BCE)|האימפריה הסלאוקית, ואחר כך הממלכה החשמונאית (מ־140 לפנה״ס בערך)|الإمبراطورية السلوقية، ثم المملكة الحشمونية (منذ نحو 140 ق.م)
@@ -214,7 +214,7 @@ Herod the Great, client king of Rome, then his son Archelaus|הורדוס הגד
 Rome (seat of the governors of Judaea, later Syria Palaestina)|רומא (מושב נציבי יהודה, לימים סוריה פלשתינה)|روما (مقر حكام يهودا، ثم سوريا فلسطين)
 Rome (Colonia Prima Flavia Augusta Caesarensis)|רומא (קולוניה פרימה פלאוויה אוגוסטה קיסרנסיס)|روما (كولونيا بريما فلافيا أوغوستا قيصرينسيس)
 The Eastern Roman Empire (capital of Palaestina Prima)|האימפריה הרומית המזרחית (בירת פלשתינה פרימה)|الإمبراطورية الرومانية الشرقية (عاصمة باليستينا بريما)
-The Rashidun, Umayyad, Abbasid and Fatimid caliphates|הח׳ליפויות הראשידון, האומיית, העבאסית והפאטמית|الخلافات الراشدة والأموية والعباسية والفاطمية
+The Rashidun, Umayyad, Abbasid and Fatimid caliphates|הח׳ליפויות הראשידון, האומיית, העבאסית והפאטימית|الخلافات الراشدة والأموية والعباسية والفاطمية
 The Kingdom of Jerusalem (with Ayyubid rule 1187–91)|ממלכת ירושלים (עם שלטון איובי 1187–91)|مملكة بيت المقدس (مع حكم أيوبي 1187–91)
 The Mamluk Sultanate|הסולטנות הממלוכית|سلطنة المماليك
 The Mamluk Sultanate, then the Ottoman Empire (from 1516)|הסולטנות הממלוכית, ואחר כך האימפריה העות׳מאנית (משנת 1516)|سلطنة المماليك، ثم الدولة العثمانية (منذ 1516)
@@ -254,7 +254,7 @@ The Assyrian Empire|האימפריה האשורית|الإمبراطورية ا�
 Assyria, Babylon, Persia, then the Ptolemies and Seleucids|אשור, בבל, פרס, ואחר כך התלמיים והסלאוקים|آشور، بابل، فارس، ثم البطالمة والسلوقيون
 Rome (from 64 BCE), then Byzantium|רומא (משנת 64 לפנה״ס), ואחר כך ביזנטיון|روما (منذ 64 ق.م)، ثم بيزنطة
 The Rashidun, then the Umayyad caliphs|הח׳ליפים הראשידון, ואחר כך הח׳ליפים האומיים|الخلفاء الراشدون، ثم الخلفاء الأمويون
-The Abbasids, Fatimids, Seljuks, Zengids, Ayyubids and Mamluks|העבאסים, הפאטמים, הסלג׳וקים, הזנגים, האיובים והממלוכים|العباسيون، الفاطميون، السلاجقة، الزنكيون، الأيوبيون والمماليك
+The Abbasids, Fatimids, Seljuks, Zengids, Ayyubids and Mamluks|העבאסים, הפאטימים, הסלג׳וקים, הזנגים, האיובים והממלוכים|العباسيون، الفاطميون، السلاجقة، الزنكيون، الأيوبيون والمماليك
 Timur|טימור|تيمورلنك
 The Arab government of Faisal (1918–20), then France|הממשלה הערבית של פייסל (1918–20), ואחר כך צרפת|حكومة فيصل العربية (1918–20)، ثم فرنسا
 The Syrian Republic|הרפובליקה הסורית|الجمهورية السورية
@@ -444,12 +444,12 @@ Canaanite city-states; Egypt's empire|ערי מדינה כנעניות; האימ
 Local kingdoms, Assyria, Babylon, then Persia|ממלכות מקומיות, אשור, בבל, ואחר כך פרס|ممالك محلية، آشور، بابل، ثم فارس
 The Hasmoneans (Alexander Jannaeus)|החשמונאים (אלכסנדר ינאי)|الحشمونيون (ألكسندر يناي)
 Rome (from 63 BCE; the Decapolis)|רומא (משנת 63 לפנה״ס; הדקפוליס)|روما (منذ 63 ق.م؛ الديكابوليس)
-The Abbasids, Fatimids, Ayyubids, Mamluks, then the Ottoman Empire|העבאסים, הפאטמים, האיובים, הממלוכים, ואחר כך האימפריה העות׳מאנית|العباسيون، الفاطميون، الأيوبيون، المماليك، ثم الدولة العثمانية
+The Abbasids, Fatimids, Ayyubids, Mamluks, then the Ottoman Empire|העבאסים, הפאטימים, האיובים, הממלוכים, ואחר כך האימפריה העות׳מאנית|العباسيون، الفاطميون، الأيوبيون، المماليك، ثم الدولة العثمانية
 The Emirate of Transjordan, then Jordan|אמירות עבר הירדן, ואחר כך ירדן|إمارة شرق الأردن، ثم الأردن
 Local peoples, then Ammon and the empires|עמים מקומיים, ואחר כך עמון והאימפריות|شعوب محلية، ثم عمّون والإمبراطوريات
 The Ptolemies, the Seleucids, then the Hasmoneans|התלמיים, הסלאוקים, ואחר כך החשמונאים|البطالمة، السلوقيون، ثم الحشمونيون
 Rome (the Decapolis, then the province of Arabia from 106)|רומא (הדקפוליס, ואחר כך פרובינקיה ערביה משנת 106)|روما (الديكابوليس، ثم الولاية العربية منذ 106)
-The Abbasids, Fatimids, Seljuks, Ayyubids, Mamluks, then the Ottoman Empire|העבאסים, הפאטמים, הסלג׳וקים, האיובים, הממלוכים, ואחר כך האימפריה העות׳מאנית|العباسيون، الفاطميون، السلاجقة، الأيوبيون، المماليك، ثم الدولة العثمانية
+The Abbasids, Fatimids, Seljuks, Ayyubids, Mamluks, then the Ottoman Empire|העבאסים, הפאטימים, הסלג׳וקים, האיובים, הממלוכים, ואחר כך האימפריה העות׳מאנית|العباسيون، الفاطميون، السلاجقة، الأيوبيون، المماليك، ثم الدولة العثمانية
 Rome (the Decapolis)|רומא (הדקפוליס)|روما (الديكابوليس)
 Jordan|ירדן|الأردن
 The Seleucids, then the Hasmoneans|הסלאוקים, ואחר כך החשמונאים|السلوقيون، ثم الحشمونيون
@@ -459,7 +459,7 @@ Its own kings, close to Egypt|מלכים משלה, קרובים למצרים|م�
 Egypt's empire, then the Hittite and Amorite wars|האימפריה המצרית, ואחר כך מלחמות החתים והאמורים|الإمبراطورية المصرية، ثم حروب الحثيين والأموريين
 Its own kings, then Assyria, Babylon and Persia|מלכים משלה, ואחר כך אשור, בבל ופרס|ملوكها، ثم آشور، بابل وفارس
 Alexander and the Hellenistic kingdoms, Rome, then Byzantium|אלכסנדר והממלכות ההלניסטיות, רומא, ואחר כך ביזנטיון|الإسكندر والممالك الهلنستية، روما، ثم بيزنطة
-The caliphates and the Fatimids|הח׳ליפויות והפאטמים|دول الخلافة والفاطميون
+The caliphates and the Fatimids|הח׳ליפויות והפאטימים|دول الخلافة والفاطميون
 The County of Tripoli (the Embriaco lords), with Ayyubid rule 1187–1197|רוזנות טריפולי (אדוני בית אמבריאקו), עם שלטון איובי 1187–1197|كونتية طرابلس (سادة إمبرياكو)، مع حكم أيوبي 1187–1197
 French rule, then Lebanon (from 1943)|שלטון צרפתי, ואחר כך לבנון (משנת 1943)|الحكم الفرنسي، ثم لبنان (منذ 1943)
 Local peoples|עמים מקומיים|شعوب محلية

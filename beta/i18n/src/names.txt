@@ -1015,7 +1015,7 @@ Mamluk|התקופה הממלוכית|العصر المملوكي
 Ottoman|התקופה העות׳מאנית|العهد العثماني
 State of Israel|מדינת ישראל|دولة إسرائيل
 Hasmonean|התקופה החשמונאית|العصر الحشموني
-Crusader–Ayyubid|התקופה הצלבנית–איובית|العصر الصليبي – الأيوبي
+Crusader–Ayyubid|התקופה הצלבנית–האיובית|العصر الصليبي – الأيوبي
 British|השלטון הבריטי|الحكم البريطاني
 Late Mandate|שלהי המנדט|أواخر الانتداب
 Egyptian rule|שלטון מצרי|الحكم المصري
@@ -1025,33 +1025,33 @@ Ceasefire|הפסקת אש|وقف إطلاق النار
 Babylonian exile|גלות בבל|السبي البابلي
 Jordanian rule|שלטון ירדני|الحكم الأردني
 Palestinian Authority|הרשות הפלסטינית|السلطة الفلسطينية
-Assyrian–Babylonian|התקופה האשורית–בבלית|العصر الآشوري – البابلي
-Byzantine (after 484)|ביזנטית (אחרי 484)|البيزنطي (بعد 484)
+Assyrian–Babylonian|התקופה האשורית–הבבלית|العصر الآشوري – البابلي
+Byzantine (after 484)|התקופה הביזנטית (אחרי 484)|العصر البيزنطي (بعد 484)
 Late Byzantine|שלהי התקופה הביזנטית|أواخر العصر البيزنطي
-Ayyubid–Mamluk|התקופה האיובית–ממלוכית|العصر الأيوبي – المملوكي
-Divided city (H1/H2)|עיר מחולקת (H1/H2)|مدينة مقسّمة (خ1/خ2)
-Closures in H2 (2000s)|סגירות ב־H2 (שנות ה־2000)|إغلاقات في خ2 (العقد الأول بعد 2000)
-Babylonian–Persian|התקופה הבבלית–פרסית|العصر البابلي – الفارسي
-Roman (after 70)|רומית (אחרי 70)|الروماني (بعد 70)
-Byzantine (restored)|השלטון הביזנטי המחודש|البيزنطي (بعد عودته)
+Ayyubid–Mamluk|התקופה האיובית–הממלוכית|العصر الأيوبي – المملوكي
+Divided city (H1/H2)|עיר מחולקת (H1/H2)|مدينة مقسّمة (H1/H2)
+Closures in H2 (2000s)|סגירת רחובות ב־H2 (שנות ה־2000)|إغلاقات في H2 (العقد الأول من الألفية الثالثة)
+Babylonian–Persian|התקופה הבבלית–הפרסית|العصر البابلي – الفارسي
+Roman (after 70)|התקופה הרומית (אחרי 70)|العصر الروماني (بعد 70)
+Byzantine (restored)|השלטון הביזנטי המחודש|العصر البيزنطي (بعد استعادته)
 Divided city|עיר מחולקת|مدينة مقسّمة
-Persian–Hellenistic|התקופה הפרסית–הלניסטית|العصر الفارسي – الهلنستي
+Persian–Hellenistic|התקופה הפרסית–ההלניסטית|العصر الفارسي – الهلنستي
 Chalcolithic|התקופה הכלקוליתית|العصر الحجري النحاسي
 Wells and ruins|בארות וחורבות|آبار وأطلال
 Ottoman town|עיירה עות׳מאנית|بلدة عثمانية
-Early towns|ערים קדומות|مدن مبكرة
-Assyrian–Persian|התקופה האשורית–פרסית|العصر الآشوري – الفارسي
-Roman (after 66)|רומית (אחרי 66)|الروماني (بعد 66)
-No town|אין עיר|لا مدينة
+Early towns|ערים קדומות|بلدات مبكرة
+Assyrian–Persian|התקופה האשורית–הפרסית|العصر الآشوري – الفارسي
+Roman (after 66)|התקופה הרומית (אחרי 66)|العصر الروماني (بعد 66)
+No town|אין עיר|لا توجد بلدة
 Persian to Roman|מן התקופה הפרסית לרומית|من الفارسي إلى الروماني
-Ruin, name remembered|חורבה, השם נזכר|خربة بقي اسمها محفوظًا
+Ruin, name remembered|חורבה; השם נשמר|خربة بقي اسمها محفوظًا
 Ruin and grazing land|חורבה ואדמות מרעה|خربة وأراضي رعي
-Bedouin removals|הרחקות בדואים|إبعاد البدو
+Bedouin removals|הרחקת בדואים|إبعاد البدو
 Military rule|ממשל צבאי|الحكم العسكري
 Philistine|התקופה הפלשתית|العصر الفلستي
 Babylonian destruction|החורבן הבבלי|التدمير البابلي
 Hellenistic and Roman|התקופות ההלניסטית והרומית|العصران الهلنستي والروماني
-Early Islamic and Fatimid|התקופות המוסלמית הקדומה והפאטמית|العصران الإسلامي المبكر والفاطمي
+Early Islamic and Fatimid|התקופות המוסלמית הקדומה והפאטימית|العصران الإسلامي المبكر والفاطمي
 Crusader and Ayyubid|התקופות הצלבנית והאיובית|العصران الصليبي والأيوبي
 Ruined walls|חומות הרוסות|أسوار مهدّمة
 Ruins, villages around|חורבות, וכפרים סביבן|أطلال تحيط بها قرى
@@ -1061,9 +1061,9 @@ Babylonian and Persian|התקופות הבבלית והפרסית|العصران
 Roman and Byzantine|התקופות הרומית והביזנטית|العصران الروماني والبيزنطي
 Early Islamic to Mamluk|מן התקופה המוסלמית הקדומה לממלוכית|من الإسلامي المبكر إلى المملوكي
 Iron Age and Persian|תקופת הברזל והתקופה הפרסית|العصران الحديدي والفارسي
-Roman (Hyrcanus II)|רומית (הורקנוס השני)|الروماني (هركانوس الثاني)
+Roman (Hyrcanus II)|התקופה הרומית (הורקנוס השני)|العصر الروماني (هركانوس الثاني)
 Ayyubid and Mamluk|התקופות האיובית והממלוכית|العصران الأيوبي والمملوكي
-Umayyad to Fatimid|מן התקופה האומיית לפאטמית|من الأموي إلى الفاطمي
+Umayyad to Fatimid|מן התקופה האומיית לפאטימית|من الأموي إلى الفاطمي
 Ayyubid|התקופה האיובית|العصر الأيوبي
 Jordanian|התקופה הירדנית|العهد الأردني
 Israeli military rule|ממשל צבאי ישראלי|الحكم العسكري الإسرائيلي
@@ -1076,7 +1076,7 @@ Hellenistic to Byzantine|מן התקופה ההלניסטית לביזנטית|�
 Frankish again|שוב בידי הפרנקים|في يد الفرنجة من جديد
 Village and ruins|כפר וחורבות|قرية وأطلال
 Zahir's town to Ottoman port|מעיירתו של דאהר לנמל עות׳מאני|من بلدة ظاهر إلى ميناء عثماني
-Judahites driven out|בני יהודה מגורשים|طرد أهل يهوذا
+Judahites driven out|אנשי יהודה מגורשים|طرد أهل يهوذا
 Persian and Nabataean|התקופות הפרסית והנבטית|العصران الفارسي والنبطي
 Crusader to Ottoman|מן התקופה הצלבנית לעות׳מאנית|من الصليبي إلى العثماني
 Neolithic|התקופה הנאוליתית|العصر الحجري الحديث
@@ -1086,7 +1086,7 @@ Maccabees|המכבים|المكابيون
 Byzantine to Ottoman|מן התקופה הביזנטית לעות׳מאנית|من البيزنطي إلى العثماني
 On the armistice line|על קו שביתת הנשק|على خط الهدنة
 Druze villages|כפרים דרוזיים|قرى درزية
-Villages emptied|כפרים מתרוקנים|إفراغ قرى
+Villages emptied|כפרים שהתרוקנו|قرى أُفرغت
 Mamluk and Ottoman|התקופות הממלוכית והעות׳מאנית|العصران المملوكي والعثماني
 Farm village|כפר חקלאי|قرية زراعية
 Closed zone|אזור סגור|منطقة مغلقة
@@ -1102,7 +1102,7 @@ Roman capital|בירה רומית|عاصمة رومانية
 Roman colony|קולוניה רומית|مستعمرة رومانية (كولونيا)
 Bosnian village|כפר בוסני|قرية بوسنية
 Village|כפר|قرية
-Philistine town|עיר פלשתית|مدينة فلستية
+Philistine town|עיר פלשתית|بلدة فلستية
 Later settlements|יישובים מאוחרים יותר|مواقع سكن لاحقة
 Dunes and fields|חולות ושדות|كثبان وحقول
 Founding|הייסוד|التأسيس
@@ -1110,10 +1110,10 @@ Spring of Nephtoah|מעיין מי נפתוח|عين نفتوح
 Spring and fields|מעיין ושדות|عين ماء وحقول
 Ottoman village|כפר עות׳מאני|قرية عثمانية
 Abandoned|נטושה|مهجورة
-Last years of Judah|שנותיה האחרונות של יהודה|السنوات الأخيرة من يهوذا
+Last years of Judah|שנותיה האחרונות של יהודה|السنوات الأخيرة لمملكة يهوذا
 Babylonian conquest|הכיבוש הבבלי|الغزو البابلي
 Persian and Hellenistic|התקופות הפרסית וההלניסטית|العصران الفارسي والهلنستي
-Mound left|התל ננטש|هجر التل
+Mound left|התל ננטש|هُجِر التل
 Hasmonean town|עיר חשמונאית|بلدة حشمونية
 Antipas' capital|בירתו של אנטיפס|عاصمة أنتيباس
 Roman city|עיר רומית|مدينة رومانية
@@ -1131,22 +1131,22 @@ Civil war|מלחמת האזרחים|الحرب الأهلية
 After Assad|אחרי אסד|بعد الأسد
 Assyrian and Babylonian|התקופות האשורית והבבלית|العصران الآشوري والبابلي
 Iron Age to Hellenistic|מתקופת הברזל להלניסטית|من الحديدي إلى الهلنستي
-Ayyubid, then Crusader|איובית, ואחריה צלבנית|الأيوبي ثم الصليبي
+Ayyubid, then Crusader|התקופה האיובית, ואחריה הצלבנית|العصر الأيوبي ثم الصليبي
 Assyrian province|פחווה אשורית|ولاية آشورية
 Early Islamic to Crusader|מן התקופה המוסלמית הקדומה לצלבנית|من الإسلامي المبكر إلى الصليبي
 Edomite|התקופה האדומית|العصر الأدومي
-Persian to early Nabataean|מן התקופה הפרסית לראשית הנבטית|من الفارسي إلى أوائل النبطي
+Persian to early Nabataean|מן התקופה הפרסית ועד ראשית התקופה הנבטית|من العصر الفارسي إلى أوائل العصر النبطي
 Nabataean|התקופה הנבטית|العصر النبطي
 Ayyubid to Ottoman|מן התקופה האיובית לעות׳מאנית|من الأيوبي إلى العثماني
-Transjordan and Jordan|עבר הירדן וירדן|شرق الأردن ثم الأردن
+Transjordan and Jordan|עבר הירדן וירדן|شرق الأردن والأردن
 Kadesh-barnea in the Torah|קדש ברנע בתורה|قادش برنيع في التوراة
 Iron Age fortresses|מצודות מתקופת הברזל|حصون من العصر الحديدي
 Islamic to Ottoman|מן התקופה המוסלמית לעות׳מאנית|من الإسلامي إلى العثماني
-Sinai under Egypt (British era)|סיני תחת מצרים (התקופה הבריטית)|سيناء تحت حكم مصر (الحقبة البريطانية)
+Sinai under Egypt (British era)|סיני בשליטת מצרים (התקופה הבריטית)|سيناء تحت حكم مصر (الحقبة البريطانية)
 Israel holds Sinai|סיני בידי ישראל|سيناء في يد إسرائيل
 Kadesh in the Torah|קדש בתורה|قادش في التوراة
-Reqem|רקם|رقم
-Moses' spring|מעיינו של משה|عين موسى
+Reqem|רקם|رَقِم
+Moses' spring|מעיין משה|عين موسى
 Early mining|כרייה קדומה|تعدين مبكر
 Egyptian mines|מכרות מצריים|مناجم مصرية
 Iron Age copper industry|תעשיית הנחושת בתקופת הברזל|صناعة النحاس في العصر الحديدي
@@ -1156,18 +1156,18 @@ Timna Park|פארק תמנע|متنزه تمنع
 Late Roman and Byzantine|התקופות הרומית המאוחרת והביזנטית|العصران الروماني المتأخر والبيزنطي
 Village of Sussia, then ruins|הכפר סוסיא, ואחריו חורבות|قرية سوسيا، ثم أطلال
 Early Roman|התקופה הרומית הקדומה|العصر الروماني المبكر
-First Revolt|המרד הגדול|الثورة الأولى
+First Revolt|המרד הראשון|الثورة الأولى
 Bar Kokhba revolt|מרד בר כוכבא|ثورة بار كوخبا
 Iron Age fort|מצודה מתקופת הברזל|حصن من العصر الحديدي
 Iron Age village|כפר מתקופת הברזל|قرية من العصر الحديدي
 Hellenistic and Hasmonean|התקופות ההלניסטית והחשמונאית|العصران الهلنستي والحشموني
-No known town|לא ידועה עיר|لا تُعرف مدينة
+No known town|לא ידוע על עיר כאן|لا تُعرف بلدة هنا
 Bedouin lands|אדמות בדואים|أراضي البدو
 War of 1948|מלחמת 1948|حرب 1948
-ʿAzāzma expelled to Sinai|עזאזמה מגורשים לסיני|طرد العزازمة إلى سيناء
+ʿAzāzma expelled to Sinai|גירוש העזאזמה לסיני|طرد العزازمة إلى سيناء
 Kibbutz and Ben-Gurion|הקיבוץ ובן־גוריון|الكيبوتس وبن غوريون
 Ottoman Druze village|כפר דרוזי עות׳מאני|قرية درزية عثمانية
-Arab government and French Mandate|ממשלה ערבית והמנדט הצרפתי|الحكومة العربية والانتداب الفرنسي
+Arab government and French Mandate|הממשלה הערבית והמנדט הצרפתי|الحكومة العربية والانتداب الفرنسي
 Egyptian Sinai|סיני המצרית|سيناء المصرية
 Israeli occupation|כיבוש ישראלי|الاحتلال الإسرائيلي
 Egypt again|שוב מצרים|مصر من جديد
@@ -1175,10 +1175,10 @@ Suez War|מלחמת סואץ|حرب السويس
 UN force|כוח האו״ם|قوة الأمم المتحدة
 Egyptian resort city|עיר נופש מצרית|مدينة سياحية مصرية
 Border fortress of Judah|מבצר גבול של יהודה|حصن حدودي ليهوذا
-Gedaliah's Mizpah|המצפה של גדליהו|مصفاة جدليا
+Gedaliah's Mizpah|המצפה של גדליהו|المِصفاة في عهد جدليا
 Smaller settlement, then ruin|יישוב קטן יותר, ואחריו חורבה|تجمّع أصغر، ثم خربة
 Iron Age settlement|יישוב מתקופת הברזל|موقع سكن من العصر الحديدي
-Stamped jars after 586|קנקנים טבועים אחרי 586|جرار مختومة بعد 586
+Stamped jars after 586|קנקנים עם טביעות חותם אחרי 586|جرار مختومة بعد 586
 Persian and Hellenistic village|כפר מהתקופות הפרסית וההלניסטית|قرية من العصرين الفارسي والهلنستي
 Brief use, then resettlement|שימוש קצר, ואחריו יישוב מחדש|استعمال قصير، ثم عودة السكن
 Monastery of Samuel|מנזר שמואל|دير صموئيل
@@ -1190,7 +1190,7 @@ Road camp|מחנה סוללי כבישים|معسكر عمال الطرق
 Town|עיירה|بلدة
 Hasmonean seat|מושב החשמונאים|مقرّ الحشمونيين
 Iron Age town|עיר מתקופת הברזל|بلدة من العصر الحديدي
-Little known|מעט ידוע|لا يُعرف إلا القليل
+Little known|הידוע מועט|لا يُعرف إلا القليل
 Assyrian, Babylonian and Persian|התקופות האשורית, הבבלית והפרסית|العصور الآشوري والبابلي والفارسي
 Caliphs and Crusaders|ח׳ליפים וצלבנים|الخلفاء والصليبيون
 Mamluk and Ottoman villages|כפרים מהתקופות הממלוכית והעות׳מאנית|قرى مملوكية وعثمانية
@@ -1210,26 +1210,26 @@ Village of Zammarin|הכפר זמארין|قرية زمّارين
 Rothschild's colony|מושבתו של רוטשילד|مستعمرة روتشيلد
 NILI|ניל״י|نيلي
 First colony|המושבה הראשונה|المستعمرة الأولى
-Refounded|ייסוד מחדש|تأسيس جديد
+Refounded|ייסוד מחדש|إعادة التأسيس
 War and Ottoman front|המלחמה והחזית העות׳מאנית|الحرب والجبهة العثمانية
 Canaanite town|עיר כנענית|بلدة كنعانية
 Small settlement|יישוב קטן|تجمّع صغير
 Byzantine monastery|מנזר ביזנטי|دير بيزنطي
 ʿAyn Shams and the villages|עין שמס והכפרים|عين شمس والقرى
 Second Temple settlement|יישוב מימי הבית השני|موقع سكن من زمن الهيكل الثاني
-After the destruction|אחרי החורבן|بعد التدمير
-War, under the Iraqi army|מלחמה, תחת הצבא העיראקי|الحرب، تحت الجيش العراقي
-Israel; the line opens|ישראל; הקו נפתח|إسرائيل؛ وفتح الخط
+After the destruction|אחרי חורבן היישוב|بعد التدمير
+War, under the Iraqi army|מלחמה, בשליטת הצבא העיראקי|الحرب، تحت سيطرة الجيش العراقي
+Israel; the line opens|ישראל; הקו נפתח|إسرائيل؛ انفتاح الخط
 The barrier|מכשול ההפרדה|الحاجز الفاصل
 al-Mutilla (Druze village)|אל־מוטלה (כפר דרוזי)|المطلة (قرية درزية)
-Moshava|מושבה|موشافا (مستعمرة زراعية)
+Moshava|מושבה|موشافا
 2023 evacuation|הפינוי של 2023|إجلاء 2023
-After the return|אחרי השיבה|بعد العودة
+After the return|אחרי החזרה|بعد العودة
 People of the marshes|אנשי הביצות|أهل المستنقعات
 Tarshiha in Israel|תרשיחא בישראל|ترشيحا في إسرائيل
 Maʿalot founded|ייסוד מעלות|تأسيس معالوت
-One town|עיר אחת|بلدة واحدة
-Marshes of al-Khuḍayra|ביצות אל־ח׳דיירה|مستنقعات الخضيرة
+One town|יישוב אחד|بلدة واحدة
+Marshes of al-Khuḍayra|ביצות אל־ח׳ודיירה|مستنقعات الخضيرة
 Israeli city|עיר ישראלית|مدينة إسرائيلية
 Byzantine village|כפר ביזנטי|قرية بيزنطية
 British, before the kibbutz|השלטון הבריטי, לפני הקיבוץ|الحكم البريطاني، قبل الكيبوتس
