@@ -8,7 +8,8 @@
 // Gate (Zev, 14 Dec 2026): nothing goes in here before it has passed the Gemini cross-check
 // (project files, translation-check/PROCESS.md).
 const fs = require("fs"), path = require("path"), D = __dirname;
-const rows = f => fs.readFileSync(path.join(D, f), "utf8").split("\n").filter(l => l && !l.startsWith("#")).map(l => {
+// A held file may be missing here: on the live site only checked texts are kept.
+const rows = f => !fs.existsSync(path.join(D, f)) ? [] : fs.readFileSync(path.join(D, f), "utf8").split("\n").filter(l => l && !l.startsWith("#")).map(l => {
   const p = l.split("|"); if (p.length !== 3) throw new Error(f + ": not three parts: " + l.slice(0, 80)); return p.map(x => x.replace(/¦/g, "|")); });
 // HOLD: translated, but not yet through both Gemini passes, so not built (ATLAS_HOLD=0 builds them too, for a local look).
 const CONTENT = ["terms.txt", "names.txt", "eras.txt", "removals.txt", "stops.txt", "rulers.txt", "places.txt", "areas.txt", "areanotes.txt", "debates.txt", "mapquotes.txt", "blurbs.txt", "citynames.txt", "geo.txt", "pages.txt", "peoples.txt", "anchors.txt", "anchorquotes.txt", "anchormore.txt", "anchoralt.txt", "anchorwhere.txt", "anchoralsowhere.txt", "anchorsmall.txt", "anchorenquotes.txt", "mapenquotes.txt", "late.txt", "uinew.txt"];
