@@ -1191,7 +1191,7 @@ Scientific evidence|ראיה מדעית|دليل علمي
 Later tradition · used only as an end-point|מסורת מאוחרת · משמשת רק כנקודת סוף|تقليد متأخر · يُستعمل نقطةَ نهاية فقط
 Removal stop|תחנת הרחקה|محطة إبعاد
 Open on the main map →|לפתוח במפה הראשית ←|افتحوا على الخريطة الرئيسية ←
-Point at a mark on the line to read the event.|הצביעו על סימן בקו כדי לקרוא על האירוע.|أشيروا إلى علامة على الخط لقراءة الحدث.
+Point at a mark on the line to read the event.|העבירו את הסמן אל סימן בקו כדי לקרוא על האירוע.|مرّروا المؤشر فوق علامة على الخط للاطلاع على الحدث.
 Their own name:|שמם לעצמם:|اسمهم لأنفسهم:
 What others called them:|כיצד קראו להם אחרים:|ما سمّاهم به الآخرون:
 used by|בשימוש אצל|استعمله:
