@@ -1340,6 +1340,7 @@ window.PEOPLES_NEXT = [
   { name:"African Muslims of Jerusalem", era:"Ottoman → today", hint:"A community beside the Haram. To research." },
   { name:"Ahmadiyya", era:"1920s → today", hint:"The community of Kababir on the Carmel. To research." },
   { name:"Christian churches", era:"Late antiquity → today", hint:"Copts, Ethiopians, Maronites, Syriac Christians. Religious communities cut across peoples, so how they are shown waits for the two-level design." },
+  { name:"Beth-El community", era:"1963 → today", hint:"German Protestant Christians who came with Emma Berger from the Stuttgart area in 1963 and settled at Zikhron Yaʿakov. A magazine report gives about 900 members in Israel, at Zikhron Yaʿakov, Binyamina, Magen Shaul, the Golan and Haifa; to check at better sources." },
   { name:"Yemenite Jews", era:"1880s → today", hint:"Arrivals from the 1880s and the airlift of 1949–50. A group within the Jews, to be shown at the finer level of the two-level design." },
   { name:"Jews from the former Soviet Union", era:"1970s → today", hint:"The large immigration of the 1970s and after 1989, including family members who are not Jewish by religious law. Numbers and how people name themselves to research." },
   { name:"Ethiopian Jews (Beta Israel)", era:"1980s → today", hint:"The airlifts of 1984 and 1991 and later arrivals. Their own name and others' names for them to research." },
