@@ -360,7 +360,7 @@ Amalekites, on this page|עמלקים, בדף זה|العمالقة، في هذ�
 Main map: Timna|המפה הראשית: תמנע|الخريطة الرئيسية: تمنع
 Names page: Philistia → Palaistinē → Palestine|דף השמות: פלשת ← Palaistinē ← פלשתינה|صفحة الأسماء: فلستيا ← Palaistinē ← فلسطين
 Main map: Ashkelon, 604 BCE|המפה הראשית: אשקלון, 604 לפנה״ס|الخريطة الرئيسية: عسقلان، 604 ق.م
-Main map: John Hyrcanus conquers Idumea (removal stop)|המפה הראשית: יוחנן הורקנוס כובש את אדומיאה (תחנת הרחקה)|الخريطة الرئيسية: يوحنا هركانوس يفتح إدوميا (محطة إبعاد)
+Main map: John Hyrcanus conquers Idumea (removal stop)|המפה הראשית: יוחנן הורקנוס כובש את אדומיאה (תחנת הרחקה)|الخريطة الرئيسية: يوحنا هركانوس يستولي على إدوميا (محطة إبعاد)
 Main map: Moab in the Iron Age|המפה הראשית: מואב בתקופת הברזל|الخريطة الرئيسية: مؤاب في العصر الحديدي
 Main map: Ammon in the Iron Age|המפה הראשית: עמון בתקופת הברזל|الخريطة الرئيسية: عمّون في العصر الحديدي
 Main map: the Persian period (the Phoenician coast)|המפה הראשית: התקופה הפרסית (החוף הפיניקי)|الخريطة الرئيسية: العصر الفارسي (الساحل الفينيقي)
@@ -700,7 +700,7 @@ Papyrus Anastasi VI: Edomite herders let into Egypt's delta with their flocks.|�
 Adad-nirari III lists Edom (Udumu) among the western lands.|אדד־ניררי השלישי מונה את אדום (Udumu) בין ארצות המערב.|يعدّد أدد نيراري الثالث أدوم (Udumu) بين بلاد الغرب.
 Nabonidus campaigns in Edom (c. 552 BCE). Edom east of the Arava passes to Arab tribes.|נבונאיד עורך מסע באדום (בערך 552 לפנה״ס). אדום שממזרח לערבה עוברת לידי שבטים ערביים.|نبونيد يشنّ حملة في أدوم (نحو 552 ق.م). وتنتقل أدوم شرق وادي عربة إلى قبائل عربية.
 Diodorus: Idumea is a province reaching the Dead Sea.|דיודורוס: אדומיאה היא פרובינציה המגיעה אל ים המלח.|ديودوروس: إدوميا ولاية تصل إلى البحر الميت.
-Main-map removal stop “John Hyrcanus conquers Idumea” (c. 112 BCE): stay as Jews, or go.|תחנת ההרחקה במפה הראשית ״יוחנן הורקנוס כובש את אדומיאה״ (בערך 112 לפנה״ס): להישאר כיהודים, או ללכת.|محطة الإبعاد على الخريطة الرئيسية «يوحنا هركانوس يفتح إدوميا» (نحو 112 ق.م): البقاء يهودًا، أو الرحيل.
+Main-map removal stop “John Hyrcanus conquers Idumea” (c. 112 BCE): stay as Jews, or go.|תחנת ההרחקה במפה הראשית ״יוחנן הורקנוס כובש את אדומיאה״ (בערך 112 לפנה״ס): להישאר כיהודים, או ללכת.|محطة الإبعاد على الخريطة الرئيسية «يوحنا هركانوس يستولي على إدوميا» (نحو 112 ق.م): البقاء يهودًا، أو الرحيل.
 His rival calls him “a half Jew” (Antiquities 14.403).|יריבו קורא לו ״חצי יהודי״ (קדמוניות 14.403).|خصمه يسمّيه «نصف يهودي» (العاديات 14.403).
 Idumeans fight for Jerusalem (War 4, ch. 4.2); Vespasian kills, enslaves and drives out the people of Betaris and Caphartobas (War 4, ch. 8.1).|האדומיאים נלחמים למען ירושלים (מלחמה 4, פרק 4.2); אספסיאנוס הורג, משעבד ומגרש את אנשי בית גוברין (Betaris) וכפר טוב (Caphartobas) (מלחמה 4, פרק 8.1).|يقاتل الإدوميون من أجل أورشليم (الحرب 4، الفصل 4.2)؛ ويقتل فسباسيان أهل بيتاريس وكفرطوبا ويستعبدهم ويطردهم (الحرب 4، الفصل 8.1).
 Not a people who came from elsewhere in our sources. A kingdom of Moab appears in the 9th century BCE, in its own king's inscription and in the Bible; earlier Egyptian mentions are still to check. Settled villages spread across the plateau in the Iron Age.|לא עם שבא ממקום אחר לפי מקורותינו. ממלכת מואב מופיעה במאה ה־9 לפנה״ס, בכתובת של מלכה עצמו ובמקרא; אזכורים מצריים קדומים יותר עדיין טעונים בדיקה. כפרי קבע מתפשטים ברמה בתקופת הברזל.|ليسوا شعبًا جاء من مكان آخر بحسب مصادرنا. تظهر مملكة مؤاب في القرن التاسع ق.م، في نقش ملكها نفسه وفي الكتاب المقدس العبري؛ ويبقى التحقق من ذكر مصري أقدم. وانتشرت القرى المستقرة في الهضبة في العصر الحديدي.
