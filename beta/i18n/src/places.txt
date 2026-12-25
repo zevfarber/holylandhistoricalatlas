@@ -145,7 +145,7 @@ Kefar Othnai (site)|כפר עותנאי (האתר)|كفر عوتناي (المو
 Legio: Roman legionary camp|לגיו: מחנה הלגיון הרומי|ليجيو: معسكر الفيلق الروماني
 Legio camp (ruin)|מחנה לגיו (חורבה)|معسكر ليجيو (خربة)
 Legio (al-Lajjūn)|לגיו (אל־לג׳ון)|ليجيو (اللجون)
-al-Lajjūn (depopulated)|אל־לג׳ון (התרוקן מתושביו)|اللجون (خلا من أهله)
+al-Lajjūn (depopulated)|אל־לג׳ון (התרוקן מתושביו)|اللجون (أُفرغت من أهلها)
 al-Lajjūn (site) / kibbutz Megiddo nearby|אל־לג׳ון (האתר) / הקיבוץ מגידו בסמוך|اللجون (الموقع) / كيبوتس مجدو قربها
 # kiryat-shmona
 al-Khāliṣa (Khalsah)|אל־ח׳אלצה (ח׳לסה)|الخالصة (خلصة)
@@ -555,8 +555,8 @@ Tell el-Qudeirat (ruin) — Kadesh-barnea?|תל אל־קודיראת (חורבה
 # timna
 Hathor shrine at the pillars|מקדש חתחור ליד העמודים|معبد حتحور عند الأعمدة
 The pillars and the shrine (ruin)|העמודים והמקדש (חורבה)|الأعمدة والمعبد (خربة)
-‘Slaves' Hill’ smelting camp|מחנה ההתכה ״גבעת העבדים״|معسكر الصهر «تل العبيد»
-‘Slaves' Hill’ (ruin)|״גבעת העבדים״ (חורבה)|«تل العبيد» (خربة)
+‘Slaves' Hill’ smelting camp|מחנה ההתכה ״גבעת העבדים״|معسكر الصهر «تلة العبيد»
+‘Slaves' Hill’ (ruin)|״גבעת העבדים״ (חורבה)|«تلة العبيد» (خربة)
 Site 30 smelting camp|מחנה ההתכה באתר 30|معسكر الصهر في الموقع 30
 Site 30 (ruin)|אתר 30 (חורבה)|الموقع 30 (خربة)
 Early mines|מכרות קדומים|مناجم قديمة
