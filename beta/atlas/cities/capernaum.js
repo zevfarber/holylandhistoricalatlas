@@ -1,16 +1,17 @@
 // Capernaum / Kfar Nahum / Talḥum: fishing village on the Sea of Galilee, Jesus' base in the Gospels, with the white limestone
 // synagogue and the octagonal church over the "house of Peter"; abandoned from the 11th century; Franciscan and Greek Orthodox
-// holdings. Started 23 Dec 2026 (first lean pass, city pipeline, round 1). No removal stop known: brief capernaum asks (incl.
-// 1948 and any Bedouin around the ruins). Positions approximate. No quotes from memory.
+// holdings. Started 23 Dec 2026 (first lean pass, city pipeline, round 1). 24 Dec: "1948" bare frame added for al-Tabigha (whose
+// 1945 lands took in Tell Hum), after Claude's research. Positions approximate. No quotes from memory.
 (function(){
 
 const STOPS = [
   {name:"Fishing village", from:-150, to:324, ruler:"The Hasmoneans, Herod Antipas, then Rome", tint:"#d2c4a8", note:"A village of basalt houses on the lake shore, founded in the Hasmonean period (excavations, to anchor). The Gospels make it Jesus' base in Galilee (Mark 1:21; Matthew 4:13). Josephus is carried to ‘Kepharnokos’ after a fall (to anchor)."},
-  {name:"Synagogue and church", from:324, to:640, ruler:"The Byzantine Empire", tint:"#d2c4a8", note:"A white limestone synagogue rises over older basalt walls, dated by its excavators to the 4th–5th century (to anchor; the date is debated). Nearby an octagonal church is built over a house venerated as Peter's; the pilgrim Egeria describes it (to anchor). Jews and Christians live in the village side by side."},
+  {name:"Synagogue and church", from:324, to:640, ruler:"The Byzantine Empire", tint:"#d2c4a8", note:"A white limestone synagogue rises over older basalt walls, dated by its Franciscan excavators, Virgilio Corbo and Stanislao Loffreda, to the late 4th or early 5th century from thousands of coins under its floor; Israeli scholars, Michael Avi-Yonah among them, held it to be of the late 2nd or 3rd century, like the other Galilean synagogues of its style. Nearby an octagonal church is built over a house venerated as Peter's; the pilgrim Egeria describes it (to anchor). Jews and Christians live in the village side by side."},
   {name:"Early Islamic", from:640, to:1100, ruler:"The caliphates", tint:"#cdb8a2", note:"The village goes on and spreads east, until it is abandoned around the 11th century (excavations, to anchor)."},
   {name:"Ruin of Talḥum", from:1100, to:1894, ruler:"The Crusaders, Ayyubids, Mamluks, then the Ottoman Empire", tint:"#cdb8a2", note:"The site is a ruin, Tell Ḥum or Talḥum; Edward Robinson and Charles Wilson look for Capernaum here in the 19th century (to anchor)."},
   {name:"Franciscans and Orthodox", from:1894, to:1948, ruler:"The Ottoman Empire, then the British Mandate", tint:"#d8b4b4", note:"The Franciscan Custody buys the western part in 1894 and excavates and restores the synagogue; the Greek Orthodox Church holds the eastern part, with its church of the Twelve Apostles (to anchor)."},
-  {name:"Israel", from:1948, to:2026, ruler:"Israel", tint:"#b4c6e0", note:"Excavations go on (Corbo and Loffreda from 1968; Tzaferis in the Orthodox part); a modern church over the house of Peter opens in 1990 (to anchor). Pilgrims come from all over the world. Popular culture and memory (to anchor)."}
+  {name:"1948", from:1948, to:1949, exact:true, ruler:"War, then Israel", tint:"#d6c2a0", note:"In 1948 the Arab people of al-Tabigha, whose village lands in 1945 took in Tell Hum, leave or are driven out. Accounts differ; each side's own words are being gathered."},
+  {name:"Israel", from:1949, to:2026, exactFrom:true, ruler:"Israel", tint:"#b4c6e0", note:"Excavations go on (Corbo and Loffreda from 1968; Tzaferis in the Orthodox part); a modern church over the house of Peter opens in 1990 (to anchor). Pilgrims come from all over the world. Popular culture and memory (to anchor)."}
 ];
 
 function perPeriod(from, to, f){
@@ -25,10 +26,13 @@ function perPeriod(from, to, f){
 
 const PERIOD_ANCHORS = STOPS.map(() => null);
 
+PERIOD_ANCHORS[1] = {"site": "synagogue", "status": "draft", "claim": "How each side of the dating debate argued, as summarised in Biblical Archaeology Review in 1983. The excavators' own reports (Corbo 1975; Loffreda) are still to quote.", "quote": "The Italians rely primarily on a hoard of more than 10,000 bronze coins they found under the pavement of the present synagogue building.", "where": "J. F. Strange and H. Shanks, ‘Synagogue Where Jesus Preached Found at Capernaum’, Biblical Archaeology Review 9.6 (1983), reprint at biblosfoundation.org.", "also": [{"quote": "The Israelis, on the other hand, emphasize the artistic and stylistic parallels to the Capernaum building that clearly point to the end of the second or third century for its construction.", "where": "Same article."}], "more": ["The Israeli side also argued that so richly decorated a synagogue was unlikely to be allowed beside a 4th-century church, and suggested the floor was relaid later (same article). Corbo and Loffreda later found basalt walls beneath, which they took for the 1st-century synagogue."]};
+PERIOD_ANCHORS[4] = {"site": "synagogue", "status": "draft", "claim": "British Mandate figures for 1945: Tell Hum lay in the lands of the Arab village of al-Tabigha.", "quote": "Tabigha, Et (includes Tell el Hum and Khan el Minya) … 330 [Arabs] … 5,389 [dunams in all]", "where": "Government of Palestine, Village Statistics 1945, Tiberias sub-district, p. 73 (reprint in S. Hadawi, Village Statistics 1945, PLO Research Center 1970; read from its text layer, where the name is garbled as ‘Tell el Huntd’)."};
+
 const SITES = [
-  {id:"synagogue", at:[35.5750, 32.8811], side:"right", phases:[
-    ...perPeriod(-150, 1100, {name:"Capernaum", state:"active", blurb:"The village, its synagogue and the house of Peter. Position approximate.", known:"consensus", basis:"Excavations (to cite)."}),
-    ...perPeriod(1100, 2027, {name:"Capernaum (Talḥum)", state:"ruin", blurb:"The excavated village. Position approximate.", known:"consensus", basis:"To cite."})
+  {id:"synagogue", at:[35.5754, 32.8810], side:"right", phases:[
+    ...perPeriod(-150, 1100, {name:"Capernaum", state:"active", blurb:"The village, its synagogue and the house of Peter. Position: the synagogue, OpenStreetMap (the house of Peter is about 60 m south).", known:"consensus", basis:"Excavations (to cite)."}),
+    ...perPeriod(1100, 2027, {name:"Capernaum (Talḥum)", state:"ruin", blurb:"The excavated village. Position: the synagogue, OpenStreetMap.", known:"consensus", basis:"To cite."})
   ]}
 ];
 

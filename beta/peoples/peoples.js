@@ -177,7 +177,7 @@ window.PEOPLES = [
   todo:["Where the Israelites came from: quote each view in its holders' own words.","An inscription of their own using “Israel”: keep looking.","Population estimates for Israel and Judah (Broshi and Finkelstein 1992): read and cite.","The split into two kingdoms (c. 930 BCE in the Bible's chronology): what outside evidence there is for when Judah stands on its own.","Egyptian wording of the Merneptah line."] },
 
 /* ======================================================================= */
-{ id:"jews", name:"Judeans → Jews", era:"Iron Age → today", color:"#2f5597", from:{id:"israelites", y:-900},
+{ id:"jews", name:"Judeans → Jews", era:"Iron Age → today", color:"#2f5597", from:{id:"israelites", y:-900}, splits:[{id:"karaites", y:850}],
   lede:"One people under a name that changes its meaning. First the people of the kingdom of Judah; then, under Persia, Greece and Rome, the Yehudim or Ioudaioi, “Judeans”, at home and abroad; and, by stages, “Jews”: a people known by its law and worship wherever it lives, no longer by a homeland district. The change is like Edomites becoming Idumeans: the same people, a new name in new mouths. Where to put the turn is argued. The default here is the editor's: fuzzily after the Bar Kokhba revolt (135 CE), when Judea itself was emptied of them and even its name was changed. Among themselves they kept the older name too: Israel. They are still here.",
   domain:[-1000, 2030],
   presence:[[-950,0],[-850,0.55],[-701,0.9],[-586,0.55],[-450,0.65],[-160,0.9],[1,1],[70,0.85],[135,0.6],[400,0.5],[640,0.4],[1100,0.25],[1800,0.28],[1882,0.4],[1948,0.9],[2026,1]],
@@ -310,6 +310,51 @@ window.PEOPLES = [
   ],
   related:[{ t:"Main map: Samaria falls, c. 720 BCE", href:"../merged/#dep720" },{ t:"Main map: Nablus", href:"../merged/#nablus" },{ t:"Israelites, on this page", href:"#israelites" }],
   todo:["The Samaritans' own account of their origin, from their chronicles, in their own words.","Knoppers (2013) and Levin (2013): read and quote; what excavations on Mount Gerizim show about when the holy place was built.","“Shamerim”: an anchor for the name.","The centuries after 529: conversion, taxation, emigration; dated evidence for the decline.","Today's numbers, from the community's own count."] },
+
+/* ======================================================================= */
+{ id:"karaites", name:"Karaites", era:"Early Islamic → today", color:"#3f6fb5", from:{id:"jews", y:850},
+  lede:"Jews who hold to the written Bible and do not accept the rabbis' oral law, the Talmud, as binding. The movement took shape in Iraq and Persia in the 8th and 9th centuries and soon had a centre in Jerusalem, whose members called themselves mourners for Zion. Karaites and Rabbanites have argued for a thousand years over which of them keeps the true tradition, and at times over whether they may marry one another; on this page the Karaites are a branch of the Jews, as both sides' own claim to be Israel implies. This is a first frame.",
+  domain:[700, 2030],
+  presence:[[780,0],[880,0.4],[1000,0.75],[1099,0.3],[1300,0.2],[1800,0.12],[1948,0.12],[1960,0.5],[2026,0.5]],
+  phases:[{from:850, to:1099, label:"The Jerusalem centre"},{from:1099, to:1948, label:"A small community"},{from:1948, to:2030, label:"Arrivals from Egypt"}],
+  ending:{ type:"here", label:"Still here; the largest Karaite community in the world" },
+  q:{
+    came:{ status:"anchor",
+      text:"Karaite tradition and the older scholarship begin with Anan ben David in Iraq, who died, by the Jewish Encyclopedia's reckoning, “between 780 and 800”; scholars today tend to see Karaism proper forming in the century after him, out of several groups. Followers settled in Jerusalem in the 9th century. In modern times the community in the land was tiny until the Karaites of Egypt came, most of them in the years after 1948; that last point is general knowledge here, still to anchor.",
+      anchors:[
+        { orig:"“were finally obliged to emigrate to Jerusalem”", trans:"Of Anan's followers, who there became “mourners for Zion”.", where:"K. Kohler and A. de Harkavy, “Karaites and Karaism”, Jewish Encyclopedia (1906): a Rabbanite-edited reference work of its time, not a Karaite source", kind:"science" }
+      ] },
+    names:{
+      own:{ status:"anchor", text:"Baʿale Miqra or Bene Miqra, “people of Scripture”; Qaraʾim, from miqra, Scripture. The Jerusalem circle of the 9th to 11th centuries: Avele Tsiyon, mourners for Zion. Karaite texts using these names are still to quote in Hebrew.",
+        anchors:[
+          { orig:"“Ba'ale Miḳra”", trans:"The term “first used by Benjamin al-Nahawendi” (9th century), at the end of one of his books; the encyclopedia renders Karaites as “Followers of the Bible”.", where:"Jewish Encyclopedia (1906), “Karaites and Karaism”", kind:"science" }
+        ] },
+      others:[
+        { n:"Karaites", orig:"קָרָאִים", by:"general usage; also their own", status:"consensus" },
+        { n:"Rabbanites, for the other side", orig:"רַבָּנִים", by:"the Karaites' name for Jews who follow the rabbis", status:"consensus" }
+      ] },
+    where:{ status:"general", text:"Jerusalem, in the 9th to 11th centuries and again in a small way later; Ramla in the early Islamic period. Today chiefly Ramla, Ashdod and other towns of the centre and south. Each of these is still to anchor; the map marks the places only." },
+    population:[
+      { y:1906, label:"c. 1906, world", value:"“about 10,000 in Russia and about 2,000 in other countries”", status:"estimate", how:"An encyclopedia's estimate for the whole world, not for this land.", source:"Jewish Encyclopedia (1906), “Karaites and Karaism”" },
+      { y:2025, label:"Today, Israel", value:"Tens of thousands, by common estimate", status:"general", how:"Estimates in the press run from about 25,000 to 40,000; no official count has been found.", source:"To anchor" }
+    ],
+    ending:{ status:"general", text:"Still here. In Israel Karaites are Jews under the Law of Return and run their own religious courts; how the state and the rabbinate have each defined their standing, and what Karaites say of it, are still to quote.", anchors:[],
+      views:[
+        { who:"One way of seeing it: a branch of the Jews (this page's default)", says:"Karaites have always called themselves Israel and Jews, and their quarrel with the Rabbanites is over how to read the same Torah.", status:"consensus" },
+        { who:"Other ways", says:"Rabbinic authorities have at times ruled against marriage with Karaites; and in the Russian empire the Karaites of Crimea and Lithuania sought, and won, a legal standing apart from Jews. Those communities are outside this land; their words are still to quote.", status:"to quote" }
+      ] }
+  },
+  events:[
+    { y:790, label:"Anan ben David dies, in Iraq", kind:"outside", status:"anchor", text:"“Between 780 and 800” (Jewish Encyclopedia, 1906). Outside the land." },
+    { y:880, label:"Mourners for Zion settle in Jerusalem", kind:"arrive", map:"jerusalem", status:"consensus", text:"9th century. The dated Karaite sources (Daniel al-Qumisi and others) are still to quote." },
+    { y:1099, label:"The Jerusalem community ends with the Crusader conquest", kind:"removal", map:"jerusalem", status:"consensus", text:"The city's Jews, Karaites among them, are killed, captured or flee: see Jerusalem's 1099 stop. Evidence for the Karaites in particular (the Geniza letters on ransomed captives) is still to quote." },
+    { y:1950, label:"The Karaites of Egypt arrive", kind:"arrive", status:"general", text:"General knowledge, anchor to come: years, numbers, where they settled." }
+  ],
+  places:[
+    { label:"Today", y:2020, status:"general", note:"Places commonly named. Marks, not counts.", areas:[], towns:[["Ramla",[34.866,31.929]],["Ashdod",[34.65,31.8]],["Jerusalem: old Karaite synagogue",[35.2325,31.775]]] }
+  ],
+  related:[{href:"#jews", t:"Judeans → Jews"},{href:"../merged/#jerusalem", t:"Jerusalem on the map"},{href:"../merged/#ramla", t:"Ramla on the map"}],
+  todo:["Karaite sources in their own words: Daniel al-Qumisi's call to settle in Jerusalem; Salmon ben Yeruham; Sahl ben Matsliah.","What scholars now say about Anan and the beginnings (e.g. M. Gil, F. Astren, M. Polliack): quote each.","1099 and the Geniza letters.","The Jerusalem synagogue and community from the Middle Ages to 1948.","The move from Egypt: years and numbers. Today's numbers from the community.","Standing in Israeli law and in rabbinic rulings, each in its own words."] },
 
 /* ======================================================================= */
 { id:"amalekites", name:"Amalekites", era:"In the Bible", color:"#8c7b6b", basis:"bible",
@@ -1083,6 +1128,104 @@ window.PEOPLES = [
   todo:["A research brief on the Druze is out; its report will be applied here.","When Druze first lived in the Galilee: the earliest dated record.","A Druze text for the community's own names.","The Upper Galilee villages, by date, from the Ottoman and British lists.","Whole-country figures: 1922, 1931, today.","How states have counted the Druze (as Arabs or apart), and what Druze have said about it, each in their own words.","1948: the Druze villages' own accounts."] },
 
 /* ======================================================================= */
+{ id:"maghrebis", name:"Maghrebis", era:"Medieval → 1967", color:"#b07a3a",
+  lede:"Muslims from North Africa (the Maghrib). In Jerusalem they lived for centuries in a quarter of their own beside the Western Wall, endowed for them by a pious foundation, the waqf of Abu Madyan; others came as soldiers of the Ottoman pashas in the 18th century, and others again after France took Algeria. In 1922 the British counted them among the country's Muslims and noted them separately in Jerusalem and in Galilee. This is a first frame.",
+  domain:[1100, 2030],
+  presence:[[1190,0],[1320,0.4],[1700,0.5],[1860,0.65],[1922,0.6],[1967,0.4],[1968,0.12],[2026,0.08]],
+  phases:[{from:1190, to:1967, label:"The Maghrebi quarter of Jerusalem"}],
+  ending:{ type:"expelled", label:"Jerusalem's quarter demolished in June 1967; elsewhere merged into the Arab population" },
+  q:{
+    came:{ status:"anchor",
+      text:"In three movements, as the British handbook of 1922 tells it: first to Jerusalem “from religious motives”, then as mercenary infantry of the pashas from the early 1700s, then after the French conquest of Algeria in the 19th century. The founding of the Jerusalem quarter itself, which later writers place under Saladin's son al-Afḍal in the 1190s and the waqf of Abu Madyan about 1320, is still to anchor from the endowment deeds.",
+      anchors:[
+        { orig:"“The influx of Moslems from North Africa into Syria and Palestine began in the early years of the eighteenth century, when the mercenary infantry of the pashas was composed in part of these people. Some had, indeed, been established in Jerusalem from religious motives from a yet earlier period; while others followed in the nineteenth century in consequence of the French conquest of Algeria.”", trans:"", where:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 36: the British administration's account" }
+      ] },
+    names:{
+      own:{ status:"consensus", text:"al-Maghāriba, “the westerners”: people of the Maghrib. A text of the Jerusalem community's own is still to quote." },
+      others:[
+        { n:"Magharbeh", orig:"المغاربة", by:"the British handbook of 1922, from the Arabic", status:"anchor", see:"the anchor under “When did they come?”" },
+        { n:"Moors; Moroccans; Mughrabis", orig:"", by:"European writers; hence “Moroccan Quarter”, “Mughrabi Gate”", status:"consensus" }
+      ] },
+    where:{ status:"anchor", text:"In Jerusalem, the low ground between the Western Wall and the Dung Gate. In Galilee, villages settled by Algerians in the 19th century, whose names and dates are still to anchor (the followers of ʿAbd al-Qādir have a waiting row of their own).",
+      anchors:[
+        { orig:"“There is a large and ancient settlement of Magharbeh in the low-lying part of the old city of Jerusalem, situated between the Wailing Wall of the Jews and the Dung Gate, also called the ‘Gate of the Magharbeh’; its inhabitants were established there by the charity of the Abu Madian waqf.”", trans:"", where:"The Handbook of Palestine (1922), p. 36" }
+      ] },
+    population:[
+      { y:1922, label:"1922", value:"Galilee: “estimated at 1,900”", status:"anchor", how:"The handbook's estimate; it gives no figure for Jerusalem.", source:"The Handbook of Palestine (1922), p. 36" },
+      { y:1967, label:"June 1967", value:"Some 650 people in about 135 houses (the Arab count)", status:"estimate", how:"The residents of the Jerusalem quarter when it was demolished, as counted on the Arab side; see Jerusalem's 1967 stop for each side's words.", source:"Jerusalem on the main map, 1967" }
+    ],
+    ending:{ status:"consensus", text:"The Jerusalem quarter was demolished on the night of 10–11 June 1967 and its residents removed. Israel called it a slum clearance with new housing for the residents; Jordan, an expulsion from waqf land. Each side's words are on Jerusalem's card. What became of the Maghrebis of Galilee, in 1948 and after, is still to gather.", anchors:[], views:[] }
+  },
+  events:[
+    { y:1320, label:"The waqf of Abu Madyan", kind:"event", status:"thin", text:"The endowment that housed Maghrebis by the Western Wall. Date and deed still to anchor." },
+    { y:1700, label:"Maghrebi soldiers of the pashas", kind:"arrive", status:"anchor", text:"Handbook of Palestine (1922): “the mercenary infantry of the pashas was composed in part of these people”." },
+    { y:1850, label:"Algerians after the French conquest", kind:"arrive", status:"anchor", text:"Handbook of Palestine (1922): others “followed in the nineteenth century in consequence of the French conquest of Algeria”." },
+    { y:1967, label:"The Mughrabi Quarter demolished", kind:"removal", map:"jerusalem", status:"consensus", text:"10–11 June 1967. A removal stop on Jerusalem's time line, with each side's account." }
+  ],
+  places:[
+    { label:"1922", y:1922, status:"anchor", note:"The quarter in Jerusalem; and Galilee, where the handbook counts 1,900 without naming the villages (faint, limits unknown).",
+      areas:[[[35.3,32.75],[35.6,32.72],[35.62,33.02],[35.32,33.05]]], faintAreas:[0],
+      towns:[["Jerusalem: Maghrebi quarter",[35.2345,31.7765]]] }
+  ],
+  related:[{href:"../merged/#jerusalem", t:"Jerusalem on the map"}],
+  todo:["The endowment deeds: al-Afḍal (1190s) and Abu Madyan (c. 1320).","The Algerian villages of Galilee: names, dates, numbers, and 1948.","The quarter's residents in 1967, in their own words; where they went.","A text in which the community names itself."] },
+
+/* ======================================================================= */
+{ id:"ghawarna", name:"Ghawarna", era:"Ottoman → today", color:"#3d7f8a",
+  lede:"“People of the Ghor”, the lowland: a name for Arab communities who lived in and by the marshes, in the Hula valley, the Jordan valley, and the Kabara swamps of the coast below the Carmel. The coastal group is the best known today: its village, Jisr az-Zarqa, beside Caesarea and Binyamina, was itself called ʿArab al-Ghawarna until the 1980s. Where its families came from is told in more than one way, and the village's own account differs from some of the scholars'. Both are given here, apart.",
+  domain:[1700, 2030],
+  presence:[[1750,0],[1830,0.35],[1880,0.6],[1925,0.7],[2026,0.75]],
+  phases:[{from:1830, to:1925, label:"The Kabara marshes"},{from:1925, to:2030, label:"Jisr az-Zarqa"}],
+  ending:{ type:"here", label:"Still here, at Jisr az-Zarqa" },
+  q:{
+    came:{ status:"theory",
+      text:"The village's own account: its heritage centre says the families “arrived in Jisr al-Zarqa from different places and at different periods”, some of them with Ibrahim Pasha's Egyptian campaign of the 1830s, the two largest (ʿAmmash and Jurban) from within the country and from east of the Jordan; and it says plainly that they did not come from Sudan. What researchers have written: a Bar-Ilan University thesis lists the clans much the same way, from the Jordan valley, Kafr Qaddum, al-ʿArish and the Hauran, and adds two families described as freed Black slaves from Sudan; the geographer D. Grossman writes that some descend from Sudanese brought as slaves to Bedouin tribes. So the scholarship reports a freed-slave origin for some families, not for the community as a whole, and the community's centre rejects it. We have not yet read the thesis or Grossman's page ourselves, nor found what evidence they rest on.",
+      anchors:[
+        { orig:"“These families did not come from Sudan; rather, their roots are diverse.”", trans:"", where:"Al-Jisrawi Heritage Center, Jisr az-Zarqa, “About Jisr az-Zarqa” (English page, read 25 Dec. 2026): the community's own account" },
+        { orig:"“black freedpersons”", trans:"Two of the village's families, said to be from Sudan; the other clans from the Jordan valley, Kafr Qaddum, al-ʿArish and the Hauran.", where:"A. Bar Cohen, master's thesis, Bar-Ilan University (2001), p. 74; and D. Grossman, Arab Demography and Early Jewish Settlement in Palestine (Hebrew, 2004), p. 159: both as cited in Wikipedia, “Jisr az-Zarqa”", check:"neither read by us yet; the phrase is Wikipedia's rendering", kind:"science" }
+      ] },
+    names:{
+      own:{ status:"anchor", text:"ʿArab al-Ghawarna, the village's name for itself until the 1980s, by its heritage centre's account. The anthropologists S. Khawalde and D. Rabinowitz, writing of the Ghawarna of Galilee, found something more complicated: a name some members play down, and a group some of them say never existed as one.",
+        anchors:[
+          { orig:"“Members of a low-status Arab group in Galilee, said to be of Bedouin origins”", trans:"The article's opening words. It goes on to say that some members play down the affiliation and some deny that the group ever existed.", where:"S. Khawalde and D. Rabinowitz, “Race from the Bottom of the Tribe That Never Was: Segmentary Narratives Amongst the Ghawarna of Galilee”, Journal of Anthropological Research 58/2 (2002), pp. 225–243, abstract", check:"abstract only; the article itself is still to read", kind:"science" }
+        ] },
+      others:[
+        { n:"Ghawarni; Ghawarneh", orig:"الغوارنة", by:"the British survey of the 1870s, of the people of the Zerka marshes; Arabic usage for people of the Ghor generally", status:"consensus" },
+        { n:"Marsh Arabs", orig:"", by:"recent scholarship (Sasson, Marom and Kharanbeh, Palestine Exploration Quarterly, 2025), as a “distinct socio-ecological group”", status:"to quote" }
+      ] },
+    where:{ status:"consensus", text:"On the coast: the Kabara marshes at the mouth of the Zarqa (Crocodile) river, and since the draining of the marshes in the 1920s the village of Jisr az-Zarqa on the shore. The Ghawarna of the Hula valley and of the Jordan valley carry the same name; whether they are one people with the coastal group or only share a name for lowlanders is one of the open questions. Shown faint." },
+    population:[
+      { y:1887, label:"c. 1887", value:"about 335", status:"consensus", how:"All Muslim.", source:"G. Schumacher (1888), p. 181, as cited in Wikipedia", check:"read the page itself" },
+      { y:1922, label:"1922", value:"348", status:"consensus", how:"The census row.", source:"J. B. Barron, Census of 1922, Table XI, p. 35, as cited in Wikipedia", check:"read the table itself" },
+      { y:1945, label:"1945", value:"620", status:"consensus", how:"Government estimate.", source:"Village Statistics 1945, p. 13, as cited in Wikipedia", check:"read the table itself" },
+      { y:2025, label:"Today", value:"Nothing entered yet", status:"none", how:"The town's population from the statistics office is still to enter.", source:"" }
+    ],
+    ending:{ status:"general", text:"Still here. Jisr az-Zarqa is today a town on the shore between Caesarea and Maʿagan Michael. Two things said about the community still need their evidence. One is how far other Arabs have treated the Ghawarna as lower in standing, and whether skin colour is part of that: the one study found so far calls the Galilee Ghawarna “a low-status Arab group” and has “race” in its title, but we have read only its abstract. The other is the town's present condition, which its own centre describes as the result of discrimination by the state. A third matter is malaria. The centre says the Ghawarna could live and work in the marshes because they had “a natural resistance to malaria”, which it ties to the sickle-cell trait. That the trait protects against malaria is established medicine, and a genetic study of 1990 found that the sickle-cell genes carried by Arab families in Israel are of African types. But that study names no village, and no study of Jisr az-Zarqa or the Ghawarna themselves has been found. An African type of the gene also does not by itself show descent from freed slaves: the same types are spread through Arab and Mediterranean populations.",
+      anchors:[
+        { orig:"“The Arab al-Ghawarna had a natural resistance to malaria”", trans:"", where:"Al-Jisrawi Heritage Center, “We were here before the Baron” (22 April 2026; English page, read 25 Dec. 2026): the community's own account" },
+        { orig:"“the most common African haplotype”", trans:"Of ten families in Israel carrying the sickle-cell gene, nine of them Arab “of various communities”, nine carried the Benin type and one a central African type. The authors conclude the gene came from Africa, “probably in two different regions”.", where:"D. Rund, N. Kornhendler, O. Shalev and A. Oppenheim, “The origin of sickle cell alleles in Israel”, Human Genetics (October 1990), pp. 521–524, abstract", check:"abstract only; no village is named in it", kind:"science" }
+      ], 
+      views:[
+        { who:"The community's heritage centre", says:"Families of diverse roots, here for centuries; not from Sudan. The draining of the marshes in the 1920s, when most of the land was lost, is its “first Nakba”, and 1948 the second.", status:"anchor" },
+        { who:"A. Bar Cohen (2001); D. Grossman (2004)", says:"Clans of several origins, among them some families descended from freed Sudanese slaves. Reported at second hand here.", status:"to quote" },
+        { who:"S. Khawalde and D. Rabinowitz (2002)", says:"On the Galilee Ghawarna: a group at the bottom of the local ranking, whose members deal with that by loosening or denying the tie. The full argument is still to read.", status:"to quote" }
+      ] }
+  },
+  events:[
+    { y:1835, label:"Families arrive with Ibrahim Pasha's campaign", kind:"arrive", status:"theory", text:"By the heritage centre's account, some families came then; others were here before." },
+    { y:1878, label:"The British survey finds them in the Zerka marshes", kind:"event", status:"consensus", text:"Conder and Kitchener, Survey of Western Palestine, Memoirs II (1882), p. 35. The wording is still to quote from the volume." },
+    { y:1924, label:"The Kabara marshes drained", kind:"event", status:"theory", text:"By the Palestine Jewish Colonization Association. The heritage centre says the community lost most of its land and calls this its “first Nakba”; the association's side and the dates are still to anchor." },
+    { y:1948, label:"The village stays", kind:"event", status:"theory", text:"M. Benvenisti, as cited: Jews of Zikhron Yaʿakov and Binyamina “prevented the dispersal of its population in 1948”. The heritage centre speaks of expulsion from land on which Maʿagan Michael was founded. Both are still to read and anchor before anything more is said." }
+  ],
+  places:[
+    { label:"Today", y:2020, status:"consensus", note:"Jisr az-Zarqa and the old Kabara marshes behind it. Faint: the Hula valley and the Jordan valley, where other communities carry the name Ghawarna.",
+      areas:[[[34.9,32.5],[34.96,32.5],[34.97,32.58],[34.91,32.58]], [[35.56,33.02],[35.66,33.02],[35.66,33.2],[35.56,33.2]], [[35.5,31.85],[35.6,31.85],[35.62,32.5],[35.52,32.5]]], faintAreas:[1,2],
+      towns:[["Jisr az-Zarqa",[34.912,32.538]]] }
+  ],
+  related:[{href:"../merged/#caesarea", t:"Caesarea on the map"},{href:"#arabs", t:"Arabs"},{href:"#bosnians", t:"Bosnians (their neighbours at Caesarea)"}],
+  todo:["Read Khawalde and Rabinowitz (2002) in full, for what it says on rank, “race” and colour.","Read Bar Cohen (2001), p. 74, and Grossman (2004), p. 159: what evidence the freed-slave origin rests on.","Sasson, Marom and Kharanbeh (2025) on the Marsh Arabs.","The Survey's wording (Memoirs II, p. 35), from the volume.","The draining of Kabara: the colonization association's records and the villagers' account, side by side.","1948: Benvenisti's page, the villagers' testimony, and the land of Maʿagan Michael.","Whether the Ghawarna of the coast, the Hula and the Jordan valley are one people or one name.","Residents' own words on how they are treated by other Arabs and by the state.","Sickle-cell trait: any screening figures for Jisr az-Zarqa (the northern Israel prenatal screening programme, IMAJ 2009, gives no village figures); malaria in the Kabara marshes from the colonization association's and the Mandate health records."] },
+
+/* ======================================================================= */
 { id:"circassians", name:"Circassians", era:"Modern", color:"#3f7a6a",
   lede:"Muslim refugees from the north-west Caucasus, driven out by Russia in the 1860s and resettled by the Ottoman government in 1878. Two villages remain in Israel, larger communities in Jordan; most Circassians of the Golan left in the 1967 war.",
   domain:[1850, 2026],
@@ -1119,6 +1262,8 @@ window.PEOPLES = [
         source:"Oliphant, The Land of Gilead (1880), p. 252", how:"An eyewitness count, at one place." },
       { y:1885, label:"1880s, Quneitra", value:"1,300 inhabitants, “principally Circassians”", status:"anchor",
         source:"Schumacher, The Jaulân (1888), p. 207", how:"Schumacher's count for the town, without soldiers and officials." },
+      { y:1921, label:"1922, Palestine", value:"“about 900 Circassians”", status:"anchor",
+        source:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 36", how:"The British administration's estimate; “a number have latterly been enrolled in the Gendarmerie”." },
       { y:1922, label:"1922, Palestine", value:"656 who spoke Circassian", status:"consensus",
         source:"Census of Palestine 1922 (J. B. Barron), as reported in secondary works", how:"A census count by language.", check:"read the census table itself" },
       { y:1945, label:"1945, Kafr Kama", value:"660", status:"consensus",
@@ -1163,7 +1308,161 @@ window.PEOPLES = [
     "Circassian accounts of leaving the Golan in 1967; add the Circassians by name to that stop.",
     "Jordan: published estimates range widely; collect them with their sources.",
     "Did the Golan settlements push out Bedouin on a scale that needs its own stop? (Schumacher, pp. 57–58, 69)."
-  ] }
+  ] },
+
+/* ======================================================================= */
+{ id:"bosnians", name:"Bosnians", era:"Late Ottoman", color:"#6b8e5a",
+  lede:"Muslim refugees from Bosnia and Herzegovina, who left after Austria occupied their country in 1878. The Ottoman government gave some of them the ruins of Caesarea, and from 1884 they built a village, Qisarya, inside the Crusader walls. It stood until 1948.",
+  domain:[1850, 2030],
+  presence:[[1884,0],[1890,0.6],[1922,0.7],[1945,0.6],[1948,0.1],[1960,0]],
+  phases:[{from:1884, to:1948, label:"Qisarya, in the ruins of Caesarea"}],
+  ending:{ type:"left", label:"Qisarya was emptied in 1948; the accounts are still being gathered" },
+  q:{
+    came:{ status:"anchor",
+      text:"In 1884. A visitor that September found the first families newly arrived, and a surveyor four years later counted forty-five families on a town plan of 75 lots.",
+      anchors:[
+        { orig:"“about six months ago the first instalment of a band of refugees from Bosnia and Herzegovina arrived here, having been allotted this ruin and the lands surrounding it by the government, as the nucleus of a new colony.”", trans:"", where:"L. Oliphant, Haifa, or Life in Modern Palestine (1887), p. 182, in a letter of 11 September 1884" },
+        { orig:"“upon the occupation of Bosnia and Hercegovina by Austria in 1878, a number of Moslem Bosnians … elected to emigrate into Turkish territory. The Turkish authorities granted facilities to them, and established some families within the ruined city of Caesarea, where the community, now numbering 331 souls, continues to cultivate its lands.”", trans:"", where:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 36" }
+      ] },
+    names:{
+      own:{ status:"to quote", text:"Not yet found in their own words. In their language, Bošnjaci." },
+      others:[
+        { n:"Bosniaks; Bosnians", orig:"", by:"G. Schumacher (1888: “forty-five families of Bosniaks”) and the British handbook (1922)", status:"anchor", see:"Caesarea on the main map" },
+        { n:"Bushnaq", orig:"بشناق", by:"Arabic; it survives as a family name", status:"consensus" }
+      ] },
+    where:{ status:"anchor", text:"One village: Qisarya, inside the walls of Crusader Caesarea. Whether Bosnian families settled elsewhere in the country is still to check." },
+    population:[
+      { y:1888, label:"1888", value:"Forty-five families", status:"anchor", how:"The surveyor's count.", source:"G. Schumacher, PEF Quarterly Statement 1888, pp. 134–135" },
+      { y:1922, label:"1922", value:"331", status:"anchor", how:"“now numbering 331 souls”.", source:"The Handbook of Palestine (1922), p. 36" },
+      { y:1945, label:"1945", value:"Qisarya: 930 Muslims of 1,120 people", status:"anchor", how:"The village's row; by then not all its Muslims were of Bosnian descent, and the table does not say.", source:"Government of Palestine, Village Statistics, April 1945, p. 14" }
+    ],
+    ending:{ status:"consensus", text:"The village was emptied in 1948. It has its own stop on Caesarea's time line, which for now shows only the bare frame: the accounts found so far are all from one side, and it stays that way until the villagers' own account is found. By then the families had long spoken Arabic and married among their neighbours; how far they still counted as Bosnians is itself a question.", anchors:[], views:[] }
+  },
+  events:[
+    { y:1884, label:"Refugees given the ruins of Caesarea", kind:"arrive", map:"caesarea", status:"anchor", text:"Oliphant, September 1884: the first families arrived “about six months ago”." },
+    { y:1948, label:"Qisarya emptied", kind:"removal", map:"caesarea", status:"consensus", text:"A removal stop on Caesarea's time line; each side's account is still being gathered." }
+  ],
+  places:[
+    { label:"1884–1948", y:1920, status:"anchor", note:"Qisarya, within the walls of Caesarea.", areas:[], towns:[["Qisarya (Caesarea)",[34.892,32.5]]] }
+  ],
+  related:[{href:"../merged/#caesarea", t:"Caesarea on the map"},{href:"#circassians", t:"Circassians"}],
+  todo:["The villagers' own account of 1948 (lead: an oral-history recording in the AUB collection).","Their own name for themselves; language and marriage over the generations.","Bosnian families elsewhere in the country."] },
+
+/* ======================================================================= */
+{ id:"templers", name:"German Templers", era:"1868 → 1940s", color:"#5a6f8e", 
+  lede:"A Protestant community from Württemberg in Germany, the Temple Society, whose members settled in the land from 1868 to build a model Christian community. They founded farming and town colonies at Haifa, Jaffa, Sarona, Jerusalem, Wilhelma and Bethlehem of Galilee. They have no connection with the medieval Knights Templar. The community left the country in the 1940s.",
+  domain:[1850, 2030],
+  presence:[[1868,0],[1875,0.5],[1914,0.9],[1939,0.85],[1941,0.4],[1948,0.05],[1950,0]],
+  phases:[{from:1868, to:1948, label:"The colonies"}],
+  ending:{ type:"expelled", label:"Interned and deported by Britain in the Second World War; the last left by about 1950" },
+  q:{
+    came:{ status:"anchor",
+      text:"From 1868, from the Kingdom of Württemberg, under the brothers Hoffmann.",
+      anchors:[
+        { orig:"“Their first colony was founded at Haifa in 1868, the second immediately afterwards in Jaffa; and they also have colonies in Jerusalem, Sarona and Wilhelma (near Jaffa), and Beit-Lahm, near Nazareth. They are excellent agriculturists.”", trans:"", where:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 49" },
+        { orig:"“The Templars considered their task to be, in the first place, to erect the ideal Christian community in the ‘land of promise,’ and thence to regenerate the social and religious life of Europe.”", trans:"", where:"The Handbook of Palestine (1922), pp. 48–49" }
+      ] },
+    names:{
+      own:{ status:"consensus", text:"Tempelgesellschaft, the Temple Society; its members, Templer. A text of their own from the colonies is still to quote." },
+      others:[
+        { n:"German Templar Community", orig:"", by:"the British administration, 1922, noting that the name “is derived from Ephesians ii., 21”", status:"anchor", see:"the anchors under “When did they come?”" }
+      ] },
+    where:{ status:"anchor", text:"Seven colonies, in and beside the towns of the coast, Jerusalem and Lower Galilee. Waldheim, beside Bethlehem of Galilee, belonged to a related German Protestant group and is still to anchor." },
+    population:[
+      { y:1922, label:"Any year", value:"Nothing gathered yet", status:"none", how:"The handbook gives no figure. Census rows and the Society's own counts are still to enter.", source:"" }
+    ],
+    ending:{ status:"general", text:"As German nationals they were interned by the British when war came in 1939; many were deported to Australia in 1941, others exchanged to Germany, and the last left around the founding of Israel. This is general knowledge here, not yet anchored: the dates, numbers and each party's words are still to gather, and the removal will get its own stop on the main map when they are.", anchors:[], views:[] }
+  },
+  events:[
+    { y:1868, label:"First colony, at Haifa", kind:"arrive", map:"haifa", status:"anchor", text:"Handbook of Palestine (1922): “Their first colony was founded at Haifa in 1868, the second immediately afterwards in Jaffa”." },
+    { y:1941, label:"Interned and deported", kind:"removal", status:"general", text:"General knowledge, anchor to come: internment from 1939, deportation of many to Australia in 1941, the rest gone by about 1950." }
+  ],
+  places:[
+    { label:"1922", y:1922, status:"anchor", note:"The colonies as the 1922 handbook lists them. Positions are those of the places today.",
+      areas:[], towns:[["Haifa",[34.99,32.82]],["Jaffa",[34.755,32.055]],["Sarona",[34.787,32.072]],["Wilhelma",[34.9,32.03]],["Jerusalem",[35.22,31.765]],["Beit-Lahm (Galilee)",[35.19,32.735]]] }
+  ],
+  related:[{href:"../merged/#haifa", t:"Haifa on the map"},{href:"../merged/#tel-aviv", t:"Tel Aviv on the map (Sarona)"}],
+  todo:["The removal: British orders, numbers, the Templers' own accounts, the 1941 transport to Australia, the exchanges, the last departures; then a removal stop on the main map.","Numbers by colony and year.","Waldheim and the other German Protestant settlements.","The 1930s: the colonies and the Nazi party, from documents.","What became of the land and houses (Sarona, the German Colonies of Haifa and Jerusalem)."] },
+
+/* ======================================================================= */
+{ id:"bahais", name:"Bahá'ís", era:"1868 → today", color:"#b8862e",
+  lede:"A religious community that began in Iran. Its founder, Bahá'u'lláh, was sent by the Ottoman government as a prisoner to Akko in 1868, and he and his son ʿAbdu'l-Bahá lived and died there and in Haifa. The two towns became the centre of a faith that spread across the world, while the community living in the land itself stayed very small.",
+  domain:[1850, 2030],
+  presence:[[1868,0],[1870,0.3],[1922,0.4],[2026,0.4]],
+  phases:[{from:1868, to:2030, label:"Akko and Haifa"}],
+  ending:{ type:"here", label:"Still here, at Akko and Haifa" },
+  q:{
+    came:{ status:"anchor",
+      text:"In 1868, as deportees. The British handbook of 1922 tells how the Persian government had the leaders removed from Baghdad to Adrianople, where “they remained from 1864 to 1868”, and how the Ottomans then sent Bahá'u'lláh and his followers on to Akko.",
+      anchors:[
+        { orig:"“Meanwhile both sections were again deported by the Turks, Subh-i-Ezel and his family to Famagusta in Cyprus, Baha'u'llah and his followers to Acre. From Acre the Baha'i faith has spread over Asia and America and into Europe”", trans:"", where:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 59. Spellings as printed, with the scan's misreadings corrected" }
+      ] },
+    names:{
+      own:{ status:"consensus", text:"Bahá'ís, followers of Bahá'u'lláh (“the Glory of God”). A text of the community in the land is still to quote." },
+      others:[
+        { n:"Baha'is; earlier, Babis", orig:"", by:"the British administration, 1922", status:"anchor", see:"the anchor under “When did they come?”" }
+      ] },
+    where:{ status:"anchor", text:"Akko, where Bahá'u'lláh was held and where he died in 1892, and Haifa across the bay. The shrines and gardens there are the faith's world centre; their dates are still to anchor." },
+    population:[
+      { y:1922, label:"1922", value:"158", status:"anchor", how:"“The number of Baha'is in Palestine is 158.”", source:"The Handbook of Palestine (1922), pp. 33, 59" },
+      { y:2025, label:"Today", value:"Nothing gathered yet", status:"none", how:"", source:"" }
+    ],
+    ending:{ status:"general", text:"Still here, as the keepers of the faith's holy places. The resident community is small; who lives here today, and on what terms, is still to gather from the community's own statements.", anchors:[], views:[] }
+  },
+  events:[
+    { y:1868, label:"Bahá'u'lláh deported to Akko", kind:"arrive", map:"akko", status:"anchor", text:"Handbook of Palestine (1922): deported by the Turks “to Acre”." },
+    { y:1892, label:"Bahá'u'lláh dies", kind:"event", map:"akko", status:"anchor", text:"Handbook of Palestine (1922): “died on the 16th May, 1892”." },
+    { y:1921, label:"ʿAbdu'l-Bahá dies", kind:"event", status:"anchor", text:"Handbook of Palestine (1922): he “died at Acre on the 27th November, 1921”; his grandson Shoghi Effendi succeeds him." }
+  ],
+  places:[
+    { label:"Since 1868", y:1922, status:"anchor", note:"Akko and Haifa.", areas:[], towns:[["Akko",[35.07,32.925]],["Haifa",[34.99,32.815]]] }
+  ],
+  related:[{href:"../merged/#akko", t:"Akko on the map"},{href:"../merged/#haifa", t:"Haifa on the map"}],
+  todo:["The handbook says ʿAbdu'l-Bahá died “at Acre”; the community's own record says Haifa: check and correct.","The shrines at Bahjí and on Mount Carmel: dates, from the community's sources.","Today's numbers and who the residents are.","The community's own words for itself and for this land."] },
+
+/* ======================================================================= */
+{ id:"hebrew-israelites", name:"African Hebrew Israelites", era:"1968 → today", color:"#7a4f9a",
+  lede:"A community of African Americans, and now their children and grandchildren born here, who hold that they descend from the ancient Israelites. Led by Ben Ammi Ben-Israel, born Ben Carter in Chicago, the first families left the United States in the 1960s, spent a short time in Liberia, and reached Israel in 1968. Their centre is the Village of Peace in Dimona. Israel does not count them as Jews under the Law of Return, and their legal standing has been argued over for more than fifty years.",
+  domain:[1950, 2030],
+  presence:[[1968,0],[1972,0.4],[1990,0.6],[2003,0.75],[2026,0.8]],
+  phases:[{from:1968, to:1990, label:"Without status"},{from:1990, to:2030, label:"Residency, step by step"}],
+  ending:{ type:"here", label:"Still here, in Dimona and other towns of the Negev" },
+  q:{
+    came:{ status:"anchor",
+      text:"In 1968, from Chicago by way of Liberia: Ben-Israel and several dozen families, as the Associated Press tells it from the community's own account. Others followed. Children born here have known no other country.",
+      anchors:[
+        { orig:"“We're Judeans by our tribal affiliation”", trans:"", where:"Ahmadiel Ben Yehudah, a community elder and spokesman, to the Associated Press (I. Ben Zion, 21 July 2023, as printed in The Times of Israel)" }
+      ] },
+    names:{
+      own:{ status:"anchor", text:"African Hebrew Israelites of Jerusalem; Hebrew Israelites. By descent, they say, Judeans.", anchors:[] },
+      others:[
+        { n:"Black Hebrews", orig:"", by:"Israeli and foreign press; common speech", status:"general" }
+      ] },
+    where:{ status:"general", text:"Dimona above all, where the Village of Peace is; the press speaks of “remote towns in southern Israel”, and Arad and Mitzpe Ramon are commonly named. Their numbers by town are still to gather." },
+    population:[
+      { y:2023, label:"2023", value:"About 3,000", status:"estimate", how:"The Associated Press's figure: about 500 with citizenship, most of the rest permanent residents, about 130 with no formal status.", source:"AP, 21 July 2023" },
+      { y:2025, label:"2025", value:"About 2,000", status:"estimate", how:"The community spokesman's figure. The two do not agree; an official count is still to find.", source:"Ashriel Moore, to Religion News Service, 2 May 2025" }
+    ],
+    ending:{ status:"anchor", text:"Still here, and the argument over who may stay is not over. As the press reports it: the first arrivals were given citizenship and then lost it when the Law of Return was amended in 1970; for two decades most had no status; temporary residency came in the early 1990s and permanent residency after 2002, when a member of the community was among those killed in an attack on a bat mitzvah party. In 2021 the Interior Ministry refused residency to about 130 members who had applied in 2015 and issued deportation orders against 49 of them; four left and 45 appealed. In spring 2025 a court ruling put most of them on a path to residency. This is not shown as a removal stop: the orders touched dozens, not the community, and most were not carried out. Earlier deportations, in the 1970s and 1980s, are still to research.",
+      anchors:[
+        { orig:"“It's not clear why their first requests (for residency) were only submitted in 2015”", trans:"", where:"Israel's Population and Immigration Authority, to the Associated Press, 21 July 2023" },
+        { orig:"“I feel like the government has been merciless to me and my children”", trans:"", where:"Toveet Israel, 53, of Dimona for 24 years, to the Associated Press, 21 July 2023" },
+        { orig:"“We've never had issues with the Israeli public. It's always been with the Israeli government.”", trans:"", where:"Ashriel Moore, community spokesman, to Religion News Service, 2 May 2025" }
+      ], views:[] }
+  },
+  events:[
+    { y:1968, label:"The first families arrive", kind:"arrive", status:"anchor", text:"From Chicago, by way of Liberia (AP, from the community's account)." },
+    { y:1970, label:"The Law of Return amended; citizenship lost", kind:"event", status:"consensus", text:"As the press reports it. The law's text and the decisions on the community are still to anchor." },
+    { y:1991, label:"Temporary residency", kind:"event", status:"consensus", text:"Early 1990s (AP)." },
+    { y:2002, label:"Permanent residency begins", kind:"event", status:"consensus", text:"After a member of the community is killed in an attack (AP; Religion News Service)." },
+    { y:2021, label:"Deportation orders against 49 members", kind:"event", status:"anchor", text:"Four leave, 45 appeal (AP, 2023). A court ruling in 2025 opens a path to residency for most. Not a removal stop: too few, and mostly not carried out." }
+  ],
+  places:[
+    { label:"Today", y:2020, status:"general", note:"Dimona, with Arad and Mitzpe Ramon as commonly named. Marks, not counts.",
+      areas:[], towns:[["Dimona",[35.033,31.07]],["Arad",[35.213,31.26]],["Mitzpe Ramon",[34.801,30.61]]] }
+  ],
+  related:[{href:"../merged/#arad", t:"Arad on the map"},{href:"../merged/#mitzpe-ramon", t:"Mitzpe Ramon on the map"}],
+  todo:["The community's own writings on who they are, in their words.","Official texts: the 1970 amendment, the residency decisions of the 1990s and 2003, the 2021 refusals, the 2025 ruling (court, date, wording).","Deportations of the 1970s and 1980s: how many, when; whether any was large enough for a removal stop.","Numbers by town, from an official count.","How Israeli rabbinic and state bodies have described the community, in their words."] }
 ];
 
 // Peoples on Zev's list not yet worked through. Shown as rows with no band, so nothing is drawn before it is researched.
@@ -1178,17 +1477,14 @@ window.PEOPLES_NEXT = [
   { name:"Kurds", era:"Ayyubid period on", hint:"Came with Saladin's armies; later families and quarters in the towns. To research." },
   { name:"Mamluks", era:"Mamluk period", hint:"A ruling military class brought from outside, first Turkic and later Circassian. Whether they count as a people of the land is itself a question." },
   { name:"Turkmen", era:"Mamluk → Ottoman", hint:"Tribes settled on the plains by the sultans. To research." },
-  { name:"Maghrebis", era:"Ayyubid period → 1967", hint:"North Africans of Jerusalem's Moroccan (Mughrabi) Quarter; its removal in 1967 is a stop on the main map." },
   { name:"Bedouin tribes", era:"Antiquity → today", hint:"Each tribe and confederation in its own right, with its range by period. The modern removals are stops on the main map." },
   { name:"Dom", era:"Ottoman → today", hint:"The Domari-speaking community of Jerusalem and other towns. To research." },
   { name:"Egyptian settlers", era:"19th century", hint:"Families who came under Ibrahim Pasha in the 1830s. To research." },
   { name:"Algerians", era:"19th century", hint:"Followers of Abd al-Qadir settled in Galilee. To research." },
-  { name:"Bosnians", era:"Late Ottoman", hint:"Muslim refugees settled at Caesarea in the 1880s; on the main map at Caesarea." },
   { name:"African Muslims of Jerusalem", era:"Ottoman → today", hint:"A community beside the Haram. To research." },
-  { name:"German Templers", era:"1868 → 1940s", hint:"Colonies at Haifa, Jaffa, Sarona and Jerusalem; deported by the British. A likely removal stop." },
-  { name:"Bahá'ís", era:"1868 → today", hint:"Centred on Akko and Haifa. To research." },
   { name:"Ahmadiyya", era:"1920s → today", hint:"The community of Kababir on the Carmel. To research." },
   { name:"Christian churches", era:"Late antiquity → today", hint:"Copts, Ethiopians, Maronites, Syriac Christians. Religious communities cut across peoples, so how they are shown waits for the two-level design." },
+  { name:"Beth-El community", era:"1963 → today", hint:"German Protestant Christians who came with Emma Berger from the Stuttgart area in 1963 and settled at Zikhron Yaʿakov. A magazine report gives about 900 members in Israel, at Zikhron Yaʿakov, Binyamina, Magen Shaul, the Golan and Haifa; to check at better sources." },
   { name:"Yemenite Jews", era:"1880s → today", hint:"Arrivals from the 1880s and the airlift of 1949–50. A group within the Jews, to be shown at the finer level of the two-level design." },
   { name:"Jews from the former Soviet Union", era:"1970s → today", hint:"The large immigration of the 1970s and after 1989, including family members who are not Jewish by religious law. Numbers and how people name themselves to research." },
   { name:"Ethiopian Jews (Beta Israel)", era:"1980s → today", hint:"The airlifts of 1984 and 1991 and later arrivals. Their own name and others' names for them to research." },
