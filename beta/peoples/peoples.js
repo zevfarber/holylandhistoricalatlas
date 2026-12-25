@@ -1391,7 +1391,7 @@ window.PEOPLES = [
     names:{
       own:{ status:"anchor", text:"African Hebrew Israelites of Jerusalem; Hebrew Israelites. By descent, they say, Judeans.", anchors:[] },
       others:[
-        { n:"Black Hebrews", orig:"הכושים העבריים · העבריים", by:"Israeli and foreign press; common speech", status:"general" }
+        { n:"Black Hebrews", orig:"", by:"Israeli and foreign press; common speech", status:"general" }
       ] },
     where:{ status:"general", text:"Dimona above all, where the Village of Peace is; the press speaks of “remote towns in southern Israel”, and Arad and Mitzpe Ramon are commonly named. Their numbers by town are still to gather." },
     population:[
