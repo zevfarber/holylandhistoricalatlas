@@ -17,7 +17,7 @@
   // "all" = the page calls T() itself; "auto" = i18n.js translates whatever text appears on it; "labels" = the map.
   // Translated, waiting for the Gemini check; add each when its texts leave HOLD in i18n/src/build.js:
   //   cities: "auto", geography: "auto", names: "auto", peoples: "auto"  (and the front page: the language switch in index.html)
-  const TRANSLATED = {terms: "all", map: "labels"}, I18N_V = 2;
+  const TRANSLATED = {terms: "all", map: "labels"}, I18N_V = 3;
   const LANGS = [["en", "EN", "English"], ["he", "עב", "עברית"], ["ar", "عر", "العربية"]];
   const me = document.currentScript, page = me.dataset.page;
   const url = new URL(location.href), asked = url.searchParams.get("lang"), known = l => LANGS.some(x => x[0] === l);
@@ -101,7 +101,7 @@
   });
   if (other){
     const strip = document.createElement("div"), how = TRANSLATED[page]; strip.className = "i18n-strip"; strip.lang = lang; strip.dir = "rtl";
-    strip.textContent = (how === "labels" ? T("On the map, the buttons, the names and the text of each period are translated so far. The cards are still in English.") + " " : "") +
+    strip.textContent = (how === "labels" ? T("On the map, the buttons, the names and the text of each period are translated so far.") + " " : "") +
       T(how ? "Translated and cross-checked by AI; not yet reviewed by a native reader." : "This page is not translated yet. Only the top bar is in Hebrew.") + " ";
     const a = document.createElement("a"); a.href = `mailto:${MAIL}?subject=${encodeURIComponent("Atlas translation (" + lang + "): " + page)}`; a.textContent = T("Report a translation problem");
     strip.append(a); bar.after(strip);
