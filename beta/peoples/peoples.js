@@ -1181,6 +1181,146 @@ window.PEOPLES = [
   todo:["Modern estimates of how many Franks lived in the kingdom, each with its author.","Frankish villages in the countryside: the charters, and the scholars who argue for wider rural settlement against those who see the Franks as town-dwellers; each side in its own words.","A settler's own account of coming.","Franks who stayed after 1291, and what became of them.","The Italian merchant quarters (Genoa, Venice, Pisa) get a line of their own.","The Latin (Roman Catholic) church in the land after 1291 belongs with the Christian churches, not here."] },
 
 /* ======================================================================= */
+{ id:"mamluks", name:"Mamluks", era:"1260 → 1516", color:"#2f6b4f",
+  lede:"A ruling class of soldiers bought as boys in the lands north of the Black Sea and the Caucasus, raised as Muslims and freed into the army: Turkic at first, later mostly Circassian. From Cairo they ruled Egypt and, from 1260, this land. Here they were governors, garrisons and builders in a handful of towns, never a settled population of the countryside. Whether they count as a people of the land at all is an open question; they are given a line so that the question can be seen.",
+  domain:[1200, 1600],
+  presence:[[1260,0],[1270,0.4],[1300,0.6],[1500,0.6],[1516,0.5],[1530,0.05],[1550,0]],
+  phases:[{from:1260, to:1291, label:"Against Mongols and Franks"},{from:1291, to:1516, label:"Governors and garrisons"}],
+  ending:{ type:"unknown", label:"Their rule ended with the Ottoman conquest, 1516; what became of those living here is still to gather" },
+  q:{
+    came:{ status:"anchor",
+      text:"As an army. The Mamluks took power in Egypt in 1250, and in 1260 defeated a Mongol army at ʿAyn Jālūt in the Jezreel valley; from then the land was theirs. Their governors sat at Safed, Gaza, Jerusalem and al-Karak.",
+      anchors:[
+        { orig:"في هذه السنة كانت هزيمة التتر في يوم الجمعة الخامس والعشرين من شهر رمضان على عين جالوت … فانهزمت التتر هزيمة قبيحة واخذتهم سيوف المسلمين وقتل مقدمهم كتبغا", trans:"“In this year was the defeat of the Tatars, on Friday 25 Ramaḍān [3 September 1260], at ʿAyn Jālūt … The Tatars were shamefully routed, the swords of the Muslims took them, and their commander Kitbugha was killed.”", where:"Abū l-Fidāʾ, al-Mukhtaṣar, Recueil des historiens des croisades, Historiens orientaux I (1872), p. 143.11–17" }
+      ] },
+    names:{
+      own:{ status:"consensus", text:"Mamlūk means “owned”: a slave soldier. The state's own name for itself in its documents is still to quote." },
+      others:[
+        { n:"the Turkish Mamluk kings", orig:"ملوك الترك المماليك", by:"the Egyptian historian al-Maqrīzī, 15th century, writing under them", status:"anchor", see:"al-Maqrīzī, al-Sulūk I, p. 459, as quoted on the main map" },
+        { n:"Circassian (Burjī) Mamluks", orig:"", by:"modern historians, for the sultans from 1382", status:"consensus" }
+      ] },
+    where:{ status:"anchor", text:"In the seats of their provinces. A handbook written for the sultan's clerks about 1412 lists the provinces (niyābāt) one by one. The towns marked are those seats, not places where Mamluks were many.",
+      anchors:[
+        { orig:"فأما النيابتان: فالأولى - (نيابة غزة) أو تقدمة العسكر بها", trans:"“As for the two niyābas [of the western district of Damascus]: the first is the niyāba of Gaza, or the command of the army there.”", where:"al-Qalqashandī, Ṣubḥ al-aʿshā IV (Cairo 1914), p. 198" }
+      ] },
+    population:[
+      { y:1350, label:"Any year", value:"Nothing gathered yet", status:"none", how:"Garrison sizes for Safed, Gaza and Jerusalem are given in Mamluk sources and are still to enter.", source:"" }
+    ],
+    ending:{ status:"consensus", text:"The Ottomans defeated the Mamluk army in 1516 and took the land. No source gathered so far describes Mamluks being driven from it; whether those stationed here left, were absorbed into Ottoman service, or stayed as families of the towns is still to gather. Circassians who live in the land today came in the 1870s and are a separate line.", anchors:[], views:[] }
+  },
+  events:[
+    { y:1260, label:"ʿAyn Jālūt", kind:"arrive", map:"mam1260", status:"anchor", text:"The Mamluks defeat the Mongols in the Jezreel valley, 3 September 1260 (Abū l-Fidāʾ)." },
+    { y:1291, label:"They take Akko and raze the coast", kind:"event", map:"dep1291", status:"anchor", text:"The end of the Frankish towns. The coast is left thinly settled for centuries." },
+    { y:1516, label:"The Ottoman conquest", kind:"event", map:"ott1516", status:"consensus", text:"Mamluk rule here ends." }
+  ],
+  places:[
+    { label:"c. 1350", y:1350, status:"consensus", note:"The seats of the Mamluk provinces. These are where governors and garrisons sat.",
+      areas:[], towns:[["Safed",[35.496,32.966]],["Gaza",[34.46,31.5]],["Jerusalem",[35.235,31.777]],["al-Karak",[35.7,31.18]],["Ramla",[34.87,31.93]]] }
+  ],
+  related:[{href:"../merged/#mam1350", t:"The Mamluk provinces on the map"},{href:"#circassians", t:"Circassians (from the 1870s)"}],
+  todo:["Is a ruling military class a people of the land? The question stays open on this card.","Garrison sizes, from Mamluk sources.","What became of Mamluks living here after 1516.","The state's own name in its documents.","Their buildings in Jerusalem, Safed and Gaza as evidence of where they lived."] },
+
+/* ======================================================================= */
+{ id:"syriac", name:"Syriac Christians", era:"Late antiquity → today", color:"#a0623a",
+  lede:"Christians whose church prays in Syriac, a form of Aramaic, and whose centre lies in Syria and Mesopotamia. In this land they have been a small community, chiefly in Jerusalem around the convent of St Mark, and in Bethlehem. This card is a first frame resting on the British handbook of 1922; older sources are still to gather.",
+  domain:[400, 2030],
+  presence:[[590,0],[600,0.15],[1140,0.3],[1900,0.3],[1925,0.45],[2026,0.4]],
+  phases:[{from:590, to:2026, label:"Jerusalem and Bethlehem"}],
+  ending:{ type:"here", label:"Still here" },
+  q:{
+    came:{ status:"anchor", text:"The 1922 handbook dates a bishop of theirs in Jerusalem to the end of the sixth century, with an unbroken line from 1140. Many families of today's community came as refugees from south-eastern Turkey during and after the First World War; that is general knowledge here and still to anchor.",
+      anchors:[
+        { orig:"“We first hear of a Jacobite Bishop of Jerusalem at the end of the sixth century (Severus), and from 1140 onwards the succession is regularly maintained.”", trans:"", where:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 44", check:"a modern handbook's summary; the sixth-century source itself is still to find" }
+      ] },
+    names:{
+      own:{ status:"general", text:"Suryoye, “Syrians” in their own Syriac; in English today the Syriac Orthodox. A text of their own from Jerusalem is still to quote." },
+      others:[
+        { n:"Jacobites", orig:"", by:"other churches and the British administration; a name the church itself does not use", status:"anchor",
+          anchor:{ orig:"“The Jacobites take their name from Jacob Baradai, who built up a Monophysite Church in Syria in the sixth century.”", trans:"", where:"The Handbook of Palestine (1922), p. 44" } }
+      ] },
+    where:{ status:"anchor", text:"Jerusalem, at the convent of St Mark. Bethlehem is general knowledge, still to anchor.",
+      anchors:[
+        { orig:"“…his residence is the convent built around the traditional house of S. Mark in Jerusalem.”", trans:"", where:"The Handbook of Palestine (1922), pp. 44–45" }
+      ] },
+    population:[
+      { y:1922, label:"1922", value:"Nothing gathered yet", status:"none", how:"The handbook counts all Christians together (84,559). The 1922 census gives each church its own row; still to enter.", source:"" }
+    ],
+    ending:{ status:"general", text:"They are here.", anchors:[], views:[] }
+  },
+  events:[
+    { y:1140, label:"An unbroken line of bishops begins", kind:"event", map:"jerusalem", status:"anchor", text:"So the 1922 handbook, p. 44." }
+  ],
+  places:[
+    { label:"1922", y:1922, status:"anchor", note:"Jerusalem from the 1922 handbook; Bethlehem is general knowledge.", areas:[], towns:[["Jerusalem",[35.235,31.777]],["Bethlehem",[35.2,31.705]]] }
+  ],
+  related:[{href:"../merged/#jerusalem", t:"Jerusalem on the map"},{href:"#armenians", t:"Armenians"}],
+  todo:["The sixth-century and twelfth-century sources behind the handbook's dates.","The refugees of 1915 and after: numbers, where from, where they settled.","Census rows 1922 and 1931, and numbers today.","Aramaic-speaking Christians of the land in Byzantine times are a different question, kept with the Christians of Byzantine times."] },
+
+/* ======================================================================= */
+{ id:"copts", name:"Copts", era:"Medieval → today", color:"#b39a3c",
+  lede:"Egyptian Christians. In this land a small community of clergy, pilgrims and families, centred on a convent beside the Church of the Holy Sepulchre in Jerusalem, with another at Jaffa. A first frame from the British handbook of 1922.",
+  domain:[1100, 2030],
+  presence:[[1240,0],[1260,0.2],[1922,0.3],[2026,0.3]],
+  phases:[{from:1240, to:2026, label:"Jerusalem and Jaffa"}],
+  ending:{ type:"here", label:"Still here" },
+  q:{
+    came:{ status:"anchor", text:"The 1922 handbook dates the first Coptic archbishop of Jerusalem to the middle of the 1200s. Copts came to Jerusalem as pilgrims long before; that earlier presence is still to gather.",
+      anchors:[
+        { orig:"“The first Coptic Metropolitan of Jerusalem was appointed in the middle of the thirteenth century, since when there has been a regular succession…”", trans:"", where:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 45", check:"a modern handbook's summary; the medieval source is still to find" }
+      ] },
+    names:{
+      own:{ status:"general", text:"Copts; the word comes, through Arabic Qibṭ, from the Greek for “Egyptian”. A text of their own is still to quote." },
+      others:[] },
+    where:{ status:"anchor", text:"Jerusalem and Jaffa.",
+      anchors:[
+        { orig:"“The episcopal residence adjoins the eastern end of the Church of the Holy Sepulchre, and there is a large Coptic Convent at Jaffa, principally intended for the accommodation of Coptic pilgrims from Egypt.”", trans:"", where:"The Handbook of Palestine (1922), p. 45" }
+      ] },
+    population:[
+      { y:1922, label:"1922", value:"Nothing gathered yet", status:"none", how:"Census rows by church are still to enter.", source:"" }
+    ],
+    ending:{ status:"general", text:"They are here.", anchors:[], views:[] }
+  },
+  events:[
+    { y:1250, label:"First Coptic archbishop of Jerusalem", kind:"arrive", map:"jerusalem", status:"anchor", text:"“In the middle of the thirteenth century”, says the 1922 handbook, p. 45." }
+  ],
+  places:[
+    { label:"1922", y:1922, status:"anchor", note:"From the 1922 handbook.", areas:[], towns:[["Jerusalem",[35.235,31.777]],["Jaffa",[34.755,32.055]]] }
+  ],
+  related:[{href:"../merged/#jerusalem", t:"Jerusalem on the map"},{href:"../merged/#jaffa", t:"Jaffa on the map"}],
+  todo:["Copts in Jerusalem before the 1200s.","Egyptian settlers of the 1830s are a different group, with a line of their own to come.","Numbers, 1922 to today.","Deir al-Sultan: the Coptic and Ethiopian churches each claim the monastery on the roof of the Holy Sepulchre; each side in its own words."] },
+
+/* ======================================================================= */
+{ id:"ethiopian-christians", name:"Ethiopian Christians", era:"Medieval → today", color:"#7a8a3a",
+  lede:"Monks, nuns and pilgrims of the Ethiopian Orthodox church, in Jerusalem for many centuries, with convents in and around the Old City and on the roof of the Church of the Holy Sepulchre. They are a different community from the Ethiopian Jews, who have a line of their own to come. A first frame from the British handbook of 1922.",
+  domain:[1100, 2030],
+  presence:[[1200,0],[1300,0.15],[1880,0.2],[1922,0.3],[2026,0.35]],
+  phases:[{from:1200, to:2026, label:"Jerusalem"}],
+  ending:{ type:"here", label:"Still here" },
+  q:{
+    came:{ status:"thin", text:"When Ethiopian monks first settled in Jerusalem is still to gather from medieval sources; the band's beginning is drawn faint for that reason. The 1922 handbook finds them established, with several convents." },
+    names:{
+      own:{ status:"general", text:"Their own name in Geʿez or Amharic is still to quote." },
+      others:[
+        { n:"Abyssinians", orig:"", by:"the British administration, 1922, and Europeans generally before the mid-1900s", status:"anchor", see:"the anchor under “Where did they live?”" },
+        { n:"Ḥabash", orig:"", by:"Arabic speakers", status:"general" }
+      ] },
+    where:{ status:"anchor", text:"Jerusalem.",
+      anchors:[
+        { orig:"“The Abyssinians, in common with the other Christian episcopal churches, are represented in Jerusalem, where they have several convents, including one situated on the roof of S. Helena's Chapel in the Holy Sepulchre.”", trans:"", where:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 45" }
+      ] },
+    population:[
+      { y:1922, label:"1922", value:"Nothing gathered yet", status:"none", how:"Census rows by church are still to enter.", source:"" }
+    ],
+    ending:{ status:"general", text:"They are here.", anchors:[], views:[] }
+  },
+  events:[],
+  places:[
+    { label:"1922", y:1922, status:"anchor", note:"From the 1922 handbook.", areas:[], towns:[["Jerusalem",[35.235,31.777]]] }
+  ],
+  related:[{href:"../merged/#jerusalem", t:"Jerusalem on the map"},{href:"#copts", t:"Copts"}],
+  todo:["The first Ethiopian monks in Jerusalem, from medieval pilgrims' accounts.","Deir al-Sultan: the Ethiopian and Coptic churches each claim it; each side in its own words.","The Ethiopian church and compound outside the walls (late 1800s).","Numbers, 1922 to today."] },
+
+/* ======================================================================= */
 { id:"maghrebis", name:"Maghrebis", era:"Medieval → 1967", color:"#b07a3a",
   lede:"Muslims from North Africa (the Maghrib). In Jerusalem they lived for centuries in a quarter of their own beside the Western Wall, endowed for them by a pious foundation, the waqf of Abu Madyan; others came as soldiers of the Ottoman pashas in the 18th century, and others again after France took Algeria. In 1922 the British counted them among the country's Muslims and noted them separately in Jerusalem and in Galilee. This is a first frame.",
   domain:[1100, 2030],
@@ -1559,7 +1699,6 @@ window.PEOPLES_NEXT = [
   { name:"Persians", era:"Early Islamic", hint:"Persian garrisons and settlers in the early Islamic towns. To research." },
   { name:"Italian merchant colonies", era:"Crusader period", hint:"Venetians, Genoese and Pisans with their own quarters in Akko and Tyre." },
   { name:"Kurds", era:"Ayyubid period on", hint:"Came with Saladin's armies; later families and quarters in the towns. To research." },
-  { name:"Mamluks", era:"Mamluk period", hint:"A ruling military class brought from outside, first Turkic and later Circassian. Whether they count as a people of the land is itself a question." },
   { name:"Turkmen", era:"Mamluk → Ottoman", hint:"Tribes settled on the plains by the sultans. To research." },
   { name:"Bedouin tribes", era:"Antiquity → today", hint:"Each tribe and confederation in its own right, with its range by period. The modern removals are stops on the main map." },
   { name:"Dom", era:"Ottoman → today", hint:"The Domari-speaking community of Jerusalem and other towns. To research." },
@@ -1567,7 +1706,7 @@ window.PEOPLES_NEXT = [
   { name:"Algerians", era:"19th century", hint:"Followers of Abd al-Qadir settled in Galilee. To research." },
   { name:"African Muslims of Jerusalem", era:"Ottoman → today", hint:"A community beside the Haram. To research." },
   { name:"Ahmadiyya", era:"1920s → today", hint:"The community of Kababir on the Carmel. To research." },
-  { name:"Christian churches", era:"Late antiquity → today", hint:"Copts, Ethiopians, Maronites, Syriac Christians. Religious communities cut across peoples, so how they are shown waits for the two-level design." },
+  { name:"Christian churches", era:"Late antiquity → today", hint:"Maronites, Greek Orthodox, Latins (Roman Catholics), Greek Catholics, Protestants. Syriac Christians, Copts and Ethiopian Christians now have lines above. Religious communities cut across peoples, so how the large churches are shown is still open." },
   { name:"Yemenite Jews", era:"1880s → today", hint:"Arrivals from the 1880s and the airlift of 1949–50. A group within the Jews, to be shown at the finer level of the two-level design." },
   { name:"Jews from the former Soviet Union", era:"1970s → today", hint:"The large immigration of the 1970s and after 1989, including family members who are not Jewish by religious law. Numbers and how people name themselves to research." },
   { name:"Ethiopian Jews (Beta Israel)", era:"1980s → today", hint:"The airlifts of 1984 and 1991 and later arrivals. Their own name and others' names for them to research." },

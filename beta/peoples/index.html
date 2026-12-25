@@ -169,7 +169,7 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 </footer>
 </div>
 
-<script src="peoples.js?v=39"></script>
+<script src="peoples.js?v=40"></script>
 <script>
 (function(){
 "use strict";
@@ -457,7 +457,7 @@ P.forEach(render);
   document.addEventListener("keydown", e => { if (e.key === "Escape") close(); });
   // mark the section being read
   const links = {}; nav.querySelectorAll("a[data-id]").forEach(a => links[a.dataset.id] = a);
-  const targets = Object.keys(links).map(id => document.getElementById(id)).filter(Boolean);
+  const targets = Object.keys(links).map(id => document.getElementById(id)).filter(Boolean).sort((x, y) => x.getBoundingClientRect().top - y.getBoundingClientRect().top);
   let cur = null;
   const spy = () => { let best = null; for (const t of targets){ if (t.getBoundingClientRect().top <= 120) best = t; else break; }
     const id = best && best.id; if (id === cur) return; if (cur && links[cur]) links[cur].classList.remove("cur"); cur = id;
