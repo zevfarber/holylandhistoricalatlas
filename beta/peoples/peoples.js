@@ -1126,6 +1126,61 @@ window.PEOPLES = [
   todo:["The endowment deeds: al-Afḍal (1190s) and Abu Madyan (c. 1320).","The Algerian villages of Galilee: names, dates, numbers, and 1948.","The quarter's residents in 1967, in their own words; where they went.","A text in which the community names itself."] },
 
 /* ======================================================================= */
+{ id:"ghawarna", name:"Ghawarna", era:"Ottoman → today", color:"#3d7f8a",
+  lede:"“People of the Ghor”, the lowland: a name for Arab communities who lived in and by the marshes, in the Hula valley, the Jordan valley, and the Kabara swamps of the coast below the Carmel. The coastal group is the best known today: its village, Jisr az-Zarqa, beside Caesarea and Binyamina, was itself called ʿArab al-Ghawarna until the 1980s. Where its families came from is told in more than one way, and the village's own account differs from some of the scholars'. Both are given here, apart.",
+  domain:[1700, 2030],
+  presence:[[1750,0],[1830,0.35],[1880,0.6],[1925,0.7],[2026,0.75]],
+  phases:[{from:1830, to:1925, label:"The Kabara marshes"},{from:1925, to:2030, label:"Jisr az-Zarqa"}],
+  ending:{ type:"here", label:"Still here, at Jisr az-Zarqa" },
+  q:{
+    came:{ status:"theory",
+      text:"The village's own account: its heritage centre says the families “arrived in Jisr al-Zarqa from different places and at different periods”, some of them with Ibrahim Pasha's Egyptian campaign of the 1830s, the two largest (ʿAmmash and Jurban) from within the country and from east of the Jordan; and it says plainly that they did not come from Sudan. What researchers have written: a Bar-Ilan University thesis lists the clans much the same way, from the Jordan valley, Kafr Qaddum, al-ʿArish and the Hauran, and adds two families described as freed Black slaves from Sudan; the geographer D. Grossman writes that some descend from Sudanese brought as slaves to Bedouin tribes. So the scholarship reports a freed-slave origin for some families, not for the community as a whole, and the community's centre rejects it. We have not yet read the thesis or Grossman's page ourselves, nor found what evidence they rest on.",
+      anchors:[
+        { orig:"“These families did not come from Sudan; rather, their roots are diverse.”", trans:"", where:"Al-Jisrawi Heritage Center, Jisr az-Zarqa, “About Jisr az-Zarqa” (English page, read 25 Dec. 2026): the community's own account", kind:"tradition" },
+        { orig:"“black freedpersons”", trans:"Two of the village's families, said to be from Sudan; the other clans from the Jordan valley, Kafr Qaddum, al-ʿArish and the Hauran.", where:"A. Bar Cohen, master's thesis, Bar-Ilan University (2001), p. 74; and D. Grossman, Arab Demography and Early Jewish Settlement in Palestine (Hebrew, 2004), p. 159: both as cited in Wikipedia, “Jisr az-Zarqa”", check:"neither read by us yet; the phrase is Wikipedia's rendering", kind:"science" }
+      ] },
+    names:{
+      own:{ status:"anchor", text:"ʿArab al-Ghawarna, the village's name for itself until the 1980s, by its heritage centre's account. The anthropologists S. Khawalde and D. Rabinowitz, writing of the Ghawarna of Galilee, found something more complicated: a name some members play down, and a group some of them say never existed as one.",
+        anchors:[
+          { orig:"“Members of a low-status Arab group in Galilee, said to be of Bedouin origins”", trans:"The article's opening words. It goes on to say that some members play down the affiliation and some deny that the group ever existed.", where:"S. Khawalde and D. Rabinowitz, “Race from the Bottom of the Tribe That Never Was: Segmentary Narratives Amongst the Ghawarna of Galilee”, Journal of Anthropological Research 58/2 (2002), pp. 225–243, abstract", check:"abstract only; the article itself is still to read", kind:"science" }
+        ] },
+      others:[
+        { n:"Ghawarni; Ghawarneh", orig:"الغوارنة", by:"the British survey of the 1870s, of the people of the Zerka marshes; Arabic usage for people of the Ghor generally", status:"consensus" },
+        { n:"Marsh Arabs", orig:"", by:"recent scholarship (Sasson, Marom and Kharanbeh, Palestine Exploration Quarterly, 2025), as a “distinct socio-ecological group”", status:"to quote" }
+      ] },
+    where:{ status:"consensus", text:"On the coast: the Kabara marshes at the mouth of the Zarqa (Crocodile) river, and since the draining of the marshes in the 1920s the village of Jisr az-Zarqa on the shore. The Ghawarna of the Hula valley and of the Jordan valley carry the same name; whether they are one people with the coastal group or only share a name for lowlanders is one of the open questions. Shown faint." },
+    population:[
+      { y:1887, label:"c. 1887", value:"about 335", status:"consensus", how:"All Muslim.", source:"G. Schumacher (1888), p. 181, as cited in Wikipedia", check:"read the page itself" },
+      { y:1922, label:"1922", value:"348", status:"consensus", how:"The census row.", source:"J. B. Barron, Census of 1922, Table XI, p. 35, as cited in Wikipedia", check:"read the table itself" },
+      { y:1945, label:"1945", value:"620", status:"consensus", how:"Government estimate.", source:"Village Statistics 1945, p. 13, as cited in Wikipedia", check:"read the table itself" },
+      { y:2025, label:"Today", value:"Nothing entered yet", status:"none", how:"The town's population from the statistics office is still to enter.", source:"" }
+    ],
+    ending:{ status:"general", text:"Still here. Jisr az-Zarqa is today a town on the shore between Caesarea and Maʿagan Michael. Two things said about the community still need their evidence. One is how far other Arabs have treated the Ghawarna as lower in standing, and whether skin colour is part of that: the one study found so far calls the Galilee Ghawarna “a low-status Arab group” and has “race” in its title, but we have read only its abstract. The other is the town's present condition, which its own centre describes as the result of discrimination by the state. A third matter is malaria. The centre says the Ghawarna could live and work in the marshes because they had “a natural resistance to malaria”, which it ties to the sickle-cell trait. That the trait protects against malaria is established medicine, and a genetic study of 1990 found that the sickle-cell genes carried by Arab families in Israel are of African types. But that study names no village, and no study of Jisr az-Zarqa or the Ghawarna themselves has been found. An African type of the gene also does not by itself show descent from freed slaves: the same types are spread through Arab and Mediterranean populations.",
+      anchors:[
+        { orig:"“The Arab al-Ghawarna had a natural resistance to malaria”", trans:"", where:"Al-Jisrawi Heritage Center, “We were here before the Baron” (22 April 2026; English page, read 25 Dec. 2026): the community's own account", kind:"tradition" },
+        { orig:"“the most common African haplotype”", trans:"Of ten families in Israel carrying the sickle-cell gene, nine of them Arab “of various communities”, nine carried the Benin type and one a central African type. The authors conclude the gene came from Africa, “probably in two different regions”.", where:"D. Rund, N. Kornhendler, O. Shalev and A. Oppenheim, “The origin of sickle cell alleles in Israel”, Human Genetics (October 1990), pp. 521–524, abstract", check:"abstract only; no village is named in it", kind:"science" }
+      ], 
+      views:[
+        { who:"The community's heritage centre", says:"Families of diverse roots, here for centuries; not from Sudan. The draining of the marshes in the 1920s, when most of the land was lost, is its “first Nakba”, and 1948 the second.", status:"anchor" },
+        { who:"A. Bar Cohen (2001); D. Grossman (2004)", says:"Clans of several origins, among them some families descended from freed Sudanese slaves. Reported at second hand here.", status:"to quote" },
+        { who:"S. Khawalde and D. Rabinowitz (2002)", says:"On the Galilee Ghawarna: a group at the bottom of the local ranking, whose members deal with that by loosening or denying the tie. The full argument is still to read.", status:"to quote" }
+      ] }
+  },
+  events:[
+    { y:1835, label:"Families arrive with Ibrahim Pasha's campaign", kind:"arrive", status:"theory", text:"By the heritage centre's account, some families came then; others were here before." },
+    { y:1878, label:"The British survey finds them in the Zerka marshes", kind:"event", status:"consensus", text:"Conder and Kitchener, Survey of Western Palestine, Memoirs II (1882), p. 35. The wording is still to quote from the volume." },
+    { y:1924, label:"The Kabara marshes drained", kind:"event", status:"theory", text:"By the Palestine Jewish Colonization Association. The heritage centre says the community lost most of its land and calls this its “first Nakba”; the association's side and the dates are still to anchor." },
+    { y:1948, label:"The village stays", kind:"event", status:"theory", text:"M. Benvenisti, as cited: Jews of Zikhron Yaʿakov and Binyamina “prevented the dispersal of its population in 1948”. The heritage centre speaks of expulsion from land on which Maʿagan Michael was founded. Both are still to read and anchor before anything more is said." }
+  ],
+  places:[
+    { label:"Today", y:2020, status:"consensus", note:"Jisr az-Zarqa and the old Kabara marshes behind it. Faint: the Hula valley and the Jordan valley, where other communities carry the name Ghawarna.",
+      areas:[[[34.9,32.5],[34.96,32.5],[34.97,32.58],[34.91,32.58]], [[35.56,33.02],[35.66,33.02],[35.66,33.2],[35.56,33.2]], [[35.5,31.85],[35.6,31.85],[35.62,32.5],[35.52,32.5]]], faintAreas:[1,2],
+      towns:[["Jisr az-Zarqa",[34.912,32.538]]] }
+  ],
+  related:[{href:"../merged/#caesarea", t:"Caesarea on the map"},{href:"#arabs", t:"Arabs"},{href:"#bosnians", t:"Bosnians (their neighbours at Caesarea)"}],
+  todo:["Read Khawalde and Rabinowitz (2002) in full, for what it says on rank, “race” and colour.","Read Bar Cohen (2001), p. 74, and Grossman (2004), p. 159: what evidence the freed-slave origin rests on.","Sasson, Marom and Kharanbeh (2025) on the Marsh Arabs.","The Survey's wording (Memoirs II, p. 35), from the volume.","The draining of Kabara: the colonization association's records and the villagers' account, side by side.","1948: Benvenisti's page, the villagers' testimony, and the land of Maʿagan Michael.","Whether the Ghawarna of the coast, the Hula and the Jordan valley are one people or one name.","Residents' own words on how they are treated by other Arabs and by the state.","Sickle-cell trait: any screening figures for Jisr az-Zarqa (the northern Israel prenatal screening programme, IMAJ 2009, gives no village figures); malaria in the Kabara marshes from the colonization association's and the Mandate health records."] },
+
+/* ======================================================================= */
 { id:"circassians", name:"Circassians", era:"Modern", color:"#3f7a6a",
   lede:"Muslim refugees from the north-west Caucasus, driven out by Russia in the 1860s and resettled by the Ottoman government in 1878. Two villages remain in Israel, larger communities in Jordan; most Circassians of the Golan left in the 1967 war.",
   domain:[1850, 2026],
