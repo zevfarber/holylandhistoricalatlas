@@ -120,7 +120,7 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 
 <div class="panel">
   <p><b>Beta, and on its own for now.</b> This page tries out how the atlas will trace a people through time. It is not on the map yet: once the shape is right, it will be joined to the map the way the cities and the borders were.</p>
-  <p>Worked through so far: the <b>Canaanites / Amorites</b>, <b>Hurrians</b>, <b>Israelites</b> (one line that becomes two: <b>Judeans → Jews</b> and <b>Samaritans</b>), <b>Amalekites</b>, <b>Midianites / Kenites</b>, <b>Philistines</b>, <b>Edomites / Idumeans</b>, <b>Moabites</b>, <b>Ammonites</b>, <b>Phoenicians (coastal Canaanites)</b> and <b>Nabataeans</b> (ancient), first frames for the <b>Greeks</b>, <b>Romans</b>, <b>Arabs</b>, <b>Armenians</b> and <b>Druze</b>, and the <b>Circassians</b> (modern). Most are a first pass from sources already on the atlas and from published editions; every open point is listed under “still to do” for that people.</p>
+  <p>Worked through so far: the <b>Canaanites / Amorites</b>, <b>Hurrians</b>, <b>Israelites</b> (one line that becomes two: <b>Judeans → Jews</b> and <b>Samaritans</b>), <b>Amalekites</b>, <b>Midianites / Kenites</b>, <b>Philistines</b>, <b>Edomites / Idumeans</b>, <b>Moabites</b>, <b>Ammonites</b>, <b>Phoenicians (coastal Canaanites)</b> and <b>Nabataeans</b> (ancient), first frames for the <b>Greeks</b>, <b>Romans</b>, <b>Arabs</b>, <b>Armenians</b>, <b>Druze</b> and <b>Maghrebis</b>, and the <b>Circassians</b>, <b>Bosnians</b>, <b>German Templers</b> and <b>Bahá'ís</b> (modern). Most are a first pass from sources already on the atlas and from published editions; every open point is listed under “still to do” for that people.</p>
   <p><b>How to read the bands.</b> A band shows how clearly our sources show a people as a <i>distinct group</i> in the land, not how many they were. Short of an expulsion, peoples rarely end on a date: they thin out, mix and change names, so the band fades. A dotted line after a band means the <i>name</i> lived on after the people.</p>
 </div>
 
@@ -131,12 +131,12 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 
 <h2>All peoples, one time line</h2>
 <div class="ov"><svg id="ov" viewBox="0 0 1000 200" role="img" aria-label="Peoples on one time line"></svg>
+  <p id="waiting" style="font-size:13.5px;font-style:italic;color:var(--ink-soft);margin:6px 0 8px"></p>
   <div class="legend">
     <span><svg width="46" height="12"><defs><linearGradient id="lg1"><stop offset="0" stop-color="#7a6a55" stop-opacity="0"/><stop offset=".5" stop-color="#7a6a55" stop-opacity=".85"/><stop offset="1" stop-color="#7a6a55" stop-opacity=".1"/></linearGradient></defs><rect width="46" height="12" rx="3" fill="url(#lg1)"/></svg> a people, fading in and out</span>
     <span><svg width="40" height="12"><line x1="2" y1="6" x2="38" y2="6" stroke="#7a6a55" stroke-width="2" stroke-dasharray="2 4" stroke-linecap="round"/></svg> only the name lives on</span>
     <span><svg width="14" height="14"><path d="M7 1 L13 7 L7 13 L1 7 Z" fill="#8a2f2f"/></svg> removal stop on the main map</span>
     <span><svg width="14" height="14"><circle cx="7" cy="7" r="4.5" fill="#fff" stroke="#2c2924" stroke-width="1.6"/></svg> arrival or event</span>
-    <span>Grey rows: on the list, not yet researched (nothing is drawn before it is).</span>
   </div>
 </div>
 
@@ -146,7 +146,7 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 <div class="panel"><p>The Bible also tells of giants who lived in the land long ago. Scholars note how closely these stories resemble the tales of giants and demigods in Greek and ancient Near Eastern mythology. They are shown here where the stories place them.</p></div>
 <div id="legend"></div>
 
-<h2>Next on the list</h2>
+<h2 id="nextlist">Next on the list</h2>
 <div class="next" id="next"></div>
 
 <footer>
@@ -154,7 +154,7 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 </footer>
 </div>
 
-<script src="peoples.js?v=29"></script>
+<script src="peoples.js?v=30"></script>
 <script>
 (function(){
 "use strict";
@@ -257,7 +257,7 @@ function familyChart(p, host){
 /* ---------- overview ---------- */
 (function overview(){
   const svg = $("ov"), defs = el("defs", {}, svg);
-  const D0 = -2000, D1 = 2030, L = 190, R = 985, rows = P.length + NEXT.length, RH = 30, top = 8;
+  const D0 = -2000, D1 = 2030, L = 190, R = 985, rows = P.length, RH = 30, top = 8;
   const H = top + rows * RH + 28; svg.setAttribute("viewBox", `0 0 1000 ${H}`);
   const X = t => L + (t - D0) / (D1 - D0) * (R - L);
   axis(svg, X, D0, D1, top + rows * RH + 4, 500, top);
@@ -273,11 +273,7 @@ function familyChart(p, host){
   // a people that grows out of another: a curved link from the parent's row down to the child's, in the child's colour
   P.forEach((p, i) => { if (!p.from) return; const k = P.findIndex(q => q.id === p.from.id); if (k < 0) return;
     link(svg, X(p.from.y), top + k * RH + RH/2, top + i * RH + RH/2, p.color, 3); });
-  NEXT.forEach((n, j) => {
-    const y = top + (P.length + j) * RH;
-    const t = el("text", {x:L - 10, y:y + RH/2 + 4, "text-anchor":"end", "font-size":13.5, fill:"#9a9080", class:"nx"}, svg); t.textContent = n.name;
-    const s = el("text", {x:L + 6, y:y + RH/2 + 4, "font-size":12, "font-style":"italic", fill:"#9a9080"}, svg); s.textContent = "not yet researched";
-  });
+  const w = $("waiting"); if (w && NEXT.length) w.innerHTML = `${NEXT.length} more peoples are on the list and not yet researched: <a href="#nextlist">see “Next on the list”</a>.`;
 })();
 
 /* ---------- one people ---------- */
