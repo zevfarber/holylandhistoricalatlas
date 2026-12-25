@@ -1128,6 +1128,59 @@ window.PEOPLES = [
   todo:["A research brief on the Druze is out; its report will be applied here.","When Druze first lived in the Galilee: the earliest dated record.","A Druze text for the community's own names.","The Upper Galilee villages, by date, from the Ottoman and British lists.","Whole-country figures: 1922, 1931, today.","How states have counted the Druze (as Arabs or apart), and what Druze have said about it, each in their own words.","1948: the Druze villages' own accounts."] },
 
 /* ======================================================================= */
+{ id:"franks", name:"Franks (Latins)", era:"1099 → 1291", color:"#8b3a3a",
+  lede:"Western Christians who came with the First Crusade and after it, and their children born here. They spoke French and Italian dialects, prayed in Latin, and ruled the Kingdom of Jerusalem. They were always a minority in it: most of the kingdom's people were local Muslims and Eastern Christians, with small Jewish and Samaritan communities. They lived mostly in the towns and castles, and left in two great departures, 1187 and 1291.",
+  domain:[1050, 1350],
+  presence:[[1099,0],[1110,0.5],[1150,0.85],[1186,1],[1188,0.25],[1195,0.45],[1240,0.55],[1265,0.4],[1290,0.3],[1291,0.02],[1300,0]],
+  phases:[{from:1099, to:1187, label:"The kingdom, with Jerusalem"},{from:1187, to:1291, label:"The coast, from Akko"}],
+  ending:{ type:"expelled", label:"Driven out with the fall of Akko, 1291" },
+  q:{
+    came:{ status:"consensus",
+      text:"With the armies of the First Crusade, which took Jerusalem in 1099, and then by sea over the next two centuries: settlers, pilgrims who stayed, knights of the military orders, and merchants from the Italian cities. The anchors for the conquest itself are on the main map; a settler's own account of coming is still to quote." },
+    names:{
+      own:{ status:"anchor", text:"Latins, by their church, and Franks. A chaplain of the first king of Jerusalem, writing a generation after the conquest, says the newcomers were already becoming people of the land.",
+        anchors:[
+          { orig:"nam qui fuimus Occidentales, nunc facti sumus Orientales. qui fuit Romanus aut Francus, hac in terra factus est Galilaeus aut Palaestinus.", trans:"“For we who were Westerners have now become Easterners. He who was a Roman or a Frank has in this land become a Galilean or a Palestinian.”", where:"Fulcher of Chartres, Historia Hierosolymitana III.37.3, c. 1124. Hagenmeyer ed. (1913), p. 748" }
+        ] },
+      others:[
+        { n:"al-Ifranj", orig:"الإفرنج", by:"Arabic writers, for all the western Christians whatever their country", status:"anchor",
+          anchor:{ orig:"على بلاد الافرنج", trans:"“…through the lands of the Franks.”", where:"Ibn Jubayr, Travels (1184), Wright–de Goeje ed. (1907), pp. 287–288" } },
+        { n:"Crusaders", orig:"", by:"later writers; not a name they used for the settled population", status:"consensus" }
+      ] },
+    where:{ status:"anchor", text:"In the towns, above all Jerusalem (until 1187), Akko and Tyre, and in castles and a number of planned villages. The countryside stayed largely Muslim and Eastern Christian: a Muslim traveller of 1184 describes Muslim farmers under Frankish lords between Tibnin and Akko. The area drawn is the kingdom they ruled about 1180, not an area they filled.",
+      anchors:[
+        { orig:"La seignorie de Baruth deit XXI. chevaliers.", trans:"“The lordship of Beirut owes 21 knights.”", where:"John of Ibelin, Livre des Assises, Beugnot ed. (1841), ch. 271, p. 426. One line of the list of lordships and the knights each owed" }
+      ] },
+    population:[
+      { y:1187, label:"Jerusalem, 1187", value:"“more than a hundred thousand” in the city (ʿImād al-Dīn); “sixty thousand men … besides the women and children” (Ibn al-Athīr)", status:"ancient", how:"Figures of the conquerors' own writers for everyone in the besieged city, swollen with refugees. They are not a count of Franks.", source:"Quoted in full on the 1187 stop of the main map" },
+      { y:1180, label:"The whole kingdom", value:"Nothing gathered yet", status:"none", how:"Modern estimates exist and are still to enter, each with its author.", source:"" }
+    ],
+    ending:{ status:"anchor", text:"Twice. In 1187, after Hattin, Saladin took Jerusalem and most of the kingdom; the Latin inhabitants left on paying a ransom, and those who could not pay were enslaved. A smaller kingdom lived on along the coast from Akko. Baybars took its towns one by one in the 1260s, and in 1291 Akko fell; the remaining towns were given up within weeks, and those who could sailed for Cyprus. Not everyone could: at Tyre the poor stayed behind.",
+      anchors:[
+        { orig:"وكانت قاعدة الصلح انهم قطعوا على انفسهم عن كل رجل عشرة دنانير وعن كل امراة خمسة دنانير صورية وعن كل صغير ذكر او انثى دينارا واحدا فمن احضر القطيعة سلم نفسه والا اخذ اسيرا", trans:"“The basis of the peace was that they bound themselves, for each man ten dinars, for each woman five Tyrian dinars, for each child, male or female, one dinar. Whoever brought the payment saved himself; otherwise he was taken captive.”", where:"Bahāʾ al-Dīn (Saladin's secretary), al-Nawādir, Recueil des historiens des croisades, Historiens orientaux III, p. 101.7–13" },
+        { orig:"Et ensi fu prise & délivre la dite sité d'Acre le jour dou veredy, à .xviij. jours de may dou dit an", trans:"“And so the said city of Akko was taken and delivered up on Friday 18 May of that year.”", where:"Templar of Tyre, Gestes des Chiprois, p. 256" },
+        { orig:"& les povres gens chaitis demourerent, homes & femes & anfans, que n'en avoyent vaissiau ou recullir", trans:"At Tyre: “and the poor wretched people stayed, men, women and children, who had no ship to take them”.", where:"Templar of Tyre, Gestes des Chiprois, §504, p. 254" }
+      ],
+      views:[] }
+  },
+  events:[
+    { y:1099, label:"The First Crusade takes Jerusalem", kind:"arrive", map:"crusader", status:"consensus", text:"The Frankish settlement begins. What happened to the city's Muslims and Jews in 1099 is told on Jerusalem's own stops on the main map." },
+    { y:1187, label:"Franks leave Jerusalem", kind:"removal", map:"dep1187", status:"anchor", text:"After Hattin, Saladin takes Jerusalem on terms: ransom and safe conduct to Tyre for those who can pay, slavery for those who cannot. The sources' numbers are on the main map." },
+    { y:1229, label:"Jerusalem back by treaty", kind:"event", status:"consensus", text:"A treaty between Frederick II and the sultan al-Kāmil returns Jerusalem to the Franks; they lose it for good in 1244. Each side's account is on the main map." },
+    { y:1265, label:"Baybars takes the coastal towns", kind:"removal", map:"dep1265", status:"anchor", text:"Caesarea, Arsuf and Haifa in 1265, Safed in 1266, Jaffa in 1268: town after town is taken and razed." },
+    { y:1291, label:"Akko falls", kind:"removal", map:"dep1291", status:"anchor", text:"Akko is stormed in May 1291; Tyre, Sidon, Beirut and ʿAtlit are given up within weeks. The refugees go to Cyprus." }
+  ],
+  places:[
+    { label:"c. 1180", y:1180, status:"consensus", note:"The Kingdom of Jerusalem at its widest, as drawn on the main map: the area Franks ruled. They lived in its towns and castles, a minority among Muslims and Eastern Christians. The edge is approximate.",
+      areas:[[[34.28,31.42],[34.55,31.25],[35.1,31.2],[35.38,31],[35.42,30.3],[35.6,30.15],[35.78,30.4],[35.95,31],[35.9,31.6],[35.75,31.9],[35.62,32.05],[35.6,32.6],[35.7,32.8],[35.68,33],[35.65,33.25],[35.55,33.35],[35.75,33.55],[35.7,33.75],[35.62,34.08],[35.3,34.12],[35.1,33.3],[34.95,32.8],[34.75,32.05],[34.28,31.42]]], faintAreas:[0],
+      towns:[["Jerusalem",[35.235,31.777]],["Akko",[35.069,32.921]],["Tyre",[35.195,33.271]],["Jaffa",[34.755,32.055]],["Caesarea",[34.892,32.5]],["Kerak",[35.7,31.18]]] },
+    { label:"c. 1280", y:1280, status:"consensus", note:"The last years: a strip of coast towns, with Akko as the capital.",
+      areas:[], towns:[["Akko",[35.069,32.921]],["Tyre",[35.195,33.271]],["Sidon",[35.371,33.56]],["Beirut",[35.5,33.9]],["ʿAtlit",[34.935,32.705]],["Haifa",[34.99,32.82]]] }
+  ],
+  related:[{href:"../merged/#crusader", t:"The kingdom on the map"},{href:"../merged/#akko", t:"Akko on the map"},{href:"../merged/#belvoir", t:"Belvoir castle"},{href:"../merged/#atlit", t:"ʿAtlit"}],
+  todo:["Modern estimates of how many Franks lived in the kingdom, each with its author.","Frankish villages in the countryside: the charters, and the scholars who argue for wider rural settlement against those who see the Franks as town-dwellers; each side in its own words.","A settler's own account of coming.","Franks who stayed after 1291, and what became of them.","The Italian merchant quarters (Genoa, Venice, Pisa) get a line of their own.","The Latin (Roman Catholic) church in the land after 1291 belongs with the Christian churches, not here."] },
+
+/* ======================================================================= */
 { id:"maghrebis", name:"Maghrebis", era:"Medieval → 1967", color:"#b07a3a",
   lede:"Muslims from North Africa (the Maghrib). In Jerusalem they lived for centuries in a quarter of their own beside the Western Wall, endowed for them by a pious foundation, the waqf of Abu Madyan; others came as soldiers of the Ottoman pashas in the 18th century, and others again after France took Algeria. In 1922 the British counted them among the country's Muslims and noted them separately in Jerusalem and in Galilee. This is a first frame.",
   domain:[1100, 2030],
@@ -1462,7 +1515,39 @@ window.PEOPLES = [
       areas:[], towns:[["Dimona",[35.033,31.07]],["Arad",[35.213,31.26]],["Mitzpe Ramon",[34.801,30.61]]] }
   ],
   related:[{href:"../merged/#arad", t:"Arad on the map"},{href:"../merged/#mitzpe-ramon", t:"Mitzpe Ramon on the map"}],
-  todo:["The community's own writings on who they are, in their words.","Official texts: the 1970 amendment, the residency decisions of the 1990s and 2003, the 2021 refusals, the 2025 ruling (court, date, wording).","Deportations of the 1970s and 1980s: how many, when; whether any was large enough for a removal stop.","Numbers by town, from an official count.","How Israeli rabbinic and state bodies have described the community, in their words."] }
+  todo:["The community's own writings on who they are, in their words.","Official texts: the 1970 amendment, the residency decisions of the 1990s and 2003, the 2021 refusals, the 2025 ruling (court, date, wording).","Deportations of the 1970s and 1980s: how many, when; whether any was large enough for a removal stop.","Numbers by town, from an official count.","How Israeli rabbinic and state bodies have described the community, in their words."] },
+
+/* ======================================================================= */
+{ id:"beth-el", name:"Beth-El community", era:"1960s → today", color:"#6d8a8f",
+  lede:"A closed community of German Protestants, most of them from Swabia, living at Zikhron Yaʿakov and a few other places. They came because they believe the people of Israel's return to the land has a part in God's plan and wished to stand beside it. They live communally, keep apart, and run a group of factories. They are not Jews and do not seek to convert anyone. This card is a first frame from one newspaper report; most of it is still to anchor.",
+  domain:[1940, 2030],
+  presence:[[1958,0],[1965,0.25],[1985,0.6],[2016,0.85],[2026,0.85]],
+  phases:[{from:1958, to:2026, label:"Zikhron Yaʿakov"}],
+  ending:{ type:"here", label:"Still here" },
+  q:{
+    came:{ status:"thin",
+      text:"A German newspaper report of 2016 says the founder, Emma Berger, a former X-ray nurse from Korntal near Stuttgart, came with her Bible study group at the end of the 1950s, and died in 1984. The year the group settled at Zikhron Yaʿakov, and their own account of why, are still to quote. Source: Agnes Fazekas, Stuttgarter Zeitung, 21 January 2016; a newspaper report, not the community's own words." },
+    names:{
+      own:{ status:"thin", text:"Beth-El, “house of God” in Hebrew, also the name of their company, Beth-El Industries. A text of their own is still to quote." },
+      others:[
+        { n:"“the Germans”", orig:"", by:"neighbours in Zikhron Yaʿakov, in everyday speech", status:"general" }
+      ] },
+    where:{ status:"thin", text:"Zikhron Yaʿakov, where the community house and the main factory stand. A magazine for English speakers in Israel names Binyamina, Magen Shaul, the Golan and Haifa as well; those are still to check." },
+    population:[
+      { y:2016, label:"2016", value:"about 900", status:"estimate", how:"A newspaper's round figure; whether it counts Zikhron Yaʿakov alone or every branch is not said.", source:"Stuttgarter Zeitung, 21 January 2016", check:"no official count found" }
+    ],
+    ending:{ status:"general", text:"They are here. The same report says that in the early years neighbours took them for missionaries and threw stones, and that the community drew in on itself. Their standing in law (residence, citizenship, army service) is still to gather from sources.", anchors:[], views:[] }
+  },
+  events:[
+    { y:1960, label:"The group arrives from Württemberg", kind:"arrive", map:"zikhron", status:"thin", text:"“End of the 1950s”, says the 2016 report. The exact year is still to anchor." },
+    { y:1984, label:"The founder dies", kind:"event", status:"thin", text:"Emma Berger dies, by the same report." }
+  ],
+  places:[
+    { label:"Today", y:2026, status:"thin", note:"Zikhron Yaʿakov is from the newspaper report. The other places are named in one magazine article and still to check.",
+      areas:[], towns:[["Zikhron Yaʿakov",[34.954,32.571]],["Binyamina",[34.95,32.52]]] }
+  ],
+  related:[{href:"../merged/#zikhron", t:"Zikhron Yaʿakov on the map"},{href:"#templers", t:"German Templers, an earlier and unrelated German community"}],
+  todo:["The community's own words about who they are and why they came.","The year of arrival and of settling at Zikhron Yaʿakov.","Where else members live, and how many.","Their standing in Israeli law; army service.","The early hostility and how relations changed, from both sides.","Two Israeli newspaper pieces (Haaretz 2009, TheMarker 2011) are named in our notes and still to open."] }
 ];
 
 // Peoples on Zev's list not yet worked through. Shown as rows with no band, so nothing is drawn before it is researched.
@@ -1472,7 +1557,6 @@ window.PEOPLES_NEXT = [
   { name:"Georgians", era:"Byzantine period → Ottoman", hint:"A monastic community in and around Jerusalem. To research." },
   { name:"Arab tribes of the conquest", era:"Early Islamic", hint:"Judham, Lakhm and the other tribes settled in the districts of Filastin and al-Urdunn. Each tribe to be named from the sources." },
   { name:"Persians", era:"Early Islamic", hint:"Persian garrisons and settlers in the early Islamic towns. To research." },
-  { name:"Franks (Latins)", era:"Crusader period", hint:"Western Christians of the Crusader kingdom; their expulsions and departures are already removal stops on the main map." },
   { name:"Italian merchant colonies", era:"Crusader period", hint:"Venetians, Genoese and Pisans with their own quarters in Akko and Tyre." },
   { name:"Kurds", era:"Ayyubid period on", hint:"Came with Saladin's armies; later families and quarters in the towns. To research." },
   { name:"Mamluks", era:"Mamluk period", hint:"A ruling military class brought from outside, first Turkic and later Circassian. Whether they count as a people of the land is itself a question." },
@@ -1484,7 +1568,6 @@ window.PEOPLES_NEXT = [
   { name:"African Muslims of Jerusalem", era:"Ottoman → today", hint:"A community beside the Haram. To research." },
   { name:"Ahmadiyya", era:"1920s → today", hint:"The community of Kababir on the Carmel. To research." },
   { name:"Christian churches", era:"Late antiquity → today", hint:"Copts, Ethiopians, Maronites, Syriac Christians. Religious communities cut across peoples, so how they are shown waits for the two-level design." },
-  { name:"Beth-El community", era:"1963 → today", hint:"German Protestant Christians who came with Emma Berger from the Stuttgart area in 1963 and settled at Zikhron Yaʿakov. A magazine report gives about 900 members in Israel, at Zikhron Yaʿakov, Binyamina, Magen Shaul, the Golan and Haifa; to check at better sources." },
   { name:"Yemenite Jews", era:"1880s → today", hint:"Arrivals from the 1880s and the airlift of 1949–50. A group within the Jews, to be shown at the finer level of the two-level design." },
   { name:"Jews from the former Soviet Union", era:"1970s → today", hint:"The large immigration of the 1970s and after 1989, including family members who are not Jewish by religious law. Numbers and how people name themselves to research." },
   { name:"Ethiopian Jews (Beta Israel)", era:"1980s → today", hint:"The airlifts of 1984 and 1991 and later arrivals. Their own name and others' names for them to research." },
