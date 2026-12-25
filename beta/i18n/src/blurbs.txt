@@ -539,7 +539,7 @@ Kibbutz refounded 1967. Status contested. Position approximate.|קיבוץ שנ�
 A village at the edge of the Hula valley, among springs and streams; founded anew in the 19th century on an older site.|כפר בקצה עמק החולה, בין מעיינות ונחלים; נוסד מחדש במאה ה־19 על אתר ישן יותר.|قرية على حافة سهل الحولة، بين الينابيع والجداول؛ أُسست من جديد في القرن 19 على موقع أقدم.
 An Arab village of about 1,840 people, with a mosque, markets, a school and a clinic.|כפר ערבי בן כ־1,840 נפש, ובו מסגד, שווקים, בית ספר ומרפאה.|قرية عربية من نحو 1,840 نسمة، فيها مسجد وأسواق ومدرسة وعيادة.
 Its people fled to Lebanon on 11 May 1948 and were not allowed back.|תושביו ברחו ללבנון ב־11 במאי 1948 ולא הורשו לחזור.|فرّ أهلها إلى لبنان في 11 أيار/مايو 1948 ولم يُسمح لهم بالعودة.
-The village core, now inside Kiryat Shmona: immigrants lived in its houses from 1949; little remains but the mosque.|גרעין הכפר, היום בתוך קריית שמונה: עולים גרו בבתיו מ־1949; לא נותר ממנו הרבה מלבד המסגד.|نواة القرية، وهي اليوم داخل كريات شمونة: سكن مهاجرون في بيوتها منذ 1949؛ ولم يبقَ منها إلا القليل سوى المسجد.
+The village core, now inside Kiryat Shmona: immigrants lived in its houses from 1949; little remains but the mosque.|גרעין הכפר, היום בתוך קריית שמונה: מהגרים גרו בבתיו מ־1949; לא נותר ממנו הרבה מלבד המסגד.|نواة القرية، وهي اليوم داخل كريات شمونة: سكن مهاجرون في بيوتها منذ 1949؛ ولم يبقَ منها إلا القليل سوى المسجد.
 The town founded from 1949 on and around the site of al-Khāliṣa.|העיר שנוסדה מ־1949 על אתר אל־ח׳אלצה וסביבו.|البلدة التي أُسست منذ 1949 على موقع الخالصة وحوله.
 The village mosque, at the north-east edge of the built-up village.|מסגד הכפר, בקצה הצפון־מזרחי של השטח הבנוי.|مسجد القرية، عند الطرف الشمالي الشرقي للقرية المبنية.
 Left with the village in May 1948.|ננטש עם הכפר במאי 1948.|تُرك مع القرية في أيار/مايو 1948.
@@ -579,7 +579,7 @@ Taken by Israeli forces in Operation Dani, July 1948.|נכבש בידי כוחו
 Israel's main airport, later named for Ben-Gurion.|שדה התעופה הראשי של ישראל, שנקרא אחר כך על שם בן־גוריון.|المطار الرئيسي في إسرائيل، سُمّي لاحقًا باسم بن غوريون.
 The old village. Position: OpenStreetMap.|הכפר הישן. מיקום: OpenStreetMap.|القرية القديمة. الموقع: OpenStreetMap.
 The Arab quarter of the town. Position: OpenStreetMap.|השכונה הערבית של העיר. מיקום: OpenStreetMap.|الحي العربي في البلدة. الموقع: OpenStreetMap.
-Founded 1957 for new immigrants. Position: OpenStreetMap.|נוסדה בשנת 1957 לעולים חדשים. מיקום: OpenStreetMap.|أُسست سنة 1957 لمهاجرين جدد. الموقع: OpenStreetMap.
+Founded 1957 for new immigrants. Position: OpenStreetMap.|נוסדה בשנת 1957 למהגרים חדשים. מיקום: OpenStreetMap.|أُسست سنة 1957 لمهاجرين جدد. الموقع: OpenStreetMap.
 Where the hostages were held in May 1974: see the May 1974 stop. Position approximate.|המקום שבו הוחזקו בני הערובה במאי 1974: ראו את תחנת מאי 1974. המיקום משוער.|حيث احتُجز الرهائن في أيار/مايو 1974: انظر محطة أيار/مايو 1974. الموقع تقريبي.
 Where the rocket fell on 27 July 2024. Position: OpenStreetMap.|המקום שבו נפלה הרקטה ב־27 ביולי 2024. מיקום: OpenStreetMap.|حيث سقط الصاروخ في 27 تموز/يوليو 2024. الموقع: OpenStreetMap.
 A Druze village on the Hermon slope.|כפר דרוזי על מדרון החרמון.|قرية درزية على سفح جبل الشيخ (حرمون).
