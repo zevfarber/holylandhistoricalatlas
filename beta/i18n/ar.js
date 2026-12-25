@@ -1852,7 +1852,7 @@ window.I18N_DATA = {"t":{"HolyLand Historical Atlas":"الأطلس التاري�
 "The Judahites left in the land after 586 BCE (in the Bible's words, “all the people, both small and great”)":"أهل يهوذا الذين بقوا في البلاد بعد 586 ق.م (بكلمات الكتاب المقدس العبري، «جميع الشعب من الصغير إلى الكبير»)",
 "Fear of Babylon's reprisal after the murder of its governor":"الخوف من انتقام بابل بعد مقتل حاكمها",
 "Egypt (Tahpanhes and elsewhere)":"مصر (تحفنحيس وغيرها)",
-"The only account is the Bible's (2 Kings 25 and Jeremiah 40–43), written after the events. How many left, and whether the land was emptied, is debated.":"الرواية الوحيدة هي رواية الكتاب المقدس العبري (الملوك الثاني 25 وإرميا 40–43)، وقد كُتبت بعد الأحداث. وكم غادر من الناس، وهل خلت البلاد، موضع جدل.",
+"The only account is the Bible's (2 Kings 25 and Jeremiah 40–43), written after the events. How many left, and whether the land was emptied, is debated.":"الرواية الوحيدة هي رواية الكتاب المقدس العبري (الملوك الثاني 25 وإرميا 40–43)، وقد كُتبت بعد الأحداث. وكم غادر من الناس، وهل أُفرغت البلاد، موضع جدل.",
 "Artaxerxes III, king of Persia":"أرتحششتا الثالث ملك فارس",
 "Killed; prisoners taken to Babylon and Susa":"قُتلوا؛ وأُخذ أسرى إلى بابل وسوسة",
 "No Persian or Sidonian account has been found.":"لم يُعثر على أي رواية فارسية أو صيداوية.",
