@@ -242,7 +242,7 @@ The modern town east of the ancient city. Position approximate.|העיר המו�
 The village, its synagogue and the house of Peter. Position approximate.|הכפר, בית הכנסת שלו ובית פטרוס. המיקום משוער.|القرية وكنيسها وبيت بطرس. الموقع تقريبي.
 The excavated village. Position approximate.|הכפר החפור. המיקום משוער.|القرية المنقَّبة. الموقع تقريبي.
 One of the Druze villages of the Carmel, founded in the 17th or 18th century. Position: the old core of today's town, by the Druze place of worship (estimate, within about 150 m).|אחד מכפרי הדרוזים בכרמל, נוסד במאה ה־17 או ה־18. מיקום: הגרעין הישן של העיר של היום, ליד בית התפילה הדרוזי (אומדן, בטווח של כ־150 מ׳).|إحدى قرى الدروز في الكرمل، أُسست في القرن 17 أو 18. الموقع: النواة القديمة لبلدة اليوم، عند خلوة الدروز (تقدير، ضمن نحو 150 م).
-Most Carmel Druze villages are emptied; Daliya remains. See the Villages emptied stop.|רוב כפרי הדרוזים בכרמל מתרוקנים; דאליה נשארת. ראו את תחנת הכפרים שהתרוקנו.|تخلو معظم قرى الدروز في الكرمل؛ وتبقى الدالية. انظر محطة القرى التي أُفرغت.
+Most Carmel Druze villages are emptied; Daliya remains. See the Villages emptied stop.|רוב כפרי הדרוזים בכרמל מתרוקנים; דאליה נשארת. ראו את תחנת הכפרים שהתרוקנו.|تُفرَغ معظم قرى الدروز في الكرمل؛ وتبقى الدالية. انظر محطة القرى التي أُفرغت.
 All its people leave for the Golan in 1845 and most come back. See the 1845 stop.|כל תושביו עוזבים לגולן בשנת 1845 ורובם חוזרים. ראו את תחנת 1845.|يغادر أهلها جميعًا إلى الجولان سنة 1845 ويعود معظمهم. انظر محطة 1845.
 A Druze village of stone and mud houses, 300 to 750 people.|כפר דרוזי של בתי אבן ובוץ, 300 עד 750 נפש.|قرية درزية من بيوت الحجر والطين، من 300 إلى 750 نسمة.
 A mainly Druze village: 993 people in 1922, 2,060 in 1945.|כפר דרוזי ברובו: 993 נפש ב־1922, 2,060 ב־1945.|قرية معظم أهلها دروز: 993 نسمة سنة 1922، و2,060 سنة 1945.
@@ -435,10 +435,10 @@ An Egyptian fortress on the hill, with its gate.|מבצר מצרי על הגבע
 A port town of the coast.|עיר נמל לאורך החוף.|بلدة مرفئية على الساحل.
 A Phoenician port of the Sidonians.|נמל פיניקי של הצידונים.|ميناء فينيقي للصيداويين.
 A Greek port town on the hill.|עיר נמל יוונית על הגבעה.|بلدة مرفئية يونانية على التل.
-A harbour town of Judaea.|עיר נמל של יהודה.|بلدة مرفئية لليهودية.
+A harbour town of Judaea.|עיר נמל של יהודה.|بلدة مرفئية في منطقة اليهودية.
 A Christian port town and bishop's seat.|עיר נמל נוצרית ומושב בישוף.|بلدة مرفئية مسيحية ومقر أسقف.
 The walled port of Ramla.|נמלה המבוצר של רמלה.|ميناء الرملة المسوّر.
-The crusaders' port town and county seat, walled.|עיר הנמל של הצלבנים ומושב הרוזנות, מוקפת חומה.|بلدة مرفئية الصليبيين ومقر الكونتية، مسوّرة.
+The crusaders' port town and county seat, walled.|עיר הנמל של הצלבנים ומושב הרוזנות, מוקפת חומה.|البلدة المرفئية للصليبيين ومقر الكونتية، مسوّرة.
 A small town at the anchorage, its citadel pulled down in 1268.|עיר קטנה ליד המעגן, שמצודתה נהרסה בשנת 1268.|بلدة صغيرة عند المرسى، هُدمت قلعتها سنة 1268.
 The old town on its hill above the port.|העיר הישנה על גבעתה מעל הנמל.|البلدة القديمة على تلّها فوق الميناء.
 The old city at the heart of a large Arab town.|העיר העתיקה בלב עיר ערבית גדולה.|البلدة القديمة في قلب مدينة عربية كبيرة.
