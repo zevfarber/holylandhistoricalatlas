@@ -1373,7 +1373,51 @@ window.PEOPLES = [
     { label:"Since 1868", y:1922, status:"anchor", note:"Akko and Haifa.", areas:[], towns:[["Akko",[35.07,32.925]],["Haifa",[34.99,32.815]]] }
   ],
   related:[{href:"../merged/#akko", t:"Akko on the map"},{href:"../merged/#haifa", t:"Haifa on the map"}],
-  todo:["The handbook says ʿAbdu'l-Bahá died “at Acre”; the community's own record says Haifa: check and correct.","The shrines at Bahjí and on Mount Carmel: dates, from the community's sources.","Today's numbers and who the residents are.","The community's own words for itself and for this land."] }
+  todo:["The handbook says ʿAbdu'l-Bahá died “at Acre”; the community's own record says Haifa: check and correct.","The shrines at Bahjí and on Mount Carmel: dates, from the community's sources.","Today's numbers and who the residents are.","The community's own words for itself and for this land."] },
+
+/* ======================================================================= */
+{ id:"hebrew-israelites", name:"African Hebrew Israelites", era:"1968 → today", color:"#7a4f9a",
+  lede:"A community of African Americans, and now their children and grandchildren born here, who hold that they descend from the ancient Israelites. Led by Ben Ammi Ben-Israel, born Ben Carter in Chicago, the first families left the United States in the 1960s, spent a short time in Liberia, and reached Israel in 1968. Their centre is the Village of Peace in Dimona. Israel does not count them as Jews under the Law of Return, and their legal standing has been argued over for more than fifty years.",
+  domain:[1950, 2030],
+  presence:[[1968,0],[1972,0.4],[1990,0.6],[2003,0.75],[2026,0.8]],
+  phases:[{from:1968, to:1990, label:"Without status"},{from:1990, to:2030, label:"Residency, step by step"}],
+  ending:{ type:"here", label:"Still here, in Dimona and other towns of the Negev" },
+  q:{
+    came:{ status:"anchor",
+      text:"In 1968, from Chicago by way of Liberia: Ben-Israel and several dozen families, as the Associated Press tells it from the community's own account. Others followed. Children born here have known no other country.",
+      anchors:[
+        { orig:"“We're Judeans by our tribal affiliation”", trans:"", where:"Ahmadiel Ben Yehudah, a community elder and spokesman, to the Associated Press (I. Ben Zion, 21 July 2023, as printed in The Times of Israel)" }
+      ] },
+    names:{
+      own:{ status:"anchor", text:"African Hebrew Israelites of Jerusalem; Hebrew Israelites. By descent, they say, Judeans.", anchors:[] },
+      others:[
+        { n:"Black Hebrews", orig:"הכושים העבריים · העבריים", by:"Israeli and foreign press; common speech", status:"general" }
+      ] },
+    where:{ status:"general", text:"Dimona above all, where the Village of Peace is; the press speaks of “remote towns in southern Israel”, and Arad and Mitzpe Ramon are commonly named. Their numbers by town are still to gather." },
+    population:[
+      { y:2023, label:"2023", value:"About 3,000", status:"estimate", how:"The Associated Press's figure: about 500 with citizenship, most of the rest permanent residents, about 130 with no formal status.", source:"AP, 21 July 2023" },
+      { y:2025, label:"2025", value:"About 2,000", status:"estimate", how:"The community spokesman's figure. The two do not agree; an official count is still to find.", source:"Ashriel Moore, to Religion News Service, 2 May 2025" }
+    ],
+    ending:{ status:"anchor", text:"Still here, and the argument over who may stay is not over. As the press reports it: the first arrivals were given citizenship and then lost it when the Law of Return was amended in 1970; for two decades most had no status; temporary residency came in the early 1990s and permanent residency after 2002, when a member of the community was among those killed in an attack on a bat mitzvah party. In 2021 the Interior Ministry refused residency to about 130 members who had applied in 2015 and issued deportation orders against 49 of them; four left and 45 appealed. In spring 2025 a court ruling put most of them on a path to residency. This is not shown as a removal stop: the orders touched dozens, not the community, and most were not carried out. Earlier deportations, in the 1970s and 1980s, are still to research.",
+      anchors:[
+        { orig:"“It's not clear why their first requests (for residency) were only submitted in 2015”", trans:"", where:"Israel's Population and Immigration Authority, to the Associated Press, 21 July 2023" },
+        { orig:"“I feel like the government has been merciless to me and my children”", trans:"", where:"Toveet Israel, 53, of Dimona for 24 years, to the Associated Press, 21 July 2023" },
+        { orig:"“We've never had issues with the Israeli public. It's always been with the Israeli government.”", trans:"", where:"Ashriel Moore, community spokesman, to Religion News Service, 2 May 2025" }
+      ], views:[] }
+  },
+  events:[
+    { y:1968, label:"The first families arrive", kind:"arrive", status:"anchor", text:"From Chicago, by way of Liberia (AP, from the community's account)." },
+    { y:1970, label:"The Law of Return amended; citizenship lost", kind:"event", status:"consensus", text:"As the press reports it. The law's text and the decisions on the community are still to anchor." },
+    { y:1991, label:"Temporary residency", kind:"event", status:"consensus", text:"Early 1990s (AP)." },
+    { y:2002, label:"Permanent residency begins", kind:"event", status:"consensus", text:"After a member of the community is killed in an attack (AP; Religion News Service)." },
+    { y:2021, label:"Deportation orders against 49 members", kind:"event", status:"anchor", text:"Four leave, 45 appeal (AP, 2023). A court ruling in 2025 opens a path to residency for most. Not a removal stop: too few, and mostly not carried out." }
+  ],
+  places:[
+    { label:"Today", y:2020, status:"general", note:"Dimona, with Arad and Mitzpe Ramon as commonly named. Marks, not counts.",
+      areas:[], towns:[["Dimona",[35.033,31.07]],["Arad",[35.213,31.26]],["Mitzpe Ramon",[34.801,30.61]]] }
+  ],
+  related:[{href:"../merged/#arad", t:"Arad on the map"},{href:"../merged/#mitzpe-ramon", t:"Mitzpe Ramon on the map"}],
+  todo:["The community's own writings on who they are, in their words.","Official texts: the 1970 amendment, the residency decisions of the 1990s and 2003, the 2021 refusals, the 2025 ruling (court, date, wording).","Deportations of the 1970s and 1980s: how many, when; whether any was large enough for a removal stop.","Numbers by town, from an official count.","How Israeli rabbinic and state bodies have described the community, in their words."] }
 ];
 
 // Peoples on Zev's list not yet worked through. Shown as rows with no band, so nothing is drawn before it is researched.
