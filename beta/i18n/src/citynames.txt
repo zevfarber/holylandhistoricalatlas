@@ -572,7 +572,7 @@ Wadi Mene'iyeh (Arabic script to check)|Wadi Mene'iyeh (הכתיב הערבי ל
 זכרון יעקב Zikhron Yaʿakov|זכרון יעקב|זכרון יעקב زخرون يعقوب
 1 Samuel 7:1|שמואל א ז א|صموئيل الأول 7:1
 Eutychius (d. 940), Annales, ed. Cheikho (1906), p. 43|אוטיכיוס (סעיד אבן בטריק, מת 940), אנאלים, מהד׳ Cheikho (1906), עמ׳ 43|سعيد بن بطريق (أوتيخيوس، ت. 940)، التاريخ، تحقيق Cheikho (1906)، ص 43
-Survey of Western Palestine, Memoirs III (1883), p. 18|הסקר הבריטי של ארץ ישראל המערבית (SWP), Memoirs III (1883), עמ׳ 18|مسح فلسطين الغربية (SWP)، Memoirs III (1883)، ص 18
+Survey of Western Palestine, Memoirs III (1883), p. 18|״סקר פלסטין המערבית״ (SWP), Memoirs III (1883), עמ׳ 18|مسح فلسطين الغربية (SWP)، Memoirs III (1883)، ص 18
 Judges 1:31|שופטים א לא|القضاة 1:31
 Pliny, Natural History 5.75|פליניוס, תולדות הטבע 5.75|بليني، التاريخ الطبيعي 5.75
 Deuteronomy 3:11 (JPS 1917)|דברים ג יא (JPS 1917)|التثنية 3:11 (JPS 1917)
@@ -588,7 +588,7 @@ Amarna letter EA 320 (Knudtzon 1915, p. 926)|מכתב אל־עמארנה EA 320 
 Judges 14:19|שופטים יד יט|القضاة 14:19
 Pseudo-Scylax §104 (Müller 1855, p. 79)|פסאודו־סקילקס §104 (Müller 1855, עמ׳ 79)|سكيلاكس المنحول §104 (Müller 1855، ص 79)
 Al-Muqaddasī (985), ed. de Goeje, p. 174|אל־מוקדסי (985), מהד׳ דה חוייה, עמ׳ 174|المقدسي (985)، تحقيق دي خويه، ص 174
-Survey of Western Palestine, Memoirs II (1882), p. 410|הסקר הבריטי של ארץ ישראל המערבית (SWP), Memoirs II (1882), עמ׳ 410|مسح فلسطين الغربية (SWP)، Memoirs II (1882)، ص 410
+Survey of Western Palestine, Memoirs II (1882), p. 410|״סקר פלסטין המערבית״ (SWP), Memoirs II (1882), עמ׳ 410|مسح فلسطين الغربية (SWP)، Memoirs II (1882)، ص 410
 Genesis 21:31|בראשית כא לא|التكوين 21:31
 The Madaba mosaic map (6th century), legend no. 104|מפת הפסיפס של מידבא (המאה ה־6), כיתוב מס׳ 104|خريطة مادبا الفسيفسائية (القرن 6)، التعليق رقم 104
 al-Ṭabarī (d. 923), Taʾrīkh al-rusul wa-l-mulūk, of Abraham (OpenITI text of a Beirut edition, vol. 1, pp. 129–130; the Leiden page still to find)|אל־טברי (מת 923), תאריח׳ א־רוסל ואל־מלוכ, על אברהם (נוסח OpenITI של מהדורה ביירותית, כרך 1, עמ׳ 129–130; עמוד מהדורת ליידן עדיין לא נמצא)|الطبري (ت. 923)، تاريخ الرسل والملوك، عن إبراهيم (نص OpenITI لطبعة بيروتية، المجلد 1، ص 129–130؛ ولم يُعثر بعد على صفحة طبعة ليدن)
@@ -625,7 +625,7 @@ Babylonian Talmud, Shabbat 26a.|התלמוד הבבלי, Shabbat 26a.|التلم
 Nasir-i Khusraw, Safarnama (1047), ed. Schefer, Persian p. 18. Arabic ‘حيفا’ in al-Maqrīzī, Sulūk 2, p. 19.|נאצר־י ח׳וסראו, Safarnama (1047), מהד׳ Schefer, הנוסח הפרסי עמ׳ 18. בערבית ‘حيفا’ אצל אל־מקריזי, א־סולוכ 2, עמ׳ 19.|ناصر خسرو، سفرنامه (1047)، تحقيق Schefer، النص الفارسي ص 18. وبالعربية ‹حيفا› عند المقريزي، السلوك 2، ص 19.
 Albert of Aachen VII.22, RHC Occ. IV, p. 521.|אלברט מאאכן VII.22, RHC Occ. IV, עמ׳ 521.|ألبرت الآخني VII.22، RHC Occ. IV، ص 521.
 d'Arvieux, Mémoires II (1735), p. 10: the Franks ‘claim it was rebuilt and enlarged by the High Priest Caiaphas’.|d'Arvieux, Mémoires II (1735), עמ׳ 10: הפרנקים ׳טוענים שנבנתה מחדש והורחבה בידי הכוהן הגדול קיפא׳.|d'Arvieux, Mémoires II (1735)، ص 10: الإفرنج ‹يزعمون أن رئيس الكهنة قيافا أعاد بناءها ووسّعها›.
-Survey of Western Palestine, Memoirs I (1881), p. 303: ‘Old Haifa’. Mariti (1760s) calls the new town ‘New Caiffa’.|הסקר הבריטי של ארץ ישראל המערבית (SWP), Memoirs I (1881), עמ׳ 303: ׳חיפה הישנה׳. Mariti (שנות ה־60 של המאה ה־18) קורא לעיר החדשה ‘New Caiffa’.|مسح فلسطين الغربية (SWP)، Memoirs I (1881)، ص 303: ‹حيفا القديمة›. ويسمّي Mariti (ستينيات القرن الثامن عشر) البلدة الجديدة ‘New Caiffa’.
+Survey of Western Palestine, Memoirs I (1881), p. 303: ‘Old Haifa’. Mariti (1760s) calls the new town ‘New Caiffa’.|״סקר פלסטין המערבית״ (SWP), Memoirs I (1881), עמ׳ 303: ׳חיפה הישנה׳. Mariti (שנות ה־60 של המאה ה־18) קורא לעיר החדשה ‘New Caiffa’.|مسح فلسطين الغربية (SWP)، Memoirs I (1881)، ص 303: ‹حيفا القديمة›. ويسمّي Mariti (ستينيات القرن الثامن عشر) البلدة الجديدة ‘New Caiffa’.
 Genesis 23:2|בראשית כג ב|التكوين 23:2
 LMLK jar-handle stamps (see the Iron Age card)|טביעות ׳למלך׳ על ידיות קנקנים (ראו את כרטיס תקופת הברזל)|أختام ‘למלך’ (للملك) على مقابض الجرار (انظر بطاقة العصر الحديدي)
 2 Samuel 2:11|שמואל ב ב יא|صموئيل الثاني 2:11
@@ -660,7 +660,7 @@ Breasted, Ancient Records II, §432 (the Annals of Thutmose III)|Breasted, Ancie
 2 Kings 23:29|מלכים ב כג כט|الملوك الثاني 23:29
 Eusebius, Onomasticon (Lagarde p. 272)|אוסביוס, אונומסטיקון (Lagarde עמ׳ 272)|يوسابيوس، أونوماستيكون (Lagarde ص 272)
 al-Muqaddasī (985), BGA III p. 162|אל־מוקדסי (985), BGA III עמ׳ 162|المقدسي (985)، BGA III ص 162
-Survey of Western Palestine, Memoirs II (1882), p. 70 (earliest found)|הסקר הבריטי של ארץ ישראל המערבית (SWP), Memoirs II (1882), עמ׳ 70 (הקדום ביותר שנמצא)|مسح فلسطين الغربية (SWP)، Memoirs II (1882)، ص 70 (أقدم ما عُثر عليه)
+Survey of Western Palestine, Memoirs II (1882), p. 70 (earliest found)|״סקר פלסטין המערבית״ (SWP), Memoirs II (1882), עמ׳ 70 (הקדום ביותר שנמצא)|مسح فلسطين الغربية (SWP)، Memoirs II (1882)، ص 70 (أقدم ما عُثر عليه)
 1 Maccabees 2:1. Josephus, Antiquities 12.265: ‘Μωδαῒ’.|מקבים א 2:1. יוספוס, קדמוניות 12.265: ‘Μωδαῒ’.|المكابيين الأول 2:1. يوسيفوس، العاديات 12.265: ‘Μωδαῒ’.
 Mishnah Pesaḥim 9:2; other manuscripts read מודיעית.|משנה, פסחים ט ב; בכתבי יד אחרים מודיעית.|المشناه، بساحيم 9:2؛ وتقرأ مخطوطات أخرى מודיעית.
 Eusebius, Onomasticon, ed. Klostermann, p. 132, l. 16. The Madaba map (6th c.) has ‘Modita’ (Greek not yet read).|אוסביוס, אונומסטיקון, מהד׳ Klostermann, עמ׳ 132, שורה 16. במפת מידבא (המאה ה־6) ‘Modita’ (היוונית עדיין לא נקראה).|يوسابيوس، أونوماستيكون، تحقيق Klostermann، ص 132، السطر 16. وفي خريطة مادبا (القرن 6) ‘Modita’ (لم تُقرأ اليونانية بعد).
@@ -672,7 +672,7 @@ Josephus, Jewish War 4.449|יוספוס, מלחמת היהודים 4.449|يوس�
 Justin Martyr, First Apology 1.1 (c. 150–155 CE)|יוסטינוס מרטיר, אפולוגיה ראשונה 1.1 (בערך 150–155 לספירה)|يوستينوس الشهيد، الدفاع الأول 1.1 (نحو 150–155 م)
 William of Tyre 12.13 (on 1120)|וילהלם מצור 12.13 (על 1120)|وليم الصوري 12.13 (عن سنة 1120)
 Benjamin of Tudela, ed. Adler (1907), Hebrew p. 22|בנימין מטודלה, מהד׳ Adler (1907), Hebrew עמ׳ 22|بنيامين التطيلي، تحقيق Adler (1907)، Hebrew ص 22
-Survey of Western Palestine, Memoirs III, p. 13.|הסקר הבריטי של ארץ ישראל המערבית (SWP), Memoirs III, עמ׳ 13.|مسح فلسطين الغربية (SWP)، Memoirs III، ص 13.
+Survey of Western Palestine, Memoirs III, p. 13.|״סקר פלסטין המערבית״ (SWP), Memoirs III, עמ׳ 13.|مسح فلسطين الغربية (SWP)، Memoirs III، ص 13.
 Josephus, Antiquities 18.36|יוספוס, קדמוניות 18.36|يوسيفوس، العاديات 18.36
 Babylonian Talmud, Megillah 6a (R. Yohanan)|התלמוד הבבלי, Megillah 6a (ר׳ יוחנן)|التلمود البابلي، Megillah 6a (الحاخام يوحنان)
 The council's official name (general knowledge).|שמה הרשמי של המועצה (ידע כללי).|الاسم الرسمي للمجلس (معرفة عامة).
@@ -735,7 +735,7 @@ The Report of Wenamun (to quote).|סיפור ון־אמון (טעון ציטוט
 Joshua 12:23; 1 Kings 4:11 (to quote).|יהושע יב כג; מלכים א ד יא (טעון ציטוט).|يشوع 12:23؛ الملوك الأول 4:11 (النص لاحقًا).
 Assyrian provincial texts (to quote).|כתבי הפרובינקיות האשוריים (טעון ציטוט).|نصوص الولايات الآشورية (النص لاحقًا).
 Josephus; city coins (to quote).|יוספוס; מטבעות העיר (טעון ציטוט).|يوسيفوس؛ نقود المدينة (النص لاحقًا).
-Survey of Western Palestine; village lists (to quote).|הסקר הבריטי של ארץ ישראל המערבית (SWP); רשימות כפרים (טעון ציטוט).|مسح فلسطين الغربية (SWP)؛ قوائم القرى (النص لاحقًا).
+Survey of Western Palestine; village lists (to quote).|״סקר פלסטין המערבית״ (SWP); רשימות כפרים (טעון ציטוט).|مسح فلسطين الغربية (SWP)؛ قوائم القرى (النص لاحقًا).
 ‘Umm Rashrash’ on the Survey of Palestine 1:250,000 map, Sheet 3 (1946); ‘Umm Reshresh’ in UN report S/1295 (1949).|‘Umm Rashrash’ במפת Survey of Palestine 1:250,000, גיליון 3 (1946); ‘Umm Reshresh’ בדוח האו״ם S/1295 (1949).|‘Umm Rashrash’ في خريطة Survey of Palestine 1:250,000، اللوحة 3 (1946)؛ ‘Umm Reshresh’ في تقرير الأمم المتحدة S/1295 (1949).
 1 Maccabees 3:40; Josephus (to cite).|מקבים א 3:40; יוספוס (להביא מקור).|المكابيين الأول 3:40؛ يوسيفوس (المصدر لاحقًا).
 ‘The little paradise’ (to cite).|׳גן העדן הקטן׳ (להביא מקור).|تصغير الفردوس (المصدر لاحقًا).
@@ -750,18 +750,18 @@ Josephus, Jewish War 2.516 (quoted on the Roman card).|יוספוס, מלחמת 
 Yāqūt, Muʿjam al-buldān (early 13th c.): Upper and Lower al-Jīb; Robinson 1841; SWP 1883.|יאקות, מועג׳ם אל־בלדאן (ראשית המאה ה־13): אל־ג׳יב העליונה והתחתונה; Robinson 1841; SWP 1883.|ياقوت، معجم البلدان (أوائل القرن 13): الجيب الفوقاني والتحتاني؛ Robinson 1841؛ SWP 1883.
 1 Samuel 31:1, 8; 2 Samuel 1:21 (to quote).|שמואל א לא א ופסוק ח; שמואל ב א כא (טעון ציטוט).|صموئيل الأول 31:1، 8؛ صموئيل الثاني 1:21 (النص لاحقًا).
 Eusebius, Onomasticon (to quote).|אוסביוס, אונומסטיקון (טעון ציטוט).|يوسابيوس، أونوماستيكون (النص لاحقًا).
-Survey of Western Palestine and Arabic usage (to cite; the name's spelling and range to check).|הסקר הבריטי של ארץ ישראל המערבית (SWP) והשימוש הערבי (להביא מקור; כתיב השם והיקפו לבדיקה).|مسح فلسطين الغربية (SWP) والاستعمال العربي (المصدر لاحقًا؛ كتابة الاسم ونطاقه قيد التحقق).
+Survey of Western Palestine and Arabic usage (to cite; the name's spelling and range to check).|״סקר פלסטין המערבית״ (SWP) והשימוש הערבי (להביא מקור; כתיב השם והיקפו לבדיקה).|مسح فلسطين الغربية (SWP) والاستعمال العربي (المصدر لاحقًا؛ كتابة الاسم ونطاقه قيد التحقق).
 ‘The green one’ (to cite).|׳הירוקה׳ (להביא מקור).|‹الخضراء الصغيرة› (المصدر لاحقًا).
 Hebrew form of the Arabic name (to cite).|צורתו העברית של השם הערבי (להביא מקור).|الصيغة العبرية للاسم العربي (المصدر لاحقًا).
 Mari archives (to quote).|ארכיון מארי (טעון ציטוט).|أرشيف ماري (النص لاحقًا).
 Amarna letters EA 227–228 (to quote).|מכתבי אל־עמארנה EA 227–228 (טעון ציטוט).|رسائل تل العمارنة EA 227–228 (النص لاحقًا).
 Joshua 11:10; 1 Kings 9:15; 2 Kings 15:29 (to quote).|יהושע יא י; מלכים א ט טו; מלכים ב טו כט (טעון ציטוט).|يشوع 11:10؛ الملوك الأول 9:15؛ الملوك الثاني 15:29 (النص لاحقًا).
-Survey of Western Palestine (to quote).|הסקר הבריטי של ארץ ישראל המערבית (SWP) (טעון ציטוט).|مسح فلسطين الغربية (SWP) (النص لاحقًا).
+Survey of Western Palestine (to quote).|״סקר פלסטין המערבית״ (SWP) (טעון ציטוט).|مسح فلسطين الغربية (SWP) (النص لاحقًا).
 From Isaiah 62:4, ‘my delight is in her’ (to quote).|מן הפסוק בישעיהו סב ד, ׳חפצי בה׳ (טעון ציטוט).|من إشعياء 62:4، ‹مسرّتي بها› (النص لاحقًا).
 The name of the ruin, kept in kibbutz Beit Alfa and the synagogue's name (to cite).|שם החורבה, שנשמר בשם קיבוץ בית אלפא ובשם בית הכנסת (להביא מקור).|اسم الخربة، محفوظ في اسم كيبوتس بيت ألفا واسم الكنيس (المصدر لاحقًا).
 Josephus (to quote).|יוספוס (טעון ציטוט).|يوسيفوس (النص لاحقًا).
 Bar Kokhba-era documents from the Judean Desert (to quote).|תעודות מימי בר כוכבא ממדבר יהודה (טעון ציטוט).|وثائق من زمن بار كوخبا من برية يهوذا (النص لاحقًا).
-Survey of Western Palestine (to cite).|הסקר הבריטי של ארץ ישראל המערבית (SWP) (להביא מקור).|مسح فلسطين الغربية (SWP) (المصدر لاحقًا).
+Survey of Western Palestine (to cite).|״סקר פלסטין המערבית״ (SWP) (להביא מקור).|مسح فلسطين الغربية (SWP) (المصدر لاحقًا).
 The national park's name (general knowledge).|שם הגן הלאומי (ידע כללי).|اسم المتنزه الوطني (معرفة عامة).
 ‘Horse’ (to cite).|׳סוס׳ (להביא מקור).|‹حصان› (المصدر لاحقًا).
 ‘Mare’ (to cite).|׳סוסה׳ (להביא מקור).|‹فرس› (المصدر لاحقًا).
@@ -806,7 +806,7 @@ Mandate maps (to cite).|מפות מנדטוריות (להביא מקור).|خر�
 Government Names Committee (to cite).|ועדת השמות הממשלתית (להביא מקור).|لجنة الأسماء الحكومية (المصدر لاحقًا).
 1 Kings 15:22; Jeremiah 40–41 (to quote).|מלכים א טו כב; ירמיהו מ–מא (טעון ציטוט).|الملوك الأول 15:22؛ إرميا 40–41 (النص لاحقًا).
 Stamped jar handles, 30 of 43 from Tell en-Nasbeh; read by Zorn as Mozah, not Mizpah.|ידיות קנקנים עם טביעות, 30 מתוך 43 מתל א־נצבה; Zorn קורא אותן Mozah (מוצה), לא מצפה.|مقابض جرار مختومة، 30 من 43 من تل النصبة؛ قرأها Zorn على أنها Mozah (موصة)، لا المصفاة.
-Survey of Western Palestine or Mandate maps (to cite).|הסקר הבריטי של ארץ ישראל המערבית (SWP) או מפות מנדטוריות (להביא מקור).|مسح فلسطين الغربية (SWP) أو خرائط انتدابية (المصدر لاحقًا).
+Survey of Western Palestine or Mandate maps (to cite).|״סקר פלסטין המערבית״ (SWP) או מפות מנדטוריות (להביא מקור).|مسح فلسطين الغربية (SWP) أو خرائط انتدابية (المصدر لاحقًا).
 ‘Midya, El’ in Village Statistics 1945; ‘El Medyeh’ in Sandreczki (1870). The 1596 register entry is still to read.|‘Midya, El’ בסטטיסטיקת הכפרים 1945; ‘El Medyeh’ אצל Sandreczki (1870). הערך במרשם 1596 עדיין לקריאה.|‘Midya, El’ في إحصاءات القرى 1945؛ ‘El Medyeh’ عند Sandreczki (1870). ومدخل دفتر 1596 للقراءة بعد.
 1 Samuel 13:2 and Isaiah 10:28 (to quote). Minchat Shai on 1 Sam 13:2: accurate manuscripts have the dot on the left (sin).|שמואל א יג ב ו־ישעיהו י כח (טעון ציטוט). מנחת שי לשמואל א יג ב: בכתבי היד המדויקים הנקודה בשמאל (שׂ).|صموئيل الأول 13:2 وIsaiah 10:28 (النص لاحقًا). منحات شاي على صموئيل الأول 13:2: النقطة في المخطوطات الدقيقة على اليسار (sin، سين).
 Ezra 2:27, Nehemiah 7:31 (to quote). The samekh spelling shows the name was read with s.|עזרא ב כז, נחמיה ז לא (טעון ציטוט). הכתיב בסמ״ך מראה שהשם נקרא ב־s.|عزرا 2:27، نحميا 7:31 (النص لاحقًا). وتدل الكتابة بحرف السامخ على أن الاسم كان يُلفظ بالسين.
@@ -866,7 +866,7 @@ The society's minutes (to quote).|הפרוטוקולים של האגודה (טע
 The naming vote of May 1910 (to quote); the name from Sokolow's translation of Herzl's Altneuland and Ezekiel 3:15.|ההצבעה על השם במאי 1910 (טעון ציטוט); השם מתרגומו של סוקולוב לאלטנוילנד של הרצל ומיחזקאל ג טו.|التصويت على الاسم في أيار/مايو 1910 (النص لاحقًا)؛ والاسم من ترجمة سوكولوف لرواية هرتسل ألتنويلاند ومن حزقيال 3:15.
 1 Samuel 11:4: ‘ויבאו המלאכים גבעת שאול’ (‘the messengers came to Gibeah of Saul’); Judges 19:14: ‘הגבעה אשר לבנימן’. Whether it is this hill is debated.|שמואל א יא ד: ‘ויבאו המלאכים גבעת שאול’; שופטים יט יד: ‘הגבעה אשר לבנימן’. אם זו הגבעה הזאת, שנוי בוויכוח.|صموئيل الأول 11:4: ‘ויבאו המלאכים גבעת שאול’ (‹فجاء الرسل إلى جبعة شاول›)؛ القضاة 19:14: ‘הגבעה אשר לבנימן’ (‹جبعة التي لبنيامين›). وهل هي هذا التل موضع نقاش.
 Josephus, Jewish War 5.51: ‘σημαίνει δὲ τοῦτο λόφον Σαούλου’ (‘which means Saul's hill’).|יוספוס, מלחמת היהודים 5.51: ‘σημαίνει δὲ τοῦτο λόφον Σαούλου’ (׳ופירושו גבעת שאול׳).|يوسيفوس، الحرب 5.51: ‘σημαίνει δὲ τοῦτο λόφον Σαούλου’ (‹ومعناه تل شاول›).
-‘Hill of the broad beans’ (Lapp 1993, p. 445). Earliest seen: the diminutive Tuleil el-Ful (Robinson, 1838, Biblical Researches II, pp. 315, 317); Tell el Fûl in the Survey of Western Palestine (1874, Memoirs III, p. 158).|׳גבעת הפול׳ (Lapp 1993, עמ׳ 445). הקדום ביותר שנראה: צורת ההקטנה Tuleil el-Ful (Robinson, 1838, Biblical Researches II, עמ׳ 315, 317); Tell el Fûl ב־הסקר הבריטי של ארץ ישראל המערבית (SWP) (1874, Memoirs III, עמ׳ 158).|(Lapp 1993، ص 445). أقدم ما اطُّلع عليه: صيغة التصغير تليل الفول، Tuleil el-Ful (Robinson، 1838، Biblical Researches II، ص 315، 317)؛ وTell el Fûl في مسح فلسطين الغربية (SWP) (1874، Memoirs III، ص 158).
+‘Hill of the broad beans’ (Lapp 1993, p. 445). Earliest seen: the diminutive Tuleil el-Ful (Robinson, 1838, Biblical Researches II, pp. 315, 317); Tell el Fûl in the Survey of Western Palestine (1874, Memoirs III, p. 158).|׳גבעת הפול׳ (Lapp 1993, עמ׳ 445). הקדום ביותר שנראה: צורת ההקטנה Tuleil el-Ful (Robinson, 1838, Biblical Researches II, עמ׳ 315, 317); Tell el Fûl ב־״סקר פלסטין המערבית״ (SWP) (1874, Memoirs III, עמ׳ 158).|(Lapp 1993، ص 445). أقدم ما اطُّلع عليه: صيغة التصغير تليل الفول، Tuleil el-Ful (Robinson، 1838، Biblical Researches II، ص 315، 317)؛ وTell el Fûl في مسح فلسطين الغربية (SWP) (1874، Memoirs III، ص 158).
 Egyptian lists (r-ḥ-b) and the synagogue inscription (to quote).|רשימות מצריות (r-ḥ-b) וכתובת בית הכנסת (טעון ציטוט).|قوائم مصرية (r-ḥ-b) ونقش الكنيس (النص لاحقًا).
 Mandate records (to cite).|רשומות מנדטוריות (להביא מקור).|سجلات انتدابية (المصدر لاحقًا).
 Genesis 36:40: ‘אַלּוּף תִּמְנָע אַלּוּף עַלְוָה, אַלּוּף יְתֵת’ (‘Chief Timna, Chief Alvah, Chief Jetheth’), among the chiefs of Esau (Edom, 36:43). In 36:12 Timna is the concubine of Eliphaz. The valley's Hebrew name was given about 1950 by Israel's Negev names committee (the decision itself not yet read).|בראשית לו מ: ‘אַלּוּף תִּמְנָע אַלּוּף עַלְוָה, אַלּוּף יְתֵת’, בין אלופי עשו (אדום, פסוק מג). בפסוק יב תמנע היא פילגשו של אליפז. שמה העברי של הבקעה ניתן בערך 1950 בידי ועדת השמות הישראלית לנגב (ההחלטה עצמה עדיין לא נקראה).|التكوين 36:40: ‘אַלּוּף תִּמְנָע אַלּוּף עַלְוָה، אַלּוּף יְתֵת’ (‹أمير تمناع، أمير علوة، أمير يتيت›)، بين أمراء عيسو (أدوم، 36:43). وفي 36:12 تمناع سرّية أليفاز. وأُعطي الوادي اسمه العبري نحو 1950 من لجنة أسماء النقب الإسرائيلية (لم يُقرأ القرار نفسه بعد).
@@ -1156,7 +1156,7 @@ Finkelstein et al., Semitica 60 (2018), p. 51; Tel Aviv 48 (2021), p. 59.|Finkel
 L.-H. Vincent, Revue biblique 16 (1907), pp. 414–417.|L.-H. Vincent, Revue biblique 16 (1907), עמ׳ 414–417.|L.-H. Vincent, Revue biblique 16 (1907)، ص 414–417.
 Vincent 1903; de Vaux and Steve 1950.|Vincent 1903; de Vaux ו־Steve 1950.|Vincent 1903؛ de Vaux وSteve 1950.
 The church itself; Crusader charters (to quote).|הכנסייה עצמה; תעודות צלבניות (טעון ציטוט).|الكنيسة نفسها؛ وثائق صليبية (النص لاحقًا).
-Ottoman register 1596; Survey of Western Palestine (to quote).|מרשם המס העות׳מאני של 1596; הסקר הבריטי של ארץ ישראל המערבית (SWP) (טעון ציטוט).|دفتر الضرائب العثماني لسنة 1596؛ مسح فلسطين الغربية (SWP) (النص لاحقًا).
+Ottoman register 1596; Survey of Western Palestine (to quote).|מרשם המס העות׳מאני של 1596; ״סקר פלסטין המערבית״ (SWP) (טעון ציטוט).|دفتر الضرائب العثماني لسنة 1596؛ مسح فلسطين الغربية (SWP) (النص لاحقًا).
 Artzy et al., Under the Mediterranean I (2020/2021), p. 268.|Artzy et al., Under the Mediterranean I (2020/2021), עמ׳ 268.|Artzy et al., Under the Mediterranean I (2020/2021)، ص 268.
 Artzy et al., Under the Mediterranean I (2020/2021), pp. 273–274.|Artzy et al., Under the Mediterranean I (2020/2021), עמ׳ 273–274.|Artzy et al., Under the Mediterranean I (2020/2021)، ص 273–274.
 D. Pringle, The Churches of the Crusader Kingdom of Jerusalem, vol. 4: Acre and Tyre (2009).|D. Pringle, The Churches of the Crusader Kingdom of Jerusalem, כרך 4: Acre and Tyre (2009).|D. Pringle, The Churches of the Crusader Kingdom of Jerusalem، المجلد 4: Acre and Tyre (2009).
@@ -1179,7 +1179,7 @@ The remains themselves (Amiran's excavations from 1962).|השרידים עצמם
 The excavations (Aharoni; Herzog 2002): no Middle or Late Bronze remains.|החפירות (Aharoni; Herzog 2002): אין שרידים מתקופות הברונזה התיכונה והמאוחרת.|التنقيبات (Aharoni؛ Herzog 2002): لا بقايا من العصرين البرونزيين الأوسط والمتأخر.
 The excavations (Aharoni; Herzog 2002, strata V–III; to cite with pages).|החפירות (Aharoni; Herzog 2002, שכבות V–III; להביא מקור עם עמודים).|التنقيبات (Aharoni؛ Herzog 2002، الطبقات V–III؛ المصدر لاحقًا مع الصفحات).
 The excavations (Herzog 2002, stratum II; to cite with page).|החפירות (Herzog 2002, שכבה II; להביא מקור עם עמוד).|التنقيبات (Herzog 2002، الطبقة II؛ المصدر لاحقًا مع الصفحة).
-Robinson (1838); Survey of Western Palestine (1883); A Handbook of Syria (1920).|Robinson (1838); הסקר הבריטי של ארץ ישראל המערבית (SWP) (1883); A Handbook of Syria (1920).|Robinson (1838)؛ مسح فلسطين الغربية (SWP) (1883)؛ A Handbook of Syria (1920).
+Robinson (1838); Survey of Western Palestine (1883); A Handbook of Syria (1920).|Robinson (1838); ״סקר פלסטין המערבית״ (SWP) (1883); A Handbook of Syria (1920).|Robinson (1838)؛ مسح فلسطين الغربية (SWP) (1883)؛ A Handbook of Syria (1920).
 Ben-Gurion in the Knesset, 6 Feb 1952, and Israeli military reports, as quoted in G. Algazi, Journal of Palestine Studies (2024).|בן־גוריון בכנסת, 6 בפברואר 1952, ודוחות צבא ישראליים, כפי שמצטט G. Algazi, Journal of Palestine Studies (2024).|بن غوريون في الكنيست، 6 شباط/فبراير 1952، وتقارير عسكرية إسرائيلية، كما يقتبسها G. Algazi, Journal of Palestine Studies (2024).
 Negev Coexistence Forum (dukium.org); +972 Magazine (24 June 2026).|פורום דו־קיום בנגב (dukium.org); +972 Magazine (24 ביוני 2026).|منتدى التعايش في النقب (dukium.org)؛ +972 Magazine (24 حزيران/يونيو 2026).
 Excavations of M. Dothan (1962–72; Ashdod I–V, to cite with pages). Whether Ugaritic texts name Ashdod (aṯdd) is debated: Cross and Freedman 1964 yes; Naʾaman suggests Enkomi on Cyprus.|חפירות M. Dothan (1962–72; Ashdod I–V, להביא מקור עם עמודים). אם כתבים אוגריתיים מזכירים את אשדוד (aṯdd), שנוי בוויכוח: Cross and Freedman 1964 כן; Naʾaman מציע את אנקומי שבקפריסין.|تنقيبات M. Dothan (1962–72؛ Ashdod I–V، المصدر لاحقًا مع الصفحات). هل تذكر النصوص الأوغاريتية أشدود (aṯdd) موضع نقاش: Cross and Freedman 1964 نعم؛ ويقترح Naʾaman إنكومي في قبرص.
@@ -1188,7 +1188,7 @@ Sargon II's annals and the stele fragments from the mound (to quote).|האנאל
 Nehemiah 13:23–24 (to quote).|נחמיה יג כג–כד (טעון ציטוט).|نحميا 13:23–24 (النص لاحقًا).
 1 Maccabees 10:84 (to quote).|מקבים א 10:84 (טעון ציטוט).|المكابيين الأول 10:84 (النص لاحقًا).
 The Madaba Map (to picture).|מפת מידבא (תמונה תבוא).|خريطة مادبا (الصورة لاحقًا).
-Arab geographers; Ottoman tax registers; Survey of Western Palestine (to quote).|גאוגרפים ערבים; מרשמי המס העות׳מאניים; הסקר הבריטי של ארץ ישראל המערבית (SWP) (טעון ציטוט).|جغرافيون عرب؛ دفاتر الضرائب العثمانية؛ مسح فلسطين الغربية (SWP) (النص لاحقًا).
+Arab geographers; Ottoman tax registers; Survey of Western Palestine (to quote).|גאוגרפים ערבים; מרשמי המס העות׳מאניים; ״סקר פלסטין המערבית״ (SWP) (טעון ציטוט).|جغرافيون عرب؛ دفاتر الضرائب العثمانية؛ مسح فلسطين الغربية (SWP) (النص لاحقًا).
 To anchor (Israeli and Palestinian primary accounts).|טעון עיגון (תיאורים ראשוניים ישראליים ופלסטיניים).|بحاجة إلى مرتكز (روايات أولية إسرائيلية وفلسطينية).
 Excavations of A. Fantalkin and others (to cite).|חפירות A. Fantalkin ואחרים (להביא מקור).|تنقيبات A. Fantalkin وآخرين (المصدر لاحقًا).
 The fortress walls on the site; Arab geographers (to quote).|חומות המבצר באתר; גאוגרפים ערבים (טעון ציטוט).|أسوار الحصن في الموقع؛ جغرافيون عرب (النص لاحقًا).
@@ -1202,7 +1202,7 @@ The Madaba Map shows Askalon (to picture); excavated churches.|מפת מידבא
 Arab geographers (al-Muqaddasi, to quote); the Fatimid walls on the site.|גאוגרפים ערבים (אל־מוקדסי, טעון ציטוט); החומות הפאטימיות באתר.|جغرافيون عرب (المقدسي، النص لاحقًا)؛ والأسوار الفاطمية في الموقع.
 Chronicles of William of Tyre, Ibn al-Athir, Baha al-Din (to quote).|הכרוניקות של וילהלם מצור, אבן אל־את׳יר ובהאא׳ א־דין (טעון ציטוט).|حوليات وليم الصوري وابن الأثير وبهاء الدين (النص لاحقًا).
 Travellers and the Survey of Western Palestine (1881; to quote).|נוסעים והסקר הבריטי (SWP) (1881; טעון ציטוט).|رحالة ومسح فلسطين الغربية (SWP) (1881؛ النص لاحقًا).
-Village Statistics 1945; Survey of Western Palestine (to quote).|סטטיסטיקת הכפרים (Village Statistics) 1945; הסקר הבריטי של ארץ ישראל המערבית (SWP) (טעון ציטוט).|إحصاءات القرى (Village Statistics) 1945؛ مسح فلسطين الغربية (SWP) (النص لاحقًا).
+Village Statistics 1945; Survey of Western Palestine (to quote).|סטטיסטיקת הכפרים (Village Statistics) 1945; ״סקר פלסטין המערבית״ (SWP) (טעון ציטוט).|إحصاءات القرى (Village Statistics) 1945؛ مسح فلسطين الغربية (SWP) (النص لاحقًا).
 General knowledge; to anchor.|ידע כללי; טעון עיגון.|معرفة عامة؛ بحاجة إلى مرتكز.
 Village Statistics 1945; travellers' accounts (to quote).|סטטיסטיקת הכפרים (Village Statistics) 1945; תיאורי נוסעים (טעון ציטוט).|إحصاءات القرى (Village Statistics) 1945؛ أوصاف الرحالة (النص لاحقًا).
 Inscriptions (to cite).|כתובות (להביא מקור).|نقوش (المصدر لاحقًا).
@@ -1265,7 +1265,7 @@ Surveys and Mandate statistics (to cite).|סקרים וסטטיסטיקה מנד
 Excavations at Tel Dor (E. Stern; I. Sharon and A. Gilboa; to cite).|חפירות בתל דור (E. Stern; I. Sharon and A. Gilboa; להביא מקור).|تنقيبات في تل دور (E. Stern؛ I. Sharon and A. Gilboa؛ المصدر لاحقًا).
 Excavations at Tel Dor (to cite).|חפירות בתל דור (להביא מקור).|تنقيبات في تل دور (المصدر لاحقًا).
 Excavations (C. Dauphin; to cite).|חפירות (C. Dauphin; להביא מקור).|تنقيبات (C. Dauphin؛ المصدر لاحقًا).
-Survey of Western Palestine; 1945 Village Statistics (to anchor).|הסקר הבריטי של ארץ ישראל המערבית (SWP); 1945 סטטיסטיקת הכפרים (Village Statistics) (טעון עיגון).|مسح فلسطين الغربية (SWP)؛ 1945 إحصاءات القرى (Village Statistics) (بحاجة إلى مرتكز).
+Survey of Western Palestine; 1945 Village Statistics (to anchor).|״סקר פלסטין המערבית״ (SWP); 1945 סטטיסטיקת הכפרים (Village Statistics) (טעון עיגון).|مسح فلسطين الغربية (SWP)؛ 1945 إحصاءات القرى (Village Statistics) (بحاجة إلى مرتكز).
 Excavations of N. Glueck (1938–40), re-dated by G. Pratico (1985, 1993; to check).|חפירות N. Glueck (1938–40), שתוארכו מחדש בידי G. Pratico (1985, 1993; לבדיקה).|تنقيبات N. Glueck (1938–40)، أعاد G. Pratico تأريخها (1985، 1993؛ قيد التحقق).
 Pratico (1985; to check).|Pratico (1985; לבדיקה).|Pratico (1985؛ قيد التحقق).
 Strabo 16.4.4; Parker (2021), p. 662.|סטרבון 16.4.4; Parker (2021), עמ׳ 662.|سترابون 16.4.4؛ Parker (2021)، ص 662.
@@ -1297,15 +1297,15 @@ Founding year to anchor.|שנת הייסוד טעונה עיגון.|سنة ال�
 Histories of the moshava (to cite).|ספרי תולדות המושבה (להביא מקור).|كتب تاريخ المستعمرة (المصدر لاحقًا).
 Shalvi et al., PLoS ONE (2025), p. 4, on J. Elgavish's excavations (1963–77).|Shalvi et al., PLoS ONE (2025), עמ׳ 4, על חפירות J. Elgavish (1963–77).|Shalvi et al., PLoS ONE (2025)، ص 4، عن تنقيبات J. Elgavish (1963–77).
 Josephus, Ant. 13.332 with Marcus's note; Shalvi et al. (2025); Eisenberg (2021).|יוספוס, קדמוניות 13.332 עם הערתו של Marcus; Shalvi et al. (2025); Eisenberg (2021).|يوسيفوس، العاديات 13.332 مع ملاحظة Marcus؛ Shalvi et al. (2025)؛ Eisenberg (2021).
-Survey of Western Palestine, Memoirs I (1881), p. 289: ruins at ‘Tell es Semak’.|הסקר הבריטי של ארץ ישראל המערבית (SWP), Memoirs I (1881), עמ׳ 289: חורבות ב־‘Tell es Semak’.|مسح فلسطين الغربية (SWP)، Memoirs I (1881)، ص 289: أطلال في ‘Tell es Semak’.
+Survey of Western Palestine, Memoirs I (1881), p. 289: ruins at ‘Tell es Semak’.|״סקר פלסטין המערבית״ (SWP), Memoirs I (1881), עמ׳ 289: חורבות ב־‘Tell es Semak’.|مسح فلسطين الغربية (SWP)، Memoirs I (1881)، ص 289: أطلال في ‘Tell es Semak’.
 Nasir-i Khusraw (1047); Albert of Aachen VII.22.|נאצר־י ח׳וסראו (1047); אלברט מאאכן VII.22.|ناصر خسرو (1047)؛ ألبرت الآخني VII.22.
 Albert of Aachen VII.22–25.|אלברט מאאכן VII.22–25.|ألبرت الآخني VII.22–25.
 al-Maqrīzī on 1265 (town and citadel).|אל־מקריזי על 1265 (העיר והמצודה).|المقريزي عن سنة 1265 (البلدة والقلعة).
 al-Maqrīzī, Sulūk 2, p. 19.|אל־מקריזי, א־סולוכ 2, עמ׳ 19.|المقريزي، السلوك 2، ص 19.
 al-Maqrīzī, Sulūk 2, pp. 51–52.|אל־מקריזי, א־סולוכ 2, עמ׳ 51–52.|المقريزي، السلوك 2، ص 51–52.
 al-Maqrīzī, Sulūk I/3, pp. 765–766.|אל־מקריזי, א־סולוכ I/3, עמ׳ 765–766.|المقريزي، السلوك I/3، ص 765–766.
-Mariti I, p. 321; Survey of Western Palestine, Memoirs I, p. 303.|Mariti I, עמ׳ 321; הסקר הבריטי של ארץ ישראל המערבית (SWP), Memoirs I, עמ׳ 303.|Mariti I، ص 321؛ مسح فلسطين الغربية (SWP)، Memoirs I، ص 303.
-Mariti I, p. 320; Survey of Western Palestine, Memoirs I, p. 282.|Mariti I, עמ׳ 320; הסקר הבריטי של ארץ ישראל המערבית (SWP), Memoirs I, עמ׳ 282.|Mariti I، ص 320؛ مسح فلسطين الغربية (SWP)، Memoirs I، ص 282.
+Mariti I, p. 321; Survey of Western Palestine, Memoirs I, p. 303.|Mariti I, עמ׳ 321; ״סקר פלסטין המערבית״ (SWP), Memoirs I, עמ׳ 303.|Mariti I، ص 321؛ مسح فلسطين الغربية (SWP)، Memoirs I، ص 303.
+Mariti I, p. 320; Survey of Western Palestine, Memoirs I, p. 282.|Mariti I, עמ׳ 320; ״סקר פלסטין המערבית״ (SWP), Memoirs I, עמ׳ 282.|Mariti I، ص 320؛ مسح فلسطين الغربية (SWP)، Memoirs I، ص 282.
 Censuses of 1922 and 1931; Village Statistics 1945.|מפקדי 1922 ו־1931; סטטיסטיקת הכפרים (Village Statistics) 1945.|تعدادا 1922 و1931؛ إحصاءات القرى (Village Statistics) 1945.
 Arab National Committee letter, 23 Apr 1948; Ben-Gurion's diary; British reports to the UN; IDF Intelligence report.|מכתב הוועדה הלאומית הערבית, 23 באפריל 1948; יומן בן־גוריון; דוחות בריטיים לאו״ם; דוח שירות המודיעין של צה״ל.|رسالة اللجنة القومية العربية، 23 نيسان/أبريل 1948؛ يوميات بن غوريون؛ تقارير بريطانية إلى الأمم المتحدة؛ تقرير استخبارات الجيش الإسرائيلي.
 Ben-Gurion's diary, 1 May 1948.|יומן בן־גוריון, 1 במאי 1948.|يوميات بن غوريون، 1 أيار/مايو 1948.
@@ -1393,7 +1393,7 @@ Excavation reports (Tufnell; Ussishkin; Garfinkel; to cite).|דוחות חפיר
 Ussishkin's excavations (to cite); the Nineveh reliefs.|חפירות Ussishkin (להביא מקור); תבליטי נינווה.|تنقيبات Ussishkin (المصدر لاحقًا)؛ منحوتات نينوى.
 SWP; Village Statistics 1945 (to cite).|SWP; סטטיסטיקת הכפרים (Village Statistics) 1945 (להביא מקור).|SWP؛ إحصاءات القرى (Village Statistics) 1945 (المصدر لاحقًا).
 Identification with Joshua 15:9 (to quote); the spring itself.|הזיהוי עם יהושע טו ט (טעון ציטוט); המעיין עצמו.|المطابقة مع يشوع 15:9 (النص لاحقًا)؛ النبع نفسه.
-Ottoman register 1596; Survey of Western Palestine; Village Statistics 1945 (to cite).|מרשם המס העות׳מאני של 1596; הסקר הבריטי של ארץ ישראל המערבית (SWP); סטטיסטיקת הכפרים (Village Statistics) 1945 (להביא מקור).|دفتر الضرائب العثماني لسنة 1596؛ مسح فلسطين الغربية (SWP)؛ إحصاءات القرى (Village Statistics) 1945 (المصدر لاحقًا).
+Ottoman register 1596; Survey of Western Palestine; Village Statistics 1945 (to cite).|מרשם המס העות׳מאני של 1596; ״סקר פלסטין המערבית״ (SWP); סטטיסטיקת הכפרים (Village Statistics) 1945 (להביא מקור).|دفتر الضرائب العثماني لسنة 1596؛ مسح فلسطين الغربية (SWP)؛ إحصاءات القرى (Village Statistics) 1945 (المصدر لاحقًا).
 Ezra 2:33; 1 Chronicles 8:12; Yannai (2024).|עזרא ב לג; דברי הימים א ח יב; Yannai (2024).|عزرا 2:33؛ أخبار الأيام الأول 8:12؛ Yannai (2024).
 1 Maccabees 11:34.|מקבים א 11:34.|المكابيين الأول 11:34.
 Josephus, War 3.54–55; coin RPC V.3 68517.|יוספוס, War 3.54–55; מטבע RPC V.3 68517.|يوسيفوس، War 3.54–55؛ قطعة نقد RPC V.3 68517.
@@ -1407,7 +1407,7 @@ The bridge's building inscription.|כתובת הבנייה של הגשר.|نقش
 The bridge itself.|הגשר עצמו.|الجسر نفسه.
 Matson photograph, Library of Congress (1934–39).|תצלום Matson, ספריית הקונגרס (1934–39).|صورة Matson، مكتبة الكونغرس (1934–39).
 GPO photograph, 5 July 1950 (‘International Lod Airport’); general knowledge.|תצלום לע״מ, 5 ביולי 1950 (‘International Lod Airport’); ידע כללי.|صورة المكتب الصحفي الحكومي، 5 تموز/يوليو 1950 (‘International Lod Airport’)؛ معرفة عامة.
-Ottoman registers, Survey of Western Palestine, Mandate statistics (to cite).|מרשמי המס העות׳מאניים, הסקר הבריטי של ארץ ישראל המערבית (SWP), סטטיסטיקה מנדטורית (להביא מקור).|دفاتر الضرائب العثمانية، مسح فلسطين الغربية (SWP)، إحصاءات الانتداب (المصدر لاحقًا).
+Ottoman registers, Survey of Western Palestine, Mandate statistics (to cite).|מרשמי המס העות׳מאניים, ״סקר פלסטין המערבית״ (SWP), סטטיסטיקה מנדטורית (להביא מקור).|دفاتر الضرائب العثمانية، مسح فلسطين الغربية (SWP)، إحصاءات الانتداب (المصدر لاحقًا).
 IDF, Hezbollah, UN, the Golan Religious and Temporal Commission (see the card).|צה״ל, חזבאללה, האו״ם, הוועדה הדתית והזמנית בגולן (ראו את הכרטיס).|الجيش الإسرائيلي وحزب الله والأمم المتحدة والهيئة الدينية والزمنية في الجولان (انظر البطاقة).
 Travellers and the Ottoman records (to cite).|נוסעים והרשומות העות׳מאניות (להביא מקור).|رحالة وسجلات عثمانية (المصدر لاحقًا).
 Mandate and Syrian records (to cite).|רשומות מנדטוריות וסוריות (להביא מקור).|سجلات انتدابية وسورية (المصدر لاحقًا).
@@ -1504,7 +1504,7 @@ Israel Antiquities Authority excavations, 2019 (to cite).|חפירות רשות 
 IAA excavations (to cite).|חפירות רשות העתיקות (להביא מקור).|تنقيبات سلطة الآثار الإسرائيلية (المصدر لاحقًا).
 To anchor (Ottoman and Mandate records).|טעון עיגון (רשומות עות׳מאניות ומנדטוריות).|بحاجة إلى مرتكز (سجلات عثمانية وانتدابية).
 Ḥaram document 110 (1307), via Rapoport (2025).|מסמך החרם 110 (1307), דרך Rapoport (2025).|وثيقة الحرم 110 (1307)، عبر Rapoport (2025).
-Hammoudeh, Jerusalem Quarterly 59 (2014); Survey of Western Palestine, Memoirs III, p. 13.|Hammoudeh, Jerusalem Quarterly 59 (2014); הסקר הבריטי של ארץ ישראל המערבית (SWP), Memoirs III, עמ׳ 13.|Hammoudeh, Jerusalem Quarterly 59 (2014)؛ مسح فلسطين الغربية (SWP)، Memoirs III، ص 13.
+Hammoudeh, Jerusalem Quarterly 59 (2014); Survey of Western Palestine, Memoirs III, p. 13.|Hammoudeh, Jerusalem Quarterly 59 (2014); ״סקר פלסטין המערבית״ (SWP), Memoirs III, עמ׳ 13.|Hammoudeh, Jerusalem Quarterly 59 (2014)؛ مسح فلسطين الغربية (SWP)، Memoirs III، ص 13.
 Census of Palestine 1931, p. 50.|מפקד פלשתינה (Census of Palestine) 1931, עמ׳ 50.|تعداد فلسطين (Census of Palestine) 1931، ص 50.
 Jordan census 1961, p. 12.|מפקד ירדן 1961, עמ׳ 12.|تعداد الأردن 1961، ص 12.
 IDF timeline; the censuses of 1961 and 1967.|ציר הזמן של צה״ל; מפקדי 1961 ו־1967.|التسلسل الزمني للجيش الإسرائيلي؛ تعدادا 1961 و1967.
@@ -1517,7 +1517,7 @@ The cistern's inscription (to quote).|כתובת מאגר המים (טעון צ�
 The cistern itself.|מאגר המים עצמו.|الصهريج نفسه.
 Al-Baladhuri on the founding (to quote).|אל־בלאד׳ורי על הייסוד (טעון ציטוט).|البلاذري عن التأسيس (النص لاحقًا).
 Crusader charters; the church building (to cite).|תעודות צלבניות; בניין הכנסייה (להביא מקור).|وثائق صليبية؛ مبنى الكنيسة (المصدر لاحقًا).
-Ottoman registers; Survey of Western Palestine (to quote).|מרשמי המס העות׳מאניים; הסקר הבריטי של ארץ ישראל המערבית (SWP) (טעון ציטוט).|دفاتر الضرائب العثمانية؛ مسح فلسطين الغربية (SWP) (النص لاحقًا).
+Ottoman registers; Survey of Western Palestine (to quote).|מרשמי המס העות׳מאניים; ״סקר פלסטין המערבית״ (SWP) (טעון ציטוט).|دفاتر الضرائب العثمانية؛ مسح فلسطين الغربية (SWP) (النص لاحقًا).
 Village Statistics 1945, p. 30.|סטטיסטיקת הכפרים (Village Statistics) 1945, עמ׳ 30.|إحصاءات القرى (Village Statistics) 1945، ص 30.
 al-ʿĀrif, al-Nakba III, pp. 606, 610; Allon and Rabin (1979); Ben-Gurion's diary; UN A/648.|אל־עארף, א־נכבה III, עמ׳ 606, 610; Allon ו־Rabin (1979); יומן בן־גוריון; UN A/648.|العارف، النكبة III، ص 606، 610؛ Allon وRabin (1979)؛ يوميات بن غوريون؛ UN A/648.
 Jerusalem Talmud (to quote); excavations (to cite).|התלמוד הירושלמי (טעון ציטוט); חפירות (להביא מקור).|التلمود الأورشليمي (النص لاحقًا)؛ تنقيبات (المصدر لاحقًا).
@@ -1526,7 +1526,7 @@ Ottoman registers; synagogues themselves (to cite).|מרשמי המס העות׳
 Its building inscription (to quote).|כתובת הבנייה שלו (טעון ציטוט).|نقش بنائه (النص لاحقًا).
 Village Statistics 1945; Survey of Palestine town plan (to cite).|סטטיסטיקת הכפרים (Village Statistics) 1945; תוכנית העיר של Survey of Palestine (להביא מקור).|إحصاءات القرى (Village Statistics) 1945؛ مخطط المدينة من Survey of Palestine (المصدر لاحقًا).
 Excavations at Avdat (to cite).|חפירות בעבדת (להביא מקור).|تنقيبات في عبدة (المصدر لاحقًا).
-Excavations; Survey of Western Palestine (to cite).|חפירות; הסקר הבריטי של ארץ ישראל המערבית (SWP) (להביא מקור).|تنقيبات؛ مسح فلسطين الغربية (SWP) (المصدر لاحقًا).
+Excavations; Survey of Western Palestine (to cite).|חפירות; ״סקר פלסטין המערבית״ (SWP) (להביא מקור).|تنقيبات؛ مسح فلسطين الغربية (SWP) (المصدر لاحقًا).
 Excavations (Meyers, Netzer & Weiss; to cite).|חפירות (Meyers, Netzer & Weiss; להביא מקור).|تنقيبات (Meyers, Netzer & Weiss؛ المصدر لاحقًا).
 Village Statistics 1945; Survey of Palestine map (to cite).|סטטיסטיקת הכפרים (Village Statistics) 1945; מפת Survey of Palestine (להביא מקור).|إحصاءات القرى (Village Statistics) 1945؛ خريطة Survey of Palestine (المصدر لاحقًا).
 Crusader and Arabic chronicles (to quote).|כרוניקות צלבניות וערביות (טעון ציטוט).|حوليات صليبية وعربية (النص لاحقًا).
@@ -1538,7 +1538,7 @@ The building itself; date to anchor.|הבניין עצמו; התאריך טעו�
 Excavations of M. Dunand (to cite); inscriptions of the kings of Sidon (to quote).|חפירות M. Dunand (להביא מקור); כתובות מלכי צידון (טעון ציטוט).|تنقيبات M. Dunand (المصدر لاحقًا)؛ نقوش ملوك صيدا (النص لاحقًا).
 General knowledge; to anchor (UNRWA).|ידע כללי; טעון עיגון (אונר״א).|معرفة عامة؛ بحاجة إلى مرتكز (الأونروا).
 Excavations from 1971 (S. Gutman, Z. Yeivin, E. Netzer; to cite).|חפירות מ־1971 (S. Gutman, Z. Yeivin, E. Netzer; להביא מקור).|تنقيبات منذ 1971 (S. Gutman, Z. Yeivin, E. Netzer؛ المصدر لاحقًا).
-Baldwin I's charter of 1110 (via Ehrlich 1996); Survey of Western Palestine III (1883), p. 414.|תעודת בלדווין הראשון מ־1110 (דרך Ehrlich 1996); הסקר הבריטי של ארץ ישראל המערבית (SWP) III (1883), עמ׳ 414.|وثيقة بلدوين الأول لسنة 1110 (عبر Ehrlich 1996)؛ مسح فلسطين الغربية (SWP) III (1883)، ص 414.
+Baldwin I's charter of 1110 (via Ehrlich 1996); Survey of Western Palestine III (1883), p. 414.|תעודת בלדווין הראשון מ־1110 (דרך Ehrlich 1996); ״סקר פלסטין המערבית״ (SWP) III (1883), עמ׳ 414.|وثيقة بلدوين الأول لسنة 1110 (عبر Ehrlich 1996)؛ مسح فلسطين الغربية (SWP) III (1883)، ص 414.
 Albeck 1982 (see the Israeli rule card); residents' testimony (HCJ 1420/14).|Albeck 1982 (ראו את כרטיס השלטון הישראלי); עדות התושבים (בג״ץ 1420/14).|Albeck 1982 (انظر بطاقة الحكم الإسرائيلي)؛ شهادة السكان (المحكمة العليا الإسرائيلية 1420/14).
 Residents' and officials' words on the 1986, 2001 and later cards.|דברי תושבים ופקידים בכרטיסי 1986, 2001 והמאוחרים להם.|كلام السكان والمسؤولين في بطاقات 1986 و2001 وما بعدهما.
 The mountain itself; Joshua 19, Judges 4.|ההר עצמו; יהושע יט, שופטים ד.|الجبل نفسه؛ يشوع 19، القضاة 4.
@@ -1550,7 +1550,7 @@ Name survival (to cite).|השתמרות השם (להביא מקור).|بقاء �
 Mandate and Israeli records (to cite).|רשומות מנדטוריות וישראליות (להביא מקור).|سجلات انتدابية وإسرائيلية (المصدر لاحقًا).
 Excavations of Benjamin Mazar (1948–50; the first excavation licence issued by the State of Israel) and Amihai Mazar (1971–74, 1982–92); A. Mazar, NEAEHL 4 (1993), pp. 1204–1212.|חפירות בנימין מזר (1948–50; רישיון החפירה הראשון שהוציאה מדינת ישראל) ועמיחי מזר (1971–74, 1982–92); A. Mazar, NEAEHL 4 (1993), עמ׳ 1204–1212.|تنقيبات بنيامين مزار (1948–50؛ أول رخصة تنقيب أصدرتها دولة إسرائيل) وعميحاي مزار (1971–74، 1982–92)؛ A. Mazar, NEAEHL 4 (1993)، ص 1204–1212.
 A. Mazar, NEAEHL 4 (1993), pp. 1206–1207, 1212.|A. Mazar, NEAEHL 4 (1993), עמ׳ 1206–1207, 1212.|A. Mazar, NEAEHL 4 (1993)، ص 1206–1207، 1212.
-On the land of al-Shaykh Muwannis on 19th-century maps (Survey of Western Palestine, Sheet XIII, 1880; to check the label).|על אדמת א־שיח׳ מוניס במפות מן המאה ה־19 (הסקר הבריטי של ארץ ישראל המערבית (SWP), גיליון XIII, 1880; הכיתוב לבדיקה).|على أرض الشيخ مونّس في خرائط القرن 19 (مسح فلسطين الغربية (SWP)، اللوحة XIII، 1880؛ التسمية قيد التحقق).
+On the land of al-Shaykh Muwannis on 19th-century maps (Survey of Western Palestine, Sheet XIII, 1880; to check the label).|על אדמת א־שיח׳ מוניס במפות מן המאה ה־19 (״סקר פלסטין המערבית״ (SWP), גיליון XIII, 1880; הכיתוב לבדיקה).|على أرض الشيخ مونّس في خرائط القرن 19 (مسح فلسطين الغربية (SWP)، اللوحة XIII، 1880؛ التسمية قيد التحقق).
 General knowledge; to anchor (the 1909 lottery photo).|ידע כללי; טעון עיגון (תצלום ההגרלה מ־1909).|معرفة عامة؛ بحاجة إلى مرتكز (صورة القرعة لسنة 1909).
 Village Statistics 1945 (to cite).|סטטיסטיקת הכפרים (Village Statistics) 1945 (להביא מקור).|إحصاءات القرى (Village Statistics) 1945 (المصدر لاحقًا).
 Village Statistics 1945, pp. 27–28.|סטטיסטיקת הכפרים (Village Statistics) 1945, עמ׳ 27–28.|إحصاءات القرى (Village Statistics) 1945، ص 27–28.
