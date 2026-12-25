@@ -8105,6 +8105,33 @@ window.BORDERS = { eras:[
             trans:"The Egyptian–Israeli Mixed Armistice Commission, decision of 30 May 1951 (Egypt and the chairman for, Israel against). Security Council resolution 89 (17 November 1950) had asked it to give the complaint urgent attention.",
             where:"UN document S/2388, p. 3" }
         ] } },
+    { id:"dep1956",
+      at:[
+        { ll:[34.9753,32.1152],
+          n:"Kafr Qasim" }
+      ],
+      kind:"event",
+      same:"y1949",
+      symposium:true,
+      tick:"Kafr Qasim",
+      year:"29 October 1956",
+      y:1956,
+      title:"The Kafr Qasim massacre",
+      note:"On 29 October 1956, the first day of the Sinai war, the army put the Arab villages by the Jordanian line under a curfew from 5 in the evening. Villagers of Kafr Qasim coming home from work had not heard of it; at the entrances to the village Border Police stopped them group by group and shot them. An Israeli military court counted 47 killed, among them nine women and 17 children and youths; the village counts 49.",
+      anchors:[
+        { orig:"They told us to get off our bikes and form a line. The commander asked where we were from. When we replied ‘Kafr Qassem’, he took three steps back and told his colleagues, ‘Cut them down!’",
+          trans:"Saleh Khalil Issa, a survivor, 18 in 1956.",
+          where:"Interviewed by Jonathan Cook, Counterpunch, 30 October 2008" },
+        { orig:"סימן היכרה של פקודה 'בלתי חוקית בעליל' - מן הדין שיתנוסס כדגל שחור מעל לפקודה הנתונה, ככתובת אזהרה האומרת: 'אסור!'",
+          trans:"The military court: “The mark of a ‘manifestly unlawful’ order is that a black flag should fly over the order given, like a warning sign that says: ‘Forbidden!’”",
+          where:"Military Court, Central District, verdict in the Kafr Qasim case (1958), as quoted by the IDF, ‘פרשת כפר קאסם – מבחן הדגל השחור’, in עשור שני 1958–1967, pp. 48–49 (AI translation (Claude), not yet checked against the edition)" },
+        { orig:"לדברי אל\"ם שדמי, הוא הורה למלינקי לפתוח באש רק במקרה של התפרעות או הפרת עוצר המונית, ואילו לגרסת מלינקי הורה לו שדמי לירות בכל מי שיעזוב את ביתו בשעת העוצר",
+          trans:"The officers' versions, as the IDF tells them: “According to Colonel Shadmi, he ordered Malinki to open fire only in case of rioting or mass breaking of the curfew, whereas in Malinki's version Shadmi ordered him to shoot anyone who left his home during the curfew.”",
+          where:"IDF, same publication, p. 48 (AI translation (Claude), not yet checked against the edition)" },
+        { orig:"it would be desirable to have a few people killed in each village … It was also clear to me that Malinki’s order was effectively to murder people in cold blood.",
+          trans:"Nimrod Lampert, a Border Police officer at the briefing, on what was said there.",
+          where:"Interviewed by Jonathan Cook, Counterpunch, 30 October 2008" }
+      ] },
     { id:"dep1967",
       kind:"event",
       same:"y1967",

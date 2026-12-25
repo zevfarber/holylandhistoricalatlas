@@ -120,6 +120,7 @@ function eraCard(){
     h += `<div class="removal"><p class="rl">Removal of a people</p><p><b>Who:</b> ${esc(r.who)}<br><b>By:</b> ${esc(r.by)}<br><b>To:</b> ${esc(r.to)}</p><p>${esc(r.text)}</p></div>`;
     r.anchors.forEach(a => h += anchorHtml(a));
   }
+  if (e.anchors) e.anchors.forEach(a => h += anchorHtml(a));   // an event that is not a removal: its anchors
   if (e.debate) h += `<button class="debatebtn" type="button" id="debatebtn">${esc(e.debate.title)} →</button>`;
   if (e.era_anchor) h += anchorHtml(e.era_anchor, "Anchor for the whole map");
   const order = {wash:0, unit:1, city:2, neighbor:3}, head = {wash:"Empire", unit:"The land", city:"City-kings", neighbor:"Neighbours"};
