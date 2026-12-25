@@ -177,7 +177,7 @@ window.PEOPLES = [
   todo:["Where the Israelites came from: quote each view in its holders' own words.","An inscription of their own using “Israel”: keep looking.","Population estimates for Israel and Judah (Broshi and Finkelstein 1992): read and cite.","The split into two kingdoms (c. 930 BCE in the Bible's chronology): what outside evidence there is for when Judah stands on its own.","Egyptian wording of the Merneptah line."] },
 
 /* ======================================================================= */
-{ id:"jews", name:"Judeans → Jews", era:"Iron Age → today", color:"#2f5597", from:{id:"israelites", y:-900},
+{ id:"jews", name:"Judeans → Jews", era:"Iron Age → today", color:"#2f5597", from:{id:"israelites", y:-900}, splits:[{id:"karaites", y:850}],
   lede:"One people under a name that changes its meaning. First the people of the kingdom of Judah; then, under Persia, Greece and Rome, the Yehudim or Ioudaioi, “Judeans”, at home and abroad; and, by stages, “Jews”: a people known by its law and worship wherever it lives, no longer by a homeland district. The change is like Edomites becoming Idumeans: the same people, a new name in new mouths. Where to put the turn is argued. The default here is the editor's: fuzzily after the Bar Kokhba revolt (135 CE), when Judea itself was emptied of them and even its name was changed. Among themselves they kept the older name too: Israel. They are still here.",
   domain:[-1000, 2030],
   presence:[[-950,0],[-850,0.55],[-701,0.9],[-586,0.55],[-450,0.65],[-160,0.9],[1,1],[70,0.85],[135,0.6],[400,0.5],[640,0.4],[1100,0.25],[1800,0.28],[1882,0.4],[1948,0.9],[2026,1]],
@@ -310,6 +310,51 @@ window.PEOPLES = [
   ],
   related:[{ t:"Main map: Samaria falls, c. 720 BCE", href:"../merged/#dep720" },{ t:"Main map: Nablus", href:"../merged/#nablus" },{ t:"Israelites, on this page", href:"#israelites" }],
   todo:["The Samaritans' own account of their origin, from their chronicles, in their own words.","Knoppers (2013) and Levin (2013): read and quote; what excavations on Mount Gerizim show about when the holy place was built.","“Shamerim”: an anchor for the name.","The centuries after 529: conversion, taxation, emigration; dated evidence for the decline.","Today's numbers, from the community's own count."] },
+
+/* ======================================================================= */
+{ id:"karaites", name:"Karaites", era:"Early Islamic → today", color:"#3f6fb5", from:{id:"jews", y:850},
+  lede:"Jews who hold to the written Bible and do not accept the rabbis' oral law, the Talmud, as binding. The movement took shape in Iraq and Persia in the 8th and 9th centuries and soon had a centre in Jerusalem, whose members called themselves mourners for Zion. Karaites and Rabbanites have argued for a thousand years over which of them keeps the true tradition, and at times over whether they may marry one another; on this page the Karaites are a branch of the Jews, as both sides' own claim to be Israel implies. This is a first frame.",
+  domain:[700, 2030],
+  presence:[[780,0],[880,0.4],[1000,0.75],[1099,0.3],[1300,0.2],[1800,0.12],[1948,0.12],[1960,0.5],[2026,0.5]],
+  phases:[{from:850, to:1099, label:"The Jerusalem centre"},{from:1099, to:1948, label:"A small community"},{from:1948, to:2030, label:"Arrivals from Egypt"}],
+  ending:{ type:"here", label:"Still here; the largest Karaite community in the world" },
+  q:{
+    came:{ status:"anchor",
+      text:"Karaite tradition and the older scholarship begin with Anan ben David in Iraq, who died, by the Jewish Encyclopedia's reckoning, “between 780 and 800”; scholars today tend to see Karaism proper forming in the century after him, out of several groups. Followers settled in Jerusalem in the 9th century. In modern times the community in the land was tiny until the Karaites of Egypt came, most of them in the years after 1948; that last point is general knowledge here, still to anchor.",
+      anchors:[
+        { orig:"“were finally obliged to emigrate to Jerusalem”", trans:"Of Anan's followers, who there became “mourners for Zion”.", where:"K. Kohler and A. de Harkavy, “Karaites and Karaism”, Jewish Encyclopedia (1906): a Rabbanite-edited reference work of its time, not a Karaite source", kind:"science" }
+      ] },
+    names:{
+      own:{ status:"anchor", text:"Baʿale Miqra or Bene Miqra, “people of Scripture”; Qaraʾim, from miqra, Scripture. The Jerusalem circle of the 9th to 11th centuries: Avele Tsiyon, mourners for Zion. Karaite texts using these names are still to quote in Hebrew.",
+        anchors:[
+          { orig:"“Ba'ale Miḳra”", trans:"The term “first used by Benjamin al-Nahawendi” (9th century), at the end of one of his books; the encyclopedia renders Karaites as “Followers of the Bible”.", where:"Jewish Encyclopedia (1906), “Karaites and Karaism”", kind:"science" }
+        ] },
+      others:[
+        { n:"Karaites", orig:"קָרָאִים", by:"general usage; also their own", status:"consensus" },
+        { n:"Rabbanites, for the other side", orig:"רַבָּנִים", by:"the Karaites' name for Jews who follow the rabbis", status:"consensus" }
+      ] },
+    where:{ status:"general", text:"Jerusalem, in the 9th to 11th centuries and again in a small way later; Ramla in the early Islamic period. Today chiefly Ramla, Ashdod and other towns of the centre and south. Each of these is still to anchor; the map marks the places only." },
+    population:[
+      { y:1906, label:"c. 1906, world", value:"“about 10,000 in Russia and about 2,000 in other countries”", status:"estimate", how:"An encyclopedia's estimate for the whole world, not for this land.", source:"Jewish Encyclopedia (1906), “Karaites and Karaism”" },
+      { y:2025, label:"Today, Israel", value:"Tens of thousands, by common estimate", status:"general", how:"Estimates in the press run from about 25,000 to 40,000; no official count has been found.", source:"To anchor" }
+    ],
+    ending:{ status:"general", text:"Still here. In Israel Karaites are Jews under the Law of Return and run their own religious courts; how the state and the rabbinate have each defined their standing, and what Karaites say of it, are still to quote.", anchors:[],
+      views:[
+        { who:"One way of seeing it: a branch of the Jews (this page's default)", says:"Karaites have always called themselves Israel and Jews, and their quarrel with the Rabbanites is over how to read the same Torah.", status:"consensus" },
+        { who:"Other ways", says:"Rabbinic authorities have at times ruled against marriage with Karaites; and in the Russian empire the Karaites of Crimea and Lithuania sought, and won, a legal standing apart from Jews. Those communities are outside this land; their words are still to quote.", status:"to quote" }
+      ] }
+  },
+  events:[
+    { y:790, label:"Anan ben David dies, in Iraq", kind:"outside", status:"anchor", text:"“Between 780 and 800” (Jewish Encyclopedia, 1906). Outside the land." },
+    { y:880, label:"Mourners for Zion settle in Jerusalem", kind:"arrive", map:"jerusalem", status:"consensus", text:"9th century. The dated Karaite sources (Daniel al-Qumisi and others) are still to quote." },
+    { y:1099, label:"The Jerusalem community ends with the Crusader conquest", kind:"removal", map:"jerusalem", status:"consensus", text:"The city's Jews, Karaites among them, are killed, captured or flee: see Jerusalem's 1099 stop. Evidence for the Karaites in particular (the Geniza letters on ransomed captives) is still to quote." },
+    { y:1950, label:"The Karaites of Egypt arrive", kind:"arrive", status:"general", text:"General knowledge, anchor to come: years, numbers, where they settled." }
+  ],
+  places:[
+    { label:"Today", y:2020, status:"general", note:"Places commonly named. Marks, not counts.", areas:[], towns:[["Ramla",[34.866,31.929]],["Ashdod",[34.65,31.8]],["Jerusalem: old Karaite synagogue",[35.2325,31.775]]] }
+  ],
+  related:[{href:"#jews", t:"Judeans → Jews"},{href:"../merged/#jerusalem", t:"Jerusalem on the map"},{href:"../merged/#ramla", t:"Ramla on the map"}],
+  todo:["Karaite sources in their own words: Daniel al-Qumisi's call to settle in Jerusalem; Salmon ben Yeruham; Sahl ben Matsliah.","What scholars now say about Anan and the beginnings (e.g. M. Gil, F. Astren, M. Polliack): quote each.","1099 and the Geniza letters.","The Jerusalem synagogue and community from the Middle Ages to 1948.","The move from Egypt: years and numbers. Today's numbers from the community.","Standing in Israeli law and in rabbinic rulings, each in its own words."] },
 
 /* ======================================================================= */
 { id:"amalekites", name:"Amalekites", era:"In the Bible", color:"#8c7b6b", basis:"bible",
