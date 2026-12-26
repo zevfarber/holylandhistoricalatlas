@@ -1738,7 +1738,109 @@ window.PEOPLES = [
       areas:[], towns:[["Zikhron Yaʿakov",[34.954,32.571]],["Binyamina",[34.95,32.52]]] }
   ],
   related:[{href:"../merged/#zikhron", t:"Zikhron Yaʿakov on the map"},{href:"#templers", t:"German Templers, an earlier and unrelated German community"}],
-  todo:["The community's own words about who they are and why they came.","The year of arrival and of settling at Zikhron Yaʿakov.","Where else members live, and how many.","Their standing in Israeli law; army service.","The early hostility and how relations changed, from both sides.","Two Israeli newspaper pieces (Haaretz 2009, TheMarker 2011) are named in our notes and still to open."] }
+  todo:["The community's own words about who they are and why they came.","The year of arrival and of settling at Zikhron Yaʿakov.","Where else members live, and how many.","Their standing in Israeli law; army service.","The early hostility and how relations changed, from both sides.","Two Israeli newspaper pieces (Haaretz 2009, TheMarker 2011) are named in our notes and still to open."] },
+
+/* ======================================================================= */
+{ id:"ethiopian-jews", name:"Ethiopian Jews", era:"1970s → today", color:"#3f6f9e",
+  lede:"Jews from Ethiopia, the Beta Israel, who came to Israel from the late 1970s on, most of them in two airlifts in 1984–85 and 1991, and their children born here. They are part of the Jewish people and are given a line of their own here so that their coming and their numbers can be seen. A first frame: the numbers are from Israel's statistics bureau, the rest is general knowledge still to anchor.",
+  domain:[1940, 2030],
+  presence:[[1975,0],[1984,0.15],[1986,0.3],[1991,0.55],[2010,0.8],[2026,0.9]],
+  phases:[{from:1975, to:2026, label:"In Israel"}],
+  ending:{ type:"here", label:"Still here" },
+  q:{
+    came:{ status:"general", text:"A few came before the 1970s. After Israel's rabbinate and government recognised the community as Jews in the 1970s, thousands walked to Sudan and were flown out in 1984–85 (Operation Moses), and some 14,000 were flown from Addis Ababa in a day and a half in May 1991 (Operation Solomon). Immigration has gone on since: the statistics bureau counted 1,812 arrivals from Ethiopia in 2023. The decisions, the dates and the travellers' own accounts are still to anchor." },
+    names:{
+      own:{ status:"general", text:"Beta Israel, “the house of Israel”. A text of their own is still to quote." },
+      others:[
+        { n:"population of Ethiopian origin", orig:"", by:"Israel's Central Bureau of Statistics: people born in Ethiopia and Israeli-born with a father born there", status:"anchor", see:"the anchor under “How many were they?”" },
+        { n:"Falasha", orig:"", by:"outsiders in Ethiopia and older European writing; the community counts it an insult", status:"general" }
+      ] },
+    where:{ status:"anchor", text:"Across Israel, most in the centre and the south.",
+      anchors:[
+        { orig:"“Approximately 64% of the population of Ethiopian origin lives in two main districts: about 37% live in the Central District and about 27% live in the Southern District. At the end of 2023, the urban locality with the highest number of residents of Ethiopian origin was Netanya (approximately 12,900 persons). However, the highest percentage of residents of Ethiopian origin out of the total population in a locality was found in Qiryat Mal’akhi (13.9%).”", trans:"", where:"Central Bureau of Statistics, Media Release 371/2024, 26 November 2024" }
+      ] },
+    population:[
+      { y:2023, label:"End of 2023", value:"171,600", status:"anchor", how:"“Approximately 93,600 were born in Ethiopia, and 78,000 were Israeli-born with fathers born in Ethiopia.” A note adds 9,163 Israeli-born whose mother, but not father, was born in Ethiopia.", source:"Central Bureau of Statistics, Media Release 371/2024, 26 November 2024" }
+    ],
+    ending:{ status:"general", text:"They are here.", anchors:[], views:[] }
+  },
+  events:[
+    { y:1984, label:"Operation Moses", kind:"arrive", status:"general", text:"Airlift from Sudan, November 1984 to January 1985. General knowledge, anchor to come." },
+    { y:1991, label:"Operation Solomon", kind:"arrive", status:"general", text:"Airlift from Addis Ababa, May 1991. General knowledge, anchor to come." }
+  ],
+  places:[
+    { label:"2023", y:2023, status:"anchor", note:"The two towns the statistics bureau names. The community lives in many more.", areas:[], towns:[["Netanya",[34.855,32.33]],["Kiryat Malakhi",[34.745,31.73]]] }
+  ],
+  related:[{href:"#jews", t:"Judeans → Jews"},{href:"#ethiopian-christians", t:"Ethiopian Christians, a different community"},{href:"../merged/#netanya", t:"Netanya on the map"}],
+  todo:["The recognition of the 1970s, from the rulings themselves.","The journeys through Sudan in the travellers' own words, and the dead on the way.","The later immigration of the Falash Mura, and the argument about it, each side in its own words.","Whether this line should be drawn as a branch joining the Jews' line."] },
+
+/* ======================================================================= */
+{ id:"asylum-seekers", name:"Eritreans and Sudanese", era:"2006 → today", color:"#9a5a6e",
+  lede:"People from Eritrea and Sudan who crossed the border from Egyptian Sinai, almost all between 2006 and 2012, and their children born here. They and aid organisations call them asylum seekers or refugees; the state's term is “infiltrators”. Most live in south Tel Aviv, with communities in other towns. A first frame from the Population and Immigration Authority's own figures.",
+  domain:[1990, 2030],
+  presence:[[2005,0],[2008,0.3],[2012,1],[2018,0.6],[2026,0.3]],
+  phases:[{from:2006, to:2012, label:"Crossing from Sinai"},{from:2012, to:2026, label:"After the border fence"}],
+  ending:{ type:"here", label:"Still here; many have left" },
+  q:{
+    came:{ status:"anchor", text:"On foot across the Egyptian border. The Authority counts 64,932 entries up to the end of 2025, of them 64,221 across the Egyptian border. The crossings all but stopped once the border fence was finished in 2012–13; that is general knowledge here, and the year-by-year table is still to enter.",
+      anchors:[
+        { orig:"נכנסו עד 31.12.2025 … גבול מצרים 64,221 … סה\"כ 64,932", trans:"Table 2, “Infiltrators who entered Israel, by place and time of entry”: entered up to 31 December 2025, across the Egyptian border 64,221; total 64,932.", where:"Population and Immigration Authority, נתוני זרים בישראל (Data on foreigners in Israel), edition 3/2026, October 2026, table 2", check:"figures read from the table's text layer; column order to re-check against the printed table" }
+      ] },
+    names:{
+      own:{ status:"general", text:"By country and people: Eritreans, most of them Tigrinya speakers; Sudanese, many from Darfur. Together, asylum seekers or refugees. Their own words are still to quote." },
+      others:[
+        { n:"infiltrators", orig:"מסתננים", by:"the State of Israel, in law and in its statistics", status:"anchor", see:"the Authority's report, where every table uses the word" },
+        { n:"asylum seekers", orig:"", by:"the UN refugee agency and aid organisations", status:"general" }
+      ] },
+    where:{ status:"general", text:"South Tel Aviv above all; also Eilat, Arad, Ashdod, Petah Tikva and Jerusalem. General knowledge, still to anchor with figures by town." },
+    population:[
+      { y:2026, label:"30 September 2026", value:"17,082", status:"anchor", how:"Eritrea 13,035 (76%), Sudan 1,746 (10%), the rest of Africa 1,967, the rest of the world 334. The Authority notes the figure leaves out children born in Israel and those given resident status.", source:"Population and Immigration Authority, Data on foreigners in Israel, edition 3/2026, table 3", check:"column order to re-check against the printed table" },
+      { y:2012, label:"The peak", value:"Nothing gathered yet", status:"none", how:"The figure for 2012–13 is still to enter from the Authority's older reports.", source:"" }
+    ],
+    ending:{ status:"anchor", text:"They are here, in falling numbers. No mass deportation has taken place; a government plan of 2018 to send people to third countries was not carried out. Many have left under “voluntary departure” arrangements or been resettled in other countries: the Authority counts 1,469 who left of their own will in the first nine months of 2026, 1,195 of them Eritreans. Whether such departures are free is disputed between the state and aid organisations; each side's words are still to gather. For that reason there is no removal stop.",
+      anchors:[
+        { orig:"מסתננים שעזבו מרצון מתחילת 2026 … 1,469", trans:"“Infiltrators who left of their own will since the beginning of 2026: 1,469.”", where:"Population and Immigration Authority, Data on foreigners in Israel, edition 3/2026, summary table and table 4" }
+      ], views:[] }
+  },
+  events:[
+    { y:2012, label:"The border fence", kind:"event", status:"general", text:"The fence along the Egyptian border is completed and the crossings all but stop. General knowledge, anchor to come." },
+    { y:2018, label:"A plan to send people to third countries", kind:"event", status:"general", text:"Announced and then abandoned. General knowledge; the government's and the opponents' words are still to gather." }
+  ],
+  places:[
+    { label:"Today", y:2026, status:"general", note:"General knowledge, still to anchor with figures by town.", areas:[], towns:[["Tel Aviv",[34.775,32.058]],["Eilat",[34.95,29.557]],["Arad",[35.21,31.26]]] }
+  ],
+  related:[{href:"../merged/#tel-aviv", t:"Tel Aviv on the map"},{href:"#migrant-workers", t:"Migrant workers"}],
+  todo:["Numbers year by year, and the peak.","Their own accounts of the journey through Sinai.","The Holot detention centre (2013–2018) and the court rulings.","“Voluntary departure”: the state's account and the aid organisations' account.","The 2018 plan and why it was dropped.","Children born here: how many, and their standing."] },
+
+/* ======================================================================= */
+{ id:"migrant-workers", name:"Migrant workers", era:"1990s → today", color:"#6f7f5a",
+  lede:"People from Thailand, the Philippines, India, Sri Lanka, China, Moldova and many other countries who come on work permits, for farms, building sites and above all the care of the old and the sick. Most stay some years and go home, so the faces change while the community stays; some have lived here for decades, and children have been born and raised here. They are not one people, and they are given a line so that a quarter of a million residents of the land are not left off the page.",
+  domain:[1970, 2030],
+  presence:[[1990,0],[1995,0.3],[2002,0.6],[2023,0.6],[2026,1]],
+  phases:[{from:1990, to:2026, label:"On work permits"}],
+  ending:{ type:"here", label:"Still here" },
+  q:{
+    came:{ status:"general", text:"In numbers from the early 1990s, when the government began granting permits for foreign workers in place of Palestinian workers from the West Bank and Gaza. The numbers rose sharply again after October 2023. Both are general knowledge here; the government decisions are still to anchor." },
+    names:{
+      own:{ status:"general", text:"By country: Thais, Filipinos, Indians and so on. Their own words are still to quote." },
+      others:[
+        { n:"foreign workers", orig:"עובדים זרים", by:"the State of Israel, in law and in its statistics", status:"anchor", see:"the anchor under “How many were they?”" }
+      ] },
+    where:{ status:"general", text:"Farm workers live in the villages of the Arava, the Negev and the valleys; care workers live in the homes of the people they look after, throughout the country; south Tel Aviv is the centre of community life. General knowledge, still to anchor." },
+    population:[
+      { y:2026, label:"30 September 2026", value:"223,921 with valid permits; 42,626 without", status:"anchor", how:"The Authority's count of “legal” and “illegal” foreign workers, the second being those whose permits have lapsed. It does not include tourists who overstayed.", source:"Population and Immigration Authority, נתוני זרים בישראל (Data on foreigners in Israel), edition 3/2026, October 2026, summary table and table 5" },
+      { y:2026, label:"By country", value:"Nothing gathered yet", status:"none", how:"This edition of the report gives workers by branch, not by country. Still to enter.", source:"" }
+    ],
+    ending:{ status:"general", text:"They are here. A permit is for a set number of years and tied to an employer, and those who overstay can be deported one by one; there has been no mass removal, so there is no removal stop. Deportations of workers' children raised in Israel have been fought over more than once, and each side's words are still to gather.", anchors:[], views:[] }
+  },
+  events:[
+    { y:2023, label:"7 October 2023", kind:"event", status:"general", text:"Thai and other farm workers were among those killed and taken hostage in the attack on the communities near Gaza. General knowledge; numbers and sources are still to enter." }
+  ],
+  places:[
+    { label:"Today", y:2026, status:"general", note:"Where community life is most visible; care workers live throughout the country. General knowledge, still to anchor.", areas:[], towns:[["Tel Aviv",[34.775,32.058]],["The Arava farms",[35.2,30.6]]] }
+  ],
+  related:[{href:"#asylum-seekers", t:"Eritreans and Sudanese"}],
+  todo:["Numbers by country and by branch, year by year.","The government decisions of the 1990s and of 2023–24.","Workers' own words.","Children of migrant workers: the 2006 and 2010 decisions and the deportation disputes.","Thai workers killed and taken hostage on 7 October 2023, from sources.","Palestinian day workers from the West Bank and Gaza are a different matter and belong with the Arabs' line."] }
 ];
 
 // Peoples on Zev's list not yet worked through. Shown as rows with no band, so nothing is drawn before it is researched.
@@ -1759,9 +1861,6 @@ window.PEOPLES_NEXT = [
   { name:"Christian churches", era:"Late antiquity → today", hint:"Maronites, Greek Orthodox, Latins (Roman Catholics), Greek Catholics, Protestants. Syriac Christians, Copts and Ethiopian Christians now have lines above. Religious communities cut across peoples, so how the large churches are shown is still open." },
   { name:"Yemenite Jews", era:"1880s → today", hint:"Arrivals from the 1880s and the airlift of 1949–50. A group within the Jews, to be shown at the finer level of the two-level design." },
   { name:"Jews from the former Soviet Union", era:"1970s → today", hint:"The large immigration of the 1970s and after 1989, including family members who are not Jewish by religious law. Numbers and how people name themselves to research." },
-  { name:"Ethiopian Jews (Beta Israel)", era:"1980s → today", hint:"The airlifts of 1984 and 1991 and later arrivals. Their own name and others' names for them to research." },
-  { name:"Asylum seekers from Eritrea and Sudan", era:"2000s → today", hint:"People who crossed from Sinai, mostly between 2006 and 2012, living largely in south Tel Aviv. Numbers, religion by country of origin, legal status and departures all to check at the source before anything is written." },
-  { name:"Migrant workers (Thai, Filipino)", era:"1990s → today", hint:"Farm workers and carers on work visas. People living and working here today, shown so that small communities are not left out; individuals come and go on visas, the communities stay. Numbers and sources to check." }
 ];
 
 // Peoples of the old stories (giants of long ago). Shown where the stories place them, off the time line.
