@@ -27,10 +27,12 @@ function perPeriod(from, to, f){
 
 const PERIOD_ANCHORS = STOPS.map(() => null);
 
+PERIOD_ANCHORS[5] = {"site": "tell", "status": "draft", "claim": "The Egyptian historian al-Maqrīzī (15th century), in his history of the Fatimids, lists Jubayl among the coastal towns the Franks took after Tripoli; he gives no terms.", "quote": "ثم ملكوا جبيل، ومدينة عكّا، وأفامية، وسرمين من أعمال حلب؛ وبيروت، وصيدا، وبانياس، وحصن الأثارب", "rtl": true, "trans": "Then they took Jubayl, and the city of Acre, Apamea, and Sarmin in the district of Aleppo; and Beirut, Sidon, Banyas and the fortress of al-Athārib.", "transNote": "AI translation (Claude), not yet checked against the edition", "where": "al-Maqrīzī, Ittiʿāẓ al-ḥunafāʾ, vol. 3, ed. Muḥammad Ḥilmī, in his summary closing the reign of the caliph al-Mustaʿlī (d. 495 AH / 1101), which runs on to later Frankish conquests (al-Maktaba al-Shāmila, book 176, p. 723). Written about three centuries later.", "more": ["Whether Jubayl's Muslims could stay or had to leave in 1104, under what terms, is still being researched: Ibn al-Qalānisī, Ibn al-Athīr, Albert of Aachen and the Genoese Caffaro are the sources to read (wording not seen)."]};
+
 const SITES = [
-  {id:"tell", at:[35.6461, 34.1197], side:"left", phases:[
-    ...perPeriod(-3000, 1104, {name:"Byblos", state:"active", blurb:"The ancient city by the harbour. Position approximate.", known:"consensus", basis:"Excavations (to cite)."}),
-    ...perPeriod(1104, 2027, {name:"Byblos (castle and ruins)", state:"ruin", blurb:"Crusader castle and the excavated city. Position approximate.", known:"consensus", basis:"To cite."})
+  {id:"tell", at:[35.6465, 34.1198], side:"left", phases:[
+    ...perPeriod(-3000, 1104, {name:"Byblos", state:"active", blurb:"The ancient city by the harbour; the Temple of the Obelisks lies just south-east of the castle (OpenStreetMap way 569014077).", known:"consensus", basis:"Excavations (to cite); positions from OpenStreetMap."}),
+    ...perPeriod(1104, 2027, {name:"Byblos (castle and ruins)", state:"ruin", blurb:"Crusader castle (OpenStreetMap relation 8211779) and the excavated city.", known:"consensus", basis:"Position from OpenStreetMap; to cite."})
   ]},
   {id:"town", at:[35.6490, 34.1230], side:"right", phases:[
     ...perPeriod(1104, 2027, {name:"Jubayl (town)", state:"active", blurb:"The medieval and modern town. Position approximate.", known:"consensus", basis:"To cite."})

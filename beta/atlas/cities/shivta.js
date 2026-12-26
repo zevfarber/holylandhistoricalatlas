@@ -7,9 +7,9 @@
 const STOPS = [
   {name:"Nabataean beginnings", from:-30, to:300, ruler:"The Nabataean kingdom, then Rome (the province of Arabia from 106)", tint:"#d2c4a8", note:"A Nabataean station or village in the central Negev, with a reservoir (excavations, to anchor)."},
   {name:"Byzantine village", from:300, to:640, ruler:"The Byzantine Empire", tint:"#d2c4a8", note:"Shivta grows into a farming village with stone houses, terraced fields, cisterns and three churches, one with a painted apse (excavations; the Nessana papyri name Sobata, to anchor)."},
-  {name:"Early Islamic village", from:640, to:900, ruler:"The caliphates", tint:"#cdb8a2", note:"Christians and Muslims live side by side for a time: a small mosque is built beside the south church (to anchor). The village is slowly abandoned between the 8th and 10th centuries (excavators, to anchor); why is still being researched."},
+  {name:"Early Islamic village", from:640, to:900, ruler:"The caliphates", tint:"#cdb8a2", note:"Christians and Muslims live side by side for a time: a small mosque is built beside the south church (to anchor). The village shrinks in the late Byzantine period and is left house by house, not all at once: the excavators found doorways sealed with stones. Why is still debated."},
   {name:"Ruin of Subeita", from:900, to:1948, ruler:"The caliphates, Crusaders, Ayyubids, Mamluks, the Ottoman Empire, then the British Mandate", tint:"#cdb8a2", note:"The ruins stand in the desert, a landmark for Bedouin of the ʿAzāzma. E. H. Palmer describes them in 1870, and Woolley and Lawrence survey them in 1914; the Colt expedition digs in the 1930s (to anchor). The UN partition plan of 1947 places Subeita in the Arab state's southern strip (to anchor)."},
-  {name:"Israel", from:1948, to:2026, ruler:"Israel", tint:"#b4c6e0", note:"A national park; part of the Incense Route World Heritage Site since 2005 (to anchor). Popular culture and memory (to anchor)."}
+  {name:"Israel", from:1948, to:2026, ruler:"Israel", tint:"#b4c6e0", note:"A national park; part of the Incense Route World Heritage Site since 2005 (to anchor). No removal of people from Shivta's land after 1948 has been found in the sources so far; in 1950 the army drove ʿAzāzma Bedouin out of the al-ʿAwja zone to the west (see Sde Boker). Popular culture and memory (to anchor)."}
 ];
 
 function perPeriod(from, to, f){
@@ -24,10 +24,16 @@ function perPeriod(from, to, f){
 
 const PERIOD_ANCHORS = STOPS.map(() => null);
 
+PERIOD_ANCHORS[2] = {"site": "village", "status": "draft", "claim": "The excavators of Shivta found that its houses were left gradually and in order, some parts while others were still lived in; doorways were sealed with stones.", "quote": "We documented 21 sealed door openings at Shivta", "where": "Yotam Tepper, Lior Weissbrod and Guy Bar-Oz, ‘Behind sealed doors: unravelling abandonment dynamics at the Byzantine site of Shivta in the Negev Desert’, Antiquity 89 no. 348 (2015), project gallery (antiquity.ac.uk/projgall/bar-oz348).", "also": [{"claim": "Their conclusion.", "quote": "the abandonment of this settlement was gradual and organised", "where": "Same article. They add that the ‘mode, rate and probable timing of these abandonment events vary considerably’."}], "more": ["The renewed excavations of 2015–16 found most layers Byzantine (4th–7th centuries), several buildings already left before the Early Islamic period, and Early Islamic remains only in isolated places; they date Shivta's peak to the 5th–6th centuries and its decline to the Late Byzantine period (Tepper, Erickson-Gini, Farhi and Bar-Oz, Tel Aviv 45.1, 2018, pp. 120–152).", "At nearby Elusa the town's rubbish dumps stop being used about the middle of the 6th century; Guy Bar-Oz and colleagues link this to the plague of 541 and a cold spell (PNAS 116, 2019, pp. 8239–8248). At Sobota and Nessana, they write, ‘occupation seems to have persisted’ longer.", "No source found so far tells of people being driven out of Shivta."]};
+
 const SITES = [
-  {id:"village", at:[34.6310, 30.8809], side:"right", phases:[
-    ...perPeriod(-30, 900, {name:"Shivta", state:"active", blurb:"The village and its churches. Position approximate.", known:"consensus", basis:"Excavations (to cite)."}),
-    ...perPeriod(900, 2027, {name:"Shivta (ruins)", state:"ruin", blurb:"The excavated village. Position approximate.", known:"consensus", basis:"To cite."})
+  {id:"village", at:[34.6305, 30.8814], side:"right", phases:[
+    ...perPeriod(-30, 900, {name:"Shivta", state:"active", blurb:"The village and its churches. Position: OpenStreetMap way 89820160.", known:"consensus", basis:"Excavations (Tepper, Erickson-Gini, Farhi and Bar-Oz, Tel Aviv 45, 2018)."}),
+    ...perPeriod(900, 2027, {name:"Shivta (ruins)", state:"ruin", blurb:"The excavated village. Position: OpenStreetMap way 89820160.", known:"consensus", basis:"Excavations."})
+  ]},
+  {id:"southchurch", at:[34.6312, 30.8808], side:"left", phases:[
+    ...perPeriod(300, 900, {name:"South church", state:"active", blurb:"The south church with its painted apse; the small mosque stood beside it (to anchor). Position: OpenStreetMap way 262231339.", known:"consensus", basis:"Excavations (to cite)."}),
+    ...perPeriod(900, 2027, {name:"South church (ruin)", state:"ruin", blurb:"Position: OpenStreetMap way 262231339.", known:"consensus", basis:"Excavations (to cite)."})
   ]}
 ];
 

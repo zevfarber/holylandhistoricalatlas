@@ -25,13 +25,15 @@ function perPeriod(from, to, f){
 
 const PERIOD_ANCHORS = STOPS.map(() => null);
 
+PERIOD_ANCHORS[1] = {"site": "tell", "status": "draft", "claim": "King Mesha's own words, carved at Dibon about 840 BCE: he calls himself ‘the Dibonite’ and builds Qarḥoh, the royal quarter.", "quote": "אנכ. משע. בנ. כמש.. . מלכ. מאב. הדיבני | אבי. מלכ. על. מאב. שלשנ. שת. ואנכ. מלכתי. אחר. אבי | ואעש. הבמת. זאת. לכמש. בקרחה", "rtl": true, "trans": "I am Mesha, son of Kemosh[-yat], king of Moab, the Dibonite. My father reigned over Moab thirty years, and I reigned after my father. And I made this high place for Kemosh in Qarḥoh.", "transNote": "AI translation (Claude), not yet checked against the edition", "where": "The Mesha Stele (Louvre, AO 5066; KAI 181), Moabite text in Hebrew square letters as transcribed on Hebrew Wikisource (‘מצבת מישע’); dots are the stele's word dividers. Lines 1–3.", "also": [{"claim": "The building of Qarḥoh, and Dibon as Mesha's loyal town.", "quote": "אנכ. בנתי. קרחה. חמת. היערנ. וחמת העפל | ואנכ. בנתי. שעריה. ואנכ. בנתי. מגדלתה | ואנכ. בנתי. בת. מלכ", "rtl": true, "trans": "I built Qarḥoh, the wall of the woods and the wall of the citadel; and I built its gates, and I built its towers; and I built the king's house.", "transNote": "AI translation (Claude), not yet checked against the edition", "where": "The Mesha Stele (Louvre, AO 5066; KAI 181), Moabite text in Hebrew square letters as transcribed on Hebrew Wikisource (‘מצבת מישע’); dots are the stele's word dividers. Lines 21–23. Line 28 adds that ‘all Dibon was obedient’ (כל. דיבנ. משמעת)."}], "more": ["No line records anyone driven from Dibon itself. The removals the stele tells of are at other towns: at Ataroth Mesha killed all the people of the town and settled there men of Sharon and of Maḥarat (lines 10–14); at Nebo he killed seven thousand and devoted the town to ʿAshtar-Kemosh (lines 14–18); from Jahaz he drove out the king of Israel (lines 18–21).", "The stele was found at Dhiban in 1868 and broken before it reached Paris; the accounts of the finders (F. A. Klein, Charles Clermont-Ganneau, Charles Warren) and of the Bani Ḥamida are still being researched."]};
+
 const SITES = [
-  {id:"tell", at:[35.7745, 31.5025], side:"left", phases:[
-    ...perPeriod(-3000, 1921, {name:"Dibon", state:"active", blurb:"The mound of Dibon. Position approximate.", known:"consensus", basis:"Excavations (to cite)."}),
-    ...perPeriod(1921, 2027, {name:"Tell Dhiban", state:"ruin", blurb:"The excavated mound. Position approximate.", known:"consensus", basis:"To cite."})
+  {id:"tell", at:[35.7763, 31.5023], side:"left", phases:[
+    ...perPeriod(-3000, 1921, {name:"Dibon", state:"active", blurb:"The mound of Dibon (OpenStreetMap way 695621335).", known:"consensus", basis:"Excavations (to cite); position from OpenStreetMap."}),
+    ...perPeriod(1921, 2027, {name:"Tell Dhiban", state:"ruin", blurb:"The excavated mound (OpenStreetMap way 695621335).", known:"consensus", basis:"Position from OpenStreetMap; to cite."})
   ]},
-  {id:"town", at:[35.7790, 31.5000], side:"right", phases:[
-    ...perPeriod(1921, 2027, {name:"Dhiban (town)", state:"active", blurb:"The modern town. Position approximate.", known:"general", basis:"To anchor."})
+  {id:"town", at:[35.7801, 31.4985], side:"right", phases:[
+    ...perPeriod(1921, 2027, {name:"Dhiban (town)", state:"active", blurb:"The modern town (OpenStreetMap).", known:"general", basis:"To anchor."})
   ]}
 ];
 
