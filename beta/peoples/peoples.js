@@ -1321,6 +1321,57 @@ window.PEOPLES = [
   todo:["The first Ethiopian monks in Jerusalem, from medieval pilgrims' accounts.","Deir al-Sultan: the Ethiopian and Coptic churches each claim it; each side in its own words.","The Ethiopian church and compound outside the walls (late 1800s).","Numbers, 1922 to today."] },
 
 /* ======================================================================= */
+{ id:"bedouin", name:"Bedouin", era:"Antiquity → today", color:"#b08a4f",
+  lede:"Arabic-speaking herders of the desert and its edge, organised by tribe: in the Negev, the Judean desert, the Jordan valley and Galilee. The line between Bedouin and villager has always been crossed in both directions, and Bedouin are part of the Arab people of the land as well as a people in their own right. Each tribe has its own history; this card is a first frame for all of them together, firmest for the Negev in the twentieth century.",
+  domain:[600, 2030],
+  presence:[[640,0.3],[1500,0.4],[1800,0.6],[1947,0.8],[1949,0.35],[1960,0.35],[2026,0.75]],
+  phases:[{from:640, to:1917, label:"Tribes of the desert edge"},{from:1917, to:1948, label:"Under the Mandate"},{from:1948, to:2026, label:"Removals, the closed zone, towns"}],
+  ending:{ type:"here", label:"Still here" },
+  q:{
+    came:{ status:"thin", text:"There is no single arrival. Herding peoples have lived on the desert edge since antiquity, and Arab tribes are recorded here before Islam (see the Arabs' line). The tribes living in the Negev and Galilee in modern times mostly trace their own coming to the last few centuries, from Arabia, Sinai and Transjordan; those accounts, tribe by tribe, are still to gather. The band before 1800 is drawn as a guess." },
+    names:{
+      own:{ status:"general", text:"Badū, “people of the desert”, and above all the name of the tribe: Tarābīn, Tiyāha, ʿAzāzma, Jahālīn, Taʿāmira and many more. A tribe's own account of its name is still to quote." },
+      others:[
+        { n:"Beduin, bedawi", orig:"", by:"the British administration, 1922, set against ḥaḍarī, the settled", status:"anchor",
+          anchor:{ orig:"“The Arab population falls naturally into two categories, the nomads (bedawi), and the settled Arabs (hadari).”", trans:"", where:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 34" } }
+      ] },
+    where:{ status:"anchor", text:"In 1922, the Beersheba district above all, and the Judean desert down to ʿEin Gedi. The handbook already describes people moving between herding and farming. After 1948 the Negev Bedouin who remained were held in a closed zone north-east of Beersheba (the siyāj); since the late 1960s the state has built towns there, of which Rahat is the largest, while many live in villages the state does not recognise. Galilee tribes, most of them settled today, are still to enter.",
+      anchors:[
+        { orig:"“…in the District of Beersheba, which is inhabited almost entirely by Beduin tribes, there is, besides a Civil Magistrate, a Court composed of the leading Sheikhs, which deals with minor offences and tribal disputes”", trans:"", where:"The Handbook of Palestine (1922), pp. 139–140" },
+        { orig:"“On the border between ‘the desert and the sown’ the people tend to change their mode of life; the nomads become partly or wholly sedentary, the sedentary become semi-nomadic.”", trans:"", where:"The Handbook of Palestine (1922), p. 34" }
+      ] },
+    population:[
+      { y:1950, label:"Negev, 1950", value:"12,500 admitted and registered since the armistice (Israel's figure)", status:"anchor", how:"Stated by Israel's representative at the UN Security Council.", source:"Abba Eban, S/PV.522, 13 November 1950, p. 6" },
+      { y:1947, label:"Negev before 1948", value:"Nothing gathered yet", status:"none", how:"Figures differ widely by source and are still to enter, each with its author.", source:"" },
+      { y:2026, label:"Today", value:"Nothing gathered yet", status:"none", how:"Official statistics for the Negev and the north are still to enter.", source:"" }
+    ],
+    ending:{ status:"anchor", text:"They are here, but many were removed. In and after the 1948 war most of the Negev Bedouin left or were driven out; in 1950 the army drove ʿAzāzma across the border into Sinai; in 1951 three tribes north of Beersheba were moved east into the closed zone. Each is told differently by Israel, by the Bedouin and by the UN, and each side's words are on the main map and on Rahat's stops.",
+      anchors:[
+        { orig:"On 2 September 1950, Israeli military rounded up some four thousand Bedouins who have been living in the Negeb in and around the demilitarized zone of El Auja and drove them out of Israeli-controlled territory across the Egyptian international boundary into Egyptian territory.", trans:"", where:"Report of the UNTSO Chief of Staff, Gen. William Riley, UN document S/1797, 18 September 1950, p. 2" },
+        { orig:"The Bedouin tribesmen to whom our military authorities refused permission to remain in the territory of Israel were properly and legitimately excluded under article V, sub-paragraph 4 of the Egyptian-Israeli General Armistice Agreement.", trans:"", where:"Abba Eban for Israel, UN Security Council, S/PV.517, 30 October 1950, pp. 2–3" },
+        { orig:"ראשי השבטים המועברים חתמו ביום 17 באוקטובר 1951 במשרד המושל הצבאי בנגב על הצהרה שהם מוכנים לעבור מרצונם הטוב תמורת תשלום מיוחד.", trans:"“The heads of the transferred tribes signed, on 17 October 1951, at the office of the Military Governor in the Negev, a declaration that they are prepared to move of their own free will in return for a special payment.”", where:"Defence Minister D. Ben-Gurion, Divrei HaKnesset, 6 February 1952, p. 1223" },
+        { orig:"במכתבם טוענים הנ\"ל, כי העברה זו היתה בניגוד לרצונם … כי נושלו מאדמותיהם שעיבדו במשך שנים רבות", trans:"“In their letter the above-named claim that this transfer was against their will … that they were dispossessed of lands which they had worked for many years.”", where:"The letter of the sheikhs of al-ʿUqbi, al-Talalqa and al-Afinish, 18 November 1951, as summarised in the Knesset by MK Emile Habibi, Divrei HaKnesset, 6 February 1952, pp. 1222–1223", check:"not the sheikhs' own words; their Arabic letter has not been seen" }
+      ],
+      views:[] }
+  },
+  events:[
+    { y:1948, label:"The Negev in the 1948 war", kind:"removal", map:"rahat", status:"anchor", text:"Most of the Negev Bedouin leave or are driven out. The accounts gathered so far are on Rahat's 1948 stop." },
+    { y:1950, label:"ʿAzāzma driven into Sinai", kind:"removal", map:"dep1950", status:"anchor", text:"August to September 1950. About 200 families (Israel), some 4,000 (UN), 4,071 (Egypt), 6,000 to 7,000 (armistice commission, 1951)." },
+    { y:1951, label:"Three tribes moved into the closed zone", kind:"removal", map:"rahat", status:"anchor", text:"2 November 1951. Of their own free will for payment, says the Defence Minister; against their will, say the sheikhs." },
+    { y:1972, label:"Rahat founded", kind:"event", map:"rahat", status:"general", text:"The largest of the towns built by the state for the Negev Bedouin." }
+  ],
+  places:[
+    { label:"1922", y:1922, status:"anchor", note:"The Beersheba district, “inhabited almost entirely by Beduin tribes” (Handbook of Palestine, 1922), and the Judean desert, where the handbook names the Taʿāmira and the Rashāʾida of ʿEin Gedi. Approximate areas; tribes of Galilee and the Jordan valley are not drawn yet.",
+      areas:[[[34.3,31.3],[34.6,31.38],[34.95,31.38],[35.2,31.25],[35.38,31.05],[35.3,30.7],[35.15,30.3],[34.95,29.75],[34.75,30.1],[34.5,30.6],[34.3,31.0],[34.3,31.3]],[[35.28,31.72],[35.42,31.7],[35.48,31.5],[35.42,31.3],[35.3,31.3],[35.24,31.5],[35.28,31.72]]],
+      towns:[["Beersheba",[34.79,31.25]],["ʿEin Gedi",[35.39,31.46]]] },
+    { label:"After 1951", y:1955, status:"consensus", note:"The closed zone (siyāj) north-east of Beersheba, where the Negev Bedouin who remained were held under military rule. Its outline here is a rough sketch, still to trace from a map.",
+      areas:[[[34.78,31.42],[35.05,31.38],[35.2,31.25],[35.15,31.1],[34.95,31.05],[34.8,31.18],[34.78,31.42]]], faintAreas:[0],
+      towns:[["Beersheba",[34.79,31.25]],["Rahat",[34.754,31.393]],["Arad",[35.21,31.26]]] }
+  ],
+  related:[{href:"../merged/#rahat", t:"Rahat on the map"},{href:"../merged/#dep1950", t:"The ʿAzāzma, 1950, on the map"},{href:"#arabs", t:"Arabs"},{href:"#ghawarna", t:"Ghawarna"}],
+  todo:["Each tribe and confederation in its own right, with its own account of where it came from.","Bedouin of Galilee and of the Jordan valley.","The Jahālīn and other tribes of the Judean desert after 1948 and 1967.","Numbers before 1948 and today, each with its source.","The siyāj traced from a map.","The unrecognised villages and the land-claims dispute: the state's words and the residents' words.","Bedouin before the modern period, from Mamluk and Ottoman sources."] },
+
+/* ======================================================================= */
 { id:"maghrebis", name:"Maghrebis", era:"Medieval → 1967", color:"#b07a3a",
   lede:"Muslims from North Africa (the Maghrib). In Jerusalem they lived for centuries in a quarter of their own beside the Western Wall, endowed for them by a pious foundation, the waqf of Abu Madyan; others came as soldiers of the Ottoman pashas in the 18th century, and others again after France took Algeria. In 1922 the British counted them among the country's Muslims and noted them separately in Jerusalem and in Galilee. This is a first frame.",
   domain:[1100, 2030],
@@ -1700,7 +1751,6 @@ window.PEOPLES_NEXT = [
   { name:"Italian merchant colonies", era:"Crusader period", hint:"Venetians, Genoese and Pisans with their own quarters in Akko and Tyre." },
   { name:"Kurds", era:"Ayyubid period on", hint:"Came with Saladin's armies; later families and quarters in the towns. To research." },
   { name:"Turkmen", era:"Mamluk → Ottoman", hint:"Tribes settled on the plains by the sultans. To research." },
-  { name:"Bedouin tribes", era:"Antiquity → today", hint:"Each tribe and confederation in its own right, with its range by period. The modern removals are stops on the main map." },
   { name:"Dom", era:"Ottoman → today", hint:"The Domari-speaking community of Jerusalem and other towns. To research." },
   { name:"Egyptian settlers", era:"19th century", hint:"Families who came under Ibrahim Pasha in the 1830s. To research." },
   { name:"Algerians", era:"19th century", hint:"Followers of Abd al-Qadir settled in Galilee. To research." },
