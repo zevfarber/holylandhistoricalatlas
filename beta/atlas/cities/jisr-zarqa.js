@@ -1,4 +1,4 @@
-// Jisr az-Zarqa: the Arab village on the coast at the mouth of the Zarqa (Crocodile) river, settled in the 1920s by the
+// Jisr az-Zarqa: the Arab village on the coast at the mouth of the Zarqa river (also called the Crocodile River), settled in the 1920s by the
 // Ghawarna of the Kabara marshes when the marshes were drained, and one of the few coastal Arab villages not emptied in 1948.
 // Started 21 Dec 2026 (first lean pass, city pipeline; Zev's request, 16 Dec). Hard items in brief jisr-zarqa: the move
 // from the marshes, c. 1924 (removal, bare frame; Bentley, Jerusalem Quarterly 88, citing Forman and Kedar 2003, to read),

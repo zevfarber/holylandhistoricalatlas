@@ -1508,7 +1508,7 @@ window.PEOPLES = [
         { n:"Ghawarni; Ghawarneh", orig:"الغوارنة", by:"the British survey of the 1870s, of the people of the Zerka marshes; Arabic usage for people of the Ghor generally", status:"consensus" },
         { n:"Marsh Arabs", orig:"", by:"recent scholarship (Sasson, Marom and Kharanbeh, Palestine Exploration Quarterly, 2025), as a “distinct socio-ecological group”", status:"to quote" }
       ] },
-    where:{ status:"consensus", text:"On the coast: the Kabara marshes at the mouth of the Zarqa (Crocodile) river, and since the draining of the marshes in the 1920s the village of Jisr az-Zarqa on the shore. The Ghawarna of the Hula valley and of the Jordan valley carry the same name; whether they are one people with the coastal group or only share a name for lowlanders is one of the open questions. Shown faint." },
+    where:{ status:"consensus", text:"On the coast: the Kabara marshes at the mouth of the Zarqa river (Arabic for “the blue”; in English also called the Crocodile River, and in Hebrew Naḥal Tanninim, “crocodiles river”), and since the draining of the marshes in the 1920s the village of Jisr az-Zarqa on the shore. The Ghawarna of the Hula valley and of the Jordan valley carry the same name; whether they are one people with the coastal group or only share a name for lowlanders is one of the open questions. Shown faint." },
     population:[
       { y:1887, label:"c. 1887", value:"about 335", status:"consensus", how:"All Muslim.", source:"G. Schumacher (1888), p. 181, as cited in Wikipedia", check:"read the page itself" },
       { y:1922, label:"1922", value:"348", status:"consensus", how:"The census row.", source:"J. B. Barron, Census of 1922, Table XI, p. 35, as cited in Wikipedia", check:"read the table itself" },
