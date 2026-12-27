@@ -17,7 +17,7 @@
   // "all" = the page calls T() itself; "auto" = i18n.js translates whatever text appears on it; "labels" = the map.
   // Translated, waiting for the Gemini check; add each when its texts leave HOLD in i18n/src/build.js:
   //   cities: "auto", geography: "auto", names: "auto", peoples: "auto"  (and the front page: the language switch in index.html)
-  const TRANSLATED = {terms: "all", map: "labels"}, I18N_V = 5;
+  const TRANSLATED = {terms: "all", map: "labels"}, I18N_V = 6;
   const LANGS = [["en", "EN", "English"], ["he", "עב", "עברית"], ["ar", "عر", "العربية"]];
   const me = document.currentScript, page = me.dataset.page;
   const url = new URL(location.href), asked = url.searchParams.get("lang"), known = l => LANGS.some(x => x[0] === l);
