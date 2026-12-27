@@ -14,7 +14,7 @@ const rows = f => !fs.existsSync(path.join(D, f)) ? [] : fs.readFileSync(path.jo
 // HOLD: translated, but not yet through both Gemini passes, so not built (ATLAS_HOLD=0 builds them too, for a local look).
 const CONTENT = ["terms.txt", "names.txt", "eras.txt", "removals.txt", "stops.txt", "rulers.txt", "places.txt", "areas.txt", "areanotes.txt", "debates.txt", "mapquotes.txt", "blurbs.txt", "citynames.txt", "geo.txt", "pages.txt", "peoples.txt", "anchors.txt", "anchorquotes.txt", "anchormore.txt", "anchoralt.txt", "anchorwhere.txt", "anchoralsowhere.txt", "anchorsmall.txt", "anchorenquotes.txt", "mapenquotes.txt", "late.txt", "uinew.txt"];
 const HOLD = process.env.ATLAS_HOLD === "0" ? [] : ["areas.txt", "areanotes.txt", "debates.txt", "mapquotes.txt", "blurbs.txt", "citynames.txt", "geo.txt", "pages.txt", "peoples.txt", "anchors.txt", "anchorquotes.txt", "anchormore.txt", "anchoralt.txt", "anchorwhere.txt", "anchoralsowhere.txt", "anchorsmall.txt", "anchorenquotes.txt", "mapenquotes.txt", "late.txt"];
-const FRONT = process.env.ATLAS_HOLD === "0" ? [] : ["front.txt"];   // the front page's texts, held in the same way
+const FRONT = [];   // front.txt (the front page) passed the check on 27 Dec 2026; put it back here to hold it again
 // held-texts.json: single texts (by their English) of a file that is otherwise checked, still waiting for Gemini.
 const WAIT = new Set(process.env.ATLAS_HOLD === "0" ? [] : JSON.parse(fs.readFileSync(path.join(D, "held-texts.json"), "utf8")));
 const text = ["ui.txt", ...CONTENT.filter(f => !HOLD.includes(f))].flatMap(rows).filter(r => !WAIT.has(r[0])), pats = rows("patterns.txt").filter(r => !WAIT.has(r[0]));
