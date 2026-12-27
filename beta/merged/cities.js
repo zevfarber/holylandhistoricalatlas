@@ -372,7 +372,7 @@ function enter(c, year){
   const lb = $("leavebtn"); lb.textContent = "← Leave " + c.name + ", back to the whole map"; lb.append(mk("span", "k", "Esc")); lb.hidden = false;
   try { history.pushState({city: c.id}, "", location.href); } catch(err){}
   const h1 = mk("h1", null, c.title), tri = mk("div", "tri");
-  c.tri.forEach((x, k) => { if (k) tri.append(" · "); const s = mk("span", null, x.t); if (x.lang){ s.lang = x.lang; s.dir = "rtl"; } tri.append(s); });
+  c.tri.forEach((x, k) => { if (k) tri.append(" · "); const s = mk("span", null, x.t); if (!x.lang) s.className = "keep"; if (x.lang){ s.lang = x.lang; s.dir = "rtl"; } tri.append(s); });
   const nb = mk("button", "linkbtn", "The history of the name"); nb.type = "button"; nb.style.cssText = "all:unset;cursor:pointer;color:var(--accent);font-size:12.5px;text-decoration:underline;display:inline-block;margin-top:8px";
   nb.addEventListener("click", () => { if (selected !== "names") select("names", false); });
   const bg = mk("p", "bgera"); bg.id = "bgera";

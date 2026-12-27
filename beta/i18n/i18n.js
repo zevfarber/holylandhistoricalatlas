@@ -56,7 +56,7 @@
   const ATTR = ["title", "aria-label", "placeholder", "alt"], SKIP = {SCRIPT: 1, STYLE: 1, TEXTAREA: 1};
   const done = new WeakMap();   // what was written here, so that the observer does not translate a translation again
   function node(n){
-    const p = n.parentElement; if (!p || SKIP[p.tagName] || p.closest(".topbar,.i18n-strip")) return;
+    const p = n.parentElement; if (!p || SKIP[p.tagName] || p.closest(".topbar,.i18n-strip,.keep")) return;
     const raw = n.data, s = raw.trim(); if (done.get(n) === raw || !/[A-Za-z]|\d/.test(s)) return;
     const v = find(s); if (v == null || v === s) return;
     done.set(n, n.data = raw.match(/^\s*/)[0] + (v === "-" ? "" : v) + raw.match(/\s*$/)[0]);
