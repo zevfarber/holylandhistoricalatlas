@@ -26,6 +26,8 @@ function perPeriod(from, to, f){
 
 const PERIOD_ANCHORS = STOPS.map(() => null);
 
+PERIOD_ANCHORS[2] = {"site": "tel", "status": "draft", "role": "bible", "claim": "The Book of Kings makes Tirzah the royal city of Israel's kings until Omri moved to Samaria.", "quote": "In the thirty and first year of Asa king of Judah began Omri to reign over Israel, twelve years: six years reigned he in Tirzah. And he bought the hill Samaria of Shemer for two talents of silver, and built on the hill", "where": "1 Kings 16:23–24, King James Version (Project Gutenberg 10). See also 1 Kings 14:17 and 15:21. That Tirzah is Tell el-Farʿah is the identification of its excavator, Roland de Vaux (his own words still to be quoted)."};
+
 const SITES = [
   {id:"tell", at:[35.3378, 32.2873], side:"left", phases:[
     ...perPeriod(-3500, -600, {name:"Tirzah (Tell el-Farʿah)", state:"active", blurb:"The town on the mound. Position: OpenStreetMap.", known:"consensus", basis:"Excavations of R. de Vaux (to cite)."}),
