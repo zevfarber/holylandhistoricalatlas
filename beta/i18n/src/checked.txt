@@ -194,7 +194,7 @@ Belvoir (ruins)|בלוואר (חורבות)|بلفوار (أطلال)
 Kokhav ha-Yarden (Belvoir)|כוכב הירדן (בלוואר)|كوخاف هياردين (بلفوار)
 Beit Sheʿarim and al-Shaykh Burayk through time|בית שערים וא־שיח׳ בוריק לאורך הזמן|بيت شعاريم والشيخ بريك عبر الزمن
 Belvoir and Kawkab al-Hawa through time|בלוואר וכוכב אל־הווא לאורך הזמן|بلفوار وكوكب الهوا عبر الزمن
-The Hasmoneans, Herod's kingdom, then Rome|החשמונאים, ממלכת הורדוס, ואחר כך רומא|الحشمونائيون، ثم مملكة هيرودس، ثم روما
+The Hasmoneans, Herod's kingdom, then Rome|החשמונאים, ממלכת הורדוס, ואחר כך רומא|الحشمونيون، ثم مملكة هيرودس، ثم روما
 Rome and Byzantium, then the caliphates and later Islamic states|רומא וביזנטיון, ואחר כך הח׳ליפויות ומדינות אסלאמיות מאוחרות יותר|روما وبيزنطة، ثم دول الخلافة والدول الإسلامية اللاحقة
 The Crusader Kingdom of Jerusalem (the Hospitallers from 1168)|ממלכת ירושלים הצלבנית (ההוספיטלרים מ־1168)|مملكة بيت المقدس الصليبية (فرسان الإسبتارية منذ 1168)
 The Hospitallers, besieged by Saladin|ההוספיטלרים, הנצורים בידי צלאח א־דין|فرسان الإسبتارية، يحاصرهم صلاح الدين
@@ -811,3 +811,225 @@ In the 320s–330s a church was built over the cave of the Nativity: the Church 
 Under the caliphates Bethlehem was a Christian village around its great church. In 985 the geographer al-Muqaddasī describes it, with its church and the palm tree of the Qurʾān's story of Mary.|תחת הח׳ליפויות הייתה בית לחם כפר נוצרי סביב כנסייתו הגדולה. ב־985 מתאר אותה הגאוגרף אל־מוקדסי, עם הכנסייה והדקל שבסיפור מרים בקוראן.|في عهد دول الخلافة كانت بيت لحم قرية مسيحية حول كنيستها الكبيرة. وفي 985 يصفها الجغرافي المقدسي، بكنيستها وبالنخلة المذكورة في قصة مريم في القرآن.
 In the 12th century Bethlehem was in the Frankish Kingdom of Jerusalem. Baldwin I was crowned king in its church on Christmas Day 1100; in 1110 the church became a cathedral; in 1169 it was redecorated with mosaics under both the Byzantine emperor and the king of Jerusalem.|במאה ה־12 הייתה בית לחם בממלכת ירושלים הפרנקית. בלדווין הראשון הוכתר בכנסייתה למלך בחג המולד 1100; ב־1110 נעשתה הכנסייה קתדרלה; ב־1169 עוטרה מחדש בפסיפסים תחת הקיסר הביזנטי ומלך ירושלים גם יחד.|في القرن الثاني عشر كانت بيت لحم في مملكة بيت المقدس الفرنجية. وتُوّج بلدوين الأول ملكًا في كنيستها يوم عيد الميلاد 1100؛ وفي 1110 صارت الكنيسة كاتدرائية؛ وفي 1169 أُعيد تزيينها بالفسيفساء في عهد الإمبراطور البيزنطي وملك بيت المقدس معًا.
 Under the Mamluks Bethlehem was a village around the church of the Nativity, honoured by Christians. Ibn Baṭṭūṭa visited it in 1326 on his way from Hebron to Jerusalem.|תחת הממלוכים הייתה בית לחם כפר סביב כנסיית המולד, מכובדת בעיני הנוצרים. אבן בטוטה ביקר בה ב־1326 בדרכו מחברון לירושלים.|في عهد المماليك كانت بيت لحم قرية حول كنيسة المهد، يكرّمها المسيحيون. وزارها ابن بطوطة عام 1326 في طريقه من الخليل إلى القدس.
+An Iron Age town; a walled platform on the hilltop from the 8th century BCE.|עיר מתקופת הברזל; במת פסגה מוקפת קירות מן המאה ה־8 לפנה״ס.|بلدة من العصر الحديدي؛ منصة مسوّرة على قمة التل من القرن الثامن ق.م.
+Iron Age town lasting into the 6th century BCE, then meagre habitation in the Persian period.|עיר מתקופת הברזל שהתקיימה אל תוך המאה ה־6 לפנה״ס, ואחריה יישוב דל בתקופה הפרסית.|بلدة من العصر الحديدي بقيت حتى القرن السادس ق.م، ثم سكن محدود في الفترة الفارسية.
+A large Byzantine church, found in 1906–07.|כנסייה ביזנטית גדולה, שהתגלתה בשנים 1906–07.|كنيسة بيزنطية كبيرة، عُثر عليها في 1906–07.
+The ruined church on the hilltop.|הכנסייה החרבה בראש הגבעה.|الكنيسة الخربة على قمة التل.
+The French church of 1924 on the hilltop.|הכנסייה הצרפתית משנת 1924 בראש הגבעה.|الكنيسة الفرنسية من سنة 1924 على قمة التل.
+A post of the Tenth Legion, with its inscription.|מוצב של הלגיון העשירי, ובו כתובתו.|موقع للفيلق العاشر، وفيه نقشه.
+A road station by the spring; an Umayyad milestone and a 9th-century caravanserai.|תחנת דרכים ליד המעיין; אבן מיל אומיית וח׳אן מן המאה ה־9.|محطة طريق عند النبع؛ حجر ميل أموي وخان من القرن التاسع.
+A Hospitaller church over the spring, about 1140.|כנסייה של ההוספיטלרים מעל המעיין, בערך 1140.|كنيسة لفرسان الإسبتارية فوق النبع، نحو 1140.
+The village around the old church; seat of the Abu Ghosh family.|הכפר סביב הכנסייה העתיקה; מושבה של משפחת אבו ע׳וש.|القرية حول الكنيسة القديمة؛ مقر عائلة أبو غوش.
+Villagers who came back put over the border; 105 deported on 7 July 1950. Contested: see the 1948–1950 stop.|תושבי הכפר שחזרו הועברו אל מעבר לגבול; 105 גורשו ב־7 ביולי 1950. שנוי במחלוקת: ראו את תחנת 1948–1950.|أُعيد من رجعوا من أهل القرية إلى ما وراء الحدود؛ ورُحّل 105 أشخاص في 7 تموز/يوليو 1950. موضع خلاف: انظر محطة 1948–1950.
+An Arab village in Israel; the Crusader church is a Benedictine monastery.|כפר ערבי בישראל; הכנסייה הצלבנית היא מנזר בנדיקטיני.|قرية عربية في إسرائيل؛ والكنيسة الصليبية دير للبندكتيين.
+The city on the mound.|העיר שעל התל.|المدينة على التل.
+The mound was largely abandoned once the town moved to the peninsula, in the 3rd to early 2nd century BCE.|התל ננטש ברובו כשעברה העיר לחצי האי, במאה ה־3 עד ראשית המאה ה־2 לפנה״ס.|هُجر معظم التل حين انتقلت المدينة إلى شبه الجزيرة، في القرن الثالث إلى أوائل القرن الثاني ق.م.
+A gate built into the rampart in Middle Bronze IIA: about 20 m long, two chambers, three pairs of pilasters, four stone steps up, and an opening too narrow for wheeled vehicles. At the end of the period it was filled with sand.|שער הבנוי בתוך הסוללה בתקופת הברונזה התיכונה 2א: אורכו כ־20 מ׳, שני חדרים, שלושה זוגות של אומנות, ארבע מדרגות אבן עולות, ופתח צר מדי לעגלות. בסוף התקופה מולא בחול.|بوابة بُنيت داخل الساتر الترابي في العصر البرونزي الأوسط الثاني أ: طولها نحو 20 م، حجرتان، ثلاثة أزواج من العضادات، أربع درجات حجرية صاعدة، وفتحة أضيق من أن تمر بها العربات. وفي نهاية الفترة مُلئت بالرمل.
+Ships anchored at the mouth of the Naʿaman river, south of the mound, not in a harbour inside the city. Position on the map is approximate.|ספינות עגנו בשפך נחל נעמן, מדרום לתל, ולא בנמל בתוך העיר. המיקום על המפה משוער.|كانت السفن ترسو عند مصب نهر النعامين جنوبي التل، لا في ميناء داخل المدينة. الموقع على الخريطة تقريبي.
+The town spreads onto the peninsula; renamed Ptolemais in the 260s BCE.|העיר מתפשטת אל חצי האי; שמה הוחלף לפטולמאיס בשנות ה־60 של המאה ה־3 לפנה״ס.|تتوسع المدينة إلى شبه الجزيرة؛ وأُعيدت تسميتها بطولمايس في ستينيات القرن الثالث ق.م.
+The city on the peninsula and the plain.|העיר שעל חצי האי והמישור.|المدينة على شبه الجزيرة والسهل.
+The city on the peninsula.|העיר שעל חצי האי.|المدينة على شبه الجزيرة.
+The razed city.|העיר שנהרסה עד היסוד.|المدينة المسوّاة بالأرض.
+The Ottoman city.|העיר העות׳מאנית.|المدينة العثمانية.
+The walled town.|העיר המוקפת חומה.|المدينة المسوّرة.
+The walled Old City.|העיר העתיקה המוקפת חומה.|البلدة القديمة المسوّرة.
+The anchorage on the sheltered south-east side of the peninsula.|המעגן בצדו הדרום־מזרחי המוגן של חצי האי.|المرسى في الجهة الجنوبية الشرقية المحميّة من شبه الجزيرة.
+Back in use with the Ottoman rebuilding.|שב לשימוש עם הבנייה העות׳מאנית המחודשת.|عاد إلى الاستعمال مع إعادة البناء العثمانية.
+Headquarters of the Order of St John.|מפקדת מסדר יוחנן הקדוש.|مقر فرسان القديس يوحنا.
+Standing ruins, later buried under new building.|חורבות עומדות, שכוסו אחר כך בבנייה חדשה.|أطلال قائمة، غطّاها البناء الجديد لاحقًا.
+Ottoman citadel raised over the Crusader halls.|מצודה עות׳מאנית שהוקמה מעל האולמות הצלבניים.|قلعة عثمانية أُقيمت فوق القاعات الصليبية.
+Excavated and open to visitors.|נחפר ופתוח למבקרים.|نُقّب فيه، وهو مفتوح للزوار.
+The Templars' stronghold at the tip of the peninsula.|מעוזם של הטמפלרים בקצה חצי האי.|معقل فرسان الهيكل عند طرف شبه الجزيرة.
+Destroyed; its remains lie partly under the sea.|נהרס; חלק משרידיו מתחת לפני הים.|دُمّر؛ وبعض بقاياه تحت البحر.
+A walled northern suburb added as the city grew.|פרבר צפוני מוקף חומה שנוסף עם צמיחת העיר.|ضاحية شمالية مسوّرة أُضيفت مع نمو المدينة.
+The city's main mosque, built by its governor.|המסגד הראשי של העיר, שבנה מושלה.|المسجد الرئيسي في المدينة، بناه حاكمها.
+A merchants' inn beside the harbour.|ח׳אן סוחרים ליד הנמל.|خان للتجار بجانب الميناء.
+A fortified town on the hill.|עיר מבוצרת על הגבעה.|بلدة محصّنة على التل.
+The royal city of Ammon on the Citadel hill.|עיר המלוכה של עמון על גבעת המצודה.|المدينة الملكية لعمّون على جبل القلعة.
+A provincial town.|עיר בפרובינקיה.|بلدة إقليمية.
+The Ptolemaic city, renamed after Ptolemy II.|העיר התלמית, שנקראה מחדש על שם תלמי השני.|المدينة البطلمية، أُعيدت تسميتها على اسم بطليموس الثاني.
+The Roman upper city with the Temple of Hercules (161–166 CE).|העיר העליונה הרומית ובה מקדש הרקולס (161–166 לספירה).|المدينة العليا الرومانية ومعبد هرقل (161–166 م).
+A basilica among the Roman buildings.|בזיליקה בין הבניינים הרומיים.|بازيليكا بين المباني الرومانية.
+The Umayyad governor's palace, mosque and cistern.|ארמון המושל האומיי, המסגד ומאגר המים.|قصر الوالي الأموي والمسجد وخزان الماء.
+A declining, then deserted site.|אתר מידלדל, ואחר כך נטוש.|موقع يتراجع ثم يُهجر.
+The ruins on the hill above the growing town; an archaeological park today.|החורבות שעל הגבעה מעל העיר הצומחת; היום פארק ארכאולוגי.|الأطلال على التل فوق البلدة النامية؛ متنزه أثري اليوم.
+A theatre for some 6,000, built in the reign of Antoninus Pius.|תיאטרון לכ־6,000 צופים, שנבנה בימי אנטונינוס פיוס.|مسرح لنحو 6,000 متفرج، بُني في عهد أنطونينوس بيوس.
+The theatre in the ruined city.|התיאטרון שבעיר החרבה.|المسرح في المدينة الخربة.
+Restored; beside the Hashemite Plaza.|שוחזר; ליד הכיכר ההאשמית.|رُمّم؛ بجانب الساحة الهاشمية.
+Circassian refugees settled in the ruins about 1878–79.|פליטים צ׳רקסים התיישבו בחורבות בערך בשנים 1878–79.|استقر لاجئون شركس في الأطلال نحو 1878–79.
+The town around the Husseini mosque and the theatre.|העיר סביב מסגד אל־חוסייני והתיאטרון.|البلدة حول المسجد الحسيني والمسرح.
+The old centre of Jordan's capital.|המרכז הישן של בירת ירדן.|المركز القديم لعاصمة الأردن.
+A small square building with imported wares, found in 1955; its use is debated. Position approximate (the old Marka airport).|בניין רבוע קטן ובו כלים מיובאים, שהתגלה בשנת 1955; שימושו נתון בוויכוח. המיקום משוער (שדה התעופה הישן מארכא).|مبنى مربع صغير فيه أوانٍ مستوردة، عُثر عليه سنة 1955؛ واستعماله موضع نقاش. الموقع تقريبي (مطار ماركا القديم).
+The site of the Bronze Age building on the old airport. Position approximate.|אתר הבניין מתקופת הברונזה בשדה התעופה הישן. המיקום משוער.|موقع مبنى العصر البرونزي في المطار القديم. الموقع تقريبي.
+A camp for Palestinian refugees of 1948, set up in 1955; some 62,000 registered residents.|מחנה לפליטים פלסטינים מ־1948, שהוקם בשנת 1955; כ־62,000 תושבים רשומים.|مخيم للاجئي 1948 الفلسطينيين، أُقيم سنة 1955؛ نحو 62,000 ساكن مسجَّل.
+A village from about 4000 BCE, a walled city of some 10 hectares from about 3000 BCE, abandoned about 2650 BCE.|כפר משנת 4000 לפנה״ס בקירוב, עיר מוקפת חומה בת כ־100 דונם משנת 3000 לפנה״ס בקירוב, והתרוקנה מתושביה סביב 2650 לפנה״ס.|قرية منذ نحو 4000 ق.م، ومدينة مسوّرة مساحتها نحو 10 هكتارات منذ نحو 3000 ق.م، هُجرت نحو 2650 ق.م.
+The walls and houses of the Early Bronze city, under the hill of the later fortress.|החומות והבתים של העיר מתקופת הברונזה הקדומה, למרגלות גבעת המצודה המאוחרת יותר.|أسوار مدينة العصر البرونزي المبكر وبيوتها، أسفل تل القلعة اللاحقة.
+Excavated by Ruth Amiran from 1962; part of Tel Arad National Park.|נחפרה בידי רות עמירן מ־1962; חלק מגן לאומי תל ערד.|نقّبت فيها روت عميران منذ 1962؛ جزء من متنزه تل عراد الوطني.
+The highest point of the abandoned Early Bronze city; nothing built here.|הנקודה הגבוהה ביותר בעיר הנטושה מתקופת הברונזה הקדומה; לא נבנה כאן דבר.|أعلى نقطة في المدينة المهجورة من العصر البرونزي المبكر؛ لم يُبنَ هنا شيء.
+A village, then a royal fortress of Judah with a shrine to YHWH.|כפר, ואחר כך מצודה מלכותית של יהודה ובה מקדש ליהוה.|قرية، ثم حصن ملكي ليهوذا فيه معبد صغير ليهوه.
+A series of forts on the hill; Aramaic ostraca of the Persian period.|סדרת מבצרים על הגבעה; אוסטרקונים בארמית מן התקופה הפרסית.|سلسلة حصون على التل؛ أوستراكا آرامية من الفترة الفارسية.
+The ruined forts; a village named Arad was still known in the region.|המבצרים החרבים; כפר בשם ערד עדיין היה ידוע באזור.|الحصون الخربة؛ وكانت قرية باسم عراد لا تزال معروفة في المنطقة.
+The old fort rebuilt as a fortified station, used for about two centuries.|המבצר הישן נבנה מחדש כתחנה מבוצרת, ששימשה כמאתיים שנה.|أُعيد بناء الحصن القديم محطةً محصّنة، استُعملت نحو قرنين.
+A bare mound in Bedouin grazing land, used as a burial ground.|תל חשוף באדמת מרעה בדואית, ששימש לקבורה.|تل عارٍ في مراعي البدو، استُعمل مدفنًا.
+Excavated by Yohanan Aharoni from 1962; the fortress walls and shrine are partly restored.|נחפר בידי יוחנן אהרוני מ־1962; חומות המצודה והמקדש שוחזרו בחלקם.|نقّب فيه يوحنان أهروني منذ 1962؛ ورُمّمت أسوار الحصن والمعبد الصغير جزئيًا.
+In 1951–52 the military government moved Bedouin families from other parts of the Negev, mostly from around Laqiya, to the Tel Arad area. Contested: see the Bedouin removals stop. Position: the village of today (en.wikipedia).|בשנים 1951–52 העביר הממשל הצבאי משפחות בדואיות מחלקים אחרים של הנגב, רובן מסביבות לקיה, לאזור תל ערד. שנוי במחלוקת: ראו את תחנת הרחקת הבדואים. מיקום: הכפר של היום (en.wikipedia).|في 1951–52 نقل الحكم العسكري عائلات بدوية من أنحاء أخرى من النقب، معظمها من حول اللقية، إلى منطقة تل عراد. موضع خلاف: انظر محطة إبعاد البدو. الموقع: القرية الحالية (en.wikipedia).
+A Bedouin village that the state does not recognise; estimates of its size range from about 1,700 to 3,500 people.|כפר בדואי שהמדינה אינה מכירה בו; האומדנים לגודלו נעים בין כ־1,700 לכ־3,500 נפש.|قرية بدوية لا تعترف بها الدولة؛ وتتراوح تقديرات حجمها بين نحو 1,700 ونحو 3,500 نسمة.
+The Israeli town founded in 1962, a city since 1995.|היישוב הישראלי שנוסד בשנת 1962, במעמד עיר מ־1995.|البلدة الإسرائيلية التي أُسست سنة 1962، وهي مدينة منذ 1995.
+A fortified town on the mound; trade with Ugarit.|עיר מבוצרת על התל; סחר עם אוגרית.|بلدة محصّنة على التل؛ تجارة مع أوغاريت.
+One of the five Philistine cities, with a large lower city.|אחת מחמש ערי הפלשתים, ובה עיר תחתונה גדולה.|إحدى المدن الفلستية الخمس، ولها مدينة سفلى كبيرة.
+Taken by Sargon II in 711 BCE.|נכבשה בידי סרגון השני בשנת 711 לפנה״ס.|استولى عليها سرجون الثاني سنة 711 ق.م.
+Seat of a province.|מושב פרובינקיה.|مركز ولاية.
+A Greek city; its temple burned by Jonathan the Hasmonean.|עיר יוונית; את מקדשה שרף יונתן החשמונאי.|مدينة يونانية؛ أحرق يوناثان الحشموني معبدها.
+The inland town, smaller than the harbour town by Byzantine times.|העיר שבפנים הארץ, שבתקופה הביזנטית כבר הייתה קטנה מעיר הנמל.|المدينة الداخلية، صارت أصغر من مدينة الميناء بحلول العصر البيزنطي.
+A farming village and road station; the ancient mound beside it.|כפר חקלאי ותחנת דרכים; התל העתיק לצדו.|قرية زراعية ومحطة طريق؛ والتل القديم بجانبها.
+Its people leave or are driven out, mostly to Gaza, and are not allowed back. Contested: see the 1948 stop.|תושביו עוזבים או מגורשים, רובם לעזה, ואינם מורשים לחזור. שנוי במחלוקת: ראו את תחנת 1948.|يغادر أهلها أو يُطردون، ومعظمهم إلى غزة، ولا يُسمح لهم بالعودة. موضع خلاف: انظر محطة 1948.
+The mound with the remains of the village: the mosque, the khan, the school.|התל ושרידי הכפר: המסגד, הח׳אן, בית הספר.|التل وبقايا القرية: المسجد والخان والمدرسة.
+A fortified harbour on the coast.|נמל מבוצר על החוף.|ميناء محصّن على الساحل.
+The coastal harbour of Ashdod.|נמל החוף של אשדוד.|ميناء أشدود الساحلي.
+The harbour town, a bishop's seat in Byzantine times.|עיר הנמל, מושב בישוף בתקופה הביזנטית.|مدينة الميناء، مقر أسقف في العصر البيزنطي.
+A fortress on the shore from the Early Islamic period.|מצודה על החוף מן התקופה האסלאמית הקדומה.|حصن على الشاطئ من الفترة الإسلامية المبكرة.
+The ruined coastal fortress in the dunes.|מצודת החוף החרבה בין החולות.|الحصن الساحلي الخرب بين الكثبان.
+The ruined fortress at the southern edge of the modern city.|המצודה החרבה בקצה הדרומי של העיר המודרנית.|الحصن الخرب عند الطرف الجنوبي للمدينة الحديثة.
+The Israeli city and port, settled from November 1956.|העיר והנמל הישראליים, מיושבים מנובמבר 1956.|المدينة والميناء الإسرائيليان، سُكنا منذ تشرين الثاني/نوفمبر 1956.
+A walled city of some 60 hectares within earthen ramparts, with an arched mudbrick gate.|עיר מוקפת חומה בת כ־600 דונם בתוך סוללות עפר, ובה שער מקושת מלבני בוץ.|مدينة مسوّرة مساحتها نحو 60 هكتارًا داخل سواتر ترابية، لها بوابة مقوّسة من الطوب اللبِن.
+Ruled by its own kings as vassals of Egypt.|נשלטה בידי מלכיה, וסלים של מצרים.|حكمها ملوكها، وهم تابعون لمصر.
+One of the five Philistine cities; a wine and trade port under Assyria.|אחת מחמש ערי הפלשתים; נמל של יין וסחר תחת אשור.|إحدى المدن الفلستية الخمس؛ ميناء للنبيذ والتجارة تحت حكم آشور.
+Destroyed by Nebuchadnezzar II in 604 BCE.|נחרבה בידי נבוכדנצר השני בשנת 604 לפנה״ס.|دمّرها نبوخذنصر الثاني سنة 604 ق.م.
+Rebuilt under Tyre; a large cemetery of dogs.|נבנתה מחדש תחת צור; בית קברות גדול של כלבים.|أُعيد بناؤها تحت حكم صور؛ مقبرة كبيرة للكلاب.
+A free city from 104 BCE, then a rich Roman city.|עיר חופשית משנת 104 לפנה״ס, ואחר כך עיר רומית עשירה.|مدينة حرة منذ 104 ق.م، ثم مدينة رومانية غنية.
+A Christian city with a bishop and churches.|עיר נוצרית ובה בישוף וכנסיות.|مدينة مسيحية لها أسقف وكنائس.
+Under the caliphates, then a Fatimid fortress city.|תחת הח׳ליפויות, ואחר כך עיר מבצר פאטימית.|في ظل دول الخلافة، ثم مدينة حصينة فاطمية.
+Taken by the Crusaders in 1153, walls razed and rebuilt, destroyed by Baybars in 1270.|נכבשה בידי הצלבנים בשנת 1153, חומותיה נהרסו עד היסוד ונבנו מחדש, נחרבה בידי ביברס בשנת 1270.|استولى عليها الصليبيون سنة 1153، وسُوّيت أسوارها بالأرض وأُعيد بناؤها، ودمّرها بيبرس سنة 1270.
+The walls and ruins of the old city on the shore, used as a quarry.|החומות והחורבות של העיר העתיקה על החוף, ששימשו מחצבה.|أسوار المدينة القديمة وأطلالها على الشاطئ، استُعملت محجرًا.
+The ancient city's mound, excavated by the Leon Levy Expedition 1985–2016.|תל העיר העתיקה, שנחפר בידי משלחת לאון לוי 1985–2016.|تل المدينة القديمة، نقّبت فيه بعثة ليون ليفي 1985–2016.
+A farming village at the edge of the ruins, about 2,400 people in 1945.|כפר חקלאי בשולי החורבות, כ־2,400 נפש ב־1945.|قرية زراعية على حافة الأطلال، نحو 2,400 نسمة سنة 1945.
+Taken on 4–5 November 1948; its people flee or are driven to Gaza and are not allowed back. Contested: see the 1948 stop.|נכבש ב־4–5 בנובמבר 1948; תושביו עוזבים או מגורשים לעזה ואינם מורשים לחזור. שנוי במחלוקת: ראו את תחנת 1948.|استُولي عليها في 4–5 تشرين الثاني/نوفمبر 1948؛ يغادر أهلها أو يُطردون إلى غزة ولا يُسمح لهم بالعودة. موضع خلاف: انظر محطة 1948.
+The village was razed; the area is now part of Ashkelon (the Afridar quarter and the park).|הכפר נהרס עד היסוד; השטח הוא היום חלק מאשקלון (שכונת אפרידר והפארק).|سُوّيت القرية بالأرض؛ والمنطقة اليوم جزء من أشكلون (حي أفريدار والمتنزه).
+A town of weavers and a market, the district centre under the British (about 10,000 people in 1945).|עיר אורגים ושוק, מרכז הנפה תחת הבריטים (כ־10,000 נפש ב־1945).|بلدة نسّاجين وسوق، ومركز القضاء في ظل البريطانيين (نحو 10,000 نسمة سنة 1945).
+Held by Egypt, then taken by Israel in November 1948; the Arabs who stay live in a closed quarter.|הוחזקה בידי מצרים, ואחר כך נכבשה בידי ישראל בנובמבר 1948; הערבים שנשארו חיו ברובע סגור.|كانت في يد مصر، ثم استولت عليها إسرائيل في تشرين الثاني/نوفمبر 1948؛ وعاش العرب الذين بقوا في حي مغلق.
+The remaining Arab inhabitants are moved to the Gaza Strip. Contested: see the 1950 stop.|התושבים הערבים שנותרו מועברים לרצועת עזה. שנוי במחלוקת: ראו את תחנת 1950.|يُنقل من بقي من السكان العرب إلى قطاع غزة. موضع خلاف: انظر محطة 1950.
+The old market town, now the Migdal quarter of Ashkelon; the old mosque is a museum.|עיר השוק הישנה, היום רובע מגדל של אשקלון; המסגד הישן הוא מוזאון.|بلدة السوق القديمة، وهي اليوم حي مجدال في أشكلون؛ والمسجد القديم متحف.
+The Israeli city, from Migdal and the new quarters toward the sea.|העיר הישראלית, ממגדל ומן השכונות החדשות לעבר הים.|المدينة الإسرائيلية، من مجدال والأحياء الجديدة باتجاه البحر.
+Harbour town on the cape. Position approximate.|עיר נמל על הכף. המיקום משוער.|بلدة مرفئية على الرأس. الموقع تقريبي.
+Templar castle on the cape. Position approximate.|מצודה טמפלרית על הכף. המיקום משוער.|قلعة لفرسان الهيكل على الرأس. الموقع تقريبي.
+Arab village among the ruins. Position approximate.|כפר ערבי בין החורבות. המיקום משוער.|قرية عربية بين الأطلال. الموقع تقريبي.
+Closed military area. Position approximate.|שטח צבאי סגור. המיקום משוער.|منطقة عسكرية مغلقة. الموقع تقريبي.
+Jewish village founded 1903. Position approximate.|כפר יהודי שנוסד בשנת 1903. המיקום משוער.|قرية يهودية أُسست سنة 1903. الموقع تقريبي.
+British camp for Jewish immigrants. Position approximate.|מחנה בריטי למהגרים יהודים. המיקום משוער.|معسكر بريطاني للمهاجرين اليهود. الموقع تقريبي.
+Museum of the illegal immigration. Position approximate.|מוזאון ההעפלה (ההגירה הבלתי חוקית). המיקום משוער.|متحف الهجرة غير القانونية. الموقع تقريبي.
+Cave of Pan, spring and town. Position approximate.|מערת פאן, מעיין ועיר. המיקום משוער.|مغارة بان، والنبع والمدينة. الموقع تقريبي.
+Nature reserve. Position approximate.|שמורת טבע. המיקום משוער.|محمية طبيعية. الموقع تقريبي.
+Ayyubid and Mamluk castle. Position approximate.|מצודה איובית וממלוכית. המיקום משוער.|قلعة أيوبية ومملوكية. الموقع تقريبي.
+The castle ruins. Position approximate.|חורבות המצודה. המיקום משוער.|أطلال القلعة. الموقع تقريبي.
+Western Baqa. Position: OpenStreetMap.|באקה המערבית. מיקום: OpenStreetMap.|باقة الغربية. الموقع: OpenStreetMap.
+Western Baqa, inside Israel since 1949.|באקה המערבית, בתוך ישראל מ־1949.|باقة الغربية، داخل إسرائيل منذ 1949.
+Eastern Baqa. Position: OpenStreetMap.|באקה המזרחית. מיקום: OpenStreetMap.|باقة الشرقية. الموقع: OpenStreetMap.
+Eastern Baqa, across the 1949 line: Jordan to 1967, then the West Bank.|באקה המזרחית, מעבר לקו 1949: ירדן עד 1967, ואחר כך הגדה המערבית.|باقة الشرقية، وراء خط 1949: الأردن حتى 1967، ثم الضفة الغربية.
+Villages of pits and underground rooms on the banks of the wadi. Position: Bir Abu Matar (en.wikipedia).|כפרים של בורות וחדרים תת־קרקעיים על גדות הנחל. מיקום: ביר אבו מטר (en.wikipedia).|قرى من الحفر والغرف تحت الأرض على ضفتي الوادي. الموقع: بير أبو مطر (en.wikipedia).
+A small walled town of Judah, destroyed about 700 BCE.|עיר קטנה מוקפת חומה של יהודה, נחרבה בערך 700 לפנה״ס.|بلدة صغيرة مسوّرة ليهوذا، دُمّرت نحو 700 ق.م.
+Small Persian and Hellenistic forts on the old mound.|מבצרים קטנים, פרסיים והלניסטיים, על התל העתיק.|حصون صغيرة فارسية وهلنستية على التل القديم.
+A fort on the mound in the Herodian and Roman period.|מבצר על התל בתקופה ההרודיאנית והרומית.|حصن على التل في الفترة الهيرودية والرومانية.
+The ruined mound east of the wells.|התל החרב ממזרח לבארות.|التل الخرب شرقي الآبار.
+Excavated 1969–76 and later; a national park and, since 2005, a World Heritage site with Megiddo and Hazor.|נחפר בשנים 1969–76 ואחר כך; גן לאומי, ומאז 2005 אתר מורשת עולמית יחד עם מגידו וחצור.|نُقّب فيه في 1969–76 وبعدها؛ متنزه وطني، ومنذ 2005 موقع تراث عالمي مع مجدو وحاصور.
+A large village by the wells, with a Roman garrison. Position approximate.|כפר גדול ליד הבארות, ובו חיל מצב רומי. המיקום משוער.|قرية كبيرة عند الآبار، فيها حامية رومانية. الموقع تقريبي.
+A Byzantine town with churches and a military camp.|עיר ביזנטית ובה כנסיות ומחנה צבאי.|بلدة بيزنطية فيها كنائس ومعسكر.
+The ruins of the Byzantine town, on the low hills north of the wells.|חורבות העיר הביזנטית, על הגבעות הנמוכות מצפון לבארות.|أطلال البلدة البيزنطية، على التلال المنخفضة شمالي الآبار.
+The new seat of the Ottoman district: saraya, mosque, streets on a grid.|המושב החדש של הנפה העות׳מאנית: סראיה, מסגד, רחובות שתי וערב.|المركز الجديد للقضاء العثماني: السرايا والمسجد وشوارع على مخطط شبكي.
+The town of the Beersheba district under the Mandate, a few thousand people.|מרכז נפת באר שבע בימי המנדט, כמה אלפי נפש.|مركز قضاء بئر السبع في عهد الانتداب، بضعة آلاف نسمة.
+Held by Egyptian forces, then taken by Israel; its Arab people expelled or fled.|הוחזקה בידי כוחות מצריים, ואחר כך נכבשה בידי ישראל; תושביה הערבים גורשו או עזבו.|في يد القوات المصرية، ثم استولت عليها إسرائيل؛ وطُرد أهلها العرب أو غادروا.
+The Israeli city of the Negev; the Ottoman grid is its old town.|העיר הישראלית של הנגב; הרשת העות׳מאנית היא העיר העתיקה שלה.|مدينة النقب الإسرائيلية؛ والمخطط الشبكي العثماني هو بلدتها القديمة.
+Old stone-lined wells on the north bank of Wadi es-Sabʿ, used by the Bedouin. Position: the well shown today as Abraham's Well.|בארות ישנות מדופנות אבן בגדה הצפונית של ואדי א־סבע, ששימשו את הבדואים. מיקום: הבאר המוצגת היום כבאר אברהם.|آبار قديمة مبطّنة بالحجر على الضفة الشمالية لوادي السبع، استعملها البدو. الموقع: البئر التي تُعرض اليوم على أنها بئر إبراهيم.
+An old well of the wadi, shown as Abraham's well, with a visitor centre.|באר ישנה בנחל, המוצגת כבארו של אברהם, ולצידה מרכז מבקרים.|بئر قديمة في الوادي، تُعرض على أنها بئر إبراهيم، مع مركز للزوار.
+The town's mosque, built in the first years of the Ottoman town (c. 1906; the building inscription is still to read). Position approximate, beside the saraya.|מסגד העיר, שנבנה בשנים הראשונות של העיר העות׳מאנית (בערך 1906; כתובת הבנייה עדיין ממתינה לקריאה). המיקום משוער, ליד הסראיה.|مسجد البلدة، بُني في السنوات الأولى من البلدة العثمانية (نحو 1906؛ نقش البناء لم يُقرأ بعد). الموقع تقريبي، بجانب السرايا.
+The mosque of the Mandate town; Aref al-Aref (1934) praises its minaret.|מסגד העיר בימי המנדט; עארף אל־עארף (1934) משבח את הצריח שלו.|مسجد البلدة في عهد الانتداب؛ يمتدح عارف العارف (1934) مئذنته.
+Photographed by the Israeli army a day after the capture (see the 1948 card).|צולם בידי הצבא הישראלי יום אחרי הכיבוש (ראו את כרטיס 1948).|صوّره الجيش الإسرائيلي بعد يوم من الاستيلاء عليها (انظر بطاقة 1948).
+Not used for prayer since 1948: a prison and court, then a museum; since 2011 a museum of Islamic culture by order of Israel's Supreme Court. Contested.|לא שימש לתפילה מאז 1948: בית כלא ובית משפט, אחר כך מוזאון; מאז 2011 מוזאון לתרבות האסלאם בצו בית המשפט העליון של ישראל. שנוי במחלוקת.|لم يُستعمل للصلاة منذ 1948: سجن ومحكمة، ثم متحف؛ ومنذ 2011 متحف للثقافة الإسلامية بأمر من المحكمة العليا الإسرائيلية. موضع خلاف.
+The early town on its hill by the old harbour, excavated in the 1990s. Position approximate.|העיר הקדומה על גבעתה ליד הנמל הישן, נחפרה בשנות ה־90 של המאה ה־20. המיקום משוער.|المدينة المبكرة على تلّها عند الميناء القديم، نُقّب فيها في تسعينيات القرن العشرين. الموقع تقريبي.
+Under the modern city centre.|מתחת למרכז העיר המודרנית.|تحت وسط المدينة الحديثة.
+The Roman colony; baths and colonnaded streets survive in the city centre.|הקולוניה הרומית; בתי מרחץ ורחובות עמודים שרדו במרכז העיר.|المستعمرة الرومانية (كولونيا)؛ بقيت حمامات وشوارع ذات أعمدة في وسط المدينة.
+The old walled town by the port. Position approximate.|העיר הישנה המוקפת חומה ליד הנמל. המיקום משוער.|المدينة القديمة المسوّرة عند الميناء. الموقع تقريبي.
+The centre of the modern city.|מרכז העיר המודרנית.|وسط المدينة الحديثة.
+The Crusader cathedral of St John. Its date is still to anchor.|הקתדרלה הצלבנית של יוחנן הקדוש. תאריכה עדיין טעון עיגון.|الكاتدرائية الصليبية للقديس يوحنا. وتاريخها ما زال بحاجة إلى إسناد.
+The Crusader cathedral, made a mosque under the Mamluks.|הקתדרלה הצלבנית, שנעשתה מסגד תחת הממלוכים.|الكاتدرائية الصليبية، حُوّلت إلى مسجد في عهد المماليك.
+The old Jewish quarter and the Maghen Abraham synagogue (1920s). Its Jews left gradually: the community grew after 1948, then most left after 1967 and when the quarter fell on the civil war's front line in 1975–76. No expulsion order or single mass flight is reported; why they left is told differently. Position approximate.|הרובע היהודי הישן ובית הכנסת מגן אברהם (שנות ה־20 של המאה ה־20). יהודיו עזבו בהדרגה: הקהילה גדלה אחרי 1948, ואחר כך עזבו רוב חבריה אחרי 1967 וכשנקלע הרובע לקו החזית של מלחמת האזרחים בשנים 1975–76. לא דווח על צו גירוש או על בריחה המונית אחת; על הסיבות לעזיבתם מספרים גרסאות שונות. המיקום משוער.|الحي اليهودي القديم وكنيس ماغين أبراهام (عشرينيات القرن العشرين). غادر يهوده تدريجيًا: نمت الطائفة بعد 1948، ثم غادر معظمهم بعد 1967 وحين وقع الحي على خط الجبهة في الحرب الأهلية في 1975–76. ولم يُبلَّغ عن أمر طرد ولا عن فرار جماعي واحد؛ وتختلف الروايات في أسباب مغادرتهم. الموقع تقريبي.
+Palestinian refugee camp in the southern part of the city. Position approximate.|מחנה פליטים פלסטינים בחלקה הדרומי של העיר. המיקום משוער.|مخيم للاجئين الفلسطينيين في القسم الجنوبي من المدينة. الموقع تقريبي.
+The town on the hill. Position approximate.|העיר שעל הגבעה. המיקום משוער.|البلدة على التل. الموقع تقريبي.
+Smaller later settlement. Position approximate.|יישוב קטן יותר, מאוחר יותר. המיקום משוער.|سكن لاحق أصغر. الموقع تقريبي.
+The village on the hill. Position approximate.|הכפר שעל הגבעה. המיקום משוער.|القرية على التل. الموقع تقريبي.
+Site of the village. Position approximate.|אתר הכפר. המיקום משוער.|موقع القرية. الموقع تقريبي.
+The catacombs. Position approximate.|הקטקומבות. המיקום משוער.|سراديب الموتى. الموقع تقريبي.
+Founded 1936. Position approximate.|נוסד בשנת 1936. המיקום משוער.|أُسست سنة 1936. الموقع تقريبي.
+The walled town on the mound. Position approximate.|העיר המוקפת חומה על התל. המיקום משוער.|البلدة المسوّرة على التل. الموقع تقريبي.
+Not known here what stood on the mound in these centuries.|לא ידוע כאן מה עמד על התל במאות האלה.|لا يُعرف هنا ما الذي كان قائمًا على التل في هذه القرون.
+A Byzantine monastery on the mound.|מנזר ביזנטי על התל.|دير بيزنطي على التل.
+Village by the mound keeping the old name.|כפר ליד התל ששמר על השם העתיק.|قرية بجانب التل حفظت الاسم القديم.
+Excavated from 1990.|נחפר מ־1990.|نُقّب فيه منذ 1990.
+Arab village east of the tel. Position: OpenStreetMap (ruins).|כפר ערבי ממזרח לתל. מיקום: OpenStreetMap (חורבות).|قرية عربية شرقي التل. الموقع: OpenStreetMap (أطلال).
+See the 1948 stop.|ראו את תחנת 1948.|انظر محطة 1948.
+Israeli town founded in 1950. Position: OpenStreetMap.|עיר ישראלית שנוסדה בשנת 1950. מיקום: OpenStreetMap.|بلدة إسرائيلية أُسست سنة 1950. الموقع: OpenStreetMap.
+The castle. Position approximate.|המצודה. המיקום משוער.|القلعة. الموقع تقريبي.
+The dismantled castle. Position approximate.|המצודה שפורקה. המיקום משוער.|القلعة المفكَّكة. الموقع تقريبي.
+The village in the ruins. Position approximate.|הכפר שבחורבות. המיקום משוער.|القرية بين الأطلال. الموقع تقريبي.
+The excavated castle, a national park. Position approximate.|המצודה החפורה, גן לאומי. המיקום משוער.|القلعة التي جرى التنقيب فيها، متنزه وطني. الموقع تقريبي.
+A settlement on the mound from the Chalcolithic period, with gaps; a Canaanite town in the Middle Bronze Age.|יישוב על התל מן התקופה הכלקוליתית, עם הפסקות; עיר כנענית בתקופת הברונזה התיכונה.|سكن على التل منذ العصر النحاسي، مع انقطاعات؛ بلدة كنعانية في العصر البرونزي الأوسط.
+A base of Egyptian rule: garrison, governor's house, temples, stelae.|בסיס של השלטון המצרי: חיל מצב, בית המושל, מקדשים, אסטלות.|قاعدة للحكم المصري: حامية وبيت الحاكم ومعابد وألواح حجرية منقوشة.
+A Canaanite town, then a town of the Kingdom of Israel; burned in 732 BCE.|עיר כנענית, ואחר כך עיר של ממלכת ישראל; נשרפה בשנת 732 לפנה״ס.|بلدة كنعانية، ثم بلدة لمملكة إسرائيل؛ أُحرقت سنة 732 ق.م.
+Little building on the mound after the Assyrian destruction.|מעט בנייה על התל אחרי החורבן האשורי.|بناء قليل على التل بعد الدمار الآشوري.
+A temple on the summit of the old mound in the Hellenistic period.|מקדש בראש התל העתיק בתקופה ההלניסטית.|معبد على قمة التل القديم في الفترة الهلنستية.
+A temple on the summit above the Roman city (to which god, to check).|מקדש בראש התל מעל העיר הרומית (לאיזה אל, לבדיקה).|معبد على القمة فوق المدينة الرومانية (لأي إله، قيد التحقق).
+A round church on the summit, inside the city wall.|כנסייה עגולה בראש התל, בתוך חומת העיר.|كنيسة مستديرة على القمة، داخل سور المدينة.
+The old acropolis of the Umayyad town.|האקרופוליס הישן של העיר האומיית.|الأكروبوليس القديم للبلدة الأموية.
+The ruined mound above the ruins of Scythopolis: ‘the hill of the fort’.|התל החרב מעל חורבות סקיתופוליס: ׳גבעת המבצר׳.|التل الخرب فوق أطلال سكيثوبوليس: ‹تل الحصن›.
+Taken by the Haganah on the night of 11 May 1948, the day before the town surrendered (see the 1948 card).|נכבש בידי ההגנה בליל 11 במאי 1948, יום לפני כניעת העיר (ראו את כרטיס 1948).|استولت عليه الهاغاناه ليلة 11 أيار/مايو 1948، قبل يوم من استسلام البلدة (انظر بطاقة 1948).
+The excavated mound, part of Beit She'an National Park.|התל החפור, חלק מגן לאומי בית שאן.|التل الذي نُقِّب فيه، جزء من متنزه بيت شان الوطني.
+The Hellenistic city on the hill north of the stream; abandoned when the Hasmoneans took it, about 107 BCE. Position: Tel Iztabba.|העיר ההלניסטית על הגבעה מצפון לנחל; ננטשה כשכבשו אותה החשמונאים, בערך 107 לפנה״ס. מיקום: תל איצטבה.|المدينة الهلنستية على التل شمالي الوادي؛ هُجرت حين استولى عليها الحشمونيون نحو 107 ق.م. الموقع: تل إصطبة.
+The hill north of the stream: the Hellenistic city, then a cemetery and a monastery (Lady Mary, to check).|הגבעה מצפון לנחל: העיר ההלניסטית, אחר כך בית קברות ומנזר (הגבירה מריה, לבדיקה).|التل شمالي الوادي: المدينة الهلنستية، ثم مقبرة ودير (السيدة مريم، قيد التحقق).
+The Roman city in the valley below the mound: theatre, baths, temples, colonnaded streets. Position: the city centre in the national park.|העיר הרומית בעמק שמתחת לתל: תיאטרון, בתי מרחץ, מקדשים, רחובות עמודים. מיקום: מרכז העיר בגן הלאומי.|المدينة الرومانية في الوادي تحت التل: مسرح وحمامات ومعابد وشوارع ذات أعمدة. الموقع: وسط المدينة في المتنزه الوطني.
+The Byzantine capital of Palaestina Secunda, walled, with many churches.|הבירה הביזנטית של פלשתינה השנייה, מוקפת חומה, ובה כנסיות רבות.|العاصمة البيزنطية لفلسطين الثانية، مسوّرة، فيها كنائس كثيرة.
+The Umayyad city; its market street rebuilt under the caliph Hishām.|העיר האומיית; רחוב השוק שלה נבנה מחדש בימי הח׳ליף הישאם.|المدينة الأموية؛ أُعيد بناء شارع سوقها في عهد الخليفة هشام.
+The city thrown down by the earthquake of 749, under the later town's fields.|העיר שהפילה רעידת האדמה של 749, מתחת לשדות העיר המאוחרת.|المدينة التي هدمها زلزال 749، تحت حقول البلدة اللاحقة.
+The excavated centre of Scythopolis, with the columns as they fell in 749.|מרכזה החפור של סקיתופוליס, והעמודים כפי שנפלו בשנת 749.|وسط سكيثوبوليس الذي جرى التنقيب فيه، وفيه الأعمدة كما سقطت سنة 749.
+The smaller town south of the ruined city; a Crusader fort here in the 12th century. Position approximate: the Crusader fort.|העיר הקטנה יותר מדרום לעיר החרבה; מבצר צלבני כאן במאה ה־12. המיקום משוער: המבצר הצלבני.|البلدة الأصغر جنوبي المدينة الخربة؛ حصن صليبي هنا في القرن الثاني عشر. الموقع تقريبي: الحصن الصليبي.
+A village among the ruins; the saraya and the railway at the end of the Ottoman period. Position approximate: the saraya.|כפר בין החורבות; הסראיה ומסילת הברזל בסוף התקופה העות׳מאנית. המיקום משוער: הסראיה.|قرية بين الأطلال؛ السرايا وسكة الحديد في أواخر العهد العثماني. الموقع تقريبي: السرايا.
+The town of the Beisan sub-district under the Mandate.|מרכז נפת ביסאן בימי המנדט.|مركز قضاء بيسان في عهد الانتداب.
+Surrendered to the Haganah; its Arab people fled or were sent away in May 1948.|נכנעה להגנה; תושביה הערבים עזבו או הורחקו במאי 1948.|استسلمت للهاغاناه؛ وغادر أهلها العرب أو أُبعدوا في أيار/مايو 1948.
+The Israeli town, built around the old saraya and the Crusader fort.|העיר הישראלית, שנבנתה סביב הסראיה הישנה והמבצר הצלבני.|البلدة الإسرائيلية، بُنيت حول السرايا القديمة والحصن الصليبي.
+The ancient town under the village of Beitin. Position approximate.|העיר העתיקה מתחת לכפר ביתין. המיקום משוער.|البلدة القديمة تحت قرية بيتين. الموقع تقريبي.
+The village. Position approximate.|הכפר. המיקום משוער.|القرية. الموقع تقريبي.
+Israeli settlement from 1977. Position approximate.|התנחלות ישראלית מ־1977. המיקום משוער.|مستوطنة إسرائيلية منذ 1977. الموقع تقريبي.
+A town of the land of Jerusalem, perhaps Bethlehem (contested).|עיר בארץ ירושלים, אולי בית לחם (שנוי במחלוקת).|بلدة من أرض أورشليم (القدس)، ربما بيت لحم (موضع خلاف).
+A town of Judah on its ridge south of Jerusalem.|עיר ביהודה על רכסהּ מדרום לירושלים.|بلدة ليهوذا على حافتها الجبلية جنوبي أورشليم (القدس).
+A town of the province of Yehud.|עיר בפרובינקיה יהוד.|بلدة في ولاية يهود.
+A village of Judaea.|כפר ביהודה.|قرية في اليهودية.
+A village of Judaea, south of Jerusalem.|כפר ביהודה, מדרום לירושלים.|قرية في اليهودية، جنوبي أورشليم (القدس).
+A pilgrim town around the Church of the Nativity, with monasteries.|עיר של עולי רגל סביב כנסיית המולד, ובה מנזרים.|بلدة حجاج حول كنيسة المهد، فيها أديرة.
+A Christian village around its great church.|כפר נוצרי סביב הכנסייה הגדולה שלו.|قرية مسيحية حول كنيستها الكبيرة.
+A Frankish town and bishop's seat around the church.|עיר פרנקית ומושב בישוף סביב הכנסייה.|بلدة فرنجية ومقر أسقف حول الكنيسة.
+A village around the church.|כפר סביב הכנסייה.|قرية حول الكنيسة.
+A small town on its ridge, west of the church.|עיר קטנה על רכסהּ, ממערב לכנסייה.|بلدة صغيرة على حافتها الجبلية، غربي الكنيسة.
+The town and its new suburbs along the ridges.|העיר ופרבריה החדשים לאורך הרכסים.|البلدة وضواحيها الجديدة على امتداد المرتفعات.
+The historic core of the town.|הגרעין ההיסטורי של העיירה.|النواة التاريخية للبلدة.
+The historic core of the city.|הגרעין ההיסטורי של העיר.|النواة التاريخية للمدينة.
+A cave shown as Jesus' birthplace.|מערה המוצגת כמקום לידתו של ישו.|مغارة تُعرض على أنها مكان ميلاد يسوع.
+The 4th-century church over the cave, rebuilt in the 6th century.|הכנסייה מן המאה ה־4 מעל המערה, נבנתה מחדש במאה ה־6.|كنيسة القرن الرابع فوق المغارة، أُعيد بناؤها في القرن السادس.
+The great church, still in Christian hands.|הכנסייה הגדולה, עדיין בידי נוצרים.|الكنيسة الكبيرة، ما زالت في أيدي المسيحيين.
+The cathedral of the Latin bishop, where Baldwin I was crowned in 1100, redecorated with mosaics in 1169.|הקתדרלה של הבישוף הלטיני, שבה הוכתר בולדווין הראשון בשנת 1100, עוטרה מחדש בפסיפסים בשנת 1169.|كاتدرائية الأسقف اللاتيني، حيث تُوّج بلدوين الأول سنة 1100، وأُعيد تزيينها بالفسيفساء سنة 1169.
+The church over the birthplace.|הכנסייה שמעל מקום הלידה.|الكنيسة فوق مكان الميلاد.
+Shared by the Greek Orthodox, Latin and Armenian churches.|משותפת לכנסיות היוונית־אורתודוקסית, הלטינית והארמנית.|مشتركة بين كنائس الروم الأرثوذكس واللاتين والأرمن.
+A World Heritage Site since 2012; besieged for 37 days in 2002.|אתר מורשת עולמית מ־2012; נצורה 37 ימים בשנת 2002.|موقع تراث عالمي منذ 2012؛ حوصرت 37 يومًا سنة 2002.
+A monument on the road from Jerusalem, shown as Rachel's tomb.|מצבה על הדרך מירושלים, המוצגת כקבר רחל.|نصب على الطريق من القدس، يُعرض على أنه قبر راحيل.
+The tomb on the road to Bethlehem.|הקבר שעל הדרך לבית לחם.|القبر على الطريق إلى بيت لحم.
+The tomb on the road to Bethlehem, under a dome.|הקבר שעל הדרך לבית לחם, תחת כיפה.|القبر على الطريق إلى بيت لحم، تحت قبة.
+A domed tomb on the Jerusalem–Hebron road.|קבר כיפה על דרך ירושלים–חברון.|قبر ذو قبة على طريق القدس–الخليل.
+A domed tomb on the Jerusalem–Hebron road, its ownership disputed.|קבר כיפה על דרך ירושלים–חברון, שהבעלות עליו שנויה במחלוקת.|قبر ذو قبة على طريق القدس–الخليل، وملكيته متنازع عليها.
+On the road into Bethlehem, under Jordanian rule.|על הדרך לבית לחם, תחת שלטון ירדני.|على الطريق المؤدي إلى بيت لحم، تحت الحكم الأردني.
+On the road into Bethlehem, under Israeli rule.|על הדרך לבית לחם, תחת שלטון ישראלי.|على الطريق المؤدي إلى بيت لحم، تحت الحكم الإسرائيلي.
+Left under Israeli security control by the 1995 agreement; walled off from Bethlehem by the separation barrier in the 2000s.|נותר בשליטה ביטחונית ישראלית בהסכם 1995; נותק מבית לחם במכשול ההפרדה בשנות ה־2000.|بقي تحت السيطرة الأمنية الإسرائيلية باتفاقية 1995؛ وعزله الحاجز الفاصل عن بيت لحم في العقد الأول من القرن الحادي والعشرين.
+The moshava, today Binyamina-Givʿat ʿAda. Position: Wikipedia coordinates.|המושבה, היום בנימינה־גבעת עדה. מיקום: קואורדינטות של ויקיפדיה.|الموشافا (قرية زراعية يهودية)، وهي اليوم بنيامينا–غفعات عادا. الموقع: إحداثيات ويكيبيديا.
+The marshes of the Zarqa river, home of the Ghawarna. Position approximate.|ביצות נחל א־זרקא, מקום מושבם של הע׳ווארנה. המיקום משוער.|مستنقعات نهر الزرقاء، موطن الغوارنة. الموقع تقريبي.
+Drained; the Ghawarna moved to Jisr az-Zarqa: see the c. 1924 stop. Position approximate.|יובשו; הע׳ווארנה עברו לג׳יסר א־זרקא: ראו את תחנת 1924 בקירוב. המיקום משוער.|جُفّفت؛ وانتقل الغوارنة إلى جسر الزرقاء: انظر محطة نحو 1924. الموقع تقريبي.
+Fields and fish ponds. Position approximate.|שדות וברכות דגים. המיקום משוער.|حقول وبرك أسماك. الموقع تقريبي.
+Small Arab hamlet on the slope; 1922 census ‘Shuneh’. Position: Wikipedia coordinates (approximate).|כפר ערבי קטן על המדרון; במפקד 1922 ׳Shuneh׳. מיקום: קואורדינטות של ויקיפדיה (משוער).|قرية عربية صغيرة على السفح؛ في إحصاء 1922 ‹Shuneh›. الموقع: إحداثيات ويكيبيديا (تقريبي).
+Emptied in March 1948: see the 1948 stop.|התרוקן במרס 1948: ראו את תחנת 1948.|أُفرغت في آذار/مارس 1948: انظر محطة 1948.
+Today Shuni park.|היום פארק שוני.|اليوم متنزه شوني.
+Village with its synagogue. Position approximate.|כפר ובו בית הכנסת. המיקום משוער.|قرية بكنيسها. الموقع تقريبي.

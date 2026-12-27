@@ -197,10 +197,10 @@ From the Mamluks|מימי הממלוכים|منذ المماليك
 From 1952|מ־1952|منذ 1952
 Ancient and later (Avdat, nearby)|העת העתיקה ואחריה (עבדת, בסמוך)|قديمًا وما بعده (عبدة، بالقرب)
 Assyrian period|התקופה האשורית|الفترة الآشورية
-Hasmonean–Roman|חשמונאית–רומית|حشمونائية–رومانية
+Hasmonean–Roman|חשמונאית–רומית|حشمونية–رومانية
 Later centuries|מאות מאוחרות יותר|قرون لاحقة
 From Homer on|מהומרוס ואילך|منذ هوميروس
-Bible (identification contested)|המקרא (הזיהוי שנוי במחלוקת)|الكتاب المقدس العبري (المطابقة مختلف فيها)
+Bible (identification contested)|המקרא (הזיהוי שנוי במחלוקת)|الكتاب المقدس العبري (المطابقة موضع خلافا)
 Iron Age; Roman–Byzantine|תקופת הברזל; רומית–ביזנטית|العصر الحديدي؛ رومانية–بيزنطية
 Ottoman and Mandate|התקופה העות׳מאנית והמנדט|الفترة العثمانية والانتداب
 Village to 1948|כפר עד 1948|قرية حتى 1948
@@ -312,9 +312,9 @@ Ashkelon (ʾIsqanu)|Ashkelon (ʾIsqanu), אשקלון|Ashkelon (ʾIsqanu)، أش
 כוכב הירדן Kokhav ha-Yarden|כוכב הירדן|כוכב הירדן كوخاف هياردين
 Beth-shean (Egyptian Bt-šꜣr)|בית שאן (במצרית Bt-šꜣr)|بيت شان (بالمصرية Bt-šꜣr)
 בֵּית שְׁאָן Beth-shean|בֵּית שְׁאָן|בֵּית שְׁאָן بيت شان
-בית שאן Beit Shean|בית שאן|בית שאן بيت شآن
+בית שאן Beit Shean|בית שאן|בית שאן بيت شان
 بيسان Baysān|بيسان ביסאן|بيسان
-בית שאן Beit She'an|בית שאן|בית שאן بيت شآن
+בית שאן Beit She'an|בית שאן|בית שאן بيت شان
 בית אל Bethel|בית אל|בית אל بيت إيل
 לוז Luz|לוז|לוז لوز
 בת לחם Bat Leḥem|בת לחם|בת לחם بيت لحم
@@ -655,7 +655,7 @@ Josephus, Life (to cite); identification likely.|יוספוס, חיי יוסף (
 ‘House of the sun’; Joshua 15:10, 1 Samuel 6 (to quote).|׳בית השמש׳; יהושע טו י, שמואל א ו (טעון ציטוט).|‹بيت الشمس›؛ يشوع 15:10، صموئيل الأول 6 (النص لاحقًا).
 ‘Spring of the sun’ (to cite).|׳מעיין השמש׳ (להביא מקור).|المصدر لاحقًا.
 In Thutmose III's list of towns at Karnak (no. 110) and on the stelae of Seti I found on the mound (see the Egyptian rule card). Transliteration to check against an edition; Commons has a CC0 detail of the name on Seti's first stela.|ברשימת הערים של תחותמס השלישי בכרנכ (מס׳ 110) ועל האסטלות של סתי הראשון שנמצאו על התל (ראו את כרטיס השלטון המצרי). התעתיק לבדיקה מול מהדורה; בוויקישיתוף יש פרט של השם על האסטלה הראשונה של סתי, ברישיון CC0.|في قائمة المدن لتحتمس الثالث في الكرنك (رقم 110) وعلى مسلّات سيتي الأول التي عُثر عليها على التل (انظر بطاقة الحكم المصري). النقل الحرفي بحاجة إلى مراجعة على طبعة؛ وفي ويكيميديا كومنز تفصيل للاسم على مسلّة سيتي الأولى برخصة CC0.
-The Israeli town's official name (Bet She'an), taken from the Bible (general knowledge).|שמה הרשמי של העיר הישראלית, שנלקח מן המקרא (ידע כללי).|الاسم الرسمي للبلدة الإسرائيلية (بيت شآن)، مأخوذ من الكتاب المقدس العبري (معرفة عامة).
+The Israeli town's official name (Bet She'an), taken from the Bible (general knowledge).|שמה הרשמי של העיר הישראלית, שנלקח מן המקרא (ידע כללי).|الاسم الرسمي للبلدة الإسرائيلية (بيت شان)، مأخوذ من الكتاب المقدس العبري (معرفة عامة).
 1 Kings 12:29 (to cite).|מלכים א יב כט (להביא מקור).|الملوك الأول 12:29 (المصدر لاحقًا).
 1 Macc 9:50; Eusebius (to cite).|מקבים א 9:50; אוסביוס (להביא מקור).|المكابيين الأول 9:50؛ يوسابيوس (المصدر لاحقًا).
 Modern Hebrew usage (source to cite).|שימוש בעברית המודרנית (המקור יובא).|استعمال العبرية الحديثة (المصدر لاحقًا).
@@ -1006,7 +1006,7 @@ Locally the city is often called ash-Shām, the name of the whole region of Syri
 Some sources write the village name as Tantura or Tantoura.|יש מקורות הכותבים את שם הכפר Tantura או Tantoura.|تكتب بعض المصادر اسم القرية Tantura أو Tantoura.
 Where biblical Ezion-geber and Elath stood is debated: Tell el-Kheleifeh (Glueck), the island of Jazirat Faraʿun off Sinai, or under modern Aqaba.|היכן עמדו עציון גבר ואילת המקראיות, נתון בוויכוח: תל אל־ח׳ליפה (Glueck), האי ג׳זירת פרעון שמול סיני, או מתחת לעקבה המודרנית.|أين كانت عصيون جابر وأيلة الكتابيتان موضع نقاش: تل الخليفة (Glueck)، أو جزيرة فرعون قبالة سيناء، أو تحت العقبة الحديثة.
 The meaning is uncertain. A tradition reported by Eusebius links the name to Hebrew ʿaz, ‘strong’ (Meyer, p. 4); others doubt it, since the original first sound was gh-, not ʿayin.|המשמעות אינה ודאית. מסורת שמביא אוסביוס קושרת את השם ל׳עז׳ העברי, חזק (Meyer, עמ׳ 4); אחרים מפקפקים בכך, כי ההגה הראשון המקורי היה gh ולא עי״ן.|المعنى غير مؤكد. ويربط تقليد نقله يوسابيوس الاسم بالعبرية עַז (ʿaz)، ‹قوي› (Meyer، ص 4)؛ ويشك آخرون في ذلك لأن الصوت الأول الأصلي كان غينًا لا عينًا.
-Whether Shikmona-Sycaminum was the mound of Tell es-Samak or another site, and where Byzantine Porphyreon stood, is disputed (see the Hellenistic to Byzantine card).|אם שקמונה־סיקמינום הייתה תל א־סמכ או אתר אחר, והיכן עמדה פורפיריאון הביזנטית, שנוי במחלוקת (ראו את הכרטיס ההלניסטי עד ביזנטי).|هل كانت شكمونا–سيكامينوم تل السمك أم موقعًا آخر، وأين كانت بورفيريون البيزنطية، أمر مختلف فيه (انظر البطاقة الهلنستية إلى البيزنطية).
+Whether Shikmona-Sycaminum was the mound of Tell es-Samak or another site, and where Byzantine Porphyreon stood, is disputed (see the Hellenistic to Byzantine card).|אם שקמונה־סיקמינום הייתה תל א־סמכ או אתר אחר, והיכן עמדה פורפיריאון הביזנטית, שנוי במחלוקת (ראו את הכרטיס ההלניסטי עד ביזנטי).|هل كانت شكمونا–سيكامينوم تل السمك أم موقعًا آخر، وأين كانت بورفيريون البيزنطية، أمر موضع خلاف (انظر البطاقة الهلنستية إلى البيزنطية).
 The mound is also called Tell Waqqāṣ in some 19th-century sources (to check).|התל נקרא גם תל וקאס בכמה מקורות מן המאה ה־19 (לבדיקה).|يُسمّى التل أيضًا تل وقّاص في بعض مصادر القرن التاسع عشر (قيد التحقق).
 The meaning of Kiriath-arba is read as ‘town of four’ (four quarters or four clans) or ‘town of Arba’, as Joshua 14:15 has it (who says what, to cite).|את השם קריית ארבע מפרשים ׳עיר של ארבעה׳ (ארבעה רבעים או ארבע משפחות) או ׳עירו של ארבע׳, כמו ביהושע יד טו (מי אומר מה, להביא מקור).|يُفسَّر اسم قرية أربع بأنه ‹مدينة الأربعة› (أربعة أحياء أو أربع عشائر) أو ‹مدينة أربع›، كما في يشوع 14:15 (من قال ماذا: المصدر لاحقًا).
 The meaning is unknown. A. A. Burke (2011, pp. 66–68) suggests ‘beautiful (place)’, from the root yph, with a question mark. A later tradition credits its founding to Noah's son Japheth; no early source for it has been found. The nearest ancient anchor for the town's great age is Pliny's ‘older than the Flood, as they say’.|המשמעות אינה ידועה. A. A. Burke (2011, עמ׳ 66–68) מציע ׳(מקום) יפה׳, מן השורש י־פ־ה, בסימן שאלה. מסורת מאוחרת מייחסת את ייסודה ליפת בן נח; לא נמצא לכך מקור קדום. העוגן העתיק הקרוב ביותר לגילה המופלג של העיר הוא דברי פליניוס: ׳ישנה מן המבול, כפי שאומרים׳.|المعنى غير معروف. يقترح A. A. Burke (2011، ص 66–68) ‹(مكان) جميل›، من الجذر י־פ־ה (yph)، مع علامة استفهام. وينسب تقليد لاحق تأسيسها إلى يافث بن نوح؛ ولم يُعثر له على مصدر مبكر. وأقرب مرتكز قديم لعِظم قِدم البلدة قول بليني: ‹أقدم من الطوفان، كما يقولون›.
