@@ -129,9 +129,9 @@ Alexander takes Tyre and sells its people|אלכסנדר כובש את צור ו
 Ptolemaic rule: a province of Egypt's Greek kings|שלטון תלמי: פרובינציה של מלכי מצרים היוונים|الحكم البطلمي: ولاية لملوك مصر اليونانيين
 Seleucid rule: the land changes masters|שלטון סלאוקי: הארץ מחליפה אדונים|الحكم السلوقي: البلاد تنتقل من سيد إلى سيد
 The Hasmonean state begins|ראשית המדינה החשמונאית|بداية الدولة الحشمونية
-John Hyrcanus conquers Idumea|יוחנן הורקנוס כובש את אידומיאה|يوحنا هركانوس يستولي على إيدوميا
+John Hyrcanus conquers Idumea|יוחנן הורקנוס כובש את אידומיאה|يوحنا هركانوس يستولي على إدوميا
 John Hyrcanus takes Gerizim; Samaria razed|יוחנן הורקנוס כובש את הר גריזים; שומרון נהרסת עד היסוד|يوحنا هركانوس يستولي على جرزيم؛ والسامرة تُسوّى بالأرض
-After John Hyrcanus: Idumea and Samaria joined to Judea|אחרי יוחנן הורקנוס: אידומיאה ושומרון מצורפות ליהודה|بعد يوحنا هركانوس: إلحاق إيدوميا والسامرة بمنطقة اليهودية
+After John Hyrcanus: Idumea and Samaria joined to Judea|אחרי יוחנן הורקנוס: אידומיאה ושומרון מצורפות ליהודה|بعد يوحنا هركانوس: إلحاق إدوميا والسامرة بمنطقة اليهودية
 Alexander Jannaeus takes and destroys Gaza|אלכסנדר ינאי כובש את עזה ומחריב אותה|الإسكندر ينّاي يستولي على غزة ويدمّرها
 The Hasmonean kingdom at its height|הממלכה החשמונאית בשיא התפשטותה|المملكة الحشمونية في أوج اتساعها
 Pompey: Judea cut down, under Rome|פומפיוס: יהודה מצומצמת, תחת שלטון רומא|بومبيوس: تقليص منطقة اليهودية، تحت حكم روما
@@ -288,7 +288,7 @@ Persian Empire|האימפריה הפרסית|الإمبراطورية الفار
 Yehud|יהוד|يِهود (المقاطعة)
 Samaria|שומרון|السامرة
 Galilee (district of Megiddo)|הגליל (מחוז מגידו)|الجليل (مقاطعة مجدو)
-Idumea|אידומיאה|إيدوميا
+Idumea|אידומיאה|إدوميا
 Ashdod|אשדוד|أشدود
 The Phoenician coast (Sidon and Tyre)|החוף הפיניקי (צידון וצור)|الساحل الفينيقي (صيدا وصور)
 Arabs (Qedar) and Gaza|הערבים (קדר) ועזה|العرب (قيدار) وغزة
@@ -312,14 +312,14 @@ The Hasmonean kingdom|הממלכה החשמונאית|المملكة الحشم�
 Ascalon|אשקלון|عسقلان
 Itureans and Damascus|היטורים ודמשק|الإيطوريون ودمشق
 Rome (province of Syria)|רומא (פרובינקיית סוריה)|روما (ولاية سوريا)
-Judea (with Idumea)|יהודה (עם אידומיאה)|اليهودية (مع إيدوميا)
+Judea (with Idumea)|יהודה (עם אידומיאה)|اليهودية (مع إدوميا)
 Perea|פריאה|بيريا
 The freed coastal cities|ערי החוף שקיבלו חירות|المدن الساحلية التي مُنحت الحرية
 The Decapolis|הדקפוליס|الديكابوليس (المدن العشر)
 The Roman Empire|האימפריה הרומית|الإمبراطورية الرومانية
 Herod's kingdom|ממלכת הורדוס|مملكة هيرودس
 Province of Syria|פרובינקיית סוריה|ولاية سوريا
-Judaea (with Samaria and Idumea)|יודיאה (עם שומרון ואידומיאה)|اليهودية (مع السامرة وإيدوميا)
+Judaea (with Samaria and Idumea)|יודיאה (עם שומרון ואידומיאה)|اليهودية (مع السامرة وإدوميا)
 Galilee (tetrarchy of Herod Antipas)|הגליל (הטטרארכיה של הורדוס אנטיפס)|الجليل (تتراركية هيرودس أنتيباس)
 Perea (also Herod Antipas)|פריאה (גם היא של הורדוס אנטיפס)|بيريا (أيضًا لهيرودس أنتيباس)
 Tetrarchy of Philip|הטטרארכיה של פיליפוס|تتراركية فيلبس
@@ -1064,7 +1064,7 @@ Iron Age and Persian|תקופת הברזל והתקופה הפרסית|العص�
 Roman (Hyrcanus II)|התקופה הרומית (הורקנוס השני)|العصر الروماني (هركانوس الثاني)
 Ayyubid and Mamluk|התקופות האיובית והממלוכית|العصران الأيوبي والمملوكي
 Umayyad to Fatimid|מן התקופה האומיית לפאטימית|من الأموي إلى الفاطمي
-Ayyubid|התקופה האיובית|العصر الأيوبي
+Ayyubid|האיובים|الأيوبيون
 Jordanian|התקופה הירדנית|العهد الأردني
 Israeli military rule|ממשל צבאי ישראלי|الحكم العسكري الإسرائيلي
 Ammonite|התקופה העמונית|العصر العمّوني

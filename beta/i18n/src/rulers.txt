@@ -10,24 +10,24 @@ The caliphates|הח׳ליפויות|دول الخلافة
 Kingdom of Jerusalem|ממלכת ירושלים|مملكة بيت المقدس
 Mamluk Sultanate|הסולטנות הממלוכית|سلطنة المماليك
 Ottoman Empire|האימפריה העות׳מאנית|الدولة العثمانية
-British Mandate for Palestine|המנדט הבריטי על פלשתינה (א״י)|الانتداب البريطاني على فلسطين
+British Mandate for Palestine|המנדט הבריטי על פלשתינה|الانتداب البريطاني على فلسطين
 War, then Israel|מלחמה, ואחר כך ישראל|حرب، ثم إسرائيل
 State of Israel|מדינת ישראל|دولة إسرائيل
-An Egyptian outpost, then a Canaanite town|מוצב מצרי, ואחר כך עיר כנענית|موقع مصري، ثم بلدة كنعانية
+An Egyptian outpost, then a Canaanite town|מוצב מצרי, ואחר כך עיר כנענית|موقع عسكري مصري، ثم بلدة كنعانية
 Philistine kings, then Assyria's vassals|מלכים פלשתים, ואחר כך וסלים של אשור|ملوك فلستيون، ثم تابعون لآشور
 Alexander the Great|אלכסנדר מוקדון|الإسكندر الأكبر
 Alexander, the Ptolemies, then the Seleucids|אלכסנדר, התלמיים, ואחר כך הסלאוקים|الإسكندر، البطالمة، ثم السلوقيون
-The Hasmonean king Alexander Jannaeus|המלך החשמונאי אלכסנדר ינאי|الملك الحشموني ألكسندر يناي
+The Hasmonean king Alexander Jannaeus|המלך החשמונאי אלכסנדר ינאי|الملك الحشموني الإسكندر ينّاي
 The Hasmonean kingdom|הממלכה החשמונאית|المملكة الحشمونية
 Kingdom of Jerusalem, then the Ayyubids|ממלכת ירושלים, ואחר כך האיובים|مملكة بيت المقدس، ثم الأيوبيون
 The Ottoman Empire, then British military rule|האימפריה העות׳מאנית, ואחר כך ממשל צבאי בריטי|الدولة العثمانية، ثم الحكم العسكري البريطاني
 British military rule, then the British Mandate|ממשל צבאי בריטי, ואחר כך המנדט הבריטי|الحكم العسكري البريطاني، ثم الانتداب البريطاني
 British Mandate|המנדט הבריטי|الانتداب البريطاني
-Egypt (military administration; not annexed)|מצרים (ממשל צבאי; בלי סיפוח)|مصر (إدارة عسكرية؛ دون ضم)
+Egypt (military administration; not annexed)|מצרים (ממשל צבאי; ללא סיפוח)|مصر (إدارة عسكرية؛ دون ضم)
 Israeli military government|ממשל צבאי ישראלי|الحكم العسكري الإسرائيلي
 Palestinian Authority, then Hamas (from 2007); contested|הרשות הפלסטינית, ואחר כך חמאס (משנת 2007); שנוי במחלוקת|السلطة الفلسطينية، ثم حماس (منذ 2007)؛ موضع خلاف
 Contested (war)|שנוי במחלוקת (מלחמה)|موضع خلاف (حرب)
-Contested: Hamas in part of the Strip, Israeli forces in the rest; a UN-endorsed transitional plan|שנוי במחלוקת: חמאס בחלק מן הרצועה, כוחות ישראליים בשאר; תוכנית מעבר שאישר האו״ם|موضع خلاف: حماس في جزء من القطاع، وقوات إسرائيلية في الباقي؛ خطة انتقالية أيدتها الأمم المتحدة
+Contested: Hamas in part of the Strip, Israeli forces in the rest; a UN-endorsed transitional plan|שנוי במחלוקת: חמאס בחלק מן הרצועה, כוחות ישראליים בשאר; תוכנית מעבר שהאו״ם תמך בה|موضع خلاف: حماس في جزء من القطاع، وقوات إسرائيلية في الباقي؛ خطة انتقالية أيدتها الأمم المتحدة
 Canaanite city-states under Egypt|ערי מדינה כנעניות תחת מצרים|دول مدن كنعانية تحت حكم مصر
 Kingdom of Judah|ממלכת יהודה|مملكة يهوذا
 The Babylonian Empire|האימפריה הבבלית|الإمبراطورية البابلية
@@ -37,7 +37,7 @@ Herod's kingdom, then the Roman province|ממלכת הורדוס, ואחר כך 
 Roman Empire (province of Syria Palaestina)|האימפריה הרומית (פרובינקיית סוריה פלשתינה)|الإمبراطورية الرومانية (ولاية سوريا فلسطين)
 Egyptian rule (Ibrahim Pasha) within the Ottoman Empire|שלטון מצרי (אבראהים פאשא) בתוך האימפריה העות׳מאנית|حكم مصري (إبراهيم باشا) ضمن الدولة العثمانية
 Ottoman Empire (Egyptian rule to 1840)|האימפריה העות׳מאנית (שלטון מצרי עד 1840)|الدولة العثمانية (الحكم المصري حتى 1840)
-Jordan (annexed in 1950; contested)|ירדן (סיפוח בשנת 1950; שנוי במחלוקת)|الأردن (ضمّ سنة 1950؛ موضع خلاف)
+Jordan (annexed in 1950; contested)|ירדן (סיפוח בשנת 1950; שנוי במחלוקת)|الأردن (ضُمّت سنة 1950؛ موضع خلاف)
 Palestinian Authority; Rachel's Tomb under Israeli security control (contested)|הרשות הפלסטינית; קבר רחל תחת שליטה ביטחונית ישראלית (שנוי במחלוקת)|السلطة الفلسطينية؛ قبر راحيل تحت سيطرة أمنية إسرائيلية (موضع خلاف)
 Palestinian Authority; Israeli military operation|הרשות הפלסטינית; מבצע צבאי ישראלי|السلطة الفلسطينية؛ عملية عسكرية إسرائيلية
 Egypt (New Kingdom)|מצרים (הממלכה החדשה)|مصر (الدولة الحديثة)
@@ -47,7 +47,7 @@ Rome (with Herod's kingdom in between)|רומא (וביניהן ממלכת הו�
 Rome (the Jewish revolt)|רומא (המרד היהודי)|روما (الثورة اليهودية)
 Rome|רומא|روما
 The First Crusade|מסע הצלב הראשון|الحملة الصليبية الأولى
-Kingdom of Jerusalem (County of Jaffa), with Ayyubid interludes|ממלכת ירושלים (רוזנות יפו), עם הפסקות איוביות|مملكة بيت المقدس (كونتية يافا)، مع فترات أيوبية
+Kingdom of Jerusalem (County of Jaffa), with Ayyubid interludes|ממלכת ירושלים (רוזנות יפו), עם תקופות ביניים איוביות|مملكة بيت المقدس (كونتية يافا)، مع فترات أيوبية
 The Mamluk sultan Baybars|הסולטן הממלוכי ביברס|السلطان المملوكي بيبرس
 British Mandate, then the State of Israel|המנדט הבריטי, ואחר כך מדינת ישראל|الانتداب البريطاني، ثم دولة إسرائيل
 Kingdom of Israel|ממלכת ישראל|مملكة إسرائيل
@@ -58,8 +58,8 @@ Hasmonean Judea|יהודה החשמונאית|يهودا الحشمونية
 Eastern Roman Empire (Zeno)|האימפריה הרומית המזרחית (זנון)|الإمبراطورية الرومانية الشرقية (زينون)
 Kingdom of Jerusalem (royal domain)|ממלכת ירושלים (נחלת המלך)|مملكة بيت المقدس (الأملاك الملكية)
 Ayyubids, then the Mamluk Sultanate|האיובים, ואחר כך הסולטנות הממלוכית|الأيوبيون، ثم سلطنة المماليك
-Palestinian Authority (Area A); Joseph's Tomb a contested holy site|הרשות הפלסטינית (שטח A); קבר יוסף: מקום קדוש שנוי במחלוקת|السلطة الفلسطينية (المنطقة أ)؛ قبر يوسف: مكان مقدس متنازع عليه
-Babylonian, then Persian rule (Idumea)|שלטון בבלי, ואחר כך שלטון פרסי (אדום המאוחרת, אידומיאה)|حكم بابلي، ثم حكم فارسي (أدوم المتأخرة، إيدوميا)
+Palestinian Authority (Area A); Joseph's Tomb a contested holy site|הרשות הפלסטינית (שטח A); קבר יוסף: מקום קדוש שנוי במחלוקת|السلطة الفلسطينية (المنطقة أ)؛ قبر يوسف: مكان مقدس موضع خلاف
+Babylonian, then Persian rule (Idumea)|שלטון בבלי, ואחר כך שלטון פרסי (אידומיאה)|حكم بابلي، ثم حكم فارسي (إدوميا)
 Palestinian Authority (H1) and Israel (H2); contested|הרשות הפלסטינית (H1) וישראל (H2); שנוי במחלוקת|السلطة الفلسطينية (خ1) وإسرائيل (خ2)؛ موضع خلاف
 Rome, through Herod's family (Antipas), then Roman governors|רומא, באמצעות בית הורדוס (אנטיפס), ואחר כך נציבים רומים|روما، عبر عائلة هيرودس (أنتيباس)، ثم حكام رومان
 Kingdom of Jerusalem (Principality of Galilee)|ממלכת ירושלים (נסיכות הגליל)|مملكة بيت المقدس (إمارة الجليل)
@@ -67,17 +67,17 @@ Saladin (Ayyubid)|צלאח א־דין (האיובים)|صلاح الدين (ال
 Ottoman Empire; local powers at war|האימפריה העות׳מאנית; כוחות מקומיים במלחמה|الدولة العثمانية؛ قوى محلية متحاربة
 End of the British Mandate; Israel (the 1948 events contested)|סוף המנדט הבריטי; ישראל (אירועי 1948 שנויים במחלוקת)|نهاية الانتداب البريطاني؛ إسرائيل (أحداث 1948 موضع خلاف)
 Israel|ישראל|إسرائيل
-Kingdom of Judah (Jerusalem its capital), then Babylon|ממלכת יהודה (ירושלים בירתה), ואחר כך בבל|مملكة يهوذا (وعاصمتها أورشليم)، ثم بابل
+Kingdom of Judah (Jerusalem its capital), then Babylon|ממלכת יהודה (ירושלים בירתה), ואחר כך בבל|مملكة يهوذا (وعاصمتها أورشليم، القدس)، ثم بابل
 Babylon|בבל|بابل
 Babylon, then the Persian Empire (province of Yehud)|בבל, ואחר כך האימפריה הפרסית (פחוות יהוד)|بابل، ثم الإمبراطورية الفارسية (مقاطعة يِهود)
 Rome (Herod and his heirs, then governors)|רומא (הורדוס ויורשיו, ואחר כך נציבים)|روما (هيرودس وورثته، ثم حكام)
 Rome (governors of Judaea)|רומא (נציבי יהודה)|روما (حكام يهودا)
 Rome (province of Syria Palaestina)|רומא (פרובינקיית סוריה פלשתינה)|روما (ولاية سوريا فلسطين)
 Kingdom of Jerusalem (its capital)|ממלכת ירושלים (בירתה)|مملكة بيت المقدس (عاصمتها)
-Ayyubids (with a crusader interval, 1229–1244), then the Mamluk Sultanate|האיובים (עם הפסקה צלבנית, 1229–1244), ואחר כך הסולטנות הממלוכית|الأيوبيون (مع فاصل صليبي، 1229–1244)، ثم سلطنة المماليك
+Ayyubids (with a crusader interval, 1229–1244), then the Mamluk Sultanate|האיובים (עם תקופת ביניים צלבנית, 1229–1244), ואחר כך הסולטנות הממלוכית|الأيوبيون (مع فاصل صليبي، 1229–1244)، ثم سلطنة المماليك
 Khwarazmian forces, then the Ayyubids|כוחות ח׳ווארזמים, ואחר כך האיובים|قوات خوارزمية، ثم الأيوبيون
 War: Israel and Jordan|מלחמה: ישראל וירדן|حرب: إسرائيل والأردن
-West: Israel; East and the Old City: Jordan (both contested)|מערב: ישראל; מזרח והעיר העתיקה: ירדן (שניהם שנויים במחלוקת)|الغرب: إسرائيل؛ الشرق والبلدة القديمة: الأردن (كلاهما موضع خلاف)
+West: Israel; East and the Old City: Jordan (both contested)|מערב: ישראל; המזרח והעיר העתיקה: ירדן (שניהם שנויים במחלוקת)|الغرب: إسرائيل؛ الشرق والبلدة القديمة: الأردن (كلاهما موضع خلاف)
 Israel (contested)|ישראל (שנוי במחלוקת)|إسرائيل (موضع خلاف)
 Canaanite towns|ערים כנעניות|بلدات كنعانية
 Assyria, then Egypt and Babylon|אשור, ואחר כך מצרים ובבל|آشور، ثم مصر وبابل
@@ -88,7 +88,7 @@ Under French rule (Syria) until the 1923 border agreement, handed over in 1924; 
 Villages, before kings and states|כפרים, לפני מלכים ומדינות|قرى، قبل الملوك والدول
 Eastern Roman Empire (Palaestina Tertia)|האימפריה הרומית המזרחית (פלשתינה טרטיה)|الإمبراطورية الرومانية الشرقية (باليستينا تيرتيا)
 The caliphates, then Crusaders, Mamluks and Ottomans|הח׳ליפויות, ואחר כך הצלבנים, הממלוכים והעות׳מאנים|دول الخلافة، ثم الصليبيون، المماليك والعثمانيون
-Ottoman Empire (seat of the kaza of Beersheba, district of Jerusalem)|האימפריה העות׳מאנית (מושב קאזת באר שבע, מחוז ירושלים)|الدولة العثمانية (مركز قضاء بئر السبع، متصرفية القدس)
+Ottoman Empire (seat of the kaza of Beersheba, district of Jerusalem)|האימפריה העות׳מאנית (מושב נפת (קאזה) באר שבע, מחוז ירושלים)|الدولة العثمانية (مركز قضاء بئر السبع، لواء القدس)
 War: Egyptian forces, then Israel|מלחמה: כוחות מצריים, ואחר כך ישראל|حرب: قوات مصرية، ثم إسرائيل
 Villages and Canaanite towns, before Egypt|כפרים וערים כנעניות, לפני מצרים|قرى وبلدات كنعانية، قبل مصر
 New Kingdom Egypt|מצרים של הממלכה החדשה|مصر في الدولة الحديثة
@@ -106,7 +106,7 @@ Babylon, the Persian Empire, the Hellenistic kingdoms, the Hasmoneans and Herod,
 Rome, then the Eastern Roman Empire (Palaestina Tertia)|רומא, ואחר כך האימפריה הרומית המזרחית (פלשתינה טרטיה)|روما، ثم الإمبراطورية الرومانية الشرقية (باليستينا تيرتيا)
 The Umayyad, then Abbasid caliphates|הח׳ליפות האומיית, ואחר כך העבאסית|الخلافة الأموية، ثم العباسية
 The caliphates, the Crusader kingdom, Ayyubids, Mamluks, then the Ottoman Empire|הח׳ליפויות, הממלכה הצלבנית, האיובים, הממלוכים, ואחר כך האימפריה העות׳מאנית|دول الخلافة، المملكة الصليبية، الأيوبيون، المماليك، ثم الدولة العثمانية
-British military rule, then the British Mandate (Beersheba district)|ממשל צבאי בריטי, ואחר כך המנדט הבריטי (מחוז באר שבע)|الحكم العسكري البريطاني، ثم الانتداب البريطاني (قضاء بئر السبع)
+British military rule, then the British Mandate (Beersheba district)|ממשל צבאי בריטי, ואחר כך המנדט הבריטי (מחוז באר שבע)|الحكم العسكري البريطاني، ثم الانتداب البريطاني (لواء بئر السبع)
 Israel (the military government of the Negev)|ישראל (הממשל הצבאי בנגב)|إسرائيل (الحكم العسكري في النقب)
 A Canaanite city-state|עיר מדינה כנענית|دولة مدينة كنعانية
 Canaanite kings under Egyptian rule|מלכים כנענים תחת שלטון מצרי|ملوك كنعانيون تحت الحكم المصري
@@ -121,7 +121,7 @@ The Kingdom of Jerusalem, then Saladin (from 1187)|ממלכת ירושלים, ו
 Saladin (the Ayyubids)|צלאח א־דין (האיובים)|صلاح الدين (الأيوبيون)
 Richard I, the Ayyubids, the Crusaders again (1240s), then the Mamluks|ריצ׳רד הראשון, האיובים, שוב הצלבנים (שנות ה־1240), ואחר כך הממלוכים|ريتشارد الأول، الأيوبيون، الصليبيون مجددًا (أربعينيات القرن الثالث عشر)، ثم المماليك
 The Mamluks, then the Ottoman Empire (from 1516)|הממלוכים, ואחר כך האימפריה העות׳מאנית (משנת 1516)|المماليك، ثم الدولة العثمانية (منذ 1516)
-British military rule, then the British Mandate (Gaza district)|ממשל צבאי בריטי, ואחר כך המנדט הבריטי (מחוז עזה)|الحكم العسكري البريطاني، ثم الانتداب البريطاني (قضاء غزة)
+British military rule, then the British Mandate (Gaza district)|ממשל צבאי בריטי, ואחר כך המנדט הבריטי (מחוז עזה)|الحكم العسكري البريطاني، ثم الانتداب البريطاني (لواء غزة)
 Israel (military government)|ישראל (ממשל צבאי)|إسرائيل (حكم عسكري)
 A Canaanite city under Egyptian rule (from c. 1550 BCE)|עיר כנענית תחת שלטון מצרי (מ־1550 לפנה״ס בערך)|مدينة كنعانية تحت الحكم المصري (منذ نحو 1550 ق.م)
 The Philistines (one of their five cities)|הפלשתים (אחת מחמש עריהם)|الفلستيون (إحدى مدنهم الخمس)
@@ -149,7 +149,7 @@ The Mamluks|הממלוכים|المماليك
 The Ottoman Empire (district of Jerusalem)|האימפריה העות׳מאנית (מחוז ירושלים)|الدولة العثمانية (لواء القدس)
 Jordan (the West Bank, annexed in 1950)|ירדן (הגדה המערבית, שסופחה בשנת 1950)|الأردن (الضفة الغربية، ضُمّت سنة 1950)
 Israel (military government, from 1981 the Civil Administration)|ישראל (ממשל צבאי, ומשנת 1981 המנהל האזרחי)|إسرائيل (حكم عسكري، ومنذ 1981 الإدارة المدنية)
-The Palestinian Authority (Area A), under Israeli overall control|הרשות הפלסטינית (שטח A), תחת שליטה כוללת של ישראל|السلطة الفلسطينية (المنطقة أ)، تحت سيطرة إسرائيلية عامة
+The Palestinian Authority (Area A), under Israeli overall control|הרשות הפלסטינית (שטח A), תחת שליטה כוללת של ישראל|السلطة الفلسطينية (المنطقة أ)، تحت سيطرة إسرائيلية شاملة
 A local town; no ruler's name is known|עיירה מקומית; לא ידוע שם של שליט|بلدة محلية؛ لا يُعرف اسم حاكم
 The kingdom of Ammon (a vassal of Assyria from the 8th c. BCE)|ממלכת עמון (וסל של אשור מן המאה ה־8 לפנה״ס)|مملكة عمّون (تابعة لآشور منذ القرن الثامن ق.م)
 The Neo-Babylonian, then the Persian Empire|האימפריה הנאו־בבלית, ואחר כך האימפריה הפרסית|الإمبراطورية البابلية الحديثة، ثم الإمبراطورية الفارسية
@@ -189,13 +189,13 @@ War: Jordan, then Israel|מלחמה: ירדן, ואחר כך ישראל|حرب: 
 The Seleucid Empire, then the Hasmonean kingdom (from c. 140 BCE)|האימפריה הסלאוקית, ואחר כך הממלכה החשמונאית (מ־140 לפנה״ס בערך)|الإمبراطورية السلوقية، ثم المملكة الحشمونية (منذ نحو 140 ق.م)
 Rome, Byzantium, the caliphates, the Crusaders, Mamluks, then the Ottoman Empire|רומא, ביזנטיון, הח׳ליפויות, הצלבנים, הממלוכים, ואחר כך האימפריה העות׳מאנית|روما، بيزنطة، دول الخلافة، الصليبيون، المماليك، ثم الدولة العثمانية
 British military rule, then the British Mandate (Ramle sub-district)|ממשל צבאי בריטי, ואחר כך המנדט הבריטי (נפת רמלה)|الحكم العسكري البريطاني، ثم الانتداب البريطاني (قضاء الرملة)
-Israel in the west; the Arab Legion (Transjordan) in the east|ישראל במערב; הלגיון הערבי (עבר הירדן) במזרח|إسرائيل في الغرب؛ الجيش العربي (شرق الأردن) في الشرق
+Israel in the west; the Arab Legion (Transjordan) in the east|ישראל במערב; הלגיון הערבי (עבר הירדן) במזרח|إسرائيل في الغرب؛ الجيش العربي (الفيلق العربي، شرق الأردن) في الشرق
 Israel to the west, Jordan to the east (al-Midya); no-man's-land between|ישראל ממערב, ירדן ממזרח (אל־מידיה); ביניהן שטח הפקר|إسرائيل غربًا، الأردن شرقًا (المدية)؛ وبينهما منطقة حرام
 Israel (al-Midya: Israeli military rule over the West Bank)|ישראל (אל־מידיה: ממשל צבאי ישראלי בגדה המערבית)|إسرائيل (المدية: حكم عسكري إسرائيلي على الضفة الغربية)
 The Ottoman Empire (local lords such as Fakhr al-Din II)|האימפריה העות׳מאנית (שליטים מקומיים כמו פח׳ר א־דין השני)|الدولة العثمانية (أمراء محليون مثل فخر الدين الثاني)
 Egyptian rule (1831–1840), then the Ottoman Empire again|שלטון מצרי (1831–1840), ואחר כך שוב האימפריה העות׳מאנית|الحكم المصري (1831–1840)، ثم الدولة العثمانية مجددًا
 The Ottoman Empire (Liwa of Acre)|האימפריה העות׳מאנית (לִוָא עכו)|الدولة العثمانية (لواء عكا)
-British military rule, then the British Mandate (Haifa district)|ממשל צבאי בריטי, ואחר כך המנדט הבריטי (מחוז חיפה)|الحكم العسكري البريطاني، ثم الانتداب البريطاني (قضاء حيفا)
+British military rule, then the British Mandate (Haifa district)|ממשל צבאי בריטי, ואחר כך המנדט הבריטי (מחוז חיפה)|الحكم العسكري البريطاني، ثم الانتداب البريطاني (لواء حيفا)
 Persia, the Hellenistic kingdoms, the Hasmoneans, then Rome|פרס, הממלכות ההלניסטיות, החשמונאים, ואחר כך רומא|فارس، الممالك الهلنستية، الحشمونيون، ثم روما
 The Ayyubids, Mamluks, then the Ottoman Empire|האיובים, הממלוכים, ואחר כך האימפריה העות׳מאנית|الأيوبيون، المماليك، ثم الدولة العثمانية
 British military rule, then the British Mandate (Jerusalem district)|ממשל צבאי בריטי, ואחר כך המנדט הבריטי (מחוז ירושלים)|الحكم العسكري البريطاني، ثم الانتداب البريطاني (لواء القدس)
@@ -214,14 +214,14 @@ Herod the Great, client king of Rome, then his son Archelaus|הורדוס הגד
 Rome (seat of the governors of Judaea, later Syria Palaestina)|רומא (מושב נציבי יהודה, לימים סוריה פלשתינה)|روما (مقر حكام يهودا، ثم سوريا فلسطين)
 Rome (Colonia Prima Flavia Augusta Caesarensis)|רומא (קולוניה פרימה פלאוויה אוגוסטה קיסרנסיס)|روما (كولونيا بريما فلافيا أوغوستا قيصرينسيس)
 The Eastern Roman Empire (capital of Palaestina Prima)|האימפריה הרומית המזרחית (בירת פלשתינה פרימה)|الإمبراطورية الرومانية الشرقية (عاصمة باليستينا بريما)
-The Rashidun, Umayyad, Abbasid and Fatimid caliphates|הח׳ליפויות הראשידון, האומיית, העבאסית והפאטימית|الخلافات الراشدة والأموية والعباسية والفاطمية
+The Rashidun, Umayyad, Abbasid and Fatimid caliphates|ח׳ליפות הראשידון והח׳ליפויות האומיית, העבאסית והפאטימית|الخلافة الراشدة والأموية والعباسية والفاطمية
 The Kingdom of Jerusalem (with Ayyubid rule 1187–91)|ממלכת ירושלים (עם שלטון איובי 1187–91)|مملكة بيت المقدس (مع حكم أيوبي 1187–91)
 The Mamluk Sultanate|הסולטנות הממלוכית|سلطنة المماليك
 The Mamluk Sultanate, then the Ottoman Empire (from 1516)|הסולטנות הממלוכית, ואחר כך האימפריה העות׳מאנית (משנת 1516)|سلطنة المماليك، ثم الدولة العثمانية (منذ 1516)
-The Ottoman Empire, then British military rule and the British Mandate (from 1917–18)|האימפריה העות׳מאנית, ואחר כך ממשל צבאי בריטי והמנדט הבריטי (משנת 1917–18)|الدولة العثمانية، ثم الحكم العسكري البريطاني والانتداب البريطاني (منذ 1917–18)
+The Ottoman Empire, then British military rule and the British Mandate (from 1917–18)|האימפריה העות׳מאנית, ואחר כך ממשל צבאי בריטי והמנדט הבריטי (מ־1917–18)|الدولة العثمانية، ثم الحكم العسكري البريطاني والانتداب البريطاني (منذ 1917–18)
 The Hasmoneans, Rome, Byzantium, then the caliphates|החשמונאים, רומא, ביזנטיון, ואחר כך הח׳ליפויות|الحشمونيون، روما، بيزنطة، ثم دول الخلافة
 The Kingdom of Jerusalem (with Ayyubid rule 1188–1240)|ממלכת ירושלים (עם שלטון איובי 1188–1240)|مملكة بيت المقدس (مع حكم أيوبي 1188–1240)
-The Mamluk Sultanate (Safad is the capital of a province)|הסולטנות הממלוכית (צפת היא בירת מחוז)|سلطنة المماليك (صفد عاصمة نيابة)
+The Mamluk Sultanate (Safad is the capital of a province)|הסולטנות הממלוכית (צפת היא בירת מחוז)|سلطنة المماليك (صفد عاصمة ولاية)
 The Philistines|הפלשתים|الفلستيون
 Israel, Assyria, Persia, the Hellenistic kingdoms, Rome, Byzantium, the caliphates, Crusaders and Mamluks|ישראל, אשור, פרס, הממלכות ההלניסטיות, רומא, ביזנטיון, הח׳ליפויות, הצלבנים והממלוכים|إسرائيل، آشور، فارس، الممالك الهلنستية، روما، بيزنطة، دول الخلافة، الصليبيون والمماليك
 The Ottoman Empire, then British military rule (from November 1917)|האימפריה העות׳מאנית, ואחר כך ממשל צבאי בריטי (מנובמבר 1917)|الدولة العثمانية، ثم الحكم العسكري البريطاني (منذ تشرين الثاني/نوفمبر 1917)
@@ -293,7 +293,7 @@ Byzantium (Palaestina Tertia)|ביזנטיון (פלשתינה טרטיה)|بي�
 The caliphates; from the early 12th century the Crusaders (Oultrejordain)|הח׳ליפויות; מראשית המאה ה־12 הצלבנים (אולטרז׳ורדן, עבר הירדן)|دول الخلافة؛ منذ أوائل القرن الثاني عشر الصليبيون (أولترجوردان، ما وراء الأردن)
 Emirate of Transjordan (British Mandate), then the Kingdom of Jordan|אמירות עבר הירדן (המנדט הבריטי), ואחר כך ממלכת ירדן|إمارة شرق الأردن (الانتداب البريطاني)، ثم المملكة الأردنية
 The Kingdom of Jordan|ממלכת ירדן|المملكة الأردنية
-Egypt's reach in the south; desert tribes|השפעת מצרים בדרום; שבטי מדבר|نفوذ مصر في الجنوب؛ قبائل صحراوية
+Egypt's reach in the south; desert tribes|תחום שלטונה של מצרים בדרום; שבטי מדבר|نطاق سيطرة مصر في الجنوب؛ قبائل صحراوية
 Judah's southern frontier (to anchor)|גבולה הדרומי של יהודה (טעון עיגון)|التخم الجنوبي ليهوذا (بحاجة إلى إسناد)
 Babylon, Persia, the Hellenistic kingdoms, then the Nabataeans|בבל, פרס, הממלכות ההלניסטיות, ואחר כך הנבטים|بابل، فارس، الممالك الهلنستية، ثم الأنباط
 Rome, then Byzantium (province of Arabia; Palaestina Tertia)|רומא, ואחר כך ביזנטיון (פרובינקיה ערביה; פלשתינה טרטיה)|روما، ثم بيزنطة (الولاية العربية؛ باليستينا تيرتيا)
@@ -306,7 +306,7 @@ The Nabataeans, then Rome and Byzantium (province of Arabia)|הנבטים, וא�
 The caliphates to the Ottomans, then Transjordan and Jordan|מן הח׳ליפויות עד העות׳מאנים, ואחר כך עבר הירדן וירדן|من دول الخلافة إلى العثمانيين، ثم شرق الأردن والأردن
 Local desert peoples|עמי המדבר המקומיים|شعوب الصحراء المحلية
 New Kingdom Egypt, with local workers|מצרים של הממלכה החדשה, עם פועלים מקומיים|مصر في الدولة الحديثة، مع عمال محليين
-Contested: an Edomite or nomadic polity, or ties to Israel and Judah|שנוי במחלוקת: ישות אדומית או נוודית, או קשרים לישראל וליהודה|موضع خلاف: كيان أدومي أو بدوي، أو صلات بإسرائيل ويهوذا
+Contested: an Edomite or nomadic polity, or ties to Israel and Judah|שנוי במחלוקת: ישות אדומית או נוודית, או קשרים לישראל וליהודה|موضع خلاف: كيان أدومي أو كيان رُحّل، أو صلات بإسرائيل ويهوذا
 Edom, Nabataeans, Rome, Byzantium, the caliphates, Mamluks, Ottomans, then the British Mandate|אדום, הנבטים, רומא, ביזנטיון, הח׳ליפויות, הממלוכים, העות׳מאנים, ואחר כך המנדט הבריטי|أدوم، الأنباط، روما، بيزنطة، دول الخلافة، المماليك، العثمانيون، ثم الانتداب البريطاني
 The Crusaders, Ayyubids, Mamluks, Ottomans, then the British Mandate|הצלבנים, האיובים, הממלוכים, העות׳מאנים, ואחר כך המנדט הבריטי|الصليبيون، الأيوبيون، المماليك، العثمانيون، ثم الانتداب البريطاني
 Jordan (the West Bank, annexed in 1950; contested)|ירדן (הגדה המערבית, שסופחה בשנת 1950; שנוי במחלוקת)|الأردن (الضفة الغربية، ضُمّت سنة 1950؛ موضع خلاف)
@@ -315,7 +315,7 @@ Israel (military government, Area C from 1995; contested)|ישראל (ממשל �
 Israel (Area C; contested)|ישראל (שטח C; שנוי במחלוקת)|إسرائيل (المنطقة ج؛ موضع خلاف)
 Herod the Great, king of Judea under Rome|הורדוס הגדול, מלך יהודה תחת רומא|هيرودس الكبير، ملك يهودا تحت حكم روما
 Archelaus, then Roman governors|ארכלאוס, ואחר כך נציבים רומים|أرخيلاوس، ثم حكام رومان
-Jewish rebels, then Rome|מורדים יהודים, ואחר כך רומא|ثوار يهود، ثم روما
+Jewish rebels, then Rome|מורדים יהודים, ואחר כך רומא|متمردون يهود، ثم روما
 Rome (province of Judaea)|רומא (פרובינקיית יהודה)|روما (ولاية يهودا)
 Shimon bar Kosiba (Bar Kokhba)|שמעון בר כוסבא (בר כוכבא)|شمعون بار كوسبا (بار كوخبا)
 The caliphates, Crusaders, Ayyubids, Mamluks, Ottomans, then the British Mandate|הח׳ליפויות, הצלבנים, האיובים, הממלוכים, העות׳מאנים, ואחר כך המנדט הבריטי|دول الخلافة، الصليبيون، الأيوبيون، المماليك، العثمانيون، ثم الانتداب البريطاني
@@ -349,7 +349,7 @@ Persia, the Hellenistic kingdoms, then the Hasmoneans|פרס, הממלכות ה�
 The Hasmoneans, Rome, then Byzantium|החשמונאים, רומא, ואחר כך ביזנטיון|الحشمونيون، روما، ثم بيزنطة
 Ayyubids, Mamluks, then the Ottoman Empire|האיובים, הממלוכים, ואחר כך האימפריה העות׳מאנית|الأيوبيون، المماليك، ثم الدولة العثمانية
 Rome (province of Arabia), then Byzantium|רומא (פרובינקיה ערביה), ואחר כך ביזנטיון|روما (الولاية العربية)، ثم بيزنطة
-The caliphates, Crusaders and Ayyubids (border lands), Mamluks, then the Ottoman Empire|הח׳ליפויות, הצלבנים והאיובים (ארצות גבול), הממלוכים, ואחר כך האימפריה העות׳מאנית|دول الخلافة، الصليبيون والأيوبيون (أراضٍ حدودية)، المماليك، ثم الدولة العثمانية
+The caliphates, Crusaders and Ayyubids (border lands), Mamluks, then the Ottoman Empire|הח׳ליפויות, הצלבנים והאיובים (אזורי גבול), הממלוכים, ואחר כך האימפריה העות׳מאנית|دول الخلافة، الصليبيون والأيوبيون (أراضٍ حدودية)، المماليك، ثم الدولة العثمانية
 Israel (military rule over the Negev Bedouin)|ישראל (ממשל צבאי על הבדואים בנגב)|إسرائيل (حكم عسكري على بدو النقب)
 Not known, then the kingdoms of Israel and Judah (border land of Benjamin)|לא ידוע, ואחר כך ממלכות ישראל ויהודה (ארץ הגבול של בנימין)|غير معروف، ثم مملكتا إسرائيل ويهوذا (أرض بنيامين الحدودية)
 The Hellenistic kingdoms, then the Hasmoneans|הממלכות ההלניסטיות, ואחר כך החשמונאים|الممالك الهلنستية، ثم الحشمونيون
@@ -361,9 +361,9 @@ Not known, then the kingdom of Israel|לא ידוע, ואחר כך ממלכת י
 Assyria (province of Megiddo), then Babylon and Persia|אשור (פחוות מגידו), ואחר כך בבל ופרס|آشور (مقاطعة مجدو)، ثم بابل وفارس
 The Hellenistic kingdoms, the Hasmoneans, Herod, then Rome and Byzantium|הממלכות ההלניסטיות, החשמונאים, הורדוס, ואחר כך רומא וביזנטיון|الممالك الهلنستية، الحشمونيون، هيرودس، ثم روما وبيزنطة
 The caliphates, then the Crusader Kingdom of Jerusalem (from 1099), then the Ayyubids|הח׳ליפויות, ואחר כך ממלכת ירושלים הצלבנית (משנת 1099), ואחר כך האיובים|دول الخلافة، ثم مملكة بيت المقدس الصليبية (منذ 1099)، ثم الأيوبيون
-The Mamluks against the Mongols|הממלוכים מול המונגולים|المماليك ضد المغول
+The Mamluks against the Mongols|הממלוכים נגד המונגולים|المماليك ضد المغول
 War|מלחמה|حرب
-Israel (north and west) and Jordan (south and east; annexed 1950, contested)|ישראל (צפון ומערב) וירדן (דרום ומזרח; סיפוח בשנת 1950, שנוי במחלוקת)|إسرائيل (الشمال والغرب) والأردن (الجنوب والشرق؛ ضمّ سنة 1950، موضع خلاف)
+Israel (north and west) and Jordan (south and east; annexed 1950, contested)|ישראל (צפון ומערב) וירדן (דרום ומזרח; סיפוח בשנת 1950, שנוי במחלוקת)|إسرائيل (الشمال والغرب) والأردن (الجنوب والشرق؛ ضُمّا سنة 1950، موضع خلاف)
 Israel; the part beyond the 1949 line under military government (contested)|ישראל; החלק שמעבר לקו 1949 תחת ממשל צבאי (שנוי במחלוקת)|إسرائيل؛ الجزء الواقع وراء خط 1949 تحت حكم عسكري (موضع خلاف)
 The Hasmoneans, Herod, then Rome|החשמונאים, הורדוס, ואחר כך רומא|الحشمونيون، هيرودس، ثم روما
 Byzantium, then the caliphates|ביזנטיון, ואחר כך הח׳ליפויות|بيزنطة، ثم دول الخلافة
@@ -383,17 +383,17 @@ The British Mandate|המנדט הבריטי|الانتداب البريطاني
 British military rule, then the British Mandate (Tulkarm subdistrict)|ממשל צבאי בריטי, ואחר כך המנדט הבריטי (נפת טול כרם)|الحكم العسكري البريطاني، ثم الانتداب البريطاني (قضاء طولكرم)
 Contested (the Iraqi army holds the area, then Jordan)|שנוי במחלוקת (הצבא העיראקי מחזיק באזור, ואחר כך ירדן)|موضع خلاف (الجيش العراقي يسيطر على المنطقة، ثم الأردن)
 Israel (western Baqa); Jordan (eastern Baqa)|ישראל (באקה המערבית); ירדן (באקה המזרחית)|إسرائيل (باقة الغربية)؛ الأردن (باقة الشرقية)
-Israel (military government over Arab areas)|ישראל (ממשל צבאי באזורים הערביים)|إسرائيل (حكم عسكري على المناطق العربية)
+Israel (military government over Arab areas)|ישראל (ממשל צבאי על האזורים הערביים)|إسرائيل (حكم عسكري على المناطق العربية)
 Israel; eastern Baqa under Jordan until 1967, then under Israeli occupation (contested), Area B from the Oslo accords|ישראל; באקה המזרחית תחת ירדן עד 1967, ואחר כך תחת כיבוש ישראלי (שנוי במחלוקת), שטח B מהסכמי אוסלו ואילך|إسرائيل؛ باقة الشرقية تحت حكم الأردن حتى 1967، ثم تحت الاحتلال الإسرائيلي (موضع خلاف)، المنطقة ب منذ اتفاقيات أوسلو
 Israel; eastern Baqa in the West Bank (Area B; contested)|ישראל; באקה המזרחית בגדה המערבית (שטח B; שנוי במחלוקת)|إسرائيل؛ باقة الشرقية في الضفة الغربية (المنطقة ب؛ موضع خلاف)
 Contested (French and Arab forces; the Allied zones)|שנוי במחלוקת (כוחות צרפתיים וערביים; אזורי בעלות הברית)|موضع خلاف (قوات فرنسية وعربية؛ مناطق الحلفاء)
 French zone until 1923, then the British Mandate|אזור צרפתי עד 1923, ואחר כך המנדט הבריטי|منطقة فرنسية حتى 1923، ثم الانتداب البريطاني
 The Ottoman Empire, then British rule|האימפריה העות׳מאנית, ואחר כך שלטון בריטי|الدولة العثمانية، ثم الحكم البريطاني
-British Mandate (Haifa district)|המנדט הבריטי (מחוז חיפה)|الانتداب البريطاني (قضاء حيفا)
+British Mandate (Haifa district)|המנדט הבריטי (מחוז חיפה)|الانتداب البريطاني (لواء حيفا)
 British Mandate, then Israel|המנדט הבריטי, ואחר כך ישראל|الانتداب البريطاني، ثم إسرائيل
 British military rule, then the British Mandate (Acre district)|ממשל צבאי בריטי, ואחר כך המנדט הבריטי (מחוז עכו)|الحكم العسكري البريطاني، ثم الانتداب البريطاني (قضاء عكا)
 Arab Liberation Army, then Israel|צבא ההצלה הערבי, ואחר כך ישראל|جيش الإنقاذ العربي، ثم إسرائيل
-Israel (military rule over Arab areas until 1966)|ישראל (ממשל צבאי באזורים הערביים עד 1966)|إسرائيل (حكم عسكري على المناطق العربية حتى 1966)
+Israel (military rule over Arab areas until 1966)|ישראל (ממשל צבאי על האזורים הערביים עד 1966)|إسرائيل (حكم عسكري على المناطق العربية حتى 1966)
 The Hasmoneans, Herod and Rome, then Byzantium and the caliphates|החשמונאים, הורדוס ורומא, ואחר כך ביזנטיון והח׳ליפויות|الحشمونيون، هيرودس وروما، ثم بيزنطة ودول الخلافة
 The Crusader Kingdom of Jerusalem, then the Ayyubids|ממלכת ירושלים הצלבנית, ואחר כך האיובים|مملكة بيت المقدس الصليبية، ثم الأيوبيون
 The Mamluks, then the Ottoman Empire|הממלוכים, ואחר כך האימפריה העות׳מאנית|المماليك، ثم الدولة العثمانية
@@ -402,7 +402,7 @@ The kingdom of Israel|ממלכת ישראל|مملكة إسرائيل
 Assyria, Babylon, then Persia|אשור, בבל, ואחר כך פרס|آشور، بابل، ثم فارس
 The Hasmoneans, then Rome and Herod|החשמונאים, ואחר כך רומא והורדוס|الحشمونيون، ثم روما وهيرودس
 Herod, then Roman governors|הורדוס, ואחר כך נציבים רומים|هيرودس، ثم حكام رومان
-Jewish rebels (Sicarii) under Eleazar ben Yair|מורדים יהודים (סיקריים) בהנהגת אלעזר בן יאיר|ثوار يهود (السيكاريون) بقيادة إلعازار بن يائير
+Jewish rebels (Sicarii) under Eleazar ben Yair|מורדים יהודים (סיקריים) בהנהגת אלעזר בן יאיר|متمردون يهود (السيكاريون) بقيادة إلعازار بن يائير
 The caliphates, Crusaders, Ayyubids, Mamluks, then the Ottoman Empire|הח׳ליפויות, הצלבנים, האיובים, הממלוכים, ואחר כך האימפריה העות׳מאנית|دول الخلافة، الصليبيون، الأيوبيون، المماليك، ثم الدولة العثمانية
 The Ottoman Empire, the British Mandate, then Israel|האימפריה העות׳מאנית, המנדט הבריטי, ואחר כך ישראל|الدولة العثمانية، الانتداب البريطاني، ثم إسرائيل
 Phoenician cities, Persia, the Hellenistic kingdoms, Rome, Byzantium, then the caliphates and the Crusaders|ערים פיניקיות, פרס, הממלכות ההלניסטיות, רומא, ביזנטיון, ואחר כך הח׳ליפויות והצלבנים|مدن فينيقية، فارس، الممالك الهلنستية، روما، بيزنطة، ثم دول الخلافة والصليبيون
@@ -424,7 +424,7 @@ The Assassins, then the Crusaders and the rulers of Damascus in turn|החשיש�
 Nur al-Din (Zengids)|נור א־דין (הזנגים)|نور الدين (الزنكيون)
 The Zengids, the Ayyubids, then the Mamluks|הזנגים, האיובים, ואחר כך הממלוכים|الزنكيون، الأيوبيون، ثم المماليك
 French Mandate Syria, then Syria|סוריה של המנדט הצרפתי, ואחר כך סוריה|سوريا في عهد الانتداب الفرنسي، ثم سوريا
-Israel (the Golan, held since 1967; Israeli law since 1981, contested)|ישראל (הגולן, בשליטתה משנת 1967; החוק הישראלי משנת 1981, שנוי במחלוקת)|إسرائيل (الجولان، تسيطر عليه منذ 1967؛ والقانون الإسرائيلي منذ 1981، موضع خلاف)
+Israel (the Golan, held since 1967; Israeli law since 1981, contested)|ישראל (הגולן, מוחזק משנת 1967; החוק הישראלי משנת 1981, שנוי במחלוקת)|إسرائيل (الجولان، تحت السيطرة الإسرائيلية منذ 1967؛ والقانون الإسرائيلي منذ 1981، موضع خلاف)
 The British Mandate (war)|המנדט הבריטי (מלחמה)|الانتداب البريطاني (حرب)
 War; then Jordan|מלחמה; ואחר כך ירדן|حرب؛ ثم الأردن
 Philistine and Canaanite powers, then Israel and Judah, then Assyria|כוחות פלשתיים וכנעניים, ואחר כך ישראל ויהודה, ואחר כך אשור|قوى فلستية وكنعانية، ثم إسرائيل ويهوذا، ثم آشور
@@ -435,14 +435,14 @@ Byzantium, the caliphates, the Crusaders, the Mamluks, the Ottoman Empire, then 
 The Hasmoneans, Herod Antipas, then Rome|החשמונאים, הורדוס אנטיפס, ואחר כך רומא|الحشمونيون، هيرودس أنتيباس، ثم روما
 The Crusaders, Ayyubids, Mamluks, then the Ottoman Empire|הצלבנים, האיובים, הממלוכים, ואחר כך האימפריה העות׳מאנית|الصليبيون، الأيوبيون، المماليك، ثم الدولة العثمانية
 The Hasmoneans, then Rome and Byzantium|החשמונאים, ואחר כך רומא וביזנטיון|الحشمونيون، ثم روما وبيزنطة
-The caliphates, the Crusaders (Le Grand Gérin), the Ayyubids, then the Mamluks|הח׳ליפויות, הצלבנים (לה גראן ז׳רן), האיובים, ואחר כך הממלוכים|دول الخلافة، الصليبيون (لو غران جيران)، الأيوبيون، ثم المماليك
+The caliphates, the Crusaders (Le Grand Gérin), the Ayyubids, then the Mamluks|הח׳ליפויות, הצלבנים (לה גראן ז׳רן), האיובים, ואחר כך הממלוכים|دول الخلافة، الصليبيون (لو غران جيرين)، الأيوبيون، ثم المماليك
 The British Mandate, then the Iraqi army, then Jordan|המנדט הבריטי, ואחר כך הצבא העיראקי, ואחר כך ירדן|الانتداب البريطاني، ثم الجيش العراقي، ثم الأردن
 Jordan, then Israel (from 1967, military government; contested), then the Palestinian Authority (from 1995)|ירדן, ואחר כך ישראל (משנת 1967, ממשל צבאי; שנוי במחלוקת), ואחר כך הרשות הפלסטינית (משנת 1995)|الأردن، ثم إسرائيل (منذ 1967، حكم عسكري؛ موضع خلاف)، ثم السلطة الفلسطينية (منذ 1995)
 Israel and the Palestinian Authority (contested)|ישראל והרשות הפלסטינית (שנוי במחלוקת)|إسرائيل والسلطة الفلسطينية (موضع خلاف)
 The Palestinian Authority, with Israeli raids (contested)|הרשות הפלסטינית, עם פשיטות ישראליות (שנוי במחלוקת)|السلطة الفلسطينية، مع مداهمات إسرائيلية (موضع خلاف)
 Canaanite city-states; Egypt's empire|ערי מדינה כנעניות; האימפריה המצרית|دول مدن كنعانية؛ الإمبراطورية المصرية
 Local kingdoms, Assyria, Babylon, then Persia|ממלכות מקומיות, אשור, בבל, ואחר כך פרס|ممالك محلية، آشور، بابل، ثم فارس
-The Hasmoneans (Alexander Jannaeus)|החשמונאים (אלכסנדר ינאי)|الحشمونيون (ألكسندر يناي)
+The Hasmoneans (Alexander Jannaeus)|החשמונאים (אלכסנדר ינאי)|الحشمونيون (الإسكندر ينّاي)
 Rome (from 63 BCE; the Decapolis)|רומא (משנת 63 לפנה״ס; הדקפוליס)|روما (منذ 63 ق.م؛ الديكابوليس)
 The Abbasids, Fatimids, Ayyubids, Mamluks, then the Ottoman Empire|העבאסים, הפאטימים, האיובים, הממלוכים, ואחר כך האימפריה העות׳מאנית|العباسيون، الفاطميون، الأيوبيون، المماليك، ثم الدولة العثمانية
 The Emirate of Transjordan, then Jordan|אמירות עבר הירדן, ואחר כך ירדן|إمارة شرق الأردن، ثم الأردن

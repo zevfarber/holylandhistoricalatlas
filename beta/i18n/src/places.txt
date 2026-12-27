@@ -3,19 +3,19 @@
 Tel Akko (old mound)|תל עכו (התל הישן)|تل عكا (التل القديم)
 Sea Gate|שער הים|باب البحر
 Anchorage (river mouth)|מעגן (שפך הנהר)|مرسى (مصب النهر)
-Akē, then Ptolemais|אקה, ואחר כך פטולמאיס|أكّه، ثم بطلمية
-Ptolemais (Roman colony)|פטולמאיס (קולוניה רומית)|بطلمية (مستعمرة رومانية)
+Akē, then Ptolemais|אקה, ואחר כך פטולמאיס|أكّي، ثم بطوليمايس
+Ptolemais (Roman colony)|פטולמאיס (קולוניה רומית)|بطوليمايس (مستعمرة رومانية)
 Ruined city|עיר חרבה|مدينة خربة
 ʿAkkā (walled city)|עכא (עיר מוקפת חומה)|عكّا (مدينة مسوّرة)
 Acre (old city)|עכו (העיר העתיקה)|عكا (البلدة القديمة)
 Old City of Akko|העיר העתיקה של עכו|البلدة القديمة في عكا
 Harbour|נמל|الميناء
 Hospitaller compound|מתחם ההוספיטלרים|مجمّع فرسان الإسبتارية
-Hospitaller ruins|חורבות ההוספיטלרים|أطلال مجمّع الإسبتارية
+Hospitaller ruins|חורבות ההוספיטלרים|أطلال فرسان الإسبتارية
 Citadel|מצודה|القلعة
 Citadel and Knights' Halls|המצודה ואולמות האבירים|القلعة وقاعات الفرسان
 Templar fortress|מבצר הטמפלרים|حصن فرسان الهيكل
-Templar fortress (lost)|מבצר הטמפלרים (אבד)|حصن فرسان الهيكل (فُقد)
+Templar fortress (lost)|מבצר הטמפלרים (לא שרד)|حصن فرسان الهيكل (لم يبقَ)
 Montmusard|מונמוזאר|مونموزار
 Al-Jazzar Mosque|מסגד אל־ג׳זאר|جامع الجزار
 Khan al-ʿUmdan|ח׳אן אל־עומדאן|خان العمدان
@@ -41,11 +41,11 @@ Rachel's Tomb (by tradition)|קבר רחל (לפי המסורת)|قبر راحي
 Rachel's Tomb|קבר רחל|قبر راحيل
 Rachel's Tomb / Bilāl ibn Rabāḥ Mosque|קבר רחל / מסגד בלאל אבן רבאח|قبر راحيل / مسجد بلال بن رباح
 # jaffa
-Jaffa hill (name unknown)|גבעת יפו (השם אינו ידוע)|تل يافا (الاسم غير معروف)
+Jaffa hill (name unknown)|גבעת יפו (השם אינו ידוע)|تلة يافا (الاسم غير معروف)
 Joppa (Yafo)|יופה (יפו)|يوبا (يافو)
 Ioppē|יופה (ביוונית)|يوبّي
-Ioppē (Joppa)|יופה (ביוונית, יופה)|يوبّي (يوبا)
-Jaffa (Japhe)|יפו (יפה)|يافا (يافي)
+Ioppē (Joppa)|יופה (השם היווני)|يوبّي (يوبا)
+Jaffa (Japhe)|יפו (Japhe)|يافا (Japhe)
 Jaffa (old city)|יפו (העיר העתיקה)|يافا (البلدة القديمة)
 Old Jaffa|יפו העתיקה|يافا القديمة
 The harbour|הנמל|الميناء
@@ -63,9 +63,9 @@ Shechem (taken)|שכם (נכבשה)|شكيم (استُولي عليها)
 Shechem (ruin)|שכם (חורבה)|شكيم (خربة)
 Tell Balata (ancient Shechem)|תל בלאטה (שכם הקדומה)|تل بلاطة (شكيم القديمة)
 Flavia Neapolis|פלביה ניאפוליס|فلافيا نيابوليس
-Naples (Nablus)|נאפל (נאבלוס)|نابل (نابلس)
-Nablus (old city)|נאבלוס (העיר העתיקה)|نابلس (البلدة القديمة)
-Samaritan sanctuary on Gerizim|מקום הפולחן השומרוני בהר גריזים|المقدس السامري على جبل جرزيم
+Naples (Nablus)|נאפל (שכם)|نابل (نابلس)
+Nablus (old city)|שכם (העיר העתיקה)|نابلس (البلدة القديمة)
+Samaritan sanctuary on Gerizim|מקום הפולחן השומרוני בהר גריזים|المزار السامري على جبل جرزيم
 Samaritan temple on Gerizim|המקדש השומרוני בהר גריזים|المعبد السامري على جبل جرزيم
 Mount Gerizim (temple destroyed)|הר גריזים (המקדש חרב)|جبل جرزيم (المعبد مدمَّر)
 Mount Gerizim: church of Mary|הר גריזים: כנסיית מרים|جبل جرزيم: كنيسة مريم
@@ -79,27 +79,27 @@ Joseph's Tomb|קבר יוסף|قبر يوسف
 Joseph's Tomb / Qabr Yūsuf|קבר יוסף / קבר יוסוף (בערבית)|قبر يوسف
 # hebron
 Tel Rumeida|תל רומיידה|تل الرميدة
-Hebron (Kiriath-arba)|חברון (קריית ארבע)|الخليل (قريات أربع)
-Hebron (on the hill)|חברון (על הגבעה)|الخليل (على التل)
-Enclosure over the Cave of Machpelah|המתחם שמעל מערת המכפלה|السور حول مغارة المكفيلة
+Hebron (Kiriath-arba)|חברון (קריית ארבע)|حبرون (قرية أربع)
+Hebron (on the hill)|חברון (על הגבעה)|حبرون (على التلة)
+Enclosure over the Cave of Machpelah|המתחם שמעל מערת המכפלה|البناء المسوّر فوق مغارة المكفيلة
 Tombs of the patriarchs|קברי האבות|قبور الآباء
-Mosque of Abraham (al-Ḥaram al-Ibrāhīmī)|מסגד אברהם (אל־חרם אל־אבראהימי)|المسجد الإبراهيمي (الحرم الإبراهيمي)
+Mosque of Abraham (al-Ḥaram al-Ibrāhīmī)|מסגד אברהם (אל־חרם אל־אבראהימי)|مسجد إبراهيم (الحرم الإبراهيمي)
 Church of Saint Abraham|כנסיית אברהם הקדוש|كنيسة القديس إبراهيم
 al-Ḥaram al-Ibrāhīmī|אל־חרם אל־אבראהימי|الحرم الإبراهيمي
-Ibrāhīmī Mosque / Cave of the Patriarchs|מסגד אבראהימי / מערת המכפלה|المسجد الإبراهيمي / مغارة الآباء
+Ibrāhīmī Mosque / Cave of the Patriarchs|המסגד האבראהימי / מערת המכפלה|المسجد الإبراهيمي / مغارة المكفيلة
 Mamre (Ramat al-Khalil)|ממרא (רמת אל־ח׳ליל)|ممرا (رامة الخليل)
 Mamre: Constantine's basilica|ממרא: הבזיליקה של קונסטנטינוס|ممرا: بازيليكا قسطنطين
 Ramat al-Khalil (ruin)|רמת אל־ח׳ליל (חורבה)|رامة الخليل (خربة)
 Ḥabrā / al-Khalīl|חברא / אל־ח׳ליל|حبرى / الخليل
-Saint Abraham (Hebron)|סן אברהם (חברון)|القديس إبراهيم (الخليل)
+Saint Abraham (Hebron)|סן אברהם (חברון)|سان أبراهام (الخليل)
 Hebron (al-Khalīl)|חברון (אל־ח׳ליל)|الخليل
 Hebron (al-Khalīl), old city|חברון (אל־ח׳ליל), העיר העתיקה|الخليل، البلدة القديمة
-Hebron (al-Khalīl), old city (H2)|חברון (אל־ח׳ליל), העיר העתיקה (H2)|الخليل، البلدة القديمة (خ2)
+Hebron (al-Khalīl), old city (H2)|חברון (אל־ח׳ליל), העיר העתיקה (H2)|الخليل، البلدة القديمة (H2)
 # tiberias
 Hammath (Ammathous)|חמת (אמתוס)|حمّة (أماثوس)
 Hammat (hot springs)|חמת (מעיינות חמים)|حمّة (ينابيع حارة)
 Hammat Tiberias: synagogue|חמת טבריה: בית כנסת|حمّة طبرية: كنيس
-Hot springs of Tiberias|חמי טבריה|حمّامات طبرية
+Hot springs of Tiberias|חמי טבריה|ينابيع طبرية الحارة
 Hamat Tiberias|חמת טבריה|حمّة طبرية
 Tiberias (Roman city)|טבריה (עיר רומית)|طبرية (مدينة رومانية)
 Ṭabariyya (southern city)|טבריא (בערבית, העיר הדרומית)|طبرية (المدينة الجنوبية)
@@ -109,10 +109,10 @@ Tiberias (crusader town)|טבריה (עיר צלבנית)|طبرية (بلدة �
 Ṭabariyya / Tveria|טבריא (בערבית) / טבריה|طبرية / تفيريا
 Tiberias (Tverya)|טבריה|طبرية (تفيريا)
 # jerusalem
-Jerusalem (Rušalimum)|ירושלים (רושלימום)|أورشليم (روشليموم)
+Jerusalem (Rušalimum)|ירושלים (רושלימום)|أورشليم، القدس (روشليموم)
 Jerusalem (City of David)|ירושלים (עיר דוד)|أورشليم (مدينة داود)
-Jerusalem (Yehud)|ירושלים (יהוד)|أورشليم (مقاطعة يِهود)
-Jerusalem: the lower city|ירושלים: העיר התחתונה|أورشليم (القدس): المدينة السفلى
+Jerusalem (Yehud)|ירושלים (יהוד)|أورشليم (يِهود)
+Jerusalem: the lower city|ירושלים: העיר התחתונה|أورشليم: المدينة السفلى
 The lower city|העיר התחתונה|المدينة السفلى
 Silwan / the City of David ridge|סילוואן / רכס עיר דוד|سلوان / مرتفع مدينة داود
 Silwan / City of David (contested)|סילוואן / עיר דוד (שנוי במחלוקת)|سلوان / مدينة داود (موضع خلاف)
@@ -137,8 +137,8 @@ The Old City (contested)|העיר העתיקה (שנוי במחלוקת)|الب�
 # megiddo
 Megiddo (Early Bronze town)|מגידו (עיר מתקופת הברונזה הקדומה)|مجدو (بلدة من العصر البرونزي المبكر)
 Megiddo (Magidda)|מגידו (מגידה)|مجدو (مجيدّا)
-Megiddo (last settlement)|מגידו (היישוב האחרון)|مجدو (آخر سكن)
-Tel Megiddo (ruin)|תל מגידו (חורבה)|تل المتسلم (تل مجدو، خربة)
+Megiddo (last settlement)|מגידו (היישוב האחרון)|مجدو (آخر استيطان)
+Tel Megiddo (ruin)|תל מגידו (חורבה)|تل مجدو (خربة)
 Tell el-Mutesellim (ruin of Megiddo)|תל אל־מותסלים (חורבת מגידו)|تل المتسلم (خربة مجدو)
 Kefar Othnai: Christian prayer hall|כפר עותנאי: אולם תפילה נוצרי|كفر عوتناي: قاعة صلاة مسيحية
 Kefar Othnai (site)|כפר עותנאי (האתר)|كفر عوتناي (الموقع)
@@ -146,10 +146,10 @@ Legio: Roman legionary camp|לגיו: מחנה הלגיון הרומי|ليجي�
 Legio camp (ruin)|מחנה לגיו (חורבה)|معسكر ليجيو (خربة)
 Legio (al-Lajjūn)|לגיו (אל־לג׳ון)|ليجيو (اللجون)
 al-Lajjūn (depopulated)|אל־לג׳ון (התרוקן מתושביו)|اللجون (أُفرغت من أهلها)
-al-Lajjūn (site) / kibbutz Megiddo nearby|אל־לג׳ון (האתר) / הקיבוץ מגידו בסמוך|اللجون (الموقع) / كيبوتس مجدو قربها
+al-Lajjūn (site) / kibbutz Megiddo nearby|אל־לג׳ון (האתר) / קיבוץ מגידו בסמוך|اللجون (الموقع) / كيبوتس مجدو قربها
 # kiryat-shmona
 al-Khāliṣa (Khalsah)|אל־ח׳אלצה (ח׳לסה)|الخالصة (خلصة)
-al-Khāliṣa (Halsa)|אל־ח׳אלצה (ח׳אלסה)|الخالصة (خالصة)
+al-Khāliṣa (Halsa)|אל־ח׳אלצה (חאלסה)|الخالصة (Halsa)
 Site of al-Khāliṣa|אתר אל־ח׳אלצה|موقع الخالصة
 Mosque of al-Khāliṣa|מסגד אל־ח׳אלצה|جامع الخالصة
 Mosque of al-Khāliṣa (abandoned)|מסגד אל־ח׳אלצה (נטוש)|جامع الخالصة (مهجور)
@@ -157,7 +157,7 @@ Mosque of al-Khāliṣa (museum)|מסגד אל־ח׳אלצה (מוזאון)|جا
 Halsa police station|תחנת המשטרה חאלסה|مركز شرطة الخالصة
 Kiryat Shmona police station|תחנת המשטרה קריית שמונה|مركز شرطة كريات شمونة
 # beersheba
-Bir Abu Matar and Bir Safadi (Copper Age villages)|ביר אבו מטר וביר ספדי (כפרים מתקופת הנחושת)|بير أبو مطر وبير الصفدي (قرى من العصر النحاسي)
+Bir Abu Matar and Bir Safadi (Copper Age villages)|ביר אבו מטר וביר ספדי (כפרים מתקופת הנחושת)|بئر أبو مطر وبئر الصفدي (قريتان من العصر النحاسي)
 Beersheba (Tel Beer Sheva)|באר שבע (תל באר שבע)|بئر السبع (تل بئر السبع)
 Tel Beer Sheva (forts)|תל באר שבע (מצודות)|تل بئر السبع (حصون)
 Tel Beer Sheva (Roman fort)|תל באר שבע (מצודה רומית)|تل بئر السبع (حصن روماني)
@@ -175,7 +175,7 @@ Great Mosque of Bir al-Sabʿ|המסגד הגדול של ביר א־סבע|الج
 The Great Mosque (museum)|המסגד הגדול (מוזאון)|الجامع الكبير (متحف)
 # beth-shean
 Beth-shean (the mound)|בית שאן (התל)|بيت شان (التل)
-Beth-shean (Egyptian garrison town)|בית שאן (עיר חיל מצב מצרית)|بيت شان (بلدة حامية مصرية)
+Beth-shean (Egyptian garrison town)|בית שאן (עיר של חיל מצב מצרי)|بيت شان (بلدة حامية مصرية)
 Tel Beth-shean (almost empty)|תל בית שאן (כמעט ריק)|تل بيت شان (شبه خالٍ)
 Scythopolis: temple on the mound|סקיתופוליס: מקדש על התל|سكيثوبوليس: معبد على التل
 Acropolis of Scythopolis|האקרופוליס של סקיתופוליס|أكروبوليس سكيثوبوليس
@@ -195,9 +195,9 @@ Baysān / Beit She'an (surrendered 12 May 1948)|ביסאן / בית שאן (נכ
 Arad (Early Bronze city)|ערד (עיר מתקופת הברונזה הקדומה)|عراد (مدينة من العصر البرونزي المبكر)
 Tel Arad, lower city (ruin)|תל ערד, העיר התחתונה (חורבה)|تل عراد، المدينة السفلى (خربة)
 Tel Arad, lower city (national park)|תל ערד, העיר התחתונה (גן לאומי)|تل عراد، المدينة السفلى (متنزه وطني)
-The hill (empty)|הגבעה (ריקה)|التل (خالٍ)
+The hill (empty)|הגבעה (ריקה)|التلة (خالية)
 Arad fortress (Judah)|מצודת ערד (יהודה)|حصن عراد (يهوذا)
-Arad (Persian, Hellenistic and Roman forts)|ערד (מצודות מן התקופות הפרסית, ההלניסטית והרומית)|عراد (حصون من العصور الفارسي والهلنستي والروماني)
+Arad (Persian, Hellenistic and Roman forts)|ערד (מצודות מן התקופות הפרסית, ההלניסטית והרומית)|عراد (حصون من العصور الفارسية والهلنستية والرومانية)
 Tel Arad (ruin)|תל ערד (חורבה)|تل عراد (خربة)
 Arad (Early Islamic fort)|ערד (מצודה מראשית התקופה המוסלמית)|عراد (حصن من العهد الإسلامي المبكر)
 Tel Arad fortress (national park)|מצודת תל ערד (גן לאומי)|حصن تل عراد (متنزه وطني)
@@ -205,13 +205,13 @@ Tel Arad area (Bedouin moved here)|אזור תל ערד (בדואים הועבר
 Tel Arad (unrecognised Bedouin village)|תל ערד (כפר בדואי לא מוכר)|تل عراد (قرية بدوية غير معترف بها)
 # ashkelon
 Ashkelon (Canaanite city)|אשקלון (עיר כנענית)|عسقلان (مدينة كنعانية)
-Ashkelon (Canaanite city under Egypt)|אשקלון (עיר כנענית תחת מצרים)|عسقلان (مدينة كنعانية تحت حكم مصر)
+Ashkelon (Canaanite city under Egypt)|אשקלון (עיר כנענית תחת שלטון מצרים)|عسقلان (مدينة كنعانية تحت حكم مصر)
 Ashkelon (Philistine city)|אשקלון (עיר פלשתית)|عسقلان (مدينة فلستية)
 Ashkelon (Phoenician harbour town)|אשקלון (עיר נמל פיניקית)|عسقلان (بلدة مرفئية فينيقية)
 Askalon (Greek and Roman city)|אסקלון (עיר יוונית ורומית)|أسكالون (مدينة يونانية ورومانية)
 Askalon (Byzantine city)|אסקלון (עיר ביזנטית)|أسكالون (مدينة بيزنطية)
 ʿAsqalān (walled frontier fortress)|עסקלאן (מבצר גבול מוקף חומה)|عسقلان (حصن حدودي مسوّر)
-Ascalon (Crusader and Ayyubid)|אשקלון (צלבנית ואיובית)|عسقلان (صليبية وأيوبية)
+Ascalon (Crusader and Ayyubid)|אסקלון (צלבנית ואיובית)|أسكالون / عسقلان (صليبية وأيوبية)
 ʿAsqalān (ruins)|עסקלאן (חורבות)|عسقلان (أطلال)
 Tel Ashkelon (national park)|תל אשקלון (גן לאומי)|تل عسقلان (متنزه وطني)
 al-Jūra (village)|אל־ג׳ורה (כפר)|الجورة (قرية)
@@ -743,7 +743,7 @@ Castle of Roger the Lombard|מבצרו של רוג׳ר הלומברדי|قلعة
 Umm Khalid (1947–48)|אום ח׳אלד (1947–48)|أم خالد (1947–48)
 Site of Umm Khalid|אתר אום ח׳אלד|موقع أم خالد
 # rishon
-Rishon LeZion (old colony)|ראשון לציון (המושבה הישנה)|ريشون لتسيون (المستعمرة القديمة)
+Rishon LeZion (old colony)|ראשון לציון (המושבה הישנה)|ريشون لتسيون (الموشافا القديمة)
 # deir-yassin
 Deir Yassin (1948)|דיר יאסין (1948)|دير ياسين (1948)
 Kfar Shaul (former Deir Yassin)|כפר שאול (דיר יאסין לשעבר)|كفار شاؤول (دير ياسين سابقًا)
@@ -777,8 +777,8 @@ Shilo (settlement)|שילה (התנחלות)|شيلو (مستوطنة)
 Emmaus–Nicopolis ruins (Canada Park)|חורבות אמאוס–ניקופוליס (פארק קנדה)|أطلال إماوس–نيكوبوليس (متنزه كندا)
 # banias
 Banias (ruins and spring)|בניאס (חורבות ומעיין)|بانياس (أطلال ونبع)
-Qalʿat al-Subayba (Nimrod's Fortress)|קלעת א־סוביבה (מבצר נמרוד)|قلعة الصبيبة (قلعة الصبيبة (نمرود))
-Nimrod's Fortress (ruins)|מבצר נמרוד (חורבות)|قلعة الصبيبة (نمرود، أطلال)
+Qalʿat al-Subayba (Nimrod's Fortress)|קלעת א־סוביבה (מבצר נמרוד)|قلعة الصبيبة (قلعة نمرود)
+Nimrod's Fortress (ruins)|מבצר נמרוד (חורבות)|قلعة نمرود (أطلال)
 # kfar-etzion
 Migdal Eder (abandoned)|מגדל עדר (נטוש)|مجدال عيدر (مهجورة)
 Kfar Etzion (abandoned)|כפר עציון (נטוש)|كفار عتصيون (مهجورة)
@@ -808,7 +808,7 @@ Tell Dhiban|תל ד׳יבאן|تل ذيبان
 Dhiban (town)|ד׳יבאן (עיר)|ذيبان (بلدة)
 # dan
 Laish / Dan|ליש / דן|لايش / دان
-Tel Dan (Tell el-Qadi)|תל דן (תל אל־קאדי)|تل القاضي (تل دان، تل القاضي)
+Tel Dan (Tell el-Qadi)|תל דן (תל אל־קאדי)|تل دان (تل القاضي)
 Kibbutz Dan|הקיבוץ דן|كيبوتس دان
 # shivta
 Shivta (ruins)|שבטה (חורבות)|سبيطة (شفطا، أطلال)
