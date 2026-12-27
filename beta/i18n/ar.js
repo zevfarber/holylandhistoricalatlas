@@ -4988,6 +4988,8 @@ window.I18N_DATA = {"t":{"HolyLand Historical Atlas":"الأطلس التاري�
 "Beit Sheʿarim":"بيت شعاريم",
 "Belvoir":"بلفوار",
 "Kokhav ha-Yarden":"كوخاف هياردين",
+"Arabic":"العربية",
+"modern Hebrew":"العبرية الحديثة",
 "Click a blue dot for its anchor, the source itself.":"انقروا على نقطة زرقاء لرؤية مرتكزها، أي المصدر نفسه.",
 "Has an anchor":"يوجد مرتكز",
 "Anchor still to come":"المرتكز سيُضاف لاحقًا",

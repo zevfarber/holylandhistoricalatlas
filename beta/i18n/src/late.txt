@@ -427,3 +427,5 @@ The church of St Mary (OpenStreetMap node 10726594468) and the ruined village. P
 Beit Sheʿarim|בית שערים|بيت شعاريم
 Belvoir|בלוואר|بلفوار
 Kokhav ha-Yarden|כוכב הירדן|كوخاف هياردين
+Arabic|ערבית|العربية
+modern Hebrew|עברית מודרנית|العبرية الحديثة

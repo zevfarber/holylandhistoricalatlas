@@ -4988,6 +4988,8 @@ window.I18N_DATA = {"t":{"HolyLand Historical Atlas":"האטלס ההיסטור�
 "Beit Sheʿarim":"בית שערים",
 "Belvoir":"בלוואר",
 "Kokhav ha-Yarden":"כוכב הירדן",
+"Arabic":"ערבית",
+"modern Hebrew":"עברית מודרנית",
 "Click a blue dot for its anchor, the source itself.":"לחצו על נקודה כחולה כדי לראות את העוגן שלה, המקור עצמו.",
 "Has an anchor":"יש עוגן",
 "Anchor still to come":"העוגן יתווסף בהמשך",
