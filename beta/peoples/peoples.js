@@ -972,7 +972,7 @@ window.PEOPLES = [
   todo:["Where the soldiers came from: the legions' recruitment, from inscriptions.","Caesarea as a colony under Vespasian (Pliny 5.69): quote the Latin.","The edict of 212 (Papyrus Giessen 40): quote it.","Latin inscriptions of the land as evidence of who used Latin, and until when.","Other colonies and camps (Neapolis, Sebaste, Bostra, Aila) by date.","The Greek of Josephus on Emmaus; which Emmaus is meant is debated."] },
 
 /* ======================================================================= */
-{ id:"arabs", name:"Arabs", era:"Iron Age → today", color:"#3a7d44",
+{ id:"arabs", name:"Arabs", era:"Iron Age → today", color:"#3a7d44", splits:[{id:"arab-tribes",y:636},{id:"ahmadiyya",y:1928}], splitNote:"Groups within the Arabs that have lines of their own on this page. They remain part of the Arabs; the curves only mark roughly where each line begins. Bedouin, Druze, Ghawarna and others also have their own lines.",
   lede:"People called Arabs appear at the edges of the land from the Iron Age: in the desert, along the trade roads, and as neighbours of Judah in Nehemiah's day. After the conquest of the 630s the land's rulers are Arabs, and over the following centuries Arabic becomes the speech of most of its people. This is a first frame. When “Palestinian” became a name of their own is laid out under the second question, from the documents found so far.",
   domain:[-900, 2030],
   presence:[[-860,0],[-720,0.15],[-430,0.25],[-100,0.28],[600,0.3],[640,0.5],[900,0.75],[1300,0.95],[1900,1],[2026,1]],
@@ -1023,6 +1023,77 @@ window.PEOPLES = [
   ],
   related:[{href:"#nabataeans", t:"Nabataeans"},{href:"../merged/#conq634", t:"634 on the main map"},{href:"../merged/#dep1948a", t:"1948 on the main map"},{href:"../merged/#dep1967", t:"1967 on the main map"}],
   todo:["Own names: the rebels' letters of 1834; Filasṭīn, 1914 and 3 September 1921; the scholars' own pages (Kimmerling and Migdal, Morris, Khalidi, Gerber) to quote each in their words.","The earliest Assyrian mention of an Arab (Shalmaneser III's Kurkh inscription): quote from the edition.","Arab tribes settled in the land at and after the conquest: names, places, sources.","How the land's people came to speak Arabic, and how many became Muslim, by century: dated evidence, each scholar's view in their own words.","Census rows for 1922 and 1931, as printed.","Maps for the Middle Ages, Ottoman times and today.","Bedouin tribes, and other groups within the Arab umbrella, as their own lines."] },
+
+/* ======================================================================= */
+{ id:"arab-tribes", name:"Arab tribes of the conquest", era:"630s → 1000s", color:"#5d9a5f", short:"Conquest tribes", from:{id:"arabs", y:636, within:true},
+  lede:"The named Arab tribes that the early Muslim geographers find settled in the districts of the land: Lakhm, Judhām, ʿĀmila, Kinda, Qays, Kināna, the Ashʿarīs of Tiberias. Some had lived on the edge of the land before Islam, as allies of Byzantium; others came with the armies of the 630s. The geographers describe them living among a mixed population of Arabs and non-Arabs, with Samaritans named beside them. Over the centuries the tribal names fade from the towns as Arabic becomes the speech of the whole country.",
+  domain:[400, 1300],
+  presence:[[500,0.1],[630,0.2],[640,0.55],[720,0.8],[891,0.8],[1000,0.5],[1100,0.2],[1250,0]],
+  phases:[{from:636, to:750, label:"Settled in the districts"},{from:750, to:1100, label:"The names fade"}],
+  ending:{ type:"merged", label:"Became part of the Arabic-speaking population of the land" },
+  q:{
+    came:{ status:"thin", text:"In two ways. Lakhm, Judhām and ʿĀmila are known from the Byzantine frontier before Islam; that earlier presence is the scholars' account, still to anchor. Others came with the conquest of 634–640 and were settled in the two military districts, Filasṭīn and al-Urdunn. The firm evidence here is a description written about 891, two and a half centuries later: it shows who lived where in the writer's own day, not who arrived when." },
+    names:{
+      own:{ status:"anchor", text:"Each by its tribe. A geographer of about 891 lists them district by district.",
+        anchors:[
+          { orig:"وأهل جند فلسطين أخلاط من العرب والعجم ومن لخم وجذام وعاملة وكندة وقيس وكنانة.", trans:"“The people of Jund Filasṭīn are a mixture of Arabs and non-Arabs, and of Lakhm, Judhām, ʿĀmila, Kinda, Qays and Kināna.”", where:"al-Yaʿqūbī (c. 891), Kitāb al-Buldān, Beirut ed. (Dār al-Kutub al-ʿIlmiyya, 1422 AH), p. 166; in de Goeje's edition, p. 329", check:"read in the digital text of the Beirut edition (OpenITI), not yet compared with de Goeje's page" }
+        ] },
+      others:[
+        { n:"Arabs", orig:"العرب", by:"the same geographer, as a group beside the non-Arabs (ʿajam) and the Samaritans", status:"anchor", see:"the anchors under “Where did they live?”" }
+      ] },
+    where:{ status:"anchor", text:"By al-Yaʿqūbī's account, about 891: Judhām at Bayt Jibrīn and at al-ʿArīsh; Ashʿarīs holding Tiberias; ʿĀmila in “the mountain of Galilee”; Qays, most of them Banū Murra, in the Golan around Bāniyās. The towns are mixed: Ramla has Arabs and non-Arabs, with Samaritans as its protected people; Nablus has Arabs, non-Arabs and Samaritans; Yavneh's people are Samaritans. The map marks only the places he names; the tribes he lists for Filasṭīn as a whole (Lakhm, Kinda, Kināna) have no place given.",
+      anchors:[
+        { orig:"وكورة بيت جبرين وهي مدينة قديمة وأهلها قوم من جذام", trans:"“And the district of Bayt Jibrīn, which is an ancient city, and its people are a group of Judhām.”", where:"al-Yaʿqūbī, Kitāb al-Buldān, Beirut ed., p. 166" },
+        { orig:"وأهل مدينة طبرية قوم من الأشعريين هم الغالبون عليها.", trans:"“The people of the city of Tiberias are a group of the Ashʿarīs; they are the dominant ones there.”", where:"al-Yaʿqūbī, Kitāb al-Buldān, Beirut ed., p. 164" },
+        { orig:"وأهل المدينة أخلاط من الناس من العرب والعجم وذمتها سامرة.", trans:"Of Ramla: “The people of the city are a mixture, of Arabs and non-Arabs, and its protected people (dhimma) are Samaritans.”", where:"al-Yaʿqūbī, Kitāb al-Buldān, Beirut ed., p. 165" },
+        { orig:"وجبل الجليل وأهلها قوم من عاملة", trans:"“And the mountain of Galilee, whose people are a group of ʿĀmila.” He lists it under the district of Damascus.", where:"al-Yaʿqūbī, Kitāb al-Buldān, Beirut ed., p. 163" },
+        { orig:"والجولان ومدينتها بانياس وأهلها قوم من قيس أكثرهم بنو مرة وبها نفر من أهل اليمن", trans:"“And the Golan, whose city is Bāniyās; its people are a group of Qays, most of them Banū Murra, and there are some people of Yemen there.”", where:"al-Yaʿqūbī, Kitāb al-Buldān, Beirut ed., p. 163" },
+        { orig:"ويسكن العريش قوم من جذام وغيرهم", trans:"“Al-ʿArīsh is inhabited by a group of Judhām and others.”", where:"al-Yaʿqūbī, Kitāb al-Buldān, Beirut ed., p. 167" }
+      ] },
+    population:[
+      { y:891, label:"Any year", value:"No numbers", status:"none", how:"The geographers give tribes and places, not counts. The army registers of the districts are a possible source, still to gather.", source:"" }
+    ],
+    ending:{ status:"consensus", text:"No expulsion and no date. The tribal names thin out of the sources for the towns over the following centuries, while Arabic and Islam spread through the population that was already here. How much of the later Arabic-speaking population descends from these tribes and how much from the people they settled among is a question the sources cannot settle; al-Yaʿqūbī's own picture, in 891, is of a mixed country. Families and villages claiming descent from these tribes are known into modern times; those claims are still to gather.", anchors:[], views:[] }
+  },
+  events:[
+    { y:636, label:"The conquest", kind:"arrive", map:"conq636", status:"anchor", text:"The Arab armies take the land, 634–640. The sources are on the main map." },
+    { y:891, label:"al-Yaʿqūbī's description", kind:"event", map:"junds", status:"anchor", text:"The geographer lists the people of each district of Filasṭīn and al-Urdunn by tribe." }
+  ],
+  places:[
+    { label:"c. 891", y:891, status:"anchor", note:"Only the places al-Yaʿqūbī names, each with the tribe he gives. He names no place for Lakhm, Kinda or Kināna.",
+      areas:[], towns:[["Tiberias: Ashʿarīs",[35.53,32.79]],["Bayt Jibrīn: Judhām",[34.9,31.61]],["al-ʿArīsh: Judhām",[33.8,31.13]],["Mountain of Galilee: ʿĀmila",[35.35,33.05]],["Bāniyās: Qays",[35.69,33.25]],["Ramla: mixed",[34.87,31.93]]] }
+  ],
+  related:[{href:"#arabs", t:"Arabs"},{href:"../merged/#junds", t:"The districts on the map"},{href:"#bedouin", t:"Bedouin"},{href:"#samaritans", t:"Samaritans"}],
+  todo:["Lakhm, Judhām and ʿĀmila before Islam, from Byzantine-period sources; the Ghassanids, who have a line of their own to come.","The settlement of the armies: al-Balādhurī and the other conquest histories, read as later accounts.","Other geographers: Ibn al-Faqīh, al-Muqaddasī (himself from Jerusalem), on who lived where.","The Qays and Yaman factions and their long afterlife in the villages.","Later arrivals of tribes: the Banū Ṭayy and the Jarrāḥids (900s–1000s).","Modern families' and villages' claims of descent, each as its holders tell it.","Compare the Beirut text with de Goeje's edition, page by page."] },
+
+/* ======================================================================= */
+{ id:"ahmadiyya", name:"Ahmadiyya", era:"1928 → today", color:"#4f8f8a", from:{id:"arabs", y:1928, within:true},
+  lede:"An Arab community on Mount Carmel that belongs to the Ahmadiyya, a movement founded in India in 1889 which regards itself as Muslim and which most other Muslims do not accept. Its centre is the neighbourhood of Kababir in Haifa, with the Mahmood mosque. This card is a thin first frame: it rests on an encyclopedia article and the works it cites, none of which we have opened yet.",
+  domain:[1880, 2030],
+  presence:[[1928,0],[1935,0.3],[1980,0.6],[2026,0.7]],
+  phases:[{from:1928, to:2026, label:"Kababir, on the Carmel"}],
+  ending:{ type:"here", label:"Still here" },
+  q:{
+    came:{ status:"thin", text:"The faith came, the people were already here. The movement's leader toured the Middle East in 1924, missionaries followed, and the community was founded in 1928 when families of Kababir joined it; most of the village belonged to one family, the ʿŌda (Odeh), said to have come from Niʿlīn near Ramla. So the article in Wikipedia, citing a study by Del Re (2014) and others. The community's own account of its founding is still to quote." },
+    names:{
+      own:{ status:"general", text:"The Ahmadiyya Muslim Community (al-Jamāʿa al-Islāmiyya al-Aḥmadiyya). A text of their own from Kababir is still to quote." },
+      others:[
+        { n:"Qādiyānīs", orig:"", by:"Muslim opponents, after the Indian town where the movement began; the community rejects the name", status:"general" }
+      ] },
+    where:{ status:"thin", text:"Kababir, on the western ridge of the Carmel, today a neighbourhood of Haifa. A first mosque is dated 1931 and the present Mahmood mosque to the 1980s; both dates are from the same article and still to anchor." },
+    population:[
+      { y:2015, label:"Kababir, about 2015", value:"about 2,200", status:"estimate", how:"An estimate given by a tourism website and repeated in Wikipedia. No official count: the state counts Ahmadis among Muslims.", source:"“Kababir”, Israel and You, 3 January 2015, as cited in Wikipedia, “Ahmadiyya in Israel”", check:"second-hand; the page itself not opened" }
+    ],
+    ending:{ status:"general", text:"They are here. Kababir's people stayed in 1948; how that came about is still to gather from sources.", anchors:[], views:[] }
+  },
+  events:[
+    { y:1928, label:"The community is founded", kind:"arrive", map:"haifa", status:"thin", text:"Families of Kababir join the Ahmadiyya. From a secondary account; anchor to come." }
+  ],
+  places:[
+    { label:"Today", y:2026, status:"general", note:"Kababir, in Haifa.", areas:[], towns:[["Kababir (Haifa)",[34.968,32.807]]] }
+  ],
+  related:[{href:"#arabs", t:"Arabs"},{href:"../merged/#haifa", t:"Haifa on the map"},{href:"#bahais", t:"Bahá'ís, another faith with its centre on the Carmel"}],
+  todo:["The community's own account of 1928 and of the first missionaries, from its publications.","Kababir before 1928: the village and the ʿŌda family.","1948: why and how Kababir stayed.","How other Muslims in the country regard the Ahmadis, and how the Ahmadis answer, each in its own words.","Ahmadis elsewhere in the country and in the West Bank.","Open the studies cited (Del Re 2014) and replace the encyclopedia as the source."] },
 
 /* ======================================================================= */
 { id:"armenians", name:"Armenians", era:"Late antiquity → today", color:"#8e4a6b",
@@ -1775,6 +1846,40 @@ window.PEOPLES = [
   todo:["The recognition of the 1970s, from the rulings themselves.","The journeys through Sudan in the travellers' own words, and the dead on the way.","The later immigration of the Falash Mura, and the argument about it, each side in its own words.","Whether this line should be drawn as a branch joining the Jews' line."] },
 
 /* ======================================================================= */
+{ id:"vietnamese", name:"Vietnamese", era:"1977 → today", color:"#a0624a",
+  lede:"Refugees from Vietnam, the “boat people”, whom Israel took in between 1977 and 1979, and their children and grandchildren. About 360 came; more than half later moved on to Europe and North America. Those who stayed are Israeli citizens. It is one of the smallest communities on this page.",
+  domain:[1960, 2030],
+  presence:[[1977,0],[1979,0.6],[1990,0.4],[2026,0.35]],
+  phases:[{from:1977, to:2026, label:"Jaffa and Bat Yam"}],
+  ending:{ type:"here", label:"Still here; more than half moved on" },
+  q:{
+    came:{ status:"general", text:"In three groups between 1977 and 1979, by decision of Menachem Begin's government; the first were picked up at sea by an Israeli cargo ship. A journalist's report gives the total as about 360. The government decision and the refugees' own accounts are still to anchor.",
+      anchors:[] },
+    names:{
+      own:{ status:"anchor", text:"A poet born in Israel to refugee parents puts it this way.",
+        anchors:[
+          { orig:"“I don't feel like a refugee. I'm the daughter of refugees.”", trans:"", where:"Vaan Nguyen, quoted by Simona Weinglass, “35 years on, where are Israel's Vietnamese refugees?”, The Times of Israel", check:"read through a page reader; date of the article not shown" }
+        ] },
+      others:[
+        { n:"boat people", orig:"", by:"the world's press in the 1970s, for all who fled Vietnam by sea", status:"general" }
+      ] },
+    where:{ status:"thin", text:"Most of those who stayed live in or near Jaffa and Bat Yam, by the same report. Where the groups were first housed is still to gather." },
+    population:[
+      { y:1979, label:"Arrived 1977–1979", value:"about 360", status:"estimate", how:"A journalist's round figure.", source:"S. Weinglass, The Times of Israel" },
+      { y:2012, label:"About 2012", value:"150–200, refugees and descendants", status:"estimate", how:"The estimate of a spokesman of Vietnam's embassy in Tel Aviv, as the same report gives it. No official count.", source:"S. Weinglass, The Times of Israel" }
+    ],
+    ending:{ status:"thin", text:"They are here, fewer than came. A researcher from the community told the reporter that more than half of the first refugees left, mostly for Europe and North America, to rejoin family. Nobody was sent away.", anchors:[], views:[] }
+  },
+  events:[
+    { y:1977, label:"The first group arrives", kind:"arrive", status:"general", text:"Taken aboard an Israeli ship at sea and given refuge in Israel. General knowledge, anchor to come." }
+  ],
+  places:[
+    { label:"Today", y:2026, status:"thin", note:"From one newspaper report.", areas:[], towns:[["Jaffa",[34.755,32.055]],["Bat Yam",[34.75,32.02]]] }
+  ],
+  related:[{href:"../merged/#jaffa", t:"Jaffa on the map"},{href:"#asylum-seekers", t:"Eritreans and Sudanese"}],
+  todo:["The government decisions of 1977 and 1979.","The refugees' own accounts; the study by Sabine Huynh.","Where the groups were first settled (Ofakim, Afula and Sderot are named in general accounts).","A count today."] },
+
+/* ======================================================================= */
 { id:"asylum-seekers", name:"Eritreans and Sudanese", era:"2006 → today", color:"#9a5a6e",
   lede:"People from Eritrea and Sudan who crossed the border from Egyptian Sinai, almost all between 2006 and 2012, and their children born here. They and aid organisations call them asylum seekers or refugees; the state's term is “infiltrators”. Most live in south Tel Aviv, with communities in other towns. A first frame from the Population and Immigration Authority's own figures.",
   domain:[1990, 2030],
@@ -1848,7 +1953,6 @@ window.PEOPLES_NEXT = [
   { name:"Christians of Byzantine times", era:"Byzantine period", hint:"Greek- and Aramaic-speaking, and the majority of the land's people in late antiquity. To research: who they were by descent and language, and what became of them after the Arab conquest." },
   { name:"Ghassanid Arabs", era:"Byzantine period", hint:"Christian Arab allies of Byzantium on the desert edge. To research." },
   { name:"Georgians", era:"Byzantine period → Ottoman", hint:"A monastic community in and around Jerusalem. To research." },
-  { name:"Arab tribes of the conquest", era:"Early Islamic", hint:"Judham, Lakhm and the other tribes settled in the districts of Filastin and al-Urdunn. Each tribe to be named from the sources." },
   { name:"Persians", era:"Early Islamic", hint:"Persian garrisons and settlers in the early Islamic towns. To research." },
   { name:"Italian merchant colonies", era:"Crusader period", hint:"Venetians, Genoese and Pisans with their own quarters in Akko and Tyre." },
   { name:"Kurds", era:"Ayyubid period on", hint:"Came with Saladin's armies; later families and quarters in the towns. To research." },
@@ -1857,7 +1961,6 @@ window.PEOPLES_NEXT = [
   { name:"Egyptian settlers", era:"19th century", hint:"Families who came under Ibrahim Pasha in the 1830s. To research." },
   { name:"Algerians", era:"19th century", hint:"Followers of Abd al-Qadir settled in Galilee. To research." },
   { name:"African Muslims of Jerusalem", era:"Ottoman → today", hint:"A community beside the Haram. To research." },
-  { name:"Ahmadiyya", era:"1920s → today", hint:"The community of Kababir on the Carmel. To research." },
   { name:"Christian churches", era:"Late antiquity → today", hint:"Maronites, Greek Orthodox, Latins (Roman Catholics), Greek Catholics, Protestants. Syriac Christians, Copts and Ethiopian Christians now have lines above. Religious communities cut across peoples, so how the large churches are shown is still open." },
   { name:"Yemenite Jews", era:"1880s → today", hint:"Arrivals from the 1880s and the airlift of 1949–50. A group within the Jews, to be shown at the finer level of the two-level design." },
   { name:"Jews from the former Soviet Union", era:"1970s → today", hint:"The large immigration of the 1970s and after 1989, including family members who are not Jewish by religious law. Numbers and how people name themselves to research." },
