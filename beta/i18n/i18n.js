@@ -36,7 +36,7 @@
     // "Akko · Acre": each name on its own; two that come out the same are shown once. All must be known.
     if (s.includes(" · ")){
       const v = s.split(" · ").map(x => /[A-Za-z]/.test(x) ? find(x.trim()) : x);
-      if (v.every(x => x != null)) return v.filter((x, i) => v.indexOf(x) === i).join(" · ");
+      if (v.every(x => x != null)) { const bare = x => x.replace(/[\u064b-\u0652\u05b0-\u05c7]/g, ""), b = v.map(bare); return v.filter((x, i) => b.indexOf(b[i]) === i).join(" · "); }
     }
     for (const [re, to] of pats){
       const m = re.exec(s); if (!m) continue;
