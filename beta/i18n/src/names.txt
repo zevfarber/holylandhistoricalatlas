@@ -323,7 +323,7 @@ Judaea (with Samaria and Idumea)|יודיאה (עם שומרון ואידומי�
 Galilee (tetrarchy of Herod Antipas)|הגליל (הטטרארכיה של הורדוס אנטיפס)|الجليل (تتراركية هيرودس أنتيباس)
 Perea (also Herod Antipas)|פריאה (גם היא של הורדוס אנטיפס)|بيريا (أيضًا لهيرودس أنتيباس)
 Tetrarchy of Philip|הטטרארכיה של פיליפוס|تتراركية فيلبس
-Province of Syria (Ptolemais, Tyre, Sidon, Damascus)|פרובינקיית סוריה (פטולמאיס, צור, צידון, דמשק)|ولاية سوريا (بطلمايس، صور، صيدا، دمشق)
+Province of Syria (Ptolemais, Tyre, Sidon, Damascus)|פרובינקיית סוריה (פטולמאיס, צור, צידון, דמשק)|ولاية سوريا (بطوليمايس، صور، صيدا، دمشق)
 Gaza and Ashkelon|עזה ואשקלון|غزة وعسقلان
 The Nabataean kingdom|הממלכה הנבטית|المملكة النبطية
 Province of Judaea|פרובינקיית יודיאה|ولاية اليهودية
@@ -525,7 +525,7 @@ Ioudaia|יודיאה|يودايا
 Samareia|סמריה|ساماريا
 Galilaia|גלילאיה|غاليلايا
 Idoumaia|אידומאיה|إيدومايا
-Gaza, Ascalon, Joppa, Dor, Ptolemais|עזה, אשקלון, יופה, דור, פטולמאיס|غزة، عسقلان، يوبا، دور، بطلمايس
+Gaza, Ascalon, Joppa, Dor, Ptolemais|עזה, אשקלון, יופה, דור, פטולמאיס|غزة، عسقلان، يوبا، دور، بطوليمايس
 Ammanitis|עמניטיס|عمّانيتس
 Nabataeans|נבטים|الأنباط
 the Seleucids|הסלאוקים|السلوقيون
@@ -809,7 +809,7 @@ Hadera|חדרה|الخضيرة
 Heftziba|חפציבה|حفتسيبا
 # cities: the names of each period
 Ake|אקה|عكي
-Ptolemais|פטולמאיס|بطلمايس
+Ptolemais|פטולמאיס|بطوليمايس
 ʿAkkā|עכא|عكّا
 Acre|עכו|عكا
 Ghazza|ע׳זה|غزة
