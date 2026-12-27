@@ -291,7 +291,7 @@ Greek documents|תעודות יווניות|وثائق يونانية
 Josephus, of the non-Jewish townspeople of Caesarea|יוספוס, על תושבי קיסריה שאינם יהודים|يوسيفوس، عن سكان قيسارية غير اليهود
 Hebrew, from “Ionians”|עברית, מן השם ״יונים״ (איוניה)|العبرية، من «الأيونيين»
 Diodorus (Greek)|דיודורוס (יוונית)|ديودوروس (باليونانية)
-1 Maccabees 9:35 (Jewish, 2nd century BCE)|מקבים א 9:35 (יהודי, המאה ה־2 לפנה״ס)|المكابيين الأول 9:35 (يهودي، القرن 2 ق.م)
+1 Maccabees 9:35 (Jewish, 2nd century BCE)|מקבים א 9:35 (יהודי, המאה ה־2 לפנה״ס)|المكابيين الأول 9:35 (يهودي، القرن الثاني ق.م)
 Josephus, Antiquities 13.360: “Aretas, king of the Arabs”|יוספוס, קדמוניות 13.360: ״חרתת מלך הערבים״|يوسيفوس، العاديات 13.360: «الحارث ملك العرب»
 2 Maccabees 5:8: “Aretas, ruler of the Arabs”|מקבים ב 5:8: ״חרתת שליט הערבים״|المكابيين الثاني 5:8: «الحارث حاكم العرب»
 Pliny, Natural History 6.144 (Latin)|פליניוס, תולדות הטבע 6.144 (לטינית)|بليني، التاريخ الطبيعي 6.144 (باللاتينية)
@@ -303,7 +303,7 @@ Greek writers, of the Nabataeans among others|סופרים יוונים, על ה
 Late Roman and Byzantine writers, for the Arabs of the desert|סופרים רומיים מאוחרים וביזנטים, לערביי המדבר|كتّاب رومان متأخرون وبيزنطيون، لعرب الصحراء
 English and other European usage|השימוש באנגלית ובשפות אירופיות אחרות|الاستعمال الإنجليزي والأوروبي عمومًا
 outsiders at first: scholars derive it from the name of an early preacher, al-Darazī, whom the faith itself rejected|תחילה בפי זרים: חוקרים גוזרים את השם משמו של מטיף מוקדם, א־דרזי, שהאמונה עצמה דחתה|أطلقه غرباء في البداية: يشتقه الباحثون من اسم داعٍ مبكر هو الدرزي، الذي رفضته العقيدة نفسها
-European travellers of the 19th century|נוסעים אירופים במאה ה־19|رحالة أوروبيون في القرن 19
+European travellers of the 19th century|נוסעים אירופים במאה ה־19|رحالة أوروبيون في القرن التاسع عشر
 Arabic speakers (Ottoman Turkish Çerkes)|דוברי ערבית (בטורקית עות׳מאנית Çerkes)|الناطقون بالعربية (بالتركية العثمانية Çerkes)
 European writers|סופרים אירופים|كتّاب أوروبيون
 # peoples page: see
