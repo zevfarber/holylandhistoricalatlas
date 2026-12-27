@@ -10,7 +10,7 @@ const STOPS = [
   {name:"Rabbi Judah's town and necropolis", from:200, to:352, ruler:"Rome", tint:"#d2c4a8", note:"Rabbinic tradition says the Sanhedrin sat here under Rabbi Judah ha-Nasi, who was buried here (to anchor). Jews from the Land and abroad are brought to the catacombs for burial, with inscriptions in Hebrew, Aramaic, Greek and Palmyrene (to anchor)."},
   {name:"Burnt and reduced", from:352, to:1517, ruler:"Rome and Byzantium, then the caliphates and later Islamic states", tint:"#cdb8a2", note:"The town is burnt in the mid-4th century, perhaps in the revolt against Gallus (excavators, debated; to anchor). Smaller later settlement (to anchor)."},
   {name:"al-Shaykh Burayk", from:1517, to:1925, ruler:"The Ottoman Empire, then the British Mandate", tint:"#cdb8a2", note:"An Arab village on the hill, named after a holy man's tomb (to anchor)."},
-  {name:"1920s", from:1925, to:1926, exact:true, ruler:"The British Mandate", tint:"#d8a898", note:"After the land is bought by Jewish purchasers from absentee owners, the tenants of al-Shaykh Burayk leave (to anchor). The year, who bought it and how the tenants left are still being researched."},
+  {name:"1920s", from:1925, to:1926, exact:true, ruler:"The British Mandate", tint:"#d8a898", note:"The Sursuq family of Beirut, absentee owners since 1872, sell the village lands in the early 1920s; Yehoshua Hankin buys them for the Zionist bodies, and a Jewish settlement is founded in 1925. Zochrot writes that “a total of 59 Arab tenants were evicted from the three villages” (al-Shaykh Burayk, al-Ḥārithiyya and Harbaj), with £3,314 paid in compensation. The tenants' own words and the purchasers' records are still being researched (to anchor)."},
   {name:"Catacombs found", from:1926, to:1948, ruler:"The British Mandate", tint:"#b4c6e0", note:"A guard, Alexander Zaïd, finds the catacombs in 1936, and Benjamin Mazar begins excavations; Moshav Beit Sheʿarim is founded nearby the same year (to anchor)."},
   {name:"National park", from:1948, to:2026, ruler:"Israel", tint:"#b4c6e0", note:"Excavations go on; a national park and, from 2015, a World Heritage Site (to anchor). Popular culture and memory (to anchor)."}
 ];
@@ -28,18 +28,18 @@ function perPeriod(from, to, f){
 const PERIOD_ANCHORS = STOPS.map(() => null);
 
 const SITES = [
-  {id:"town", at:[35.1290, 32.7040], side:"left", phases:[
+  {id:"town", at:[35.1292, 32.7038], side:"left", phases:[
     ...perPeriod(-100, 352, {name:"Beit Sheʿarim (town)", state:"active", blurb:"The town on the hill. Position approximate.", known:"consensus", basis:"Excavations (to cite)."}),
     ...perPeriod(352, 1517, {name:"Beit Sheʿarim (town)", state:"active", blurb:"Smaller later settlement. Position approximate.", known:"consensus", basis:"To cite."}),
     ...perPeriod(1517, 1926, {name:"al-Shaykh Burayk", state:"active", blurb:"The village on the hill. Position approximate.", known:"general", basis:"To anchor."}),
     ...perPeriod(1926, 2027, {name:"(al-Shaykh Burayk)", state:"ruin", blurb:"Site of the village. Position approximate.", known:"general", basis:"To anchor."})
   ]},
-  {id:"necropolis", at:[35.1265, 32.7020], side:"right", phases:[
-    ...perPeriod(200, 352, {name:"Necropolis", state:"active", blurb:"The catacombs. Position approximate.", known:"consensus", basis:"Excavations (to cite)."}),
-    ...perPeriod(352, 2027, {name:"Necropolis", state:"ruin", blurb:"The catacombs. Position approximate.", known:"consensus", basis:"To cite."})
+  {id:"necropolis", at:[35.1287, 32.7032], side:"right", phases:[
+    ...perPeriod(200, 352, {name:"Necropolis", state:"active", blurb:"The catacombs; marked at the Cave of Rabbi Judah (OpenStreetMap).", known:"consensus", basis:"Excavations (to cite)."}),
+    ...perPeriod(352, 2027, {name:"Necropolis", state:"ruin", blurb:"The catacombs; marked at the Cave of Rabbi Judah (OpenStreetMap).", known:"consensus", basis:"To cite."})
   ]},
-  {id:"moshav", at:[35.1380, 32.6960], side:"right", phases:[
-    ...perPeriod(1936, 2027, {name:"Moshav Beit Sheʿarim", state:"active", blurb:"Founded 1936. Position approximate.", known:"general", basis:"To anchor."})
+  {id:"moshav", at:[35.1795, 32.6962], side:"right", phases:[
+    ...perPeriod(1936, 2027, {name:"Moshav Beit Sheʿarim", state:"active", blurb:"Founded 1936. Position from OpenStreetMap.", known:"general", basis:"To anchor."})
   ]}
 ];
 
