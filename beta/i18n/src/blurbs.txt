@@ -136,7 +136,7 @@ Under the modern city centre.|מתחת למרכז העיר המודרנית.|ت�
 The Roman colony; baths and colonnaded streets survive in the city centre.|הקולוניה הרומית; בתי מרחץ ורחובות עמודים שרדו במרכז העיר.|المستعمرة الرومانية (كولونيا)؛ بقيت حمامات وشوارع معمّدة في وسط المدينة.
 The old walled town by the port. Position approximate.|העיר הישנה המוקפת חומה ליד הנמל. המיקום משוער.|المدينة القديمة المسوّرة عند الميناء. الموقع تقريبي.
 The centre of the modern city.|מרכז העיר המודרנית.|وسط المدينة الحديثة.
-The Crusader cathedral of St John. Its date is still to anchor.|הקתדרלה הצלבנית של יוחנן הקדוש. תאריכה עדיין טעון עיגון.|الكاتدرائية الصليبية للقديس يوحنا. وتاريخها ما زال بحاجة إلى مرتكز.
+The Crusader cathedral of St John. Its date is still to anchor.|הקתדרלה הצלבנית של יוחנן הקדוש. תאריכה עדיין טעון עיגון.|الكاتدرائية الصليبية للقديس يوحنا. وتاريخها ما زال بحاجة إلى إسناد.
 The Crusader cathedral, made a mosque under the Mamluks.|הקתדרלה הצלבנית, שנעשתה מסגד תחת הממלוכים.|الكاتدرائية الصليبية، حُوّلت إلى مسجد في عهد المماليك.
 The old Jewish quarter and the Maghen Abraham synagogue (1920s). Its Jews left gradually: the community grew after 1948, then most left after 1967 and when the quarter fell on the civil war's front line in 1975–76. No expulsion order or single mass flight is reported; why they left is told differently. Position approximate.|הרובע היהודי הישן ובית הכנסת מגן אברהם (שנות ה־20 של המאה ה־20). יהודיו עזבו בהדרגה: הקהילה גדלה אחרי 1948, ואחר כך עזבו רובם אחרי 1967 וכשנקלע הרובע לקו החזית של מלחמת האזרחים בשנים 1975–76. לא דווח על צו גירוש או על בריחה המונית אחת; על הסיבות לעזיבתם מספרים גרסאות שונות. המיקום משוער.|الحي اليهودي القديم وكنيس ماغين أبراهام (عشرينيات القرن العشرين). غادر يهوده تدريجيًا: كبرت الطائفة بعد 1948، ثم غادر معظمهم بعد 1967 وحين وقع الحي على خط الجبهة في الحرب الأهلية سنة 1975–76. ولم يُذكر أمر طرد ولا فرار جماعي واحد؛ وتُروى أسباب مغادرتهم روايات مختلفة. الموقع تقريبي.
 Palestinian refugee camp in the southern part of the city. Position approximate.|מחנה פליטים פלסטינים בחלקה הדרומי של העיר. המיקום משוער.|مخيم للاجئين الفلسطينيين في القسم الجنوبي من المدينة. الموقع تقريبي.
@@ -191,7 +191,7 @@ A village of Judaea.|כפר ביהודה.|قرية في اليهودية.
 A village of Judaea, south of Jerusalem.|כפר ביהודה, מדרום לירושלים.|قرية في اليهودية، جنوبي أورشليم.
 A pilgrim town around the Church of the Nativity, with monasteries.|עיר של עולי רגל סביב כנסיית המולד, ובה מנזרים.|بلدة حجاج حول كنيسة المهد، فيها أديرة.
 A Christian village around its great church.|כפר נוצרי סביב הכנסייה הגדולה שלו.|قرية مسيحية حول كنيستها الكبيرة.
-A Frankish town and bishop's seat around the church.|עיר פרנקית ומושב בישוף סביב הכנסייה.|بلدة إفرنجية ومقر أسقف حول الكنيسة.
+A Frankish town and bishop's seat around the church.|עיר פרנקית ומושב בישוף סביב הכנסייה.|بلدة فرنجية ومقر أسقف حول الكنيسة.
 A village around the church.|כפר סביב הכנסייה.|قرية حول الكنيسة.
 A small town on its ridge, west of the church.|עיר קטנה על רכסהּ, ממערב לכנסייה.|بلدة صغيرة على سلسلتها، غربي الكنيسة.
 The town and its new suburbs along the ridges.|העיר ופרבריה החדשים לאורך הרכסים.|البلدة وضواحيها الجديدة على امتداد السلاسل.
@@ -273,9 +273,9 @@ The harbour town on its headland. Position approximate.|עיר הנמל על כ�
 The old town mound.|תל העיר העתיקה.|تل المدينة القديمة.
 A small Crusader fort on the mound. Position approximate.|מבצר צלבני קטן על התל. המיקום משוער.|حصن صليبي صغير على التل. الموقع تقريبي.
 The excavated mound.|התל החפור.|التل الذي نُقِّب فيه.
-A church east of the mound. Position approximate; dates to anchor.|כנסייה ממזרח לתל. המיקום משוער; התאריכים טעונים עיגון.|كنيسة شرقي التل. الموقع تقريبي؛ والتواريخ بحاجة إلى مرتكز.
+A church east of the mound. Position approximate; dates to anchor.|כנסייה ממזרח לתל. המיקום משוער; התאריכים טעונים עיגון.|كنيسة شرقي التل. الموقع تقريبي؛ والتواريخ بحاجة إلى إسناد.
 The excavated church.|הכנסייה החפורה.|الكنيسة المنقَّبة.
-The Arab village on the shore. When it was founded is to anchor. Position approximate.|הכפר הערבי שעל החוף. מועד ייסודו טעון עיגון. המיקום משוער.|القرية العربية على الشاطئ. وتاريخ تأسيسها بحاجة إلى مرتكز. الموقع تقريبي.
+The Arab village on the shore. When it was founded is to anchor. Position approximate.|הכפר הערבי שעל החוף. מועד ייסודו טעון עיגון. המיקום משוער.|القرية العربية على الشاطئ. وتاريخ تأسيسها بحاجة إلى إسناد. الموقع تقريبي.
 The village site, by the beach of Nahsholim.|אתר הכפר, ליד חוף נחשולים.|موقع القرية، عند شاطئ نحشوليم.
 A fortress and caravan station, usually taken as the Bible's Elath or Ezion-geber. Its pottery runs from the 8th to the 6th century BCE.|מבצר ותחנת שיירות, מזוהה בדרך כלל עם אילת או עציון גבר שבמקרא. כלי החרס שלו הם מן המאה ה־8 עד המאה ה־6 לפנה״ס.|حصن ومحطة قوافل، يُعدّ عادةً أيلة أو عصيون جابر المذكورتين في الكتاب المقدس العبري. يمتد فخاره من القرن 8 إلى القرن 6 ق.م.
 Some occupation goes on; ostraca of the 5th–4th centuries BCE. End date approximate.|יישוב כלשהו נמשך; אוסטרקונים מן המאות ה־5–4 לפנה״ס. תאריך הסיום משוער.|يستمر بعض السكن؛ أوستراكا من القرنين 5–4 ق.م. تاريخ النهاية تقريبي.
@@ -316,7 +316,7 @@ The Christian city on and around the mound.|העיר הנוצרית על התל 
 The town on the old mound.|העיר שעל התל העתיק.|البلدة على التل القديم.
 The town on the old mound. Its Jewish community leaves on 25 August 1929.|העיר שעל התל העתיק. הקהילה היהודית שלה עוזבת ב־25 באוגוסט 1929.|البلدة على التل القديم. تغادر طائفتها اليهودية في 25 آب/أغسطس 1929.
 The historic core of Gaza City.|הגרעין ההיסטורי של העיר עזה.|النواة التاريخية لمدينة غزة.
-The church of the Frankish city.|כנסיית העיר הפרנקית.|كنيسة المدينة الإفرنجية.
+The church of the Frankish city.|כנסיית העיר הפרנקית.|كنيسة المدينة الفرنجية.
 The church, rebuilt as the city's main mosque.|הכנסייה, שנבנתה מחדש כמסגד הראשי של העיר.|الكنيسة، أُعيد بناؤها مسجدًا رئيسيًا للمدينة.
 Heavily damaged in an Israeli strike in December 2023.|נפגע קשות בתקיפה ישראלית בדצמבר 2023.|أُصيب بأضرار جسيمة في غارة إسرائيلية في كانون الأول/ديسمبر 2023.
 Gaza's harbour town on the coast; made a separate city, Constantia, under Constantine. Position on the map is approximate.|עיר הנמל של עזה על החוף; נעשתה עיר נפרדת, קונסטנטיה, בימי קונסטנטינוס. המיקום על המפה משוער.|بلدة مرفئية غزة على الساحل؛ صارت مدينة مستقلة، قسطنطيا، في عهد قسطنطين. الموقع على الخريطة تقريبي.
@@ -357,15 +357,15 @@ The abandoned mound by the shore.|התל הנטוש ליד החוף.|التل ا
 A shore village with shipwrights in 1047; walled and held by Jews under the Fatimids by 1100. Position: the ruins later called Old Haifa (a guess, no survey plan seen).|כפר חוף ובו בוני ספינות בשנת 1047; מוקף חומה ומוחזק בידי יהודים תחת הפאטימים עד 1100. מיקום: החורבות שנקראו אחר כך חיפה הישנה (השערה, לא נראתה תוכנית מדידה).|قرية ساحلية فيها بنّاؤو سفن سنة 1047؛ مسوّرة وبيد يهود في ظل الفاطميين بحلول 1100. الموقع: الأطلال التي سُمّيت لاحقًا حيفا القديمة (تخمين، لم يُرَ مخطط مسح).
 Besieged and taken; its Jewish and Muslim defenders flee or are killed. See the 1100 stop.|נצורה ונכבשת; מגיניה היהודים והמוסלמים בורחים או נהרגים. ראו את תחנת 1100.|تُحاصَر ويُستولى عليها؛ ويفرّ المدافعون عنها من اليهود والمسلمين أو يُقتلون. انظر محطة 1100.
 A small walled port with a castle.|נמל קטן מוקף חומה ובו מצודה.|ميناء صغير مسوّر فيه قلعة.
-The Franks flee by ship; town and castle are destroyed in a day. See the 1265 stop.|הפרנקים בורחים בספינות; העיר והמצודה נהרסות ביום אחד. ראו את תחנת 1265.|يفرّ الفرنجة بالسفن؛ وتُدمَّر البلدة والقلعة في يوم. انظر محطة 1265.
-Back in Frankish hands by the truce of 1268.|שוב בידי הפרנקים בהפסקת האש של 1268.|عادت إلى أيدي الفرنجة بهدنة 1268.
+The Franks flee by ship; town and castle are destroyed in a day. See the 1265 stop.|הפרנקים בורחים בספינות; העיר והמצודה נהרסות ביום אחד. ראו את תחנת 1265.|يفرّ الفرنج بالسفن؛ وتُدمَّر البلدة والقلعة في يوم. انظر محطة 1265.
+Back in Frankish hands by the truce of 1268.|שוב בידי הפרנקים בהפסקת האש של 1268.|عادت إلى أيدي الفرنج بهدنة 1268.
 Its people flee; the sultan orders the town demolished. See the 1291 stop.|תושביה בורחים; הסולטאן מצווה להרוס את העיר. ראו את תחנת 1291.|يفرّ أهلها؛ ويأمر السلطان بهدم البلدة. انظر محطة 1291.
 A poor open village among the ruins.|כפר עני ופתוח בין החורבות.|قرية فقيرة مكشوفة بين الأطلال.
 The old town, torn down in the 1760s when its people moved to Zahir's new town. Position a guess.|העיר הישנה, שנהרסה בשנות ה־60 של המאה ה־18 כשעברו תושביה לעיר החדשה של ט׳אהר. המיקום השערה.|البلدة القديمة، هُدمت في ستينيات القرن الثامن عشر حين انتقل أهلها إلى بلدة ظاهر الجديدة. الموقع تخمين.
 The new walled town on the bay, built in the 1760s, growing into a port of about 4,000 by the 1870s. Position: the al-Jarina mosque, inside the old walls.|העיר החדשה המוקפת חומה על המפרץ, נבנתה בשנות ה־60 של המאה ה־18, וגדלה לנמל בן כ־4,000 נפש בשנות ה־70 של המאה ה־19. מיקום: מסגד אל־ג׳רינה, בתוך החומות הישנות.|البلدة الجديدة المسوّرة على الخليج، بُنيت في ستينيات القرن الثامن عشر، ونمت إلى ميناء من نحو 4,000 نسمة بحلول سبعينيات القرن التاسع عشر. الموقع: مسجد الجرينة، داخل الأسوار القديمة.
 The old town by the port, Arab quarters around it, Jewish quarters up the slope.|העיר הישנה ליד הנמל, שכונות ערביות סביבה, שכונות יהודיות במעלה המדרון.|البلدة القديمة عند الميناء، وحولها أحياء عربية، وأحياء يهودية في أعلى السفح.
 Taken by the Haganah on 21–22 April; most of its Arabs leave. Contested: see the 1948 stop.|נכבשה בידי ההגנה ב־21–22 באפריל; רוב ערביה עוזבים. שנוי במחלוקת: ראו את תחנת 1948.|استولت عليها الهاغاناه في 21–22 نيسان/أبريل؛ ويغادر معظم عربها. مختلف فيه: انظر محطة 1948.
-The lower city by the port. Much of the old walled town no longer stands (when and how it was torn down is still to anchor).|העיר התחתית ליד הנמל. רובה של העיר הישנה המוקפת חומה אינו עומד עוד (מתי ואיך נהרס עדיין טעון עיגון).|البلدة السفلى عند الميناء. لم يعد معظم البلدة القديمة المسوّرة قائمًا (متى وكيف هُدم ما زال بحاجة إلى مرتكز).
+The lower city by the port. Much of the old walled town no longer stands (when and how it was torn down is still to anchor).|העיר התחתית ליד הנמל. רובה של העיר הישנה המוקפת חומה אינו עומד עוד (מתי ואיך נהרס עדיין טעון עיגון).|البلدة السفلى عند الميناء. لم يعد معظم البلدة القديمة المسوّرة قائمًا (متى وكيف هُدم ما زال بحاجة إلى إسناد).
 One of the two quarters where Arabs who stayed were allowed to live; in July 1948 the army moves about 4,000 Arabs from across the city into it.|אחת משתי השכונות שבהן הורשו לגור ערבים שנשארו; ביולי 1948 מעביר אליה הצבא כ־4,000 ערבים מרחבי העיר.|أحد الحيّين اللذين سُمح للعرب الباقين بالسكن فيهما؛ وفي تموز/يوليو 1948 ينقل الجيش إليه نحو 4,000 عربي من أنحاء المدينة.
 The main Arab quarter of Haifa since 1948.|השכונה הערבית המרכזית של חיפה מ־1948.|الحي العربي الرئيسي في حيفا منذ 1948.
 The tomb of the Báb, built by the Bahá'í faith about 1909 (dome 1953).|קבר הבאב, שבנתה הדת הבהאית בערך 1909 (הכיפה 1953).|ضريح الباب، بناه البهائيون نحو 1909 (القبة 1953).
@@ -721,7 +721,7 @@ Iron Age II remains on the summit.|שרידים מתקופת הברזל ב בר�
 Lion-stamped jar handles of the 6th century BCE.|ידיות קנקנים עם טביעות אריה מן המאה ה־6 לפנה״ס.|مقابض جرار مختومة بأسد من القرن 6 ق.م.
 Persian activity; Hellenistic quarter of stone houses.|פעילות פרסית; רובע הלניסטי של בתי אבן.|نشاط فارسي؛ وحي هلنستي من بيوت حجرية.
 Resettled in the 4th century CE, by the coins.|יושב מחדש במאה ה־4 לספירה, לפי המטבעות.|سُكن من جديد في القرن 4 م، بحسب النقود.
-Byzantine monastery of Saint Samuel; later history to anchor.|מנזר ביזנטי של שמואל הקדוש; תולדותיו המאוחרות טעונות עיגון.|دير بيزنطي للقديس صموئيل؛ وتاريخه اللاحق بحاجة إلى مرتكز.
+Byzantine monastery of Saint Samuel; later history to anchor.|מנזר ביזנטי של שמואל הקדוש; תולדותיו המאוחרות טעונות עיגון.|دير بيزنطي للقديس صموئيل؛ وتاريخه اللاحق بحاجة إلى إسناد.
 Crusader abbey on the summit.|מנזר צלבני בראש ההר.|دير صليبي على القمة.
 Mosque over the traditional tomb, with the village around it.|מסגד מעל הקבר המסורתי, והכפר סביבו.|مسجد فوق القبر التقليدي، والقرية حوله.
 Mosque and tomb; excavated summit in a national park.|מסגד וקבר; ראש ההר החפור בתוך גן לאומי.|مسجد وقبر؛ والقمة المنقَّبة داخل متنزه وطني.
@@ -745,7 +745,7 @@ The Nabataean city in the valley. Position: the Qaṣr al-Bint temple.|העיר 
 The Roman and Byzantine city.|העיר הרומית והביזנטית.|المدينة الرومانية والبيزنطية.
 The ruined city in the valley.|העיר החרבה בעמק.|المدينة الخربة في الوادي.
 The best-known rock-cut tomb front at the end of the Siq. Probably carved about the turn of the era (date debated; see the Nabataean card).|חזית הקבר החצובה הידועה ביותר, בקצה הסיק. נחצבה כנראה בסביבות תחילת הספירה (התאריך שנוי בוויכוח; ראו את הכרטיס הנבטי).|أشهر واجهة قبر منحوتة في الصخر، عند نهاية السيق. ولعلها نُحتت نحو بداية التاريخ الميلادي (التاريخ موضع نقاش؛ انظر البطاقة النبطية).
-The Frankish fort ‘Vallis Moysi’ at the north-east of the valley, built in the early 12th century (date debated); surrendered about 1188.|המבצר הפרנקי ‘Vallis Moysi’ בצפון־מזרח העמק, נבנה בראשית המאה ה־12 (התאריך שנוי בוויכוח); נכנע בערך 1188.|الحصن الإفرنجي ‘Vallis Moysi’ في شمال شرقي الوادي، بُني في أوائل القرن 12 (التاريخ موضع نقاش)؛ واستسلم نحو 1188.
+The Frankish fort ‘Vallis Moysi’ at the north-east of the valley, built in the early 12th century (date debated); surrendered about 1188.|המבצר הפרנקי ‘Vallis Moysi’ בצפון־מזרח העמק, נבנה בראשית המאה ה־12 (התאריך שנוי בוויכוח); נכנע בערך 1188.|الحصن الفرنجي ‘Vallis Moysi’ في شمال شرقي الوادي، بُني في أوائل القرن 12 (التاريخ موضع نقاش)؛ واستسلم نحو 1188.
 The ruined Crusader fort.|המבצר הצלבני החרב.|الحصن الصليبي الخرب.
 The spring at the head of Wadi Musa that fed Petra; local tradition ties it to Moses.|המעיין שבראש ואדי מוסא שהשקה את פטרה; המסורת המקומית קושרת אותו למשה.|النبع عند رأس وادي موسى الذي سقى البتراء؛ وتربطه الرواية المحلية بموسى.
 The village built for the Bdul when they left the caves. Position: village centre.|הכפר שנבנה לבני בדול כשעזבו את המערות. מיקום: מרכז הכפר.|القرية التي بُنيت للبدول حين تركوا الكهوف. الموقع: مركز القرية.
@@ -856,10 +856,10 @@ Churches and monasteries on the summit, by the Christian tradition of the Transf
 Al-ʿĀdil's fortress on the summit.|מבצרו של אל־עאדל בראש ההר.|حصن العادل على القمة.
 Ruins of the fortress and churches; later the Franciscan and Greek monasteries.|חורבות המבצר והכנסיות; אחר כך המנזר הפרנציסקני והמנזר היווני.|أطلال الحصن والكنائس؛ ثم الديران الفرنسيسكاني واليوناني.
 The Franciscan basilica on the summit, beside the Greek Orthodox monastery. Position: OpenStreetMap.|הבזיליקה הפרנציסקנית בראש ההר, לצד המנזר היווני־אורתודוקסי. מיקום: OpenStreetMap.|البازيليكا الفرنسيسكانية على القمة، بجانب دير الروم الأرثوذكس. الموقع: OpenStreetMap.
-The Arab village at the mountain's western foot keeps a name like Daberath of Joshua 19:12 and 21:28 (identification to anchor).|הכפר הערבי למרגלותיו המערביות של ההר שומר על שם הדומה לדברת שביהושע יט יב וכא כח (הזיהוי טעון עיגון).|القرية العربية عند السفح الغربي للجبل تحفظ اسمًا يشبه دبرة في يشوع 19:12 و21:28 (المطابقة بحاجة إلى مرتكز).
+The Arab village at the mountain's western foot keeps a name like Daberath of Joshua 19:12 and 21:28 (identification to anchor).|הכפר הערבי למרגלותיו המערביות של ההר שומר על שם הדומה לדברת שביהושע יט יב וכא כח (הזיהוי טעון עיגון).|القرية العربية عند السفح الغربي للجبل تحفظ اسمًا يشبه دبرة في يشوع 19:12 و21:28 (المطابقة بحاجة إلى إسناد).
 Village at the mountain's western foot.|כפר למרגלותיו המערביות של ההר.|قرية عند السفح الغربي للجبل.
-Bedouin settlement on the mountain's slopes; today Shibli–Umm al-Ghanam. When the tribe settled here is to anchor.|יישוב בדואי על מדרונות ההר; היום שיבלי–אום אל־ע׳נם. מועד התיישבות השבט כאן טעון עיגון.|سكن بدوي على سفوح الجبل؛ وهو اليوم الشبلي–أم الغنم. وتاريخ استقرار القبيلة هنا بحاجة إلى مرتكز.
-Jewish village east of the mountain, founded as Mesḥa in 1901 (to anchor).|יישוב יהודי ממזרח להר, נוסד בשם מסחה בשנת 1901 (טעון עיגון).|قرية يهودية شرقي الجبل، أُسست باسم مسحة سنة 1901 (بحاجة إلى مرتكز).
+Bedouin settlement on the mountain's slopes; today Shibli–Umm al-Ghanam. When the tribe settled here is to anchor.|יישוב בדואי על מדרונות ההר; היום שיבלי–אום אל־ע׳נם. מועד התיישבות השבט כאן טעון עיגון.|سكن بدوي على سفوح الجبل؛ وهو اليوم الشبلي–أم الغنم. وتاريخ استقرار القبيلة هنا بحاجة إلى إسناد.
+Jewish village east of the mountain, founded as Mesḥa in 1901 (to anchor).|יישוב יהודי ממזרח להר, נוסד בשם מסחה בשנת 1901 (טעון עיגון).|قرية يهودية شرقي الجبل، أُسست باسم مسحة سنة 1901 (بحاجة إلى إسناد).
 Port town with a Philistine temple, on the Yarkon. Position approximate.|עיר נמל ובה מקדש פלשתי, על הירקון. המיקום משוער.|بلدة مرفئية فيها معبد فلستي، على نهر العوجا (اليركون). الموقع تقريبي.
 Settlements and works on the hill in many periods, with gaps.|יישובים ומתקנים על הגבעה בתקופות רבות, עם הפסקות.|سكن ومنشآت على التل في فترات كثيرة، مع انقطاعات.
 A low mound on the north bank of the Yarkon.|תל נמוך בגדה הצפונית של הירקון.|تل منخفض على الضفة الشمالية لنهر العوجا (اليركون).
@@ -888,8 +888,8 @@ The Jewish village of Rehob and its synagogue with the mosaic inscription.|הכ�
 Village by the ruins of Rehob; when it began is not known here.|כפר ליד חורבות רחוב; מתי החל אינו ידוע כאן.|قرية عند أطلال رحوب؛ ولا يُعرف هنا متى بدأت.
 Arab village of the Beisan sub-district.|כפר ערבי בנפת ביסאן.|قرية عربية في قضاء بيسان.
 Site of the village emptied in 1948 and of ancient Rehob.|אתר הכפר שהתרוקן בשנת 1948 ואתרה של רחוב העתיקה.|موقع القرية التي أُفرغت سنة 1948 وموقع رحوب القديمة.
-Founded 1951 (to anchor).|נוסד בשנת 1951 (טעון עיגון).|أُسس سنة 1951 (بحاجة إلى مرتكز).
-Religious kibbutz, founded 1939 (to anchor).|קיבוץ דתי, נוסד בשנת 1939 (טעון עיגון).|كيبوتس ديني، أُسس سنة 1939 (بحاجة إلى مرتكز).
+Founded 1951 (to anchor).|נוסד בשנת 1951 (טעון עיגון).|أُسس سنة 1951 (بحاجة إلى إسناد).
+Religious kibbutz, founded 1939 (to anchor).|קיבוץ דתי, נוסד בשנת 1939 (טעון עיגון).|كيبوتس ديني، أُسس سنة 1939 (بحاجة إلى إسناد).
 A village by the hot springs on the lake shore.|כפר ליד המעיינות החמים על חוף הכינרת.|قرية عند الينابيع الحارة على شاطئ البحيرة.
 The hot springs south of the new city, later its suburb, with a synagogue.|המעיינות החמים מדרום לעיר החדשה, אחר כך פרבר שלה, ובו בית כנסת.|الينابيع الحارة جنوبي المدينة الجديدة، ثم ضاحيتها، وفيها كنيس.
 A synagogue with a zodiac mosaic floor, by the hot springs.|בית כנסת ובו רצפת פסיפס של גלגל המזלות, ליד המעיינות החמים.|كنيس أرضيته فسيفساء دائرة البروج، عند الينابيع الحارة.

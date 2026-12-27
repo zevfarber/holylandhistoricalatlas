@@ -66,7 +66,7 @@ Junds|הג׳ונדים|الأجناد
 Sidon 1110|צידון 1110|صيدا 1110
 Tyre 1124|צור 1124|صور 1124
 Crusader|התקופה הצלבנית|العصر الصليبي
-Franks leave Jerusalem|הפרנקים עוזבים את ירושלים|الفرنجة يغادرون القدس
+Franks leave Jerusalem|הפרנקים עוזבים את ירושלים|الفرنج يغادرون القدس
 Ramla and Lydda emptied|רמלה ולוד מתרוקנות|إفراغ الرملة واللد
 After Saladin|אחרי צלאח א־דין|بعد صلاح الدين
 Frederick II|פרידריך השני|فريدريك الثاني
@@ -158,15 +158,15 @@ Early Islamic provinces: the junds|מחוזות התקופה המוסלמית ה
 Sidon surrenders; many of its people leave|צידון נכנעת; רבים מתושביה עוזבים|صيدا تستسلم؛ وكثير من أهلها يغادرون
 Tyre surrenders; its Muslim people leave|צור נכנעת; תושביה המוסלמים עוזבים|صور تستسلم؛ وأهلها المسلمون يغادرون
 Crusader period: a kingdom of lordships|התקופה הצלבנית: ממלכה של סניוריות|العصر الصليبي: مملكة من الإقطاعيات
-Saladin takes Jerusalem; the Franks must leave|צלאח א־דין כובש את ירושלים; על הפרנקים לעזוב|صلاح الدين يستولي على القدس؛ وعلى الفرنجة الرحيل
+Saladin takes Jerusalem; the Franks must leave|צלאח א־דין כובש את ירושלים; על הפרנקים לעזוב|صلاح الدين يستولي على القدس؛ وعلى الفرنج الرحيل
 Saladin empties Ramla and Lydda before the Third Crusade|צלאח א־דין מרוקן את רמלה ואת לוד לפני מסע הצלב השלישי|صلاح الدين يُفرغ الرملة واللد قبل الحملة الصليبية الثالثة
 Saladin's realm and the Crusader coast|תחום שלטונו של צלאח א־דין והחוף הצלבני|دولة صلاح الدين والساحل الصليبي
 Jerusalem returned by treaty|ירושלים מוחזרת בהסכם|إعادة القدس بمعاهدة
 Khwarazmian troops sack Jerusalem|חיילים ח׳ווארזמים בוזזים את ירושלים|جنود خوارزميون ينهبون القدس
 The Mamluks stop the Mongols|הממלוכים בולמים את המונגולים|المماليك يوقفون المغول
-Baybars takes the Frankish towns|ביברס כובש את הערים הפרנקיות|بيبرس يستولي على مدن الفرنجة
+Baybars takes the Frankish towns|ביברס כובש את הערים הפרנקיות|بيبرس يستولي على مدن الفرنج
 The last Frankish strip|הרצועה הפרנקית האחרונה|آخر شريط للفرنجة
-Akko falls; the Franks leave the coast for good|נפילת עכו; הפרנקים עוזבים את החוף לתמיד|سقوط عكا؛ الفرنجة يغادرون الساحل نهائيًا
+Akko falls; the Franks leave the coast for good|נפילת עכו; הפרנקים עוזבים את החוף לתמיד|سقوط عكا؛ الفرنج يغادرون الساحل نهائيًا
 Mamluk rule: the land in provinces|השלטון הממלוכי: הארץ מחולקת לנציבויות|الحكم المملوكي: البلاد مقسّمة إلى نيابات
 The Ottomans take the land|העות׳מאנים כובשים את הארץ|العثمانيون يستولون على البلاد
 Early Ottoman districts (sanjaks)|המחוזות העות׳מאניים הראשונים (סנג׳קים)|الألوية العثمانية الأولى (السناجق)
@@ -380,10 +380,10 @@ The Ayyubid realm|הממלכה האיובית|الدولة الأيوبية
 Kingdom of Jerusalem (the coast)|ממלכת ירושלים (החוף)|مملكة بيت المقدس الصليبية (الساحل)
 Jerusalem under Ayyubid rule|ירושלים תחת שלטון איובי|القدس تحت الحكم الأيوبي
 The Mamluk sultanate|הסולטנות הממלוכית|سلطنة المماليك
-The Frankish coast|החוף הפרנקי|ساحل الفرنجة
+The Frankish coast|החוף הפרנקי|ساحل الفرنج
 ʿAyn Jālūt: battle, 3 September 1260|עין ג׳אלות: קרב, 3 בספטמבר 1260|عين جالوت: معركة، 3 أيلول/سبتمبر 1260
 ʿAyn Jālūt|עין ג׳אלות|عين جالوت
-The Frankish ports|הנמלים הפרנקיים|موانئ الفرنجة
+The Frankish ports|הנמלים הפרנקיים|موانئ الفرنج
 Safed: a Mamluk stronghold from 1266|צפת: מבצר ממלוכי משנת 1266|صفد: معقل مملوكي منذ 1266
 Safed|צפת|صفد
 Province of Safad|נציבות צפת|نيابة صفد
@@ -576,7 +576,7 @@ Dimashq|דמשק|دمشق
 the coast of Damascus|חוף דמשק|ساحل دمشق
 al-Ramla|א־רמלה|الرملة
 Outremer|אוטרמר|أوتريمير (ما وراء البحر)
-the Franks' lands|ארצות הפרנקים|بلاد الإفرنج
+the Franks' lands|ארצות הפרנקים|بلاد الفرنج
 Beirut|ביירות|بيروت
 Acre and Tyre|עכו וצור|عكا وصور
 Tiberias|טבריה|طبرية
@@ -1073,7 +1073,7 @@ Abbasid to Mamluk|מן התקופה העבאסית לממלוכית|من الع�
 Emirate of Transjordan|אמירות עבר הירדן|إمارة شرق الأردن
 Kingdom of Jordan|ממלכת ירדן|المملكة الأردنية
 Hellenistic to Byzantine|מן התקופה ההלניסטית לביזנטית|من الهلنستي إلى البيزنطي
-Frankish again|שוב בידי הפרנקים|في يد الفرنجة من جديد
+Frankish again|שוב בידי הפרנקים|في يد الفرنج من جديد
 Village and ruins|כפר וחורבות|قرية وأطلال
 Zahir's town to Ottoman port|מעיירתו של דאהר לנמל עות׳מאני|من بلدة ظاهر إلى ميناء عثماني
 Judahites driven out|אנשי יהודה מגורשים|طرد أهل يهوذا
