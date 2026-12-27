@@ -7,12 +7,12 @@ Romans (“our sea”, “the inner sea”)|הרומאים (״הים שלנו״,
 Baḥr al-Rūm|בחר א־רום|بحر الروم
 medieval Arabic writers (“the sea of the Romans”, i.e. the Byzantines)|סופרים ערבים בימי הביניים (״ים הרומים״, כלומר הביזנטים)|الكتّاب العرب في العصور الوسطى («بحر الرومان»، أي البيزنطيين)
 al-Baḥr al-Abyaḍ al-Mutawassiṭ|אל־בחר אל־אביד אל־מתוסט|البحر الأبيض المتوسط
-modern Arabic (“the white middle sea”)|ערבית מודרנית (״הים הלבן התיכון״)|العربية الحديثة («البحر الأوسط الأبيض»)
+modern Arabic (“the white middle sea”)|ערבית מודרנית (״הים הלבן התיכון״)|العربية الحديثة («البحر الأبيض الأوسط»)
 ha-Yam ha-Tikhon|הים התיכון|هَيّام هَتيخون
 modern Hebrew (“the middle sea”)|עברית מודרנית (״הים שבתווך״)|العبرية الحديثة («البحر الأوسط»)
 The coast of the western Galilee, looking south from Rosh Hanikra.|חוף הגליל המערבי, במבט דרומה מראש הנקרה.|ساحل الجليل الغربي، نظرةً إلى الجنوب من رأس الناقورة.
 A salt lake at the lowest point on land, about 430 m below sea level and falling. The Jordan flows in; nothing flows out.|ימת מלח בנקודה הנמוכה ביותר ביבשה, כ־430 מ׳ מתחת לפני הים והמפלס ממשיך לרדת. הירדן זורם אליה; דבר אינו זורם ממנה.|بحيرة مالحة في أخفض نقطة على اليابسة، على نحو 430 م تحت مستوى سطح البحر، ومنسوبها في انخفاض. يصبّ فيها نهر الأردن، ولا يخرج منها شيء.
-Yam ha-Melaḥ|ים המלח|يام هَمِيلَح
+Yam ha-Melaḥ|ים המלח|يام هَمِلَح
 Hebrew Bible (“the Salt Sea”); also “the Sea of the Arabah” and “the Eastern Sea”. The same name in modern Hebrew|המקרא (״ים המלח״); גם ״ים הערבה״ ו״הים הקדמוני״. אותו שם גם בעברית המודרנית|الكتاب المقدس العبري («بحر الملح»)؛ وأيضًا «بحر العربة» و«البحر الشرقي». والاسم نفسه في العبرية الحديثة
 Asphaltitis Limnē / Lacus Asphaltites|אספלטיטיס לימנה / לאקוס אספלטיטס|أسفلتيتيس ليمني / لاكوس أسفلتيتس
 Greek and Latin writers, e.g. Josephus and Pliny (“the asphalt lake”, for the bitumen that floats up)|סופרים יוונים ולטינים, למשל יוספוס ופליניוס (״ימת האספלט״, על שם הביטומן שצף ועולה)|كتّاب يونانيون ولاتينيون، منهم يوسيفوس وبليني («بحيرة الأسفلت»، نسبةً إلى القار الذي يطفو على سطحها)
@@ -22,7 +22,7 @@ Baḥr Lūṭ|בחר לוט|بحر لوط
 Arabic (“the Sea of Lot”)|ערבית (״ים לוט״)|العربية («بحر لوط»)
 al-Baḥr al-Mayyit|אל־בחר אל־מית|البحر الميت
 modern Arabic (“the dead sea”)|ערבית מודרנית (״הים המת״)|العربية الحديثة («البحر الميت»)
-The level has dropped by about a metre a year in recent decades, as the Jordan's water is used upstream and the minerals industry evaporates brine. The shallow southern basin dried out in the 1970s; today it is industrial evaporation ponds. The outline drawn here is today's (OpenStreetMap).|המפלס יורד בעשורים האחרונים בכמטר בשנה, משום שמימי הירדן מנוצלים במעלה הזרם ותעשיית המינרלים מאדה את מי המלח. האגן הדרומי הרדוד התייבש בשנות השבעים; כיום יש בו בריכות אידוי תעשייתיות. קו החוף המצויר כאן הוא זה של ימינו (OpenStreetMap).|انخفض المنسوب نحو متر في السنة في العقود الأخيرة، لأن مياه نهر الأردن تُستغل في أعلى المجرى ولأن صناعة المعادن تبخّر المياه المالحة. جفّ الحوض الجنوبي الضحل في سبعينيات القرن العشرين، وهو اليوم برك تبخير صناعية. خط الشاطئ المرسوم هنا هو خط اليوم (OpenStreetMap).
+The level has dropped by about a metre a year in recent decades, as the Jordan's water is used upstream and the minerals industry evaporates brine. The shallow southern basin dried out in the 1970s; today it is industrial evaporation ponds. The outline drawn here is today's (OpenStreetMap).|המפלס יורד בעשורים האחרונים בכמטר בשנה, משום שמימי הירדן מנוצלים במעלה הזרם ותעשיית המינרלים מאדה את מי המלח. האגן הדרומי הרדוד התייבש בשנות השבעים; כיום יש בו בריכות אידוי תעשייתיות. קו החוף המצויר כאן הוא זה של ימינו (OpenStreetMap).|انخفض المنسوب نحو متر في السنة في العقود الأخيرة، لأن مياه نهر الأردن تُستخدم في أعلى المجرى ولأن صناعة المعادن تبخّر المياه المالحة. جفّ الحوض الجنوبي الضحل في سبعينيات القرن العشرين، وهو اليوم برك تبخير صناعية. خط الشاطئ المرسوم هنا هو خط اليوم (OpenStreetMap).
 Salt (halite) crusts on the shore of the Dead Sea.|קרומי מלח (הליט) על חוף ים המלח.|قشور من الملح (الهاليت) على شاطئ البحر الميت.
 The eastern shore, on the Jordanian side.|החוף המזרחי, בצד הירדני.|الشاطئ الشرقي، في الجانب الأردني.
 A freshwater lake about 21 km long and 210 m below sea level, fed and drained by the Jordan.|אגם מים מתוקים שאורכו כ־21 ק״מ, 210 מ׳ מתחת לפני הים; הירדן נכנס אליו ויוצא ממנו.|بحيرة عذبة طولها نحو 21 كم، على 210 م تحت مستوى سطح البحر، يدخلها نهر الأردن ويخرج منها.
@@ -33,22 +33,22 @@ Josephus and the Gospel of Luke|יוספוס והבשורה על פי לוקס|�
 the Gospels of Mark and Matthew; the usual English name|הבשורות על פי מרקוס ומתי; השם האנגלי המקובל|إنجيلا مرقس ومتى؛ وهو الاسم الإنجليزي المعتاد
 Sea of Tiberias|ים טבריה|بحر طبرية
 the Gospel of John, after Tiberias (founded c. 20 CE); Roman writers|הבשורה על פי יוחנן, על שם טבריה (שנוסדה בערך בשנת 20 לספירה); סופרים רומיים|إنجيل يوحنا، نسبةً إلى طبرية (التي أُسست نحو 20 م)؛ وكتّاب رومان
-Buḥayrat Ṭabariyya|בחירת טבריא|بحيرة طبريا
+Buḥayrat Ṭabariyya|בחיירת טבריא|بحيرة طبرية
 Arabic (“the lake of Tiberias”)|ערבית (״ימת טבריה״)|العربية («بحيرة طبرية»)
 Since 1964 Israel's National Water Carrier draws water from the lake, and its level is managed; it fell to record lows in the 2000s.|מאז 1964 המוביל הארצי של ישראל שואב מים מן האגם, ומפלסו מנוהל; בשנות האלפיים ירד לשפל שלא היה כמותו.|منذ عام 1964 يسحب مشروع «الناقل القُطري للمياه» الإسرائيلي الماء من البحيرة، ومنسوبها مضبوط؛ وقد هبط إلى أدنى مستوياته المسجلة في العقد الأول من القرن الحادي والعشرين.
 The southern end of the lake, 2014.|קצהו הדרומי של האגם, 2014.|الطرف الجنوبي للبحيرة، 2014.
-The valley north of the Sea of Galilee where the Jordan's sources gather. Until the 1950s it held a shallow lake and a large swamp.|העמק שמצפון לכנרת, שבו מתכנסים מקורות הירדן. עד שנות החמישים היו בו אגם רדוד וביצה גדולה.|السهل الواقع شمال بحيرة طبريا، حيث تلتقي منابع نهر الأردن. كانت فيه حتى خمسينيات القرن العشرين بحيرة ضحلة ومستنقع كبير.
+The valley north of the Sea of Galilee where the Jordan's sources gather. Until the 1950s it held a shallow lake and a large swamp.|העמק שמצפון לכנרת, שבו מתכנסים מקורות הירדן. עד שנות החמישים היו בו אגם רדוד וביצה גדולה.|السهل الواقع شمال بحيرة طبرية، حيث تلتقي منابع نهر الأردن. كانت فيه حتى خمسينيات القرن العشرين بحيرة ضحلة ومستنقع كبير.
 Lake Semechonitis|ימת סֶמֶכוֹניטיס|بحيرة سميخونيتيس
 Josephus, for the lake|יוספוס, לאגם|يوسيفوس، اسمًا للبحيرة
 al-Ḥūla|אל־חולה|الحولة
-Arabic, for the valley and its lake (Buḥayrat al-Ḥūla)|ערבית, לעמק ולאגם שבו (בחירת אל־חולה)|العربية، اسمًا للسهل وبحيرته (بحيرة الحولة)
+Arabic, for the valley and its lake (Buḥayrat al-Ḥūla)|ערבית, לעמק ולאגם שבו (בחיירת אל־חולה)|العربية، اسمًا للسهل وبحيرته (بحيرة الحولة)
 ʿEmeq ha-Ḥula|עמק החולה|عيمق هَحولا
 “the waters of Merom”|״מי מרום״|«مياه ميروم»
 an older identification of a Hebrew Bible battle site with the Hula lake, now widely doubted|זיהוי ישן של אתר קרב מן המקרא עם ימת החולה, שרבים מפקפקים בו כיום|مطابقة قديمة لموقع معركة في الكتاب المقدس العبري مع بحيرة الحولة، يشكّ فيها كثيرون اليوم
 Israel drained the lake and most of the swamp between 1951 and 1958 for farmland. A small part was reflooded in the 1990s (Agamon ha-Ḥula); the Hula nature reserve keeps a remnant of the swamp.|ישראל ייבשה את האגם ואת רוב הביצה בין 1951 ל־1958 לטובת קרקע חקלאית. חלק קטן הוצף מחדש בשנות התשעים (אגמון החולה); שמורת החולה משמרת שריד מן הביצה.|جفّفت إسرائيل البحيرة ومعظم المستنقع بين عامي 1951 و1958 لتحويلهما إلى أراضٍ زراعية. وأُعيد غمر جزء صغير في تسعينيات القرن العشرين (أغمون هَحولا)؛ وتحتفظ محمية الحولة الطبيعية ببقية من المستنقع.
 Lake Hula in the 1930s, before it was drained, seen from Nabi Yushaʿ.|ימת החולה בשנות השלושים, לפני שיובשה, במבט מנבי יושע.|بحيرة الحولة في ثلاثينيات القرن العشرين، قبل تجفيفها، كما تُرى من النبي يوشع.
 The valley today, with the small Agamon lake made after the draining.|העמק כיום, ובו אגמון החולה הקטן שנוצר אחרי הייבוש.|السهل اليوم، وفيه بحيرة أغمون الصغيرة التي أُنشئت بعد التجفيف.
-The northeastern arm of the Red Sea, with Aqaba and Eilat at its head.|זרועו הצפון־מזרחית של ים סוף, ובראשו עקבה ואילת.|الذراع الشمالية الشرقية للبحر الأحمر، وعند رأسه العقبة وإيلات.
+The northeastern arm of the Red Sea, with Aqaba and Eilat at its head.|זרועו הצפון־מזרחית של ים סוף, ובראשה עקבה ואילת.|الذراع الشمالية الشرقية للبحر الأحمر، وعند رأسها العقبة وإيلات.
 Sinus Aelaniticus|סינוס אֵילָניטיקוּס|سينوس أيلانيتيكوس
 Roman writers, after the port of Aila (Aqaba)|סופרים רומיים, על שם נמל אַיְלָה (עקבה)|كتّاب رومان، نسبةً إلى ميناء أيلة (العقبة)
 Khalīj al-ʿAqaba|ח׳ליג׳ אל־עקבה|خليج العقبة
@@ -56,7 +56,7 @@ Arabic, after the town of Aqaba|ערבית, על שם העיר עקבה|العر
 Mifraṣ Eilat|מפרץ אילת|مِفراتس إيلات
 modern Hebrew (“the Gulf of Eilat”)|עברית מודרנית (״מפרץ אילת״)|العبرية الحديثة («خليج إيلات»)
 The head of the gulf.|ראש המפרץ.|رأس الخليج.
-The river of the rift: from the springs under Mount Hermon through the Hula and the Sea of Galilee down to the Dead Sea, about 250 km of winding course.|נהר הבקע: מן המעיינות שלמרגלות החרמון, דרך החולה והכנרת, עד ים המלח, כ־250 ק״מ של אפיק מתפתל.|نهر الأخدود: من الينابيع عند سفح جبل الشيخ، عبر الحولة وبحيرة طبريا، نزولًا إلى البحر الميت، نحو 250 كم من المجرى المتعرج.
+The river of the rift: from the springs under Mount Hermon through the Hula and the Sea of Galilee down to the Dead Sea, about 250 km of winding course.|נהר הבקע: מן המעיינות שלמרגלות החרמון, דרך החולה והכנרת, עד ים המלח, כ־250 ק״מ של אפיק מתפתל.|نهر الأخدود: من الينابيع عند سفح جبل الشيخ، عبر الحولة وبحيرة طبرية، نزولًا إلى البحر الميت، نحو 250 كم من المجرى المتعرج.
 ha-Yarden|הירדן|هَيَّردين
 Hebrew Bible and modern Hebrew|המקרא ועברית מודרנית|الكتاب المقدس العبري والعبرية الحديثة
 Iordanēs|יוֹרדַנֵס|يوردانيس
@@ -64,13 +64,13 @@ Greek and Latin writers, the New Testament|סופרים יוונים ולטינ�
 Arabic (also the name of the province Jund al-Urdunn, and later of the country)|ערבית (גם שם הפרובינציה ג׳ונד אל־אורדון, ומאוחר יותר שם המדינה)|العربية (وهو أيضًا اسم جند الأردن، ثم اسم الدولة لاحقًا)
 al-Sharīʿa|א־שריעה|الشريعة
 Arabic popular name (“the watering place”), common in the Ottoman period and in travellers' accounts|שם עממי בערבית (״מקום השתייה״), נפוץ בתקופה העות׳מאנית ובתיאורי נוסעים|اسم شعبي بالعربية («مورد الماء»)، شائع في العهد العثماني وفي كتابات الرحالة
-Since the 1960s Israel, Jordan and Syria divert most of its water (the Kinneret, the Yarmuk); the lower Jordan is now a small stream.|מאז שנות השישים ישראל, ירדן וסוריה מַטות את רוב מימיו (הכנרת, הירמוך); הירדן התחתון הוא כיום נחל קטן.|منذ ستينيات القرن العشرين تحوّل إسرائيل والأردن وسوريا معظم مياهه (بحيرة طبريا واليرموك)؛ والمجرى الأدنى اليوم جدول صغير.
+Since the 1960s Israel, Jordan and Syria divert most of its water (the Kinneret, the Yarmuk); the lower Jordan is now a small stream.|מאז שנות השישים ישראל, ירדן וסוריה מַטות את רוב מימיו (הכנרת, הירמוך); הירדן התחתון הוא כיום נחל קטן.|منذ ستينيات القرن العشرين تحوّل إسرائيل والأردن وسوريا معظم مياهه (بحيرة طبرية واليرموك)؛ والمجرى الأدنى اليوم جدول صغير.
 The Jordan River.|נהר הירדן.|نهر الأردن.
 The Jordan on a postcard by the photographer Karimeh Abbud, about 1925.|הירדן בגלויה של הצלמת כרימה עבוד, 1925 בערך.|نهر الأردن على بطاقة بريدية للمصورة كريمة عبود، نحو 1925.
-The Jordan's largest tributary, joining it just south of the Sea of Galilee.|היובל הגדול ביותר של הירדן, הנשפך אליו מעט דרומה מן הכנרת.|أكبر روافد نهر الأردن، يلتقي به جنوب بحيرة طبريا مباشرة.
+The Jordan's largest tributary, joining it just south of the Sea of Galilee.|היובל הגדול ביותר של הירדן, הנשפך אליו מעט דרומה מן הכנרת.|أكبر روافد نهر الأردن، يلتقي به جنوب بحيرة طبرية مباشرة.
 Hieromyces / Hieromax|היֶרוֹמיקֶס / היירומקס|هييروميكيس / هيروماكس
 Greek and Latin writers|סופרים יוונים ולטינים|كتّاب يونانيون ولاتينيون
-Nahr al-Yarmūk|נהר אל־ירמוכ|نهر اليرموك
+Nahr al-Yarmūk|נהר אל־ירמוך|نهر اليرموك
 Arabic; the battle of the Yarmuk (636) is named after it|ערבית; על שמו נקרא קרב הירמוך (636)|العربية؛ وإليه تُنسب معركة اليرموك (636)
 Yarmukh|ירמוך|يرموخ
 Hebrew (rabbinic and modern)|עברית (חז״ל ומודרנית)|العبرية (الحاخامية والحديثة)
@@ -87,7 +87,7 @@ Hebrew Bible; also named on the Mesha Stele (Moabite, c. 840 BCE)|המקרא; נ
 Wādī al-Mūjib|ואדי אל־מוג׳ב|وادي الموجب
 The canyon of Wadi Mujib, with the road winding down into it.|קניון ואדי מוג׳ב, והכביש המתפתל אל תוכו.|أخدود وادي الموجب، والطريق المتعرج النازل إليه.
 The wadi at the south end of the Dead Sea, the traditional line between Moab and Edom.|הנחל שבקצהו הדרומי של ים המלח, הגבול המסורתי בין מואב לאדום.|الوادي عند الطرف الجنوبي للبحر الميت، وهو الحد التقليدي بين مؤاب وأدوم.
-Zered|זרד|زارَد
+Zered|זרד|زِرِد
 Hebrew Bible|המקרא|الكتاب المقدس العبري
 Wādī al-Ḥasā|ואדי אל־חסא|وادي الحسا
 A narrow stretch of Wadi al-Hasa, 2026.|קטע צר של ואדי אל־חסא, 2026.|مقطع ضيق من وادي الحسا، 2026.
@@ -97,7 +97,7 @@ Hebrew Bible, in the list of Dan's towns|המקרא, ברשימת ערי דן|ا
 Nahr al-ʿAwjāʾ|נהר אל־עוג׳א|نهر العوجا
 Arabic (“the winding river”)|ערבית (״הנהר המתפתל״)|العربية («النهر المتعرج»)
 ha-Yarqon|הירקון|هَيَّرقون
-Its springs were pumped away from the 1930s on (to Jerusalem, later to the Negev), and the river was badly polluted for decades; it has been partly restored since the 1990s.|מי מעיינותיו נשאבו משנות השלושים ואילך (אל ירושלים, ואחר כך אל הנגב), והנהר סבל מזיהום קשה במשך עשרות שנים; מאז שנות התשעים הוא שוקם בחלקו.|ضُخّت مياه ينابيعه بعيدًا منذ ثلاثينيات القرن العشرين (إلى القدس ثم إلى النقب)، وتلوث النهر تلوثًا شديدًا عقودًا طويلة؛ وقد أُصلح جزئيًا منذ التسعينيات.
+Its springs were pumped away from the 1930s on (to Jerusalem, later to the Negev), and the river was badly polluted for decades; it has been partly restored since the 1990s.|מי מעיינותיו נשאבו משנות השלושים ואילך (אל ירושלים, ואחר כך אל הנגב), והנהר סבל מזיהום קשה במשך עשרות שנים; מאז שנות התשעים הוא שוקם בחלקו.|ضُخّت مياه ينابيعه بعيدًا منذ ثلاثينيات القرن العشرين (إلى القدس ثم إلى النقب)، وتلوث النهر تلوثًا شديدًا عقودًا طويلة؛ وقد أُعيد تأهيله جزئيًا منذ التسعينيات.
 The Yarkon in Tel Aviv.|הירקון בתל אביב.|نهر اليركون (العوجا) في تل أبيب.
 The river of the Jezreel Valley, reaching the sea at Haifa.|נהרו של עמק יזרעאל, המגיע אל הים בחיפה.|نهر مرج ابن عامر، يصل إلى البحر عند حيفا.
 Qishon|קישון|قيشون
@@ -108,7 +108,7 @@ The largest wadi of the northern Negev, reaching the sea just south of Gaza City
 Naḥal Besor|נחל הבשור|ناحَل بِسور
 Hebrew Bible (David's pursuit of the Amalekites); modern Hebrew|המקרא (מרדף דוד אחרי העמלקים); עברית מודרנית|الكتاب المقدس العبري (مطاردة داود للعمالقة)؛ والعبرية الحديثة
 Wādī Ghazza|ואדי ע׳זה|وادي غزة
-The Besor in flow by the Tzeʾelim bridge.|שיטפון בנחל הבשור ליד גשר צאלים.|وادي البسور جاريًا بالماء عند جسر تسئيليم.
+The Besor in flow by the Tzeʾelim bridge.|זרימה בנחל הבשור ליד גשר צאלים.|وادي البسور جاريًا بالماء عند جسر تسئيليم.
 Lebanon's main river: south through the Beqaa, then west to the sea north of Tyre.|נהרה הראשי של לבנון: דרומה דרך הבקאע, ואז מערבה אל הים מצפון לצור.|النهر الرئيسي في لبنان: جنوبًا عبر البقاع، ثم غربًا إلى البحر شمال صور.
 Leontes|לֵאונטֶס|ليونتيس
 Nahr al-Līṭānī|נהר אל־ליטאני|نهر الليطاني
@@ -184,7 +184,7 @@ ha-ʿAravah|הערבה|هَعَرافا
 Hebrew Bible (where it can mean the whole rift, the Jordan Valley too) and modern Hebrew|המקרא (שבו השם עשוי לציין את הבקע כולו, גם את בקעת הירדן) ועברית מודרנית|الكتاب المقدس العبري (وقد يعني فيه الأخدود كله، وغور الأردن أيضًا) والعبرية الحديثة
 Wādī ʿAraba|ואדי ערבה|وادي عربة
 The Arabah from the air.|הערבה מן האוויר.|وادي عربة من الجو.
-The floor of the rift along the Jordan, between the Sea of Galilee and the Dead Sea, far below sea level and hot.|קרקעית הבקע לאורך הירדן, בין הכנרת לים המלח, הרבה מתחת לפני הים וחמה.|قاع الأخدود على طول نهر الأردن، بين بحيرة طبريا والبحر الميت، وهو أخفض كثيرًا من مستوى سطح البحر وحارّ.
+The floor of the rift along the Jordan, between the Sea of Galilee and the Dead Sea, far below sea level and hot.|קרקעית הבקע לאורך הירדן, בין הכנרת לים המלח, הרבה מתחת לפני הים וחמה.|قاع الأخدود على طول نهر الأردن، بين بحيرة طبرية والبحر الميت، وهو أخفض كثيرًا من مستوى سطح البحر وحارّ.
 Kikkar ha-Yarden|כיכר הירדן|كِكّار هَيَّردين
 Hebrew Bible (“the circle of the Jordan”, near Jericho)|המקרא (״כיכר הירדן״, ליד יריחו)|الكتاب المقدس العبري («دائرة الأردن»، قرب أريحا)
 Aulōn|אַוּלון|أولون
@@ -193,7 +193,7 @@ al-Ghawr|אל־ע׳ור|الغور
 Arabic (“the depression”)|ערבית (״השקע״)|العربية («المنخفض»)
 Bikʿat ha-Yarden|בקעת הירדן|بِقعات هَيَّردين
 The Jordan Valley.|בקעת הירדן.|غور الأردن.
-A basalt plateau east of the Hula and the Sea of Galilee. Who rules it in each year is shown on the borders layer.|רמת בזלת ממזרח לחולה ולכנרת. מי שולט בה בכל שנה מוצג בשכבת הגבולות.|هضبة بازلتية شرق الحولة وبحيرة طبريا. أما من يحكمها في كل سنة فمبيّن في طبقة الحدود.
+A basalt plateau east of the Hula and the Sea of Galilee. Who rules it in each year is shown on the borders layer.|רמת בזלת ממזרח לחולה ולכנרת. מי שולט בה בכל שנה מוצג בשכבת הגבולות.|هضبة بازلتية شرق الحولة وبحيرة طبرية. أما من يحكمها في كل سنة فمبيّن في طبقة الحدود.
 Hebrew Bible (a town “in Bashan”); modern Hebrew (Ramat ha-Golan)|המקרא (עיר ״בבשן״); עברית מודרנית (רמת הגולן)|الكتاب المقدس العبري (بلدة «في باشان»)؛ والعبرية الحديثة (رَمات هَجولان)
 Gaulanitis|גאולניטיס|جولانيتيس
 Josephus and Greek writers|יוספוס וסופרים יוונים|يوسيفوس وكتّاب يونانيون
@@ -279,7 +279,7 @@ The ancient synagogue at Khirbet Susiya, 2007.|בית הכנסת העתיק בח
 Mount Tabor in a coloured photograph by Félix Bonfils, late 19th century.|הר תבור בתצלום צבוע של פליקס בונפיס, סוף המאה ה־19.|جبل الطور (تابور) في صورة ملوّنة لفيليكس بونفيس، أواخر القرن التاسع عشر.
 Tel Aviv from above.|תל אביב מלמעלה.|تل أبيب من الأعلى.
 The unfinished palace of King Hussein of Jordan on Tell el-Ful, 2010.|ארמונו הבלתי גמור של חוסיין מלך ירדן בתל אל־פול, 2010.|قصر الملك حسين، ملك الأردن، غير المكتمل على تل الفول، 2010.
-Tiberias on the shore of the Sea of Galilee, 2021.|טבריה על חוף הכנרת, 2021.|طبريا على شاطئ بحيرة طبريا، 2021.
+Tiberias on the shore of the Sea of Galilee, 2021.|טבריה על חוף הכנרת, 2021.|طبرية على شاطئ بحيرة طبرية، 2021.
 Sandstone cliffs in the Timna valley, 2007.|מצוקי אבן חול בעמק תמנע, 2007.|جروف من الحجر الرملي في وادي تمنع، 2007.
 Ancient columns in the sea off Tyre, with the modern city behind, 2019.|עמודים עתיקים בים מול צור, ומאחוריהם העיר המודרנית, 2019.|أعمدة قديمة في البحر أمام صور، وخلفها المدينة الحديثة، 2019.
 Yamit before 1982.|ימית לפני 1982.|ياميت قبل عام 1982.
