@@ -117,13 +117,13 @@ The Litani in its southern course.|הליטאני בחלקו הדרומי.|ال�
 The highest mountain of the region (2,814 m), snow-capped much of the year; its springs feed the Jordan. Who holds which slope in each year is shown on the borders layer.|ההר הגבוה באזור (2,814 מ׳), מושלג בחלק גדול מן השנה; מעיינותיו מזינים את הירדן. מי מחזיק באיזה מורד בכל שנה מוצג בשכבת הגבולות.|أعلى جبال المنطقة (2,814 م)، تكسوه الثلوج معظم السنة؛ وتغذي ينابيعه نهر الأردن. أما من يسيطر على أي سفح في كل سنة فمبيّن في طبقة الحدود.
 Ḥermon|חרמון|حرمون
 Siryon and Senir|שריון ושניר|سِريون وسَنير
-the Hebrew Bible says these were the Sidonians' and the Amorites' names for it|לפי המקרא, אלה השמות שהשתמשו בהם הצידונים והאמורי|يقول الكتاب المقدس العبري إن هذين كانا اسميه عند الصيدونيين والأموريين
+the Hebrew Bible says these were the Sidonians' and the Amorites' names for it|לפי המקרא, אלה השמות שבהם כינו אותו הצידונים והאמורים|يقول الكتاب المقدس العبري إن هذين كانا اسميه عند الصيدونيين والأموريين
 Jabal al-Shaykh|ג׳בל א־שיח׳|جبل الشيخ
-Arabic (“the mountain of the elder”)|ערבית (״הר הזקן״)|العربية («جبل الرجل المسنّ»)
+Arabic (“the mountain of the elder”)|ערבית (״הר האיש הזקן״)|العربية («جبل الرجل المسنّ»)
 Jabal al-Thalj|ג׳בל א־ת׳לג׳|جبل الثلج
 Arabic (“the snow mountain”)|ערבית (״הר השלג״)|العربية («جبل الثلج»)
 The snow-covered Hermon range from the south.|רכס החרמון המושלג, מדרום.|سلسلة جبل الشيخ المكسوة بالثلج، من الجنوب.
-A ridge running from the sea at Haifa southeast toward the Jezreel Valley, up to 546 m.|רכס הנמשך מן הים בחיפה דרום־מזרחה לכיוון עמק יזרעאל, עד גובה 546 מ׳.|سلسلة تمتد من البحر عند حيفا نحو الجنوب الشرقي باتجاه مرج ابن عامر، ويبلغ ارتفاعها 546 م.
+A ridge running from the sea at Haifa southeast toward the Jezreel Valley, up to 546 m.|רכס הנמשך מן הים בחיפה דרום־מזרחה לכיוון עמק יזרעאל, עד גובה 546 מ׳.|سلسلة تمتد من البحر عند حيفا نحو الجنوب الشرقي باتجاه مرج ابن عامر، ويصل ارتفاعها إلى 546 م.
 ha-Karmel|הכרמל|هَكّرمل
 Hebrew Bible (Elijah) and modern Hebrew|המקרא (אליהו) ועברית מודרנית|الكتاب المقدس العبري (إيليا) والعبرية الحديثة
 Karmēlos|קרמֶלוֹס|كارميلوس
@@ -144,8 +144,8 @@ The Gilboa ridge.|רכס הגלבוע.|سلسلة جبال فقوعة (جلبو�
 The highest point of the Upper Galilee (1,208 m).|הנקודה הגבוהה ביותר בגליל העליון (1,208 מ׳).|أعلى نقطة في الجليل الأعلى (1,208 م).
 Jabal al-Jarmaq|ג׳בל אל־ג׳רמק|جبل الجرمق
 Har Meron|הר מירון|هَر ميرون
-modern Hebrew, after the village of Meron at its foot (Mayrūn in Arabic)|עברית מודרנית, על שם הכפר מירון שלמרגלותיו (מירון גם בערבית)|العبرية الحديثة، نسبةً إلى قرية ميرون عند سفحه (ميرون بالعربية)
-The northern slope of Mount Meron.|המורד הצפוני של הר מירון.|السفح الشمالي لجبل الجرمق.
+modern Hebrew, after the village of Meron at its foot (Mayrūn in Arabic)|עברית מודרנית, על שם הכפר מירון שלמרגלותיו (בערבית מַיְרוּן)|العبرية الحديثة، نسبةً إلى قرية ميرون عند سفحه (مَيْرون بالعربية)
+The northern slope of Mount Meron.|המורד הצפוני של הר מירון.|السفح الشمالي لجبل الجرمق (ميرون).
 The mountain above Nablus, holy to the Samaritans, who still live on it. Mount Ebal stands opposite, across the valley.|ההר שמעל שכם, הקדוש לשומרונים, החיים עליו עד היום. ממול, מעבר לעמק, ניצב הר עיבל.|الجبل المطل على نابلس، وهو مقدّس عند السامريين الذين ما زالوا يعيشون عليه. ويقابله جبل عيبال عبر الوادي.
 Har Gerizim|הר גריזים|هَر جِرِزيم
 Hebrew Bible, Samaritans, modern Hebrew|המקרא, השומרונים, עברית מודרנית|الكتاب المقدس العبري، والسامريون، والعبرية الحديثة
@@ -155,7 +155,7 @@ Excavated remains on the summit of Mount Gerizim.|שרידים שנחשפו בח
 A ridge on the edge of the Moab plateau looking over the Jordan Valley and the Dead Sea.|רכס בשולי רמת מואב הצופה אל בקעת הירדן ואל ים המלח.|سلسلة على حافة هضبة مؤاب تشرف على غور الأردن والبحر الميت.
 Nevo|נבו|نِفو
 Hebrew Bible (where Moses sees the land); also a Moabite town on the Mesha Stele|המקרא (המקום שממנו משה רואה את הארץ); גם עיר מואבית במצבת מישע|الكتاب المقدس العبري (حيث يرى موسى الأرض)؛ وأيضًا بلدة مؤابية في مسلة ميشع
-Jabal Nībū / Siyāgha|ג׳בל נבו / סיאע׳ה|جبل نيبو / صياغة
+Jabal Nībū / Siyāgha|ג׳בל ניבו / סיאע׳ה|جبل نيبو / صياغة
 Arabic; Siyagha is the ridge with the Byzantine church|ערבית; סיאע׳ה הוא הרכס שעליו הכנסייה הביזנטית|العربية؛ وصياغة هي المرتفع الذي تقوم عليه الكنيسة البيزنطية
 The view from Mount Nebo.|הנוף מהר נבו.|المنظر من جبل نيبو.
 The range along the Lebanese coast, rising above 3,000 m in the north.|הרכס שלאורך חוף לבנון, המתנשא בצפונו ליותר מ־3,000 מ׳.|السلسلة الممتدة على طول الساحل اللبناني، ويزيد ارتفاعها على 3,000 م في الشمال.
@@ -171,7 +171,7 @@ Greek writers (“opposite Lebanon”)|סופרים יוונים (״מול הל�
 al-Jabal al-Sharqī|אל־ג׳בל א־שרקי|الجبل الشرقي
 Arabic (“the eastern mountain”)|ערבית (״ההר המזרחי״)|العربية («الجبل الشرقي»)
 The Anti-Lebanon seen from ʿAnjar in the Beqaa.|מול הלבנון, במבט מענג׳ר שבבקאע.|سلسلة جبال لبنان الشرقية كما تُرى من عنجر في البقاع.
-The wide plain between the Galilee and the Samarian hills, the main road from the coast to the Jordan; Megiddo guards its western pass.|המישור הרחב שבין הגליל להרי השומרון, הדרך הראשית מן החוף אל הירדן; מגידו שולטת על המעבר המערבי אליו.|السهل الواسع بين الجليل وجبال السامرة، وهو الطريق الرئيسي من الساحل إلى نهر الأردن؛ وتحرس مجدو ممرّه الغربي.
+The wide plain between the Galilee and the Samarian hills, the main road from the coast to the Jordan; Megiddo guards its western pass.|המישור הרחב שבין הגליל להרי השומרון, הדרך הראשית מן החוף אל הירדן; מגידו שומרת על המעבר המערבי אליו.|السهل الواسع بين الجليل وجبال السامرة، وهو الطريق الرئيسي من الساحل إلى نهر الأردن؛ وتحرس مجدو ممرّه الغربي.
 ʿEmeq Yizreʿel|עמק יזרעאל|عيمق يِزرعيل
 Hebrew Bible (after the town of Jezreel) and modern Hebrew (ha-ʿEmeq)|המקרא (על שם העיר יזרעאל) ועברית מודרנית (העמק)|الكتاب المقدس العبري (نسبةً إلى بلدة يزرعيل) والعبرية الحديثة (هَعيمق)
 the Great Plain / Esdraelon|המישור הגדול / אסדרֵלון|السهل الكبير / إسدريلون
@@ -179,14 +179,14 @@ Greek writers (Josephus, the Book of Judith)|סופרים יוונים (יוספ
 Marj Ibn ʿĀmir|מרג׳ אבן עאמר|مرج ابن عامر
 Much of it was marshy until the 1920s, when land bought by the Jewish National Fund from the Sursuq family was drained. The Arab tenant farmers living on it had to leave; how many, and on what terms, is disputed.|חלק גדול ממנו היה ביצתי עד שנות העשרים, אז נוקזו האדמות שקנתה הקרן הקיימת לישראל ממשפחת סורסוק. האריסים הערבים שחיו עליהן נאלצו לעזוב; כמה היו ובאילו תנאים עזבו, על כך חלוקות הדעות.|كان جزء كبير منه مستنقعات حتى عشرينيات القرن العشرين، حين جُففت الأراضي التي اشتراها الصندوق القومي اليهودي من عائلة سرسق. واضطر المزارعون العرب المستأجرون الذين كانوا يعيشون عليها إلى الرحيل؛ أما عددهم والشروط التي رحلوا بها فمختلَف فيهما.
 Fields of the Jezreel Valley, 1962.|שדות עמק יזרעאל, 1962.|حقول مرج ابن عامر، 1962.
-The dry rift valley from the Dead Sea south to the Gulf of Aqaba; today the Israel–Jordan border runs down it.|עמק הבקע היבש מים המלח דרומה עד מפרץ אילת; כיום עובר לאורכו גבול ישראל–ירדן.|وادي الأخدود الجاف من البحر الميت جنوبًا إلى خليج العقبة؛ وتمتد فيه اليوم الحدود بين إسرائيل والأردن.
+The dry rift valley from the Dead Sea south to the Gulf of Aqaba; today the Israel–Jordan border runs down it.|עמק הבקע היבש מים המלח דרומה עד מפרץ עקבה (מפרץ אילת); כיום עובר לאורכו גבול ישראל–ירדן.|وادي الأخدود الجاف من البحر الميت جنوبًا إلى خليج العقبة؛ وتمتد فيه اليوم الحدود بين إسرائيل والأردن.
 ha-ʿAravah|הערבה|هَعَرافا
 Hebrew Bible (where it can mean the whole rift, the Jordan Valley too) and modern Hebrew|המקרא (שבו השם עשוי לציין את הבקע כולו, גם את בקעת הירדן) ועברית מודרנית|الكتاب المقدس العبري (وقد يعني فيه الأخدود كله، وغور الأردن أيضًا) والعبرية الحديثة
 Wādī ʿAraba|ואדי ערבה|وادي عربة
 The Arabah from the air.|הערבה מן האוויר.|وادي عربة من الجو.
 The floor of the rift along the Jordan, between the Sea of Galilee and the Dead Sea, far below sea level and hot.|קרקעית הבקע לאורך הירדן, בין הכנרת לים המלח, הרבה מתחת לפני הים וחמה.|قاع الأخدود على طول نهر الأردن، بين بحيرة طبرية والبحر الميت، وهو أخفض كثيرًا من مستوى سطح البحر وحارّ.
 Kikkar ha-Yarden|כיכר הירדן|كِكّار هَيَّردين
-Hebrew Bible (“the circle of the Jordan”, near Jericho)|המקרא (״כיכר הירדן״, ליד יריחו)|الكتاب المقدس العبري («دائرة الأردن»، قرب أريحا)
+Hebrew Bible (“the circle of the Jordan”, near Jericho)|המקרא (מעגל הירדן, ליד יריחו)|الكتاب المقدس العبري («دائرة الأردن»، قرب أريحا)
 Aulōn|אַוּלון|أولون
 Greek writers, e.g. Eusebius (“the trough”)|סופרים יוונים, למשל אוסביוס (״השקע״)|كتّاب يونانيون، منهم يوسابيوس («المنخفض الطولي»)
 al-Ghawr|אל־ע׳ור|الغور
@@ -201,9 +201,9 @@ The Golan, with the Hermon on the left, 2007.|הגולן, ומשמאל החרמ�
 The dry east slope of the hills falling from Jerusalem and Hebron to the Dead Sea.|המורד המזרחי היבש של ההרים, היורד מירושלים ומחברון אל ים המלח.|المنحدر الشرقي الجاف للجبال، النازل من القدس والخليل إلى البحر الميت.
 Midbar Yehudah|מדבר יהודה|مِدبار يِهودا
 Hebrew Bible (“the wilderness of Judah”) and modern Hebrew|המקרא (״מדבר יהודה״) ועברית מודרנית|الكتاب المقدس العبري («برية يهوذا») والعبرية الحديثة
-Hills of the Judaean Desert.|גבעות במדבר יהודה.|تلال في برية يهوذا (صحراء القدس).
+Hills of the Judaean Desert.|גבעות במדבר יהודה.|تلال في برية يهوذا.
 The southern dry land. In the Hebrew Bible “the Negev” is a smaller area around Beersheba and Arad; today the name covers the whole triangle down to Eilat.|הארץ היבשה שבדרום. במקרא ״הנגב״ הוא אזור קטן יותר, סביב באר שבע וערד; כיום השם חל על כל המשולש עד אילת.|الأرض الجافة في الجنوب. في الكتاب المقدس العبري «النقب» منطقة أصغر حول بئر السبع وعراد؛ أما اليوم فيشمل الاسم المثلث كله حتى إيلات.
-ha-Negev|הנגב|هَنّيجِف
+ha-Negev|הנגב|هَنّيغِف
 Hebrew Bible (“the dry land, the south”) and modern Hebrew|המקרא (״הארץ היבשה, הדרום״) ועברית מודרנית|الكتاب المقدس العبري («الأرض الجافة، الجنوب») والعبرية الحديثة
 al-Naqab|א־נקב|النقب
 An acacia in the Negev.|שיטה בנגב.|شجرة سنط في النقب.
@@ -211,15 +211,15 @@ An erosion cirque (not an impact crater) about 40 km long, up to 10 km wide and 
 Wādī Ramān|ואדי רמאן|وادي رمان
 Arabic, the wadi that drains it|ערבית, הוואדי המנקז אותו|العربية، وهو الوادي الذي يصرّف مياهها
 Makhtesh Ramon from its western rim.|מכתש רמון משפתו המערבית.|مختيش رمون من حافته الغربية.
-The peninsula between Africa and Asia. Which mountain is the biblical Mount Sinai is debated; Jabal Musa, by St Catherine's monastery, is the old Christian identification.|חצי האי שבין אפריקה לאסיה. איזה הר הוא הר סיני המקראי, על כך חלוקות הדעות; ג׳בל מוסא, ליד מנזר סנטה קתרינה, הוא הזיהוי הנוצרי הישן.|شبه الجزيرة بين أفريقيا وآسيا. أما أي جبل هو جبل سيناء المذكور في الكتاب المقدس العبري فموضع نقاش؛ وجبل موسى، قرب دير القديسة كاترينا، هو المطابقة المسيحية القديمة.
+The peninsula between Africa and Asia. Which mountain is the biblical Mount Sinai is debated; Jabal Musa, by St Catherine's monastery, is the old Christian identification.|חצי האי שבין אפריקה לאסיה. איזה הר הוא הר סיני המקראי, על כך חלוקות הדעות; ג׳בל מוסא, ליד מנזר סנטה קתרינה, הוא הזיהוי הנוצרי הקדום.|شبه الجزيرة بين أفريقيا وآسيا. أما أي جبل هو جبل سيناء المذكور في الكتاب المقدس العبري فموضع جدل؛ وجبل موسى، قرب دير القديسة كاترينا، هو الموقع الذي حدّده التقليد المسيحي القديم.
 Hebrew Bible (the mountain and the wilderness); the whole peninsula was named after it later|המקרא (ההר והמדבר); חצי האי כולו נקרא על שמו מאוחר יותר|الكتاب المقدس العبري (الجبل والبرية)؛ وسُميت شبه الجزيرة كلها باسمه لاحقًا
 Sīnāʾ|סינא|سيناء
 Mountains of southern Sinai.|הרים בדרום סיני.|جبال في جنوب سيناء.
 The low rolling hills between the coastal plain and the Judaean hills, Lachish's country.|הגבעות הנמוכות והמתונות שבין מישור החוף להרי יהודה, ארצה של לכיש.|التلال المنخفضة المتموجة بين السهل الساحلي وجبال يهوذا، وهي منطقة لخيش.
 ha-Shefelah|השפלה|هَشّفيلا
 Hebrew Bible (“the lowland”) and modern Hebrew|המקרא (״הארץ הנמוכה״) ועברית מודרנית|الكتاب المقدس العبري («الأرض المنخفضة») والعبرية الحديثة
-Wooded hills of the Shephelah near Tarum, 2022.|גבעות מיוערות בשפלה ליד תרום, 2022.|تلال مشجّرة في الشفيلة قرب تاروم، 2022.
-The coastal plain north of the Yarkon, once sand ridges, swamps and oak forest.|מישור החוף שמצפון לירקון, שהיו בו בעבר רכסי חול, ביצות ויער אלונים.|السهل الساحلي شمال نهر العوجا (اليركون)، وكان في الماضي كثبانًا رملية ومستنقعات وغابة بلوط.
+Wooded hills of the Shephelah near Tarum, 2022.|גבעות מיוערות בשפלה ליד תרום, 2022.|تلال حرجية في الشفيلة قرب تاروم، 2022.
+The coastal plain north of the Yarkon, once sand ridges, swamps and oak forest.|מישור החוף שמצפון לירקון, שהיו בו בעבר רכסי חול, ביצות ויער אלונים.|السهل الساحلي شمال نهر العوجا (اليركون)، وكان في الماضي تلالًا رملية ومستنقعات وغابة بلوط.
 ha-Sharon|השרון|هَشّارون
 Sarōn|סרון|سارون
 Fields of the southern Sharon plain from the air.|שדות בדרום השרון, מן האוויר.|حقول في جنوب سهل الشارون، من الجو.
@@ -240,8 +240,8 @@ Excavated remains at Beit Sheʾan, 2013.|שרידים שנחשפו בחפירו�
 The old city of Bethlehem, 2016.|העיר העתיקה של בית לחם, 2016.|البلدة القديمة في بيت لحم، 2016.
 The harbour of Caesarea, in the national park.|נמל קיסריה, בתחומי הגן הלאומי.|ميناء قيسارية، في الحديقة الوطنية.
 Daliyat al-Karmel on the Carmel ridge, 2011.|דאלית אל־כרמל על רכס הכרמל, 2011.|دالية الكرمل على سلسلة الكرمل، 2011.
-A panoramic view of Damascus.|מבט פנורמי על דמשק.|منظر عام لدمشق.
-The shore at Tel Dor, about 1982.|החוף בתל דור, 1982 בערך.|الشاطئ عند تل دور (الطنطورة)، نحو 1982.
+A panoramic view of Damascus.|מבט פנורמי על דמשק.|منظر بانورامي لدمشق.
+The shore at Tel Dor, about 1982.|החוף בתל דור, 1982 בערך.|الشاطئ عند تل دور، نحو 1982.
 Eilat and its mountains from the promenade, 2014.|אילת והריה מן הטיילת, 2014.|إيلات وجبالها من الكورنيش، 2014.
 Gaza City in December 2007. Much of what is seen here was destroyed in the war that began in October 2023.|העיר עזה בדצמבר 2007. חלק גדול ממה שנראה כאן נהרס במלחמה שהחלה באוקטובר 2023.|مدينة غزة في كانون الأول/ديسمبر 2007. دُمّر كثير مما يظهر هنا في الحرب التي بدأت في تشرين الأول/أكتوبر 2023.
 The village of al-Jib, photographed in the 1930s.|הכפר אל־ג׳יב, בצילום משנות השלושים.|قرية الجيب، في صورة من ثلاثينيات القرن العشرين.
@@ -267,10 +267,10 @@ Nablus between Mount Gerizim and Mount Ebal, 2013.|שכם בין הר גריזי
 Nazareth, with the Basilica of the Annunciation, 2009.|נצרת ובזיליקת הבשורה, 2009.|الناصرة وكنيسة البشارة، 2009.
 The mosque and tomb of Nabi Samwil, 2012.|מסגד נבי סמואל והקבר שבו, 2012.|مسجد النبي صموئيل وقبره، 2012.
 Ad-Deir, “the Monastery”, at Petra, 2013.|א־דיר, ״המנזר״, בפטרה, 2013.|الدير في البتراء، 2013.
-Caves at Qumran, where the Dead Sea Scrolls were found.|מערות בקומראן, במקום שבו נמצאו מגילות ים המלח.|كهوف في قمران، حيث عُثر على مخطوطات البحر الميت.
+Caves at Qumran, where the Dead Sea Scrolls were found.|מערות בקומראן, שבהן נמצאו מגילות ים המלח.|كهوف في قمران، حيث عُثر على مخطوطات البحر الميت.
 Al-Manara square in Ramallah, 2022.|כיכר אל־מנארה ברמאללה, 2022.|دوار المنارة في رام الله، 2022.
 The White Tower of Ramla, built in 1318, in 2006.|המגדל הלבן ברמלה, שנבנה ב־1318, בשנת 2006.|البرج الأبيض في الرملة، الذي بُني عام 1318، في عام 2006.
-Safed on its hill, 2006.|צפת על ההר, 2006.|صفد على جبلها، 2006.
+Safed on its hill, 2006.|צפת על גבעתה, 2006.|صفد على تلّتها، 2006.
 David Ben-Gurion's house at Sde Boker, 2008.|ביתו של דוד בן־גוריון בשדה בוקר, 2008.|بيت دافيد بن غوريون في سديه بوكير، 2008.
 Sepphoris (Tzippori) from the air.|ציפורי מן האוויר.|صفورية (تسيبوري) من الجو.
 Naama Bay at Sharm el-Sheikh, 2009.|מפרץ נעמה בשארם א־שייח׳, 2009.|خليج نعمة في شرم الشيخ، 2009.
@@ -278,20 +278,20 @@ Sidon, with the Crusader Sea Castle in front, 2013.|צידון, ובחזית מ�
 The ancient synagogue at Khirbet Susiya, 2007.|בית הכנסת העתיק בח׳רבת סוסיא, 2007.|الكنيس القديم في خربة سوسيا، 2007.
 Mount Tabor in a coloured photograph by Félix Bonfils, late 19th century.|הר תבור בתצלום צבוע של פליקס בונפיס, סוף המאה ה־19.|جبل الطور (تابور) في صورة ملوّنة لفيليكس بونفيس، أواخر القرن التاسع عشر.
 Tel Aviv from above.|תל אביב מלמעלה.|تل أبيب من الأعلى.
-The unfinished palace of King Hussein of Jordan on Tell el-Ful, 2010.|ארמונו הבלתי גמור של חוסיין מלך ירדן בתל אל־פול, 2010.|قصر الملك حسين، ملك الأردن، غير المكتمل على تل الفول، 2010.
+The unfinished palace of King Hussein of Jordan on Tell el-Ful, 2010.|ארמונו הבלתי גמור של חוסיין מלך ירדן בתל אל־פול, 2010.|القصر غير المكتمل للملك الأردني حسين على تل الفول، 2010.
 Tiberias on the shore of the Sea of Galilee, 2021.|טבריה על חוף הכנרת, 2021.|طبرية على شاطئ بحيرة طبرية، 2021.
 Sandstone cliffs in the Timna valley, 2007.|מצוקי אבן חול בעמק תמנע, 2007.|جروف من الحجر الرملي في وادي تمنع، 2007.
 Ancient columns in the sea off Tyre, with the modern city behind, 2019.|עמודים עתיקים בים מול צור, ומאחוריהם העיר המודרנית, 2019.|أعمدة قديمة في البحر أمام صور، وخلفها المدينة الحديثة، 2019.
 Yamit before 1982.|ימית לפני 1982.|ياميت قبل عام 1982.
 Anchor: the Hebrew Bible's border descriptions (e.g. Numbers 34) for “the Great Sea”, with text and translation checked.|עוגן: תיאורי הגבולות במקרא (למשל במדבר לד) ל״ים הגדול״, בנוסח ובתרגום בדוקים.|مرتكز: أوصاف الحدود في الكتاب المقدس العبري (مثل سفر العدد 34) لـ«البحر الكبير»، مع نصّ وترجمة مدققين.
-Earlier shorelines (e.g. 1900s, 1960s) as their own outlines; a photo anchor of the shoreline drop.|קווי חוף קודמים (למשל מן העשור הראשון של המאה ה־20 ומשנות השישים) כקווי מתאר נפרדים; תצלום כעוגן לירידת קו החוף.|خطوط الشاطئ السابقة (مثل العقد الأول من القرن العشرين وستينياته) كحدود مستقلة؛ وصورة مرتكزًا لانحسار الشاطئ.
-Anchor candidates for each name (Hebrew Bible, Josephus, the Gospels, an early Arabic geographer), quoted from checked editions.|מועמדים לעוגן לכל שם (המקרא, יוספוס, הבשורות, גאוגרף ערבי קדום), בציטוט ממהדורות בדוקות.|مرتكزات مرشّحة لكل اسم (الكتاب المقدس العبري، ويوسيفوس، والأناجيل، وجغرافي عربي مبكر)، مقتبسة من طبعات مدققة.
-Draw the lake and swamp as they were before 1951 (from the British survey maps), shown only on stops before the draining. Removal check: the Arab villages of the valley in 1948 belong to their own city/village stops.|לצייר את האגם ואת הביצה כפי שהיו לפני 1951 (לפי מפות הסקר הבריטיות), רק בתחנות שלפני הייבוש. בדיקת הרחקה: הכפרים הערביים של העמק ב־1948 שייכים לתחנות העיר או הכפר שלהם.|رسم البحيرة والمستنقع كما كانا قبل 1951 (من خرائط المساحة البريطانية)، في المحطات السابقة للتجفيف فقط. مراجعة الإبعاد: القرى العربية في السهل عام 1948 تُعرض في محطات مدنها وقراها.
+Earlier shorelines (e.g. 1900s, 1960s) as their own outlines; a photo anchor of the shoreline drop.|קווי חוף קודמים (למשל מן העשור הראשון של המאה ה־20 ומשנות השישים) כקווי מתאר נפרדים; תצלום כעוגן לירידת קו החוף.|خطوط الشاطئ السابقة (مثل العقد الأول من القرن العشرين وستينياته) كخطوط مستقلة؛ وصورة تُتخذ مرتكزًا لانحسار الشاطئ.
+Anchor candidates for each name (Hebrew Bible, Josephus, the Gospels, an early Arabic geographer), quoted from checked editions.|מועמדים לעוגן לכל שם (המקרא, יוספוס, הבשורות, גאוגרף ערבי קדום), בציטוט ממהדורות בדוקות.|مرتكزات مرشّحة لكل اسم (الكتاب المقدس العبري، ويوسيفوس، والأناجيل، وجغرافي عربي قديم)، مقتبسة من طبعات مدققة.
+Draw the lake and swamp as they were before 1951 (from the British survey maps), shown only on stops before the draining. Removal check: the Arab villages of the valley in 1948 belong to their own city/village stops.|לצייר את האגם ואת הביצה כפי שהיו לפני 1951 (לפי מפות הסקר הבריטיות), רק בתחנות שלפני הייבוש. בדיקת הרחקה: הכפרים הערביים של העמק ב־1948 שייכים לתחנות העיר או הכפר שלהם.|رسم البحيرة والمستنقع كما كانا قبل 1951 (من خرائط المساحة البريطانية)، في المحطات السابقة للتجفيف فقط. مراجعة الإبعاد: القرى العربية في الوادي عام 1948 تُدرج في محطات المدن والقرى الخاصة بها.
 Anchors for each name. The upper Jordan's sources (Dan, Banias, Hasbani) as their own features.|עוגנים לכל שם. מקורות הירדן העליון (דן, בניאס, חצבאני) כפריטים בפני עצמם.|مرتكزات لكل اسم. ومنابع الأردن الأعلى (الدان وبانياس والحاصباني) كمعالم مستقلة.
 Anchor: the Mesha Stele line naming the Arnon, from the Louvre photo, with a checked transcription and translation. Shape of the wadi from OpenStreetMap.|עוגן: השורה במצבת מישע המזכירה את ארנון, מתצלום הלובר, עם תעתיק ותרגום בדוקים. תוואי הנחל מ־OpenStreetMap.|مرتكز: السطر الذي يذكر أرنون في مسلة ميشع، من صورة متحف اللوفر، مع نقل حرفي وترجمة مدققين. وشكل الوادي من OpenStreetMap.
 Christian tradition places the Transfiguration here; when that tradition is first attested needs an anchor.|המסורת הנוצרית ממקמת כאן את ההשתנות (הטרנספיגורציה); דרוש עוגן לשאלה מתי מסורת זו מתועדת לראשונה.|يضع التقليد المسيحي هنا حادثة التجلي؛ أما متى وُثّق هذا التقليد أول مرة فيحتاج إلى مرتكز.
 The 1920s Sursuq sale and the tenants' eviction may meet the removal rule (a ban on living somewhere); check and, if so, give it its own stop.|ייתכן שמכירת אדמות סורסוק בשנות העשרים ופינוי האריסים עונים על כלל ההרחקה (איסור לחיות במקום); יש לבדוק, ואם כן, לתת להם תחנה משלהם.|قد ينطبق على بيع أراضي سرسق في عشرينيات القرن العشرين وإخلاء المزارعين المستأجرين معيارُ الإبعاد (منع السكن في مكان)؛ يُراجَع ذلك، وإن انطبق تُخصَّص له محطة مستقلة.
 Its Arabic names (several, by area) to add with a checked source.|שמותיו בערבית (כמה שמות, לפי אזור) יתווספו עם מקור בדוק.|تُضاف أسماؤها العربية (وهي عدة أسماء بحسب المنطقة) مع مصدر مدقق.
-Its outline from open data; the Nabataean Incense Road crossing it (Saharonim) as a site.|קו המתאר שלו מנתונים פתוחים; דרך הבשמים הנבטית החוצה אותו (סהרונים) כאתר.|حدودها من بيانات مفتوحة؛ وطريق البخور النبطي الذي يعبرها (سهرونيم) كموقع.
+Its outline from open data; the Nabataean Incense Road crossing it (Saharonim) as a site.|קו המתאר שלו מנתונים פתוחים; דרך הבשמים הנבטית החוצה אותו (סהרונים) כאתר.|خطّها الخارجي من بيانات مفتوحة؛ وطريق البخور النبطي الذي يعبرها (سهرونيم) كموقع.
 Unknown photographer|צלם לא ידוע|مصوّر مجهول
 public domain|נחלת הכלל|ملكية عامة
