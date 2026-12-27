@@ -401,6 +401,7 @@ footer{padding-block:28px;color:var(--white-3);font-family:var(--sans);font-size
     {img:"img/beta-crusader.jpg",era:"crusader",alt:"The beta map in the Crusader period: the Kingdom of Jerusalem and its lordships",cap:"The Crusader kingdom, 1099–1187: a patchwork of royal lands and lordships, with Saladin's lands around it."},
     {img:"img/beta-1949.jpg",era:"y1949",alt:"The beta map, 1949–1967: the armistice lines",cap:"The armistice lines, 1949–1967: the first firm borders on the map, with the events of 1947–49 each as its own stop."}];
   const img=document.getElementById('pv-img'),cap=document.getElementById('pv-cap'),link=document.getElementById('pv-link'),bs=[...document.querySelectorAll('.pv-tabs button')];
+  if(window.ATLAS_LANG){S.forEach(x=>{x.img=x.img.replace('.jpg','-'+ATLAS_LANG+'.jpg');});img.src=S[0].img;}   // the same pictures with the map in Hebrew or Arabic
   S.forEach(x=>{const i=new Image();i.src=x.img;});
   bs.forEach(b=>b.addEventListener('click',()=>{const x=S[+b.dataset.k];img.src=x.img;img.alt=x.alt;cap.textContent=x.cap;link.href='/beta/merged/#'+x.era;bs.forEach(o=>o.setAttribute('aria-pressed',o===b?'true':'false'));}));
 })();
