@@ -51,7 +51,8 @@ function perPeriod(from, to, f){
 }
 
 const PERIOD_ANCHORS = [
-  {site:"cod", status:"draft",
+  {site:"cod", status:"draft", pending:true,
+   proves:"Nothing about Jerusalem yet. The photo shows the kind of figurine on which Egyptians wrote the names of places they cursed. The line usually read as Jerusalem will be added once the edition has been seen.",
    photo:{src:FP+"Execration_Figurine_-_E.7465.jpg?width=960", caption:"An Egyptian execration figurine of the type that names Jerusalem, Royal Museums of Art and History, Brussels (E.7465). Whether this one names it is not established.", credit:"U0045269, CC BY-SA 4.0", href:C+"Execration_Figurine_-_E.7465.jpg"},
    claim:"In the Middle Bronze Age Jerusalem was a walled Canaanite town on the south-eastern ridge above the Gihon spring. Egyptian execration texts of the 19th–18th centuries BCE curse a place usually read as Rušalimum, Jerusalem.",
    where:"Execration texts: the Berlin bowls (K. Sethe, Die Ächtung feindlicher Fürsten, 1926, e 27–28) and the Brussels figurines (G. Posener, Princes et pays d'Asie et de Nubie, 1940, E 45). Egyptian spelling and pages to check: no quote is given until the edition is seen.",
@@ -61,6 +62,8 @@ const PERIOD_ANCHORS = [
    claim:"In the Late Bronze Age Urusalim (Jerusalem) was the seat of Abdi-Heba, a local ruler loyal to Egypt, whose letters to Pharaoh survive among the Amarna tablets (c. 1350 BCE). In this one he complains that his neighbours have taken Rubutu and now threaten Jerusalem.",
    quote:"e-nu-ma la-qi₂-ši iri ru-bu-ta₂#{ki#} / u₃ i-na-an-na iri u₂-ru-sa#-lim#{ki}",
    trans:"after they have taken the town of Rubutu, now (they seek) the town of Urusalim (Jerusalem)", transNote:"literal translation; # marks damaged signs (CDLI). J. A. Knudtzon (Die El-Amarna-Tafeln, 1915, p. 872) reads ru-bu-[d]a; his German (p. 873): ‘nachdem sie Rubu[d]a genommen haben, [s]o (suchen sie) jetzt Urus[a]l[i]m (zu nehmen)’",
+   proves:"A town called Urusalim, Jerusalem, existed around 1350 BCE: its name is written on this clay letter to the king of Egypt. The letter does not say where the town stood; that comes from excavation.",
+   checked:"27 Dec 2026", checkedWith:"the transliteration at CDLI (P271091)",
    where:"Amarna letter EA 289 (Abdi-Heba of Jerusalem to Pharaoh), obverse lines 13–14; in lines 11–12 he names Milkilu and Tagi as the attackers. Transliteration as on CDLI (P271091). Clay tablet found at el-Amarna, Egypt; Vorderasiatisches Museum, Berlin, VAT 1645 + VAT 2709. The same tablet anchors Shechem on the Nablus map.",
    more:["Abdi-Heba's letters are EA 285–290. Urusalim is named in EA 287 (obverse 25, 46, 60; reverse 1, 3; Knudtzon p. 865: ‘dieses Land von Urusalim’) and EA 290 (reverse 1: ‘iri kur u₂-ru-ša₁₀-lim{ki} šu-mu-ša’, ‘a town of the land of Urusalim, whose name…’), CDLI P271090, P271092.", "Late Bronze remains on the ridge are scant; how large Jerusalem was is debated (N. Na'aman vs I. Finkelstein; to cite)."],
    alt:"That the letters show a real city-state of some size is accepted; how much of the town has been found is debated. The Bible's name for the pre-Israelite city is Jebus (Judges 19:10)."},

@@ -30,6 +30,24 @@ const spanOf = o => o.exact && o.to - o.from === 1 ? (o.from < 0 ? -o.from + " B
 const phaseAt = (site, y) => site.phases.find(p => y >= p.from && y < p.to);
 // Something to open: a picture or a quoted source, not only a claim whose source is still to come.
 const hasEvidence = a => !!a && !!(a.quote || a.photo || (a.also || []).some(x => x.quote || x.photo));
+// How complete an anchor is (27 Dec 2026). Said on the card for every piece, never guessed upwards:
+//   checked:"27 Dec 2026"  the words shown were compared with the source or edition named in checkedWith
+//   pending:true           the source is named but its words are not shown yet, even if a picture illustrates it
+//   photo.find:true        the picture is of the evidence itself, not only of the place or of something similar
+const levelOf = x => x.pending ? "pending" : x.quote ? (x.checked ? "checked" : "unchecked") : x.photo ? (x.photo.find ? "find" : "photo") : "pending";
+const LEVELS = {
+  checked: ["Text checked", "These words were compared with the published source."],
+  unchecked: ["Text not yet checked", "The words are shown, but have not had a second check against the published source."],
+  find: ["Photo of the find", "The picture shows the evidence itself."],
+  photo: ["Photo only", "The picture shows the place. The evidence itself is still to come."],
+  pending: ["Quote pending", "The source is named. Its words are not shown until the edition has been seen."]
+};
+// Only a picture of the place, or a source still unread: the dot is pale.
+const isPartial = a => hasEvidence(a) && ![a, ...(a.also || [])].some(x => ["checked", "unchecked", "find"].includes(levelOf(x)));
+function badge(x){
+  const k = levelOf(x), b = mk("span", "badge b-" + k, LEVELS[k][0]);
+  b.title = LEVELS[k][1]; return b;
+}
 // The anchor a spot shows in a period: its own, else the period's main anchor if it sits on this spot.
 const anchorOf = (c, i, s, p) => (p && p.anchor) || (c.anchors[i] && c.anchors[i].site === s.id ? c.anchors[i] : null);
 // The anchor to show first for a city in a year: the period's main one, else any spot's. {a, site} or null.
@@ -56,7 +74,8 @@ function cityAt(c, y){
   const cn = c.cityNames.find(n => y >= n.from && y < n.to);
   let name = (cn && cn.name) || c.name, ruin = ph.length > 0 && ph.every(p => p.state === "ruin");
   if (/^\(.*\)$/.test(name)){ name = c.name + " · " + name.slice(1, -1); ruin = true; }   // e.g. "(no town)"
-  return {stop, ruin, event: isEvent(stop), name, has: !!firstAnchor(c, y)};
+  const fa = firstAnchor(c, y);
+  return {stop, ruin, event: isEvent(stop), name, has: !!fa, part: !!fa && isPartial(fa.a)};
 }
 
 // Regions for the side list, from where the city lies.
@@ -153,7 +172,7 @@ function labels(){
     shown.add(c.id);
     const d = marks[c.id];
     d.querySelector(".cl").textContent = window.T ? T(at.name) : at.name;   // translated here: the box below measures the name as shown
-    d.className = "cmk on" + (at.main ? " main" : "") + (at.ruin ? " ruin" : "") + (at.event ? " ev" : "") + (at.has ? " has" : "");
+    d.className = "cmk on" + (at.main ? " main" : "") + (at.ruin ? " ruin" : "") + (at.event ? " ev" : "") + (at.has ? " has" : "") + (at.part ? " part" : "");
     d.tabIndex = 0; d.setAttribute("aria-label", at.name + (at.ruin ? " (ruin)" : "") + (at.has ? " (has an anchor)" : "") + ": open");
     if (at.dup){ d.classList.add("pr", "nolbl"); boxes.push(d.querySelector(".cd").getBoundingClientRect()); return; }
     // the name goes right of the dot, else left, above or below; if it fits nowhere only the dot shows
@@ -183,7 +202,7 @@ function sideList(){
     const ul = mk("ul");
     xs.forEach(({c, at}) => {
       const li = mk("li"), b = mk("button");
-      b.type = "button"; b.className = (at.main ? "main" : "") + (at.ruin ? " ruin" : "") + (at.event ? " ev" : "") + (at.has ? " has" : "");
+      b.type = "button"; b.className = (at.main ? "main" : "") + (at.ruin ? " ruin" : "") + (at.event ? " ev" : "") + (at.has ? " has" : "") + (at.part ? " part" : "");
       b.append(mk("span", "d"), mk("span", null, at.name));
       if (at.name !== c.name && !c.name.includes(at.name)) b.append(mk("small", null, "(" + c.name + ")"));
       b.addEventListener("click", () => {
@@ -241,7 +260,7 @@ function anchorTeaser(a, open){
     const t = s.slice(0, n), m = /^.{40,}[.!?;](?=\s)/.exec(t);
     return m ? m[0].replace(/;$/, " …") : t.replace(/\s+\S*$/, "") + " …"; };
   const w = mk("button", "tease"); w.type = "button";
-  w.append(mk("span", "label", "Anchor"));
+  const lr = mk("span", "lrow"); lr.append(mk("span", "label", "Anchor"), badge(x)); w.append(lr);
   if (x.role) w.append(mk("span", "role", ROLES[x.role] || x.role));
   if (x.photo){
     const im = document.createElement("img"); im.src = /^https?:|^\//.test(x.photo.src) ? x.photo.src : "../atlas/" + x.photo.src; im.alt = "";
@@ -496,7 +515,7 @@ function update(){
     const p = phaseAt(s, year), e = siteEls[s.id];
     if (e){
       e.classList.toggle("on", !!p); e.tabIndex = p ? 0 : -1;
-      if (p){ e.querySelector(".lbl").textContent = p.name; e.classList.toggle("ruin", p.state === "ruin"); e.classList.toggle("has", hasEvidence(anchorOf(cur, i, s, p))); e.setAttribute("aria-label", p.name); }
+      if (p){ e.querySelector(".lbl").textContent = p.name; e.classList.toggle("ruin", p.state === "ruin"); e.classList.toggle("has", hasEvidence(anchorOf(cur, i, s, p))); e.classList.toggle("part", isPartial(anchorOf(cur, i, s, p))); e.setAttribute("aria-label", p.name); }
       e.classList.toggle("sel", selected === s.id && !!p);
     }
     if (p) visible.push({s, p});
@@ -518,7 +537,7 @@ function update(){
   visible.sort((a, b) => (b.s.id === mainId) - (a.s.id === mainId) || hasEvidence(anchorOf(cur, i, b.s, b.p)) - hasEvidence(anchorOf(cur, i, a.s, a.p)));
   visible.forEach(({s, p}) => {
     const li = mk("li"), b = mk("button"), main = s.id === mainId;
-    b.type = "button"; b.className = (p.state === "ruin" ? "ruin" : "") + (main ? " main" : "") + (hasEvidence(anchorOf(cur, i, s, p)) ? " has" : "");
+    b.type = "button"; b.className = (p.state === "ruin" ? "ruin" : "") + (main ? " main" : "") + (hasEvidence(anchorOf(cur, i, s, p)) ? " has" : "") + (isPartial(anchorOf(cur, i, s, p)) ? " part" : "");
     b.setAttribute("aria-pressed", selected === s.id ? "true" : "false");
     const nm = mk("span", null, p.name); if (main) nm.append(mk("span", "tag", " · main entry"));
     b.append(mk("span", "d"), nm); b.addEventListener("click", () => select(s.id, true));
@@ -602,7 +621,11 @@ function renderDetail(box, year, pi){
   }
   const pa = cur.anchors[pi], usePA = p && !p.anchor && pa && pa.site === s.id;
   if (usePA) b.textContent = pa.claim;
-  box.append(h, d, b);
+  box.append(h, d);
+  // One plain line on what the anchor carries, before the fuller account (Zev, 27 Dec 2026).
+  const pv = (p && p.anchor) || (usePA && pa);
+  if (pv && pv.proves){ const w = mk("div", "proves"); w.append(mk("div", "label", "What this proves"), mk("p", null, pv.proves)); box.append(w); }
+  box.append(b);
   // Disputed identifications (Zev, 20 Dec): links to the other candidate spots for the same biblical name, in any entry.
   if (p && p.see && p.see.length){
     const sw = mk("p", "see"); sw.append(mk("span", "where", (p.seeHead || "Other candidates") + ": "));
@@ -664,6 +687,9 @@ const ROLES = {
   bible: "Biblical text · scholarship has no firm date for the sources of this book, and suggested dates range widely; an account, not proof"   // Zev, 19 Dec 2026 (as in engine.js)
 };
 function evidence(wrap, a){
+  const k = levelOf(a), br = mk("div", "brow");
+  br.append(badge(a), mk("span", "bnote", a.checked && a.checkedWith ? "Compared with " + a.checkedWith + ", " + a.checked + "." : LEVELS[k][1]));
+  wrap.append(br);
   if (a.role) wrap.append(mk("div", "role", ROLES[a.role] || a.role));
   if (a.photo){
     const f = mk("figure", "photo"), im = document.createElement("img");
