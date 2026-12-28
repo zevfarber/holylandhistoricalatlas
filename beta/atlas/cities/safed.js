@@ -29,7 +29,7 @@ function perPeriod(from, to, f){
 
 const PERIOD_ANCHORS = [
   {site:"citadel", status:"draft",
-   claim:"The Jerusalem Talmud names Safed (Tsfat) as a hilltop from which the beacons announcing the new month could be seen.",
+   shows:"The Jerusalem Talmud mentions Safed as a place from which signal fires could be seen.", claim:"The Jerusalem Talmud names Safed (Tsfat) as a hilltop from which the beacons announcing the new month could be seen.",
    quote:"\u05e8' \u05d6\u05e2\u05d9\u05e8\u05d0 \u05d1\u05e2\u05d0 \u05e7\u05d5\u05de\u05d9 \u05e8' \u05d0\u05d1\u05d4\u05d5 \u05d0\u05d9\u05dc\u05d9\u05df \u05d3\u05d7\u05de\u05d9\u05d9\u05df \u05e6\u05e4\u05ea \u05de\u05d4\u05d5 \u05d3\u05d9\u05e1\u05d1\u05d5\u05df \u05d0\"\u05dc \u05e8\u05d1\u05d9 \u05d1\u05d9\u05d8\u05dc \u05d0\u05ea \u05d4\u05de\u05e9\u05d5\u05d0\u05d5\u05ea \u05e6\u05e4\u05ea \u05dc\u05de\u05d4 \u05de\u05e1\u05d1\u05d4", rtl:"rtl",
    trans:"R. Zeira asked before R. Abbahu: those who see Safed, may they light [the beacon]? He said to him: Rabbi abolished the beacons; why would Safed light?", transNote:"AI translation (Grok)",
    where:"Jerusalem Talmud, Rosh Hashanah 2 (Vilna 58a/b; halakhah and folio to check), Hebrew text via Wikisource. The text is of the 3rd–5th centuries CE.",
@@ -38,12 +38,12 @@ const PERIOD_ANCHORS = [
   null,
   null,
   {site:"arabq", status:"draft",
-   claim:"In 1945 the Mandate government counted 11,930 people in the town of Safad: 9,100 Muslims, 2,400 Jews and 430 others, with 910 more on its rural lands.",
+   shows:"In 1945 Safad had 11,930 people, about three in four of them Muslim and one in five Jewish.", claim:"In 1945 the Mandate government counted 11,930 people in the town of Safad: 9,100 Muslims, 2,400 Jews and 430 others, with 910 more on its rural lands.",
    quote:"Safad (Urban): Moslems 9,100; Jews 2,400; Others 430; Total 11,930. Safad (Rural): Moslems 910; Total 910", rtl:"", trans:"",
    where:"Government of Palestine, Village Statistics 1945, Safad Sub-District (p. 71 per Nazzal; printed page to check). Table entries set out in one line. Public domain; copy on Wikimedia Commons.",
    more:[], alt:""},
   {site:"arabq", status:"draft", contested:true,
-   claim:"On the night of 10–11 May 1948 Palmach forces took the Arab quarters of Safed, after a month in which Arab forces held the citadel and besieged the Jewish quarter. The Arab majority of the town fled during and just before the battle and did not return. Each side tells it in its own words below.",
+   shows:"Israeli, Arab and private accounts agree that the Arab quarters fell around 10 May and that their people fled. A fighter and the Arab commander's report also tell of missing leaders and soldiers who ran.", claim:"On the night of 10–11 May 1948 Palmach forces took the Arab quarters of Safed, after a month in which Arab forces held the citadel and besieged the Jewish quarter. The Arab majority of the town fled during and just before the battle and did not return. Each side tells it in its own words below.",
    quote:"\u05d4\u05ea\u05e7\u05e4\u05ea \u05d4\u05e4\u05dc\u05de\"\u05d7 \u05d7\u05d5\u05d3\u05e9\u05d4 \u05d1\u05dc\u05d9\u05dc 11/10 \u05d1\u05de\u05d0\u05d9, \u05d5\u05dc\u05d0\u05d7\u05e8 \u05e7\u05e8\u05d1 \u05e7\u05e9\u05d4 \u05e0\u05ea\u05e4\u05e1\u05d5 \u05e0\u05e7\u05d5\u05d3\u05d5\u05ea \u05d4\u05de\u05e4\u05ea\u05d7 \u05d1\u05e2\u05d9\u05e8. \u05d4\u05db\u05d9\u05d1\u05d5\u05e9 \u05d4\u05d5\u05e9\u05dc\u05dd \u05dc\u05de\u05d7\u05e8\u05ea \u05d4\u05d9\u05d5\u05dd \u05ea\u05d5\u05da \u05de\u05e0\u05d5\u05e1\u05d4 \u05e9\u05dc \u05e2\u05e8\u05d1\u05d9\u05d9 \u05e6\u05e4\u05ea, \u05d5\u05e2\u05de\u05dd \u05e2\u05e8\u05d1\u05d9\u05d9 \u05d4\u05d7\u05d5\u05dc\u05d4.", rtl:"rtl",
    trans:"The Palmach attack was renewed on the night of 10/11 May, and after a hard battle the key points in the town were taken. The conquest was completed the next day amid the flight of the Arabs of Safed, and with them the Arabs of the Hula.", transNote:"AI translation (Grok)",
    where:"Haganah Heritage site, ‘The defence of Safed and its conquest, 10–12/5/48’ (later institutional text, not a 1948 document).",
