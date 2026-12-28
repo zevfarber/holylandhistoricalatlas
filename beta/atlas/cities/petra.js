@@ -114,6 +114,7 @@ const SITES = [
     ...perPeriod(-550, 2027, {name:"Umm el-Biyara", state:"ruin", blurb:"The mountain above the city, with the Edomite ruins on top.", known:"consensus", basis:"The site itself."})
   ]},
   {id:"city", at:[35.44013, 30.32948], side:"right", phases:[
+    ...perPeriod(-550, -312, {name:"Petra basin", state:"active", blurb:"People were in the valley before the Nabataean city was built."}),
     ...perPeriod(-312, 106, {name:"Raqmu / Petra", state:"active", blurb:"The Nabataean city in the valley. Position: the Qaṣr al-Bint temple.", known:"consensus", basis:"The city's monuments (to anchor)."}),
     ...perPeriod(106, 640, {name:"Petra", state:"active", blurb:"The Roman and Byzantine city.", known:"consensus", basis:"To anchor."}),
     ...perPeriod(640, 2027, {name:"Petra (ruins)", state:"ruin", blurb:"The ruined city in the valley.", known:"consensus", basis:"The site itself."})
