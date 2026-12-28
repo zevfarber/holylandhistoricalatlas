@@ -355,6 +355,14 @@ function nowAt(){   // the stop and year shown: {i, year}
   const y = Math.round(s.from + Math.min(v - k, 1) * (s.to - s.from));
   return {i, year: Math.min(i < st.length - 1 ? Math.min(y, s.to - 1) : y, 2026)};
 }
+// Where in a period its button lands: the middle, unless the spot of the period's main anchor is not on the map then
+// (e.g. a village that begins late in a long period); in that case the middle of the spot's own time.
+function restAt(i){
+  const st = cur.stops[i], a = cur.anchors[i], s = a && cur.sites.find(x => x.id === a.site);
+  if (!s || phaseAt(s, Math.round((st.from + st.to) / 2))) return 0.5;
+  const p = s.phases.find(q => q.from < st.to && q.to > st.from); if (!p) return 0.5;
+  return ((Math.max(p.from, st.from) + Math.min(p.to, st.to)) / 2 - st.from) / (st.to - st.from);
+}
 function goEvent(i){ evSel = i; cs.value = per.filter(k => k < i).length; }   // the thumb waits where the event falls
 function goYear(year){
   const i = cur.stops.findIndex(s => year >= s.from && year < s.to);
@@ -419,7 +427,7 @@ function enter(c, year){
   evs = c.stops.map((s, i) => i).filter(i => isEvent(c.stops[i])); per = c.stops.map((s, i) => i).filter(i => !evs.includes(i));
   if (!per.length){ per = evs; evs = []; }
   stopBtns = c.stops.map((s, i) => {
-    const ev = evs.includes(i), b = stopButton(ev, s.name, stopSpan(s), () => { if (ev) goEvent(i); else { evSel = -1; cs.value = per.indexOf(i) + 0.5; } update(); });
+    const ev = evs.includes(i), b = stopButton(ev, s.name, stopSpan(s), () => { if (ev) goEvent(i); else { evSel = -1; cs.value = per.indexOf(i) + restAt(i); } update(); });
     b.title = s.name === stopSpan(s) ? s.name : s.name + ", " + stopSpan(s);
     $(ev ? "cevstops" : "cstops").append(b);
     return b;
