@@ -91,6 +91,7 @@ table.pop .src{font-size:12.5px;color:var(--ink-soft)}
 .snaps{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 6px}
 .snaps button{font:600 12.5px var(--body);padding:3px 11px;border-radius:999px;border:1.5px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer}
 .snaps button.on{background:var(--accent);color:#fff}
+.snaplab{font-size:12.5px;color:var(--ink-soft);margin-inline-end:6px}
 .snapnote{font-size:13.5px;margin:4px 0 0;min-height:1.5em}
 .town{display:flex;align-items:center;gap:4px;font-size:12px;font-weight:600;color:var(--ink);text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 2px #fff;white-space:nowrap;pointer-events:none}
 .town i{width:7px;height:7px;border-radius:50%;background:var(--ink);border:1.5px solid #fff;display:inline-block;flex:none}
@@ -169,7 +170,7 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 </footer>
 </div>
 
-<script src="peoples.js?v=45"></script>
+<script src="peoples.js?v=46"></script>
 <script>
 (function(){
 "use strict";
@@ -404,8 +405,8 @@ function paint(canvas, snap, color){
 function setupMap(p, s){
   const snaps = s.querySelector(".snaps"), note = s.querySelector(".snapnote"), box = s.querySelector(".m");
   let map = null, waterId, ready = false, markers = [], cur = 0, started = false;
-  const show = i => {
-    cur = i; [...snaps.children].forEach((b, k) => b.classList.toggle("on", k === i));
+  let show = i => {
+    cur = i; [...snaps.querySelectorAll("button")].forEach((b, k) => b.classList.toggle("on", k === i));
     const sn = p.places[i]; note.innerHTML = `<b>${esc(sn.label)}.</b> ${esc(sn.note)} ${chip(sn.status)}`;
     if (!map || !ready) return;
     if (map.getLayer("soft")) map.removeLayer("soft"); if (map.getSource("soft")) map.removeSource("soft");
@@ -419,8 +420,11 @@ function setupMap(p, s){
     const pts = [].concat(...(sn.areas || []), (sn.towns || []).map(t => t[1]));
     if (pts.length){ const b = new maplibregl.LngLatBounds(pts[0], pts[0]); pts.forEach(q => b.extend(q)); map.fitBounds(b, {padding:{top:40, bottom:56, left:40, right:130}, maxZoom:9, duration:700}); }
   };
+  if (p.places.length > 1 && snaps.style.display !== "none"){ const lab = document.createElement("span"); lab.className = "snaplab"; lab.textContent = "Pick a time:"; snaps.appendChild(lab); }
   p.places.forEach((sn, i) => { const b = document.createElement("button"); b.textContent = sn.label; b.onclick = () => show(i); snaps.appendChild(b); });
-  show(0);
+  // open on the time when the people is most clearly present (the latest such time), not on the earliest
+  let first = 0, best = -1; p.places.forEach((sn, i) => { const v = p.presence ? levelAt(p, Math.min(sn.y, 2026)) : 0; if (v >= best - 0.001){ best = v; first = i; } });
+  show(first);
   const start = () => {
     if (started) return; started = true;
     if (typeof maplibregl === "undefined"){ box.textContent = "The map library did not load."; return; }

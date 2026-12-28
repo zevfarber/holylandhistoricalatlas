@@ -1017,9 +1017,16 @@ window.PEOPLES = [
     { y:1967, label:"Flight from the West Bank and the Golan", kind:"removal", map:"dep1967", status:"anchor", text:"A removal stop on the main map, with each side's account in its own words." }
   ],
   places:[
-    { label:"c. 700–400 BCE", y:-450, status:"consensus", note:"Arabs as the sources of these centuries show them: tribes of the desert edge in the south and east, and a settlement in Samaria. Faint, because no source gives limits.",
+    { label:"c. 700–400 BCE", y:-450, status:"consensus", note:"The earliest picture, long before Arabic was the country's language. Arabs as the sources of these centuries show them: tribes of the desert edge in the south and east, and a settlement in Samaria. Faint, because no source gives limits.",
       areas:[[[34.2,30.9],[34.9,31.05],[35.3,30.6],[35.6,30.0],[35.2,29.5],[34.4,29.6],[33.9,30.3]], [[36.1,32.6],[36.9,32.5],[37.2,31.4],[36.6,30.2],[36.0,30.4],[36.15,31.5]]], faintAreas:[0,1],
-      towns:[["Samaria",[35.19,32.276]],["Jerusalem",[35.235,31.778]]] }
+      towns:[["Samaria",[35.19,32.276]],["Jerusalem",[35.235,31.778]]] },
+    { label:"c. 891", y:891, status:"anchor", note:"After the conquest: the places where the geographer al-Yaʿqūbī names Arab tribes, in a country he describes as a mixture of Arabs and non-Arabs. Only the places he names are marked; see the Arab tribes of the conquest.",
+      areas:[], towns:[["Tiberias: Ashʿarīs",[35.53,32.79]],["Bayt Jibrīn: Judhām",[34.9,31.61]],["al-ʿArīsh: Judhām",[33.8,31.13]],["Mountain of Galilee: ʿĀmila",[35.35,33.05]],["Bāniyās: Qays",[35.69,33.25]],["Ramla: mixed",[34.87,31.93]]] },
+    { label:"1922", y:1922, status:"anchor", note:"The whole country. The British handbook of 1922 counts 583,188 Muslims and 84,559 Christians, nearly all of them Arabic-speaking, beside 79,293 Jews (p. 33): Arabs are the great majority in every district. The towns marked are a few of the largest; the wash is the Mandate's land west of the Jordan, its edge approximate. East of the Jordan the people were Arab as well.",
+      areas:[[[34.22,31.32],[34.49,31.6],[34.75,32.05],[34.95,32.8],[35.1,33.09],[35.55,33.27],[35.65,33.25],[35.62,32.7],[35.57,32.4],[35.55,31.76],[35.4,31.2],[35.15,30.3],[34.95,29.55],[34.6,30.4],[34.27,31.22]]], towns:[["Jerusalem",[35.235,31.778]],["Jaffa",[34.755,32.055]],["Haifa",[34.99,32.82]],["Nablus",[35.26,32.22]],["Hebron",[35.1,31.53]],["Gaza",[34.46,31.5]],["Nazareth",[35.3,32.7]],["Safed",[35.496,32.966]],["Beersheba",[34.79,31.25]],["Amman",[35.93,31.95]]] },
+    { label:"Today", y:2026, status:"general", note:"After the removals and flight of 1948 and 1967 (see the main map): the West Bank and Gaza; inside Israel, the Galilee, the towns of the Triangle, the northern Negev and the mixed cities; and Jordan, where many of the refugees and their descendants live. Areas are approximate and show where Arabs are the majority or a large community today, drawn faint; this is general knowledge, still to anchor with census figures.",
+      areas:[[[35.0,32.52],[35.4,32.5],[35.55,32.3],[35.55,31.76],[35.42,31.4],[35.1,31.33],[34.9,31.45],[34.98,31.9],[34.98,32.2]],[[34.22,31.32],[34.37,31.24],[34.57,31.54],[34.49,31.6]],[[35.1,32.65],[35.45,32.65],[35.55,32.95],[35.4,33.08],[35.1,33.05],[35.07,32.85]],[[34.93,32.2],[35.06,32.2],[35.18,32.55],[35.05,32.55]],[[34.7,31.42],[35.05,31.38],[35.15,31.12],[34.9,31.05]],[[35.6,32.6],[36.3,32.6],[36.3,31.6],[35.65,31.6]]], faintAreas:[0,1,2,3,4,5],
+      towns:[["Nazareth",[35.3,32.7]],["Umm al-Fahm",[35.15,32.52]],["Rahat",[34.754,31.393]],["Ramallah",[35.2,31.9]],["Nablus",[35.26,32.22]],["Hebron",[35.1,31.53]],["Gaza",[34.46,31.5]],["East Jerusalem",[35.24,31.785]],["Jaffa",[34.755,32.055]],["Amman",[35.93,31.95]]] }
   ],
   related:[{href:"#nabataeans", t:"Nabataeans"},{href:"../merged/#conq634", t:"634 on the main map"},{href:"../merged/#dep1948a", t:"1948 on the main map"},{href:"../merged/#dep1967", t:"1967 on the main map"}],
   todo:["Own names: the rebels' letters of 1834; Filasṭīn, 1914 and 3 September 1921; the scholars' own pages (Kimmerling and Migdal, Morris, Khalidi, Gerber) to quote each in their words.","The earliest Assyrian mention of an Arab (Shalmaneser III's Kurkh inscription): quote from the edition.","Arab tribes settled in the land at and after the conquest: names, places, sources.","How the land's people came to speak Arabic, and how many became Muslim, by century: dated evidence, each scholar's view in their own words.","Census rows for 1922 and 1931, as printed.","Maps for the Middle Ages, Ottoman times and today.","Bedouin tribes, and other groups within the Arab umbrella, as their own lines."] },
@@ -1273,7 +1280,7 @@ window.PEOPLES = [
   ],
   places:[
     { label:"c. 1180", y:1180, status:"consensus", note:"The Kingdom of Jerusalem at its widest, as drawn on the main map: the area Franks ruled. They lived in its towns and castles, a minority among Muslims and Eastern Christians. The edge is approximate.",
-      areas:[[[34.28,31.42],[34.55,31.25],[35.1,31.2],[35.38,31],[35.42,30.3],[35.6,30.15],[35.78,30.4],[35.95,31],[35.9,31.6],[35.75,31.9],[35.62,32.05],[35.6,32.6],[35.7,32.8],[35.68,33],[35.65,33.25],[35.55,33.35],[35.75,33.55],[35.7,33.75],[35.62,34.08],[35.3,34.12],[35.1,33.3],[34.95,32.8],[34.75,32.05],[34.28,31.42]]], faintAreas:[0],
+      areas:[[[34.28,31.42],[34.55,31.25],[35.1,31.2],[35.38,31],[35.42,30.3],[35.6,30.15],[35.78,30.4],[35.95,31],[35.9,31.6],[35.75,31.9],[35.62,32.05],[35.6,32.6],[35.7,32.8],[35.68,33],[35.65,33.25],[35.55,33.35],[35.75,33.55],[35.7,33.75],[35.62,34.08],[35.3,34.12],[35.1,33.3],[34.95,32.8],[34.75,32.05]]], faintAreas:[0],
       towns:[["Jerusalem",[35.235,31.777]],["Akko",[35.069,32.921]],["Tyre",[35.195,33.271]],["Jaffa",[34.755,32.055]],["Caesarea",[34.892,32.5]],["Kerak",[35.7,31.18]]] },
     { label:"c. 1280", y:1280, status:"consensus", note:"The last years: a strip of coast towns, with Akko as the capital.",
       areas:[], towns:[["Akko",[35.069,32.921]],["Tyre",[35.195,33.271]],["Sidon",[35.371,33.56]],["Beirut",[35.5,33.9]],["ʿAtlit",[34.935,32.705]],["Haifa",[34.99,32.82]]] }
@@ -1463,10 +1470,10 @@ window.PEOPLES = [
   ],
   places:[
     { label:"1922", y:1922, status:"anchor", note:"The Beersheba district, “inhabited almost entirely by Beduin tribes” (Handbook of Palestine, 1922), and the Judean desert, where the handbook names the Taʿāmira and the Rashāʾida of ʿEin Gedi. Approximate areas; tribes of Galilee and the Jordan valley are not drawn yet.",
-      areas:[[[34.3,31.3],[34.6,31.38],[34.95,31.38],[35.2,31.25],[35.38,31.05],[35.3,30.7],[35.15,30.3],[34.95,29.75],[34.75,30.1],[34.5,30.6],[34.3,31.0],[34.3,31.3]],[[35.28,31.72],[35.42,31.7],[35.48,31.5],[35.42,31.3],[35.3,31.3],[35.24,31.5],[35.28,31.72]]],
+      areas:[[[34.3,31.3],[34.6,31.38],[34.95,31.38],[35.2,31.25],[35.38,31.05],[35.3,30.7],[35.15,30.3],[34.95,29.75],[34.75,30.1],[34.5,30.6],[34.3,31.0]],[[35.28,31.72],[35.42,31.7],[35.48,31.5],[35.42,31.3],[35.3,31.3],[35.24,31.5]]],
       towns:[["Beersheba",[34.79,31.25]],["ʿEin Gedi",[35.39,31.46]]] },
     { label:"After 1951", y:1955, status:"consensus", note:"The closed zone (siyāj) north-east of Beersheba, where the Negev Bedouin who remained were held under military rule. Its outline here is a rough sketch, still to trace from a map.",
-      areas:[[[34.78,31.42],[35.05,31.38],[35.2,31.25],[35.15,31.1],[34.95,31.05],[34.8,31.18],[34.78,31.42]]], faintAreas:[0],
+      areas:[[[34.78,31.42],[35.05,31.38],[35.2,31.25],[35.15,31.1],[34.95,31.05],[34.8,31.18]]], faintAreas:[0],
       towns:[["Beersheba",[34.79,31.25]],["Rahat",[34.754,31.393]],["Arad",[35.21,31.26]]] }
   ],
   related:[{href:"../merged/#rahat", t:"Rahat on the map"},{href:"../merged/#dep1950", t:"The ʿAzāzma, 1950, on the map"},{href:"#arabs", t:"Arabs"},{href:"#ghawarna", t:"Ghawarna"}],
