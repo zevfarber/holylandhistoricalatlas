@@ -31,8 +31,9 @@ const phaseAt = (site, y) => site.phases.find(p => y >= p.from && y < p.to);
 // Something to open: a picture or a quoted source, not only a claim whose source is still to come.
 const hasEvidence = a => !!a && !!(a.quote || a.photo || (a.also || []).some(x => x.quote || x.photo));
 // How complete an anchor is (27 Dec 2026). Said on the card for every piece, never guessed upwards:
-//   checked:"27 Dec 2026"  the words shown were compared with the source or edition named in checkedWith
+//   checked:"27 Dec 2026"  the words shown were compared with the source or edition named in state
 //   pending:true           the source is named but its words are not shown yet, even if a picture illustrates it
+//   state:"..."           one line for this card only: what was compared, or what exactly is still missing
 //   photo.find:true        the picture is of the evidence itself, not only of the place or of something similar
 const levelOf = x => x.pending ? "pending" : x.quote ? (x.checked ? "checked" : "unchecked") : x.photo ? (x.photo.find ? "find" : "photo") : "pending";
 const LEVELS = {
@@ -687,8 +688,10 @@ const ROLES = {
   bible: "Biblical text · scholarship has no firm date for the sources of this book, and suggested dates range widely; an account, not proof"   // Zev, 19 Dec 2026 (as in engine.js)
 };
 function evidence(wrap, a){
-  const k = levelOf(a), br = mk("div", "brow");
-  br.append(badge(a), mk("span", "bnote", a.checked && a.checkedWith ? "Compared with " + a.checkedWith + ", " + a.checked + "." : LEVELS[k][1]));
+  // The line beside the badge is written for this card (state:"..."), naming what is shown and what is missing.
+  // No standard sentence stands in for it: stock wording costs trust (Zev, 28 Dec 2026). Without one, the badge stands alone.
+  const br = mk("div", "brow"); br.append(badge(a));
+  if (a.state) br.append(mk("span", "bnote", a.state));
   wrap.append(br);
   if (a.role) wrap.append(mk("div", "role", ROLES[a.role] || a.role));
   if (a.photo){
