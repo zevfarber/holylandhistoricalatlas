@@ -972,7 +972,7 @@ window.PEOPLES = [
   todo:["Where the soldiers came from: the legions' recruitment, from inscriptions.","Caesarea as a colony under Vespasian (Pliny 5.69): quote the Latin.","The edict of 212 (Papyrus Giessen 40): quote it.","Latin inscriptions of the land as evidence of who used Latin, and until when.","Other colonies and camps (Neapolis, Sebaste, Bostra, Aila) by date.","The Greek of Josephus on Emmaus; which Emmaus is meant is debated."] },
 
 /* ======================================================================= */
-{ id:"arabs", name:"Arabs", era:"Iron Age → today", color:"#3a7d44", splits:[{id:"arab-tribes",y:636},{id:"ahmadiyya",y:1928}], splitNote:"Groups within the Arabs that have lines of their own on this page. They remain part of the Arabs; the curves only mark roughly where each line begins. Bedouin, Druze, Ghawarna and others also have their own lines.",
+{ id:"arabs", name:"Arabs", era:"Iron Age → today", color:"#3a7d44", splits:[{id:"arab-tribes",y:636},{id:"egyptians",y:1831},{id:"ahmadiyya",y:1928}], splitNote:"Groups within the Arabs that have lines of their own on this page. They remain part of the Arabs; the curves only mark roughly where each line begins. Bedouin, Druze, Ghawarna and others also have their own lines.",
   lede:"People called Arabs appear at the edges of the land from the Iron Age: in the desert, along the trade roads, and as neighbours of Judah in Nehemiah's day. After the conquest of the 630s the land's rulers are Arabs, and over the following centuries Arabic becomes the speech of most of its people. This is a first frame. When “Palestinian” became a name of their own is laid out under the second question, from the documents found so far.",
   domain:[-900, 2030],
   presence:[[-860,0],[-720,0.15],[-430,0.25],[-100,0.28],[600,0.3],[640,0.5],[900,0.75],[1300,0.95],[1900,1],[2026,1]],
@@ -1017,9 +1017,16 @@ window.PEOPLES = [
     { y:1967, label:"Flight from the West Bank and the Golan", kind:"removal", map:"dep1967", status:"anchor", text:"A removal stop on the main map, with each side's account in its own words." }
   ],
   places:[
-    { label:"c. 700–400 BCE", y:-450, status:"consensus", note:"Arabs as the sources of these centuries show them: tribes of the desert edge in the south and east, and a settlement in Samaria. Faint, because no source gives limits.",
+    { label:"c. 700–400 BCE", y:-450, status:"consensus", note:"The earliest picture, long before Arabic was the country's language. Arabs as the sources of these centuries show them: tribes of the desert edge in the south and east, and a settlement in Samaria. Faint, because no source gives limits.",
       areas:[[[34.2,30.9],[34.9,31.05],[35.3,30.6],[35.6,30.0],[35.2,29.5],[34.4,29.6],[33.9,30.3]], [[36.1,32.6],[36.9,32.5],[37.2,31.4],[36.6,30.2],[36.0,30.4],[36.15,31.5]]], faintAreas:[0,1],
-      towns:[["Samaria",[35.19,32.276]],["Jerusalem",[35.235,31.778]]] }
+      towns:[["Samaria",[35.19,32.276]],["Jerusalem",[35.235,31.778]]] },
+    { label:"c. 891", y:891, status:"anchor", note:"After the conquest: the places where the geographer al-Yaʿqūbī names Arab tribes, in a country he describes as a mixture of Arabs and non-Arabs. Only the places he names are marked; see the Arab tribes of the conquest.",
+      areas:[], towns:[["Tiberias: Ashʿarīs",[35.53,32.79]],["Bayt Jibrīn: Judhām",[34.9,31.61]],["al-ʿArīsh: Judhām",[33.8,31.13]],["Mountain of Galilee: ʿĀmila",[35.35,33.05]],["Bāniyās: Qays",[35.69,33.25]],["Ramla: mixed",[34.87,31.93]]] },
+    { label:"1922", y:1922, status:"anchor", note:"The whole country. The British handbook of 1922 counts 583,188 Muslims and 84,559 Christians, nearly all of them Arabic-speaking, beside 79,293 Jews (p. 33): Arabs are the great majority in every district. The towns marked are a few of the largest; the wash is the Mandate's land west of the Jordan, its edge approximate. East of the Jordan the people were Arab as well.",
+      areas:[[[34.22,31.32],[34.49,31.6],[34.75,32.05],[34.95,32.8],[35.1,33.09],[35.55,33.27],[35.65,33.25],[35.62,32.7],[35.57,32.4],[35.55,31.76],[35.4,31.2],[35.15,30.3],[34.95,29.55],[34.6,30.4],[34.27,31.22]]], towns:[["Jerusalem",[35.235,31.778]],["Jaffa",[34.755,32.055]],["Haifa",[34.99,32.82]],["Nablus",[35.26,32.22]],["Hebron",[35.1,31.53]],["Gaza",[34.46,31.5]],["Nazareth",[35.3,32.7]],["Safed",[35.496,32.966]],["Beersheba",[34.79,31.25]],["Amman",[35.93,31.95]]] },
+    { label:"Today", y:2026, status:"general", note:"After the removals and flight of 1948 and 1967 (see the main map): the West Bank and Gaza; inside Israel, the Galilee, the towns of the Triangle, the northern Negev and the mixed cities; and Jordan, where many of the refugees and their descendants live. Areas are approximate and show where Arabs are the majority or a large community today, drawn faint; this is general knowledge, still to anchor with census figures.",
+      areas:[[[35.0,32.52],[35.4,32.5],[35.55,32.3],[35.55,31.76],[35.42,31.4],[35.1,31.33],[34.9,31.45],[34.98,31.9],[34.98,32.2]],[[34.22,31.32],[34.37,31.24],[34.57,31.54],[34.49,31.6]],[[35.1,32.65],[35.45,32.65],[35.55,32.95],[35.4,33.08],[35.1,33.05],[35.07,32.85]],[[34.93,32.2],[35.06,32.2],[35.18,32.55],[35.05,32.55]],[[34.7,31.42],[35.05,31.38],[35.15,31.12],[34.9,31.05]],[[35.6,32.6],[36.3,32.6],[36.3,31.6],[35.65,31.6]]], faintAreas:[0,1,2,3,4,5],
+      towns:[["Nazareth",[35.3,32.7]],["Umm al-Fahm",[35.15,32.52]],["Rahat",[34.754,31.393]],["Ramallah",[35.2,31.9]],["Nablus",[35.26,32.22]],["Hebron",[35.1,31.53]],["Gaza",[34.46,31.5]],["East Jerusalem",[35.24,31.785]],["Jaffa",[34.755,32.055]],["Amman",[35.93,31.95]]] }
   ],
   related:[{href:"#nabataeans", t:"Nabataeans"},{href:"../merged/#conq634", t:"634 on the main map"},{href:"../merged/#dep1948a", t:"1948 on the main map"},{href:"../merged/#dep1967", t:"1967 on the main map"}],
   todo:["Own names: the rebels' letters of 1834; Filasṭīn, 1914 and 3 September 1921; the scholars' own pages (Kimmerling and Migdal, Morris, Khalidi, Gerber) to quote each in their words.","The earliest Assyrian mention of an Arab (Shalmaneser III's Kurkh inscription): quote from the edition.","Arab tribes settled in the land at and after the conquest: names, places, sources.","How the land's people came to speak Arabic, and how many became Muslim, by century: dated evidence, each scholar's view in their own words.","Census rows for 1922 and 1931, as printed.","Maps for the Middle Ages, Ottoman times and today.","Bedouin tribes, and other groups within the Arab umbrella, as their own lines."] },
@@ -1094,6 +1101,36 @@ window.PEOPLES = [
   ],
   related:[{href:"#arabs", t:"Arabs"},{href:"../merged/#haifa", t:"Haifa on the map"},{href:"#bahais", t:"Bahá'ís, another faith with its centre on the Carmel"}],
   todo:["The community's own account of 1928 and of the first missionaries, from its publications.","Kababir before 1928: the village and the ʿŌda family.","1948: why and how Kababir stayed.","How other Muslims in the country regard the Ahmadis, and how the Ahmadis answer, each in its own words.","Ahmadis elsewhere in the country and in the West Bank.","Open the studies cited (Del Re 2014) and replace the encyclopedia as the source."] },
+
+/* ======================================================================= */
+{ id:"egyptians", name:"Egyptian settlers", short:"Egyptian settlers", era:"1800s → today", color:"#7fa45a", from:{id:"arabs", y:1831, within:true},
+  lede:"Families from Egypt who settled in the land, above all on the southern coastal plain, over a long period and in several waves, the largest of them tied to the years of Egyptian rule under Ibrāhīm Pasha (1831–1840). Some became separate “Egyptian” clans inside existing villages, others were absorbed without trace. The family name al-Maṣrī, “the Egyptian”, is their most visible mark today. A thin first frame: it rests on the summary of one recent study.",
+  domain:[1700, 2030],
+  presence:[[1780,0.1],[1831,0.3],[1840,0.6],[1900,0.45],[1948,0.3],[2026,0.2]],
+  phases:[{from:1831, to:1840, label:"Egyptian rule"},{from:1840, to:2026, label:"Clans within the villages"}],
+  ending:{ type:"merged", label:"Became part of the Arab population; the name and the memory remain" },
+  q:{
+    came:{ status:"thin", text:"A study of the Ashkelon area by Roy Marom (2022) describes Egyptian emigration to the south of the land as a long process in several waves, driven by war, famine, epidemics, poverty and flight from conscription, with the years of Egyptian rule, 1831–1840, bringing the largest wave. Only the study's summary has been read here; its sources, and studies of other regions, are still to open.",
+      anchors:[] },
+    names:{
+      own:{ status:"thin", text:"Maṣrī (plural Maṣārwa), “Egyptian”, as a clan and family name. The families' own accounts of where they came from are still to quote." },
+      others:[] },
+    where:{ status:"thin", text:"The study's cases are al-Majdal, Ḥamāma, al-Jūra and Isdūd, around today's Ashkelon and Ashdod, with a garrison town the Egyptians planned beside ancient Ascalon. Other regions often named in general accounts (Jaffa's outskirts, the Sharon, Wadi ʿĀra, the Beisan valley) are still to anchor." },
+    population:[
+      { y:1840, label:"Any year", value:"Nothing gathered yet", status:"none", how:"Estimates of how many came vary widely between writers and are still to enter, each with its author.", source:"" }
+    ],
+    ending:{ status:"thin", text:"No ending of their own. By the study's summary, newcomers were either absorbed completely, or formed “Egyptian” clans of their own, or were divided among a village's existing clans. The villages of the study were emptied in 1948, and their people, of Egyptian descent or not, became refugees, most of them in Gaza; that is told on Ashkelon's and Ashdod's stops on the main map.", anchors:[], views:[] }
+  },
+  events:[
+    { y:1831, label:"Ibrāhīm Pasha takes the land", kind:"arrive", status:"consensus", text:"Egyptian rule, 1831–1840. The largest wave of Egyptian settlement is linked to these years." },
+    { y:1948, label:"The southern coastal villages are emptied", kind:"event", map:"ashkelon", status:"consensus", text:"Told on the main map, for all their people together." }
+  ],
+  places:[
+    { label:"1800s", y:1850, status:"thin", note:"The four places studied by Marom (2022). Other regions are still to anchor.",
+      areas:[], towns:[["al-Majdal",[34.59,31.668]],["Ḥamāma",[34.59,31.72]],["al-Jūra",[34.553,31.663]],["Isdūd",[34.68,31.755]]] }
+  ],
+  related:[{href:"#arabs", t:"Arabs"},{href:"../merged/#ashkelon", t:"Ashkelon on the map"},{href:"../merged/#ashdod", t:"Ashdod on the map"},{href:"#copts", t:"Copts, Egyptian Christians"}],
+  todo:["Read Marom and Sasson (2022), “ʿAsqalān al-Jadīda”, in full, with its sources.","Studies of other regions (D. Grossman on the rural settlement of the Ottoman period).","Numbers, each with its author; writers have used these figures on both sides of the modern argument, so each is given as its holder's.","Families' own accounts.","The 1834 revolt against Egyptian rule is on the Arabs' line."] },
 
 /* ======================================================================= */
 { id:"armenians", name:"Armenians", era:"Late antiquity → today", color:"#8e4a6b",
@@ -1243,7 +1280,7 @@ window.PEOPLES = [
   ],
   places:[
     { label:"c. 1180", y:1180, status:"consensus", note:"The Kingdom of Jerusalem at its widest, as drawn on the main map: the area Franks ruled. They lived in its towns and castles, a minority among Muslims and Eastern Christians. The edge is approximate.",
-      areas:[[[34.28,31.42],[34.55,31.25],[35.1,31.2],[35.38,31],[35.42,30.3],[35.6,30.15],[35.78,30.4],[35.95,31],[35.9,31.6],[35.75,31.9],[35.62,32.05],[35.6,32.6],[35.7,32.8],[35.68,33],[35.65,33.25],[35.55,33.35],[35.75,33.55],[35.7,33.75],[35.62,34.08],[35.3,34.12],[35.1,33.3],[34.95,32.8],[34.75,32.05],[34.28,31.42]]], faintAreas:[0],
+      areas:[[[34.28,31.42],[34.55,31.25],[35.1,31.2],[35.38,31],[35.42,30.3],[35.6,30.15],[35.78,30.4],[35.95,31],[35.9,31.6],[35.75,31.9],[35.62,32.05],[35.6,32.6],[35.7,32.8],[35.68,33],[35.65,33.25],[35.55,33.35],[35.75,33.55],[35.7,33.75],[35.62,34.08],[35.3,34.12],[35.1,33.3],[34.95,32.8],[34.75,32.05]]], faintAreas:[0],
       towns:[["Jerusalem",[35.235,31.777]],["Akko",[35.069,32.921]],["Tyre",[35.195,33.271]],["Jaffa",[34.755,32.055]],["Caesarea",[34.892,32.5]],["Kerak",[35.7,31.18]]] },
     { label:"c. 1280", y:1280, status:"consensus", note:"The last years: a strip of coast towns, with Akko as the capital.",
       areas:[], towns:[["Akko",[35.069,32.921]],["Tyre",[35.195,33.271]],["Sidon",[35.371,33.56]],["Beirut",[35.5,33.9]],["ʿAtlit",[34.935,32.705]],["Haifa",[34.99,32.82]]] }
@@ -1433,17 +1470,17 @@ window.PEOPLES = [
   ],
   places:[
     { label:"1922", y:1922, status:"anchor", note:"The Beersheba district, “inhabited almost entirely by Beduin tribes” (Handbook of Palestine, 1922), and the Judean desert, where the handbook names the Taʿāmira and the Rashāʾida of ʿEin Gedi. Approximate areas; tribes of Galilee and the Jordan valley are not drawn yet.",
-      areas:[[[34.3,31.3],[34.6,31.38],[34.95,31.38],[35.2,31.25],[35.38,31.05],[35.3,30.7],[35.15,30.3],[34.95,29.75],[34.75,30.1],[34.5,30.6],[34.3,31.0],[34.3,31.3]],[[35.28,31.72],[35.42,31.7],[35.48,31.5],[35.42,31.3],[35.3,31.3],[35.24,31.5],[35.28,31.72]]],
+      areas:[[[34.3,31.3],[34.6,31.38],[34.95,31.38],[35.2,31.25],[35.38,31.05],[35.3,30.7],[35.15,30.3],[34.95,29.75],[34.75,30.1],[34.5,30.6],[34.3,31.0]],[[35.28,31.72],[35.42,31.7],[35.48,31.5],[35.42,31.3],[35.3,31.3],[35.24,31.5]]],
       towns:[["Beersheba",[34.79,31.25]],["ʿEin Gedi",[35.39,31.46]]] },
     { label:"After 1951", y:1955, status:"consensus", note:"The closed zone (siyāj) north-east of Beersheba, where the Negev Bedouin who remained were held under military rule. Its outline here is a rough sketch, still to trace from a map.",
-      areas:[[[34.78,31.42],[35.05,31.38],[35.2,31.25],[35.15,31.1],[34.95,31.05],[34.8,31.18],[34.78,31.42]]], faintAreas:[0],
+      areas:[[[34.78,31.42],[35.05,31.38],[35.2,31.25],[35.15,31.1],[34.95,31.05],[34.8,31.18]]], faintAreas:[0],
       towns:[["Beersheba",[34.79,31.25]],["Rahat",[34.754,31.393]],["Arad",[35.21,31.26]]] }
   ],
   related:[{href:"../merged/#rahat", t:"Rahat on the map"},{href:"../merged/#dep1950", t:"The ʿAzāzma, 1950, on the map"},{href:"#arabs", t:"Arabs"},{href:"#ghawarna", t:"Ghawarna"}],
   todo:["Each tribe and confederation in its own right, with its own account of where it came from.","Bedouin of Galilee and of the Jordan valley.","The Jahālīn and other tribes of the Judean desert after 1948 and 1967.","Numbers before 1948 and today, each with its source.","The siyāj traced from a map.","The unrecognised villages and the land-claims dispute: the state's words and the residents' words.","Bedouin before the modern period, from Mamluk and Ottoman sources."] },
 
 /* ======================================================================= */
-{ id:"maghrebis", name:"Maghrebis", era:"Medieval → 1967", color:"#b07a3a",
+{ id:"maghrebis", name:"Maghrebis", era:"Medieval → 1967", color:"#b07a3a", splits:[{id:"algerians",y:1855}], splitNote:"The Algerians settled in Galilee in the 19th century are part of the Maghrebis and have a line of their own.",
   lede:"Muslims from North Africa (the Maghrib). In Jerusalem they lived for centuries in a quarter of their own beside the Western Wall, endowed for them by a pious foundation, the waqf of Abu Madyan; others came as soldiers of the Ottoman pashas in the 18th century, and others again after France took Algeria. In 1922 the British counted them among the country's Muslims and noted them separately in Jerusalem and in Galilee. This is a first frame.",
   domain:[1100, 2030],
   presence:[[1190,0],[1320,0.4],[1700,0.5],[1860,0.65],[1922,0.6],[1967,0.4],[1968,0.12],[2026,0.08]],
@@ -1461,7 +1498,7 @@ window.PEOPLES = [
         { n:"Magharbeh", orig:"المغاربة", by:"the British handbook of 1922, from the Arabic", status:"anchor", see:"the anchor under “When did they come?”" },
         { n:"Moors; Moroccans; Mughrabis", orig:"", by:"European writers; hence “Moroccan Quarter”, “Mughrabi Gate”", status:"consensus" }
       ] },
-    where:{ status:"anchor", text:"In Jerusalem, the low ground between the Western Wall and the Dung Gate. In Galilee, villages settled by Algerians in the 19th century, whose names and dates are still to anchor (the followers of ʿAbd al-Qādir have a waiting row of their own).",
+    where:{ status:"anchor", text:"In Jerusalem, the low ground between the Western Wall and the Dung Gate. In Galilee, villages settled by Algerians in the 19th century, whose names and dates are still to anchor (see the Algerians of Galilee, a line of their own).",
       anchors:[
         { orig:"“There is a large and ancient settlement of Magharbeh in the low-lying part of the old city of Jerusalem, situated between the Wailing Wall of the Jews and the Dung Gate, also called the ‘Gate of the Magharbeh’; its inhabitants were established there by the charity of the Abu Madian waqf.”", trans:"", where:"The Handbook of Palestine (1922), p. 36" }
       ] },
@@ -1484,6 +1521,70 @@ window.PEOPLES = [
   ],
   related:[{href:"../merged/#jerusalem", t:"Jerusalem on the map"}],
   todo:["The endowment deeds: al-Afḍal (1190s) and Abu Madyan (c. 1320).","The Algerian villages of Galilee: names, dates, numbers, and 1948.","The quarter's residents in 1967, in their own words; where they went.","A text in which the community names itself."] },
+
+/* ======================================================================= */
+{ id:"algerians", name:"Algerians of Galilee", short:"Algerians", era:"1850s → 1948", color:"#c08a4a", from:{id:"maghrebis", y:1855, within:true},
+  lede:"Families from Algeria who left after the French conquest, many of them followers of the emir ʿAbd al-Qādir, and were settled by the Ottomans from the 1850s in empty or half-empty villages of eastern Galilee. Some were Berber speakers from Kabylia. Their villages were emptied in 1948. A thin first frame from an encyclopedia article on one village, Dayshūm, and the works it cites.",
+  domain:[1800, 2030],
+  presence:[[1850,0],[1880,0.6],[1947,0.7],[1949,0.05],[2026,0.03]],
+  phases:[{from:1855, to:1948, label:"Villages of eastern Galilee"}],
+  ending:{ type:"expelled", label:"Their villages were emptied in 1948" },
+  q:{
+    came:{ status:"thin", text:"Dayshūm, north of Safed, was settled by people of the Ayt Yaḥyā of Tigzirt in Kabylia (so M. Abbasi, 2003). The historian Moshe Sharon dates it after 1875, because the traveller Guérin, who notes other Algerian villages nearby that year, does not mention it. The British survey of 1881 found about 400 people there, all Algerian. These come through Wikipedia's article on the village; none of the works has been opened here yet." },
+    names:{
+      own:{ status:"general", text:"Jazāʾiriyyūn, Algerians, and Maghāriba, “westerners”. Their own words are still to quote." },
+      others:[
+        { n:"Magharbeh", orig:"", by:"the British handbook of 1922, which estimates those of Galilee at 1,900", status:"anchor", see:"the Maghrebis' card" }
+      ] },
+    where:{ status:"thin", text:"Dayshūm is the one village anchored so far, and only at second hand. General accounts name others near Safed and Tiberias (among them Kafr Sabt, ʿAwlam, Maʿdhar, Shaʿāra, ʿAmmūqa, Marūs, al-Ḥusayniyya, Tulayl and part of Samakh); each is still to check." },
+    population:[
+      { y:1881, label:"Dayshūm, 1881", value:"about 400", status:"estimate", how:"The Survey of Western Palestine, vol. I, p. 201, as quoted by W. Khalidi (1992), as cited in Wikipedia.", source:"at third hand; the Survey's page is still to open", check:"not yet seen in the Survey itself" },
+      { y:1922, label:"Galilee, 1922", value:"“estimated at 1,900”", status:"anchor", how:"The British handbook's estimate of the Magharbeh of Galilee.", source:"The Handbook of Palestine (1922), p. 36" },
+      { y:1945, label:"Dayshūm, 1945", value:"590", status:"estimate", how:"Village Statistics 1945, as cited in Wikipedia.", source:"second-hand", check:"not yet seen in the source" }
+    ],
+    ending:{ status:"thin", text:"Dayshūm was emptied on 30 October 1948, in the Israeli army's Operation Hiram (so B. Morris, as cited). The village was destroyed, and the moshav Dishon stands on its land. Where its people went, and what happened in each of the other villages, is still to gather, with each side's words. Until it is, the removal is shown here as a bare frame.", anchors:[], views:[] }
+  },
+  events:[
+    { y:1855, label:"Algerian exiles reach Syria and Galilee", kind:"arrive", status:"general", text:"After the French conquest of Algeria; ʿAbd al-Qādir himself settled in Damascus in 1855. General knowledge, anchor to come." },
+    { y:1948, label:"The villages are emptied", kind:"removal", status:"thin", text:"Dayshūm, 30 October 1948. A bare frame: the accounts are still to gather." }
+  ],
+  places:[
+    { label:"1881", y:1881, status:"thin", note:"Dayshūm only; the other villages are still to check.",
+      areas:[], towns:[["Dayshūm",[35.515,33.08]]] }
+  ],
+  related:[{href:"#maghrebis", t:"Maghrebis"},{href:"../merged/#safed", t:"Safed on the map"}],
+  todo:["Open the works cited: Abbasi (2003), Sharon (2004), Khalidi (1992), the Survey of Western Palestine, Guérin.","The full list of villages, each from a source.","Arabic- and Berber-speakers among them.","1948 village by village, each side's words; where the people went (many to Syria and Lebanon, by general accounts).","Their descendants today, and the question of French and later Algerian nationality."] },
+
+/* ======================================================================= */
+{ id:"africans-jerusalem", name:"Africans of Jerusalem", era:"Ottoman period → today", color:"#7a5a8a",
+  lede:"A community of a few hundred people in the Old City of Jerusalem, beside one of the gates of the Ḥaram, descended mostly from Muslim pilgrims from Chad, Nigeria, Senegal and Sudan who came to Jerusalem after the ḥajj, married local women and stayed. They speak Arabic and count themselves Palestinians; “Afro-Palestinian” is the usual name in English. A first frame from one newspaper report and one line of the British handbook of 1922.",
+  domain:[1700, 2030],
+  presence:[[1850,0.05],[1920,0.3],[1950,0.5],[2026,0.6]],
+  phases:[{from:1900, to:2026, label:"Beside the Council Gate"}],
+  ending:{ type:"here", label:"Still here" },
+  q:{
+    came:{ status:"thin", text:"Over a long time and in ones and twos. A reporter in 2014 was told that most descend from pilgrims of the British Mandate years; that others came with African labourers of the British army in the First World War, or as volunteers of the Arab forces in 1948. In 1922 the British handbook already lists convents in Jerusalem kept for African and Sudanese pilgrims. How far back the settled community goes is still to gather.",
+      anchors:[
+        { orig:"“There are in Jerusalem old-established tekyes (convents) set apart for North African, Indian, Afghan, Bokharan, Sudanese and other Moslem pilgrims.”", trans:"", where:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 37" }
+      ] },
+    names:{
+      own:{ status:"thin", text:"Their quarter is Ḥayy al-Afāriqa, “the neighbourhood of the Africans”, by the same report. Their own words on what they call themselves are still to quote directly." },
+      others:[
+        { n:"Afro-Palestinians", orig:"", by:"journalists and scholars writing in English", status:"general" },
+        { n:"Takārina", orig:"", by:"an older Arabic name for West African pilgrims; to check for Jerusalem", status:"thin" }
+      ] },
+    where:{ status:"thin", text:"Two buildings facing each other on ʿAlāʾ al-Dīn Street, a few metres from the Council Gate of the Ḥaram: Ribāṭ al-Manṣūrī and Ribāṭ ʿAlāʾ al-Dīn al-Baṣīr, built by the Mamluks in the late 1200s as hostels for pilgrims and used by the Ottomans as prisons in the First World War. So the 2014 report; the buildings' inscriptions are still to quote." },
+    population:[
+      { y:2014, label:"2014", value:"about 350", status:"estimate", how:"A reporter's figure, with no source named.", source:"Ilan Ben Zion, “The Old City's African secret”, The Times of Israel, 6 April 2014" }
+    ],
+    ending:{ status:"general", text:"They are here.", anchors:[], views:[] }
+  },
+  events:[],
+  places:[
+    { label:"Today", y:2026, status:"thin", note:"The two compounds beside the Council Gate, in the Old City.", areas:[], towns:[["Jerusalem, Old City",[35.2335,31.779]]] }
+  ],
+  related:[{href:"../merged/#jerusalem", t:"Jerusalem on the map"},{href:"#ghawarna", t:"Ghawarna"},{href:"#maghrebis", t:"Maghrebis"}],
+  todo:["The community's own words, from its society's publications and interviews.","Whether they are treated differently for their colour: reporters have been told both yes and no; each speaker in their own words.","How far back the settled community goes; Ottoman records of African guardians of the Ḥaram.","The two buildings, from their inscriptions.","People of African descent elsewhere in the land: Jericho and the Jordan valley (the 1922 handbook, p. 35), Bedouin of the Negev, Gaza."] },
 
 /* ======================================================================= */
 { id:"ghawarna", name:"Ghawarna", era:"Ottoman → today", color:"#3d7f8a",
@@ -1958,9 +2059,6 @@ window.PEOPLES_NEXT = [
   { name:"Kurds", era:"Ayyubid period on", hint:"Came with Saladin's armies; later families and quarters in the towns. To research." },
   { name:"Turkmen", era:"Mamluk → Ottoman", hint:"Tribes settled on the plains by the sultans. To research." },
   { name:"Dom", era:"Ottoman → today", hint:"The Domari-speaking community of Jerusalem and other towns. To research." },
-  { name:"Egyptian settlers", era:"19th century", hint:"Families who came under Ibrahim Pasha in the 1830s. To research." },
-  { name:"Algerians", era:"19th century", hint:"Followers of Abd al-Qadir settled in Galilee. To research." },
-  { name:"African Muslims of Jerusalem", era:"Ottoman → today", hint:"A community beside the Haram. To research." },
   { name:"Christian churches", era:"Late antiquity → today", hint:"Maronites, Greek Orthodox, Latins (Roman Catholics), Greek Catholics, Protestants. Syriac Christians, Copts and Ethiopian Christians now have lines above. Religious communities cut across peoples, so how the large churches are shown is still open." },
   { name:"Yemenite Jews", era:"1880s → today", hint:"Arrivals from the 1880s and the airlift of 1949–50. A group within the Jews, to be shown at the finer level of the two-level design." },
   { name:"Jews from the former Soviet Union", era:"1970s → today", hint:"The large immigration of the 1970s and after 1989, including family members who are not Jewish by religious law. Numbers and how people name themselves to research." },

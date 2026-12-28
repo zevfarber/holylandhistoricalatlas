@@ -86,6 +86,8 @@ function regionOf(c){
   if (y >= 33.35) return REGIONS[6];   // Beirut, Sidon and Damascus (20 Dec 2026: Beirut fell into Galilee)
   if (y >= 33.1 && (x < 35.45 || x > 35.8)) return REGIONS[6];
   if (x > 35.8) return REGIONS[5];
+  // East of the Jordan, the Dead Sea and the Arabah (28 Dec 2026: Petra, Kerak, Dibon, Gadara fell west). Golan stays in the north.
+  if (y < 32.7 && x > (y >= 31.0 ? 35.58 : 35.0 + (y - 29.53) * 0.28)) return REGIONS[5];
   if (y < 31.45) return REGIONS[4];
   if (y >= 32.55) return REGIONS[0];
   if (x > 35.38) return REGIONS[3];

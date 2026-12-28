@@ -79,6 +79,12 @@ const SITES = [
   {id:"tantura", at:[34.9190, 32.6115], side:"right", phases:[
     ...perPeriod(1291, 1948, {name:"al-Ṭanṭūra", state:"active", blurb:"The Arab village on the shore. When it was founded is to anchor. Position approximate.", known:"consensus", basis:"Survey of Western Palestine; 1945 Village Statistics (to anchor)."}),
     ...perPeriod(1948, 2027, {name:"Site of al-Ṭanṭūra", state:"ruin", blurb:"The village site, by the beach of Nahsholim.", known:"general", basis:"General knowledge; to anchor."})
+  ]},
+  {id:"nahsholim", at:[34.9206, 32.6138], side:"left", phases:[
+    ...perPeriod(1948, 2027, {name:"Nahsholim (kibbutz)", state:"active", blurb:"Kibbutz founded on the land of al-Ṭanṭūra in 1948. Position from OpenStreetMap (relation 5457706).", known:"general", basis:"General knowledge; to anchor."})
+  ]},
+  {id:"dor-moshav", at:[34.9230, 32.6076], side:"right", phases:[
+    ...perPeriod(1949, 2027, {name:"Dor (moshav)", state:"active", blurb:"Moshav founded on the land of al-Ṭanṭūra in 1949. Position from OpenStreetMap (way 93181136).", known:"general", basis:"General knowledge; to anchor."})
   ]}
 ];
 
