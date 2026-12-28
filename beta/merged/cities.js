@@ -37,8 +37,8 @@ const hasEvidence = a => !!a && !!(a.quote || a.photo || (a.also || []).some(x =
 //   photo.find:true        the picture is of the evidence itself, not only of the place or of something similar
 const levelOf = x => x.pending ? "pending" : x.quote ? (x.checked ? "checked" : "unchecked") : x.photo ? (x.photo.find ? "find" : "photo") : "named";
 const LEVELS = {
-  checked: ["Text checked", "These words were compared with the published source."],
-  unchecked: ["Text not yet checked", "The words are shown, but have not had a second check against the published source."],
+  checked: ["Double-checked", "An AI went back to the source a second time and compared these words with it."],
+  unchecked: ["Sourced · second check to come", "These words come from the source named here. An AI has still to go back to it a second time and compare them."],
   find: ["Photo evidence", "The picture shows the evidence itself."],
   photo: ["Photo only", "The picture shows the place. The evidence itself is still to come."],
   named: ["Source named", "The source is named, but nothing of it is shown yet."],
