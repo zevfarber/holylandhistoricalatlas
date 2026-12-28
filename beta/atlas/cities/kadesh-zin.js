@@ -33,7 +33,7 @@ const PERIOD_ANCHORS = [
   {site:"ayn-musa", status:"draft", role:"later",
    claim:"The Aramaic Targums render Kadesh as ‘Reqem’, and Kadesh-barnea as ‘Reqem Geʾa’. Reqem is also the old name of Petra.",
    quote:"ברקם, קרתא דבסטר תחומך", rtl:"he",
-   trans:"in Reqem, a city at the edge of your territory", transNote:"AI translation, not yet checked against the edition",
+   trans:"in Reqem, a city at the edge of your territory", transNote:"AI translation",
    where:"Targum Onkelos, Numbers 20:16 (Moses to the king of Edom). Kadesh-barnea is ‘רקם גיאה’ in Onkelos to Numbers 32:8 and Deuteronomy 1:2. Josephus names Petra ‘Rekeme’ and puts Aaron's death by it (Antiquities 4.82–83, 4.161).",
    more:["David Ben-Gad HaCohen (dissertation, 2010, abstract p. 4) finds that the Targums render every Kadesh as ‘Reqem’ and every Kadesh-barnea as ‘Reqem-geiah’, and that both names appear in Tannaitic literature: Reqem-geiah on the southern border of the Land of Israel, Reqem beyond it to the east.", "Eusebius, Onomasticon (ed. Klostermann, p. 112) puts Kadesh-barne in the wilderness by Petra, with Miriam's tomb there."],
    alt:""},
