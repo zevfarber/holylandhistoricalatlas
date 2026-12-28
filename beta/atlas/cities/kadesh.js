@@ -40,7 +40,7 @@ const PERIOD_ANCHORS = [
   {site:"qudeirat", status:"draft", role:"bible",
    claim:"The Torah sends the spies out from Kadesh-barnea, and the book of Joshua runs Judah's southern border by it. Most scholars place Kadesh-barnea at ʿAyn el-Qudeirat; no settlement of the Late Bronze Age has been found there.",
    quote:"כה עשו, אבתיכם, בשלחי אתם מקדש ברנע, לראות את-הארץ.", rtl:"he",
-   trans:"Thus your ancestors did when I sent them from Kadesh-barnea to see the land", transNote:"AI translation, not yet checked against the edition",
+   trans:"Thus your ancestors did when I sent them from Kadesh-barnea to see the land", transNote:"AI translation",
    where:"Numbers 32:8; also Deuteronomy 1:2 and Joshua 15:3. Passages that say only ‘Kadesh’ (e.g. Numbers 20:1) are often read as the same place; for the view that they are not, see the entry Kadesh (wilderness of Zin). Scholarship has no firm date for the sources of these books, and suggested dates range widely. They anchor what their authors believed.",
    also:[
     {quote:"since the late nineteenth century most scholars of biblical historical geography have identified the site of Kadesh-barnea with the oasis of 'En el-Qudeirat and the nearby 'En el-Qudeis", where:"Y. Levin, JANES 30 (2006), p. 65; also: ‘most have assumed that there was, in fact, only one Kadesh.’"}],
@@ -78,7 +78,7 @@ const PERIOD_ANCHORS = [
   {site:"qudeirat", status:"draft",
    claim:"The Ottoman–Egyptian line of 1906 left the springs on the Egyptian side. In early 1914 Woolley and Lawrence surveyed the fortress for the Palestine Exploration Fund.",
    quote:"وهذه العين وواديها للقديرات التياها، وقد دخلتا في حدِّ مصر", rtl:"ar",
-   trans:"This spring and its valley belong to the Qudeirat of the Tiyaha, and both have come within the boundary of Egypt", transNote:"AI translation, not yet checked against the edition",
+   trans:"This spring and its valley belong to the Qudeirat of the Tiyaha, and both have come within the boundary of Egypt", transNote:"AI translation",
    where:"Naʿum Shuqayr, تاريخ سينا والعرب (History of Sinai and the Arabs, 1916), part 1, ‘في أوديتها ومياهها’, under وادي القديرات (Hindawi edition, unpaginated).",
    also:[{quote:"The administrative separating line, as shown on map attached to this Agreement, begins at the point of Ras Taba",
      where:"Agreement signed at Rafah, 1 October 1906, article 1, as reproduced in the Taba award of 29 September 1988 (Reports of International Arbitral Awards XX, p. 19, para. 46). The article does not name the springs."},
@@ -103,7 +103,7 @@ const PERIOD_ANCHORS = [
   {site:"qudeirat", status:"draft",
    claim:"The springs of Qudeirat and Qadeis are in Egypt's North Sinai Governorate, near al-Quseima on the border, and still water fields and people.",
    quote:"توجد بشمال سيناء اثنان من العيون الطبيعية بمنطقة القسيمة على خط الحدود الدولية هما", rtl:"ar",
-   trans:"In North Sinai there are two natural springs in the area of al-Quseima on the international border: [ʿAyn al-Judayrāt and ʿAyn Qudays]", transNote:"AI translation, not yet checked against the edition; the two names are the headings that follow",
+   trans:"In North Sinai there are two natural springs in the area of al-Quseima on the international border: [ʿAyn al-Judayrāt and ʿAyn Qudays]", transNote:"AI translation; the two names are the headings that follow",
    where:"Egyptian Environmental Affairs Agency, التوصيف البيئي لمحافظة شمال سيناء (Environmental Description of North Sinai Governorate), ch. 4, §4.1, p. 85. It gives flows of 60 and 5 cubic metres an hour.",
    alt:""}
 ];
