@@ -5,7 +5,7 @@
 (function(){
 
 const STOPS = [
-  {name:"Village of ʿAjjur", from:1500, to:1948, ruler:"The Ottoman Empire, then the British Mandate", tint:"#c9d4b0", note:"A large Muslim village in the foothills, with its lands and hamlets spread over the hills around (to anchor). About 3,700 people are counted in 1945 (Village Statistics, to anchor)."},
+  {name:"Village of ʿAjjur", from:1500, to:1948, ruler:"The Ottoman Empire, then the British Mandate", tint:"#c9d4b0", note:"A large Muslim village in the foothills, with its lands and hamlets spread over the hills around (to anchor). 3,730 people are counted in 1945, with the hamlet of Khirbat ʿAmmuriya."},
   {name:"October 1948", from:1948, to:1949, exact:true, event:true, ruler:"War; Israel", tint:"#d6c2a0", note:"In October 1948 Israeli forces take the area, and the people of ʿAjjur leave or are driven out (to anchor). How it happened is told differently; each side's account is being gathered, and nothing more is shown until every side is anchored."},
   {name:"Moshav Agur", from:1950, to:2026, exactFrom:true, ruler:"Israel", tint:"#b4c6e0", note:"Agur is founded in 1950 on ʿAjjur's lands; its first settlers, from Yemen, leave in the early 1950s and Jews from Kurdistan settle in their place (to anchor). A few stone houses of the old village still stand (to anchor). Popular culture and memory, on every side (to anchor)."}
 ];
@@ -22,6 +22,7 @@ function perPeriod(from, to, f){
 
 const PERIOD_ANCHORS = STOPS.map(() => null);
 
+PERIOD_ANCHORS[0] = {"site": "village", "status": "draft", "claim": "In 1945 ʿAjjur, with the hamlet of Khirbat ʿAmmuriya, has 3,730 people and more than 58,000 dunams of land.", "quote": "‘Ajjur (includes Khirbat ‘Ammuriya)  3,730  3,730  44,771  13,303  58,074", "where": "Government of Palestine, Village Statistics 1945, Hebron Sub-District, Table I, p. 50 of the facsimile edited by Sami Hadawi (1970) (columns: Arabs, total population, Arab-owned land, public land, total dunams).", "also": [{"claim": "The Survey of Western Palestine, 1882.", "quote": "A small village with olives. It is supplied by cisterns.", "where": "C. R. Conder and H. H. Kitchener, The Survey of Western Palestine, Memoirs, vol. II (London, 1882), p. 414, ‘ʿAjjur (J u)’ (archive.org, surveyofwesternp02conduoft)."}]};
 const SITES = [
   {id:"village", at:[34.9200, 31.6860], side:"right", phases:[
     ...perPeriod(1500, 1948, {name:"ʿAjjūr", state:"active", blurb:"The village. Position approximate.", known:"consensus", basis:"Ottoman and Mandate records (to cite)."}),
