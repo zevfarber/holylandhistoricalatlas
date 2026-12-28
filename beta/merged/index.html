@@ -405,7 +405,7 @@ ul.ev{margin:4px 0 0;padding-left:18px;font-size:13.5px;display:flex;flex-direct
       <li><span class="k wash"></span>An empire over the whole region</li>
       <li><span class="k nb"></span>Neighbouring lands, in muted colours</li>
     </ul>
-    <p class="mock"><b>Quotes.</b> Every quote comes from the source named under it. “Double-checked” means that an AI went back to that source a second time and compared the words; people have not checked them all.</p>
+    <p class="mock"><b>Quotes.</b> Every quote comes from the source named under it. “Verified” means that an AI also went back to that source and compared the words. The rest are waiting their turn.</p>
     </details>
     <details class="tmore"><summary id="clisth">Cities</summary>
     <div class="clist" id="clist"></div>
@@ -464,7 +464,7 @@ function oval(cx, cy, rx, ry){
     const cities = [...ai.matchAll(/<script src="(cities\/[^"]+)"/g)].map(m => "../atlas/" + m[1]);
     // All files download at once; async=false keeps them running in this order.
     const data = ["../borders/" + bv, ...cities].map(s => load(s).catch(err => console.error("not loaded:", err.message)));
-    const own = ["geo-shapes.js?v=1", "main-cities.js?v=5", "engine.js?v=21", "../atlas/city-photos.js?v=1", "cities.js?v=20", "geo-data.js?v=2", "geo.js?v=4"].map(load);
+    const own = ["geo-shapes.js?v=1", "main-cities.js?v=5", "engine.js?v=21", "../atlas/city-photos.js?v=1", "cities.js?v=21", "geo-data.js?v=2", "geo.js?v=4"].map(load);
     await Promise.all(data);
     if (!window.BORDERS) throw new Error("borders.js");
     await Promise.all(own);

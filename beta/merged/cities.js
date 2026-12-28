@@ -37,8 +37,7 @@ const hasEvidence = a => !!a && !!(a.quote || a.photo || (a.also || []).some(x =
 //   photo.find:true        the picture is of the evidence itself, not only of the place or of something similar
 const levelOf = x => x.pending ? "pending" : x.quote ? (x.checked ? "checked" : "unchecked") : x.photo ? (x.photo.find ? "find" : "photo") : "named";
 const LEVELS = {
-  checked: ["Double-checked", "An AI went back to the source a second time and compared these words with it."],
-  unchecked: ["Sourced · second check to come", "These words come from the source named here. An AI has still to go back to it a second time and compare them."],
+  checked: ["Verified", "Every quote comes from the source named with it. Verified: an AI went back to that source and compared the words."],
   find: ["Photo evidence", "The picture shows the evidence itself."],
   photo: ["Photo only", "The picture shows the place. The evidence itself is still to come."],
   named: ["Source named", "The source is named, but nothing of it is shown yet."],
@@ -47,8 +46,10 @@ const LEVELS = {
 // Only a picture of the place, or a source still unread: the dot is pale.
 // A card is badged only once it has been gone through (it then has its "shows" line): cards are done city by city.
 const isPartial = a => hasEvidence(a) && !!a.shows && ![a, ...(a.also || [])].some(x => ["checked", "unchecked", "find"].includes(levelOf(x)));
+// A quote not yet verified carries no badge: the map key says what "Verified" means (Zev, 28 Dec 2026).
 function badge(x){
-  const k = levelOf(x), b = mk("span", "badge b-" + k, LEVELS[k][0]);
+  const k = levelOf(x); if (!LEVELS[k]) return "";
+  const b = mk("span", "badge b-" + k, LEVELS[k][0]);
   b.title = LEVELS[k][1]; return b;
 }
 // The anchor a spot shows in a period: its own, else the period's main anchor if it sits on this spot.
@@ -694,7 +695,7 @@ const ROLES = {
 function evidence(wrap, a, badged){
   // The line beside the badge is written for this card (state:"..."), naming what is shown and what is missing.
   // No standard sentence stands in for it: stock wording costs trust (Zev, 28 Dec 2026). Without one, the badge stands alone.
-  if (badged){
+  if (badged && (a.state || LEVELS[levelOf(a)])){
     const br = mk("div", "brow"); br.append(badge(a));
     if (a.state) br.append(mk("span", "bnote", a.state));
     wrap.append(br);
