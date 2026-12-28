@@ -45,11 +45,11 @@ const PERIOD_ANCHORS = STOPS.map(() => null);
 // 586 BCE (stop 5)
 PERIOD_ANCHORS[4] =
   {site:"tell", status:"draft",
-   claim:"The Book of Kings sets the capture of King Zedekiah in the plains of Jericho. It does not say what happened to Jericho's own people, and no excavator's description of a destruction of about 586 BCE on the mound has been read yet.",
+   shows:"Kings tells that Zedekiah was caught in the plains of Jericho. A list in Ezra counts 345 ‘children of Jericho’ among those who came back.", checked:"28 Dec 2026", state:"The Hebrew compared with 2 Kings 25:5 on Sefaria, 28 Dec 2026.", claim:"The Book of Kings sets the capture of King Zedekiah in the plains of Jericho. It does not say what happened to Jericho's own people, and no excavator's description of a destruction of about 586 BCE on the mound has been read yet.",
    quote:`וַיִּרְדְּפ֤וּ חֵיל־כַּשְׂדִּים֙ אַחַ֣ר הַמֶּ֔לֶךְ וַיַּשִּׂ֥גוּ אֹת֖וֹ בְּעַֽרְב֣וֹת יְרֵח֑וֹ וְכׇ֨ל־חֵיל֔וֹ נָפֹ֖צוּ מֵעָלָֽיו׃`, rtl:"he",
    trans:"But the army of the Chaldeans pursued after the king, and overtook him in the plains of Jericho; and all his army was scattered from him.",
    role:"later", where:"2 Kings 25:5 (Hebrew from Sefaria; translation JPS 1917). The same is told in Jeremiah 39:5 and 52:8.",
-   also:[{quote:`בְּנֵ֣י יְרֵח֔וֹ שְׁלֹ֥שׁ מֵא֖וֹת אַרְבָּעִ֥ים וַחֲמִשָּֽׁה׃`, rtl:"he",
+   also:[{checked:"28 Dec 2026", state:"The Hebrew compared with Ezra 2:34 on Sefaria, 28 Dec 2026.", quote:`בְּנֵ֣י יְרֵח֔וֹ שְׁלֹ֥שׁ מֵא֖וֹת אַרְבָּעִ֥ים וַחֲמִשָּֽׁה׃`, rtl:"he",
      trans:"The children of Jericho, three hundred forty and five.",
      role:"later", where:"Ezra 2:34, the same in Nehemiah 7:36 (JPS 1917): a Persian-period or later list of ‘the children of the province, that went up out of the captivity’ (Ezra 2:1). It shows what its authors held about the returnees; it is not a record from 586, and by itself it does not show that Jericho's people were deported."}],
    more:["The Encyclopaedia Judaica (‘Jericho’) says the town ‘remained unfortified and unimportant up to its destruction by the Babylonians in 587 B.C.E.’ This is a reference work, not an excavation report.",
@@ -60,7 +60,7 @@ PERIOD_ANCHORS[4] =
 // British (stop 11)
 PERIOD_ANCHORS[10] =
   {site:"town", status:"draft",
-   claim:"In 1945 the Mandate government counted Jericho as a town of 3,010 people.",
+   shows:"In 1945 Jericho had 3,010 people, most of them Muslim, with Christian and Jewish minorities.", claim:"In 1945 the Mandate government counted Jericho as a town of 3,010 people.",
    quote:"Jericho: Moslems 2,570; Jews 170; Christians 260; Others 10; Total 3,010", rtl:"",
    where:"Government of Palestine, Village Statistics 1945, Jerusalem sub-district, p. 24, row 50 (given as a line here; an estimate as at 1 April 1945, not a census)."};
 
@@ -68,7 +68,7 @@ PERIOD_ANCHORS[10] =
 PERIOD_ANCHORS[12] =
   {site:"aqabat", status:"draft", contested:true,
    photo:{src:FP+"Jericho_(997009325051005171.jpg?width=960", caption:"ʿAqabat Jabr refugee camp from the air, June 1967, photographed just after the war.", credit:"Boris Carmi / Meitar Collection / National Library of Israel / The Pritzker Family National Photography Collection, CC BY 4.0, via Wikimedia Commons", href:C+"Jericho_(997009325051005171.jpg"},
-   claim:"In June 1967 nearly all the people of Jericho's refugee camps, and many townspeople, crossed to the East Bank, and few returned. Whether they fled from fear, left for economic reasons or were pushed out, and who kept them from returning, is told in opposite ways.",
+   shows:"UNRWA counts the flight, Israel says that the main reason was economic, and people who crossed told a UN envoy that they had left under pressure. A woman who was ten remembers the fear. Jordan and Israel each blame the other for how few returned.", claim:"In June 1967 nearly all the people of Jericho's refugee camps, and many townspeople, crossed to the East Bank, and few returned. Whether they fled from fear, left for economic reasons or were pushed out, and who kept them from returning, is told in opposite ways.",
    quote:"During June, July and August a total of some 200,000 persons, among them at least 100,000 UNRWA registered refugees, are believed to have crossed the River Jordan from west to east. In the Jericho area alone, 65,000 persons are reported to have fled from their homes, leaving only about 7,500 persons.", rtl:"",
    where:"UNRWA Commissioner-General, annual report for 1 July 1966 – 30 June 1967 (UN doc. A/6713), para. 30, p. 11. His report of 4 July 1967 (A/6723/Add.1, para. 9): ‘In the Jericho area, with a total of 73,000 before the hostilities began, only about 7,500 remain.’ These are figures for the whole Jericho area; no count camp by camp was found.",
    also:[{quote:"During the fighting, considerable numbers of inhabitants crossed the Jordan River eastwards. In many cases they were motivated by fear; but the main impulse was economic: the desire to ensure the [continued receipt] of money transfers from relatives in other Arab States or of salary payments by the Jordanian Government. Many of those who left the West Bank were registered with UNRWA as refugees. The certainty that they would continue to receive UNRWA assistance served as encouragement.", rtl:"",
