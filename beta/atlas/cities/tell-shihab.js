@@ -5,7 +5,7 @@
 (function(){
 
 const STOPS = [
-  {"name": "A candidate for Yenoam", "from": -1500, "to": -1150, "ruler": "Canaanite towns under Egyptian rule", "tint": "#d9c08c", "note": "A promontory over the upper Yarmuk, on the road to Damascus, and one of the places proposed for Yenoam. Egyptian texts name Yenoam from Thutmose III in the 15th century BCE to Merneptah in the late 13th; the best known is his stele, where it stands beside Ashkelon, Gezer and Israel. Nadav Naʾaman argues for this site; other scholars look west of the Jordan."},
+  {"name": "A candidate for Yenoam", "from": -1500, "to": -1150, "ruler": "Canaanite towns under Egyptian rule", "tint": "#d9c08c", "note": "A promontory over the upper Yarmuk, on the road to Damascus, and one of the places proposed for Yenoam. Egyptian texts name Yenoam from Thutmose III in the 15th century BCE to Merneptah in the late 13th; the best known is his stele, where it stands beside Ashkelon, Gezer and Israel. Nadav Naʾaman argues for this site; Yohanan Aharoni looked west of the Jordan, at Tel ʿUbeidiya."},
   {"name": "Syrian town", "from": 1946, "to": 2026, "ruler": "Syria", "tint": "#c8b9a8", "note": "Tell Shihab is a town in Syria's Daraa Governorate, on the border with Jordan; the 2004 census counted 9,430 people."}
 ];
 const PERIOD_ANCHORS = [
