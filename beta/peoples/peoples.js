@@ -1405,11 +1405,11 @@ window.PEOPLES = [
     { label:"1922", y:1922, status:"anchor", note:"From the 1922 handbook.", areas:[], towns:[["Jerusalem",[35.235,31.777]],["Jaffa",[34.755,32.055]]] }
   ],
   related:[{href:"../merged/#jerusalem", t:"Jerusalem on the map"},{href:"../merged/#jaffa", t:"Jaffa on the map"}],
-  todo:["Copts in Jerusalem before the 1200s.","Egyptian settlers of the 1830s are a different group, with a line of their own to come.","Numbers, 1922 to today.","Deir al-Sultan: the Coptic and Ethiopian churches each claim the monastery on the roof of the Holy Sepulchre; each side in its own words."] },
+  todo:["Copts in Jerusalem before the 1200s.","Egyptian settlers of the 1800s are a different group, with a line of their own on this page.","Numbers, 1922 to today.","Deir al-Sultan: the Coptic and Ethiopian churches each claim the monastery on the roof of the Holy Sepulchre; each side in its own words."] },
 
 /* ======================================================================= */
 { id:"ethiopian-christians", name:"Ethiopian Christians", era:"Medieval → today", color:"#7a8a3a",
-  lede:"Monks, nuns and pilgrims of the Ethiopian Orthodox church, in Jerusalem for many centuries, with convents in and around the Old City and on the roof of the Church of the Holy Sepulchre. They are a different community from the Ethiopian Jews, who have a line of their own to come. A first frame from the British handbook of 1922.",
+  lede:"Monks, nuns and pilgrims of the Ethiopian Orthodox church, in Jerusalem for many centuries, with convents in and around the Old City and on the roof of the Church of the Holy Sepulchre. They are a different community from the Ethiopian Jews, who have a line of their own on this page. A first frame from the British handbook of 1922.",
   domain:[1100, 2030],
   presence:[[1200,0],[1300,0.15],[1880,0.2],[1922,0.3],[2026,0.35]],
   phases:[{from:1200, to:2026, label:"Jerusalem"}],
