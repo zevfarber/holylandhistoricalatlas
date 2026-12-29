@@ -592,6 +592,45 @@ window.PEOPLES = [
   ] },
 
 /* ======================================================================= */
+{ id:"sherden", name:"Sherden (Shardana)", era:"c. 1200 BCE · a theory", color:"#7d8fa8",
+  lede:"One of the “peoples of the sea” of Egyptian records: fighters with horned helmets who appear first as raiders, then as soldiers in Pharaoh's own army. That any of them lived in this land rests on one Egyptian word-list and on one excavator's reading of one site, el-Aḥwaṭ above the ʿIron pass, which Adam Zertal took for a Sherden fortress and for the Bible's Harosheth-ha-goiim. Most scholars have not followed him. The card shows the theory as a theory.",
+  domain:[-1400, -900],
+  presence:[[-1230,0],[-1200,0.2],[-1150,0.2],[-1100,0.05],[-1050,0]],
+  phases:[{from:-1230, to:-1100, label:"If Zertal is right"}],
+  ending:{ type:"unknown", label:"Unknown; the site was lived in for 50–60 years and abandoned" },
+  q:{
+    came:{ status:"theory", text:"Egyptian texts name the Sherden from the 14th century BCE on, and show them serving in the armies of Ramesses II and Ramesses III. A word-list of about 1100 BCE, the Onomasticon of Amenope, names Sherden, Sikil and Peleset after three Philistine cities. Zertal read that list as a map, with the Sherden settled by Ramesses III north of the Sikil of Dor, and found them at el-Aḥwaṭ, which he dated to the late 13th and early 12th centuries BCE. The Egyptian texts themselves are still to quote.",
+      aside:{ title:"El-Aḥwaṭ: one site, two readings",
+        text:"A 7.5-acre walled site on a ridge south of Naḥal ʿIron, dug by Zertal in 1993–2000. Its wall has stone corridors and small domed huts built into it, which reminded Zertal of the towers of Bronze Age Sardinia, the island many connect with the Sherden's name. Its pottery and small finds are local and Egyptian.",
+        anchors:[],
+        views:[
+          { who:"Adam Zertal", says:"The builders were immigrants: the site is “better explained by ‘colonies’ of immigrants, who brought with them some of their old traditions”. He identified it with Harosheth-ha-goiim, Sisera's base in Judges 4, and Sisera as a Sherden. (El-Ahwat, Brill 2012, p. 423, as quoted by J. Emanuel; Sisera's Secret, 2010, in Hebrew, not yet read here.)", status:"theory" },
+          { who:"Jeffrey Emanuel", says:"The site's material culture “is entirely Levantine in nature”; the Sardinian towers Zertal compares are centuries older; and a radiocarbon range of 1057–952 BCE would bring the site down by up to 200 years. He calls the case “outside-the-mainstream (and ultimately unsupported)”. (Journal of Ancient Egyptian Interconnections 5/2 (2013), pp. 57–60.)", status:"theory" },
+          { who:"Israel Finkelstein", says:"Compared the “corridors” to the field towers of highland farmers, used for storage and shelter. (Israel Exploration Journal 52 (2002), pp. 187–199, as summarised by Emanuel; his own words are still to quote.)", status:"to quote" }
+        ] } },
+    names:{
+      own:{ status:"none", text:"Nothing of their own survives." },
+      others:[
+        { n:"Šrdn (Sherden, Shardana)", orig:"(Egyptian)", by:"Egypt, from the 14th century BCE; also in texts from Ugarit", status:"consensus" },
+        { n:"Harosheth-ha-goiim, “Harosheth of the nations”", orig:"חֲרֹשֶׁת הַגּוֹיִם", by:"the Bible, for Sisera's town (Judges 4:2); the link with the Sherden is Zertal's", status:"bible" }
+      ] },
+    where:{ status:"theory", text:"Only el-Aḥwaṭ, and only if Zertal's reading holds. Other sites have been proposed for Harosheth-ha-goiim, and some read the name as a region, the wooded hills of Galilee, and not a town; those views are still to gather, each with its holder." },
+    population:[
+      { y:-1200, label:"Any year", value:"No numbers", status:"none", how:"Nothing to count.", source:"" }
+    ],
+    ending:{ status:"theory", text:"Zertal's site was lived in for some 50 to 60 years and then left. If Sherden lived in the land at all, nothing shows what became of them.", anchors:[], views:[] }
+  },
+  events:[
+    { y:-1200, label:"El-Aḥwaṭ is built (Zertal's date)", kind:"event", status:"theory", text:"Late 13th to early 12th century BCE by the pottery and scarabs; radiocarbon gives 1057–952 BCE." }
+  ],
+  places:[
+    { label:"c. 1200 BCE", y:-1200, status:"theory", note:"El-Aḥwaṭ, the one site proposed. A theory of its excavator.",
+      areas:[], towns:[["el-Aḥwaṭ",[35.03,32.485]],["Dor (the Sikil, by an Egyptian tale)",[34.916,32.617]],["Megiddo",[35.185,32.585]]] }
+  ],
+  related:[{href:"#philistines", t:"Philistines"},{href:"#canaanites", t:"Canaanites"}],
+  todo:["The Egyptian texts: the Amarna letters, Ramesses II at Qadesh, Medinet Habu, Papyrus Harris I, the Onomasticon of Amenope, each from an edition.","Zertal in his own words (2001, 2010, 2012) and Finkelstein's reply (2002).","Other proposals for Harosheth-ha-goiim, each with its holder.","The Sikil (Tjeker) of Dor, another people of the sea, have no line yet.","The Sardinian link to the name Sherden is itself argued; each side to quote."] },
+
+/* ======================================================================= */
 { id:"edomites", name:"Edomites → Idumeans", era:"Ancient", color:"#a8743f",
   lede:"One people under two names. Herders and then a kingdom south-east of the Dead Sea (Edom); after Judah fell they moved into the southern hills, which the Greeks called Idumea. Joined to the Jews under the Hasmoneans, by force or by choice depending on the source, they fought for Jerusalem in 66–70 CE and then disappear as a group.",
   domain:[-1300, 300],
