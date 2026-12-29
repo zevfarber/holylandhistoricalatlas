@@ -11039,7 +11039,7 @@ window.BORDERS = { eras:[
       removal:{ who:"Gaza's inhabitants; Israelis of the communities near Gaza and the Lebanese border; inhabitants of south Lebanon",
         by:"Contested: still being researched",
         to:"Within Gaza; inside Israel; northwards in Lebanon",
-        text:"This stop shows only the bare frame for now. Each account will appear here in its own words once it is anchored.",
+        text:"Israel, south: Government Decision 950 (12 Oct 2023) evacuated the communities within 0–7 km of Gaza; in Sderot about 4,000 elderly residents were lodged elsewhere from 10 October and all of the town's roughly 31,000 people were offered lodging from 14 October (Decisions 988 and 1006) (Knesset Research and Information Center, Lerer, 12 Nov 2023, p. 13). Israel, north: Government Decision 975 (18 Oct 2023) evacuated the communities near the Lebanese border; about 21,000 of Kiryat Shmona's 24,000 left, and returns began from 1 March 2025 (Decision 2785). Gaza's displaced and south Lebanon's, each side's own words: anchor to come.",
         anchors:[] } },
     { id:"today",
       range:"since Oct 2023 (as of Dec 2026)",
