@@ -208,6 +208,7 @@ window.PEOPLES = [
     where:{ status:"anchor",
       text:"Judah, then the small Persian province of Yehud around Jerusalem; under the Hasmoneans and Herod, Judea, Galilee, Perea and beyond; after 135 CE mainly Galilee and the Golan, with communities in the south and in the coastal cities; small communities through the Middle Ages and Ottoman centuries (Jerusalem, Safed, Tiberias, Hebron, Gaza and villages); and from the 1880s the new immigration that leads to the State of Israel. The medieval and modern maps are still to draw; each city on the main map already carries its own Jewish history." },
     population:[
+      { y:1900, label:"1839 to 1914", value:"about 12,000 (1839); 35,000 (1880); 70,000 (1900); about 85,000 (1914)", status:"estimate", how:"Reports and estimates as the British handbook repeats them, without naming who made them.", source:"The Handbook of Palestine (1922), p. 52" },
       { y:135, label:"132–135 CE", value:"“985 villages razed … 580,000 men slain”", status:"ancient", how:"A Roman senator's figures for the losses of the Bar Kokhba war, written about a century later. Evidence of scale as Romans saw it, not a count.", source:"Cassius Dio 69.14.1, in Xiphilinus' epitome; translation Cary (Loeb)" },
       { y:1900, label:"Ottoman and Mandate censuses", value:"To add", status:"none", how:"", source:"The censuses of 1922, 1931 and the Ottoman registers, read at the source" }
     ],
@@ -243,7 +244,14 @@ window.PEOPLES = [
     { label:"c. 400 CE", y:400, status:"consensus", note:"After 135 CE: Galilee and the Golan, where the Mishnah and the Jerusalem Talmud were made. Faint: the villages of the far south of the Judean hills (Susya, Eshtemoa) and En-gedi.",
       areas:[[[35.15,32.6],[35.9,32.7],[35.9,33.15],[35.2,33.1]],[[34.9,31.5],[35.45,31.5],[35.4,31.3],[34.95,31.3]]],
       faintAreas:[1],
-      towns:[["Tiberias",[35.54,32.79]],["Sepphoris",[35.279,32.753]],["Susya",[35.112,31.406]]] }
+      towns:[["Tiberias",[35.54,32.79]],["Sepphoris",[35.279,32.753]],["Susya",[35.112,31.406]]] },
+    { label:"c. 1560", y:1560, status:"consensus", note:"After the Ottoman conquest and the arrival of Jews expelled from Spain: a small community in a few towns, with Safed for a time rivalling Jerusalem. The British handbook of 1922 sums it up: “Little more than a generation saw the Jewish community in Palestine some ten thousand in number … A strong rival to Jerusalem quickly grew up in the north Galilean town of Safed” (pp. 50–51). A modern summary; the Ottoman registers are still to enter. Between about 640 and 1500 the map is still empty: communities at Ramla, Tiberias, Jerusalem, Akko and in Galilee villages are known and still to anchor.",
+      areas:[], towns:[["Safed",[35.496,32.966]],["Jerusalem",[35.235,31.778]],["Hebron",[35.1,31.53]],["Tiberias",[35.53,32.79]],["Pekiʿin",[35.33,32.975]],["Gaza",[34.46,31.5]]] },
+    { label:"1922", y:1922, status:"anchor", note:"79,293 Jews in the British count (Handbook of Palestine, 1922, p. 33), up from “about 12,000” reported for 1839 and 35,000 estimated for 1880 (p. 52). The old communities of Jerusalem, Safed, Tiberias and Hebron, the new town of Tel Aviv beside Jaffa, Haifa, and farming villages on the coastal plain and in Galilee. Only a few of the villages are marked.",
+      areas:[], towns:[["Jerusalem",[35.235,31.778]],["Tel Aviv – Jaffa",[34.77,32.07]],["Haifa",[34.99,32.82]],["Safed",[35.496,32.966]],["Tiberias",[35.53,32.79]],["Hebron",[35.1,31.53]],["Petah Tikva",[34.887,32.087]],["Rishon LeZion",[34.8,31.97]],["Zikhron Yaʿakov",[34.954,32.571]],["Rosh Pinna",[35.54,32.97]],["Degania",[35.575,32.708]]] },
+    { label:"Today", y:2026, status:"general", note:"The State of Israel, where Jews are the majority: the coastal plain, Galilee, the Negev and Jerusalem. The wash is approximate. Jews also live in settlements in the West Bank and on the Golan; how those are described differs by who is speaking, and the main map gives each side's words. General knowledge, still to anchor with census figures.",
+      areas:[[[34.27,31.22],[34.49,31.6],[34.75,32.05],[34.95,32.8],[35.1,33.09],[35.55,33.27],[35.65,33.25],[35.62,32.7],[35.57,32.4],[35.4,32.5],[35.05,32.52],[34.98,32.2],[34.98,31.9],[35.2,31.8],[34.9,31.45],[35.1,31.33],[35.42,31.4],[35.4,31.2],[35.15,30.3],[34.95,29.55],[34.6,30.4]]],
+      towns:[["Jerusalem",[35.215,31.778]],["Tel Aviv",[34.78,32.08]],["Haifa",[34.99,32.82]],["Beersheba",[34.79,31.25]],["Eilat",[34.95,29.557]],["Tiberias",[35.53,32.79]],["Ashdod",[34.65,31.8]]] }
   ],
   related:[{ t:"Main map: after the Bar Kokhba revolt (removal stop)", href:"../merged/#dep135" },{ t:"Israelites, on this page", href:"#israelites" }],
   todo:["Medieval, Ottoman and modern snapshots of where Jews lived, and the census figures.","Quote Mason, Cohen and others on “Judean” and “Jew” in their own words.","Bar Kokhba's coins (“Simeon, prince of Israel”; “year one of the redemption of Israel”): cite a coin by catalogue number with the Hebrew legend.","The groups within: Rabbanites and Karaites; Ashkenazi, Sephardi, Mizrahi, Yemenite, Ethiopian, Russian. Each to be shown at the finer level.","Greek and Arabic uses of the name: anchors."] },
@@ -1230,7 +1238,9 @@ window.PEOPLES = [
   places:[
     { label:"c. 1880", y:1880, status:"anchor", note:"The Carmel's two villages (the Survey, 1881: “The whole of Carmel is now wild and uncultivated, except round the two villages ʿEsfia and ed Dalieh”), the northern Golan, and the Upper Galilee villages, whose list for this date is still to anchor. Faint: Druze country outside the land.",
       areas:[[[34.97,32.62],[35.14,32.63],[35.17,32.79],[35.0,32.79]], [[35.18,32.9],[35.42,32.9],[35.45,33.05],[35.2,33.05]], [[35.67,33.15],[35.87,33.15],[35.87,33.35],[35.67,33.35]], [[35.5,33.45],[35.85,33.4],[35.9,33.95],[35.6,34.0]], [[36.45,32.45],[36.9,32.45],[36.95,32.95],[36.5,32.95]]], faintAreas:[3,4],
-      towns:[["Daliyat al-Karmil",[35.045,32.693]],["Majdal Shams",[35.769,33.269]],["Jebel Druze",[36.7,32.7]]] }
+      towns:[["Daliyat al-Karmil",[35.045,32.693]],["Majdal Shams",[35.769,33.269]],["Jebel Druze",[36.7,32.7]]] },
+    { label:"Today", y:2026, status:"general", note:"The same three districts: the two villages of the Carmel, the villages of Upper and western Galilee, and four villages on the northern Golan under Israeli control since 1967. In 1922 the British handbook counted 7,034 “Druses” in Palestine (p. 33). Most Druze live beyond the map's frame, in Syria and Lebanon. General knowledge; village-by-village figures are still to enter.",
+      areas:[], towns:[["Daliyat al-Karmil",[35.045,32.693]],["ʿIsfiya",[35.065,32.72]],["Yarka",[35.21,32.953]],["Julis",[35.185,32.944]],["Beit Jann",[35.38,32.965]],["Pekiʿin",[35.33,32.975]],["Hurfeish",[35.35,33.017]],["Maghar",[35.41,32.89]],["Majdal Shams",[35.77,33.27]],["Buqʿata",[35.78,33.2]]] }
   ],
   related:[{href:"../merged/#daliyat", t:"Daliyat al-Karmil on the map"},{href:"../merged/#majdal-shams", t:"Majdal Shams on the map"},{href:"#arabs", t:"Arabs"}],
   todo:["A research brief on the Druze is out; its report will be applied here.","When Druze first lived in the Galilee: the earliest dated record.","A Druze text for the community's own names.","The Upper Galilee villages, by date, from the Ottoman and British lists.","Whole-country figures: 1922, 1931, today.","How states have counted the Druze (as Arabs or apart), and what Druze have said about it, each in their own words.","1948: the Druze villages' own accounts."] },
@@ -1913,6 +1923,41 @@ window.PEOPLES = [
   todo:["The community's own words about who they are and why they came.","The year of arrival and of settling at Zikhron Yaʿakov.","Where else members live, and how many.","Their standing in Israeli law; army service.","The early hostility and how relations changed, from both sides.","Two Israeli newspaper pieces (Haaretz 2009, TheMarker 2011) are named in our notes and still to open."] },
 
 /* ======================================================================= */
+{ id:"yemenite-jews", name:"Yemenite Jews", era:"1880s → today", color:"#4a6fa8",
+  lede:"Jews from Yemen, who began coming to the land in the 1880s and came almost as a whole community in 1949–50. They are part of the Jewish people and are given a line here so that their coming can be seen. A thin first frame: one paragraph of the British handbook of 1922, with the rest general knowledge still to anchor.",
+  domain:[1850, 2030],
+  presence:[[1881,0],[1900,0.15],[1922,0.25],[1948,0.4],[1951,0.85],[2026,0.8]],
+  phases:[{from:1881, to:1948, label:"Early arrivals"},{from:1949, to:2026, label:"After the airlift"}],
+  ending:{ type:"here", label:"Still here" },
+  q:{
+    came:{ status:"anchor", text:"From 1881–82 in small groups, to Jerusalem and Jaffa and then to the farming villages; and in 1949–50 by air from Aden, some 50,000 people, in the operation known as “On Eagles' Wings” or “Magic Carpet”. The first is anchored by the British handbook; the second is general knowledge here, still to anchor.",
+      anchors:[
+        { orig:"“In the course of the last twenty years or so a number of these people have been returning to Palestine, which now numbers about 4,000 Yemenite Jews.”", trans:"", where:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), pp. 52–53" }
+      ] },
+    names:{
+      own:{ status:"general", text:"Teimanim, “Yemenites”, in Hebrew. Their own words are still to quote." },
+      others:[
+        { n:"Yemenite Jews", orig:"", by:"the British administration, 1922, which describes them as speaking “both Hebrew and Arabic”", status:"anchor", see:"the anchor under “When did they come?”" }
+      ] },
+    where:{ status:"general", text:"Before 1948: Jerusalem (Silwan and the new quarters), Jaffa and Tel Aviv (Kerem HaTeimanim), and quarters beside the farming villages, such as Shaʿarayim at Rehovot. After 1950: throughout Israel, with Rosh HaʿAyin as the best-known centre. General knowledge, still to anchor." },
+    population:[
+      { y:1922, label:"1922", value:"about 4,000", status:"anchor", how:"The British handbook's round figure.", source:"The Handbook of Palestine (1922), p. 53" },
+      { y:1950, label:"1949–50", value:"Nothing gathered yet", status:"none", how:"The number flown in is usually given as about 50,000; a source is still to enter.", source:"" }
+    ],
+    ending:{ status:"general", text:"They are here.", anchors:[], views:[] }
+  },
+  events:[
+    { y:1882, label:"The first groups arrive", kind:"arrive", map:"jerusalem", status:"general", text:"1881–82, to Jerusalem. General knowledge, anchor to come." },
+    { y:1949, label:"The airlift from Aden", kind:"arrive", status:"general", text:"1949–50. General knowledge, anchor to come." }
+  ],
+  places:[
+    { label:"Before 1948", y:1930, status:"general", note:"General knowledge, still to anchor.", areas:[], towns:[["Jerusalem (Silwan)",[35.237,31.77]],["Tel Aviv (Kerem HaTeimanim)",[34.767,32.068]],["Rehovot (Shaʿarayim)",[34.82,31.89]]] },
+    { label:"Today", y:2026, status:"general", note:"Throughout Israel; Rosh HaʿAyin is the best-known centre.", areas:[], towns:[["Rosh HaʿAyin",[34.955,32.095]],["Rehovot",[34.81,31.895]],["Tel Aviv",[34.78,32.08]],["Jerusalem",[35.215,31.778]]] }
+  ],
+  related:[{href:"#jews", t:"Judeans → Jews"},{href:"#ethiopian-jews", t:"Ethiopian Jews"}],
+  todo:["The first arrivals of 1881–82 in their own words; the Yemenites of Silwan and their leaving in 1929 and 1936–38.","The 1949–50 airlift: numbers and sources; the transit camps.","The missing children affair: the families' accounts and the state commissions' findings, each in its own words.","Whether this line should be drawn as a branch joining the Jews' line."] },
+
+/* ======================================================================= */
 { id:"ethiopian-jews", name:"Ethiopian Jews", era:"1970s → today", color:"#3f6f9e",
   lede:"Jews from Ethiopia, the Beta Israel, who came to Israel from the late 1970s on, most of them in two airlifts in 1984–85 and 1991, and their children born here. They are part of the Jewish people and are given a line of their own here so that their coming and their numbers can be seen. A first frame: the numbers are from Israel's statistics bureau, the rest is general knowledge still to anchor.",
   domain:[1940, 2030],
@@ -2060,7 +2105,6 @@ window.PEOPLES_NEXT = [
   { name:"Turkmen", era:"Mamluk → Ottoman", hint:"Tribes settled on the plains by the sultans. To research." },
   { name:"Dom", era:"Ottoman → today", hint:"The Domari-speaking community of Jerusalem and other towns. To research." },
   { name:"Christian churches", era:"Late antiquity → today", hint:"Maronites, Greek Orthodox, Latins (Roman Catholics), Greek Catholics, Protestants. Syriac Christians, Copts and Ethiopian Christians now have lines above. Religious communities cut across peoples, so how the large churches are shown is still open." },
-  { name:"Yemenite Jews", era:"1880s → today", hint:"Arrivals from the 1880s and the airlift of 1949–50. A group within the Jews, to be shown at the finer level of the two-level design." },
   { name:"Jews from the former Soviet Union", era:"1970s → today", hint:"The large immigration of the 1970s and after 1989, including family members who are not Jewish by religious law. Numbers and how people name themselves to research." },
 ];
 
