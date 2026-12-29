@@ -580,7 +580,7 @@ window.PEOPLES = [
       towns:[["Ashdod",[34.697,31.755]]] }
   ],
 
-  related:[
+  related:[{href:"#sherden", t:"Sherden"},{href:"#denyen", t:"Denyen and Dan"},
     { t:"Names page: Philistia → Palaistinē → Palestine", href:"../names/" },
     { t:"Main map: Ashkelon, 604 BCE", href:"../merged/#bab586/ashkelon" }
   ],
@@ -629,6 +629,49 @@ window.PEOPLES = [
   ],
   related:[{href:"#philistines", t:"Philistines"},{href:"#canaanites", t:"Canaanites"}],
   todo:["The Egyptian texts: the Amarna letters, Ramesses II at Qadesh, Medinet Habu, Papyrus Harris I, the Onomasticon of Amenope, each from an edition.","Zertal in his own words (2001, 2010, 2012) and Finkelstein's reply (2002).","Other proposals for Harosheth-ha-goiim, each with its holder.","The Sikil (Tjeker) of Dor, another people of the sea, have no line yet.","The Sardinian link to the name Sherden is itself argued; each side to quote."] },
+
+/* ======================================================================= */
+{ id:"denyen", name:"Denyen (Danuna) and Dan", era:"c. 1175 BCE · a theory", color:"#6f8f9e",
+  lede:"The Denyen are another of the “peoples of the sea” in Ramesses III's list, beside the Peleset. An old proposal holds that the Israelite tribe of Dan, which the Bible first places on the coast near Jaffa and remembers in connection with ships, began as a group of them and was only later counted among Israel. The idea goes back to the 1960s, was doubted for decades, and has found new support in recent years from the excavator of Tel Dan. The card shows the theory and its critics.",
+  domain:[-1400, -900],
+  presence:[[-1190,0],[-1150,0.2],[-1050,0.2],[-1000,0.05],[-950,0]],
+  phases:[{from:-1175, to:-1000, label:"If the theory is right"}],
+  ending:{ type:"merged", label:"If the theory is right: became the tribe of Dan, within Israel" },
+  q:{
+    came:{ status:"theory", text:"Ramesses III, in his eighth year (c. 1175 BCE), names the Denyen in the confederation that came against Egypt; the inscription is quoted on the Philistines' card. No Egyptian text says where, or whether, they settled. The Bible places Dan first on the coastal plain between the Philistines and Jaffa (Joshua 19:40–46), has the tribe pushed off the plain (Judges 1:34), and sends it north to take Laish, renamed Dan (Judges 18). One old line of poetry connects Dan with ships.",
+      anchors:[
+        { orig:"וְדָן לָמָּה יָגוּר אֳנִיּוֹת", trans:"“And Dan, why doth he sojourn by the ships?”", where:"Judges 5:17, the Song of Deborah. Hebrew (Miqra according to the Masorah) and JPS 1917, via Sefaria", kind:"bible" }
+      ],
+      aside:{ title:"Was Dan a people of the sea?",
+        text:"The case rests on the likeness of the names (Dan; Egyptian Denyen; the Danuna of other Near Eastern texts; Homer's Danaoi), on the ships of Judges 5, on Samson, the Danite hero whose stories look unlike those of other judges, and on Aegean-style pottery and figurines found at Tel Dan in the north.",
+        anchors:[],
+        views:[
+          { who:"Yigael Yadin", says:"Made the case best known, in an article that took its title from the verse: “And Dan, Why Did He Remain in Ships?” (1968 or 1969; the year is given both ways). Michael Astour had argued for the link in Hellenosemitica (1965). Their own words are still to quote; whether W. F. Albright held it earlier is still to check.", status:"to quote" },
+          { who:"David Ilan", says:"Excavator of Tel Dan: “Archaeological evidence from Tel Dan suggests that Dan began as a foreign group that was only later incorporated into Israel.” He notes that many have doubted the link, “But more have bought into the thesis of late.” (TheTorah.com, 2026.)", status:"theory" },
+          { who:"Lawrence Stager; Mark Bartusch; Gregory Mobley; Richard Nelson", says:"Named by Ilan among the scholars who have doubted the connection of Dan with the Denyen, Danuna and Danaoi (Stager 1998, Bartusch 2003, Mobley 2006, Nelson 2014). Their own words are still to quote.", status:"to quote" }
+        ] } },
+    names:{
+      own:{ status:"none", text:"Nothing of their own survives." },
+      others:[
+        { n:"Denyen", orig:"(Egyptian dnyn)", by:"Egypt (Ramesses III, Medinet Habu)", status:"anchor", see:"the Medinet Habu anchor on the Philistines' card, where the translators write “Denye(n)”" },
+        { n:"Dan", orig:"דָּן", by:"the Bible, for an Israelite tribe; the link is the theory", status:"bible" }
+      ] },
+    where:{ status:"theory", text:"If the theory holds: first the coast around Jaffa, where the Bible puts Dan's allotment, then Laish/Dan at the foot of Hermon. Both are where the Bible places the tribe of Dan; neither is evidence by itself that Denyen lived there." },
+    population:[
+      { y:-1150, label:"Any year", value:"No numbers", status:"none", how:"Nothing to count. Judges 18 gives six hundred armed men for the Danite migration; a number in a story.", source:"" }
+    ],
+    ending:{ status:"theory", text:"On the theory, they did not end: they became one of the tribes of Israel, and share the Israelites' later history.", anchors:[], views:[] }
+  },
+  events:[
+    { y:-1175, label:"Ramesses III names the Denyen", kind:"event", status:"anchor", text:"Medinet Habu, year 8; quoted on the Philistines' card." }
+  ],
+  places:[
+    { label:"In the Bible", y:-1100, status:"bible", style:"bible", note:"Where the Bible places the tribe of Dan: first the coastal plain by Jaffa (Joshua 19:40–46), then Laish/Dan in the north (Judges 18). Biblical placements, not evidence of Denyen settlement.",
+      areas:[[[34.72,32.12],[34.95,32.1],[35.0,31.85],[34.85,31.75],[34.68,31.9]]], faintAreas:[0],
+      towns:[["Jaffa",[34.752,32.053]],["Zorah",[34.985,31.777]],["Laish / Dan",[35.652,33.249]]] }
+  ],
+  related:[{href:"#philistines", t:"Philistines"},{href:"#sherden", t:"Sherden"},{href:"#israelites", t:"Israelites"},{href:"../merged/#dan", t:"Dan on the map"}],
+  todo:["Yadin (1968/69) and Astour (1965) in their own words; whether Albright or C. H. Gordon proposed it earlier.","The critics in their own words: Stager (1998), Bartusch (2003), Mobley (2006), Nelson (2014); Niemann (1985).","The Danuna of Cilicia (the Karatepe and Çineköy inscriptions) and the Amarna letters.","The Tel Dan finds, from the excavation reports.","Tel Qasile and the Yarkon mouth in Iron Age I."] },
 
 /* ======================================================================= */
 { id:"edomites", name:"Edomites → Idumeans", era:"Ancient", color:"#a8743f",
