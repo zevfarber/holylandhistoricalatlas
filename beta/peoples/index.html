@@ -117,7 +117,7 @@ html[lang="he"] .band text[font-weight]{font-size:12.5px}
 #toc a:hover{background:rgba(44,41,36,.07)}
 #toc a.cur{background:var(--accent);color:#fff;font-weight:600}
 #toc a.sec{color:var(--accent)}
-#tocbtn{display:none;position:fixed;top:10px;inset-inline-end:10px;z-index:31;font:600 13px var(--body);padding:7px 12px;border-radius:18px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+#tocbtn{display:none;position:fixed;top:62px;inset-inline-end:10px;z-index:31;font:600 13px var(--body);padding:7px 12px;border-radius:18px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.15)}
 @media (min-width:1280px){body{padding-inline-start:214px}}
 @media (max-width:1279.98px){#toc{transform:translateX(-102%);transition:transform .18s;box-shadow:2px 0 12px rgba(0,0,0,.2)}html[dir="rtl"] #toc{transform:translateX(102%)}#toc.open{transform:none}#tocbtn{display:block}}
 section.people,h2[id]{scroll-margin-top:12px}
@@ -127,7 +127,7 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 <body>
 <button id="tocbtn" type="button" aria-controls="toc" aria-expanded="false">☰ Peoples</button>
 <nav id="toc" aria-label="Peoples on this page"></nav>
-<script src="../topbar.js?v=23" data-page="peoples"></script>
+<script src="../topbar.js?v=24" data-page="peoples"></script>
 <div class="wrap" id="top">
 <header>
   <h1>Peoples of the land</h1>
@@ -176,7 +176,7 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 "use strict";
 const P = window.PEOPLES, NEXT = window.PEOPLES_NEXT || [];
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const dirA = s => /[֐-ۿ]/.test(s) ? ' dir="auto"' : '';
+const dirA = s => /[֐-ۿ]/.test(s) ? ' dir="auto"' : ' dir="ltr"';
 const yr = y => y < 0 ? `${-y} BCE` : (y < 1000 ? `${y} CE` : `${y}`);
 const cyr = y => (Math.abs(y) % 50 === 0 || y > 1800) ? yr(y) : "c. " + yr(y);
 const $ = id => document.getElementById(id);
