@@ -8102,6 +8102,37 @@ window.BORDERS = { eras:[
           ] }
       ],
       arrows:[] },
+    { id:"dep1949t",
+      at:[
+        { ll:[35.042,32.418],
+          n:"Baqa al-Gharbiyya",
+          side:"left" },
+        { ll:[35.09,32.49],
+          n:"Wadi ʿAra" }
+      ],
+      kind:"event",
+      same:"y1949",
+      symposium:true,
+      tick:"Triangle 1949",
+      year:"1949",
+      y:1949,
+      title:"The Triangle handed over; refugees in its villages expelled",
+      note:"Under the armistice with Jordan (3 April 1949) the line moved east, and the villages of Wadi ʿAra and the Triangle came under Israeli control by 22 May; the agreement promised their people they could stay. Most of the original inhabitants stayed, but in the following months people were sent across the line, among them about 1,500 from the Baqa al-Gharbiyya area by Jordan's complaint. Israel said they were refugees from elsewhere, not residents.",
+      removal:{ who:"People in the transferred villages, many of them refugees of 1948 from elsewhere",
+        by:"Israel (contested: residents or refugees)",
+        to:"Across the armistice line, to the Jordanian-held West Bank",
+        text:"The Mixed Armistice Commission upheld Jordan's complaint by majority vote. The words of the villagers themselves are still being researched.",
+        anchors:[
+          { orig:"the inhabitants of such villages shall be entitled to maintain, and shall be protected in, their full rights of residence, property and freedom",
+            trans:"The armistice. It also lets those who leave take their movable property and receive “full compensation for the land which they have left”.",
+            where:"Israel–Jordan General Armistice Agreement, Rhodes, 3 April 1949, Art. VI(6) (UN Treaty Series vol. 42, no. 656)" },
+          { orig:"The Government of Israel, on the other hand, contended that many inhabitants of the transferred villages were not bona fide residents but refugees from other parts who had only recently settled in the affected villages and who, therefore, were to be returned to the Arab side.",
+            trans:"The UN's account of both positions: the Arab side held that “all Arabs living in the villages at the time of the transfer, should be permitted to remain”; Jordan complained on 28 June 1949 of “the expulsion of approximately 1500 Arab civilians from the Baqa el Gharbyia area”.",
+            where:"UN S/1459, report of the UNTSO Chief of Staff, 12 February 1950, p. 8" },
+          { orig:"ISRAELI AUTHORITIES CONTINUALLY EXPELLING ARAB INHABITANTS FROM THEIR TERRITORIES ACROSS ARMISTICE DEMARCATION LINES IN MANNER WHICH THEY USED TO BAQA GHARBIYA.",
+            trans:"Jordan's Foreign Minister, Ruhi Abdul Hadi.",
+            where:"Cable of 17 November 1949, UN S/1420, p. 1" }
+        ] } },
     { id:"dep1950",
       at:[
         { ll:[34.425,30.88],
