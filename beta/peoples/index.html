@@ -91,6 +91,7 @@ table.pop .src{font-size:12.5px;color:var(--ink-soft)}
 .snaps{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 6px}
 .snaps button{font:600 12.5px var(--body);padding:3px 11px;border-radius:999px;border:1.5px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer}
 .snaps button.on{background:var(--accent);color:#fff}
+.aside{margin-top:12px;padding-top:10px;border-top:1px dashed var(--rule)}.aside h4{font-family:var(--display);font-size:16px;margin:0 0 4px}.aside p{margin:0 0 6px}
 .snaplab{font-size:12.5px;color:var(--ink-soft);margin-inline-end:6px}
 .snapnote{font-size:13.5px;margin:4px 0 0;min-height:1.5em}
 .town{display:flex;align-items:center;gap:4px;font-size:12px;font-weight:600;color:var(--ink);text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 2px #fff;white-space:nowrap;pointer-events:none}
@@ -170,7 +171,7 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 </footer>
 </div>
 
-<script src="peoples.js?v=48"></script>
+<script src="peoples.js?v=49"></script>
 <script>
 (function(){
 "use strict";
@@ -362,7 +363,7 @@ function render(p){
     <div class="band"><div class="bh"></div><div class="evbox"></div></div>
     ${p.splits ? '<div class="band fam"><div class="famh" style="font-size:13px;color:var(--ink-soft);margin:0 0 4px">'+(p.splitNote ? esc(p.splitNote) : p.splits.length > 1 ? 'One people, two lines. The split is gradual; the curves only mark roughly where each line begins.' : 'A branch grows out of this people. The parting is gradual; the curve only marks roughly where the branch begins.')+'</div><div class="fh"></div></div>' : ""}${p.from ? `<p style="font-size:13.5px;color:var(--ink-soft);margin:6px 0 0">${p.from.within ? "A group within the" : "Grows out of the"} <a href="#${esc(p.from.id)}">${esc((P.find(q => q.id === p.from.id) || {}).name || "")}</a>.</p>` : ""}
     <div class="grid2">
-      <div class="q"><div class="qh"><h3>1 · When did they come?</h3>${chip(p.q.came.status)}</div><p>${esc(p.q.came.text)}</p>${anchorsBlock(p.q.came.anchors, true)}</div>
+      <div class="q"><div class="qh"><h3>1 · When did they come?</h3>${chip(p.q.came.status)}</div><p>${esc(p.q.came.text)}</p>${anchorsBlock(p.q.came.anchors, true)}${p.q.came.aside ? `<div class="aside"><h4>${esc(p.q.came.aside.title)}</h4><p>${esc(p.q.came.aside.text)}</p>${anchorsBlock(p.q.came.aside.anchors, false)}<div class="views">${(p.q.came.aside.views || []).map(v => `<div class="view"><b>${esc(v.who)}</b>${esc(v.says)} ${chip(v.status)}</div>`).join("")}</div></div>` : ""}</div>
       <div class="q"><div class="qh"><h3>2 · What did they call themselves?</h3></div>${namesHTML(p)}</div>
       <div class="q wide"><div class="qh"><h3>${p.basis === "bible" ? "3 · Where does the Bible place them?" : "3 · Where did they live?"}</h3>${chip(p.q.where.status)}</div><p>${esc(p.q.where.text)}</p>${anchorsBlock(p.q.where.anchors, false)}
         <div class="snaps"></div><div class="mapwrap"><div class="m"></div></div><p class="snapnote"></p></div>

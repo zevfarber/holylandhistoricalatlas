@@ -494,7 +494,18 @@ window.PEOPLES = [
           trans:"Ancient DNA from Ashkelon: infants buried in the 12th century BCE carry ancestry from the west that the Bronze Age people of the city did not have.",
           where:"M. Feldman et al., “Ancient DNA sheds light on the genetic origins of early Iron Age Philistines”, Science Advances 5/7 (2019), eaax0061 (abstract)",
           kind:"science" }
-      ] },
+      ],
+      aside:{ title:"The same name in the north: Palistin",
+        text:"In the 11th–10th centuries BCE a kingdom in northern Syria, centred on the ʿAmuq plain (Tell Taʿyinat, near Antioch) and reaching Aleppo and Hama, carried what looks like the same name. Its king Taita calls himself, in a Luwian hieroglyphic inscription in the temple of the Storm God at Aleppo, “Hero and King of Palistin”; other inscriptions of the kingdom write Walistin. Its earliest levels have Aegean-style pottery like that of the southern coast. Whether the two are one people who took two stretches of coast is a question scholars answer differently.",
+        anchors:[
+          { orig:"(The Luwian hieroglyphs are not quoted here.)", trans:"“Hero and King of Palistin.”", where:"Inscription ALEPPO 6 of King Taita, temple of the Storm God, Aleppo citadel, 11th century BCE. Reading of J. D. Hawkins (2009), as quoted by J. P. Emanuel, Antiguo Oriente 13 (2015), p. 14", check:"read in Emanuel's article, not yet in Hawkins's edition" }
+        ],
+        views:[
+          { who:"Gershon Galil", says:"Sea Peoples settled in the north as in the south: “a large kingdom named Palistin existed in northwestern Syria and southern Turkey”, “inhabited by different groups including Sea Peoples” who “invaded the Levant in the 12th century BC”. He identifies its king Taita with Toi of Hamath, David's ally in 2 Samuel 8. (University of Haifa statement, 15 December 2014; G. Galil, Semitica 56 (2014), pp. 75–104, not yet read here.)", status:"theory" },
+          { who:"Jeffrey Emanuel", says:"An Aegean-related group, “perhaps related to the Philistines of southern Canaan”, settled the ʿAmuq briefly and left the region its name; by Taita's day the kingdom was “a typical Neo-Hittite state”, with the name “all that remained” of them. (Antiguo Oriente 13 (2015), pp. 11–40.)", status:"theory" },
+          { who:"J. David Hawkins", says:"Published the inscriptions and the reading Palistin / Walistin, and raised the link with the Philistines; the spelling with W in most of the inscriptions is part of the argument over how the name was pronounced. His own words are still to quote.", status:"to quote" },
+          { who:"Benjamin Sass", says:"Dates Taita's inscriptions later than Hawkins does, which changes the history built on them. His own words are still to quote.", status:"to quote" }
+        ] } },
 
     names:{
       own:{ status:"none", text:"No name for themselves as one people survives. Their one long inscription names a king and a city, not a nation: “ruler of Ekron”. They may have thought of themselves first as people of their city." ,
@@ -506,6 +517,7 @@ window.PEOPLES = [
         ] },
       others:[
         { n:"Peleset", orig:"(Egyptian)", by:"Egypt (Ramesses III)", status:"anchor", see:"came" },
+        { n:"Palistin / Walistin", orig:"(Luwian)", by:"a kingdom of northern Syria, 11th–10th centuries BCE, for itself; whether it is the same people is argued", status:"anchor", see:"“The same name in the north”, under the first question" },
         { n:"Pelishtim", orig:"פְלִשְׁתִּים", by:"the Bible", status:"anchor",
           anchor:{ orig:"וְאֵלֶּה טְחֹרֵי הַזָּהָב אֲשֶׁר הֵשִׁיבוּ פְלִשְׁתִּים אָשָׁם לַיהֹוָה לְאַשְׁדּוֹד אֶחָד לְעַזָּה אֶחָד לְאַשְׁקְלוֹן אֶחָד לְגַת אֶחָד לְעֶקְרוֹן אֶחָד", trans:"“And these are the golden emerods which the Philistines returned for a guilt-offering unto the LORD: for Ashdod one, for Gaza one, for Ashkelon one, for Gath one, for Ekron one.”", where:"1 Samuel 6:17. Hebrew (Miqra according to the Masorah) and JPS 1917, via Sefaria" } },
         { n:"Palastu / Pilistu", orig:"KUR.pa-la-as-tú", by:"Assyrian kings", status:"anchor",
@@ -572,7 +584,7 @@ window.PEOPLES = [
     { t:"Names page: Philistia → Palaistinē → Palestine", href:"../names/" },
     { t:"Main map: Ashkelon, 604 BCE", href:"../merged/#bab586/ashkelon" }
   ],
-  todo:["The 10th-century abandonment of Philistia's villages: quote the explanations other than Faust and Farber's (and the dating dispute), each in its holders' words; ask whether a flight or forced move of the “Avvim” should be a removal stop.",
+  todo:["Palistin in the north: read Galil (Semitica 56), Hawkins (2009, 2011), Sass (2010), Singer (2012), Weeden (2013) and Harrison's Taʿyinat reports, and quote each in its own words.","The 10th-century abandonment of Philistia's villages: quote the explanations other than Faust and Farber's (and the dating dispute), each in its holders' words; ask whether a flight or forced move of the “Avvim” should be a removal stop.",
     "Babylonian ration tablets naming people of Ashkelon in Babylon (Weidner 1939): read and quote.",
     "A second population estimate (e.g. from the Ashkelon or Ekron excavators), to give a range.",
     "Quote the two scholarly views on acculturation in their authors' own words.",
