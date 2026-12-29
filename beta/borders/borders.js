@@ -5627,6 +5627,37 @@ window.BORDERS = { eras:[
           ] }
       ],
       cityHead:"Places" },
+    { id:"dep1101",
+      at:[
+        { ll:[34.807,32.198],
+          n:"Arsuf",
+          side:"left" },
+        { ll:[34.546,31.665],
+          n:"Ascalon" }
+      ],
+      kind:"event",
+      same:"crusader",
+      symposium:true,
+      tick:"Arsuf 1101",
+      year:"April 1101",
+      y:1101,
+      title:"Arsuf surrenders; its people leave for Ascalon",
+      note:"In spring 1101 Baldwin I, king of Jerusalem, besieged Arsuf on the coast. On the third day its Muslim inhabitants surrendered and left with what they could carry, under escort to Fatimid Ascalon.",
+      removal:{ who:"The Muslim inhabitants of Arsuf",
+        by:"Baldwin I, by terms of surrender",
+        to:"Ascalon, under safe-conduct",
+        text:"The Latin and Arabic chroniclers agree that the people left; Ibn al-Qalānisī says the Franks “drove its inhabitants out”.",
+        anchors:[
+          { orig:"Sed quum inhabitatores Sarraceni sentirent nullo modo a Christianis se posse defendi, prolocutione apud regem callide facta, die in tertia muros regi reddiderunt, pecuniam autem suam exeuntes detulerunt. Quos Ascalonem abeuntes rex conviari tristissimos fecit.",
+            trans:"“They handed the walls over to the king on the third day, but took their money with them as they went out. The king had them escorted, most sorrowful, as they went away to Ascalon.”",
+            where:"Fulcher of Chartres, Historia Hierosolymitana II.8, RHC Occ. III (1866), p. 388 (AI translation (Claude), not yet checked against the edition)" },
+          { orig:"Rex quidem, suorum consilio, pepercit viris, pacifice eos prodire permittens cum omnibus quae collo deferre poterant; et usque in Ascalonam conductum eis sine respectu periculi largitus est.",
+            trans:"“The king, on the advice of his men, spared them, letting them go out in peace with all they could carry on their necks, and granted them safe conduct as far as Ascalon.”",
+            where:"Albert of Aachen, Historia VII.54, RHC Occ. IV (1879), pp. 542–543 (AI translation (Claude), not yet checked against the edition)" },
+          { orig:"In this year the Franks captured Haifa, on the sea coast, by assault, and Arsuf by capitulation, and they drove its inhabitants out of it.",
+            trans:"A Damascene chronicler of the time.",
+            where:"Ibn al-Qalānisī, Dhayl taʾrīkh Dimashq, year 494, tr. H. A. R. Gibb, The Damascus Chronicle of the Crusades (1932), p. 51 (the Arabic not read here)" }
+        ] } },
     { id:"dep1110",
       at:[
         { ll:[35.371,33.56],
