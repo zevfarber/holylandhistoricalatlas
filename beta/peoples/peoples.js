@@ -1925,7 +1925,12 @@ window.PEOPLES = [
       others:[
         { n:"Magharbeh", orig:"", by:"the British handbook of 1922, which estimates those of Galilee at 1,900", status:"anchor", see:"the Maghrebis' card" }
       ] },
-    where:{ status:"thin", text:"Dayshūm is the one village anchored so far, and only at second hand. General accounts name others near Safed and Tiberias (among them Kafr Sabt, ʿAwlam, Maʿdhar, Shaʿāra, ʿAmmūqa, Marūs, al-Ḥusayniyya, Tulayl and part of Samakh); each is still to check." },
+    where:{ status:"anchor", text:"The British surveyors of the 1870s recorded Algerians in Safed and in three villages north of it, ʿAlma, Rās al-Aḥmar and Dayshūm, and pass on a report of a fourth, Kafr Sabt near Tiberias. General accounts name others near Safed and Tiberias (among them ʿAwlam, Maʿdhar, Shaʿāra, ʿAmmūqa, Marūs, al-Ḥusayniyya, Tulayl and part of Samakh); each is still to check.",
+      anchors:[
+        { orig:"“The population is about 3,000 Moslems, 1,500 Jews, and fifty Christians. The Moslems are about half of them Algerines, followers of ʿAbd el Kader in his exile.”", trans:"", where:"C. R. Conder and H. H. Kitchener, The Survey of Western Palestine, Memoirs, vol. I (1881), Sheet IV, of Safed (pp. 196–200; page to confirm)", check:"from the scanned text" },
+        { orig:"“ʿAlma — A well-built stone village, containing about 250 (Guérin says 200) Algerine Mohammedans.” “Râs el Ahmar — Well-built stone houses, containing 350 (Guérin says 150) Algerian Moslems”. Of Dayshūm: “the inhabitants are about 400 Algerine Moslems.”", trans:"", where:"The Survey of Western Palestine, Memoirs, vol. I (1881), Sheet IV, village list", check:"from the scanned text; the village name Deishûn is damaged in the scan and identified from its place in the list" },
+        { orig:"“Professor Socin states that Kefr Sabt was presented in 1870 by the Turkish Government to some of the Algerines who followed Abd el Kader to Syria; the village was then exempted from taxation for eight years.”", trans:"", where:"The Survey of Western Palestine, Memoirs, vol. I (1881), Sheet VI, of Kefr Sabt" }
+      ] },
     population:[
       { y:1881, label:"Dayshūm, 1881", value:"about 400", status:"estimate", how:"The Survey of Western Palestine, vol. I, p. 201, as quoted by W. Khalidi (1992), as cited in Wikipedia.", source:"at third hand; the Survey's page is still to open", check:"not yet seen in the Survey itself" },
       { y:1922, label:"Galilee, 1922", value:"“estimated at 1,900”", status:"anchor", how:"The British handbook's estimate of the Magharbeh of Galilee.", source:"The Handbook of Palestine (1922), p. 36" },
@@ -1938,8 +1943,8 @@ window.PEOPLES = [
     { y:1948, label:"The villages are emptied", kind:"removal", status:"thin", text:"Dayshūm, 30 October 1948. A bare frame: the accounts are still to gather." }
   ],
   places:[
-    { label:"1881", y:1881, status:"thin", note:"Dayshūm only; the other villages are still to check.",
-      areas:[], towns:[["Dayshūm",[35.515,33.08]]] }
+    { label:"1881", y:1881, status:"anchor", note:"The places the Survey of Western Palestine records, with its head-counts: Safed (about half of 3,000 Muslims), ʿAlma (about 250), Rās al-Aḥmar (350), Dayshūm (about 400), and Kafr Sabt as reported. Other villages are still to check.",
+      areas:[], towns:[["Dayshūm · c. 400",[35.515,33.08]],["ʿAlma · c. 250",[35.497,33.05]],["Rās al-Aḥmar · 350",[35.455,33.04]],["Safed",[35.496,32.966]],["Kafr Sabt",[35.455,32.74]]] }
   ],
   related:[{href:"#maghrebis", t:"Maghrebis"},{href:"../merged/#safed", t:"Safed on the map"}],
   todo:["Open the works cited: Abbasi (2003), Sharon (2004), Khalidi (1992), the Survey of Western Palestine, Guérin.","The full list of villages, each from a source.","Arabic- and Berber-speakers among them.","1948 village by village, each side's words; where the people went (many to Syria and Lebanon, by general accounts).","Their descendants today, and the question of French and later Algerian nationality."] },
