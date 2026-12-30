@@ -287,6 +287,7 @@ window.PEOPLES = [
       text:"The hills of Samaria around Shechem and Mount Gerizim; in Roman and Byzantine times also the coastal plain and cities such as Caesarea, and communities abroad (Delos, Egypt, Damascus). Today two communities: Kiryat Luza on Mount Gerizim, and Holon." },
     population:[
       { y:529, label:"529 CE", value:"“100,000 perished” (Procopius); “20,000 fell” (Malalas)", status:"ancient", how:"Two Byzantine writers' figures for the dead of the revolt. They do not agree, and neither is a count; both show a people numbered in the many tens of thousands.", source:"Procopius, Secret History 11.29; John Malalas, Chronographia 18.35" },
+      { y:1170, label:"c. 1170", value:"Nablus “about 1,000 Cuthim”; Ascalon “about 300 Cuthim”; Caesarea “200 Cuthim”", status:"anchor", how:"A Jewish traveller's round figures, town by town; they may count households or men. “Cuthim” is the Jewish name for Samaritans.", source:"The Itinerary of Benjamin of Tudela, tr. M. N. Adler (1907), pp. 32–33, 44 of the Hebrew text's numbering" },
       { y:1922, label:"1922", value:"157 Samaritans", status:"anchor", how:"The British administration's estimate.", source:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 33" },
       { y:2025, label:"Today", value:"Under a thousand people, in two communities", status:"general", how:"", source:"Figure to cite from the community's own count" }
     ],
@@ -315,6 +316,7 @@ window.PEOPLES = [
     { label:"c. 400 BCE – 400 CE", y:1, status:"consensus", note:"The Samaritan heartland around Shechem and Mount Gerizim. In Roman and Byzantine times they also lived on the coastal plain and in the cities; that spread is still to map.",
       areas:[[[35.0,32.05],[35.45,32.05],[35.5,32.45],[35.05,32.5]]],
       towns:[["Mount Gerizim",[35.273,32.2]],["Shechem / Neapolis",[35.262,32.222]],["Samaria",[35.19,32.276]]] },
+    { label:"c. 1170", y:1170, status:"anchor", note:"The three towns where Benjamin of Tudela counts Samaritans: Nablus “about 1,000”, Ascalon “about 300”, Caesarea “200”. Marks, with his figures.", areas:[], towns:[["Nablus · c. 1,000",[35.26,32.22]],["Caesarea · 200",[34.892,32.5]],["Ascalon · c. 300",[34.547,31.662]]] },
     { label:"Today", y:2025, status:"general", note:"Two communities: Kiryat Luza on Mount Gerizim, above Nablus, and Holon.",
       areas:[], towns:[["Kiryat Luza (Mount Gerizim)",[35.273,32.2]],["Holon",[34.78,32.01]]] }
   ],
@@ -345,6 +347,7 @@ window.PEOPLES = [
       ] },
     where:{ status:"general", text:"Jerusalem, in the 9th to 11th centuries and again in a small way later; Ramla in the early Islamic period. Today chiefly Ramla, Ashdod and other towns of the centre and south. Each of these is still to anchor; the map marks the places only." },
     population:[
+      { y:1170, label:"c. 1170, Ascalon", value:"“about forty Karaites”, beside “about 200 Rabbanite Jews”", status:"anchor", how:"A Rabbanite traveller's round figure for one town; it may count households or men.", source:"The Itinerary of Benjamin of Tudela, tr. M. N. Adler (1907), p. 44 of the Hebrew text's numbering" },
       { y:1906, label:"c. 1906, world", value:"“about 10,000 in Russia and about 2,000 in other countries”", status:"estimate", how:"An encyclopedia's estimate for the whole world, not for this land.", source:"Jewish Encyclopedia (1906), “Karaites and Karaism”" },
       { y:2025, label:"Today, Israel", value:"Tens of thousands, by common estimate", status:"general", how:"Estimates in the press run from about 25,000 to 40,000; no official count has been found.", source:"To anchor" }
     ],
@@ -361,6 +364,7 @@ window.PEOPLES = [
     { y:1950, label:"The Karaites of Egypt arrive", kind:"arrive", status:"general", text:"General knowledge, anchor to come: years, numbers, where they settled." }
   ],
   places:[
+    { label:"c. 1170", y:1170, status:"anchor", note:"The one town where Benjamin of Tudela counts Karaites: Ascalon, “about forty”. Karaites of Jerusalem and Ramla before 1099 are known from the Cairo Geniza and still to anchor.", areas:[], towns:[["Ascalon · c. 40",[34.547,31.662]]] },
     { label:"Today", y:2020, status:"general", note:"Places commonly named. Marks, not counts.", areas:[], towns:[["Ramla",[34.866,31.929]],["Ashdod",[34.65,31.8]],["Jerusalem: old Karaite synagogue",[35.2325,31.775]]] }
   ],
   related:[{href:"#jews", t:"Judeans → Jews"},{href:"../merged/#jerusalem", t:"Jerusalem on the map"},{href:"../merged/#ramla", t:"Ramla on the map"}],
