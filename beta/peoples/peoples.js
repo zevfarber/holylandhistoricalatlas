@@ -1223,7 +1223,11 @@ window.PEOPLES = [
     names:{
       own:{ status:"thin", text:"Maṣrī (plural Maṣārwa), “Egyptian”, as a clan and family name. The families' own accounts of where they came from are still to quote." },
       others:[] },
-    where:{ status:"thin", text:"The study's cases are al-Majdal, Ḥamāma, al-Jūra and Isdūd, around today's Ashkelon and Ashdod, with a garrison town the Egyptians planned beside ancient Ascalon. Other regions often named in general accounts (Jaffa's outskirts, the Sharon, Wadi ʿĀra, the Beisan valley) are still to anchor." },
+    where:{ status:"anchor", text:"The study's cases are al-Majdal, Ḥamāma, al-Jūra and Isdūd, around today's Ashkelon and Ashdod, with a garrison town the Egyptians planned beside ancient Ascalon. In the Beisan valley the British surveyors of the 1870s recorded two places as Egyptian: Beisan itself and Kafr Miṣr, “the village of Egypt”. Other regions often named in general accounts (Jaffa's outskirts, the Sharon, Wadi ʿĀra) are still to anchor.",
+      anchors:[
+        { orig:"“The inhabitants of the villages marked on this Sheet are all Mohammetans and natives of Palestine, with the exception of those of Beisan and Kefr Misr, who are of Egyptian origin, settled there by Ibrahim Pacha.”", trans:"", where:"C. R. Conder and H. H. Kitchener, The Survey of Western Palestine, Memoirs, vol. II (1882), p. 131 (Sheet IX)", check:"from the scanned text; page to confirm on the page image" },
+        { orig:"“Kefr Misr — A small mud village, with a spring on the north, standing in plough-land, and inhabited by Egyptians, whence its name. It is probably modern.”", trans:"", where:"The Survey of Western Palestine, Memoirs, vol. II (1882), pp. 84–85" }
+      ] },
     population:[
       { y:1840, label:"Any year", value:"Nothing gathered yet", status:"none", how:"Estimates of how many came vary widely between writers and are still to enter, each with its author.", source:"" }
     ],
@@ -1234,8 +1238,8 @@ window.PEOPLES = [
     { y:1948, label:"The southern coastal villages are emptied", kind:"event", map:"ashkelon", status:"consensus", text:"Told on the main map, for all their people together." }
   ],
   places:[
-    { label:"1800s", y:1850, status:"thin", note:"The four places studied by Marom (2022). Other regions are still to anchor.",
-      areas:[], towns:[["al-Majdal",[34.59,31.668]],["Ḥamāma",[34.59,31.72]],["al-Jūra",[34.553,31.663]],["Isdūd",[34.68,31.755]]] }
+    { label:"1800s", y:1850, status:"thin", note:"The four places studied by Marom (2022), and the two the Survey of Western Palestine (1882) records as settled by Ibrahim Pasha: Beisan and Kafr Miṣr. Other regions are still to anchor.",
+      areas:[], towns:[["al-Majdal",[34.59,31.668]],["Ḥamāma",[34.59,31.72]],["al-Jūra",[34.553,31.663]],["Isdūd",[34.68,31.755]],["Beisan",[35.5,32.5]],["Kafr Miṣr",[35.42,32.645]]] }
   ],
   related:[{href:"#arabs", t:"Arabs"},{href:"../merged/#ashkelon", t:"Ashkelon on the map"},{href:"../merged/#ashdod", t:"Ashdod on the map"},{href:"#copts", t:"Copts, Egyptian Christians"}],
   todo:["Read Marom and Sasson (2022), “ʿAsqalān al-Jadīda”, in full, with its sources.","Studies of other regions (D. Grossman on the rural settlement of the Ottoman period).","Numbers, each with its author; writers have used these figures on both sides of the modern argument, so each is given as its holder's.","Families' own accounts.","The 1834 revolt against Egyptian rule is on the Arabs' line."] },
@@ -1994,7 +1998,11 @@ window.PEOPLES = [
         { n:"Ghawarni; Ghawarneh", orig:"الغوارنة", by:"the British survey of the 1870s, of the people of the Zerka marshes; Arabic usage for people of the Ghor generally", status:"consensus" },
         { n:"Marsh Arabs", orig:"", by:"recent scholarship (Sasson, Marom and Kharanbeh, Palestine Exploration Quarterly, 2025), as a “distinct socio-ecological group”", status:"to quote" }
       ] },
-    where:{ status:"consensus", text:"On the coast: the Kabara marshes at the mouth of the Zarqa river (Arabic for “the blue”; in English also called the Crocodile River, and in Hebrew Naḥal Tanninim, “crocodiles river”), and since the draining of the marshes in the 1920s the village of Jisr az-Zarqa on the shore. The Ghawarna of the Hula valley and of the Jordan valley carry the same name; whether they are one people with the coastal group or only share a name for lowlanders is one of the open questions. Shown faint." },
+    where:{ status:"consensus", text:"On the coast: the Kabara marshes at the mouth of the Zarqa river (Arabic for “the blue”; in English also called the Crocodile River, and in Hebrew Naḥal Tanninim, “crocodiles river”), and since the draining of the marshes in the 1920s the village of Jisr az-Zarqa on the shore. The Ghawarna of the Hula valley and of the Jordan valley carry the same name; whether they are one people with the coastal group or only share a name for lowlanders is one of the open questions. Shown faint.",
+      anchors:[
+        { orig:"“There are small encampments of Arabs who live permanently in the marshes of the river Zerka. They are so strongly posted (the intricate way through the marshes being only known to themselves), that they are almost free from contributions to Government. They are known as ʿArab el Ghawarni.”", trans:"", where:"C. R. Conder and H. H. Kitchener, The Survey of Western Palestine, Memoirs, vol. II (1882), pp. 34–35 (Sheet VII)", check:"from the scanned text; page to confirm on the page image" },
+        { orig:"“the Beshutwi are a mixed race, being recruited from the runaway negroes who take refuge in the Ghor”", trans:"", where:"The Survey of Western Palestine, Memoirs, vol. II (1882), p. 131, of a tribe of the Beisan valley", check:"the surveyors' claim and their wording, of 1882; it is about the Jordan valley, not the coast" }
+      ] },
     population:[
       { y:1887, label:"c. 1887", value:"about 335", status:"consensus", how:"All Muslim.", source:"G. Schumacher (1888), p. 181, as cited in Wikipedia", check:"read the page itself" },
       { y:1922, label:"1922", value:"348", status:"consensus", how:"The census row.", source:"J. B. Barron, Census of 1922, Table XI, p. 35, as cited in Wikipedia", check:"read the table itself" },
