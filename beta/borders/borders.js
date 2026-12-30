@@ -8235,7 +8235,7 @@ window.BORDERS = { eras:[
       year:"June 1967",
       symposium:true,
       title:"Flight from the West Bank and the Golan",
-      note:"During and after the June 1967 war, inhabitants of the West Bank crossed east to Jordan, many of them refugees of 1948 for a second time, and most of the Golan's Syrian inhabitants left for Syria. Near Latrun the villages of ʿImwas, Yalu and Bayt Nuba were emptied and destroyed. The map shows the lines after the war.",
+      note:"During and after the June 1967 war, inhabitants of the West Bank crossed east to Jordan, many of them refugees of 1948 for a second time, and most of the Golan's Syrian inhabitants left for Syria. Qalqilya was emptied and many of its houses demolished; its people were let back after about three weeks. Near Latrun the villages of ʿImwas, Yalu and Bayt Nuba were emptied and destroyed. The map shows the lines after the war.",
       removal:{ who:"Inhabitants of the West Bank who crossed to Jordan; Syrian inhabitants of the Golan Heights",
         by:"Contested: each side's account below",
         to:"Jordan (east bank); Syria",
@@ -8272,7 +8272,16 @@ window.BORDERS = { eras:[
             where:"UN S/8158, para. 60, p. 16" },
           { orig:"מפקד הפלוגה אמר שאת שלושת הכפרים בגיזרה – יאלו, בית נובא, עמואס, הוחלט לפוצץ. וזאת מסיבות אסטרטגיות טקטיות בטחוניות.",
             trans:"An Israeli reservist: “The company commander said that it had been decided to blow up the three villages in the sector, Yalu, Beit Nuba, Emwas, for strategic, tactical and security reasons.”",
-            where:"Amos Kenan, report of 10 June 1967, p. 1 (published by the Akevot Institute) (AI translation (Grok))" }
+            where:"Amos Kenan, report of 10 June 1967, p. 1 (published by the Akevot Institute) (AI translation (Grok))" },
+          { orig:"After the occupation of the city by the Israel forces, the remaining population was advised by the Israel Military Commander to leave.",
+            trans:"Qalqilya's mayor, to the UN mission: about a quarter had stayed; after three weeks the people were let back; of some 2,000 dwellings about 850 had been demolished.",
+            where:"UN S/8158, 2 October 1967, para. 54, p. 16" },
+          { orig:"As part of this aggression, the inhabitants of Qalquilieh voluntarily evacuated the village before it was occupied by Israel forces - doubtless out of a sense of guilt for the prolonged shelling at which they had assisted.",
+            trans:"Israel, on Qalqilya. Its military governor told the UN mission that Qalqilya “fought”, and that houses were dynamited where sniping took place or destroyed for “safety” (S/8158, para. 55).",
+            where:"Letter of Israel's Permanent Representative, 23 June 1967, UN S/8013 (A/6729), p. 1" },
+          { orig:"the Israeli authorities occupied the town of Qalquiliah, evacuated its inhabitants by force and moved them to Nablus Mosque and to the olive groves surrounding that town. Having thus removed them, they commenced to demolish all the houses in the town",
+            trans:"Jordan, on Qalqilya: “No fewer than 12,000 people of the above-mentioned town are now living in the open air.”",
+            where:"Letter of Jordan's Permanent Representative, 21 June 1967, UN S/8004 (A/6725), p. 1" }
         ] },
       at:[
         { ll:[34.99,31.84],
@@ -8281,7 +8290,10 @@ window.BORDERS = { eras:[
         { ll:[35.824,33.125],
           n:"Golan (al-Qunayṭira)" },
         { ll:[35.53,31.86],
-          n:"Jordan crossings" }
+          n:"Jordan crossings" },
+        { ll:[34.97,32.19],
+          n:"Qalqilya",
+          side:"left" }
       ] },
     { id:"y1967",
       range:"1967–1973",

@@ -206,7 +206,7 @@ window.PEOPLES = [
         { n:"Yahūd", orig:"يهود", by:"Arabic", status:"consensus" }
       ] },
     where:{ status:"anchor",
-      text:"Judah, then the small Persian province of Yehud around Jerusalem; under the Hasmoneans and Herod, Judea, Galilee, Perea and beyond; after 135 CE mainly Galilee and the Golan, with communities in the south and in the coastal cities; small communities through the Middle Ages and Ottoman centuries (Jerusalem, Safed, Tiberias, Hebron, Gaza and villages); and from the 1880s the new immigration that leads to the State of Israel. The medieval and modern maps are still to draw; each city on the main map already carries its own Jewish history." },
+      text:"Judah, then the small Persian province of Yehud around Jerusalem; under the Hasmoneans and Herod, Judea, Galilee, Perea and beyond; after 135 CE mainly Galilee and the Golan, with communities in the south and in the coastal cities; small communities through the Middle Ages and Ottoman centuries (Jerusalem, Safed, Tiberias, Hebron, Gaza and villages); and from the 1880s the new immigration that leads to the State of Israel. The centuries from 640 to 1500 are drawn so far only for about 1170; each city on the main map carries its own Jewish history." },
     population:[
       { y:1900, label:"1839 to 1914", value:"about 12,000 (1839); 35,000 (1880); 70,000 (1900); about 85,000 (1914)", status:"estimate", how:"Reports and estimates as the British handbook repeats them, without naming who made them.", source:"The Handbook of Palestine (1922), p. 52" },
       { y:135, label:"132–135 CE", value:"“985 villages razed … 580,000 men slain”", status:"ancient", how:"A Roman senator's figures for the losses of the Bar Kokhba war, written about a century later. Evidence of scale as Romans saw it, not a count.", source:"Cassius Dio 69.14.1, in Xiphilinus' epitome; translation Cary (Loeb)" },
@@ -245,7 +245,9 @@ window.PEOPLES = [
       areas:[[[35.15,32.6],[35.9,32.7],[35.9,33.15],[35.2,33.1]],[[34.9,31.5],[35.45,31.5],[35.4,31.3],[34.95,31.3]]],
       faintAreas:[1],
       towns:[["Tiberias",[35.54,32.79]],["Sepphoris",[35.279,32.753]],["Susya",[35.112,31.406]]] },
-    { label:"c. 1560", y:1560, status:"consensus", note:"After the Ottoman conquest and the arrival of Jews expelled from Spain: a small community in a few towns, with Safed for a time rivalling Jerusalem. The British handbook of 1922 sums it up: “Little more than a generation saw the Jewish community in Palestine some ten thousand in number … A strong rival to Jerusalem quickly grew up in the north Galilean town of Safed” (pp. 50–51). A modern summary; the Ottoman registers are still to enter. Between about 640 and 1500 the map is still empty: communities at Ramla, Tiberias, Jerusalem, Akko and in Galilee villages are known and still to anchor.",
+    { label:"c. 1170", y:1170, status:"anchor", note:"Under the Crusader kingdom, as counted by the traveller Benjamin of Tudela, town by town: Tyre “about 500 Jews”, Ramleh “about 300”, Akko “about 200”, Caesarea “about 200 Jews and 200 Cuthim” (Samaritans), Ascalon “about 200 Rabbanite Jews … also about forty Karaites”, Tiberias “about fifty”, ʿAlma “about fifty”; one or two dyers each at Lydda, Bethlehem, Jaffa and Jezreel; none at Nablus, Sebastia or Jabneh. For Jerusalem the manuscripts differ: “about 200 Jews who dwell under the Tower of David”, or four. (The Itinerary of Benjamin of Tudela, tr. M. N. Adler, 1907, pp. 30–46 of the Hebrew text's numbering.) His figures may count households or men; he was there about seventy years after the killings and expulsions of 1099. For the centuries between about 640 and 1099, and from 1187 to 1500, the map is still empty: communities at Ramla, Tiberias and Jerusalem are known from the Cairo Geniza and still to anchor.",
+      areas:[], towns:[["Tyre · c. 500",[35.196,33.271]],["Akko · c. 200",[35.07,32.922]],["Caesarea · c. 200",[34.892,32.5]],["Ramleh · c. 300",[34.866,31.928]],["Ascalon · c. 200",[34.547,31.662]],["Jerusalem · 200 or 4",[35.235,31.778]],["Tiberias · c. 50",[35.54,32.79]],["ʿAlma · c. 50",[35.497,33.05]]] },
+    { label:"c. 1560", y:1560, status:"consensus", note:"After the Ottoman conquest and the arrival of Jews expelled from Spain: a small community in a few towns, with Safed for a time rivalling Jerusalem. The British handbook of 1922 sums it up: “Little more than a generation saw the Jewish community in Palestine some ten thousand in number … A strong rival to Jerusalem quickly grew up in the north Galilean town of Safed” (pp. 50–51). A modern summary; the Ottoman registers are still to enter.",
       areas:[], towns:[["Safed",[35.496,32.966]],["Jerusalem",[35.235,31.778]],["Hebron",[35.1,31.53]],["Tiberias",[35.53,32.79]],["Pekiʿin",[35.33,32.975]],["Gaza",[34.46,31.5]]] },
     { label:"1922", y:1922, status:"anchor", note:"79,293 Jews in the British count (Handbook of Palestine, 1922, p. 33), up from “about 12,000” reported for 1839 and 35,000 estimated for 1880 (p. 52). The old communities of Jerusalem, Safed, Tiberias and Hebron, the new town of Tel Aviv beside Jaffa, Haifa, and farming villages on the coastal plain and in Galilee. Only a few of the villages are marked.",
       areas:[], towns:[["Jerusalem",[35.235,31.778]],["Tel Aviv – Jaffa",[34.77,32.07]],["Haifa",[34.99,32.82]],["Safed",[35.496,32.966]],["Tiberias",[35.53,32.79]],["Hebron",[35.1,31.53]],["Petah Tikva",[34.887,32.087]],["Rishon LeZion",[34.8,31.97]],["Zikhron Yaʿakov",[34.954,32.571]],["Rosh Pinna",[35.54,32.97]],["Degania",[35.575,32.708]]] },
@@ -285,6 +287,7 @@ window.PEOPLES = [
       text:"The hills of Samaria around Shechem and Mount Gerizim; in Roman and Byzantine times also the coastal plain and cities such as Caesarea, and communities abroad (Delos, Egypt, Damascus). Today two communities: Kiryat Luza on Mount Gerizim, and Holon." },
     population:[
       { y:529, label:"529 CE", value:"“100,000 perished” (Procopius); “20,000 fell” (Malalas)", status:"ancient", how:"Two Byzantine writers' figures for the dead of the revolt. They do not agree, and neither is a count; both show a people numbered in the many tens of thousands.", source:"Procopius, Secret History 11.29; John Malalas, Chronographia 18.35" },
+      { y:1170, label:"c. 1170", value:"Nablus “about 1,000 Cuthim”; Ascalon “about 300 Cuthim”; Caesarea “200 Cuthim”", status:"anchor", how:"A Jewish traveller's round figures, town by town; they may count households or men. “Cuthim” is the Jewish name for Samaritans.", source:"The Itinerary of Benjamin of Tudela, tr. M. N. Adler (1907), pp. 32–33, 44 of the Hebrew text's numbering" },
       { y:1922, label:"1922", value:"157 Samaritans", status:"anchor", how:"The British administration's estimate.", source:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 33" },
       { y:2025, label:"Today", value:"Under a thousand people, in two communities", status:"general", how:"", source:"Figure to cite from the community's own count" }
     ],
@@ -313,6 +316,7 @@ window.PEOPLES = [
     { label:"c. 400 BCE – 400 CE", y:1, status:"consensus", note:"The Samaritan heartland around Shechem and Mount Gerizim. In Roman and Byzantine times they also lived on the coastal plain and in the cities; that spread is still to map.",
       areas:[[[35.0,32.05],[35.45,32.05],[35.5,32.45],[35.05,32.5]]],
       towns:[["Mount Gerizim",[35.273,32.2]],["Shechem / Neapolis",[35.262,32.222]],["Samaria",[35.19,32.276]]] },
+    { label:"c. 1170", y:1170, status:"anchor", note:"The three towns where Benjamin of Tudela counts Samaritans: Nablus “about 1,000”, Ascalon “about 300”, Caesarea “200”. Marks, with his figures.", areas:[], towns:[["Nablus · c. 1,000",[35.26,32.22]],["Caesarea · 200",[34.892,32.5]],["Ascalon · c. 300",[34.547,31.662]]] },
     { label:"Today", y:2025, status:"general", note:"Two communities: Kiryat Luza on Mount Gerizim, above Nablus, and Holon.",
       areas:[], towns:[["Kiryat Luza (Mount Gerizim)",[35.273,32.2]],["Holon",[34.78,32.01]]] }
   ],
@@ -343,6 +347,7 @@ window.PEOPLES = [
       ] },
     where:{ status:"general", text:"Jerusalem, in the 9th to 11th centuries and again in a small way later; Ramla in the early Islamic period. Today chiefly Ramla, Ashdod and other towns of the centre and south. Each of these is still to anchor; the map marks the places only." },
     population:[
+      { y:1170, label:"c. 1170, Ascalon", value:"“about forty Karaites”, beside “about 200 Rabbanite Jews”", status:"anchor", how:"A Rabbanite traveller's round figure for one town; it may count households or men.", source:"The Itinerary of Benjamin of Tudela, tr. M. N. Adler (1907), p. 44 of the Hebrew text's numbering" },
       { y:1906, label:"c. 1906, world", value:"“about 10,000 in Russia and about 2,000 in other countries”", status:"estimate", how:"An encyclopedia's estimate for the whole world, not for this land.", source:"Jewish Encyclopedia (1906), “Karaites and Karaism”" },
       { y:2025, label:"Today, Israel", value:"Tens of thousands, by common estimate", status:"general", how:"Estimates in the press run from about 25,000 to 40,000; no official count has been found.", source:"To anchor" }
     ],
@@ -359,6 +364,7 @@ window.PEOPLES = [
     { y:1950, label:"The Karaites of Egypt arrive", kind:"arrive", status:"general", text:"General knowledge, anchor to come: years, numbers, where they settled." }
   ],
   places:[
+    { label:"c. 1170", y:1170, status:"anchor", note:"The one town where Benjamin of Tudela counts Karaites: Ascalon, “about forty”. Karaites of Jerusalem and Ramla before 1099 are known from the Cairo Geniza and still to anchor.", areas:[], towns:[["Ascalon · c. 40",[34.547,31.662]]] },
     { label:"Today", y:2020, status:"general", note:"Places commonly named. Marks, not counts.", areas:[], towns:[["Ramla",[34.866,31.929]],["Ashdod",[34.65,31.8]],["Jerusalem: old Karaite synagogue",[35.2325,31.775]]] }
   ],
   related:[{href:"#jews", t:"Judeans → Jews"},{href:"../merged/#jerusalem", t:"Jerusalem on the map"},{href:"../merged/#ramla", t:"Ramla on the map"}],
@@ -1217,7 +1223,11 @@ window.PEOPLES = [
     names:{
       own:{ status:"thin", text:"Maṣrī (plural Maṣārwa), “Egyptian”, as a clan and family name. The families' own accounts of where they came from are still to quote." },
       others:[] },
-    where:{ status:"thin", text:"The study's cases are al-Majdal, Ḥamāma, al-Jūra and Isdūd, around today's Ashkelon and Ashdod, with a garrison town the Egyptians planned beside ancient Ascalon. Other regions often named in general accounts (Jaffa's outskirts, the Sharon, Wadi ʿĀra, the Beisan valley) are still to anchor." },
+    where:{ status:"anchor", text:"The study's cases are al-Majdal, Ḥamāma, al-Jūra and Isdūd, around today's Ashkelon and Ashdod, with a garrison town the Egyptians planned beside ancient Ascalon. In the Beisan valley the British surveyors of the 1870s recorded two places as Egyptian: Beisan itself and Kafr Miṣr, “the village of Egypt”. Other regions often named in general accounts (Jaffa's outskirts, the Sharon, Wadi ʿĀra) are still to anchor.",
+      anchors:[
+        { orig:"“The inhabitants of the villages marked on this Sheet are all Mohammetans and natives of Palestine, with the exception of those of Beisan and Kefr Misr, who are of Egyptian origin, settled there by Ibrahim Pacha.”", trans:"", where:"C. R. Conder and H. H. Kitchener, The Survey of Western Palestine, Memoirs, vol. II (1882), p. 131 (Sheet IX)", check:"from the scanned text; page to confirm on the page image" },
+        { orig:"“Kefr Misr — A small mud village, with a spring on the north, standing in plough-land, and inhabited by Egyptians, whence its name. It is probably modern.”", trans:"", where:"The Survey of Western Palestine, Memoirs, vol. II (1882), pp. 84–85" }
+      ] },
     population:[
       { y:1840, label:"Any year", value:"Nothing gathered yet", status:"none", how:"Estimates of how many came vary widely between writers and are still to enter, each with its author.", source:"" }
     ],
@@ -1228,8 +1238,8 @@ window.PEOPLES = [
     { y:1948, label:"The southern coastal villages are emptied", kind:"event", map:"ashkelon", status:"consensus", text:"Told on the main map, for all their people together." }
   ],
   places:[
-    { label:"1800s", y:1850, status:"thin", note:"The four places studied by Marom (2022). Other regions are still to anchor.",
-      areas:[], towns:[["al-Majdal",[34.59,31.668]],["Ḥamāma",[34.59,31.72]],["al-Jūra",[34.553,31.663]],["Isdūd",[34.68,31.755]]] }
+    { label:"1800s", y:1850, status:"thin", note:"The four places studied by Marom (2022), and the two the Survey of Western Palestine (1882) records as settled by Ibrahim Pasha: Beisan and Kafr Miṣr. Other regions are still to anchor.",
+      areas:[], towns:[["al-Majdal",[34.59,31.668]],["Ḥamāma",[34.59,31.72]],["al-Jūra",[34.553,31.663]],["Isdūd",[34.68,31.755]],["Beisan",[35.5,32.5]],["Kafr Miṣr",[35.42,32.645]]] }
   ],
   related:[{href:"#arabs", t:"Arabs"},{href:"../merged/#ashkelon", t:"Ashkelon on the map"},{href:"../merged/#ashdod", t:"Ashdod on the map"},{href:"#copts", t:"Copts, Egyptian Christians"}],
   todo:["Read Marom and Sasson (2022), “ʿAsqalān al-Jadīda”, in full, with its sources.","Studies of other regions (D. Grossman on the rural settlement of the Ottoman period).","Numbers, each with its author; writers have used these figures on both sides of the modern argument, so each is given as its holder's.","Families' own accounts.","The 1834 revolt against Egyptian rule is on the Arabs' line."] },
@@ -1340,7 +1350,209 @@ window.PEOPLES = [
   todo:["A research brief on the Druze is out; its report will be applied here.","When Druze first lived in the Galilee: the earliest dated record.","A Druze text for the community's own names.","The Upper Galilee villages, by date, from the Ottoman and British lists.","Whole-country figures: 1922, 1931, today.","How states have counted the Druze (as Arabs or apart), and what Druze have said about it, each in their own words.","1948: the Druze villages' own accounts."] },
 
 /* ======================================================================= */
-{ id:"franks", name:"Franks (Latins)", era:"1099 → 1291", color:"#8b3a3a",
+{ id:"byzantine-christians", name:"Christians of Byzantine times", short:"Byzantine-era Christians", era:"c. 325 → 640", color:"#7a6aa0",
+  lede:"In the three centuries before the Arab conquest most of the land's people became Christian. They were not newcomers: they were the townspeople and villagers already here, speaking Aramaic, Greek or both, joined by monks and pilgrims from across the empire. A visitor of the 380s describes the bishop of Jerusalem preaching in Greek while a priest beside him puts every word into Aramaic.",
+  domain:[200, 900],
+  presence:[[300,0.1],[380,0.6],[450,0.9],[614,0.9],[640,0.85],[750,0.6],[900,0.45]],
+  phases:[{from:325, to:640, label:"The land's majority"}],
+  ending:{ type:"merged", label:"They continue as the land's churches; many descendants became Muslim over later centuries" },
+  q:{
+    came:{ status:"consensus", text:"They did not come from elsewhere. Constantine's church building from the 320s made the land a place of pilgrimage; by the 5th century Christians were the majority, beside Jews in Galilee and Samaritans around Neapolis. Who converted, when and how fast is known only in outline, from church remains and from the writings of churchmen." },
+    names:{
+      own:{ status:"to quote", text:"Christians; by city and province, people of Palestine. A sentence in their own words, in Greek or in Christian Palestinian Aramaic, is still to quote." },
+      others:[
+        { n:"the people of that province", orig:"in ea prouincia pars populi", by:"Egeria, a pilgrim from the Latin West, c. 381–384", status:"anchor", see:"the anchor under “Where did they live?”" },
+        { n:"Rūm; Naṣārā", orig:"", by:"Arabic writers after the conquest", status:"general" },
+        { n:"Melkites", orig:"", by:"a later name for those who held with the emperor's church", status:"general" }
+      ] },
+    where:{ status:"anchor", text:"Everywhere: the cities of the coast, the hill country, the Negev towns, the lands east of the Jordan. Their languages are the best evidence of who they were.",
+      anchors:[
+        { orig:"Et quoniam in ea prouincia pars populi et grece et siriste nouit, pars etiam alia per se grece, aliqua etiam pars tantum siriste, itaque quoniam episcopus, licet siriste nouerit, tamen semper grece loquitur et nunquam siriste: itaque ergo stat semper presbyter, qui episcopo grece dicente siriste interpretatur, ut omnes audiant quae exponuntur.", trans:"“And since in that province part of the people know both Greek and Syriac, another part Greek only, and another part only Syriac, and since the bishop, though he knows Syriac, always speaks in Greek and never in Syriac, a priest always stands by who, while the bishop speaks in Greek, translates into Syriac, so that all may hear what is being explained.” By “Syriac” she means the local Aramaic.", where:"Egeria, Itinerarium 47.3, of Jerusalem at Easter, c. 381–384", check:"Latin from the text online (The Latin Library); translation ours; to compare with the critical edition" },
+        { orig:"Sane quicumque hic latini sunt, id est qui nec siriste nec grece nouerunt, ne contristentur, et ipsis exponitur eis, quia sunt alii fratres et sorores grecolatini, qui latine exponunt eis.", trans:"“And any here who are Latins, that is, who know neither Syriac nor Greek, are not left downcast: it is explained to them too, for there are other brothers and sisters who know Greek and Latin and explain it to them in Latin.”", where:"Egeria, Itinerarium 47.4" }
+      ] },
+    population:[{ y:550, label:"6th century", value:"Nothing entered yet", status:"none", how:"Scholars' estimates of the land's whole population in the 6th century vary widely and rest on counts of sites; they are to be entered each with its author and method.", source:"" }],
+    ending:{ status:"consensus", text:"There was no expulsion of the land's Christians at the Arab conquest. Some of the Greek-speaking élite left for Byzantine lands; the rest stayed, as the treaty texts on the main map describe. Over the following centuries the communities came to speak Arabic, and a growing share became Muslim, until Christians were a minority. How fast that happened is debated and poorly documented. The line continues as the Christians of the land's churches.", anchors:[], views:[] }
+  },
+  events:[
+    { y:326, label:"Constantine's churches", kind:"event", map:"jerusalem", status:"consensus", text:"The Holy Sepulchre and the church at Bethlehem are begun." },
+    { y:614, label:"The Persian conquest of Jerusalem", kind:"event", map:"dep614", status:"anchor", text:"Christians killed and taken captive; told on the main map." },
+    { y:637, label:"The Arab conquest", kind:"event", map:"junds", status:"consensus", text:"The communities stay; their rulers change." }
+  ],
+  places:[
+    { label:"c. 550", y:550, status:"consensus", note:"The whole settled land, shown as a wash. Jews in Galilee and the Golan and Samaritans in Samaria lived within it; see their lines.", areas:[[[34.25,31.25],[34.75,32.2],[35.0,33.0],[35.2,33.35],[35.75,33.3],[36.0,32.75],[36.0,31.9],[35.85,31.1],[35.6,30.4],[35.05,30.45],[34.55,30.75]]], towns:[["Jerusalem",[35.235,31.778]],["Bethlehem",[35.2,31.705]],["Caesarea",[34.892,32.5]],["Scythopolis",[35.5,32.5]],["Gaza",[34.46,31.5]],["Elusa",[34.655,31.097]],["Madaba",[35.8,31.717]]] }
+  ],
+  related:[{href:"#churches", t:"Christians of the land's churches"},{href:"#greeks", t:"Greeks"},{href:"#syriac", t:"Syriac Christians"},{href:"#jews", t:"Jews"},{href:"#samaritans", t:"Samaritans"},{href:"#ghassanids", t:"Ghassanid Arabs"}],
+  todo:["Their own words: an inscription or text in Greek and one in Christian Palestinian Aramaic.","Cyril of Scythopolis on the monks of the Judean desert, and where they came from.","Population estimates, each with author and method.","Conversion and language change after 640: what can be shown and what is argued.","Compare Egeria's Latin with the critical edition."] },
+
+/* ======================================================================= */
+{ id:"ghassanids", name:"Ghassanid Arabs", short:"Ghassanids", era:"c. 500 → 636", color:"#a8804a",
+  lede:"Christian Arab tribes allied with the Byzantine empire, led in the 6th century by the house of Jafna, of the tribe of Ghassān. From camps on the Golan and the Hauran their chiefs guarded the desert edge of the provinces of Arabia and Palestine. A first frame from one contemporary, Procopius of Caesarea.",
+  domain:[400, 800],
+  presence:[[490,0],[530,0.7],[580,0.7],[636,0.4],[700,0.05],[750,0]],
+  phases:[{from:529, to:636, label:"Allies of Byzantium on the desert edge"}],
+  ending:{ type:"merged", label:"After 636 some went north with the Byzantines, others stayed under the caliphs; still to anchor" },
+  q:{
+    came:{ status:"anchor", text:"Arabic tradition brings Ghassān north from Yemen; that is a later account and is not used here. What a contemporary records is the moment the emperor Justinian raised their chief al-Ḥārith son of Jabala (Arethas son of Gabalas) over the other allied tribes, about 529.",
+      anchors:[
+        { orig:"“For this reason the Emperor Justinian put in command of as many clans as possible Arethas, the son of Gabalas, who ruled over the Saracens of Arabia, and bestowed upon him the dignity of king, a thing which among the Romans had never before been done.”", trans:"", where:"Procopius, History of the Wars 1.17.47, written about 550; translation H. B. Dewing (Loeb, 1914)", check:"the Greek is not quoted here; “Arabia” is the Roman province, east of the Jordan" }
+      ] },
+    names:{
+      own:{ status:"to quote", text:"Ghassān; their ruling house, the sons of Jafna. Greek and Arabic inscriptions set up by their chiefs survive (among them al-Ḥārith's and his son al-Mundhir's); none has been read from an edition yet." },
+      others:[
+        { n:"Saracens of Arabia; phylarchs", orig:"", by:"Procopius, a Greek writer of Caesarea, c. 550", status:"anchor", see:"the anchor under “When did they come?”" },
+        { n:"Ghassanids", orig:"", by:"modern scholars", status:"general" }
+      ] },
+    where:{ status:"consensus", text:"The Golan and the Hauran, with a chief camp at al-Jābiya; their reach ran along the desert edge from the Euphrates to the Negev and Sinai, where other allied chiefs also served. Drawn where their own centre lay, not where they patrolled." },
+    population:[{ y:550, label:"Any year", value:"No numbers", status:"none", how:"None found.", source:"" }],
+    ending:{ status:"thin", text:"Ghassanids fought on the Byzantine side at the Yarmūk in 636. Arabic accounts written later tell of their last chief leaving for Byzantine lands and of others who stayed and joined the new order. Still to quote, each as what its writer believed.", anchors:[], views:[] }
+  },
+  events:[
+    { y:529, label:"Justinian raises al-Ḥārith over the allied tribes", kind:"event", status:"anchor", text:"Procopius, Wars 1.17.47. The year is the usual scholarly dating." },
+    { y:636, label:"The Yarmūk", kind:"event", map:"junds", status:"consensus", text:"The Byzantine defeat ends the alliance." }
+  ],
+  places:[
+    { label:"c. 550", y:550, status:"consensus", note:"Their own centre, on the Golan and the Hauran. Approximate.", areas:[[[35.7,33.25],[36.1,33.35],[36.55,33.1],[36.65,32.65],[36.3,32.45],[35.85,32.6],[35.68,32.9]]], towns:[["al-Jābiya",[35.99,32.93]],["Bostra",[36.48,32.52]]] }
+  ],
+  related:[{href:"#arabs", t:"Arabs"},{href:"#arab-tribes", t:"Arab tribes of the conquest"},{href:"#nabataeans", t:"Nabataeans"}],
+  todo:["Their own inscriptions, from editions.","Procopius' Greek.","Other allied tribes in Palestine itself (Third Palestine, the Negev, Sinai).","After 636: al-Balādhurī and others, as later accounts.","Scholars: I. Shahîd's volumes; G. Fisher."] },
+
+/* ======================================================================= */
+{ id:"persians", name:"Persians of the coast towns", short:"Persians", era:"600s → 900s", color:"#8f6f4a",
+  lede:"Persians whom the caliph Muʿāwiya moved to the towns of the coast in the 7th century, to hold them against the Byzantine fleet. A geographer writing about 891 still finds them there: at Tripoli, Byblos, Sidon and Beirut, and inland at Baalbek. All of these lie at the northern edge of this atlas, in today's Lebanon; for the coast further south no source has been gathered yet.",
+  domain:[500, 1200],
+  presence:[[650,0],[680,0.5],[891,0.5],[1000,0.2],[1100,0]],
+  phases:[{from:660, to:1000, label:"Garrison towns of the coast"}],
+  ending:{ type:"unknown", label:"No ending recorded; they pass out of the sources" },
+  q:{
+    came:{ status:"anchor", text:"Moved by Muʿāwiya, governor of Syria from about 640 and caliph 661–680. The source is al-Yaʿqūbī, about 891: it shows what was said and seen in his day, two centuries after the move.",
+      anchors:[
+        { orig:"وأهل هذه الكور كلها قوم من الفرس نقلهم إليها معاوية بن أبي سفيان", trans:"“The people of all these districts are Persians, whom Muʿāwiya b. Abī Sufyān moved there.” The districts just listed are those of the coast under Damascus: ʿIrqa, Tripoli, Jubayl (Byblos), Sidon and Beirut.", where:"al-Yaʿqūbī (c. 891), Kitāb al-Buldān, Beirut ed. (Dār al-Kutub al-ʿIlmiyya, 1422 AH), pp. 163–164", check:"read in the digital text of the Beirut edition (OpenITI), not yet compared with de Goeje's edition" }
+      ] },
+    names:{
+      own:{ status:"none", text:"Nothing of their own survives." },
+      others:[
+        { n:"al-Furs", orig:"الفرس", by:"the Arabic geographer al-Yaʿqūbī", status:"anchor", see:"the anchor under “When did they come?”" }
+      ] },
+    where:{ status:"anchor", text:"Tripoli, Byblos, Sidon, Beirut; and Baalbek in the Beqaa.",
+      anchors:[
+        { orig:"وبعلبك وأهلها قوم من الفرس وفي أطرافها قوم من اليمن", trans:"“And Baalbek, whose people are Persians, with people of Yemen in its outskirts.”", where:"al-Yaʿqūbī, Kitāb al-Buldān, Beirut ed., p. 163" }
+      ] },
+    population:[{ y:891, label:"Any year", value:"No numbers", status:"none", how:"The geographer gives none.", source:"" }],
+    ending:{ status:"thin", text:"Nothing gathered. They are not named as a group in the later sources read so far.", anchors:[], views:[] }
+  },
+  events:[
+    { y:670, label:"Muʿāwiya settles Persians on the coast", kind:"arrive", status:"anchor", text:"So al-Yaʿqūbī, about 891. The year is not given; drawn within Muʿāwiya's years." }
+  ],
+  places:[
+    { label:"c. 891", y:891, status:"anchor", note:"The towns al-Yaʿqūbī names.", areas:[], towns:[["Tripoli",[35.84,34.44]],["Jubayl (Byblos)",[35.65,34.12]],["Beirut",[35.5,33.9]],["Sidon",[35.371,33.56]],["Baalbek",[36.21,34.006]]] }
+  ],
+  related:[{href:"#arab-tribes", t:"Arab tribes of the conquest"},{href:"../merged/#sidon", t:"Sidon on the map"},{href:"../merged/#beirut", t:"Beirut on the map"}],
+  todo:["al-Balādhurī on the same settlement, read as a later account.","Persians further south: Akko, Tyre, Caesarea, Ramla, if any source names them.","The Sasanian occupation of 614–628 is a different matter and sits on the main map.","Compare with de Goeje's edition."] },
+
+/* ======================================================================= */
+{ id:"georgians", name:"Georgians", era:"Byzantine period → 1600s", color:"#9a4f5a",
+  lede:"Monks and pilgrims from Georgia, in the Caucasus, who kept monasteries in and around Jerusalem for a thousand years. Their great house was the Monastery of the Cross, west of the Old City. By the 17th century, in debt, they had given it up to the Greek Orthodox patriarchate. A thin first frame from two lines of the British handbook of 1922.",
+  domain:[300, 2030],
+  presence:[[430,0],[550,0.3],[1100,0.5],[1300,0.6],[1500,0.4],[1700,0.03],[1750,0]],
+  phases:[{from:450, to:1685, label:"Monasteries of Jerusalem"}],
+  ending:{ type:"left", label:"Gave up their monasteries by the late 1600s" },
+  q:{
+    came:{ status:"thin", text:"Georgian monks are placed in the Judean desert and Jerusalem from the 5th century in the scholarly literature, with inscriptions in Georgian found at Bir el-Qutt near Bethlehem; none of that has been opened here yet. A Latin description of the Holy Land written shortly before 1187 lists the Georgians among the Christian peoples to be met there: they “honour St. George with solemn pomp”, are practised in arms, wear their hair and beards long, follow the Greeks in most things, and “have their own language” (the Tract on the Places and Conditions of the Holy Land, translated by G. A. Loud; the Latin is still to quote)." },
+    names:{
+      own:{ status:"general", text:"Kartvelebi, in Georgian. A text of their own from Jerusalem is still to quote." },
+      others:[
+        { n:"Georgians; Iberians", orig:"", by:"European writers; the Latin tract of before 1187 ties the name to St. George; “Iberians” in Greek sources", status:"general" },
+        { n:"al-Kurj", orig:"", by:"Arabic writers", status:"general" }
+      ] },
+    where:{ status:"anchor", text:"The Monastery of the Cross, and rights in the Church of the Holy Sepulchre.",
+      anchors:[
+        { orig:"“One and a half miles west of the Jaffa Gate lies the ancient Orthodox Monastery of the Cross, for many centuries in the possession of the Georgians.”", trans:"", where:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 98" },
+        { orig:"“Roman Catholics, Orthodox, Armenians, Jacobites, Copts and Abyssinians have their appointed chapels and rights within its walls (formerly also Georgians and Nestorians)”", trans:"", where:"The Handbook of Palestine (1922), p. 94, of the Church of the Holy Sepulchre" }
+      ] },
+    population:[{ y:1300, label:"Any year", value:"Nothing gathered yet", status:"none", how:"Pilgrims' accounts give counts of monks; still to enter.", source:"" }],
+    ending:{ status:"general", text:"No expulsion. The community shrank, its houses fell into debt, and the Monastery of the Cross passed to the Greek Orthodox patriarchate in the 1600s. General knowledge, still to anchor.", anchors:[], views:[] }
+  },
+  events:[],
+  places:[
+    { label:"c. 1300", y:1300, status:"consensus", note:"The Monastery of the Cross, west of the Old City.", areas:[], towns:[["Monastery of the Cross",[35.208,31.772]],["Jerusalem",[35.235,31.778]]] }
+  ],
+  related:[{href:"../merged/#jerusalem", t:"Jerusalem on the map"},{href:"#armenians", t:"Armenians"}],
+  todo:["The Georgian inscriptions of Bir el-Qutt and the Monastery of the Cross, from editions.","Mamluk-period documents on the Georgians' privileges in Jerusalem.","Pilgrims' counts of monks.","How and when each house passed to the Greek patriarchate."] },
+
+/* ======================================================================= */
+{ id:"turkmen", name:"Turkmen", era:"1000s → 1948", color:"#a07a5a",
+  lede:"Turkic-speaking herding tribes. They first appear in the land with the Seljuk conquest of the 1070s; later sultans settled Turkmen on the plains, and in modern times a group of tribes known as the Turkmen Arabs lived on the edge of the Jezreel valley and the Carmel, Arabic-speaking by then. The British survey of the 1870s describes seven tribes of them, farming, paying tithes and already speaking Arabic.",
+  domain:[1000, 2030],
+  presence:[[1071,0],[1100,0.2],[1300,0.3],[1900,0.25],[1947,0.25],[1949,0.03],[2026,0.02]],
+  phases:[{from:1071, to:1948, label:"Herders of the plains"}],
+  ending:{ type:"unknown", label:"The villages of the Jezreel valley's edge were emptied in 1948; still to anchor" },
+  q:{
+    came:{ status:"thin", text:"With the Seljuk armies that took Jerusalem from the Fatimids in the 1070s; then as tribes settled by Mamluk and Ottoman rulers. The handbook of 1922 remembers the first: it speaks of the “savage Turkomans” who seized the country “towards the end of the eleventh century” (pp. 68–69, in its chapter on archaeology and art). The later settlements are still to anchor." },
+    names:{
+      own:{ status:"general", text:"Turkmān; in modern times ʿArab al-Turkmān, “the Turkmen Arabs”. Their own words are still to quote." },
+      others:[
+        { n:"Turkoman nomads", orig:"", by:"the British administration, 1922", status:"anchor",
+          anchor:{ orig:"“The Moslem total includes not only Arabs and Syrians, but a number of Circassian, Magharbeh (North African) and Bosnian immigrants and a few Turkoman nomads.”", trans:"", where:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 33" } }
+      ] },
+    where:{ status:"anchor", text:"The British surveyors of the 1870s found them moving with the seasons between two plains: the Jezreel valley (Marj Ibn ʿĀmir) in summer and autumn, the Sharon in winter and spring, with their eastern camps by Lajjūn (Megiddo). In the Mandate years their villages stood there, around al-Manṣī and Abū Shūsha (general knowledge, still to anchor).",
+      anchors:[
+        { orig:"“The plain of Sharon and the lower slopes east of it are in winter and spring covered with flocks and herds of Turcomans, who in summer and autumn inhabit the Merj Ibn ʿAmir, or the plain of Esdraelon. They cultivate the soil and pay tithes or Ashr. They are divided into seven tribes”", trans:"", where:"C. R. Conder and H. H. Kitchener, The Survey of Western Palestine, Memoirs, vol. II (1882), p. 73 (Sheet VIII)", check:"from the scanned text; the tribe names and head-counts that follow are too damaged in the scan to copy and are to be read from the page" },
+        { orig:"“The Turcomans are a distinct race … few of them now speak their native language, but only Arabic. Their eastern camps are on the edge of the hills near Lejjun and Kireh. In the spring of 1873 they were found in the plain of Sharon”", trans:"", where:"The Survey of Western Palestine, Memoirs, vol. II (1882), p. 74", check:"the surveyors' words and their way of speaking of “race”, of 1882" }
+      ] },
+    population:[{ y:1922, label:"1922", value:"“a few”", status:"anchor", how:"The handbook gives no number.", source:"The Handbook of Palestine (1922), p. 33" }],
+    ending:{ status:"general", text:"The Turkmen villages by Megiddo were emptied in the fighting of April 1948, and most of their people became refugees in the Jenin area and in Jordan. This is general knowledge here and a bare frame: each side's account is still to gather before it becomes a removal stop.", anchors:[], views:[] }
+  },
+  events:[
+    { y:1073, label:"The Seljuk conquest", kind:"arrive", status:"consensus", text:"Turkmen commanders take Jerusalem and most of the land from the Fatimids." },
+    { y:1948, label:"The villages by Megiddo are emptied", kind:"removal", status:"general", text:"April 1948. A bare frame; accounts to gather." }
+  ],
+  places:[
+    { label:"c. 1875", y:1875, status:"anchor", note:"The two plains the Survey of Western Palestine names: the Jezreel valley in summer and autumn, the Sharon as far as the Zerka river in winter and spring. Approximate washes.", areas:[[[35.08,32.58],[35.2,32.72],[35.38,32.66],[35.3,32.52],[35.17,32.5]],[[34.9,32.38],[34.93,32.55],[35.03,32.54],[35.03,32.38]]], towns:[["Lajjūn",[35.18,32.575]],["Khirbet Qīra",[35.11,32.645]]] },
+    { label:"c. 1930", y:1930, status:"general", note:"Around al-Manṣī and Abū Shūsha, by Megiddo. General knowledge, still to anchor.", areas:[], towns:[["al-Manṣī",[35.165,32.6]],["Abū Shūsha",[35.14,32.615]],["Megiddo",[35.185,32.585]]] }
+  ],
+  related:[{href:"#arabs", t:"Arabs"},{href:"#bedouin", t:"Bedouin"},{href:"../merged/#megiddo", t:"Megiddo on the map"}],
+  todo:["The Seljuk conquest from the Arabic chroniclers.","Mamluk and Ottoman settlement of Turkmen: registers and studies.","The seven tribes’ names and numbers, from the Survey’s page (vol. II, pp. 73–74) and the Mandate censuses.","April 1948 village by village, each side's words.","Turkmen of the Golan."] },
+
+/* ======================================================================= */
+{ id:"churches", name:"Christians of the land's churches", short:"Christians (churches)", era:"Late antiquity → today", color:"#6a6f9a",
+  lede:"Most of the land's Christians are Arabic-speaking people of the country who belong to one of its old churches: Greek Orthodox, Greek Catholic (Melkite), Latin (Roman Catholic), Maronite, and smaller Protestant communities. A church is not a people: its members are, for the most part, also on the Arabs' line, and its clergy have often come from abroad. This line is here so that the churches can be found; Armenians, Syriac Christians, Copts, Ethiopians and Georgians have lines of their own.",
+  domain:[300, 2030],
+  presence:[[325,0.2],[450,0.9],[640,0.85],[1000,0.5],[1300,0.25],[1900,0.3],[1947,0.3],[2026,0.2]],
+  phases:[{from:325, to:640, label:"The land's majority"},{from:640, to:2026, label:"Communities among a Muslim majority"}],
+  ending:{ type:"here", label:"Still here" },
+  q:{
+    came:{ status:"consensus", text:"They did not come: the land's people became Christian, most of them between the 4th and 6th centuries, and many of their descendants later became Muslim. What changed over time was the churches. The Orthodox patriarchate of Jerusalem dates from 451; a Latin patriarchate came with the Crusaders in 1099, lapsed after 1291 and was restored in 1847; the Franciscans kept the Latin holy places in between; the Greek Catholic church dates from a division of the 1700s; Protestant missions from the 1800s.",
+      anchors:[
+        { orig:"“During the five and a half centuries in which the Patriarchate was in abeyance the Latin Holy Places in Palestine were in the charge of the Franciscan Order”", trans:"", where:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 42" }
+      ] },
+    names:{
+      own:{ status:"general", text:"Each by its church: Rūm Orthodox, Rūm Catholic (Melkite), Lātīn, Mawārina (Maronites); together Masīḥiyyūn, Christians. Their own words are still to quote." },
+      others:[
+        { n:"the Christian total", orig:"", by:"the British administration, 1922, listing fourteen churches by name", status:"anchor",
+          anchor:{ orig:"“The Christian total includes adherents of the Orthodox, Roman Catholic, Greek Uniate (Melchite), Anglican, Armenian (Gregorian), Armenian Uniate, Jacobite, Jacobite Uniate (Syrian), Coptic, Abyssinian, Abyssinian Uniate, Maronite, Chaldaean (Nestorian Uniate), Lutheran and other Churches.”", trans:"", where:"The Handbook of Palestine (1922), p. 33" } },
+        { n:"Naṣārā", orig:"", by:"Arabic, the Qurʾan's word for Christians", status:"general" }
+      ] },
+    where:{ status:"general", text:"In 1922 and today alike: Jerusalem, Bethlehem with Beit Jala and Beit Sahour, Ramallah, Nazareth, Haifa, Jaffa, and villages of Galilee, among them Maronite villages near the Lebanese border. General knowledge, still to anchor with census rows." },
+    population:[
+      { y:1922, label:"1922", value:"84,559 Christians of all churches", status:"anchor", how:"The British count; the handbook does not divide it by church.", source:"The Handbook of Palestine (1922), p. 33" },
+      { y:2026, label:"Today", value:"Nothing gathered yet", status:"none", how:"Figures for Israel, the West Bank and Gaza are still to enter, each with its source.", source:"" }
+    ],
+    ending:{ status:"general", text:"They are here, a smaller share of the population than a century ago. Christians were among those who fled or were driven out in 1948; the villages of Iqrit and Birʿim, emptied in 1948 and not allowed back, are on the main map. Emigration since is general knowledge, still to anchor.", anchors:[], views:[] }
+  },
+  events:[
+    { y:451, label:"Jerusalem becomes a patriarchate", kind:"event", status:"consensus", text:"At the Council of Chalcedon." },
+    { y:1099, label:"A Latin patriarch", kind:"event", status:"consensus", text:"With the Crusader kingdom; the Latin patriarchate lapses after 1291 and is restored in 1847." },
+    { y:1948, label:"1948", kind:"event", map:"iqrit", status:"anchor", text:"Christians share in the flight and removals of 1948; Iqrit and Birʿim are told on the main map." }
+  ],
+  places:[
+    { label:"c. 550", y:550, status:"consensus", note:"Late antiquity: Christians are the majority across the land, with Jews in Galilee and Samaritans around Neapolis. Only a few of the great church towns are marked. See also the Christians of Byzantine times.", areas:[], towns:[["Jerusalem",[35.235,31.778]],["Bethlehem",[35.2,31.705]],["Caesarea",[34.892,32.5]],["Scythopolis",[35.5,32.5]],["Gaza",[34.46,31.5]],["Shivta",[34.63,30.88]]] },
+    { label:"Today", y:2026, status:"general", note:"General knowledge, still to anchor.", areas:[], towns:[["Jerusalem",[35.235,31.778]],["Bethlehem",[35.2,31.705]],["Ramallah",[35.2,31.9]],["Nazareth",[35.3,32.7]],["Haifa",[34.99,32.82]],["Jaffa",[34.755,32.055]],["Jish (Maronite)",[35.445,33.02]],["Miʿilya (Melkite)",[35.255,33.027]],["Gaza",[34.46,31.5]]] }
+  ],
+  related:[{href:"#arabs", t:"Arabs"},{href:"#armenians", t:"Armenians"},{href:"#syriac", t:"Syriac Christians"},{href:"#copts", t:"Copts"},{href:"#ethiopian-christians", t:"Ethiopian Christians"},{href:"#georgians", t:"Georgians"},{href:"#byzantine-christians", t:"Christians of Byzantine times"},{href:"#franks", t:"Franks (Latins)"},{href:"../merged/#iqrit", t:"Iqrit on the map"}],
+  todo:["Each church as its own line, with its own account of itself: Greek Orthodox (and the long dispute between Greek clergy and Arab laity), Melkites, Latins, Maronites, Anglicans and Lutherans.","Census rows by church, 1922 and 1931, and today's figures.","Russian Orthodox, Templers apart, and other foreign communities.","Conversion to Islam over the centuries: what the sources can and cannot show.","Emigration since 1948, with sources."] },
+
+/* ======================================================================= */
+{ id:"franks", name:"Franks (Latins)", era:"1099 → 1291", color:"#8b3a3a", splits:[{id:"italians",y:1104}], splitNote:"The Venetians, Genoese and Pisans kept quarters of their own inside the Frankish ports, under their own judges.",
   lede:"Western Christians who came with the First Crusade and after it, and their children born here. They spoke French and Italian dialects, prayed in Latin, and ruled the Kingdom of Jerusalem. They were always a minority in it: most of the kingdom's people were local Muslims and Eastern Christians, with small Jewish and Samaritan communities. They lived mostly in the towns and castles, and left in two great departures, 1187 and 1291.",
   domain:[1050, 1350],
   presence:[[1099,0],[1110,0.5],[1150,0.85],[1186,1],[1188,0.25],[1195,0.45],[1240,0.55],[1265,0.4],[1290,0.3],[1291,0.02],[1300,0]],
@@ -1391,6 +1603,79 @@ window.PEOPLES = [
   ],
   related:[{href:"../merged/#crusader", t:"The kingdom on the map"},{href:"../merged/#akko", t:"Akko on the map"},{href:"../merged/#belvoir", t:"Belvoir castle"},{href:"../merged/#atlit", t:"ʿAtlit"}],
   todo:["Modern estimates of how many Franks lived in the kingdom, each with its author.","Frankish villages in the countryside: the charters, and the scholars who argue for wider rural settlement against those who see the Franks as town-dwellers; each side in its own words.","A settler's own account of coming.","Franks who stayed after 1291, and what became of them.","The Italian merchant quarters (Genoa, Venice, Pisa) get a line of their own.","The Latin (Roman Catholic) church in the land after 1291 belongs with the Christian churches, not here."] },
+
+/* ======================================================================= */
+{ id:"italians", name:"Italian merchant quarters", short:"Italian merchants", era:"1100 → 1291", color:"#4f7f8a",
+  lede:"Venetians, Genoese and Pisans. Their fleets helped the Crusaders take the coast towns, and in return each city was granted its own quarter in them: a street, a church, a bakehouse, a bath, its own weights and its own judges. The quarters of Akko and Tyre lasted until the kingdom fell in 1291.",
+  domain:[1000, 1400],
+  presence:[[1100,0],[1110,0.4],[1124,0.7],[1187,0.6],[1191,0.75],[1290,0.75],[1291,0]],
+  phases:[{from:1104, to:1291, label:"Quarters in the ports"}],
+  ending:{ type:"left", label:"Fled or were killed when Akko fell, 1291" },
+  from:{ id:"franks", y:1104, within:true },
+  q:{
+    came:{ status:"anchor", text:"By treaty, port by port, as each was taken with the help of an Italian fleet. The fullest is the Venetians' treaty of 1123, made before the siege of Tyre and copied by William of Tyre into his history.",
+      anchors:[
+        { orig:"In omnibus scilicet supradicti regis, ejusque successorum sub dominio, atque omnium suorum baronum civitatibus, ipsi Venetici ecclesiam et integram rugam, unamque plateam sive balneum, nec non et furnum habeant, jure haereditario in perpetuum possidenda, ab omni exactione libera, sicut sunt regis propria.", trans:"“In every city under the rule of the said king and his successors, and of all his barons, the Venetians shall have a church and a whole street, and a square or a bath, and also an oven, to hold by hereditary right for ever, free of every exaction, as the king's own property is.”", where:"The treaty of 1123 (the “Pactum Warmundi”), in William of Tyre, Historia 12.25 (written c. 1170–1184)", check:"Latin from the older printed text online (The Latin Library); translation ours; to compare with Huygens' edition and with the copy in Tafel and Thomas" },
+        { orig:"Denique duarum civitatum Tyri et Ascalonis tertiam partem, cum suis pertinentiis …", trans:"“Lastly, a third part of the two cities of Tyre and Ascalon, with what belongs to them …” The Venetians are promised a third of whichever city is taken; Tyre fell in 1124.", where:"the same treaty, William of Tyre 12.25" }
+      ] },
+    names:{
+      own:{ status:"anchor", text:"By their cities. The treaty speaks of “the nation of the Venetians”.",
+        anchors:[{ orig:"genti Veneticorum", trans:"“to the nation (gens) of the Venetians”", where:"the treaty of 1123, William of Tyre 12.25" }] },
+      others:[
+        { n:"Venetici, Januenses, Pisani", orig:"", by:"Latin writers of the kingdom", status:"general" },
+        { n:"communes", orig:"", by:"modern historians", status:"general" }
+      ] },
+    where:{ status:"anchor", text:"Akko above all, where the Venetian, Genoese and Pisan quarters stood side by side by the harbour; Tyre, where the Venetians held a third of the city; smaller holdings in other ports.",
+      anchors:[
+        { orig:"Praeterea super cujus gentis burgenses in vico et domibus Veneticorum habitantes, eamdem justitiam et consuetudines quas rex super suos, Venetici habeant.", trans:"“Moreover, over the burgesses of whatever nation who live in the quarter and houses of the Venetians, the Venetians shall have the same justice and customs as the king has over his own.”", where:"the treaty of 1123, William of Tyre 12.25" }
+      ] },
+    population:[{ y:1250, label:"Any year", value:"Nothing gathered yet", status:"none", how:"The Venetian survey of their Tyre and Akko holdings by Marsilio Zorzi (1240s) lists houses and villages; still to read.", source:"" }],
+    ending:{ status:"consensus", text:"The quarters ended with the kingdom. When the Mamluk sultan took Akko in May 1291 the Latin population fled by sea or was killed or enslaved, and Tyre was abandoned days later. The main map tells it with its sources. Before that, the cities fought each other in Akko's streets (the “War of Saint Sabas”, 1256–1258), after which the Genoese left Akko for Tyre: still to anchor.", anchors:[], views:[] }
+  },
+  events:[
+    { y:1104, label:"Akko taken with a Genoese fleet", kind:"arrive", map:"akko", status:"consensus", text:"The Genoese receive their quarter." },
+    { y:1123, label:"The Venetians' treaty", kind:"event", status:"anchor", text:"A street, a church, a bath and an oven in every city; a third of Tyre." },
+    { y:1124, label:"Tyre falls; the Venetians take their third", kind:"arrive", map:"tyre", status:"consensus", text:"" },
+    { y:1257, label:"War between the quarters in Akko", kind:"event", map:"akko", status:"consensus", text:"Venice and Pisa against Genoa; the Genoese leave for Tyre. To anchor." },
+    { y:1291, label:"Akko falls", kind:"removal", map:"dep1291", status:"anchor", text:"The Latins flee by sea or are killed; told on the main map." }
+  ],
+  places:[
+    { label:"c. 1250", y:1250, status:"consensus", note:"The two ports where the quarters were largest.", areas:[], towns:[["Akko (Acre)",[35.07,32.922]],["Tyre",[35.196,33.271]]] }
+  ],
+  related:[{href:"#franks", t:"Franks"},{href:"../merged/#akko", t:"Akko on the map"},{href:"../merged/#tyre", t:"Tyre on the map"}],
+  todo:["The Genoese and Pisan grants, from the charters.","Marsilio Zorzi's survey (1240s).","The War of Saint Sabas, from the chroniclers on each side.","How many lived in the quarters, and how many were merchants passing through.","Compare the Latin with Huygens' edition."] },
+
+/* ======================================================================= */
+{ id:"kurds", name:"Kurds", era:"1187 → today", color:"#8a7a3f",
+  lede:"Kurdish soldiers and their families came with Saladin, himself of a Kurdish family, and with the Ayyubid princes who followed him. Quarters named for the Kurds are known in Hebron, Gaza and other towns, and families in several towns still tell of Kurdish descent. They have long been Arabic-speaking and part of the Arab population. A thin first frame.",
+  domain:[1100, 2030],
+  presence:[[1187,0],[1200,0.45],[1300,0.35],[1550,0.12],[1900,0.06],[2026,0.05]],
+  phases:[{from:1187, to:1260, label:"Ayyubid soldiers and settlers"},{from:1260, to:2026, label:"Families and quarters in the towns"}],
+  ending:{ type:"merged", label:"Merged into the Arab population; the descent is remembered" },
+  q:{
+    came:{ status:"anchor", text:"With Saladin's conquest of 1187 and under his dynasty, which ruled until 1260. Later arrivals under the Mamluks and Ottomans are reported and still to anchor.",
+      anchors:[
+        { orig:"“Saladin, who was the grandson of a Kurd named Shadi ibn Merwan and nephew of Nur al-Din's general Shirkuh, soon made himself master of Egypt”", trans:"", where:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 17", check:"a modern summary, used for the dynasty's Kurdish origin only; the medieval Arabic writers are still to quote" }
+      ] },
+    names:{
+      own:{ status:"none", text:"Nothing of their own gathered yet." },
+      others:[
+        { n:"al-Akrād", orig:"الأكراد", by:"Arabic; the name of the quarters, Ḥārat al-Akrād", status:"general" }
+      ] },
+    where:{ status:"thin", text:"Quarters called “of the Kurds” are reported in Hebron and Gaza, and Kurdish families in Jerusalem, Safed and Nablus. B. Lewis and A. Cohen, studying the Ottoman tax registers of the 1500s, are reported to have found the quarter names still in use but no sign that the quarters were still Kurdish (Population and Revenue in the Towns of Palestine in the Sixteenth Century, 1978, pp. 34–36). Their pages have not been read here; the report is second-hand." },
+    population:[
+      { y:1922, label:"1922", value:"10 Kurdish speakers reported", status:"thin", how:"From the British census of 1922, by language. Reported second-hand; the census table is still to check.", source:"" }
+    ],
+    ending:{ status:"general", text:"No expulsion and no date: soldiers' families became townspeople, and within some generations Arabic-speaking townspeople like their neighbours. What remains is family memory and the names of quarters.", anchors:[], views:[] }
+  },
+  events:[
+    { y:1187, label:"Saladin's conquest", kind:"arrive", map:"jerusalem", status:"consensus", text:"Kurdish commanders and troops are a large part of his army." }
+  ],
+  places:[
+    { label:"c. 1250", y:1250, status:"thin", note:"Towns where Kurdish quarters or families are reported. Second-hand, still to anchor.", areas:[], towns:[["Hebron",[35.1,31.53]],["Gaza",[34.46,31.5]],["Jerusalem",[35.235,31.778]],["Safed",[35.496,32.966]],["Nablus",[35.26,32.22]]] }
+  ],
+  related:[{href:"#arabs", t:"Arabs"},{href:"#mamluks", t:"Mamluks"},{href:"../merged/#hebron", t:"Hebron on the map"}],
+  todo:["Mujīr al-Dīn (1495) on the quarters of Jerusalem and Hebron, from his Arabic.","Lewis and Cohen 1978, pp. 34–36, read at source.","The 1922 census language table.","Families' own accounts of their descent.","Kurdish Jews are a different matter and belong with the Jewish communities."] },
 
 /* ======================================================================= */
 { id:"mamluks", name:"Mamluks", era:"1260 → 1516", color:"#2f6b4f",
@@ -1640,7 +1925,12 @@ window.PEOPLES = [
       others:[
         { n:"Magharbeh", orig:"", by:"the British handbook of 1922, which estimates those of Galilee at 1,900", status:"anchor", see:"the Maghrebis' card" }
       ] },
-    where:{ status:"thin", text:"Dayshūm is the one village anchored so far, and only at second hand. General accounts name others near Safed and Tiberias (among them Kafr Sabt, ʿAwlam, Maʿdhar, Shaʿāra, ʿAmmūqa, Marūs, al-Ḥusayniyya, Tulayl and part of Samakh); each is still to check." },
+    where:{ status:"anchor", text:"The British surveyors of the 1870s recorded Algerians in Safed and in three villages north of it, ʿAlma, Rās al-Aḥmar and Dayshūm, and pass on a report of a fourth, Kafr Sabt near Tiberias. General accounts name others near Safed and Tiberias (among them ʿAwlam, Maʿdhar, Shaʿāra, ʿAmmūqa, Marūs, al-Ḥusayniyya, Tulayl and part of Samakh); each is still to check.",
+      anchors:[
+        { orig:"“The population is about 3,000 Moslems, 1,500 Jews, and fifty Christians. The Moslems are about half of them Algerines, followers of ʿAbd el Kader in his exile.”", trans:"", where:"C. R. Conder and H. H. Kitchener, The Survey of Western Palestine, Memoirs, vol. I (1881), Sheet IV, of Safed (pp. 196–200; page to confirm)", check:"from the scanned text" },
+        { orig:"“ʿAlma — A well-built stone village, containing about 250 (Guérin says 200) Algerine Mohammedans.” “Râs el Ahmar — Well-built stone houses, containing 350 (Guérin says 150) Algerian Moslems”. Of Dayshūm: “the inhabitants are about 400 Algerine Moslems.”", trans:"", where:"The Survey of Western Palestine, Memoirs, vol. I (1881), Sheet IV, village list", check:"from the scanned text; the village name Deishûn is damaged in the scan and identified from its place in the list" },
+        { orig:"“Professor Socin states that Kefr Sabt was presented in 1870 by the Turkish Government to some of the Algerines who followed Abd el Kader to Syria; the village was then exempted from taxation for eight years.”", trans:"", where:"The Survey of Western Palestine, Memoirs, vol. I (1881), Sheet VI, of Kefr Sabt" }
+      ] },
     population:[
       { y:1881, label:"Dayshūm, 1881", value:"about 400", status:"estimate", how:"The Survey of Western Palestine, vol. I, p. 201, as quoted by W. Khalidi (1992), as cited in Wikipedia.", source:"at third hand; the Survey's page is still to open", check:"not yet seen in the Survey itself" },
       { y:1922, label:"Galilee, 1922", value:"“estimated at 1,900”", status:"anchor", how:"The British handbook's estimate of the Magharbeh of Galilee.", source:"The Handbook of Palestine (1922), p. 36" },
@@ -1653,8 +1943,8 @@ window.PEOPLES = [
     { y:1948, label:"The villages are emptied", kind:"removal", status:"thin", text:"Dayshūm, 30 October 1948. A bare frame: the accounts are still to gather." }
   ],
   places:[
-    { label:"1881", y:1881, status:"thin", note:"Dayshūm only; the other villages are still to check.",
-      areas:[], towns:[["Dayshūm",[35.515,33.08]]] }
+    { label:"1881", y:1881, status:"anchor", note:"The places the Survey of Western Palestine records, with its head-counts: Safed (about half of 3,000 Muslims), ʿAlma (about 250), Rās al-Aḥmar (350), Dayshūm (about 400), and Kafr Sabt as reported. Other villages are still to check.",
+      areas:[], towns:[["Dayshūm · c. 400",[35.515,33.08]],["ʿAlma · c. 250",[35.497,33.05]],["Rās al-Aḥmar · 350",[35.455,33.04]],["Safed",[35.496,32.966]],["Kafr Sabt",[35.455,32.74]]] }
   ],
   related:[{href:"#maghrebis", t:"Maghrebis"},{href:"../merged/#safed", t:"Safed on the map"}],
   todo:["Open the works cited: Abbasi (2003), Sharon (2004), Khalidi (1992), the Survey of Western Palestine, Guérin.","The full list of villages, each from a source.","Arabic- and Berber-speakers among them.","1948 village by village, each side's words; where the people went (many to Syria and Lebanon, by general accounts).","Their descendants today, and the question of French and later Algerian nationality."] },
@@ -1713,7 +2003,11 @@ window.PEOPLES = [
         { n:"Ghawarni; Ghawarneh", orig:"الغوارنة", by:"the British survey of the 1870s, of the people of the Zerka marshes; Arabic usage for people of the Ghor generally", status:"consensus" },
         { n:"Marsh Arabs", orig:"", by:"recent scholarship (Sasson, Marom and Kharanbeh, Palestine Exploration Quarterly, 2025), as a “distinct socio-ecological group”", status:"to quote" }
       ] },
-    where:{ status:"consensus", text:"On the coast: the Kabara marshes at the mouth of the Zarqa river (Arabic for “the blue”; in English also called the Crocodile River, and in Hebrew Naḥal Tanninim, “crocodiles river”), and since the draining of the marshes in the 1920s the village of Jisr az-Zarqa on the shore. The Ghawarna of the Hula valley and of the Jordan valley carry the same name; whether they are one people with the coastal group or only share a name for lowlanders is one of the open questions. Shown faint." },
+    where:{ status:"consensus", text:"On the coast: the Kabara marshes at the mouth of the Zarqa river (Arabic for “the blue”; in English also called the Crocodile River, and in Hebrew Naḥal Tanninim, “crocodiles river”), and since the draining of the marshes in the 1920s the village of Jisr az-Zarqa on the shore. The Ghawarna of the Hula valley and of the Jordan valley carry the same name; whether they are one people with the coastal group or only share a name for lowlanders is one of the open questions. Shown faint.",
+      anchors:[
+        { orig:"“There are small encampments of Arabs who live permanently in the marshes of the river Zerka. They are so strongly posted (the intricate way through the marshes being only known to themselves), that they are almost free from contributions to Government. They are known as ʿArab el Ghawarni.”", trans:"", where:"C. R. Conder and H. H. Kitchener, The Survey of Western Palestine, Memoirs, vol. II (1882), pp. 34–35 (Sheet VII)", check:"from the scanned text; page to confirm on the page image" },
+        { orig:"“the Beshutwi are a mixed race, being recruited from the runaway negroes who take refuge in the Ghor”", trans:"", where:"The Survey of Western Palestine, Memoirs, vol. II (1882), p. 131, of a tribe of the Beisan valley", check:"the surveyors' claim and their wording, of 1882; it is about the Jordan valley, not the coast" }
+      ] },
     population:[
       { y:1887, label:"c. 1887", value:"about 335", status:"consensus", how:"All Muslim.", source:"G. Schumacher (1888), p. 181, as cited in Wikipedia", check:"read the page itself" },
       { y:1922, label:"1922", value:"348", status:"consensus", how:"The census row.", source:"J. B. Barron, Census of 1922, Table XI, p. 35, as cited in Wikipedia", check:"read the table itself" },
@@ -1744,6 +2038,41 @@ window.PEOPLES = [
   ],
   related:[{href:"../merged/#caesarea", t:"Caesarea on the map"},{href:"#arabs", t:"Arabs"},{href:"#bosnians", t:"Bosnians (their neighbours at Caesarea)"}],
   todo:["Read Khawalde and Rabinowitz (2002) in full, for what it says on rank, “race” and colour.","Read Bar Cohen (2001), p. 74, and Grossman (2004), p. 159: what evidence the freed-slave origin rests on.","Sasson, Marom and Kharanbeh (2025) on the Marsh Arabs.","The Survey's wording (Memoirs II, p. 35), from the volume.","The draining of Kabara: the colonization association's records and the villagers' account, side by side.","1948: Benvenisti's page, the villagers' testimony, and the land of Maʿagan Michael.","Whether the Ghawarna of the coast, the Hula and the Jordan valley are one people or one name.","Residents' own words on how they are treated by other Arabs and by the state.","Sickle-cell trait: any screening figures for Jisr az-Zarqa (the northern Israel prenatal screening programme, IMAJ 2009, gives no village figures); malaria in the Kabara marshes from the colonization association's and the Mandate health records."] },
+
+/* ======================================================================= */
+{ id:"dom", name:"Dom", era:"Ottoman period → today", color:"#9a5f7a",
+  lede:"A small community of Jerusalem's Old City, by the Lions' Gate, with relatives in other towns and across the Jordan. Their language, Domari, is an Indian language, a distant relative of Romani; only the old still speak it, and the community's daily language is Arabic. Neighbours have called them Nawar, a name many of them reject.",
+  domain:[1500, 2030],
+  presence:[[1700,0],[1800,0.2],[1900,0.25],[1966,0.25],[1968,0.15],[2026,0.15]],
+  phases:[{from:1800, to:2026, label:"Jerusalem and other towns"}],
+  ending:{ type:"here", label:"Still here" },
+  q:{
+    came:{ status:"thin", text:"Not known. The language shows a long road from India through the Middle East; European travellers describe “Gypsies” in the land from the 1700s and 1800s. When this community settled in Jerusalem is not recorded in anything read here." },
+    names:{
+      own:{ status:"consensus", text:"Dom (plural Dome); the language, Domari. So the linguist Y. Matras, who recorded it in Jerusalem; a quotation in Domari is still to add." },
+      others:[
+        { n:"Nawar; Zuṭṭ", orig:"", by:"their Arabic-speaking neighbours", status:"anchor",
+          anchor:{ orig:"The Language of the Nawar or Zutt, the Nomad Smiths of Palestine", trans:"", where:"title of R. A. S. Macalister's book (Gypsy Lore Society, 1914), the first full description of the language", check:"the title only; the book itself has not been read here" } },
+        { n:"Gypsies; צוענים", orig:"", by:"English and Hebrew usage", status:"general" }
+      ] },
+    where:{ status:"anchor", text:"The Old City of Jerusalem, in the north-eastern corner inside the Lions' Gate; others elsewhere in Jerusalem and in West Bank and Gaza towns.",
+      anchors:[
+        { orig:"“The Jerusalem Dom community numbers up to around 1,200 persons, about half of whom live in the Gypsy quarter in the Old City.”", trans:"", where:"Romani Project, University of Manchester, “Domari” research page (Y. Matras's project; undated, 2000s)", check:"wording as returned by a page reader; to re-read on the page itself" }
+      ] },
+    population:[
+      { y:2005, label:"c. 2000s", value:"up to around 1,200 in Jerusalem; speakers of Domari “unlikely to exceed 200”", status:"estimate", how:"A linguist's estimate from fieldwork.", source:"Romani Project, University of Manchester, Domari page" }
+    ],
+    ending:{ status:"general", text:"They are here. Many left for Jordan in 1967, press accounts say; that is still to anchor, and it is not marked as a removal until each side's account is found. The language is passing out of use.", anchors:[], views:[] }
+  },
+  events:[
+    { y:1914, label:"Macalister describes the language", kind:"event", status:"anchor", text:"Recorded from Dom living north of Jerusalem's walls." },
+    { y:1967, label:"Many leave for Jordan", kind:"event", status:"thin", text:"Reported in the press; to anchor." }
+  ],
+  places:[
+    { label:"Today", y:2026, status:"anchor", note:"Jerusalem's Old City, inside the Lions' Gate.", areas:[], towns:[["Jerusalem (Old City)",[35.2365,31.781]]] }
+  ],
+  related:[{href:"../merged/#jerusalem", t:"Jerusalem on the map"},{href:"#africans-jerusalem", t:"Africans of Jerusalem"}],
+  todo:["Y. Matras, A Grammar of Domari (2012), introduction: history and numbers, read at source.","The community's own voice (the Domari Society of Gypsies in Jerusalem).","1967, with sources.","Dom of Gaza, Nablus and the Galilee.","Travellers' accounts of the 1700s–1800s."] },
 
 /* ======================================================================= */
 { id:"circassians", name:"Circassians", era:"Modern", color:"#3f7a6a",
@@ -2052,6 +2381,47 @@ window.PEOPLES = [
   todo:["The first arrivals of 1881–82 in their own words; the Yemenites of Silwan and their leaving in 1929 and 1936–38.","The 1949–50 airlift: numbers and sources; the transit camps.","The missing children affair: the families' accounts and the state commissions' findings, each in its own words.","Whether this line should be drawn as a branch joining the Jews' line."] },
 
 /* ======================================================================= */
+{ id:"fsu-jews", name:"Jews from the former Soviet Union", short:"Jews from the former USSR", era:"1970s → today", color:"#3f6f9f",
+  lede:"The largest immigration in Israel's history. A first wave came in the 1970s when the Soviet Union let some Jews leave; a far larger one from 1989, when it fell apart. They came as Jews and as the families of Jews: under Israel's Law of Return a spouse, child or grandchild comes too, so a growing share of the newcomers are not Jewish by religious law and are registered as having no religion.",
+  domain:[1940, 2030],
+  presence:[[1969,0],[1975,0.25],[1988,0.25],[1992,0.75],[2000,0.9],[2026,0.8]],
+  phases:[{from:1971, to:1989, label:"The first wave"},{from:1989, to:2026, label:"The great immigration and after"}],
+  ending:{ type:"here", label:"Still here" },
+  q:{
+    came:{ status:"anchor", text:"In two waves, as Israel's Central Bureau of Statistics tells it: from 1971, and from the end of 1989.",
+      anchors:[
+        { orig:"“In 1971, following the Leningrad Trials, the former USSR opened its gates to some people who wished to leave, and there was a wave of immigration from there to Israel.”", trans:"", where:"Israel Central Bureau of Statistics, Immigration to Israel 2007–2010 (publication 1483, 2012), Introduction, section 2.1" },
+        { orig:"“Between 1990 and 2001, there was another large wave of immigration. During that period, 906,500 immigrants arrived in Israel. The vast majority (86%) were from countries that were formerly part of the USSR”", trans:"", where:"the same, section 2.1.4" }
+      ] },
+    names:{
+      own:{ status:"general", text:"In Russian and Hebrew speech: “Russians” (rusim), Russian-speakers, olim from the Soviet Union; and by republic, among them Bukharan, Georgian and Mountain Jews, communities with long histories of their own. Their own words are still to quote." },
+      others:[
+        { n:"immigrants from the former USSR", orig:"", by:"Israel's Central Bureau of Statistics", status:"anchor", see:"the anchors under “When did they come?”" },
+        { n:"“Others”", orig:"", by:"Israel's statistics, for those registered as neither Jewish nor Arab; since 1996 counted together with Jews as “Jews and Others”", status:"anchor",
+          anchor:{ orig:"“the average population of Jews (up to 1995, inclusive) or the average population of Jews and Others (since 1996)”", trans:"", where:"Central Bureau of Statistics, Immigration to Israel 2007–2010, Introduction, definitions" } }
+      ] },
+    where:{ status:"general", text:"Across Israel's towns, in larger shares in Ashdod, Haifa, Beersheba, Bat Yam, Ashkelon, Netanya, Nazareth Illit (Nof HaGalil), Karmiel and Ariel. General knowledge, still to anchor with CBS locality tables." },
+    population:[
+      { y:2010, label:"1948–2010", value:"1,208,956 immigrants born in the former USSR, 39.3% of all immigrants to Israel", status:"anchor", how:"Official count of arrivals by country of birth. Arrivals, not residents: some later left.", source:"Central Bureau of Statistics, Immigration to Israel 2007–2010, Introduction, Table A" },
+      { y:2015, label:"Share registered as Jews, by year of arrival", value:"96% in 1990, 72% in 1995, 45% in 2000, 41% in 2010, 37% in 2015", status:"anchor", how:"Official Israeli registration, as compiled by the demographer Mark Tolts. Jewish here means by religious law.", source:"M. Tolts, “A Half Century of Jewish Emigration from the Former Soviet Union: Demographic Aspects”, paper, Davis Center, Harvard, 20 Nov. 2019" },
+      { y:2026, label:"Today", value:"Nothing entered yet", status:"none", how:"The number living in Israel now, and the arrivals since 2022, are still to enter from the CBS.", source:"" }
+    ],
+    ending:{ status:"general", text:"They are here, a large part of Israeli society, with a second generation born in the country. Some moved on to other countries; numbers still to gather.", anchors:[], views:[
+      { who:"Mark Tolts, demographer (2019)", says:"Of those registered as non-Jews, few chose to be registered as Christians; most as having no religion.", status:"anchor" }
+    ] }
+  },
+  events:[
+    { y:1971, label:"The gates open", kind:"arrive", status:"anchor", text:"The first wave, after the Leningrad trials." },
+    { y:1990, label:"The great immigration", kind:"arrive", status:"anchor", text:"Close to 200,000 arrive in 1990 and over 175,000 in 1991 (CBS)." },
+    { y:2022, label:"A new wave after the invasion of Ukraine", kind:"arrive", status:"general", text:"From Russia and Ukraine. Figures to enter." }
+  ],
+  places:[
+    { label:"Today", y:2026, status:"general", note:"Towns with large communities. General knowledge, still to anchor.", areas:[], towns:[["Ashdod",[34.65,31.8]],["Haifa",[34.99,32.82]],["Beersheba",[34.79,31.25]],["Bat Yam",[34.75,32.02]],["Ashkelon",[34.57,31.67]],["Netanya",[34.855,32.33]],["Nof HaGalil",[35.325,32.71]],["Karmiel",[35.3,32.915]],["Ariel",[35.19,32.105]]] }
+  ],
+  related:[{href:"#jews", t:"Jews"},{href:"#ethiopian-jews", t:"Ethiopian Jews"},{href:"#yemenite-jews", t:"Yemenite Jews"}],
+  todo:["Their own voices: how people name themselves, in Russian and Hebrew.","CBS: residents today born in the former USSR; arrivals since 2022; locality tables.","Bukharan, Georgian and Mountain Jews as communities of their own.","The debate in Israel over those not Jewish by religious law: each side in its own words.","Emigration onward."] },
+
+/* ======================================================================= */
 { id:"ethiopian-jews", name:"Ethiopian Jews", era:"1970s → today", color:"#3f6f9e",
   lede:"Jews from Ethiopia, the Beta Israel, who came to Israel from the late 1970s on, most of them in two airlifts in 1984–85 and 1991, and their children born here. They are part of the Jewish people and are given a line of their own here so that their coming and their numbers can be seen. A first frame: the numbers are from Israel's statistics bureau, the rest is general knowledge still to anchor.",
   domain:[1940, 2030],
@@ -2190,16 +2560,6 @@ window.PEOPLES = [
 
 // Peoples on Zev's list not yet worked through. Shown as rows with no band, so nothing is drawn before it is researched.
 window.PEOPLES_NEXT = [
-  { name:"Christians of Byzantine times", era:"Byzantine period", hint:"Greek- and Aramaic-speaking, and the majority of the land's people in late antiquity. To research: who they were by descent and language, and what became of them after the Arab conquest." },
-  { name:"Ghassanid Arabs", era:"Byzantine period", hint:"Christian Arab allies of Byzantium on the desert edge. To research." },
-  { name:"Georgians", era:"Byzantine period → Ottoman", hint:"A monastic community in and around Jerusalem. To research." },
-  { name:"Persians", era:"Early Islamic", hint:"Persian garrisons and settlers in the early Islamic towns. To research." },
-  { name:"Italian merchant colonies", era:"Crusader period", hint:"Venetians, Genoese and Pisans with their own quarters in Akko and Tyre." },
-  { name:"Kurds", era:"Ayyubid period on", hint:"Came with Saladin's armies; later families and quarters in the towns. To research." },
-  { name:"Turkmen", era:"Mamluk → Ottoman", hint:"Tribes settled on the plains by the sultans. To research." },
-  { name:"Dom", era:"Ottoman → today", hint:"The Domari-speaking community of Jerusalem and other towns. To research." },
-  { name:"Christian churches", era:"Late antiquity → today", hint:"Maronites, Greek Orthodox, Latins (Roman Catholics), Greek Catholics, Protestants. Syriac Christians, Copts and Ethiopian Christians now have lines above. Religious communities cut across peoples, so how the large churches are shown is still open." },
-  { name:"Jews from the former Soviet Union", era:"1970s → today", hint:"The large immigration of the 1970s and after 1989, including family members who are not Jewish by religious law. Numbers and how people name themselves to research." },
 ];
 
 // Peoples of the old stories (giants of long ago). Shown where the stories place them, off the time line.
