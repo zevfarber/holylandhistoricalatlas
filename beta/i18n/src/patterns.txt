@@ -24,8 +24,8 @@
 ^Basis: (.+)$|בסיס: $1|الأساس: $1
 ^(\d+) names, each side's own: click$|$1 שמות, לכל צד משלו: לחצו|$1 أسماء، لكل طرف أسماؤه: انقروا
 ^(.+): names through time$|$1: שמות לאורך הזמן|$1: الأسماء عبر الزمن
-^(\d+) peoples are worked through so far, from the Canaanites to the migrant workers of today; the list on the left names them all\. Most are a first pass from sources already on the atlas and from published editions; every open point is listed under “still to do” for that people\.$|עד כה עובדו $1 עמים, מן הכנענים ועד מהגרי העבודה של ימינו; הרשימה שבצד מונה את כולם. רובם מסגרת ראשונית ממקורות שכבר נמצאים באטלס וממהדורות שפורסמו; כל נקודה פתוחה רשומה תחת ״מה נותר לעשות״ אצל אותו עם.|عولج حتى الآن $1 شعبًا، من الكنعانيين إلى العمال المهاجرين اليوم؛ والقائمة الجانبية تسمّيها كلها. ومعظمها معالجة أولى من مصادر موجودة أصلًا في الأطلس ومن طبعات منشورة؛ وكل نقطة مفتوحة مدرجة تحت «ما بقي عمله» لدى ذلك الشعب.
-^(\d+) more peoples are on the list and not yet researched:$|עוד $1 עמים ברשימה וטרם נחקרו:|$1 شعوب أخرى في القائمة ولم تُبحث بعد:
+^(\d+) peoples are worked through so far, from the Canaanites to the migrant workers of today; the list on the left names them all\. Most are a first pass from sources already on the atlas and from published editions; every open point is listed under “still to do” for that people\.$|עד כה עובדו $1 עמים, מן הכנענים ועד מהגרי העבודה של ימינו; הרשימה שבצד מונה את כולם. רובם עיבוד ראשוני ממקורות שכבר נמצאים באטלס וממהדורות שפורסמו; כל נקודה פתוחה רשומה תחת ״מה נותר לעשות״ אצל אותו עם.|عولج حتى الآن $1 شعبًا، من الكنعانيين إلى العمال المهاجرين اليوم؛ والقائمة الجانبية تسمّيها كلها. ومعظمها معالجة أولى من مصادر موجودة أصلًا في الأطلس ومن طبعات منشورة؛ وكل نقطة مفتوحة مدرجة تحت «ما بقي عمله» لدى ذلك الشعب.
+^(\d+) more peoples are on the list and not yet researched:$|ברשימה עוד $1 עמים שטרם נחקרו:|شعوب أخرى في القائمة لم تُبحث بعد (العدد: $1):
 # "!": only when every part has a translation of its own
 ^(.+), ((?:c\. )?\d[^,]*)$|!$1, $2|!$1، $2
 ^(.+), ([A-Z][a-z]+ \d{3,4})$|!$1, $2|!$1، $2
