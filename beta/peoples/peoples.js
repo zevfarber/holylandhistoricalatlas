@@ -1340,6 +1340,136 @@ window.PEOPLES = [
   todo:["A research brief on the Druze is out; its report will be applied here.","When Druze first lived in the Galilee: the earliest dated record.","A Druze text for the community's own names.","The Upper Galilee villages, by date, from the Ottoman and British lists.","Whole-country figures: 1922, 1931, today.","How states have counted the Druze (as Arabs or apart), and what Druze have said about it, each in their own words.","1948: the Druze villages' own accounts."] },
 
 /* ======================================================================= */
+{ id:"persians", name:"Persians of the coast towns", short:"Persians", era:"600s → 900s", color:"#8f6f4a",
+  lede:"Persians whom the caliph Muʿāwiya moved to the towns of the coast in the 7th century, to hold them against the Byzantine fleet. A geographer writing about 891 still finds them there: at Tripoli, Byblos, Sidon and Beirut, and inland at Baalbek. All of these lie at the northern edge of this atlas, in today's Lebanon; for the coast further south no source has been gathered yet.",
+  domain:[500, 1200],
+  presence:[[650,0],[680,0.5],[891,0.5],[1000,0.2],[1100,0]],
+  phases:[{from:660, to:1000, label:"Garrison towns of the coast"}],
+  ending:{ type:"unknown", label:"No ending recorded; they pass out of the sources" },
+  q:{
+    came:{ status:"anchor", text:"Moved by Muʿāwiya, governor of Syria from about 640 and caliph 661–680. The source is al-Yaʿqūbī, about 891: it shows what was said and seen in his day, two centuries after the move.",
+      anchors:[
+        { orig:"وأهل هذه الكور كلها قوم من الفرس نقلهم إليها معاوية بن أبي سفيان", trans:"“The people of all these districts are Persians, whom Muʿāwiya b. Abī Sufyān moved there.” The districts just listed are those of the coast under Damascus: ʿIrqa, Tripoli, Jubayl (Byblos), Sidon and Beirut.", where:"al-Yaʿqūbī (c. 891), Kitāb al-Buldān, Beirut ed. (Dār al-Kutub al-ʿIlmiyya, 1422 AH), pp. 163–164", check:"read in the digital text of the Beirut edition (OpenITI), not yet compared with de Goeje's edition" }
+      ] },
+    names:{
+      own:{ status:"none", text:"Nothing of their own survives." },
+      others:[
+        { n:"al-Furs", orig:"الفرس", by:"the Arabic geographer al-Yaʿqūbī", status:"anchor", see:"the anchor under “When did they come?”" }
+      ] },
+    where:{ status:"anchor", text:"Tripoli, Byblos, Sidon, Beirut; and Baalbek in the Beqaa.",
+      anchors:[
+        { orig:"وبعلبك وأهلها قوم من الفرس وفي أطرافها قوم من اليمن", trans:"“And Baalbek, whose people are Persians, with people of Yemen in its outskirts.”", where:"al-Yaʿqūbī, Kitāb al-Buldān, Beirut ed., p. 163" }
+      ] },
+    population:[{ y:891, label:"Any year", value:"No numbers", status:"none", how:"The geographer gives none.", source:"" }],
+    ending:{ status:"thin", text:"Nothing gathered. They are not named as a group in the later sources read so far.", anchors:[], views:[] }
+  },
+  events:[
+    { y:670, label:"Muʿāwiya settles Persians on the coast", kind:"arrive", status:"anchor", text:"So al-Yaʿqūbī, about 891. The year is not given; drawn within Muʿāwiya's years." }
+  ],
+  places:[
+    { label:"c. 891", y:891, status:"anchor", note:"The towns al-Yaʿqūbī names.", areas:[], towns:[["Tripoli",[35.84,34.44]],["Jubayl (Byblos)",[35.65,34.12]],["Beirut",[35.5,33.9]],["Sidon",[35.371,33.56]],["Baalbek",[36.21,34.006]]] }
+  ],
+  related:[{href:"#arab-tribes", t:"Arab tribes of the conquest"},{href:"../merged/#sidon", t:"Sidon on the map"},{href:"../merged/#beirut", t:"Beirut on the map"}],
+  todo:["al-Balādhurī on the same settlement, read as a later account.","Persians further south: Akko, Tyre, Caesarea, Ramla, if any source names them.","The Sasanian occupation of 614–628 is a different matter and sits on the main map.","Compare with de Goeje's edition."] },
+
+/* ======================================================================= */
+{ id:"georgians", name:"Georgians", era:"Byzantine period → 1600s", color:"#9a4f5a",
+  lede:"Monks and pilgrims from Georgia, in the Caucasus, who kept monasteries in and around Jerusalem for a thousand years. Their great house was the Monastery of the Cross, west of the Old City. By the 17th century, in debt, they had given it up to the Greek Orthodox patriarchate. A thin first frame from two lines of the British handbook of 1922.",
+  domain:[300, 2030],
+  presence:[[430,0],[550,0.3],[1100,0.5],[1300,0.6],[1500,0.4],[1700,0.03],[1750,0]],
+  phases:[{from:450, to:1685, label:"Monasteries of Jerusalem"}],
+  ending:{ type:"left", label:"Gave up their monasteries by the late 1600s" },
+  q:{
+    came:{ status:"thin", text:"Georgian monks are placed in the Judean desert and Jerusalem from the 5th century in the scholarly literature, with inscriptions in Georgian found at Bir el-Qutt near Bethlehem; none of that has been opened here yet. The handbook of 1922 knows them only as a memory." },
+    names:{
+      own:{ status:"general", text:"Kartvelebi, in Georgian. A text of their own from Jerusalem is still to quote." },
+      others:[
+        { n:"Georgians; Iberians", orig:"", by:"European writers; “Iberians” in Greek and Latin sources", status:"general" },
+        { n:"al-Kurj", orig:"", by:"Arabic writers", status:"general" }
+      ] },
+    where:{ status:"anchor", text:"The Monastery of the Cross, and rights in the Church of the Holy Sepulchre.",
+      anchors:[
+        { orig:"“One and a half miles west of the Jaffa Gate lies the ancient Orthodox Monastery of the Cross, for many centuries in the possession of the Georgians.”", trans:"", where:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 98" },
+        { orig:"“Roman Catholics, Orthodox, Armenians, Jacobites, Copts and Abyssinians have their appointed chapels and rights within its walls (formerly also Georgians and Nestorians)”", trans:"", where:"The Handbook of Palestine (1922), p. 94, of the Church of the Holy Sepulchre" }
+      ] },
+    population:[{ y:1300, label:"Any year", value:"Nothing gathered yet", status:"none", how:"Pilgrims' accounts give counts of monks; still to enter.", source:"" }],
+    ending:{ status:"general", text:"No expulsion. The community shrank, its houses fell into debt, and the Monastery of the Cross passed to the Greek Orthodox patriarchate in the 1600s. General knowledge, still to anchor.", anchors:[], views:[] }
+  },
+  events:[],
+  places:[
+    { label:"c. 1300", y:1300, status:"consensus", note:"The Monastery of the Cross, west of the Old City.", areas:[], towns:[["Monastery of the Cross",[35.208,31.772]],["Jerusalem",[35.235,31.778]]] }
+  ],
+  related:[{href:"../merged/#jerusalem", t:"Jerusalem on the map"},{href:"#armenians", t:"Armenians"}],
+  todo:["The Georgian inscriptions of Bir el-Qutt and the Monastery of the Cross, from editions.","Mamluk-period documents on the Georgians' privileges in Jerusalem.","Pilgrims' counts of monks.","How and when each house passed to the Greek patriarchate."] },
+
+/* ======================================================================= */
+{ id:"turkmen", name:"Turkmen", era:"1000s → 1948", color:"#a07a5a",
+  lede:"Turkic-speaking herding tribes. They first appear in the land with the Seljuk conquest of the 1070s; later sultans settled Turkmen on the plains, and in modern times a group of tribes known as the Turkmen Arabs lived on the edge of the Jezreel valley and the Carmel, Arabic-speaking by then. A thin first frame: one line of the British handbook of 1922 and general knowledge.",
+  domain:[1000, 2030],
+  presence:[[1071,0],[1100,0.2],[1300,0.3],[1900,0.25],[1947,0.25],[1949,0.03],[2026,0.02]],
+  phases:[{from:1071, to:1948, label:"Herders of the plains"}],
+  ending:{ type:"unknown", label:"The villages of the Jezreel valley's edge were emptied in 1948; still to anchor" },
+  q:{
+    came:{ status:"thin", text:"With the Seljuk armies that took Jerusalem from the Fatimids in the 1070s; then as tribes settled by Mamluk and Ottoman rulers. The handbook of 1922 remembers the first: it speaks of the “savage Turkomans” who seized the country “towards the end of the eleventh century” (pp. 68–69, in its chapter on archaeology and art). The later settlements are still to anchor." },
+    names:{
+      own:{ status:"general", text:"Turkmān; in modern times ʿArab al-Turkmān, “the Turkmen Arabs”. Their own words are still to quote." },
+      others:[
+        { n:"Turkoman nomads", orig:"", by:"the British administration, 1922", status:"anchor",
+          anchor:{ orig:"“The Moslem total includes not only Arabs and Syrians, but a number of Circassian, Magharbeh (North African) and Bosnian immigrants and a few Turkoman nomads.”", trans:"", where:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 33" } }
+      ] },
+    where:{ status:"general", text:"In the Mandate years, the south-western edge of the Jezreel valley and the Carmel foothills, around al-Manṣī and Abū Shūsha near Megiddo. General knowledge, still to anchor." },
+    population:[{ y:1922, label:"1922", value:"“a few”", status:"anchor", how:"The handbook gives no number.", source:"The Handbook of Palestine (1922), p. 33" }],
+    ending:{ status:"general", text:"The Turkmen villages by Megiddo were emptied in the fighting of April 1948, and most of their people became refugees in the Jenin area and in Jordan. This is general knowledge here and a bare frame: each side's account is still to gather before it becomes a removal stop.", anchors:[], views:[] }
+  },
+  events:[
+    { y:1073, label:"The Seljuk conquest", kind:"arrive", status:"consensus", text:"Turkmen commanders take Jerusalem and most of the land from the Fatimids." },
+    { y:1948, label:"The villages by Megiddo are emptied", kind:"removal", status:"general", text:"April 1948. A bare frame; accounts to gather." }
+  ],
+  places:[
+    { label:"c. 1930", y:1930, status:"general", note:"Around al-Manṣī and Abū Shūsha, by Megiddo. General knowledge, still to anchor.", areas:[], towns:[["al-Manṣī",[35.165,32.6]],["Abū Shūsha",[35.14,32.615]],["Megiddo",[35.185,32.585]]] }
+  ],
+  related:[{href:"#arabs", t:"Arabs"},{href:"#bedouin", t:"Bedouin"},{href:"../merged/#megiddo", t:"Megiddo on the map"}],
+  todo:["The Seljuk conquest from the Arabic chroniclers.","Mamluk and Ottoman settlement of Turkmen: registers and studies.","The seven tribes of ʿArab al-Turkmān, their villages and numbers in the Mandate censuses.","April 1948 village by village, each side's words.","Turkmen of the Golan."] },
+
+/* ======================================================================= */
+{ id:"churches", name:"Christians of the land's churches", short:"Christians (churches)", era:"Late antiquity → today", color:"#6a6f9a",
+  lede:"Most of the land's Christians are Arabic-speaking people of the country who belong to one of its old churches: Greek Orthodox, Greek Catholic (Melkite), Latin (Roman Catholic), Maronite, and smaller Protestant communities. A church is not a people: its members are, for the most part, also on the Arabs' line, and its clergy have often come from abroad. This line is here so that the churches can be found; Armenians, Syriac Christians, Copts, Ethiopians and Georgians have lines of their own.",
+  domain:[300, 2030],
+  presence:[[325,0.2],[450,0.9],[640,0.85],[1000,0.5],[1300,0.25],[1900,0.3],[1947,0.3],[2026,0.2]],
+  phases:[{from:325, to:640, label:"The land's majority"},{from:640, to:2026, label:"Communities among a Muslim majority"}],
+  ending:{ type:"here", label:"Still here" },
+  q:{
+    came:{ status:"consensus", text:"They did not come: the land's people became Christian, most of them between the 4th and 6th centuries, and many of their descendants later became Muslim. What changed over time was the churches. The Orthodox patriarchate of Jerusalem dates from 451; a Latin patriarchate came with the Crusaders in 1099, lapsed after 1291 and was restored in 1847; the Franciscans kept the Latin holy places in between; the Greek Catholic church dates from a division of the 1700s; Protestant missions from the 1800s.",
+      anchors:[
+        { orig:"“During the five and a half centuries in which the Patriarchate was in abeyance the Latin Holy Places in Palestine were in the charge of the Franciscan Order”", trans:"", where:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 42" }
+      ] },
+    names:{
+      own:{ status:"general", text:"Each by its church: Rūm Orthodox, Rūm Catholic (Melkite), Lātīn, Mawārina (Maronites); together Masīḥiyyūn, Christians. Their own words are still to quote." },
+      others:[
+        { n:"the Christian total", orig:"", by:"the British administration, 1922, listing fourteen churches by name", status:"anchor",
+          anchor:{ orig:"“The Christian total includes adherents of the Orthodox, Roman Catholic, Greek Uniate (Melchite), Anglican, Armenian (Gregorian), Armenian Uniate, Jacobite, Jacobite Uniate (Syrian), Coptic, Abyssinian, Abyssinian Uniate, Maronite, Chaldaean (Nestorian Uniate), Lutheran and other Churches.”", trans:"", where:"The Handbook of Palestine (1922), p. 33" } },
+        { n:"Naṣārā", orig:"", by:"Arabic, the Qurʾan's word for Christians", status:"general" }
+      ] },
+    where:{ status:"general", text:"In 1922 and today alike: Jerusalem, Bethlehem with Beit Jala and Beit Sahour, Ramallah, Nazareth, Haifa, Jaffa, and villages of Galilee, among them Maronite villages near the Lebanese border. General knowledge, still to anchor with census rows." },
+    population:[
+      { y:1922, label:"1922", value:"84,559 Christians of all churches", status:"anchor", how:"The British count; the handbook does not divide it by church.", source:"The Handbook of Palestine (1922), p. 33" },
+      { y:2026, label:"Today", value:"Nothing gathered yet", status:"none", how:"Figures for Israel, the West Bank and Gaza are still to enter, each with its source.", source:"" }
+    ],
+    ending:{ status:"general", text:"They are here, a smaller share of the population than a century ago. Christians were among those who fled or were driven out in 1948; the villages of Iqrit and Birʿim, emptied in 1948 and not allowed back, are on the main map. Emigration since is general knowledge, still to anchor.", anchors:[], views:[] }
+  },
+  events:[
+    { y:451, label:"Jerusalem becomes a patriarchate", kind:"event", status:"consensus", text:"At the Council of Chalcedon." },
+    { y:1099, label:"A Latin patriarch", kind:"event", status:"consensus", text:"With the Crusader kingdom; the Latin patriarchate lapses after 1291 and is restored in 1847." },
+    { y:1948, label:"1948", kind:"event", map:"iqrit", status:"anchor", text:"Christians share in the flight and removals of 1948; Iqrit and Birʿim are told on the main map." }
+  ],
+  places:[
+    { label:"c. 550", y:550, status:"consensus", note:"Late antiquity: Christians are the majority across the land, with Jews in Galilee and Samaritans around Neapolis. Only a few of the great church towns are marked. See also the Christians of Byzantine times, still waiting for a card.", areas:[], towns:[["Jerusalem",[35.235,31.778]],["Bethlehem",[35.2,31.705]],["Caesarea",[34.892,32.5]],["Scythopolis",[35.5,32.5]],["Gaza",[34.46,31.5]],["Shivta",[34.63,30.88]]] },
+    { label:"Today", y:2026, status:"general", note:"General knowledge, still to anchor.", areas:[], towns:[["Jerusalem",[35.235,31.778]],["Bethlehem",[35.2,31.705]],["Ramallah",[35.2,31.9]],["Nazareth",[35.3,32.7]],["Haifa",[34.99,32.82]],["Jaffa",[34.755,32.055]],["Jish (Maronite)",[35.445,33.02]],["Miʿilya (Melkite)",[35.255,33.027]],["Gaza",[34.46,31.5]]] }
+  ],
+  related:[{href:"#arabs", t:"Arabs"},{href:"#armenians", t:"Armenians"},{href:"#syriac", t:"Syriac Christians"},{href:"#copts", t:"Copts"},{href:"#ethiopian-christians", t:"Ethiopian Christians"},{href:"#georgians", t:"Georgians"},{href:"#franks", t:"Franks (Latins)"},{href:"../merged/#iqrit", t:"Iqrit on the map"}],
+  todo:["Each church as its own line, with its own account of itself: Greek Orthodox (and the long dispute between Greek clergy and Arab laity), Melkites, Latins, Maronites, Anglicans and Lutherans.","Census rows by church, 1922 and 1931, and today's figures.","Russian Orthodox, Templers apart, and other foreign communities.","Conversion to Islam over the centuries: what the sources can and cannot show.","Emigration since 1948, with sources."] },
+
+/* ======================================================================= */
 { id:"franks", name:"Franks (Latins)", era:"1099 → 1291", color:"#8b3a3a",
   lede:"Western Christians who came with the First Crusade and after it, and their children born here. They spoke French and Italian dialects, prayed in Latin, and ruled the Kingdom of Jerusalem. They were always a minority in it: most of the kingdom's people were local Muslims and Eastern Christians, with small Jewish and Samaritan communities. They lived mostly in the towns and castles, and left in two great departures, 1187 and 1291.",
   domain:[1050, 1350],
@@ -2192,13 +2322,9 @@ window.PEOPLES = [
 window.PEOPLES_NEXT = [
   { name:"Christians of Byzantine times", era:"Byzantine period", hint:"Greek- and Aramaic-speaking, and the majority of the land's people in late antiquity. To research: who they were by descent and language, and what became of them after the Arab conquest." },
   { name:"Ghassanid Arabs", era:"Byzantine period", hint:"Christian Arab allies of Byzantium on the desert edge. To research." },
-  { name:"Georgians", era:"Byzantine period → Ottoman", hint:"A monastic community in and around Jerusalem. To research." },
-  { name:"Persians", era:"Early Islamic", hint:"Persian garrisons and settlers in the early Islamic towns. To research." },
   { name:"Italian merchant colonies", era:"Crusader period", hint:"Venetians, Genoese and Pisans with their own quarters in Akko and Tyre." },
   { name:"Kurds", era:"Ayyubid period on", hint:"Came with Saladin's armies; later families and quarters in the towns. To research." },
-  { name:"Turkmen", era:"Mamluk → Ottoman", hint:"Tribes settled on the plains by the sultans. To research." },
   { name:"Dom", era:"Ottoman → today", hint:"The Domari-speaking community of Jerusalem and other towns. To research." },
-  { name:"Christian churches", era:"Late antiquity → today", hint:"Maronites, Greek Orthodox, Latins (Roman Catholics), Greek Catholics, Protestants. Syriac Christians, Copts and Ethiopian Christians now have lines above. Religious communities cut across peoples, so how the large churches are shown is still open." },
   { name:"Jews from the former Soviet Union", era:"1970s → today", hint:"The large immigration of the 1970s and after 1989, including family members who are not Jewish by religious law. Numbers and how people name themselves to research." },
 ];
 
