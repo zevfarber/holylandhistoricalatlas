@@ -137,7 +137,7 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 
 <div class="panel">
   <p><b>Beta, and on its own for now.</b> This page tries out how the atlas will trace a people through time. It is not on the map yet: once the shape is right, it will be joined to the map the way the cities and the borders were.</p>
-  <p>53 peoples are worked through so far, from the Canaanites to the migrant workers of today; the list on the left names them all. Most are a first pass from sources already on the atlas and from published editions; every open point is listed under “still to do” for that people.</p>
+  <p>55 peoples are worked through so far, from the Canaanites to the migrant workers of today; the list on the left names them all. Most are a first pass from sources already on the atlas and from published editions; every open point is listed under “still to do” for that people.</p>
   <p><b>How to read the bands.</b> A band shows how clearly our sources show a people as a <i>distinct group</i> in the land, not how many they were. Short of an expulsion, peoples rarely end on a date: they thin out, mix and change names, so the band fades. A dotted line after a band means the <i>name</i> lived on after the people.</p>
 </div>
 
@@ -171,7 +171,7 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 </footer>
 </div>
 
-<script src="peoples.js?v=53"></script>
+<script src="peoples.js?v=55"></script>
 <script>
 (function(){
 "use strict";
@@ -290,6 +290,7 @@ function familyChart(p, host){
   // a people that grows out of another: a curved link from the parent's row down to the child's, in the child's colour
   P.forEach((p, i) => { if (!p.from) return; const k = P.findIndex(q => q.id === p.from.id); if (k < 0) return;
     link(svg, X(p.from.y), top + k * RH + RH/2, top + i * RH + RH/2, p.color, 3); });
+  if (!NEXT.length) { const nh = $("nextlist"); if (nh) nh.style.display = "none"; }
   const w = $("waiting"); if (w && NEXT.length) w.innerHTML = `${NEXT.length} more peoples are on the list and not yet researched: <a href="#nextlist">see “Next on the list”</a>.`;
 })();
 
@@ -454,7 +455,8 @@ P.forEach(render);
   let html = '<div class="th">Peoples of the land</div><a class="sec" href="#top">Top of the page</a><a class="sec" href="#timeline">All on one time line</a>';
   groups.forEach(([name, f]) => { const list = P.filter(f); if (!list.length) return;
     html += `<div class="tg">${name}</div>` + list.map(p => `<a href="#${esc(p.id)}" data-id="${esc(p.id)}"><i style="background:${esc(p.color)}"></i>${esc(p.name)}</a>`).join(""); });
-  html += '<div class="tg">Also</div><a class="sec" href="#legendary" data-id="legendary">Legends of giants</a><a class="sec" href="#nextlist" data-id="nextlist">Next on the list</a>';
+  html += '<div class="tg">Also</div><a class="sec" href="#legendary" data-id="legendary">Legends of giants</a>';
+  if (NEXT.length) html += '<a class="sec" href="#nextlist" data-id="nextlist">Next on the list</a>';
   nav.innerHTML = html;
   const close = () => { nav.classList.remove("open"); btn.setAttribute("aria-expanded", "false"); };
   btn.addEventListener("click", () => { const o = nav.classList.toggle("open"); btn.setAttribute("aria-expanded", o ? "true" : "false"); });

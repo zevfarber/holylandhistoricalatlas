@@ -1340,6 +1340,41 @@ window.PEOPLES = [
   todo:["A research brief on the Druze is out; its report will be applied here.","When Druze first lived in the Galilee: the earliest dated record.","A Druze text for the community's own names.","The Upper Galilee villages, by date, from the Ottoman and British lists.","Whole-country figures: 1922, 1931, today.","How states have counted the Druze (as Arabs or apart), and what Druze have said about it, each in their own words.","1948: the Druze villages' own accounts."] },
 
 /* ======================================================================= */
+{ id:"byzantine-christians", name:"Christians of Byzantine times", short:"Byzantine-era Christians", era:"c. 325 → 640", color:"#7a6aa0",
+  lede:"In the three centuries before the Arab conquest most of the land's people became Christian. They were not newcomers: they were the townspeople and villagers already here, speaking Aramaic, Greek or both, joined by monks and pilgrims from across the empire. A visitor of the 380s describes the bishop of Jerusalem preaching in Greek while a priest beside him puts every word into Aramaic.",
+  domain:[200, 900],
+  presence:[[300,0.1],[380,0.6],[450,0.9],[614,0.9],[640,0.85],[750,0.6],[900,0.45]],
+  phases:[{from:325, to:640, label:"The land's majority"}],
+  ending:{ type:"merged", label:"They continue as the land's churches; many descendants became Muslim over later centuries" },
+  q:{
+    came:{ status:"consensus", text:"They did not come from elsewhere. Constantine's church building from the 320s made the land a place of pilgrimage; by the 5th century Christians were the majority, beside Jews in Galilee and Samaritans around Neapolis. Who converted, when and how fast is known only in outline, from church remains and from the writings of churchmen." },
+    names:{
+      own:{ status:"to quote", text:"Christians; by city and province, people of Palestine. A sentence in their own words, in Greek or in Christian Palestinian Aramaic, is still to quote." },
+      others:[
+        { n:"the people of that province", orig:"in ea prouincia pars populi", by:"Egeria, a pilgrim from the Latin West, c. 381–384", status:"anchor", see:"the anchor under “Where did they live?”" },
+        { n:"Rūm; Naṣārā", orig:"", by:"Arabic writers after the conquest", status:"general" },
+        { n:"Melkites", orig:"", by:"a later name for those who held with the emperor's church", status:"general" }
+      ] },
+    where:{ status:"anchor", text:"Everywhere: the cities of the coast, the hill country, the Negev towns, the lands east of the Jordan. Their languages are the best evidence of who they were.",
+      anchors:[
+        { orig:"Et quoniam in ea prouincia pars populi et grece et siriste nouit, pars etiam alia per se grece, aliqua etiam pars tantum siriste, itaque quoniam episcopus, licet siriste nouerit, tamen semper grece loquitur et nunquam siriste: itaque ergo stat semper presbyter, qui episcopo grece dicente siriste interpretatur, ut omnes audiant quae exponuntur.", trans:"“And since in that province part of the people know both Greek and Syriac, another part Greek only, and another part only Syriac, and since the bishop, though he knows Syriac, always speaks in Greek and never in Syriac, a priest always stands by who, while the bishop speaks in Greek, translates into Syriac, so that all may hear what is being explained.” By “Syriac” she means the local Aramaic.", where:"Egeria, Itinerarium 47.3, of Jerusalem at Easter, c. 381–384", check:"Latin from the text online (The Latin Library); translation ours; to compare with the critical edition" },
+        { orig:"Sane quicumque hic latini sunt, id est qui nec siriste nec grece nouerunt, ne contristentur, et ipsis exponitur eis, quia sunt alii fratres et sorores grecolatini, qui latine exponunt eis.", trans:"“And any here who are Latins, that is, who know neither Syriac nor Greek, are not left downcast: it is explained to them too, for there are other brothers and sisters who know Greek and Latin and explain it to them in Latin.”", where:"Egeria, Itinerarium 47.4" }
+      ] },
+    population:[{ y:550, label:"6th century", value:"Nothing entered yet", status:"none", how:"Scholars' estimates of the land's whole population in the 6th century vary widely and rest on counts of sites; they are to be entered each with its author and method.", source:"" }],
+    ending:{ status:"consensus", text:"There was no expulsion of the land's Christians at the Arab conquest. Some of the Greek-speaking élite left for Byzantine lands; the rest stayed, as the treaty texts on the main map describe. Over the following centuries the communities came to speak Arabic, and a growing share became Muslim, until Christians were a minority. How fast that happened is debated and poorly documented. The line continues as the Christians of the land's churches.", anchors:[], views:[] }
+  },
+  events:[
+    { y:326, label:"Constantine's churches", kind:"event", map:"jerusalem", status:"consensus", text:"The Holy Sepulchre and the church at Bethlehem are begun." },
+    { y:614, label:"The Persian conquest of Jerusalem", kind:"event", map:"dep614", status:"anchor", text:"Christians killed and taken captive; told on the main map." },
+    { y:637, label:"The Arab conquest", kind:"event", map:"junds", status:"consensus", text:"The communities stay; their rulers change." }
+  ],
+  places:[
+    { label:"c. 550", y:550, status:"consensus", note:"The whole settled land, shown as a wash. Jews in Galilee and the Golan and Samaritans in Samaria lived within it; see their lines.", areas:[[[34.25,31.25],[34.75,32.2],[35.0,33.0],[35.2,33.35],[35.75,33.3],[36.0,32.75],[36.0,31.9],[35.85,31.1],[35.6,30.4],[35.05,30.45],[34.55,30.75]]], towns:[["Jerusalem",[35.235,31.778]],["Bethlehem",[35.2,31.705]],["Caesarea",[34.892,32.5]],["Scythopolis",[35.5,32.5]],["Gaza",[34.46,31.5]],["Elusa",[34.655,31.097]],["Madaba",[35.8,31.717]]] }
+  ],
+  related:[{href:"#churches", t:"Christians of the land's churches"},{href:"#greeks", t:"Greeks"},{href:"#syriac", t:"Syriac Christians"},{href:"#jews", t:"Jews"},{href:"#samaritans", t:"Samaritans"},{href:"#ghassanids", t:"Ghassanid Arabs"}],
+  todo:["Their own words: an inscription or text in Greek and one in Christian Palestinian Aramaic.","Cyril of Scythopolis on the monks of the Judean desert, and where they came from.","Population estimates, each with author and method.","Conversion and language change after 640: what can be shown and what is argued.","Compare Egeria's Latin with the critical edition."] },
+
+/* ======================================================================= */
 { id:"ghassanids", name:"Ghassanid Arabs", short:"Ghassanids", era:"c. 500 → 636", color:"#a8804a",
   lede:"Christian Arab tribes allied with the Byzantine empire, led in the 6th century by the house of Jafna, of the tribe of Ghassān. From camps on the Golan and the Hauran their chiefs guarded the desert edge of the provinces of Arabia and Palestine. A first frame from one contemporary, Procopius of Caesarea.",
   domain:[400, 800],
@@ -1495,10 +1530,10 @@ window.PEOPLES = [
     { y:1948, label:"1948", kind:"event", map:"iqrit", status:"anchor", text:"Christians share in the flight and removals of 1948; Iqrit and Birʿim are told on the main map." }
   ],
   places:[
-    { label:"c. 550", y:550, status:"consensus", note:"Late antiquity: Christians are the majority across the land, with Jews in Galilee and Samaritans around Neapolis. Only a few of the great church towns are marked. See also the Christians of Byzantine times, still waiting for a card.", areas:[], towns:[["Jerusalem",[35.235,31.778]],["Bethlehem",[35.2,31.705]],["Caesarea",[34.892,32.5]],["Scythopolis",[35.5,32.5]],["Gaza",[34.46,31.5]],["Shivta",[34.63,30.88]]] },
+    { label:"c. 550", y:550, status:"consensus", note:"Late antiquity: Christians are the majority across the land, with Jews in Galilee and Samaritans around Neapolis. Only a few of the great church towns are marked. See also the Christians of Byzantine times.", areas:[], towns:[["Jerusalem",[35.235,31.778]],["Bethlehem",[35.2,31.705]],["Caesarea",[34.892,32.5]],["Scythopolis",[35.5,32.5]],["Gaza",[34.46,31.5]],["Shivta",[34.63,30.88]]] },
     { label:"Today", y:2026, status:"general", note:"General knowledge, still to anchor.", areas:[], towns:[["Jerusalem",[35.235,31.778]],["Bethlehem",[35.2,31.705]],["Ramallah",[35.2,31.9]],["Nazareth",[35.3,32.7]],["Haifa",[34.99,32.82]],["Jaffa",[34.755,32.055]],["Jish (Maronite)",[35.445,33.02]],["Miʿilya (Melkite)",[35.255,33.027]],["Gaza",[34.46,31.5]]] }
   ],
-  related:[{href:"#arabs", t:"Arabs"},{href:"#armenians", t:"Armenians"},{href:"#syriac", t:"Syriac Christians"},{href:"#copts", t:"Copts"},{href:"#ethiopian-christians", t:"Ethiopian Christians"},{href:"#georgians", t:"Georgians"},{href:"#franks", t:"Franks (Latins)"},{href:"../merged/#iqrit", t:"Iqrit on the map"}],
+  related:[{href:"#arabs", t:"Arabs"},{href:"#armenians", t:"Armenians"},{href:"#syriac", t:"Syriac Christians"},{href:"#copts", t:"Copts"},{href:"#ethiopian-christians", t:"Ethiopian Christians"},{href:"#georgians", t:"Georgians"},{href:"#byzantine-christians", t:"Christians of Byzantine times"},{href:"#franks", t:"Franks (Latins)"},{href:"../merged/#iqrit", t:"Iqrit on the map"}],
   todo:["Each church as its own line, with its own account of itself: Greek Orthodox (and the long dispute between Greek clergy and Arab laity), Melkites, Latins, Maronites, Anglicans and Lutherans.","Census rows by church, 1922 and 1931, and today's figures.","Russian Orthodox, Templers apart, and other foreign communities.","Conversion to Islam over the centuries: what the sources can and cannot show.","Emigration since 1948, with sources."] },
 
 /* ======================================================================= */
@@ -2322,6 +2357,47 @@ window.PEOPLES = [
   todo:["The first arrivals of 1881–82 in their own words; the Yemenites of Silwan and their leaving in 1929 and 1936–38.","The 1949–50 airlift: numbers and sources; the transit camps.","The missing children affair: the families' accounts and the state commissions' findings, each in its own words.","Whether this line should be drawn as a branch joining the Jews' line."] },
 
 /* ======================================================================= */
+{ id:"fsu-jews", name:"Jews from the former Soviet Union", short:"Jews from the former USSR", era:"1970s → today", color:"#3f6f9f",
+  lede:"The largest immigration in Israel's history. A first wave came in the 1970s when the Soviet Union let some Jews leave; a far larger one from 1989, when it fell apart. They came as Jews and as the families of Jews: under Israel's Law of Return a spouse, child or grandchild comes too, so a growing share of the newcomers are not Jewish by religious law and are registered as having no religion.",
+  domain:[1940, 2030],
+  presence:[[1969,0],[1975,0.25],[1988,0.25],[1992,0.75],[2000,0.9],[2026,0.8]],
+  phases:[{from:1971, to:1989, label:"The first wave"},{from:1989, to:2026, label:"The great immigration and after"}],
+  ending:{ type:"here", label:"Still here" },
+  q:{
+    came:{ status:"anchor", text:"In two waves, as Israel's Central Bureau of Statistics tells it: from 1971, and from the end of 1989.",
+      anchors:[
+        { orig:"“In 1971, following the Leningrad Trials, the former USSR opened its gates to some people who wished to leave, and there was a wave of immigration from there to Israel.”", trans:"", where:"Israel Central Bureau of Statistics, Immigration to Israel 2007–2010 (publication 1483, 2012), Introduction, section 2.1" },
+        { orig:"“Between 1990 and 2001, there was another large wave of immigration. During that period, 906,500 immigrants arrived in Israel. The vast majority (86%) were from countries that were formerly part of the USSR”", trans:"", where:"the same, section 2.1.4" }
+      ] },
+    names:{
+      own:{ status:"general", text:"In Russian and Hebrew speech: “Russians” (rusim), Russian-speakers, olim from the Soviet Union; and by republic, among them Bukharan, Georgian and Mountain Jews, communities with long histories of their own. Their own words are still to quote." },
+      others:[
+        { n:"immigrants from the former USSR", orig:"", by:"Israel's Central Bureau of Statistics", status:"anchor", see:"the anchors under “When did they come?”" },
+        { n:"“Others”", orig:"", by:"Israel's statistics, for those registered as neither Jewish nor Arab; since 1996 counted together with Jews as “Jews and Others”", status:"anchor",
+          anchor:{ orig:"“the average population of Jews (up to 1995, inclusive) or the average population of Jews and Others (since 1996)”", trans:"", where:"Central Bureau of Statistics, Immigration to Israel 2007–2010, Introduction, definitions" } }
+      ] },
+    where:{ status:"general", text:"Across Israel's towns, in larger shares in Ashdod, Haifa, Beersheba, Bat Yam, Ashkelon, Netanya, Nazareth Illit (Nof HaGalil), Karmiel and Ariel. General knowledge, still to anchor with CBS locality tables." },
+    population:[
+      { y:2010, label:"1948–2010", value:"1,208,956 immigrants born in the former USSR, 39.3% of all immigrants to Israel", status:"anchor", how:"Official count of arrivals by country of birth. Arrivals, not residents: some later left.", source:"Central Bureau of Statistics, Immigration to Israel 2007–2010, Introduction, Table A" },
+      { y:2015, label:"Share registered as Jews, by year of arrival", value:"96% in 1990, 72% in 1995, 45% in 2000, 41% in 2010, 37% in 2015", status:"anchor", how:"Official Israeli registration, as compiled by the demographer Mark Tolts. Jewish here means by religious law.", source:"M. Tolts, “A Half Century of Jewish Emigration from the Former Soviet Union: Demographic Aspects”, paper, Davis Center, Harvard, 20 Nov. 2019" },
+      { y:2026, label:"Today", value:"Nothing entered yet", status:"none", how:"The number living in Israel now, and the arrivals since 2022, are still to enter from the CBS.", source:"" }
+    ],
+    ending:{ status:"general", text:"They are here, a large part of Israeli society, with a second generation born in the country. Some moved on to other countries; numbers still to gather.", anchors:[], views:[
+      { who:"Mark Tolts, demographer (2019)", says:"Of those registered as non-Jews, few chose to be registered as Christians; most as having no religion.", status:"anchor" }
+    ] }
+  },
+  events:[
+    { y:1971, label:"The gates open", kind:"arrive", status:"anchor", text:"The first wave, after the Leningrad trials." },
+    { y:1990, label:"The great immigration", kind:"arrive", status:"anchor", text:"Close to 200,000 arrive in 1990 and over 175,000 in 1991 (CBS)." },
+    { y:2022, label:"A new wave after the invasion of Ukraine", kind:"arrive", status:"general", text:"From Russia and Ukraine. Figures to enter." }
+  ],
+  places:[
+    { label:"Today", y:2026, status:"general", note:"Towns with large communities. General knowledge, still to anchor.", areas:[], towns:[["Ashdod",[34.65,31.8]],["Haifa",[34.99,32.82]],["Beersheba",[34.79,31.25]],["Bat Yam",[34.75,32.02]],["Ashkelon",[34.57,31.67]],["Netanya",[34.855,32.33]],["Nof HaGalil",[35.325,32.71]],["Karmiel",[35.3,32.915]],["Ariel",[35.19,32.105]]] }
+  ],
+  related:[{href:"#jews", t:"Jews"},{href:"#ethiopian-jews", t:"Ethiopian Jews"},{href:"#yemenite-jews", t:"Yemenite Jews"}],
+  todo:["Their own voices: how people name themselves, in Russian and Hebrew.","CBS: residents today born in the former USSR; arrivals since 2022; locality tables.","Bukharan, Georgian and Mountain Jews as communities of their own.","The debate in Israel over those not Jewish by religious law: each side in its own words.","Emigration onward."] },
+
+/* ======================================================================= */
 { id:"ethiopian-jews", name:"Ethiopian Jews", era:"1970s → today", color:"#3f6f9e",
   lede:"Jews from Ethiopia, the Beta Israel, who came to Israel from the late 1970s on, most of them in two airlifts in 1984–85 and 1991, and their children born here. They are part of the Jewish people and are given a line of their own here so that their coming and their numbers can be seen. A first frame: the numbers are from Israel's statistics bureau, the rest is general knowledge still to anchor.",
   domain:[1940, 2030],
@@ -2460,8 +2536,6 @@ window.PEOPLES = [
 
 // Peoples on Zev's list not yet worked through. Shown as rows with no band, so nothing is drawn before it is researched.
 window.PEOPLES_NEXT = [
-  { name:"Christians of Byzantine times", era:"Byzantine period", hint:"Greek- and Aramaic-speaking, and the majority of the land's people in late antiquity. To research: who they were by descent and language, and what became of them after the Arab conquest." },
-  { name:"Jews from the former Soviet Union", era:"1970s → today", hint:"The large immigration of the 1970s and after 1989, including family members who are not Jewish by religious law. Numbers and how people name themselves to research." },
 ];
 
 // Peoples of the old stories (giants of long ago). Shown where the stories place them, off the time line.
