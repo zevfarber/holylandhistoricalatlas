@@ -11493,5 +11493,44 @@ window.BORDERS = { eras:[
           shape:"South-east of Aqaba." }
       ],
       arrows:[],
-      future:"Each side's own words on this stop are wanted: Israeli government, Palestinian Authority/PLO, and the UN (and for Syria and Lebanon, their governments)." }
+      future:"Each side's own words on this stop are wanted: Israeli government, Palestinian Authority/PLO, and the UN (and for Syria and Lebanon, their governments)." },
+    { id:"dep2025",
+      at:[
+        { ll:[35.3,32.464],
+          n:"Jenin camp" },
+        { ll:[35.033,32.312],
+          n:"Tulkarm camp",
+          side:"left" },
+        { ll:[35.069,32.302],
+          n:"Nur Shams camp" }
+      ],
+      kind:"event",
+      same:"today",
+      symposium:true,
+      tick:"West Bank camps 2025",
+      year:"from January 2025",
+      y:2025,
+      title:"The Jenin, Tulkarm and Nur Shams camps emptied",
+      note:"From January 2025 an Israeli operation in the northern West Bank (‘Iron Wall’) emptied the refugee camps of Jenin, Tulkarm and Nur Shams of almost all their people; by late 2026 they had not been allowed back, and many buildings had been demolished. Why, and for how long, is told differently by the Israeli government, the UN and the camps' residents.",
+      removal:{ who:"The residents of Jenin, Tulkarm and Nur Shams refugee camps, most of them descendants of 1948 refugees",
+        by:"The Israeli army",
+        to:"Nearby towns and villages in the West Bank",
+        text:"How many: over 12,000 from Tulkarm camp (OCHA, Feb 2025); about 10,900 from Nur Shams (its camp committee); 40,000 from the three camps (Israel's defence minister). The words of the Palestinian Authority and of armed groups in the camps: anchor to come.",
+        anchors:[
+          { orig:"In Tulkarm refugee camp, Israeli forces operations have so far displaced over 12,000 people or about 90 per cent of the camp’s population.",
+            trans:"The UN. On 1 February 2026 the army extended a military order closing the three camps to 31 March 2026 (OCHA #356).",
+            where:"UN OCHA, Humanitarian Situation Update #262, West Bank, 6 February 2025" },
+          { orig:"40,000 Palestinians have evacuated so far from the refugee camps of Jenin, Tulkarm, and Nur al-Shams, and they are now empty of residents. UNRWA’s activities in the camps have also ceased.",
+            trans:"Israel's Defence Minister Israel Katz: “I instructed the IDF to prepare for a prolonged stay in the cleared camps for the coming year and prevent the return of the residents and the resurgence of terrorism.”",
+            where:"Statement of 23 February 2025, as published by The Yeshiva World" },
+          { orig:"According to the Israel Defense Forces, approximately 60 buildings are slated for demolition in the Tulkarm refugee camp and about 40 in the nearby Nur Shams camp.",
+            trans:"The defence establishment said the demolitions are “intended to create safe access routes for military forces”.",
+            where:"Ynet News, 2 May 2025" },
+          { orig:"If a decision were issued right now allowing us to return, I would go back immediately without a moment’s hesitation",
+            trans:"A displaced resident. Faisal Salameh of the Tulkarm Camp Popular Committee says more than 2,000 housing units were destroyed.",
+            where:"Al Jazeera English, 13 October 2026 (English as published)" },
+          { orig:"In January 2025, Israeli forces launched 'Operation Iron Wall’, which led to large-scale destruction of public and private infrastructure in the camp and the total displacement of camp residents.",
+            trans:"UNRWA, the UN agency that ran the camps (Tulkarm camp, established 1950).",
+            where:"UNRWA, ‘Tulkarm Camp’ page, 3 January 2026" }
+        ] } }
   ] };
