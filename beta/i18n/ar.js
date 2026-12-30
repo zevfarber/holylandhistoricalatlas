@@ -10030,7 +10030,7 @@ window.I18N_DATA = {"t":{"HolyLand Historical Atlas":"الأطلس التاري�
 "$1 أسماء، لكل طرف أسماؤه: انقروا"],["^(.+): names through time$",
 "$1: الأسماء عبر الزمن"],["^(\\d+) peoples are worked through so far, from the Canaanites to the migrant workers of today; the list on the left names them all\\. Most are a first pass from sources already on the atlas and from published editions; every open point is listed under “still to do” for that people\\.$",
 "عولج حتى الآن $1 شعبًا، من الكنعانيين إلى العمال المهاجرين اليوم؛ والقائمة الجانبية تسمّيها كلها. ومعظمها معالجة أولى من مصادر موجودة أصلًا في الأطلس ومن طبعات منشورة؛ وكل نقطة مفتوحة مدرجة تحت «ما بقي عمله» لدى ذلك الشعب."],["^(\\d+) more peoples are on the list and not yet researched:$",
-"$1 شعوب أخرى في القائمة ولم تُبحث بعد:"],["^(.+), ((?:c\\. )?\\d[^,]*)$",
+"شعوب أخرى في القائمة لم تُبحث بعد (العدد: $1):"],["^(.+), ((?:c\\. )?\\d[^,]*)$",
 "!$1، $2"],["^(.+), ([A-Z][a-z]+ \\d{3,4})$",
 "!$1، $2"],["^(.+) \\(ruin\\): open$",
 "$1 (خربة): فتح"],["^(.+): open$",
