@@ -1453,11 +1453,11 @@ window.PEOPLES = [
   phases:[{from:450, to:1685, label:"Monasteries of Jerusalem"}],
   ending:{ type:"left", label:"Gave up their monasteries by the late 1600s" },
   q:{
-    came:{ status:"thin", text:"Georgian monks are placed in the Judean desert and Jerusalem from the 5th century in the scholarly literature, with inscriptions in Georgian found at Bir el-Qutt near Bethlehem; none of that has been opened here yet. The handbook of 1922 knows them only as a memory." },
+    came:{ status:"thin", text:"Georgian monks are placed in the Judean desert and Jerusalem from the 5th century in the scholarly literature, with inscriptions in Georgian found at Bir el-Qutt near Bethlehem; none of that has been opened here yet. A Latin description of the Holy Land written shortly before 1187 lists the Georgians among the Christian peoples to be met there: they “honour St. George with solemn pomp”, are practised in arms, wear their hair and beards long, follow the Greeks in most things, and “have their own language” (the Tract on the Places and Conditions of the Holy Land, translated by G. A. Loud; the Latin is still to quote)." },
     names:{
       own:{ status:"general", text:"Kartvelebi, in Georgian. A text of their own from Jerusalem is still to quote." },
       others:[
-        { n:"Georgians; Iberians", orig:"", by:"European writers; “Iberians” in Greek and Latin sources", status:"general" },
+        { n:"Georgians; Iberians", orig:"", by:"European writers; the Latin tract of before 1187 ties the name to St. George; “Iberians” in Greek sources", status:"general" },
         { n:"al-Kurj", orig:"", by:"Arabic writers", status:"general" }
       ] },
     where:{ status:"anchor", text:"The Monastery of the Cross, and rights in the Church of the Holy Sepulchre.",
@@ -1477,7 +1477,7 @@ window.PEOPLES = [
 
 /* ======================================================================= */
 { id:"turkmen", name:"Turkmen", era:"1000s → 1948", color:"#a07a5a",
-  lede:"Turkic-speaking herding tribes. They first appear in the land with the Seljuk conquest of the 1070s; later sultans settled Turkmen on the plains, and in modern times a group of tribes known as the Turkmen Arabs lived on the edge of the Jezreel valley and the Carmel, Arabic-speaking by then. A thin first frame: one line of the British handbook of 1922 and general knowledge.",
+  lede:"Turkic-speaking herding tribes. They first appear in the land with the Seljuk conquest of the 1070s; later sultans settled Turkmen on the plains, and in modern times a group of tribes known as the Turkmen Arabs lived on the edge of the Jezreel valley and the Carmel, Arabic-speaking by then. The British survey of the 1870s describes seven tribes of them, farming, paying tithes and already speaking Arabic.",
   domain:[1000, 2030],
   presence:[[1071,0],[1100,0.2],[1300,0.3],[1900,0.25],[1947,0.25],[1949,0.03],[2026,0.02]],
   phases:[{from:1071, to:1948, label:"Herders of the plains"}],
@@ -1490,7 +1490,11 @@ window.PEOPLES = [
         { n:"Turkoman nomads", orig:"", by:"the British administration, 1922", status:"anchor",
           anchor:{ orig:"“The Moslem total includes not only Arabs and Syrians, but a number of Circassian, Magharbeh (North African) and Bosnian immigrants and a few Turkoman nomads.”", trans:"", where:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 33" } }
       ] },
-    where:{ status:"general", text:"In the Mandate years, the south-western edge of the Jezreel valley and the Carmel foothills, around al-Manṣī and Abū Shūsha near Megiddo. General knowledge, still to anchor." },
+    where:{ status:"anchor", text:"The British surveyors of the 1870s found them moving with the seasons between two plains: the Jezreel valley (Marj Ibn ʿĀmir) in summer and autumn, the Sharon in winter and spring, with their eastern camps by Lajjūn (Megiddo). In the Mandate years their villages stood there, around al-Manṣī and Abū Shūsha (general knowledge, still to anchor).",
+      anchors:[
+        { orig:"“The plain of Sharon and the lower slopes east of it are in winter and spring covered with flocks and herds of Turcomans, who in summer and autumn inhabit the Merj Ibn ʿAmir, or the plain of Esdraelon. They cultivate the soil and pay tithes or Ashr. They are divided into seven tribes”", trans:"", where:"C. R. Conder and H. H. Kitchener, The Survey of Western Palestine, Memoirs, vol. II (1882), p. 73 (Sheet VIII)", check:"from the scanned text; the tribe names and head-counts that follow are too damaged in the scan to copy and are to be read from the page" },
+        { orig:"“The Turcomans are a distinct race … few of them now speak their native language, but only Arabic. Their eastern camps are on the edge of the hills near Lejjun and Kireh. In the spring of 1873 they were found in the plain of Sharon”", trans:"", where:"The Survey of Western Palestine, Memoirs, vol. II (1882), p. 74", check:"the surveyors' words and their way of speaking of “race”, of 1882" }
+      ] },
     population:[{ y:1922, label:"1922", value:"“a few”", status:"anchor", how:"The handbook gives no number.", source:"The Handbook of Palestine (1922), p. 33" }],
     ending:{ status:"general", text:"The Turkmen villages by Megiddo were emptied in the fighting of April 1948, and most of their people became refugees in the Jenin area and in Jordan. This is general knowledge here and a bare frame: each side's account is still to gather before it becomes a removal stop.", anchors:[], views:[] }
   },
@@ -1499,10 +1503,11 @@ window.PEOPLES = [
     { y:1948, label:"The villages by Megiddo are emptied", kind:"removal", status:"general", text:"April 1948. A bare frame; accounts to gather." }
   ],
   places:[
+    { label:"c. 1875", y:1875, status:"anchor", note:"The two plains the Survey of Western Palestine names: the Jezreel valley in summer and autumn, the Sharon as far as the Zerka river in winter and spring. Approximate washes.", areas:[[[35.08,32.58],[35.2,32.72],[35.38,32.66],[35.3,32.52],[35.17,32.5]],[[34.9,32.38],[34.93,32.55],[35.03,32.54],[35.03,32.38]]], towns:[["Lajjūn",[35.18,32.575]],["Khirbet Qīra",[35.11,32.645]]] },
     { label:"c. 1930", y:1930, status:"general", note:"Around al-Manṣī and Abū Shūsha, by Megiddo. General knowledge, still to anchor.", areas:[], towns:[["al-Manṣī",[35.165,32.6]],["Abū Shūsha",[35.14,32.615]],["Megiddo",[35.185,32.585]]] }
   ],
   related:[{href:"#arabs", t:"Arabs"},{href:"#bedouin", t:"Bedouin"},{href:"../merged/#megiddo", t:"Megiddo on the map"}],
-  todo:["The Seljuk conquest from the Arabic chroniclers.","Mamluk and Ottoman settlement of Turkmen: registers and studies.","The seven tribes of ʿArab al-Turkmān, their villages and numbers in the Mandate censuses.","April 1948 village by village, each side's words.","Turkmen of the Golan."] },
+  todo:["The Seljuk conquest from the Arabic chroniclers.","Mamluk and Ottoman settlement of Turkmen: registers and studies.","The seven tribes’ names and numbers, from the Survey’s page (vol. II, pp. 73–74) and the Mandate censuses.","April 1948 village by village, each side's words.","Turkmen of the Golan."] },
 
 /* ======================================================================= */
 { id:"churches", name:"Christians of the land's churches", short:"Christians (churches)", era:"Late antiquity → today", color:"#6a6f9a",
