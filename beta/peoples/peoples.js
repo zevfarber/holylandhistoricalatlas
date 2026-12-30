@@ -580,7 +580,7 @@ window.PEOPLES = [
       towns:[["Ashdod",[34.697,31.755]]] }
   ],
 
-  related:[
+  related:[{href:"#sherden", t:"Sherden"},{href:"#denyen", t:"Denyen and Dan"},
     { t:"Names page: Philistia → Palaistinē → Palestine", href:"../names/" },
     { t:"Main map: Ashkelon, 604 BCE", href:"../merged/#bab586/ashkelon" }
   ],
@@ -590,6 +590,88 @@ window.PEOPLES = [
     "Quote the two scholarly views on acculturation in their authors' own words.",
     "The Egyptian text of Medinet Habu pl. 46 (only the translation is given)."
   ] },
+
+/* ======================================================================= */
+{ id:"sherden", name:"Sherden (Shardana)", era:"c. 1200 BCE · a theory", color:"#7d8fa8",
+  lede:"One of the “peoples of the sea” of Egyptian records: fighters with horned helmets who appear first as raiders, then as soldiers in Pharaoh's own army. That any of them lived in this land rests on one Egyptian word-list and on one excavator's reading of one site, el-Aḥwaṭ above the ʿIron pass, which Adam Zertal took for a Sherden fortress and for the Bible's Harosheth-ha-goiim. Most scholars have not followed him. The card shows the theory as a theory.",
+  domain:[-1400, -900],
+  presence:[[-1230,0],[-1200,0.2],[-1150,0.2],[-1100,0.05],[-1050,0]],
+  phases:[{from:-1230, to:-1100, label:"If Zertal is right"}],
+  ending:{ type:"unknown", label:"Unknown; the site was lived in for 50–60 years and abandoned" },
+  q:{
+    came:{ status:"theory", text:"Egyptian texts name the Sherden from the 14th century BCE on, and show them serving in the armies of Ramesses II and Ramesses III. A word-list of about 1100 BCE, the Onomasticon of Amenope, names Sherden, Sikil and Peleset after three Philistine cities. Zertal read that list as a map, with the Sherden settled by Ramesses III north of the Sikil of Dor, and found them at el-Aḥwaṭ, which he dated to the late 13th and early 12th centuries BCE. The Egyptian texts themselves are still to quote.",
+      aside:{ title:"El-Aḥwaṭ: one site, two readings",
+        text:"A 7.5-acre walled site on a ridge south of Naḥal ʿIron, dug by Zertal in 1993–2000. Its wall has stone corridors and small domed huts built into it, which reminded Zertal of the towers of Bronze Age Sardinia, the island many connect with the Sherden's name. Its pottery and small finds are local and Egyptian.",
+        anchors:[],
+        views:[
+          { who:"Adam Zertal", says:"The builders were immigrants: the site is “better explained by ‘colonies’ of immigrants, who brought with them some of their old traditions”. He identified it with Harosheth-ha-goiim, Sisera's base in Judges 4, and Sisera as a Sherden. (El-Ahwat, Brill 2012, p. 423, as quoted by J. Emanuel; Sisera's Secret, 2010, in Hebrew, not yet read here.)", status:"theory" },
+          { who:"Jeffrey Emanuel", says:"The site's material culture “is entirely Levantine in nature”; the Sardinian towers Zertal compares are centuries older; and a radiocarbon range of 1057–952 BCE would bring the site down by up to 200 years. He calls the case “outside-the-mainstream (and ultimately unsupported)”. (Journal of Ancient Egyptian Interconnections 5/2 (2013), pp. 57–60.)", status:"theory" },
+          { who:"Israel Finkelstein", says:"Compared the “corridors” to the field towers of highland farmers, used for storage and shelter. (Israel Exploration Journal 52 (2002), pp. 187–199, as summarised by Emanuel; his own words are still to quote.)", status:"to quote" }
+        ] } },
+    names:{
+      own:{ status:"none", text:"Nothing of their own survives." },
+      others:[
+        { n:"Šrdn (Sherden, Shardana)", orig:"(Egyptian)", by:"Egypt, from the 14th century BCE; also in texts from Ugarit", status:"consensus" },
+        { n:"Harosheth-ha-goiim, “Harosheth of the nations”", orig:"חֲרֹשֶׁת הַגּוֹיִם", by:"the Bible, for Sisera's town (Judges 4:2); the link with the Sherden is Zertal's", status:"bible" }
+      ] },
+    where:{ status:"theory", text:"Only el-Aḥwaṭ, and only if Zertal's reading holds. Other sites have been proposed for Harosheth-ha-goiim, and some read the name as a region, the wooded hills of Galilee, and not a town; those views are still to gather, each with its holder." },
+    population:[
+      { y:-1200, label:"Any year", value:"No numbers", status:"none", how:"Nothing to count.", source:"" }
+    ],
+    ending:{ status:"theory", text:"Zertal's site was lived in for some 50 to 60 years and then left. If Sherden lived in the land at all, nothing shows what became of them.", anchors:[], views:[] }
+  },
+  events:[
+    { y:-1200, label:"El-Aḥwaṭ is built (Zertal's date)", kind:"event", status:"theory", text:"Late 13th to early 12th century BCE by the pottery and scarabs; radiocarbon gives 1057–952 BCE." }
+  ],
+  places:[
+    { label:"c. 1200 BCE", y:-1200, status:"theory", note:"El-Aḥwaṭ, the one site proposed. A theory of its excavator.",
+      areas:[], towns:[["el-Aḥwaṭ",[35.03,32.485]],["Dor (the Sikil, by an Egyptian tale)",[34.916,32.617]],["Megiddo",[35.185,32.585]]] }
+  ],
+  related:[{href:"#philistines", t:"Philistines"},{href:"#canaanites", t:"Canaanites"}],
+  todo:["The Egyptian texts: the Amarna letters, Ramesses II at Qadesh, Medinet Habu, Papyrus Harris I, the Onomasticon of Amenope, each from an edition.","Zertal in his own words (2001, 2010, 2012) and Finkelstein's reply (2002).","Other proposals for Harosheth-ha-goiim, each with its holder.","The Sikil (Tjeker) of Dor, another people of the sea, have no line yet.","The Sardinian link to the name Sherden is itself argued; each side to quote."] },
+
+/* ======================================================================= */
+{ id:"denyen", name:"Denyen (Danuna) and Dan", era:"c. 1175 BCE · a theory", color:"#6f8f9e",
+  lede:"The Denyen are another of the “peoples of the sea” in Ramesses III's list, beside the Peleset. An old proposal holds that the Israelite tribe of Dan, which the Bible first places on the coast near Jaffa and remembers in connection with ships, began as a group of them and was only later counted among Israel. The idea goes back to the 1960s, was doubted for decades, and has found new support in recent years from the excavator of Tel Dan. The card shows the theory and its critics.",
+  domain:[-1400, -900],
+  presence:[[-1190,0],[-1150,0.2],[-1050,0.2],[-1000,0.05],[-950,0]],
+  phases:[{from:-1175, to:-1000, label:"If the theory is right"}],
+  ending:{ type:"merged", label:"If the theory is right: became the tribe of Dan, within Israel" },
+  q:{
+    came:{ status:"theory", text:"Ramesses III, in his eighth year (c. 1175 BCE), names the Denyen in the confederation that came against Egypt; the inscription is quoted on the Philistines' card. No Egyptian text says where, or whether, they settled. The Bible places Dan first on the coastal plain between the Philistines and Jaffa (Joshua 19:40–46), has the tribe pushed off the plain (Judges 1:34), and sends it north to take Laish, renamed Dan (Judges 18). One old line of poetry connects Dan with ships.",
+      anchors:[
+        { orig:"וְדָן לָמָּה יָגוּר אֳנִיּוֹת", trans:"“And Dan, why doth he sojourn by the ships?”", where:"Judges 5:17, the Song of Deborah. Hebrew (Miqra according to the Masorah) and JPS 1917, via Sefaria", kind:"bible" }
+      ],
+      aside:{ title:"Was Dan a people of the sea?",
+        text:"The case rests on the likeness of the names (Dan; Egyptian Denyen; the Danuna of other Near Eastern texts; Homer's Danaoi), on the ships of Judges 5, on Samson, the Danite hero whose stories look unlike those of other judges, and on Aegean-style pottery and figurines found at Tel Dan in the north.",
+        anchors:[],
+        views:[
+          { who:"Yigael Yadin", says:"Made the case best known, in an article that took its title from the verse: “And Dan, Why Did He Remain in Ships?” (1968 or 1969; the year is given both ways). Michael Astour had argued for the link in Hellenosemitica (1965). Their own words are still to quote; whether W. F. Albright held it earlier is still to check.", status:"to quote" },
+          { who:"David Ilan", says:"Excavator of Tel Dan: “Archaeological evidence from Tel Dan suggests that Dan began as a foreign group that was only later incorporated into Israel.” He notes that many have doubted the link, “But more have bought into the thesis of late.” (TheTorah.com, 2026.)", status:"theory" },
+          { who:"Lawrence Stager; Mark Bartusch; Gregory Mobley; Richard Nelson", says:"Named by Ilan among the scholars who have doubted the connection of Dan with the Denyen, Danuna and Danaoi (Stager 1998, Bartusch 2003, Mobley 2006, Nelson 2014). Their own words are still to quote.", status:"to quote" }
+        ] } },
+    names:{
+      own:{ status:"none", text:"Nothing of their own survives." },
+      others:[
+        { n:"Denyen", orig:"(Egyptian dnyn)", by:"Egypt (Ramesses III, Medinet Habu)", status:"anchor", see:"the Medinet Habu anchor on the Philistines' card, where the translators write “Denye(n)”" },
+        { n:"Dan", orig:"דָּן", by:"the Bible, for an Israelite tribe; the link is the theory", status:"bible" }
+      ] },
+    where:{ status:"theory", text:"If the theory holds: first the coast around Jaffa, where the Bible puts Dan's allotment, then Laish/Dan at the foot of Hermon. Both are where the Bible places the tribe of Dan; neither is evidence by itself that Denyen lived there." },
+    population:[
+      { y:-1150, label:"Any year", value:"No numbers", status:"none", how:"Nothing to count. Judges 18 gives six hundred armed men for the Danite migration; a number in a story.", source:"" }
+    ],
+    ending:{ status:"theory", text:"On the theory, they did not end: they became one of the tribes of Israel, and share the Israelites' later history.", anchors:[], views:[] }
+  },
+  events:[
+    { y:-1175, label:"Ramesses III names the Denyen", kind:"event", status:"anchor", text:"Medinet Habu, year 8; quoted on the Philistines' card." }
+  ],
+  places:[
+    { label:"In the Bible", y:-1100, status:"bible", style:"bible", note:"Where the Bible places the tribe of Dan: first the coastal plain by Jaffa (Joshua 19:40–46), then Laish/Dan in the north (Judges 18). Biblical placements, not evidence of Denyen settlement.",
+      areas:[[[34.72,32.12],[34.95,32.1],[35.0,31.85],[34.85,31.75],[34.68,31.9]]], faintAreas:[0],
+      towns:[["Jaffa",[34.752,32.053]],["Zorah",[34.985,31.777]],["Laish / Dan",[35.652,33.249]]] }
+  ],
+  related:[{href:"#philistines", t:"Philistines"},{href:"#sherden", t:"Sherden"},{href:"#israelites", t:"Israelites"},{href:"../merged/#dan", t:"Dan on the map"}],
+  todo:["Yadin (1968/69) and Astour (1965) in their own words; whether Albright or C. H. Gordon proposed it earlier.","The critics in their own words: Stager (1998), Bartusch (2003), Mobley (2006), Nelson (2014); Niemann (1985).","The Danuna of Cilicia (the Karatepe and Çineköy inscriptions) and the Amarna letters.","The Tel Dan finds, from the excavation reports.","Tel Qasile and the Yarkon mouth in Iron Age I."] },
 
 /* ======================================================================= */
 { id:"edomites", name:"Edomites → Idumeans", era:"Ancient", color:"#a8743f",

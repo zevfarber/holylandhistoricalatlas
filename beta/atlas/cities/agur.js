@@ -1,13 +1,13 @@
 // Agur / ʿAjjur: moshav in the Judean foothills (Elah valley area) founded 1950 on the lands of the Arab village of
-// ʿAjjur, emptied in October 1948 (own removal stop, bare frame until every side is anchored). Zev asked, 25 Dec 2026,
-// and noticed old stone houses near the moshav (likely ʿAjjur's remains: to anchor).
+// ʿAjjur, 1948 (own removal stop, bare frame until every side is anchored). Zev asked, 25 Dec 2026,
+// and noticed old stone houses near the moshav (possibly ʿAjjur's remains: tentative, to anchor).
 // Started 26 Dec 2026 (first lean pass, city pipeline). PERIOD_ANCHORS all null. No quotes from memory.
 (function(){
 
 const STOPS = [
-  {name:"Village of ʿAjjur", from:1500, to:1948, ruler:"The Ottoman Empire, then the British Mandate", tint:"#c9d4b0", note:"A large Muslim village in the foothills, with its lands and hamlets spread over the hills around (to anchor). 3,730 people are counted in 1945, with the hamlet of Khirbat ʿAmmuriya."},
-  {name:"October 1948", from:1948, to:1949, exact:true, event:true, ruler:"War; Israel", tint:"#d6c2a0", note:"In October 1948 Israeli forces take the area, and the people of ʿAjjur leave or are driven out (to anchor). How it happened is told differently; each side's account is being gathered, and nothing more is shown until every side is anchored."},
-  {name:"Moshav Agur", from:1950, to:2026, exactFrom:true, ruler:"Israel", tint:"#b4c6e0", note:"Agur is founded in 1950 on ʿAjjur's lands; its first settlers, from Yemen, leave in the early 1950s and Jews from Kurdistan settle in their place (to anchor). A few stone houses of the old village still stand (to anchor). Popular culture and memory, on every side (to anchor)."}
+  {name:"Village of ʿAjjur", from:1500, to:1948, ruler:"The Ottoman Empire, then the British Mandate", tint:"#c9d4b0", note:"A village in the foothills, with its lands spread over the hills around (to anchor). In 1882 the British surveyors saw ‘a small village with olives’; the 1945 Village Statistics record 3,730 people for ʿAjjur, including Khirbat ʿAmmuriya."},
+  {name:"October 1948", from:1948, to:1949, exact:true, event:true, ruler:"War; Israel", tint:"#d6c2a0", note:"In 1948 the people of ʿAjjur leave their village; the historians' accounts date this to July and October 1948 (to anchor). How it happened is told differently; each side's account is being gathered, and nothing more is shown until every side is anchored."},
+  {name:"Moshav Agur", from:1950, to:2026, exactFrom:true, ruler:"Israel", tint:"#b4c6e0", note:"The moshav Agur is founded in 1950 near the site of ʿAjjur; the story of its first settlers is still being researched. Walid Khalidi's survey (1992) recorded a few houses of the old village still standing (to anchor). Popular culture and memory, on every side (to anchor)."}
 ];
 
 function perPeriod(from, to, f){
@@ -22,7 +22,7 @@ function perPeriod(from, to, f){
 
 const PERIOD_ANCHORS = STOPS.map(() => null);
 
-PERIOD_ANCHORS[0] = {"site": "village", "status": "draft", shows:"The figures of 1945 give ʿAjjur 3,730 people. Some seventy years earlier the British surveyors had seen a small village with olives.", "claim": "In 1945 ʿAjjur, with the hamlet of Khirbat ʿAmmuriya, has 3,730 people and more than 58,000 dunams of land.", "quote": "3,730  3,730  44,771  13,303  58,074", "where": "Government of Palestine, Village Statistics 1945, Hebron Sub-District, Table I, p. 50 of the facsimile edited by Sami Hadawi (1970) (row for ʿAjjur, which ‘includes’ Khirbat ʿAmmuriya; columns: Arabs, total population, Arab-owned land, public land, total dunams).", "also": [{"claim": "The Survey of Western Palestine, 1882.", "quote": "A small village with olives. It is supplied by cisterns.", "where": "C. R. Conder and H. H. Kitchener, The Survey of Western Palestine, Memoirs, vol. II (London, 1882), p. 414, ‘ʿAjjur (J u)’ (archive.org, surveyofwesternp02conduoft)."}]};
+PERIOD_ANCHORS[0] = {"site": "village", "status": "draft", shows:"The 1945 Village Statistics record 3,730 people for ʿAjjur, including Khirbat ʿAmmuriya. Some seventy years earlier the British surveyors had seen a small village with olives.", "claim": "The 1945 Village Statistics record ʿAjjur, including Khirbat ʿAmmuriya, with 3,730 people and more than 58,000 dunams of land.", "quote": "3,730  3,730  44,771  13,303  58,074", "where": "Government of Palestine, Village Statistics 1945, Hebron Sub-District, Table I, p. 50 of the facsimile edited by Sami Hadawi (1970) (row ‘ʻAjjûr (includes Khirbat ʻAmmûriya)’; columns as printed: population Arabs, total; land in dunums Arabs, public, total; the Jewish columns are blank).", "also": [{"claim": "The Survey of Western Palestine, 1882.", "quote": "A small village with olives. It is supplied by cisterns.", "where": "C. R. Conder and H. H. Kitchener, The Survey of Western Palestine, Memoirs, vol. II (London, 1882), p. 414, ‘’Ajjûr (J u)’ (archive.org, surveyofwesternp02conduoft)."}]};
 const SITES = [
   {id:"village", at:[34.9200, 31.6860], side:"right", phases:[
     ...perPeriod(1500, 1948, {name:"ʿAjjūr", state:"active", blurb:"The village. Position approximate.", known:"consensus", basis:"Ottoman and Mandate records (to cite)."}),

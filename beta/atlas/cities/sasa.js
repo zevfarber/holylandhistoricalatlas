@@ -5,7 +5,7 @@
 
 const STOPS = [
   {name:"Village", from:1500, to:1917, ruler:"The Mamluks, then the Ottoman Empire", tint:"#cdb8a2", note:"A Muslim village high in Upper Galilee, near Jabal al-Jarmaq (Mount Meron), in the district of Safad (Ottoman register and 19th-century travellers, to anchor)."},
-  {name:"British", from:1917, to:1948, exactTo:true, ruler:"British military rule, then the British Mandate (Safad district)", tint:"#d8b4b4", note:"A village of the Safad district on the road from Safad to the Lebanese border (figures to anchor)."},
+  {name:"British", from:1917, to:1948, exactTo:true, ruler:"British military rule, then the British Mandate (Safad district)", tint:"#d8b4b4", note:"A village of the Safad district on the road from Safad to the Lebanese border: about 1,130 people in 1945 (Village Statistics)."},
   {name:"1948", from:1948, to:1949, exact:true, ruler:"War, at the end of the British Mandate, then the State of Israel", tint:"#d6c2a0", note:"Two events: a Palmach raid on the village in February 1948, and its capture in Operation Hiram at the end of October 1948, after which its people are no longer there. Accounts of both differ; nothing more is shown until each side is anchored in its own words."},
   {name:"Kibbutz Sasa", from:1949, to:2026, ruler:"Israel", tint:"#b4c6e0", note:"Kibbutz Sasa is founded on the village's land in 1949 (to anchor). Popular culture and memory (to anchor)."}
 ];
@@ -22,9 +22,10 @@ function perPeriod(from, to, f){
 
 const PERIOD_ANCHORS = STOPS.map(() => null);
 
+PERIOD_ANCHORS[1] = {"site": "village", "status": "draft", "claim": "In 1945 Saʿsaʿ has about 1,130 Arab inhabitants and 14,796 dunams of land.", shows:"The Mandate government's own village survey of 1945, compiled by its Department of Statistics: rounded estimates of people and land, village by village.", "quote": "Sa'sa'  1,130  1,130  12,822  1,974  14,796", "where": "Government of Palestine, Village Statistics 1945, Safad Sub-District, Table I (population: Arabs, total; land in dunams: Arab, public, total), as reprinted in S. Hadawi, Village Statistics 1945 (PLO Research Center, 1970), p. 71."};
 const SITES = [
   {id:"village", at:[35.3950, 33.0269], side:"left", phases:[
-    ...perPeriod(1500, 1948, {name:"Saʿsaʿ", state:"active", blurb:"The village. Position approximate, at Kibbutz Sasa (OpenStreetMap relation 21252010).", known:"consensus", basis:"Ottoman and Mandate records (to cite)."}),
+    ...perPeriod(1500, 1948, {name:"Saʿsaʿ", state:"active", blurb:"The village. Position approximate, at Kibbutz Sasa (OpenStreetMap relation 21252010).", known:"consensus", basis:"Village Statistics 1945 (Mandate records)."}),
     ...perPeriod(1948, 1949, {name:"Saʿsaʿ", state:"active", blurb:"The village in 1948. Position approximate.", known:"consensus", basis:"To anchor."}),
     ...perPeriod(1949, 2027, {name:"Kibbutz Sasa", state:"active", blurb:"Kibbutz founded 1949 on the village's land. Position: OpenStreetMap relation 21252010.", known:"general", basis:"General knowledge."})
   ]}
