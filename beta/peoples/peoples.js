@@ -1340,6 +1340,38 @@ window.PEOPLES = [
   todo:["A research brief on the Druze is out; its report will be applied here.","When Druze first lived in the Galilee: the earliest dated record.","A Druze text for the community's own names.","The Upper Galilee villages, by date, from the Ottoman and British lists.","Whole-country figures: 1922, 1931, today.","How states have counted the Druze (as Arabs or apart), and what Druze have said about it, each in their own words.","1948: the Druze villages' own accounts."] },
 
 /* ======================================================================= */
+{ id:"ghassanids", name:"Ghassanid Arabs", short:"Ghassanids", era:"c. 500 → 636", color:"#a8804a",
+  lede:"Christian Arab tribes allied with the Byzantine empire, led in the 6th century by the house of Jafna, of the tribe of Ghassān. From camps on the Golan and the Hauran their chiefs guarded the desert edge of the provinces of Arabia and Palestine. A first frame from one contemporary, Procopius of Caesarea.",
+  domain:[400, 800],
+  presence:[[490,0],[530,0.7],[580,0.7],[636,0.4],[700,0.05],[750,0]],
+  phases:[{from:529, to:636, label:"Allies of Byzantium on the desert edge"}],
+  ending:{ type:"merged", label:"After 636 some went north with the Byzantines, others stayed under the caliphs; still to anchor" },
+  q:{
+    came:{ status:"anchor", text:"Arabic tradition brings Ghassān north from Yemen; that is a later account and is not used here. What a contemporary records is the moment the emperor Justinian raised their chief al-Ḥārith son of Jabala (Arethas son of Gabalas) over the other allied tribes, about 529.",
+      anchors:[
+        { orig:"“For this reason the Emperor Justinian put in command of as many clans as possible Arethas, the son of Gabalas, who ruled over the Saracens of Arabia, and bestowed upon him the dignity of king, a thing which among the Romans had never before been done.”", trans:"", where:"Procopius, History of the Wars 1.17.47, written about 550; translation H. B. Dewing (Loeb, 1914)", check:"the Greek is not quoted here; “Arabia” is the Roman province, east of the Jordan" }
+      ] },
+    names:{
+      own:{ status:"to quote", text:"Ghassān; their ruling house, the sons of Jafna. Greek and Arabic inscriptions set up by their chiefs survive (among them al-Ḥārith's and his son al-Mundhir's); none has been read from an edition yet." },
+      others:[
+        { n:"Saracens of Arabia; phylarchs", orig:"", by:"Procopius, a Greek writer of Caesarea, c. 550", status:"anchor", see:"the anchor under “When did they come?”" },
+        { n:"Ghassanids", orig:"", by:"modern scholars", status:"general" }
+      ] },
+    where:{ status:"consensus", text:"The Golan and the Hauran, with a chief camp at al-Jābiya; their reach ran along the desert edge from the Euphrates to the Negev and Sinai, where other allied chiefs also served. Drawn where their own centre lay, not where they patrolled." },
+    population:[{ y:550, label:"Any year", value:"No numbers", status:"none", how:"None found.", source:"" }],
+    ending:{ status:"thin", text:"Ghassanids fought on the Byzantine side at the Yarmūk in 636. Arabic accounts written later tell of their last chief leaving for Byzantine lands and of others who stayed and joined the new order. Still to quote, each as what its writer believed.", anchors:[], views:[] }
+  },
+  events:[
+    { y:529, label:"Justinian raises al-Ḥārith over the allied tribes", kind:"event", status:"anchor", text:"Procopius, Wars 1.17.47. The year is the usual scholarly dating." },
+    { y:636, label:"The Yarmūk", kind:"event", map:"junds", status:"consensus", text:"The Byzantine defeat ends the alliance." }
+  ],
+  places:[
+    { label:"c. 550", y:550, status:"consensus", note:"Their own centre, on the Golan and the Hauran. Approximate.", areas:[[[35.7,33.25],[36.1,33.35],[36.55,33.1],[36.65,32.65],[36.3,32.45],[35.85,32.6],[35.68,32.9]]], towns:[["al-Jābiya",[35.99,32.93]],["Bostra",[36.48,32.52]]] }
+  ],
+  related:[{href:"#arabs", t:"Arabs"},{href:"#arab-tribes", t:"Arab tribes of the conquest"},{href:"#nabataeans", t:"Nabataeans"}],
+  todo:["Their own inscriptions, from editions.","Procopius' Greek.","Other allied tribes in Palestine itself (Third Palestine, the Negev, Sinai).","After 636: al-Balādhurī and others, as later accounts.","Scholars: I. Shahîd's volumes; G. Fisher."] },
+
+/* ======================================================================= */
 { id:"persians", name:"Persians of the coast towns", short:"Persians", era:"600s → 900s", color:"#8f6f4a",
   lede:"Persians whom the caliph Muʿāwiya moved to the towns of the coast in the 7th century, to hold them against the Byzantine fleet. A geographer writing about 891 still finds them there: at Tripoli, Byblos, Sidon and Beirut, and inland at Baalbek. All of these lie at the northern edge of this atlas, in today's Lebanon; for the coast further south no source has been gathered yet.",
   domain:[500, 1200],
@@ -1470,7 +1502,7 @@ window.PEOPLES = [
   todo:["Each church as its own line, with its own account of itself: Greek Orthodox (and the long dispute between Greek clergy and Arab laity), Melkites, Latins, Maronites, Anglicans and Lutherans.","Census rows by church, 1922 and 1931, and today's figures.","Russian Orthodox, Templers apart, and other foreign communities.","Conversion to Islam over the centuries: what the sources can and cannot show.","Emigration since 1948, with sources."] },
 
 /* ======================================================================= */
-{ id:"franks", name:"Franks (Latins)", era:"1099 → 1291", color:"#8b3a3a",
+{ id:"franks", name:"Franks (Latins)", era:"1099 → 1291", color:"#8b3a3a", splits:[{id:"italians",y:1104}], splitNote:"The Venetians, Genoese and Pisans kept quarters of their own inside the Frankish ports, under their own judges.",
   lede:"Western Christians who came with the First Crusade and after it, and their children born here. They spoke French and Italian dialects, prayed in Latin, and ruled the Kingdom of Jerusalem. They were always a minority in it: most of the kingdom's people were local Muslims and Eastern Christians, with small Jewish and Samaritan communities. They lived mostly in the towns and castles, and left in two great departures, 1187 and 1291.",
   domain:[1050, 1350],
   presence:[[1099,0],[1110,0.5],[1150,0.85],[1186,1],[1188,0.25],[1195,0.45],[1240,0.55],[1265,0.4],[1290,0.3],[1291,0.02],[1300,0]],
@@ -1521,6 +1553,79 @@ window.PEOPLES = [
   ],
   related:[{href:"../merged/#crusader", t:"The kingdom on the map"},{href:"../merged/#akko", t:"Akko on the map"},{href:"../merged/#belvoir", t:"Belvoir castle"},{href:"../merged/#atlit", t:"ʿAtlit"}],
   todo:["Modern estimates of how many Franks lived in the kingdom, each with its author.","Frankish villages in the countryside: the charters, and the scholars who argue for wider rural settlement against those who see the Franks as town-dwellers; each side in its own words.","A settler's own account of coming.","Franks who stayed after 1291, and what became of them.","The Italian merchant quarters (Genoa, Venice, Pisa) get a line of their own.","The Latin (Roman Catholic) church in the land after 1291 belongs with the Christian churches, not here."] },
+
+/* ======================================================================= */
+{ id:"italians", name:"Italian merchant quarters", short:"Italian merchants", era:"1100 → 1291", color:"#4f7f8a",
+  lede:"Venetians, Genoese and Pisans. Their fleets helped the Crusaders take the coast towns, and in return each city was granted its own quarter in them: a street, a church, a bakehouse, a bath, its own weights and its own judges. The quarters of Akko and Tyre lasted until the kingdom fell in 1291.",
+  domain:[1000, 1400],
+  presence:[[1100,0],[1110,0.4],[1124,0.7],[1187,0.6],[1191,0.75],[1290,0.75],[1291,0]],
+  phases:[{from:1104, to:1291, label:"Quarters in the ports"}],
+  ending:{ type:"left", label:"Fled or were killed when Akko fell, 1291" },
+  from:{ id:"franks", y:1104, within:true },
+  q:{
+    came:{ status:"anchor", text:"By treaty, port by port, as each was taken with the help of an Italian fleet. The fullest is the Venetians' treaty of 1123, made before the siege of Tyre and copied by William of Tyre into his history.",
+      anchors:[
+        { orig:"In omnibus scilicet supradicti regis, ejusque successorum sub dominio, atque omnium suorum baronum civitatibus, ipsi Venetici ecclesiam et integram rugam, unamque plateam sive balneum, nec non et furnum habeant, jure haereditario in perpetuum possidenda, ab omni exactione libera, sicut sunt regis propria.", trans:"“In every city under the rule of the said king and his successors, and of all his barons, the Venetians shall have a church and a whole street, and a square or a bath, and also an oven, to hold by hereditary right for ever, free of every exaction, as the king's own property is.”", where:"The treaty of 1123 (the “Pactum Warmundi”), in William of Tyre, Historia 12.25 (written c. 1170–1184)", check:"Latin from the older printed text online (The Latin Library); translation ours; to compare with Huygens' edition and with the copy in Tafel and Thomas" },
+        { orig:"Denique duarum civitatum Tyri et Ascalonis tertiam partem, cum suis pertinentiis …", trans:"“Lastly, a third part of the two cities of Tyre and Ascalon, with what belongs to them …” The Venetians are promised a third of whichever city is taken; Tyre fell in 1124.", where:"the same treaty, William of Tyre 12.25" }
+      ] },
+    names:{
+      own:{ status:"anchor", text:"By their cities. The treaty speaks of “the nation of the Venetians”.",
+        anchors:[{ orig:"genti Veneticorum", trans:"“to the nation (gens) of the Venetians”", where:"the treaty of 1123, William of Tyre 12.25" }] },
+      others:[
+        { n:"Venetici, Januenses, Pisani", orig:"", by:"Latin writers of the kingdom", status:"general" },
+        { n:"communes", orig:"", by:"modern historians", status:"general" }
+      ] },
+    where:{ status:"anchor", text:"Akko above all, where the Venetian, Genoese and Pisan quarters stood side by side by the harbour; Tyre, where the Venetians held a third of the city; smaller holdings in other ports.",
+      anchors:[
+        { orig:"Praeterea super cujus gentis burgenses in vico et domibus Veneticorum habitantes, eamdem justitiam et consuetudines quas rex super suos, Venetici habeant.", trans:"“Moreover, over the burgesses of whatever nation who live in the quarter and houses of the Venetians, the Venetians shall have the same justice and customs as the king has over his own.”", where:"the treaty of 1123, William of Tyre 12.25" }
+      ] },
+    population:[{ y:1250, label:"Any year", value:"Nothing gathered yet", status:"none", how:"The Venetian survey of their Tyre and Akko holdings by Marsilio Zorzi (1240s) lists houses and villages; still to read.", source:"" }],
+    ending:{ status:"consensus", text:"The quarters ended with the kingdom. When the Mamluk sultan took Akko in May 1291 the Latin population fled by sea or was killed or enslaved, and Tyre was abandoned days later. The main map tells it with its sources. Before that, the cities fought each other in Akko's streets (the “War of Saint Sabas”, 1256–1258), after which the Genoese left Akko for Tyre: still to anchor.", anchors:[], views:[] }
+  },
+  events:[
+    { y:1104, label:"Akko taken with a Genoese fleet", kind:"arrive", map:"akko", status:"consensus", text:"The Genoese receive their quarter." },
+    { y:1123, label:"The Venetians' treaty", kind:"event", status:"anchor", text:"A street, a church, a bath and an oven in every city; a third of Tyre." },
+    { y:1124, label:"Tyre falls; the Venetians take their third", kind:"arrive", map:"tyre", status:"consensus", text:"" },
+    { y:1257, label:"War between the quarters in Akko", kind:"event", map:"akko", status:"consensus", text:"Venice and Pisa against Genoa; the Genoese leave for Tyre. To anchor." },
+    { y:1291, label:"Akko falls", kind:"removal", map:"dep1291", status:"anchor", text:"The Latins flee by sea or are killed; told on the main map." }
+  ],
+  places:[
+    { label:"c. 1250", y:1250, status:"consensus", note:"The two ports where the quarters were largest.", areas:[], towns:[["Akko (Acre)",[35.07,32.922]],["Tyre",[35.196,33.271]]] }
+  ],
+  related:[{href:"#franks", t:"Franks"},{href:"../merged/#akko", t:"Akko on the map"},{href:"../merged/#tyre", t:"Tyre on the map"}],
+  todo:["The Genoese and Pisan grants, from the charters.","Marsilio Zorzi's survey (1240s).","The War of Saint Sabas, from the chroniclers on each side.","How many lived in the quarters, and how many were merchants passing through.","Compare the Latin with Huygens' edition."] },
+
+/* ======================================================================= */
+{ id:"kurds", name:"Kurds", era:"1187 → today", color:"#8a7a3f",
+  lede:"Kurdish soldiers and their families came with Saladin, himself of a Kurdish family, and with the Ayyubid princes who followed him. Quarters named for the Kurds are known in Hebron, Gaza and other towns, and families in several towns still tell of Kurdish descent. They have long been Arabic-speaking and part of the Arab population. A thin first frame.",
+  domain:[1100, 2030],
+  presence:[[1187,0],[1200,0.45],[1300,0.35],[1550,0.12],[1900,0.06],[2026,0.05]],
+  phases:[{from:1187, to:1260, label:"Ayyubid soldiers and settlers"},{from:1260, to:2026, label:"Families and quarters in the towns"}],
+  ending:{ type:"merged", label:"Merged into the Arab population; the descent is remembered" },
+  q:{
+    came:{ status:"anchor", text:"With Saladin's conquest of 1187 and under his dynasty, which ruled until 1260. Later arrivals under the Mamluks and Ottomans are reported and still to anchor.",
+      anchors:[
+        { orig:"“Saladin, who was the grandson of a Kurd named Shadi ibn Merwan and nephew of Nur al-Din's general Shirkuh, soon made himself master of Egypt”", trans:"", where:"H. C. Luke and E. Keith-Roach, The Handbook of Palestine (1922), p. 17", check:"a modern summary, used for the dynasty's Kurdish origin only; the medieval Arabic writers are still to quote" }
+      ] },
+    names:{
+      own:{ status:"none", text:"Nothing of their own gathered yet." },
+      others:[
+        { n:"al-Akrād", orig:"الأكراد", by:"Arabic; the name of the quarters, Ḥārat al-Akrād", status:"general" }
+      ] },
+    where:{ status:"thin", text:"Quarters called “of the Kurds” are reported in Hebron and Gaza, and Kurdish families in Jerusalem, Safed and Nablus. B. Lewis and A. Cohen, studying the Ottoman tax registers of the 1500s, are reported to have found the quarter names still in use but no sign that the quarters were still Kurdish (Population and Revenue in the Towns of Palestine in the Sixteenth Century, 1978, pp. 34–36). Their pages have not been read here; the report is second-hand." },
+    population:[
+      { y:1922, label:"1922", value:"10 Kurdish speakers reported", status:"thin", how:"From the British census of 1922, by language. Reported second-hand; the census table is still to check.", source:"" }
+    ],
+    ending:{ status:"general", text:"No expulsion and no date: soldiers' families became townspeople, and within some generations Arabic-speaking townspeople like their neighbours. What remains is family memory and the names of quarters.", anchors:[], views:[] }
+  },
+  events:[
+    { y:1187, label:"Saladin's conquest", kind:"arrive", map:"jerusalem", status:"consensus", text:"Kurdish commanders and troops are a large part of his army." }
+  ],
+  places:[
+    { label:"c. 1250", y:1250, status:"thin", note:"Towns where Kurdish quarters or families are reported. Second-hand, still to anchor.", areas:[], towns:[["Hebron",[35.1,31.53]],["Gaza",[34.46,31.5]],["Jerusalem",[35.235,31.778]],["Safed",[35.496,32.966]],["Nablus",[35.26,32.22]]] }
+  ],
+  related:[{href:"#arabs", t:"Arabs"},{href:"#mamluks", t:"Mamluks"},{href:"../merged/#hebron", t:"Hebron on the map"}],
+  todo:["Mujīr al-Dīn (1495) on the quarters of Jerusalem and Hebron, from his Arabic.","Lewis and Cohen 1978, pp. 34–36, read at source.","The 1922 census language table.","Families' own accounts of their descent.","Kurdish Jews are a different matter and belong with the Jewish communities."] },
 
 /* ======================================================================= */
 { id:"mamluks", name:"Mamluks", era:"1260 → 1516", color:"#2f6b4f",
@@ -1874,6 +1979,41 @@ window.PEOPLES = [
   ],
   related:[{href:"../merged/#caesarea", t:"Caesarea on the map"},{href:"#arabs", t:"Arabs"},{href:"#bosnians", t:"Bosnians (their neighbours at Caesarea)"}],
   todo:["Read Khawalde and Rabinowitz (2002) in full, for what it says on rank, “race” and colour.","Read Bar Cohen (2001), p. 74, and Grossman (2004), p. 159: what evidence the freed-slave origin rests on.","Sasson, Marom and Kharanbeh (2025) on the Marsh Arabs.","The Survey's wording (Memoirs II, p. 35), from the volume.","The draining of Kabara: the colonization association's records and the villagers' account, side by side.","1948: Benvenisti's page, the villagers' testimony, and the land of Maʿagan Michael.","Whether the Ghawarna of the coast, the Hula and the Jordan valley are one people or one name.","Residents' own words on how they are treated by other Arabs and by the state.","Sickle-cell trait: any screening figures for Jisr az-Zarqa (the northern Israel prenatal screening programme, IMAJ 2009, gives no village figures); malaria in the Kabara marshes from the colonization association's and the Mandate health records."] },
+
+/* ======================================================================= */
+{ id:"dom", name:"Dom", era:"Ottoman period → today", color:"#9a5f7a",
+  lede:"A small community of Jerusalem's Old City, by the Lions' Gate, with relatives in other towns and across the Jordan. Their language, Domari, is an Indian language, a distant relative of Romani; only the old still speak it, and the community's daily language is Arabic. Neighbours have called them Nawar, a name many of them reject.",
+  domain:[1500, 2030],
+  presence:[[1700,0],[1800,0.2],[1900,0.25],[1966,0.25],[1968,0.15],[2026,0.15]],
+  phases:[{from:1800, to:2026, label:"Jerusalem and other towns"}],
+  ending:{ type:"here", label:"Still here" },
+  q:{
+    came:{ status:"thin", text:"Not known. The language shows a long road from India through the Middle East; European travellers describe “Gypsies” in the land from the 1700s and 1800s. When this community settled in Jerusalem is not recorded in anything read here." },
+    names:{
+      own:{ status:"consensus", text:"Dom (plural Dome); the language, Domari. So the linguist Y. Matras, who recorded it in Jerusalem; a quotation in Domari is still to add." },
+      others:[
+        { n:"Nawar; Zuṭṭ", orig:"", by:"their Arabic-speaking neighbours", status:"anchor",
+          anchor:{ orig:"The Language of the Nawar or Zutt, the Nomad Smiths of Palestine", trans:"", where:"title of R. A. S. Macalister's book (Gypsy Lore Society, 1914), the first full description of the language", check:"the title only; the book itself has not been read here" } },
+        { n:"Gypsies; צוענים", orig:"", by:"English and Hebrew usage", status:"general" }
+      ] },
+    where:{ status:"anchor", text:"The Old City of Jerusalem, in the north-eastern corner inside the Lions' Gate; others elsewhere in Jerusalem and in West Bank and Gaza towns.",
+      anchors:[
+        { orig:"“The Jerusalem Dom community numbers up to around 1,200 persons, about half of whom live in the Gypsy quarter in the Old City.”", trans:"", where:"Romani Project, University of Manchester, “Domari” research page (Y. Matras's project; undated, 2000s)", check:"wording as returned by a page reader; to re-read on the page itself" }
+      ] },
+    population:[
+      { y:2005, label:"c. 2000s", value:"up to around 1,200 in Jerusalem; speakers of Domari “unlikely to exceed 200”", status:"estimate", how:"A linguist's estimate from fieldwork.", source:"Romani Project, University of Manchester, Domari page" }
+    ],
+    ending:{ status:"general", text:"They are here. Many left for Jordan in 1967, press accounts say; that is still to anchor, and it is not marked as a removal until each side's account is found. The language is passing out of use.", anchors:[], views:[] }
+  },
+  events:[
+    { y:1914, label:"Macalister describes the language", kind:"event", status:"anchor", text:"Recorded from Dom living north of Jerusalem's walls." },
+    { y:1967, label:"Many leave for Jordan", kind:"event", status:"thin", text:"Reported in the press; to anchor." }
+  ],
+  places:[
+    { label:"Today", y:2026, status:"anchor", note:"Jerusalem's Old City, inside the Lions' Gate.", areas:[], towns:[["Jerusalem (Old City)",[35.2365,31.781]]] }
+  ],
+  related:[{href:"../merged/#jerusalem", t:"Jerusalem on the map"},{href:"#africans-jerusalem", t:"Africans of Jerusalem"}],
+  todo:["Y. Matras, A Grammar of Domari (2012), introduction: history and numbers, read at source.","The community's own voice (the Domari Society of Gypsies in Jerusalem).","1967, with sources.","Dom of Gaza, Nablus and the Galilee.","Travellers' accounts of the 1700s–1800s."] },
 
 /* ======================================================================= */
 { id:"circassians", name:"Circassians", era:"Modern", color:"#3f7a6a",
@@ -2321,10 +2461,6 @@ window.PEOPLES = [
 // Peoples on Zev's list not yet worked through. Shown as rows with no band, so nothing is drawn before it is researched.
 window.PEOPLES_NEXT = [
   { name:"Christians of Byzantine times", era:"Byzantine period", hint:"Greek- and Aramaic-speaking, and the majority of the land's people in late antiquity. To research: who they were by descent and language, and what became of them after the Arab conquest." },
-  { name:"Ghassanid Arabs", era:"Byzantine period", hint:"Christian Arab allies of Byzantium on the desert edge. To research." },
-  { name:"Italian merchant colonies", era:"Crusader period", hint:"Venetians, Genoese and Pisans with their own quarters in Akko and Tyre." },
-  { name:"Kurds", era:"Ayyubid period on", hint:"Came with Saladin's armies; later families and quarters in the towns. To research." },
-  { name:"Dom", era:"Ottoman → today", hint:"The Domari-speaking community of Jerusalem and other towns. To research." },
   { name:"Jews from the former Soviet Union", era:"1970s → today", hint:"The large immigration of the 1970s and after 1989, including family members who are not Jewish by religious law. Numbers and how people name themselves to research." },
 ];
 
