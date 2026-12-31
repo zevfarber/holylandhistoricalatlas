@@ -8275,13 +8275,13 @@ window.BORDERS = { eras:[
             where:"Amos Kenan, report of 10 June 1967, p. 1 (published by the Akevot Institute) (AI translation (Grok))" },
           { orig:"After the occupation of the city by the Israel forces, the remaining population was advised by the Israel Military Commander to leave.",
             trans:"Qalqilya's mayor, to the UN mission: about a quarter had stayed; after three weeks the people were let back; of some 2,000 dwellings about 850 had been demolished.",
-            where:"UN S/8158, 2 October 1967, para. 54, p. 16" },
+            where:"UN S/8158, 2 October 1967, para. 54, p. 15" },
           { orig:"As part of this aggression, the inhabitants of Qalquilieh voluntarily evacuated the village before it was occupied by Israel forces - doubtless out of a sense of guilt for the prolonged shelling at which they had assisted.",
             trans:"Israel, on Qalqilya. Its military governor told the UN mission that Qalqilya “fought”, and that houses were dynamited where sniping took place or destroyed for “safety” (S/8158, para. 55).",
-            where:"Letter of Israel's Permanent Representative, 23 June 1967, UN S/8013 (A/6729), p. 1" },
+            where:"Letter of Israel's representative, Gideon Rafael, 23 June 1967, UN S/8013 (A/6729), p. 1" },
           { orig:"the Israeli authorities occupied the town of Qalquiliah, evacuated its inhabitants by force and moved them to Nablus Mosque and to the olive groves surrounding that town. Having thus removed them, they commenced to demolish all the houses in the town",
             trans:"Jordan, on Qalqilya: “No fewer than 12,000 people of the above-mentioned town are now living in the open air.”",
-            where:"Letter of Jordan's Permanent Representative, 21 June 1967, UN S/8004 (A/6725), p. 1" }
+            where:"Letter of Jordan's Permanent Representative, Muhammad H. El-Farra, 21 June 1967, UN S/8004 (A/6725), p. 1, opening “As of 7 June 1967”" }
         ] },
       at:[
         { ll:[34.99,31.84],
