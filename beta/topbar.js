@@ -12,10 +12,11 @@
     ["geography", "Geography", "../geography/"],
     ["names", "Names", "../names/"],
     ["peoples", "Peoples", "../peoples/"],
-    ["terms", "Terms", "../terms/"]
+    ["terms", "Terms", "../terms/"],
+    ["topics", "Topics", "../topics/"]
   ];
   // "all" = the page calls T() itself; "auto" = i18n.js translates whatever text appears on it; "labels" = the map.
-  const TRANSLATED = {terms: "all", map: "labels", cities: "auto", geography: "auto", names: "auto", peoples: "auto"}, I18N_V = 31;
+  const TRANSLATED = {terms: "all", map: "labels", cities: "auto", geography: "auto", names: "auto", peoples: "auto"}, I18N_V = 36;
   const LANGS = [["en", "EN", "English"], ["he", "עב", "עברית"], ["ar", "عر", "العربية"]];
   const me = document.currentScript, page = me.dataset.page;
   const url = new URL(location.href), asked = url.searchParams.get("lang"), known = l => LANGS.some(x => x[0] === l);
@@ -60,11 +61,11 @@
 .i18n-strip a{color:#2e4a7a}
 @media (max-width:1100px){ .topbar .tb-more{display:none} }
 @media (max-width:930px){ .topbar{gap:14px} .topbar nav a{padding:0 9px} }
-@media (max-width:760px){
+@media (max-width:1040px){
   .topbar{flex-wrap:wrap;gap:0;padding:10px 12px 0}
   .topbar .tb-brand{font-size:17px}
   .topbar nav{order:3;width:100%;height:44px;margin-top:4px;gap:0;justify-content:space-between}
-  .topbar nav a{padding:0 clamp(3px,1.8vw,12px);font-size:clamp(13.5px,3.9vw,15px)}
+  .topbar nav a{padding:0 clamp(2px,1vw,12px);font-size:clamp(12px,3.45vw,15px)}
   .topbar .tb-lang a{min-width:26px;padding:5px 3px}
   .topbar .tb-beta{font-size:13px;margin-inline-start:8px;padding:6px 11px}
   .topbar .tb-note{left:12px;right:12px;width:auto;max-height:none}

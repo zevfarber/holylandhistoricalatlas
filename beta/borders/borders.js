@@ -8152,7 +8152,7 @@ window.BORDERS = { eras:[
       removal:{ who:"People in the transferred villages, many of them refugees of 1948 from elsewhere",
         by:"Israel (contested: residents or refugees)",
         to:"Across the armistice line, to the Jordanian-held West Bank",
-        text:"The Mixed Armistice Commission upheld Jordan's complaint by majority vote. The words of the villagers themselves are still being researched.",
+        text:"The Mixed Armistice Commission upheld Jordan's complaint by majority vote. The historian Adel Manna estimates that 4,000–8,500 refugees were expelled from the Triangle while most original inhabitants stayed (Nakba and Survival, 2022, pp. 165–166). The words of the villagers themselves are still being researched.",
         anchors:[
           { orig:"the inhabitants of such villages shall be entitled to maintain, and shall be protected in, their full rights of residence, property and freedom",
             trans:"The armistice. It also lets those who leave take their movable property and receive “full compensation for the land which they have left”.",
