@@ -300,7 +300,7 @@ window.TERMS = [
   ],
   quotesNote:"",
   open:"Still to find: the Selbst-Emancipation page of 1890; the minutes of the first congress; al-Muqtaṭaf of 1898; Rashīd Riḍā's articles in al-Manār; the German rabbis' protest of 1897; Jabotinsky's Russian text; Palestinian historians' own pages.",
-  related:[{href:"#palestinian", t:"Palestinian"},{href:"#nakba", t:"Nakba"},{href:"#river-to-sea", t:"From the river to the sea"},{href:"../names/", t:"Names of the land"}]
+  related:[{href:"#palestinian", t:"Palestinian"},{href:"#nakba", t:"Nakba"},{href:"#river-to-sea", t:"From the river to the sea"},{href:"../names/", t:"Names of the land"}, {href:"../topics/#racism", t:"Zionism and racism"}, {href:"../topics/#colonialism", t:"Zionism and colonialism"}]
 },
 
 { id:"intifada", name:"Intifada", orig:"الانتفاضة · al-intifāḍa, “the shaking off”",
