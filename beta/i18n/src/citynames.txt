@@ -68,7 +68,7 @@ Shibli–Umm al-Ghanam, a Bedouin local council, lies on the mountain's slopes; 
 Biblical|מקראי|كتابي
 By the 10th c.|לא יאוחר מן המאה ה־10|بحلول القرن العاشر
 From the 19th c.|מן המאה ה־19|منذ القرن التاسع عشر
-Modern|מודרני|حديث
+Modern|העת החדשה|العصر الحديث
 14th c. BCE|המאה ה־14 לפנה״ס|القرن الرابع عشر ق.م
 4th c. BCE on|מן המאה ה־4 לפנה״ס ואילך|منذ القرن الرابع ق.م
 260s BCE to 7th c. CE|שנות ה־260 לפנה״ס עד המאה ה־7 לספירה|ستينيات القرن الثالث ق.م حتى القرن السابع م
@@ -527,7 +527,7 @@ Judges 1:31|שופטים א לא|القضاة 1:31
 Pliny, Natural History 5.75|פליניוס, תולדות הטבע 5.75|بليني، التاريخ الطبيعي 5.75
 Deuteronomy 3:11 (JPS 1917)|דברים ג יא (JPS 1917)|التثنية 3:11 (JPS 1917)
 Eusebius, Onomasticon, ed. Klostermann (1904), p. 16|אוסביוס, אונומסטיקון, מהד׳ Klostermann (1904), עמ׳ 16|يوسابيوس، أونوماستيكون، تحقيق Klostermann (1904)، ص 16
-Al-Muqaddasī (985), ed. de Goeje, p. 175|אל־מוקדסי (985), מהד׳ דה חוייה, עמ׳ 175|المقدسي (985)، تحقيق دي خويه، ص 175
+Al-Muqaddasī (985), ed. de Goeje, p. 175|אל־מוקדסי (985), מהד׳ de Goeje, עמ׳ 175|المقدسي (985)، تحقيق de Goeje، ص 175
 Numbers 21:1|במדבר כא א|العدد 21:1
 E. Robinson, Biblical Researches II (1841), p. 473|E. Robinson, Biblical Researches II (1841), עמ׳ 473|E. Robinson, Biblical Researches II (1841)، ص 473
 Sargon II, Display Inscription (RINAP 2 no. 7, l. 104)|Sargon II, כתובת הראווה (RINAP 2 מס׳ 7, שורה 104)|Sargon II، نقش العرض (RINAP 2 رقم 7، السطر 104)
@@ -537,7 +537,7 @@ Census of Palestine 1931 (Mills), p. 4|מפקד פלשתינה (Census of Palest
 Amarna letter EA 320 (Knudtzon 1915, p. 926)|מכתב אל־עמארנה EA 320 (Knudtzon 1915, עמ׳ 926)|رسالة تل العمارنة EA 320 (Knudtzon 1915، ص 926)
 Judges 14:19|שופטים יד יט|القضاة 14:19
 Pseudo-Scylax §104 (Müller 1855, p. 79)|פסאודו־סקילקס §104 (Müller 1855, עמ׳ 79)|سكيلاكس المنحول §104 (Müller 1855، ص 79)
-Al-Muqaddasī (985), ed. de Goeje, p. 174|אל־מוקדסי (985), מהד׳ דה חוייה, עמ׳ 174|المقدسي (985)، تحقيق دي خويه، ص 174
+Al-Muqaddasī (985), ed. de Goeje, p. 174|אל־מוקדסי (985), מהד׳ de Goeje, עמ׳ 174|المقدسي (985)، تحقيق de Goeje، ص 174
 Survey of Western Palestine, Memoirs II (1882), p. 410|״סקר פלשתינה המערבית״ (SWP), Memoirs II (1882), עמ׳ 410|مسح فلسطين الغربية (SWP)، Memoirs II (1882)، ص 410
 Genesis 21:31|בראשית כא לא|التكوين 21:31
 The Madaba mosaic map (6th century), legend no. 104|מפת הפסיפס של מידבא (המאה ה־6), כיתוב מס׳ 104|خريطة مادبا الفسيفسائية (القرن السادس)، التعليق رقم 104
@@ -545,13 +545,13 @@ al-Ṭabarī (d. 923), Taʾrīkh al-rusul wa-l-mulūk, of Abraham (OpenITI text 
 EA 141:4 (Knudtzon 1915, p. 592)|EA 141:4 (Knudtzon 1915, עמ׳ 592)|EA 141:4 (Knudtzon 1915، ص 592)
 Pseudo-Scylax §104|פסאודו־סקילקס §104|سكيلاكس المنحول §104
 Coin of Elagabalus, RPC VI 8325|מטבע של אלגבלוס, RPC VI 8325|قطعة نقد لإيلاغابالوس، RPC VI 8325
-al-Balādhurī, Futūḥ al-buldān, ed. de Goeje, p. 126|אל־בלאד׳ורי, פתוח אל־בלדאן, מהד׳ דה חוייה, עמ׳ 126|البلاذري، فتوح البلدان، تحقيق دي خويه، ص 126
+al-Balādhurī, Futūḥ al-buldān, ed. de Goeje, p. 126|אל־בלאד׳ורי, פתוח אל־בלדאן, מהד׳ de Goeje, עמ׳ 126|البلاذري، فتوح البلدان، تحقيق de Goeje، ص 126
 EA 289:20 (Knudtzon 1915, p. 874)|EA 289:20 (Knudtzon 1915, עמ׳ 874)|EA 289:20 (Knudtzon 1915، ص 874)
 Judges 1:27|שופטים א כז|القضاة 1:27
 Polybius 5.70.4, of the year 218 BCE (two words; Josephus writes Σκυθόπολις as one)|פוליביוס 5.70.4, על שנת 218 לפנה״ס (שתי מילים; יוספוס כותב Σκυθόπολις כמילה אחת)|بوليبيوس 5.70.4، عن سنة 218 ق.م (كلمتان؛ ويكتبها يوسيفوس Σκυθόπολις كلمة واحدة)
 Pliny, Natural History 5.74|פליניוס, תולדות הטבע 5.74|بليني، التاريخ الطبيعي 5.74
 The Rehov inscription, its opening words (6th–7th c.; see the Byzantine card)|כתובת רחוב, מילות הפתיחה (המאות ה־6–7; ראו את הכרטיס הביזנטי)|نقش رحوب، كلماته الأولى (القرنان 6–7؛ انظر البطاقة البيزنطية)
-al-Muqaddasī (985), ed. de Goeje, p. 162|אל־מוקדסי (985), מהד׳ דה חוייה, עמ׳ 162|المقدسي (985)، تحقيق دي خويه، ص 162
+al-Muqaddasī (985), ed. de Goeje, p. 162|אל־מוקדסי (985), מהד׳ de Goeje, עמ׳ 162|المقدسي (985)، تحقيق de Goeje، ص 162
 Amarna letter EA 290, reverse line 2 (CDLI P271092)|מכתב אל־עמארנה EA 290, צד אחורי שורה 2 (CDLI P271092)|رسالة تل العمارنة EA 290، الظهر السطر 2 (CDLI P271092)
 Bulla from the City of David, Jerusalem (announced 2012)|בולה מעיר דוד, ירושלים (פורסמה 2012)|طبعة ختم طينية من مدينة داود، القدس (أُعلن عنها 2012)
 Ruth 1:1|רות א א|راعوث 1:1
@@ -589,7 +589,7 @@ Sarcophagus of Eshmunazar II, line 19 (KAI 14)|ארון אשמנעזר השני,
 Jonah 1:3|יונה א ג|يونان 1:3
 1 Maccabees 14:5|מקבים א 14:5|المكابيين الأول 14:5
 Pliny, Natural History 5.69|פליניוס, תולדות הטבע 5.69|بليني، التاريخ الطبيعي 5.69
-al-Muqaddasī (985), ed. de Goeje, p. 174|אל־מוקדסי (985), מהד׳ דה חוייה, עמ׳ 174|المقدسي (985)، تحقيق دي خويه، ص 174
+al-Muqaddasī (985), ed. de Goeje, p. 174|אל־מוקדסי (985), מהד׳ de Goeje, עמ׳ 174|المقدسي (985)، تحقيق de Goeje، ص 174
 Joinville, Life of Saint Louis §561 (ed. de Wailly, 1874)|ז׳ואנוויל, חיי לואי הקדוש §561 (מהד׳ de Wailly, 1874)|جوانفيل، حياة القديس لويس §561 (تحقيق de Wailly، 1874)
 Amarna letter EA 289, obverse 14 (CDLI P271091)|מכתב אל־עמארנה EA 289, צד קדמי 14 (CDLI P271091)|رسالة تل العمارنة EA 289، الوجه 14 (CDLI P271091)
 Sennacherib's prism, iii 28 (RINAP 3, 22)|מנסרת סנחריב, iii 28 (RINAP 3, 22)|منشور سنحاريب، iii 28 (RINAP 3، 22)
@@ -674,7 +674,7 @@ The Israeli town's official name (general knowledge).|שמה הרשמי של ה�
 EA 53:63 ‘ti-ma-aš-gi’ and EA 197:21 ‘di-maš-ḳa’ (Knudtzon 1915, pp. 328, 726); Thutmose III's list no. 13 (Müller 1893, p. 162).|EA 53:63 ‘ti-ma-aš-gi’ ו־EA 197:21 ‘di-maš-ḳa’ (Knudtzon 1915, עמ׳ 328, 726); רשימת תחותמס השלישי מס׳ 13 (Müller 1893, עמ׳ 162).|EA 53:63 ‘ti-ma-aš-gi’ وEA 197:21 ‘di-maš-ḳa’ (Knudtzon 1915، ص 328، 726)؛ قائمة تحتمس الثالث رقم 13 (Müller 1893، ص 162).
 2 Kings 16:9 ‘דַּמֶּשֶׂק’; Genesis 14:15; the form דַּרְמֶשֶׂק Darmeśeq, 1 Chronicles 18:5.|מלכים ב טז ט ‘דַּמֶּשֶׂק’; בראשית יד טו; הצורה דַּרְמֶשֶׂק, דברי הימים א יח ה.|الملوك الثاني 16:9 ‘דַּמֶּשֶׂק’؛ التكوين 14:15؛ والصيغة דַּרְמֶשֶׂק (Darmeśeq)، أخبار الأيام الأول 18:5.
 Strabo 16.2.20 ‘ἡ Δαμασκὸς’; Acts 9:10 ‘ἐν Δαμασκῷ’.|סטרבון 16.2.20 ‘ἡ Δαμασκὸς’; מעשי השליחים 9:10 ‘ἐν Δαμασκῷ’.|سترابون 16.2.20 ‘ἡ Δαμασκὸς’؛ أعمال الرسل 9:10 ‘ἐν Δαμασκῷ’.
-al-Balādhurī, ed. de Goeje p. 121 ‘اهل دمشق’; Ibn Baṭṭūṭa I p. 187 ‘مدينة دمشق الشام’.|אל־בלאד׳ורי, מהד׳ דה חוייה עמ׳ 121 ‘اهل دمشق’; אבן בטוטה I עמ׳ 187 ‘مدينة دمشق الشام’.|البلاذري، تحقيق de Goeje ص 121 ‹اهل دمشق›؛ ابن بطوطة I ص 187 ‹مدينة دمشق الشام›.
+al-Balādhurī, ed. de Goeje p. 121 ‘اهل دمشق’; Ibn Baṭṭūṭa I p. 187 ‘مدينة دمشق الشام’.|אל־בלאד׳ורי, מהד׳ de Goeje עמ׳ 121 ‘اهل دمشق’; אבן בטוטה I עמ׳ 187 ‘مدينة دمشق الشام’.|البلاذري، تحقيق de Goeje ص 121 ‹اهل دمشق›؛ ابن بطوطة I ص 187 ‹مدينة دمشق الشام›.
 Judges 18:29; Mari texts (to cite).|שופטים יח כט; כתבי מארי (להביא מקור).|القضاة 18:29؛ نصوص ماري (المصدر لاحقًا).
 Judges 18:29 (to cite).|שופטים יח כט (להביא מקור).|القضاة 18:29 (المصدر لاحقًا).
 ‘Mound of the judge’ (to cite).|׳תל השופט׳ (להביא מקור).|المصدر لاحقًا.
