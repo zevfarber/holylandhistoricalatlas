@@ -6,7 +6,7 @@
 
 const STOPS = [
   {name:"Village", from:1500, to:1917, ruler:"The Mamluks, then the Ottoman Empire", tint:"#cdb8a2", note:"A village on the low hills east of Acre (Ottoman register and 19th-century travellers, to anchor)."},
-  {name:"British", from:1917, to:1948, ruler:"British military rule, then the British Mandate (Acre district)", tint:"#d8b4b4", note:"A village of the Acre district (figures to anchor)."},
+  {name:"British", from:1917, to:1948, ruler:"British military rule, then the British Mandate (Acre district)", tint:"#d8b4b4", note:"A village of the Acre district: 1,830 people in 1945 by the government's count."},
   {name:"1948", from:1948, to:1949, exact:true, ruler:"War; Israel", tint:"#d6c2a0", note:"In July 1948 Israeli forces take Tamra (to anchor). What happened to its people, and to the people of the nearby villages who came to it, is told differently; each side's own words are being gathered, and nothing more is shown until every side is anchored."},
   {name:"Military rule", from:1949, to:1966, exactTo:true, ruler:"Israel (military government over Arab areas until 1966)", tint:"#c9c0d8", note:"Refugees from villages around, emptied in 1948, settle in Tamra and stay (to anchor). The town lives under military government until 1966 (to anchor)."},
   {name:"Town and city", from:1966, to:2026, ruler:"Israel", tint:"#b4c6e0", note:"Tamra grows into one of the larger Arab towns of Galilee and becomes a city in 1996 (to anchor). Popular culture and memory, on every side (to anchor)."}
@@ -24,6 +24,7 @@ function perPeriod(from, to, f){
 
 const PERIOD_ANCHORS = STOPS.map(() => null);
 
+PERIOD_ANCHORS[1] = {"site": "town", "status": "draft", "claim": "In 1945 the Mandate government counts 1,830 people at Tamra, all Arabs, with 30,559 dunams of land.", shows:"The government's own village list of 1945: one line of its population and land table for the Acre sub-district.", "quote": "Tamra   1,830   1,830   30,549   10   30,559", "trans": "Tamra: population, Arabs 1,830, total 1,830; land in dunams, Arab-owned 30,549, public 10, total 30,559.", "where": "Government of Palestine, Village Statistics, 1945, as reprinted by Sami Hadawi (PLO Research Center, Beirut, 1970), Acre Sub-District, Table I, p. 41 (scan read); the original 1945 edition's page not checked here."};
 const SITES = [
   {id:"town", at:[35.1979, 32.8535], side:"left", phases:[
     ...perPeriod(1500, 1949, {name:"Ṭamra", state:"active", blurb:"The village. Position: OpenStreetMap relation 1386851 (Tamra; approximate old core).", known:"consensus", basis:"Ottoman and Mandate records (to cite)."}),
