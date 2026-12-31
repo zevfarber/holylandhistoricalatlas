@@ -95,6 +95,7 @@ h3.side{border-bottom:3px solid var(--side);padding-bottom:4px}
 @media (max-width:640px){.judge{grid-template-columns:1fr;gap:2px}.judge dd{margin-bottom:8px}}
 .hist .card{padding:9px 14px;margin:9px 0}
 .hist .card::before{border-color:var(--ink-soft)}
+@media (max-width:1000px){ nav.topics{flex-wrap:nowrap;overflow-x:auto} nav.topics a{white-space:nowrap;flex:none} }
 </style>
 </head>
 <body>
@@ -123,7 +124,7 @@ h3.side{border-bottom:3px solid var(--side);padding-bottom:4px}
 </footer>
 </div>
 
-<script src="topics.js?v=1"></script>
+<script src="topics.js?v=2"></script>
 <script>
 (function(){
   // English only for now. Once the Hebrew and Arabic texts are checked, tx becomes s => esc(T(s)), as on the key terms page.
