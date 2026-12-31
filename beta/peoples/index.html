@@ -141,6 +141,10 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
   <p><b>How to read the bands.</b> A band shows how clearly our sources show a people as a <i>distinct group</i> in the land, not how many they were. Short of an expulsion, peoples rarely end on a date: they thin out, mix and change names, so the band fades. A dotted line after a band means the <i>name</i> lived on after the people.</p>
 </div>
 
+<h2 id="spreadmap">The peoples through time, on one map</h2>
+<p style="margin:0 0 4px;max-width:860px">Press play, or drag the bar. Watch peoples grow and shrink, spread and crowd together. When a people merges into another, its dots change colour; when people are killed or driven out, their dots go out with a red ring. <b>This is a first trial.</b> Before the Ottoman registers nobody counted, so most of the early numbers are our own guess, and the map says so.</p>
+<div id="spread"></div>
+
 <details class="method" id="method">
   <summary>How we trace a people: the method (five questions)</summary>
   <div class="mgrid" id="mgrid"></div>
@@ -172,6 +176,8 @@ footer{margin-top:36px;font-size:13px;color:var(--ink-soft);border-top:1px solid
 </div>
 
 <script src="peoples.js?v=60"></script>
+<script src="spread-data.js?v=1"></script>
+<script src="spread.js?v=1"></script>
 <script>
 (function(){
 "use strict";
@@ -452,7 +458,7 @@ P.forEach(render);
   const nav = $("toc"), btn = $("tocbtn"); if (!nav) return;
   const start = p => p.presence[0][0];
   const groups = [["Ancient", p => start(p) < -340], ["Classical", p => start(p) >= -340 && start(p) < 600], ["Medieval and Ottoman", p => start(p) >= 600 && start(p) < 1860], ["Modern", p => start(p) >= 1860]];
-  let html = '<div class="th">Peoples of the land</div><a class="sec" href="#top">Top of the page</a><a class="sec" href="#timeline">All on one time line</a>';
+  let html = '<div class="th">Peoples of the land</div><a class="sec" href="#top">Top of the page</a><a class="sec" href="#spreadmap">Map through time</a><a class="sec" href="#timeline">All on one time line</a>';
   groups.forEach(([name, f]) => { const list = P.filter(f); if (!list.length) return;
     html += `<div class="tg">${name}</div>` + list.map(p => `<a href="#${esc(p.id)}" data-id="${esc(p.id)}"><i style="background:${esc(p.color)}"></i>${esc(p.name)}</a>`).join(""); });
   html += '<div class="tg">Also</div><a class="sec" href="#legendary" data-id="legendary">Legends of giants</a>';
