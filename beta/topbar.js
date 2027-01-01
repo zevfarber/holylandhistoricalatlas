@@ -16,7 +16,7 @@
     ["topics", "Topics", "../topics/"]
   ];
   // "all" = the page calls T() itself; "auto" = i18n.js translates whatever text appears on it; "labels" = the map.
-  const TRANSLATED = {terms: "all", map: "labels", cities: "auto", geography: "auto", names: "auto", peoples: "auto"}, I18N_V = 45;
+  const TRANSLATED = {terms: "all", map: "labels", cities: "auto", geography: "auto", names: "auto", peoples: "auto"}, I18N_V = 46;
   const LANGS = [["en", "EN", "English"], ["he", "עב", "עברית"], ["ar", "عر", "العربية"]];
   const me = document.currentScript, page = me.dataset.page;
   const url = new URL(location.href), asked = url.searchParams.get("lang"), known = l => LANGS.some(x => x[0] === l);
