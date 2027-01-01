@@ -1,249 +1,4 @@
 # City names: forms, dates, languages, sources, notes, "Basis" lines, stops and titles of the cities added since (24 Dec 2026)
-تل أبيب Tall Abīb|تل أبيب תל אביב|تل أبيب
-גבעת שאול Givʿat Shaʾul|גבעת שאול|גבעת שאול جبعة شاول
-تل الفول Tell el-Ful|تل الفول תל אל־פול|تل الفول
-רחב Rehob|רחב|רחב رحوب
-تل الصارم Tell es-Sarem|تل الصارم תל א־צארם|تل الصارم
-فروانة Farwāna|فروانة פרוונה|فروانة
-Ἀμμαθούς Ammathous / חַמַּת Hammath|Ἀμμαθούς Ammathous / חַמַּת|Ἀμμαθούς Ammathous / חַמַּת حمّة
-טבריא Tevarya|טבריא|טבריא طبرية
-طبرية Ṭabariyya|طبرية טבריה|طبرية
-טבריה Tveria / Tverya|טבריה|טבריה طبرية
-תמנע Timnaʿ|תמנע|תמנע تمناع
-Wadi Mene'iyeh (Arabic script to check)|Wadi Mene'iyeh (הכתיב הערבי לבדיקה)|Wadi Mene'iyeh (الكتابة العربية للتحقق)
-צֹר Ṣor|צֹר|צֹר صور
-ימית Yamit|ימית|ימית يميت
-ياميت Yamit|ياميت ימית|ياميت
-زمّارين Zammārīn|زمّارين זמארין|زمّارين
-זכרון יעקב Zikhron Yaʿakov|זכרון יעקב|זכרון יעקב زخرون يعقوب
-1 Samuel 7:1|שמואל א ז א|صموئيل الأول 7:1
-Eutychius (d. 940), Annales, ed. Cheikho (1906), p. 43|אוטיכיוס (סעיד אבן בטריק, מת 940), אנאלים, מהד׳ Cheikho (1906), עמ׳ 43|سعيد بن بطريق (أوتيخيوس، ت. 940)، التاريخ، تحقيق Cheikho (1906)، ص 43
-Survey of Western Palestine, Memoirs III (1883), p. 18|״סקר פלשתינה המערבית״ (SWP), Memoirs III (1883), עמ׳ 18|مسح فلسطين الغربية (SWP)، Memoirs III (1883)، ص 18
-Judges 1:31|שופטים א לא|القضاة 1:31
-Pliny, Natural History 5.75|פליניוס, תולדות הטבע 5.75|بليني، التاريخ الطبيعي 5.75
-Deuteronomy 3:11 (JPS 1917)|דברים ג יא (JPS 1917)|التثنية 3:11 (JPS 1917)
-Eusebius, Onomasticon, ed. Klostermann (1904), p. 16|אוסביוס, אונומסטיקון, מהד׳ Klostermann (1904), עמ׳ 16|يوسابيوس، أونوماستيكون، تحقيق Klostermann (1904)، ص 16
-Al-Muqaddasī (985), ed. de Goeje, p. 175|אל־מוקדסי (985), מהד׳ de Goeje, עמ׳ 175|المقدسي (985)، تحقيق de Goeje، ص 175
-Numbers 21:1|במדבר כא א|العدد 21:1
-E. Robinson, Biblical Researches II (1841), p. 473|E. Robinson, Biblical Researches II (1841), עמ׳ 473|E. Robinson, Biblical Researches II (1841)، ص 473
-Sargon II, Display Inscription (RINAP 2 no. 7, l. 104)|Sargon II, כתובת הראווה (RINAP 2 מס׳ 7, שורה 104)|Sargon II، نقش العرض (RINAP 2 رقم 7، السطر 104)
-1 Samuel 5:1|שמואל א ה א|صموئيل الأول 5:1
-Acts 8:40|מעשי השליחים 8:40|أعمال الرسل 8:40
-Census of Palestine 1931 (Mills), p. 4|מפקד פלשתינה (Census of Palestine) 1931 (Mills), עמ׳ 4|تعداد فلسطين (Census of Palestine) 1931 (Mills)، ص 4
-Amarna letter EA 320 (Knudtzon 1915, p. 926)|מכתב אל־עמארנה EA 320 (Knudtzon 1915, עמ׳ 926)|رسالة تل العمارنة EA 320 (Knudtzon 1915، ص 926)
-Judges 14:19|שופטים יד יט|القضاة 14:19
-Pseudo-Scylax §104 (Müller 1855, p. 79)|פסאודו־סקילקס §104 (Müller 1855, עמ׳ 79)|سكيلاكس المنحول §104 (Müller 1855، ص 79)
-Al-Muqaddasī (985), ed. de Goeje, p. 174|אל־מוקדסי (985), מהד׳ de Goeje, עמ׳ 174|المقدسي (985)، تحقيق de Goeje، ص 174
-Survey of Western Palestine, Memoirs II (1882), p. 410|״סקר פלשתינה המערבית״ (SWP), Memoirs II (1882), עמ׳ 410|مسح فلسطين الغربية (SWP)، Memoirs II (1882)، ص 410
-Genesis 21:31|בראשית כא לא|التكوين 21:31
-The Madaba mosaic map (6th century), legend no. 104|מפת הפסיפס של מידבא (המאה ה־6), כיתוב מס׳ 104|خريطة مادبا الفسيفسائية (القرن السادس)، التعليق رقم 104
-al-Ṭabarī (d. 923), Taʾrīkh al-rusul wa-l-mulūk, of Abraham (OpenITI text of a Beirut edition, vol. 1, pp. 129–130; the Leiden page still to find)|אל־טברי (מת 923), תאריח׳ א־רוסל ואל־מלוכ, על אברהם (נוסח OpenITI של מהדורה ביירותית, כרך 1, עמ׳ 129–130; עמוד מהדורת ליידן עדיין לא נמצא)|الطبري (ت. 923)، تاريخ الرسل والملوك، عن إبراهيم (نص OpenITI لطبعة بيروتية، المجلد 1، ص 129–130؛ ولم يُعثر بعد على صفحة طبعة ليدن)
-EA 141:4 (Knudtzon 1915, p. 592)|EA 141:4 (Knudtzon 1915, עמ׳ 592)|EA 141:4 (Knudtzon 1915، ص 592)
-Pseudo-Scylax §104|פסאודו־סקילקס §104|سكيلاكس المنحول §104
-Coin of Elagabalus, RPC VI 8325|מטבע של אלגבלוס, RPC VI 8325|قطعة نقد لإيلاغابالوس، RPC VI 8325
-al-Balādhurī, Futūḥ al-buldān, ed. de Goeje, p. 126|אל־בלאד׳ורי, פתוח אל־בלדאן, מהד׳ de Goeje, עמ׳ 126|البلاذري، فتوح البلدان، تحقيق de Goeje، ص 126
-EA 289:20 (Knudtzon 1915, p. 874)|EA 289:20 (Knudtzon 1915, עמ׳ 874)|EA 289:20 (Knudtzon 1915، ص 874)
-Judges 1:27|שופטים א כז|القضاة 1:27
-Polybius 5.70.4, of the year 218 BCE (two words; Josephus writes Σκυθόπολις as one)|פוליביוס 5.70.4, על שנת 218 לפנה״ס (שתי מילים; יוספוס כותב Σκυθόπολις כמילה אחת)|بوليبيوس 5.70.4، عن سنة 218 ق.م (كلمتان؛ ويكتبها يوسيفوس Σκυθόπολις كلمة واحدة)
-Pliny, Natural History 5.74|פליניוס, תולדות הטבע 5.74|بليني، التاريخ الطبيعي 5.74
-The Rehov inscription, its opening words (6th–7th c.; see the Byzantine card)|כתובת רחוב, מילות הפתיחה (המאות ה־6–7; ראו את הכרטיס הביזנטי)|نقش رحوب، كلماته الأولى (القرنان 6–7؛ انظر البطاقة البيزنطية)
-al-Muqaddasī (985), ed. de Goeje, p. 162|אל־מוקדסי (985), מהד׳ de Goeje, עמ׳ 162|المقدسي (985)، تحقيق de Goeje، ص 162
-Amarna letter EA 290, reverse line 2 (CDLI P271092)|מכתב אל־עמארנה EA 290, צד אחורי שורה 2 (CDLI P271092)|رسالة تل العمارنة EA 290، الظهر السطر 2 (CDLI P271092)
-Bulla from the City of David, Jerusalem (announced 2012)|בולה מעיר דוד, ירושלים (פורסמה 2012)|طبعة ختم طينية من مدينة داود، القدس (أُعلن عنها 2012)
-Ruth 1:1|רות א א|راعوث 1:1
-Matthew 2:1|מתי 2:1|متى 2:1
-Bordeaux Pilgrim (333 CE)|הנוסע מבורדו (333 לספירה)|حاج بوردو (333 م)
-Ibn Baṭṭūṭa (1326)|אבן בטוטה (1326)|ابن بطوطة (1326)
-al-Qalqashandī, Ṣubḥ al-aʿshā XIV, the truce of Qalāwūn with the Franks of Acre (3 June 1283); online text, edition not stated.|אל־קלקשנדי, צובח אל־אעשא XIV, שביתת הנשק של קלאוון עם הפרנקים של עכו (3 ביוני 1283); נוסח מקוון, המהדורה אינה מצוינת.|القلقشندي، صبح الأعشى XIV، هدنة قلاوون مع فرنج عكّا (3 حزيران/يونيو 1283)؛ نص على الشبكة، والطبعة غير مذكورة.
-E. H. Palmer, Survey of Western Palestine: Arabic and English Name Lists (1881), p. 108.|E. H. Palmer, Survey of Western Palestine: Arabic and English Name Lists (1881), עמ׳ 108.|E. H. Palmer، Survey of Western Palestine: Arabic and English Name Lists (1881)، ص 108.
-1 Kings 9:26; ‘אֵילַת’ in 2 Kings 14:22 (JPS 1917, from Sefaria).|מלכים א ט כו; ‘אֵילַת’ ב־מלכים ב יד כב (מספריא).|الملوك الأول 9:26؛ ‘אֵילַת’ في الملوك الثاني 14:22 (من سيفاريا).
-Strabo 16.4.4. Latin ‘Ailae’ in the Notitia dignitatum (Or. XXXIV.30); ‘Petrus Ailensis’ at Nicaea (325).|סטרבון 16.4.4. בלטינית ‘Ailae’ ב־Notitia dignitatum (Or. XXXIV.30); ‘Petrus Ailensis’ בניקיאה (325).|سترابون 16.4.4. وباللاتينية ‘Ailae’ في Notitia dignitatum (Or. XXXIV.30)؛ و‘Petrus Ailensis’ في نيقية (325).
-Ibn Hishām, ed. Wüstenfeld, p. 902. Later ‘عقبة أيلة’ ʿAqabat Ayla, ‘the pass of Ayla’ (Ibn Iyās IV p. 133), shortened to ʿAqaba.|אבן הישאם, מהד׳ Wüstenfeld, עמ׳ 902. אחר כך ‘عقبة أيلة’, עקבת אילה, ׳מעבר אילה׳ (אבן איאס IV עמ׳ 133), שקוצר לעקבה.|ابن هشام، تحقيق Wüstenfeld، ص 902. ولاحقًا ‹عقبة أيلة› (ابن إياس IV ص 133)، ثم اختُصرت إلى العقبة.
-Fulcher of Chartres II.56, ed. Hagenmeyer p. 594: he took it for the Elim of the Exodus.|פולכר משארטר II.56, מהד׳ Hagenmeyer עמ׳ 594: הוא חשב אותה לאילים של יציאת מצרים.|فولشر الشارتري II.56، تحقيق Hagenmeyer ص 594: ظنها إيليم المذكورة في الخروج.
-The brigades' signal of 10 March 1949, which also speaks of ‘מפרץ אילת’, the Gulf of Eilat.|המברק של החטיבות מ־10 במרס 1949, המזכיר גם את ‘מפרץ אילת’.|برقية الألوية بتاريخ 10 آذار/مارس 1949، وتذكر أيضًا ‘מפרץ אילת’، خليج إيلات.
-Amarna letter EA 296, reverse line 14 (CDLI P270942)|מכתב אל־עמארנה EA 296, צד אחורי שורה 14 (CDLI P270942)|رسالة تل العمارنة EA 296، الظهر السطر 14 (CDLI P270942)
-Amos 1:7|עמוס א ז|عاموس 1:7
-Tiglath-pileser III 47, reverse 12′ (RINAP 1)|תגלת־פלאסר השלישי 47, צד אחורי 12′ (RINAP 1)|تغلث فلاسر الثالث 47، الظهر 12′ (RINAP 1)
-Arrian, Anabasis 2.26.1|אריאנוס, אנבסיס 2.26.1|أريانوس، أناباسيس 2.26.1
-Mishnah Demai 1:1.|משנה, Demai 1:1.|المشناه، Demai 1:1.
-Josephus, Antiquities 13.332. Strabo 16.2.27: ‘Συκαμίνων πόλις’.|יוספוס, קדמוניות 13.332. סטרבון 16.2.27: ‘Συκαμίνων πόλις’.|يوسيفوس، العاديات 13.332. سترابون 16.2.27: ‘Συκαμίνων πόλις’.
-Babylonian Talmud, Shabbat 26a.|התלמוד הבבלי, Shabbat 26a.|التلمود البابلي، Shabbat 26a.
-Nasir-i Khusraw, Safarnama (1047), ed. Schefer, Persian p. 18. Arabic ‘حيفا’ in al-Maqrīzī, Sulūk 2, p. 19.|נאצר־י ח׳וסראו, Safarnama (1047), מהד׳ Schefer, הנוסח הפרסי עמ׳ 18. בערבית ‘حيفا’ אצל אל־מקריזי, א־סולוכ 2, עמ׳ 19.|ناصر خسرو، سفرنامه (1047)، تحقيق Schefer، النص الفارسي ص 18. وبالعربية ‹حيفا› عند المقريزي، السلوك 2، ص 19.
-Albert of Aachen VII.22, RHC Occ. IV, p. 521.|אלברט מאאכן VII.22, RHC Occ. IV, עמ׳ 521.|ألبرت الآخني VII.22، RHC Occ. IV، ص 521.
-d'Arvieux, Mémoires II (1735), p. 10: the Franks ‘claim it was rebuilt and enlarged by the High Priest Caiaphas’.|d'Arvieux, Mémoires II (1735), עמ׳ 10: הפרנקים ׳טוענים שנבנתה מחדש והורחבה בידי הכוהן הגדול קיפא׳.|d'Arvieux, Mémoires II (1735)، ص 10: الفرنج ‹يزعمون أن رئيس الكهنة قيافا أعاد بناءها ووسّعها›.
-Survey of Western Palestine, Memoirs I (1881), p. 303: ‘Old Haifa’. Mariti (1760s) calls the new town ‘New Caiffa’.|״סקר פלשתינה המערבית״ (SWP), Memoirs I (1881), עמ׳ 303: ׳חיפה הישנה׳. Mariti (שנות ה־60 של המאה ה־18) קורא לעיר החדשה ‘New Caiffa’.|مسح فلسطين الغربية (SWP)، Memoirs I (1881)، ص 303: ‹حيفا القديمة›. ويسمّي Mariti (ستينيات القرن الثامن عشر) البلدة الجديدة ‘New Caiffa’.
-Genesis 23:2|בראשית כג ב|التكوين 23:2
-LMLK jar-handle stamps (see the Iron Age card)|טביעות ׳למלך׳ על ידיות קנקנים (ראו את כרטיס תקופת הברזל)|أختام ‘למלך’ (للملك) على مقابض الجرار (انظر بطاقة العصر الحديدي)
-2 Samuel 2:11|שמואל ב ב יא|صموئيل الثاني 2:11
-1 Maccabees 5:65; Josephus, War 4.529|מקבים א 5:65; יוספוס, War 4.529|المكابيين الأول 5:65؛ يوسيفوس، War 4.529
-Bordeaux Pilgrim (333)|הנוסע מבורדו (333)|حاج بوردو (333)
-al-Muqaddasī (985)|אל־מוקדסי (985)|المقدسي (985)
-Benjamin of Tudela (c. 1170)|בנימין מטודלה (בערך 1170)|بنيامين التطيلي (نحو 1170)
-Amarna letter EA 296, reverse 15 (CDLI P270942)|מכתב אל־עמארנה EA 296, צד אחורי 15 (CDLI P270942)|رسالة تل العمارنة EA 296، الظهر 15 (CDLI P270942)
-Sennacherib, Oriental Institute prism, col. II 69 (Luckenbill 1924, p. 31)|סנחריב, מנסרת המכון המזרחי, טור II 69 (Luckenbill 1924, עמ׳ 31)|سنحاريب، منشور المعهد الشرقي، العمود II 69 (Luckenbill 1924، ص 31)
-Sarcophagus of Eshmunazar II, line 19 (KAI 14)|ארון אשמנעזר השני, שורה 19 (KAI 14)|تابوت أشمون عازر الثاني، السطر 19 (KAI 14)
-Jonah 1:3|יונה א ג|يونان 1:3
-1 Maccabees 14:5|מקבים א 14:5|المكابيين الأول 14:5
-Pliny, Natural History 5.69|פליניוס, תולדות הטבע 5.69|بليني، التاريخ الطبيعي 5.69
-al-Muqaddasī (985), ed. de Goeje, p. 174|אל־מוקדסי (985), מהד׳ de Goeje, עמ׳ 174|المقدسي (985)، تحقيق de Goeje، ص 174
-Joinville, Life of Saint Louis §561 (ed. de Wailly, 1874)|ז׳ואנוויל, חיי לואי הקדוש §561 (מהד׳ de Wailly, 1874)|جوانفيل، حياة القديس لويس §561 (تحقيق de Wailly، 1874)
-Amarna letter EA 289, obverse 14 (CDLI P271091)|מכתב אל־עמארנה EA 289, צד קדמי 14 (CDLI P271091)|رسالة تل العمارنة EA 289، الوجه 14 (CDLI P271091)
-Sennacherib's prism, iii 28 (RINAP 3, 22)|מנסרת סנחריב, iii 28 (RINAP 3, 22)|منشور سنحاريب، iii 28 (RINAP 3، 22)
-Nehemiah 2:17|נחמיה ב יז|نحميا 2:17
-Josephus, War 6.435|יוספוס, War 6.435|يوسيفوس، War 6.435
-Eusebius, Church History 4.6.4; coins read COL AEL CAPIT (see the Old City spot)|אוסביוס, תולדות הכנסייה 4.6.4; על המטבעות COL AEL CAPIT (ראו את הנקודה העיר העתיקה)|يوسابيوس، تاريخ الكنيسة 4.6.4؛ وعلى النقود COL AEL CAPIT (انظر نقطة البلدة القديمة)
-al-Muqaddasī (985), BGA III p. 165|אל־מוקדסי (985), BGA III עמ׳ 165|المقدسي (985)، BGA III ص 165
-Palestinian Declaration of Independence (1988)|הכרזת העצמאות הפלסטינית (1988)|إعلان الاستقلال الفلسطيني (1988)
-E. H. Palmer, The Survey of Western Palestine: Arabic and English Name Lists (1881), p. 23, Sheet II|E. H. Palmer, The Survey of Western Palestine: Arabic and English Name Lists (1881), עמ׳ 23, גיליון II|E. H. Palmer, The Survey of Western Palestine: Arabic and English Name Lists (1881)، ص 23، اللوحة II
-V. Guérin (1880), p. 353|V. Guérin (1880), עמ׳ 353|V. Guérin (1880)، ص 353
-Caption of a 1937 photograph (Bitmuna, btm1187)|כיתוב לתצלום מ־1937 (ביתמונה, btm1187)|تعليق صورة من 1937 (Bitmuna, btm1187)
-Ezra 2:33; also 1 Chronicles 8:12 and Nehemiah 11:35.|עזרא ב לג; וגם דברי הימים א ח יב ו־נחמיה יא לה.|عزرا 2:33؛ وأيضًا أخبار الأيام الأول 8:12 وNehemiah 11:35.
-1 Maccabees 11:34; Josephus, War 3.55.|מקבים א 11:34; יוספוס, War 3.55.|المكابيين الأول 11:34؛ يوسيفوس، War 3.55.
-Coin of Septimius Severus, RPC V.3 type 68517.|מטבע של ספטימיוס סוורוס, RPC V.3 type 68517.|قطعة نقد لسبتيميوس سيفيروس، RPC V.3 type 68517.
-William of Tyre 8.1.|וילהלם מצור 8.1.|وليم الصوري 8.1.
-Amarna letter EA 244 (CDLI P270997)|מכתב אל־עמארנה EA 244 (CDLI P270997)|رسالة تل العمارنة EA 244 (CDLI P270997)
-Breasted, Ancient Records II, §432 (the Annals of Thutmose III)|Breasted, Ancient Records II, §432 (האנאלים של תחותמס השלישי)|Breasted, Ancient Records II، §432 (حوليات تحتمس الثالث)
-2 Kings 23:29|מלכים ב כג כט|الملوك الثاني 23:29
-Eusebius, Onomasticon (Lagarde p. 272)|אוסביוס, אונומסטיקון (Lagarde עמ׳ 272)|يوسابيوس، أونوماستيكون (Lagarde ص 272)
-al-Muqaddasī (985), BGA III p. 162|אל־מוקדסי (985), BGA III עמ׳ 162|المقدسي (985)، BGA III ص 162
-Survey of Western Palestine, Memoirs II (1882), p. 70 (earliest found)|״סקר פלשתינה המערבית״ (SWP), Memoirs II (1882), עמ׳ 70 (הקדום ביותר שנמצא)|مسح فلسطين الغربية (SWP)، Memoirs II (1882)، ص 70 (أقدم ما عُثر عليه)
-1 Maccabees 2:1. Josephus, Antiquities 12.265: ‘Μωδαῒ’.|מקבים א 2:1. יוספוס, קדמוניות 12.265: ‘Μωδαῒ’.|المكابيين الأول 2:1. يوسيفوس، العاديات 12.265: ‘Μωδαῒ’.
-Mishnah Pesaḥim 9:2; other manuscripts read מודיעית.|משנה, פסחים ט ב; בכתבי יד אחרים מודיעית.|المشناه، بساحيم 9:2؛ وتقرأ مخطوطات أخرى מודיעית.
-Eusebius, Onomasticon, ed. Klostermann, p. 132, l. 16. The Madaba map (6th c.) has ‘Modita’ (Greek not yet read).|אוסביוס, אונומסטיקון, מהד׳ Klostermann, עמ׳ 132, שורה 16. במפת מידבא (המאה ה־6) ‘Modita’ (היוונית עדיין לא נקראה).|يوسابيوس، أونوماستيكون، تحقيق Klostermann، ص 132، السطر 16. وفي خريطة مادبا (القرن السادس) ‘Modita’ (لم تُقرأ اليونانية بعد).
-Government decision 1196 of December 1985, as quoted by the State Comptroller (2005), p. 460.|החלטת ממשלה 1196 מדצמבר 1985, כפי שמצטט מבקר המדינה (2005), עמ׳ 460.|قرار الحكومة 1196 لكانون الأول/ديسمبر 1985، كما يقتبسه مراقب الدولة (2005)، ص 460.
-Amarna letter EA 289, obverse 23 (CDLI P271091)|מכתב אל־עמארנה EA 289, צד קדמי 23 (CDLI P271091)|رسالة تل العمارنة EA 289، الوجه 23 (CDLI P271091)
-1 Kings 12:25|מלכים א יב כה|الملوك الأول 12:25
-Josephus, Antiquities 13.255|יוספוס, קדמוניות 13.255|يوسيفوس، العاديات 13.255
-Josephus, Jewish War 4.449|יוספוס, מלחמת היהודים 4.449|يوسيفوس، الحرب اليهودية 4.449
-Justin Martyr, First Apology 1.1 (c. 150–155 CE)|יוסטינוס מרטיר, אפולוגיה ראשונה 1.1 (בערך 150–155 לספירה)|يوستينوس الشهيد، الدفاع الأول 1.1 (نحو 150–155 م)
-William of Tyre 12.13 (on 1120)|וילהלם מצור 12.13 (על 1120)|وليم الصوري 12.13 (عن سنة 1120)
-Benjamin of Tudela, ed. Adler (1907), Hebrew p. 22|בנימין מטודלה, מהד׳ Adler (1907), Hebrew עמ׳ 22|بنيامين التطيلي، تحقيق Adler (1907)، Hebrew ص 22
-Survey of Western Palestine, Memoirs III, p. 13.|״סקר פלשתינה המערבית״ (SWP), Memoirs III, עמ׳ 13.|مسح فلسطين الغربية (SWP)، Memoirs III، ص 13.
-Josephus, Antiquities 18.36|יוספוס, קדמוניות 18.36|يوسيفوس، العاديات 18.36
-Babylonian Talmud, Megillah 6a (R. Yohanan)|התלמוד הבבלי, Megillah 6a (ר׳ יוחנן)|التلمود البابلي، Megillah 6a (الحاخام يوحنان)
-The council's official name (general knowledge).|שמה הרשמי של המועצה (ידע כללי).|الاسم الرسمي للمجلس (معرفة عامة).
-Execration Texts from Saqqara (now in Brussels), entry E 49 in Posener's edition: the prince of ʿkj. Which figurine carries it is still to identify.|כתבי המארה מסקארה (עתה בבריסל), ערך E 49 במהדורת Posener: שליט ʿkj. על איזה צלמית הוא כתוב, עדיין לזיהוי.|نصوص اللعنة من سقارة (وهي الآن في بروكسل)، المدخل E 49 في طبعة Posener: أمير ʿkj. أما أي تمثال صغير يحمله فما زال قيد التحديد.
-Amarna letters from Akko's rulers (tablet numbers to check).|מכתבי אל־עמארנה של שליטי עכו (מספרי הלוחות לבדיקה).|رسائل تل العمارنة من حكام عكّا (أرقام الألواح للتحقق).
-Sennacherib's annals, third campaign (line to check).|האנאלים של סנחריב, המסע השלישי (השורה לבדיקה).|حوليات سنحاريب، الحملة الثالثة (السطر للتحقق).
-Diodorus 15.41; Strabo 16.2.25 (wording to transcribe).|דיודורוס 15.41; סטרבון 16.2.25 (הנוסח להעתקה).|ديودوروس 15.41؛ سترابون 16.2.25 (النص للنقل).
-Coins struck at the city with the new name (coin to choose).|מטבעות שנטבעו בעיר בשם החדש (המטבע עוד ייבחר).|نقود ضُربت في المدينة بالاسم الجديد (القطعة تُختار لاحقًا).
-al-Balādhurī, Futūḥ al-Buldān (9th c.); al-Muqaddasī (985). Wording to transcribe.|אל־בלאד׳ורי, פתוח אל־בלדאן (המאה ה־9); אל־מוקדסי (985). הנוסח להעתקה.|البلاذري، فتوح البلدان (القرن التاسع)؛ المقدسي (985). النص للنقل.
-Crusader charters and chronicles (document to choose).|תעודות וכרוניקות צלבניות (המסמך עוד ייבחר).|وثائق وحوليات صليبية (الوثيقة تُختار لاحقًا).
-Official Israeli place-name lists (to cite).|רשימות שמות מקומות ישראליות רשמיות (להביא מקור).|قوائم أسماء الأماكن الإسرائيلية الرسمية (المصدر لاحقًا).
-Capital of Transjordan, then Jordan (general knowledge).|בירת עבר הירדן, ואחר כך ירדן (ידע כללי).|عاصمة شرق الأردن، ثم الأردن (معرفة عامة).
-Name-rings 107–112 in the list of Shoshenq I (Shishak) at Karnak (OIP 74, 1954, pl. 4), read ‘the forts of Great Arad’ and ‘Arad of the house of Yeroham’ (readings after Kitchen and Aharoni).|טבעות השם 107–112 ברשימת שושנק הראשון (שישק) בכרנכ (OIP 74, 1954, לוח 4), שנקראו ׳מצודות ערד הגדולה׳ ו׳ערד של בית ירוחם׳ (הקריאות לפי Kitchen ו־Aharoni).|حلقات الأسماء 107–112 في قائمة شيشنق الأول (شيشق) في الكرنك (OIP 74، 1954، اللوحة 4)، قُرئت ‹حصون عراد الكبرى› و‹عراد بيت يروحام› (القراءات عن Kitchen وAharoni).
-Eusebius' Onomasticon, ‘Ἀράδ … ἔστιν εἰς ἔτι νῦν κώμη’, ‘there is still now a village’ (Klostermann 1904, p. 14); a bishop ‘Ἀράδων’, ‘of the Aradites’, in 536 (Mansi VIII, col. 1171).|האונומסטיקון של אוסביוס, ‘Ἀράδ … ἔστιν εἰς ἔτι νῦν κώμη’, ׳ועדיין יש שם כפר׳ (Klostermann 1904, עמ׳ 14); בישוף ‘Ἀράδων’, ׳של בני ערד׳, בשנת 536 (Mansi VIII, טור 1171).|أونوماستيكون يوسابيوس، ‘Ἀράδ … ἔστιν εἰς ἔτι νῦν κώμη’، ‹وما زالت هناك قرية حتى الآن› (Klostermann 1904، ص 14)؛ أسقف ‘Ἀράδων’، ‹أهل عراد›، سنة 536 (Mansi VIII، العمود 1171).
-The Israeli town's official name, taken from the ancient site (general knowledge).|שמה הרשמי של העיר הישראלית, שנלקח מן האתר העתיק (ידע כללי).|الاسم الرسمي للبلدة الإسرائيلية، مأخوذ من الموقع القديم (معرفة عامة).
-First ‘Ashdod-Yam’, shortened to Ashdod in 1961 (Ashdod Travelers Guide, p. 34).|תחילה ׳אשדוד־ים׳, שקוצר לאשדוד בשנת 1961 (Ashdod Travelers Guide, עמ׳ 34).|أولًا ‹أشدود يام›، اختُصر إلى أشدود سنة 1961 (Ashdod Travelers Guide، ص 34).
-The execration texts, ỉ-śq-3-nu (Sethe 1926; Posener 1940; as cited by Huehnergard 2018). The Merneptah Stele writes ʾ-s-ḳʾ-r-ny (Breasted 1906, p. 263).|כתבי המארה, ỉ-śq-3-nu (Sethe 1926; Posener 1940; כפי שמביא Huehnergard 2018). אסטלת מרנפתח כותבת ʾ-s-ḳʾ-r-ny (Breasted 1906, עמ׳ 263).|نصوص اللعنة، ỉ-śq-3-nu (Sethe 1926؛ Posener 1940؛ كما يورد Huehnergard 2018). وتكتب لوحة مرنبتاح ʾ-s-ḳʾ-r-ny (Breasted 1906، ص 263).
-The Israeli city's official name, after Migdal Gad (general knowledge).|שמה הרשמי של העיר הישראלית, אחרי מגדל גד (ידע כללי).|الاسم الرسمي للمدينة الإسرائيلية، بعد مجدال غاد (معرفة عامة).
-‘Castle of the Pilgrims’ (to cite).|׳מבצר עולי הרגל׳ (להביא מקור).|‹قلعة الحجاج› (المصدر لاحقًا).
-To cite.|להביא מקור.|المصدر لاحقًا.
-After Pan (to cite).|על שם האל פאן (להביא מקור).|على اسم الإله بان (المصدر لاحقًا).
-Mark 8:27; Josephus (to cite).|מרקוס 8:27; יוספוס (להביא מקור).|مرقس 8:27؛ يوسيفوس (المصدر لاحقًا).
-‘Western Baqa’ (to cite).|׳באקה המערבית׳ (להביא מקור).|المصدر لاحقًا.
-‘Eastern Baqa’, across the 1949 line (to cite).|׳באקה המזרחית׳, מעבר לקו 1949 (להביא מקור).|وراء خط 1949 (المصدر لاحقًا).
-General knowledge.|ידע כללי.|معرفة عامة.
-The Greek Bible's spelling, used by Eusebius' Onomasticon (Klostermann 1904, p. 50), who adds that the well of the oath is ‘now called Bērosoba’ (p. 166).|הכתיב של המקרא היווני, המשמש באונומסטיקון של אוסביוס (Klostermann 1904, עמ׳ 50), המוסיף שבאר השבועה ׳נקראת עתה Bērosoba׳ (עמ׳ 166).|كتابة الترجمة اليونانية للكتاب المقدس، يستعملها أونوماستيكون يوسابيوس (Klostermann 1904، ص 50)، ويضيف أن بئر الحلف ‹تُسمّى الآن Bērosoba› (ص 166).
-The Israeli city's official name (Be'er-Sheva), taken from the Bible (general knowledge).|שמה הרשמי של העיר הישראלית, שנלקח מן המקרא (ידע כללי).|الاسم الرسمي للمدينة الإسرائيلية (بئير شيفع)، مأخوذ من الكتاب المقدس العبري (معرفة عامة).
-Mishnah / Talmud (to cite).|המשנה / התלמוד (להביא מקור).|المشناه / التلمود (المصدر لاحقًا).
-Josephus, Life (to cite); identification likely.|יוספוס, חיי יוסף (להביא מקור); הזיהוי סביר.|يوسيفوس، السيرة (المصدر لاحقًا)؛ والمطابقة مرجَّحة.
-‘House of the sun’; Joshua 15:10, 1 Samuel 6 (to quote).|׳בית השמש׳; יהושע טו י, שמואל א ו (טעון ציטוט).|‹بيت الشمس›؛ يشوع 15:10، صموئيل الأول 6 (النص لاحقًا).
-‘Spring of the sun’ (to cite).|׳מעיין השמש׳ (להביא מקור).|المصدر لاحقًا.
-In Thutmose III's list of towns at Karnak (no. 110) and on the stelae of Seti I found on the mound (see the Egyptian rule card). Transliteration to check against an edition; Commons has a CC0 detail of the name on Seti's first stela.|ברשימת הערים של תחותמס השלישי בכרנכ (מס׳ 110) ועל האסטלות של סתי הראשון שנמצאו על התל (ראו את כרטיס השלטון המצרי). התעתיק לבדיקה מול מהדורה; בוויקישיתוף יש פרט של השם על האסטלה הראשונה של סתי, ברישיון CC0.|في قائمة المدن لتحتمس الثالث في الكرنك (رقم 110) وعلى مسلّات سيتي الأول التي عُثر عليها على التل (انظر بطاقة الحكم المصري). النقل الحرفي بحاجة إلى مراجعة على طبعة؛ وفي ويكيميديا كومنز تفصيل للاسم على مسلّة سيتي الأولى برخصة CC0.
-The Israeli town's official name (Bet She'an), taken from the Bible (general knowledge).|שמה הרשמי של העיר הישראלית, שנלקח מן המקרא (ידע כללי).|الاسم الرسمي للبلدة الإسرائيلية (بيت شان)، مأخوذ من الكتاب المقدس العبري (معرفة عامة).
-1 Kings 12:29 (to cite).|מלכים א יב כט (להביא מקור).|الملوك الأول 12:29 (المصدر لاحقًا).
-1 Macc 9:50; Eusebius (to cite).|מקבים א 9:50; אוסביוס (להביא מקור).|المكابيين الأول 9:50؛ يوسابيوس (المصدر لاحقًا).
-Modern Hebrew usage (source to cite).|שימוש בעברית המודרנית (המקור יובא).|استعمال العبرية الحديثة (المصدر لاحقًا).
-After Baron Edmond (Binyamin) de Rothschild (to cite).|על שם הברון אדמונד (בנימין) דה רוטשילד (להביא מקור).|على اسم البارون إدموند (بنيامين) دي روتشيلد (المصدر لاحقًا).
-The marshes east of the coast (to cite).|הביצות שממזרח לחוף (להביא מקור).|المستنقعات شرقي الساحل (المصدر لاحقًا).
-Ezekiel 27:9 (to cite).|יחזקאל כז ט (להביא מקור).|حزقيال 27:9 (المصدر لاحقًا).
-Josephus, Antiquities 13.324: ‘τὸν Στράτωνος πύργον’; the Zenon papyrus of c. 259 BCE has only ‘ἐν Στράτ[ων]ος’, ‘at Straton's’ (P.Cair.Zen. I 59004).|יוספוס, קדמוניות 13.324: ‘τὸν Στράτωνος πύργον’; בפפירוס זנון מבערך 259 לפנה״ס רק ‘ἐν Στράτ[ων]ος’, ׳אצל סטרטון׳ (P.Cair.Zen. I 59004).|يوسيفوس، العاديات 13.324: ‘τὸν Στράτωνος πύργον’؛ وفي بردية زينون من نحو 259 ق.م ‘ἐν Στράτ[ων]ος’ فقط، ‹عند ستراتون› (P.Cair.Zen. I 59004).
-Josephus, War 1.414: ‘Καισάρειαν γοῦν ὠνόμασεν αὐτήν’ (‘he named it Caesarea’).|יוספוס, מלחמת היהודים 1.414: ‘Καισάρειαν γοῦν ὠνόμασεν αὐτήν’ (׳קרא לה קיסריה׳).|يوسيفوس، الحرب 1.414: ‘Καισάρειαν γοῦν ὠνόμασεν αὐτήν’ (‹سمّاها قيسارية›).
-Jerusalem Talmud, Demai 2:1: ‘אמר רבי מנא אזלית לקיסרין’ (‘R. Mana said: I went to Caesarea’); Mishnah Oholot 18:9 spells it קסרין.|התלמוד הירושלמי, דמאי ב א: ‘אמר רבי מנא אזלית לקיסרין’; במשנה, אהלות יח ט, הכתיב קסרין.|التلمود الأورشليمي، دماي 2:1: ‘אמר רבי מנא אזלית לקיסרין’ (‹قال الحاخام مانا: ذهبت إلى قيسارية›)؛ وتكتبها المشناه، أوهالوت 18:9، קסרין.
-al-Balādhurī, Futūḥ al-buldān (ed. de Goeje), p. 141: ‘حاصر قيسارية’ (‘he besieged Qaysāriyya’).|אל־בלאד׳ורי, פתוח אל־בלדאן (מהד׳ de Goeje), עמ׳ 141: ‘حاصر قيسارية’ (׳הוא צר על קיסאריה׳).|البلاذري، فتوح البلدان (تحقيق de Goeje)، ص 141: ‹حاصر قيسارية›.
-Census of Palestine 1931 (Mills), p. 95, Hebrew name column.|מפקד פלשתינה 1931 (Mills), עמ׳ 95, טור השמות העבריים.|تعداد فلسطين 1931 (Mills)، ص 95، عمود الأسماء العبرية.
-‘Village of Nahum’ (rabbinic texts, to cite).|׳כפר נחום׳ (ספרות חז״ל, להביא מקור).|‹قرية ناحوم› (نصوص حاخامية، المصدر لاحقًا).
-Mark 1:21 (to cite).|מרקוס 1:21 (להביא מקור).|مرقس 1:21 (المصدر لاحقًا).
-19th-century surveys (to cite).|סקרים מן המאה ה־19 (להביא מקור).|مسوح القرن التاسع عشر (المصدر لاحقًا).
-The Israeli town's official name (general knowledge).|שמה הרשמי של העיירה הישראלית (ידע כללי).|الاسم الرسمي للبلدة الإسرائيلية (معرفة عامة).
-EA 53:63 ‘ti-ma-aš-gi’ and EA 197:21 ‘di-maš-ḳa’ (Knudtzon 1915, pp. 328, 726); Thutmose III's list no. 13 (Müller 1893, p. 162).|EA 53:63 ‘ti-ma-aš-gi’ ו־EA 197:21 ‘di-maš-ḳa’ (Knudtzon 1915, עמ׳ 328, 726); רשימת תחותמס השלישי מס׳ 13 (Müller 1893, עמ׳ 162).|EA 53:63 ‘ti-ma-aš-gi’ وEA 197:21 ‘di-maš-ḳa’ (Knudtzon 1915، ص 328، 726)؛ قائمة تحتمس الثالث رقم 13 (Müller 1893، ص 162).
-2 Kings 16:9 ‘דַּמֶּשֶׂק’; Genesis 14:15; the form דַּרְמֶשֶׂק Darmeśeq, 1 Chronicles 18:5.|מלכים ב טז ט ‘דַּמֶּשֶׂק’; בראשית יד טו; הצורה דַּרְמֶשֶׂק, דברי הימים א יח ה.|الملوك الثاني 16:9 ‘דַּמֶּשֶׂק’؛ التكوين 14:15؛ والصيغة דַּרְמֶשֶׂק (Darmeśeq)، أخبار الأيام الأول 18:5.
-Strabo 16.2.20 ‘ἡ Δαμασκὸς’; Acts 9:10 ‘ἐν Δαμασκῷ’.|סטרבון 16.2.20 ‘ἡ Δαμασκὸς’; מעשי השליחים 9:10 ‘ἐν Δαμασκῷ’.|سترابون 16.2.20 ‘ἡ Δαμασκὸς’؛ أعمال الرسل 9:10 ‘ἐν Δαμασκῷ’.
-al-Balādhurī, ed. de Goeje p. 121 ‘اهل دمشق’; Ibn Baṭṭūṭa I p. 187 ‘مدينة دمشق الشام’.|אל־בלאד׳ורי, מהד׳ de Goeje עמ׳ 121 ‘اهل دمشق’; אבן בטוטה I עמ׳ 187 ‘مدينة دمشق الشام’.|البلاذري، تحقيق de Goeje ص 121 ‹اهل دمشق›؛ ابن بطوطة I ص 187 ‹مدينة دمشق الشام›.
-Judges 18:29; Mari texts (to cite).|שופטים יח כט; כתבי מארי (להביא מקור).|القضاة 18:29؛ نصوص ماري (المصدر لاحقًا).
-Judges 18:29 (to cite).|שופטים יח כט (להביא מקור).|القضاة 18:29 (المصدر لاحقًا).
-‘Mound of the judge’ (to cite).|׳תל השופט׳ (להביא מקור).|المصدر لاحقًا.
-From the word for grain (to cite).|מן המילה דגן (להביא מקור).|من الكلمة العبرية dagan، ‹حبوب› (المصدر لاحقًا).
-The village (to cite).|הכפר (להביא מקור).|القرية (المصدر لاحقًا).
-Mesha Stele line 1–2 (to cite).|מצבת מישע שורות 1–2 (להביא מקור).|مسلّة ميشع السطران 1–2 (المصدر لاحقًا).
-The Report of Wenamun (to quote).|סיפור ון־אמון (טעון ציטוט).|تقرير وينامون (النص لاحقًا).
-Joshua 12:23; 1 Kings 4:11 (to quote).|יהושע יב כג; מלכים א ד יא (טעון ציטוט).|يشوع 12:23؛ الملوك الأول 4:11 (النص لاحقًا).
-Assyrian provincial texts (to quote).|כתבי הפרובינקיות האשוריים (טעון ציטוט).|نصوص الولايات الآشورية (النص لاحقًا).
-Josephus; city coins (to quote).|יוספוס; מטבעות העיר (טעון ציטוט).|يوسيفوس؛ نقود المدينة (النص لاحقًا).
-Survey of Western Palestine; village lists (to quote).|״סקר פלשתינה המערבית״ (SWP); רשימות כפרים (טעון ציטוט).|مسح فلسطين الغربية (SWP)؛ قوائم القرى (النص لاحقًا).
-‘Umm Rashrash’ on the Survey of Palestine 1:250,000 map, Sheet 3 (1946); ‘Umm Reshresh’ in UN report S/1295 (1949).|‘Umm Rashrash’ במפת Survey of Palestine 1:250,000, גיליון 3 (1946); ‘Umm Reshresh’ בדוח האו״ם S/1295 (1949).|‘Umm Rashrash’ في خريطة Survey of Palestine 1:250,000، اللوحة 3 (1946)؛ ‘Umm Reshresh’ في تقرير الأمم المتحدة S/1295 (1949).
-1 Maccabees 3:40; Josephus (to cite).|מקבים א 3:40; יוספוס (להביא מקור).|المكابيين الأول 3:40؛ يوسيفوس (المصدر لاحقًا).
-‘The little paradise’ (to cite).|׳גן העדן הקטן׳ (להביא מקור).|تصغير الفردوس (المصدر لاحقًا).
-Annals of Thutmose III, Karnak: ‘the city, “the possession of the ruler,” Gaza (G-ḏ-tw)’ (Breasted, Ancient Records of Egypt II, §417).|האנאלים של תחותמס השלישי, כרנכ: ׳העיר „רכוש השליט”, עזה (G-ḏ-tw)׳ (Breasted, Ancient Records of Egypt II, §417).|حوليات تحتمس الثالث، الكرنك: ‹مدينة «ملك الحاكم»، غزة (G-ḏ-tw)› (Breasted, Ancient Records of Egypt II، §417).
-Herodotus 2.159 and 3.5 (wording to transcribe).|הרודוטוס 2.159 ו־3.5 (הנוסח להעתקה).|هيرودوت 2.159 و3.5 (النص للنقل).
-Sozomen, Church History 5.3 (to transcribe).|סוזומנוס, תולדות הכנסייה 5.3 (להעתקה).|سوزومين، تاريخ الكنيسة 5.3 (للنقل).
-Boundary inscriptions; 1 Kings 9:16 (to cite).|כתובות הגבול; מלכים א ט טז (להביא מקור).|نقوش الحدود؛ الملوك الأول 9:16 (المصدر لاحقًا).
-1 Maccabees (to cite).|מקבים א (להביא מקור).|المكابيين الأول (المصدر لاحقًا).
-Joshua 9:3; 2 Samuel 2:13 (quoted on the Iron Age card).|יהושע ט ג; שמואל ב ב יג (מצוטטים בכרטיס תקופת הברזל).|يشوع 9:3؛ صموئيل الثاني 2:13 (مقتبستان في بطاقة العصر الحديدي).
-Inscribed jar handles: gbʿn gdr (Pritchard 1959; 1993, p. 513).|ידיות קנקנים עם כתובת: gbʿn gdr (Pritchard 1959; 1993, עמ׳ 513).|مقابض جرار منقوشة: gbʿn gdr (Pritchard 1959؛ 1993، ص 513).
-Josephus, Jewish War 2.516 (quoted on the Roman card).|יוספוס, מלחמת היהודים 2.516 (מצוטט בכרטיס הרומי).|يوسيفوس، الحرب 2.516 (مقتبس في البطاقة الرومانية).
-Yāqūt, Muʿjam al-buldān (early 13th c.): Upper and Lower al-Jīb; Robinson 1841; SWP 1883.|יאקות, מועג׳ם אל־בלדאן (ראשית המאה ה־13): אל־ג׳יב העליונה והתחתונה; Robinson 1841; SWP 1883.|ياقوت، معجم البلدان (أوائل القرن الثالث عشر): الجيب الفوقاني والتحتاني؛ Robinson 1841؛ SWP 1883.
-1 Samuel 31:1, 8; 2 Samuel 1:21 (to quote).|שמואל א לא א ופסוק ח; שמואל ב א כא (טעון ציטוט).|صموئيل الأول 31:1، 8؛ صموئيل الثاني 1:21 (النص لاحقًا).
-Eusebius, Onomasticon (to quote).|אוסביוס, אונומסטיקון (טעון ציטוט).|يوسابيوس، أونوماستيكون (النص لاحقًا).
-Survey of Western Palestine and Arabic usage (to cite; the name's spelling and range to check).|״סקר פלשתינה המערבית״ (SWP) והשימוש הערבי (להביא מקור; כתיב השם והיקפו לבדיקה).|مسح فلسطين الغربية (SWP) والاستعمال العربي (المصدر لاحقًا؛ كتابة الاسم ونطاقه للتحقق).
-‘The green one’ (to cite).|׳הירוקה׳ (להביא מקור).|‹الخضراء الصغيرة› (المصدر لاحقًا).
-Hebrew form of the Arabic name (to cite).|צורתו העברית של השם הערבי (להביא מקור).|الصيغة العبرية للاسم العربي (المصدر لاحقًا).
-Mari archives (to quote).|ארכיון מארי (טעון ציטוט).|أرشيف ماري (النص لاحقًا).
-Amarna letters EA 227–228 (to quote).|מכתבי אל־עמארנה EA 227–228 (טעון ציטוט).|رسائل تل العمارنة EA 227–228 (النص لاحقًا).
-Joshua 11:10; 1 Kings 9:15; 2 Kings 15:29 (to quote).|יהושע יא י; מלכים א ט טו; מלכים ב טו כט (טעון ציטוט).|يشوع 11:10؛ الملوك الأول 9:15؛ الملوك الثاني 15:29 (النص لاحقًا).
-Survey of Western Palestine (to quote).|״סקר פלשתינה המערבית״ (SWP) (טעון ציטוט).|مسح فلسطين الغربية (SWP) (النص لاحقًا).
-From Isaiah 62:4, ‘my delight is in her’ (to quote).|מן הפסוק בישעיהו סב ד, ׳חפצי בה׳ (טעון ציטוט).|من إشعياء 62:4، ‹مسرّتي بها› (النص لاحقًا).
-The name of the ruin, kept in kibbutz Beit Alfa and the synagogue's name (to cite).|שם החורבה, שנשמר בשם קיבוץ בית אלפא ובשם בית הכנסת (להביא מקור).|اسم الخربة، محفوظ في اسم كيبوتس بيت ألفا واسم الكنيس (المصدر لاحقًا).
-Josephus (to quote).|יוספוס (טעון ציטוט).|يوسيفوس (النص لاحقًا).
-Bar Kokhba-era documents from the Judean Desert (to quote).|תעודות מימי בר כוכבא ממדבר יהודה (טעון ציטוט).|وثائق من زمن بار كوخبا من برية يهوذا (النص لاحقًا).
-Survey of Western Palestine (to cite).|״סקר פלשתינה המערבית״ (SWP) (להביא מקור).|مسح فلسطين الغربية (SWP) (المصدر لاحقًا).
-The national park's name (general knowledge).|שם הגן הלאומי (ידע כללי).|اسم المتنزه الوطني (معرفة عامة).
-‘Horse’ (to cite).|׳סוס׳ (להביא מקור).|‹حصان› (المصدر لاحقًا).
-‘Mare’ (to cite).|׳סוסה׳ (להביא מקור).|‹فرس› (المصدر لاحقًا).
-The official name of the city since 1950 is Tel Aviv–Yafo (to anchor from the Official Gazette).|שמה הרשמי של העיר מאז 1950 הוא תל אביב–יפו (לעיגון ב„ילקוט הפרסומים” או ב„עיתון הרשמי”).|الاسم الرسمي للمدينة منذ 1950 هو تل أبيب–يافا (المرتكز لاحقًا من الجريدة الرسمية).
-‘Antioch on the Golden River’, inscriptions (to cite).|׳אנטיוכיה שעל נהר הזהב׳, כתובות (להביא מקור).|‹أنطاكية على نهر الذهب›، نقوش (المصدر لاحقًا).
-Joshua 6; 1 Kings 16:34 (to quote).|יהושע ו; מלכים א טז לד (טעון ציטוט).|يشوع 6؛ الملوك الأول 16:34 (النص لاحقًا).
-Josephus; the Madaba Map (to quote).|יוספוס; מפת מידבא (טעון ציטוט).|يوسيفوس؛ خريطة مادبا (النص لاحقًا).
-Arab geographers (to quote).|גאוגרפים ערבים (טעון ציטוט).|جغرافيون عرب (النص لاحقًا).
-‘The bridge over the Zarqa’, the blue river (to cite).|׳הגשר מעל הזרקא׳, הנחל הכחול (להביא מקור).|الجسر فوق نهر الزرقاء (المصدر لاحقًا).
-The Crocodile river (to cite).|נחל התנינים (להביא מקור).|نهر التماسيح (المصدر لاحقًا).
-Numbers 20:1: ‘וישב העם, בקדש’ (‘the people stayed at Kadesh’); 20:16: ‘בקדש עיר קצה גבולך’.|במדבר כ א: ‘וישב העם, בקדש’; פסוק טז: ‘בקדש עיר קצה גבולך’.|العدد 20:1: ‘וישב העם، בקדש’ (‹وأقام الشعب في قادش›)؛ 20:16: ‘בקדש עיר קצה גבולך’ (‹في قادش، مدينة في طرف تخومك›).
-Targum Onkelos, Numbers 20:16: ‘ברקם, קרתא דבסטר תחומך’ (‘in Reqem, a city at the edge of your territory’).|תרגום אונקלוס, במדבר כ טז: ‘ברקם, קרתא דבסטר תחומך’ (׳ברקם, עיר בקצה גבולך׳).|ترجوم أونكلوس، العدد 20:16: ‘ברקם، קרתא דבסטר תחומך’ (‹في رقيم، مدينة عند طرف تخومك›).
-The spring and village at the head of Wadi Mūsā (general knowledge).|המעיין והכפר שבראש ואדי מוסא (ידע כללי).|النبع والقرية عند رأس وادي موسى (معرفة عامة).
-Numbers 32:8: ‘מקדש ברנע’; Deuteronomy 1:2: ‘עד, קדש ברנע’.|במדבר לב ח: ‘מקדש ברנע’; דברים א ב: ‘עד, קדש ברנע’.|العدد 32:8: ‘מקדש ברנע’؛ التثنية 1:2: ‘עד، קדש ברנע’.
-Numbers 20:1: ‘וישב העם, בקדש’ (‘the people stayed at Kadesh’).|במדבר כ א: ‘וישב העם, בקדש’.|العدد 20:1: ‘וישב העם، בקדש’ (‹وأقام الشعب في قادش›).
-Targum Onkelos renders Kadesh-barnea as ‘רקם גיאה’ (Numbers 32:8; Deuteronomy 1:2).|תרגום אונקלוס מתרגם את קדש ברנע ‘רקם גיאה’ (במדבר לב ח; דברים א ב).|يترجم ترجوم أونكلوس قادش برنيع ‘רקם גיאה’ (رقيم جيعا) (العدد 32:8؛ التثنية 1:2).
-Eusebius, Onomasticon, ed. Klostermann, p. 112, lines 7–8: ‘Κάδης’, ‘Κάδης Βαρνή’ (Jerome: ‘Cades’, ‘Cadesbarne’).|אוסביוס, אונומסטיקון, מהד׳ Klostermann, עמ׳ 112, שורות 7–8: ‘Κάδης’, ‘Κάδης Βαρνή’ (הירונימוס: ‘Cades’, ‘Cadesbarne’).|يوسابيوس، أونوماستيكون، تحقيق Klostermann، ص 112، السطران 7–8: ‘Κάδης’، ‘Κάδης Βαρνή’ (جيروم: ‘Cades’، ‘Cadesbarne’).
-Naʿum Shuqayr (1916): ‘وفي رأسه «عين القديرات» المنسوبة إليه’ (‘at its head is the spring of al-Qudeirat, named after it’). Also Kadeirat (Rowlands 1842), Ayn el-Qadayrat (Trumbull 1884), Ain el Guderat (Woolley and Lawrence 1915), عين الجديرات (Egypt's EEAA).|נעום שוקייר (1916): ‘وفي رأسه «عين القديرات» المنسوبة إليه’ (׳ובראשו עין אל־קודיראת, הקרויה על שמו׳). וגם Kadeirat (Rowlands 1842), Ayn el-Qadayrat (Trumbull 1884), Ain el Guderat (Woolley and Lawrence 1915), عين الجديرات (רשות הסביבה המצרית, EEAA).|نعوم شقير (1916): ‹وفي رأسه «عين القديرات» المنسوبة إليه›. وأيضًا Kadeirat (Rowlands 1842)، وAyn el-Qadayrat (Trumbull 1884)، وAin el Guderat (Woolley and Lawrence 1915)، وعين الجديرات (جهاز شؤون البيئة المصري، EEAA).
-Naʿum Shuqayr (1916), on Wadi Qudeis: ‘وفي رأسه «عين قُدَيس» المنسوبة إليه’ (‘at its head is ʿAyn Qudeis, named after it’); عين قديس in Egypt's EEAA survey (p. 85).|נעום שוקייר (1916), על ואדי קודיס: ‘وفي رأسه «عين قُدَيس» المنسوبة إليه’ (׳ובראשו עין קודיס, הקרויה על שמו׳); عين قديس בסקר ה־EEAA המצרי (עמ׳ 85).|نعوم شقير (1916)، عن وادي قديس: ‹وفي رأسه «عين قُدَيس» المنسوبة إليه›؛ عين قديس في مسح EEAA المصري (ص 85).
-2 Kings 3:25; identification debated (to cite).|מלכים ב ג כה; הזיהוי נתון בוויכוח (להביא מקור).|الملوك الثاني 3:25؛ المطابقة موضع نقاش (المصدر لاحقًا).
-Madaba map (to cite).|מפת מידבא (להביא מקור).|خريطة مادبا (المصدر لاحقًا).
-After Shmuel Holtzman (‘holtz’ = wood, Hebrew ʿetz) (to cite).|על שם שמואל הולצמן (‘holtz’ = עץ) (להביא מקור).|على اسم شموئيل هولتسمان (‘holtz’ = خشب، وبالعبرية ʿetz) (المصدر لاحقًا).
-After Genesis 35:21 (to cite).|על פי בראשית לה כא (להביא מקור).|بحسب التكوين 35:21 (المصدر لاحقًا).
-‘Initially named Kiryat Yosef (in memory of Joseph Trumpeldor)’ (A. Goldstein, Israel Studies 22/2, 2017, p. 98). A 1949 document still to find.|׳תחילה נקראה קריית יוסף (לזכר יוסף טרומפלדור)׳ (A. Goldstein, Israel Studies 22/2, 2017, עמ׳ 98). מסמך מ־1949 עדיין לא נמצא.|‹سُمّيت أولًا كريات يوسف (إحياءً لذكرى يوسف ترومبلدور)› (A. Goldstein, Israel Studies 22/2، 2017، ص 98). ولم يُعثر بعد على وثيقة من 1949.
-‘Town of the eight’: Trumpeldor and the seven who fell with him at Tel Hai (1 March 1920, 11 Adar 5680). Accepted by the Upper Galilee Regional Council on 25 June 1950, on the Names Committee's proposal (Goldstein 2016, quoting the council's letter).|על שם השמונה: טרומפלדור והשבעה שנפלו עמו בתל חי (1 במרס 1920, 11 באדר תר״פ, 5680). התקבל במועצה האזורית הגליל העליון ב־25 ביוני 1950, בהצעת ועדת השמות (Goldstein 2016, המצטט את מכתב המועצה).|‹بلدة الثمانية›: ترومبلدور والسبعة الذين سقطوا معه في تل حي (1 آذار/مارس 1920، 11 أدار 5680). أقرّه المجلس الإقليمي للجليل الأعلى في 25 حزيران/يونيو 1950، باقتراح لجنة الأسماء (Goldstein 2016، نقلًا عن رسالة المجلس).
-Amarna letters EA 328–332 (to quote).|מכתבי אל־עמארנה EA 328–332 (טעון ציטוט).|رسائل تل العمارنة EA 328–332 (النص لاحقًا).
-Lachish letter 4; 2 Kings 18:14 (to quote).|מכתב לכיש 4; מלכים ב יח יד (טעון ציטוט).|رسالة لخيش 4؛ الملوك الثاني 18:14 (النص لاحقًا).
-Caption of the Nineveh relief (to quote).|הכיתוב בתבליט נינווה (טעון ציטוט).|تعليق نقش نينوى البارز (النص لاحقًا).
-Joshua 15:9; 18:15 (to quote).|יהושע טו ט ו־יהושע יח טו (טעון ציטוט).|يشوع 15:9؛ 18:15 (النص لاحقًا).
-Ottoman register 1596; SWP (to quote).|מרשם המס העות׳מאני של 1596; SWP (טעון ציטוט).|دفتر الضرائب العثماني لسنة 1596؛ SWP (النص لاحقًا).
-Thutmose III's list of towns, no. 64 in one counting (seen in a web transcription only; hieroglyphs to check).|רשימת הערים של תחותמס השלישי, מס׳ 64 במניין אחד (נראתה רק בתעתיק ברשת; ההירוגליפים לבדיקה).|قائمة المدن لتحتمس الثالث، رقم 64 في أحد التعدادات (اطُّلع عليها في نقل على الشبكة فقط؛ الهيروغليفية للتحقق).
-‘Ludd’ in Le Strange's English of al-Muqaddasī (c. 985); the Arabic page is still to read.|‘Ludd’ בתרגומו האנגלי של Le Strange לאל־מוקדסי (בערך 985); העמוד הערבי עדיין לקריאה.|‘Ludd’ في ترجمة Le Strange الإنجليزية للمقدسي (نحو 985)؛ والصفحة العربية للقراءة بعد.
-‘International Lod Airport’ in a Government Press Office caption of 5 July 1950; no renaming order found.|‘International Lod Airport’ בכיתוב של לשכת העיתונות הממשלתית מ־5 ביולי 1950; לא נמצא צו שינוי שם.|‘International Lod Airport’ في تعليق للمكتب الصحفي الحكومي بتاريخ 5 تموز/يوليو 1950؛ ولم يُعثر على أمر بتغيير الاسم.
-Meaning and earliest form still being researched.|המשמעות והצורה הקדומה ביותר עדיין נחקרות.|المعنى وأقدم صيغة ما زالا قيد البحث.
-‘Ascents’ (to cite).|׳מעלות׳ (להביא מקור).|‹مرتفعات، درجات› (المصدر لاحقًا).
-Burckhardt (1810) writes ‘Medjel’; al-Shidyāq (1859) has the full Arabic form. The Supreme Druze Religious Council explains it as an Aramaic name, ‘tower (or fortress) of the sun’.|Burckhardt (1810) כותב ‘Medjel’; אצל א־שידיאק (1859) הצורה הערבית המלאה. המועצה הדתית הדרוזית העליונה מסבירה אותו כשם ארמי, ׳מגדל (או מצודת) השמש׳.|يكتب Burckhardt (1810) ‘Medjel’؛ وعند الشدياق (1859) الصيغة العربية الكاملة. ويفسّره المجلس الديني الدرزي الأعلى بأنه اسم آرامي، ‹برج (أو حصن) الشمس›.
 ‘Fortress’ (to cite).|׳מצודה׳ (להביא מקור).|‹حصن› (المصدر لاحقًا).
 Josephus (to cite).|יוספוס (להביא מקור).|يوسيفوس (المصدر لاحقًا).
 19th-century travellers (to cite).|נוסעים מן המאה ה־19 (להביא מקור).|رحالة القرن التاسع عشر (المصدر لاحقًا).
@@ -269,7 +24,7 @@ The Crusader castle (to cite).|המצודה הצלבנית (להביא מקור)
 ‘Door of hope’, after Hosea 2:17 (to quote).|׳פתח תקוה׳, על פי הושע ב יז (טעון ציטוט).|‹باب الأمل›، بحسب هوشع 2:17 (النص لاحقًا).
 Epitaph of Petraios: ‘brqmw’, ‘in RQMW’ (Starcky 1965; see the Nabataean card).|כתובת הקבר של פטראיוס: ‘brqmw’, ׳ברקמו׳ (Starcky 1965; ראו את הכרטיס הנבטי).|نقش قبر بترايوس: ‘brqmw’، ‹في رقمو› (Starcky 1965؛ انظر البطاقة النبطية).
 Strabo 16.4.21: ‘μητρόπολις δὲ τῶν Ναβαταίων ἐστὶν ἡ Πέτρα καλουμένη’.|סטרבון 16.4.21: ‘μητρόπολις δὲ τῶν Ναβαταίων ἐστὶν ἡ Πέτρα καλουμένη’.|سترابون 16.4.21: ‘μητρόπολις δὲ τῶν Ναβαταίων ἐστὶν ἡ Πέτρα καλουμένη’.
-Josephus, Antiquities 4.161: ‘Ῥεκέμης καλεῖται, Πέτρα παρʼ Ἕλλησι λεγομένη’ (‘it is called Rekeme, Petra among the Greeks’). Targum Onkelos renders biblical Kadesh as רקם, e.g. Num 20:16 ‘ברקם, קרתא דבסטר תחומך’ (‘in Reqem, a city at the edge of your territory’), and Kadesh-barnea as ‘רקם גיאה’ (Num 32:8; Deut 1:2).|יוספוס, קדמוניות 4.161: ‘Ῥεκέμης καλεῖται, Πέτρα παρʼ Ἕλλησι λεγομένη’ (׳היא נקראת רקמה, ואצל היוונים פטרה׳). תרגום אונקלוס מתרגם את קדש המקראית רקם, למשל בבמדבר כ טז ‘ברקם, קרתא דבסטר תחומך’ (׳ברקם, עיר בקצה גבולך׳), ואת קדש ברנע ‘רקם גיאה’ (במדבר לב ח; דברים א ב).|يوسيفوس، العاديات 4.161: ‘Ῥεκέμης καλεῖται، Πέτρα παρʼ Ἕλλησι λεγομένη’ (‹تُدعى ركيمي، وتُسمّى عند اليونانيين بترا›). ويترجم ترجوم أونكلوس قادش الكتابية רקם (رقيم)، مثلًا في العدد 20:16 ‘ברקם، קרתא דבסטר תחומך’ (‹في رقيم، مدينة عند طرف تخومك›)، وقادش برنيع ‘רקם גיאה’ (رقيم جيعا) (العدد 32:8؛ التثنية 1:2).
+Josephus, Antiquities 4.161: ‘Ῥεκέμης καλεῖται, Πέτρα παρʼ Ἕλλησι λεγομένη’ (‘it is called Rekeme, Petra among the Greeks’). Targum Onkelos renders biblical Kadesh as רקם, e.g. Num 20:16 ‘ברקם, קרתא דבסטר תחומך’ (‘in Reqem, a city at the edge of your territory’), and Kadesh-barnea as ‘רקם גיאה’ (Num 32:8; Deut 1:2).|יוספוס, קדמוניות 4.161: ‘Ῥεκέμης καλεῖται, Πέτρα παρʼ Ἕλλησι λεγομένη’ (׳היא נקראת רקמה, ואצל היוונים פטרה׳). תרגום אונקלוס מתרגם את קדש המקראית רקם, למשל בבמדבר כ טז ‘ברקם, קרתא דבסטר תחומך’ (׳ברקם, עיר בקצה גבולך׳), ואת קדש ברנע ‘רקם גיאה’ (במדבר לב ח; דברים א ב).|يوسيفوس، العاديات 4.161: ‘Ῥεκέμης καλεῖται، Πέτρα παρʼ Ἕλλησι λεγομένη’ (‹تُدعى ركيمي، وتُسمّى عند اليونانيين بترا›). ويترجم ترجوم أونكلوس قادش الكتابية רקם (رقيم)، مثلًا في العدد 20:16 ‘ברקם, קרתא דבסטר תחומך’ (‹في رقيم، مدينة عند طرف تخومك›)، وقادش برنيع ‘רקם גיאה’ (رقيم جيعا) (العدد 32:8؛ التثنية 1:2).
 al-Nuwayrī on Baybars (1276) and Burckhardt (1812) name Wādī Mūsā (see the Ayyubid–Ottoman card).|א־נוויירי על ביברס (1276) ו־Burckhardt (1812) מזכירים את ואדי מוסא (ראו את הכרטיס האיובי–עות׳מאני).|يذكر النويري عن بيبرس (1276) وBurckhardt (1812) وادي موسى (انظر البطاقة الأيوبية–العثمانية).
 The Arabic name of the ruin (to anchor). Whether Qumran is the biblical Secacah or City of Salt (Joshua 15:61–62) is debated.|שמה הערבי של החורבה (טעון עיגון). אם קומראן היא סככה המקראית או עיר המלח (יהושע טו סא ופסוק סב), נתון בוויכוח.|الاسم العربي للخربة (بحاجة إلى إسناد). وهل قمران هي سكاكة الكتابية أم مدينة الملح (يشوع 15:61–62) موضع نقاش.
 The town's official name (general knowledge).|שמה הרשמי של העיר (ידע כללי).|الاسم الرسمي للبلدة (معرفة عامة).
@@ -311,11 +66,11 @@ Arabic geographers; the name today (to cite).|גאוגרפים ערבים; הש�
 The society's minutes (to quote).|הפרוטוקולים של האגודה (טעון ציטוט).|محاضر الجمعية (النص لاحقًا).
 The naming vote of May 1910 (to quote); the name from Sokolow's translation of Herzl's Altneuland and Ezekiel 3:15.|ההצבעה על השם במאי 1910 (טעון ציטוט); השם מתרגומו של סוקולוב לאלטנוילנד של הרצל ומיחזקאל ג טו.|التصويت على الاسم في أيار/مايو 1910 (النص لاحقًا)؛ والاسم من ترجمة سوكولوف لرواية هرتسل ألتنويلاند ومن حزقيال 3:15.
 1 Samuel 11:4: ‘ויבאו המלאכים גבעת שאול’ (‘the messengers came to Gibeah of Saul’); Judges 19:14: ‘הגבעה אשר לבנימן’. Whether it is this hill is debated.|שמואל א יא ד: ‘ויבאו המלאכים גבעת שאול’; שופטים יט יד: ‘הגבעה אשר לבנימן’. אם זו הגבעה הזאת, נתון בוויכוח.|صموئيل الأول 11:4: ‘ויבאו המלאכים גבעת שאול’ (‹فجاء الرسل إلى جبعة شاول›)؛ القضاة 19:14: ‘הגבעה אשר לבנימן’ (‹جبعة التي لبنيامين›). وهل هي هذا التل موضع نقاش.
-Josephus, Jewish War 5.51: ‘σημαίνει δὲ τοῦτο λόφον Σαούλου’ (‘which means Saul's hill’).|יוספוס, מלחמת היהודים 5.51: ‘σημαίνει δὲ τοῦτο λόφον Σαούλου’ (׳ופירושו גבעת שאול׳).|يوسيفوس، الحرب 5.51: ‘σημαίνει δὲ τοῦτο λόφον Σαούλου’ (‹ومعناه تل شاول›).
+Josephus, Jewish War 5.51: ‘σημαίνει δὲ τοῦτο λόφον Σαούλου’ (‘which means Saul's hill’).|יוספוס, מלחמת היהודים 5.51: ‘σημαίνει δὲ τοῦτο λόφον Σαούλου’ (׳ופירושו גבעת שאול׳).|يوسيفوس، الحرب اليهودية 5.51: ‘σημαίνει δὲ τοῦτο λόφον Σαούλου’ (‹ومعناه تل شاول›).
 ‘Hill of the broad beans’ (Lapp 1993, p. 445). Earliest seen: the diminutive Tuleil el-Ful (Robinson, 1838, Biblical Researches II, pp. 315, 317); Tell el Fûl in the Survey of Western Palestine (1874, Memoirs III, p. 158).|׳גבעת הפול׳ (Lapp 1993, עמ׳ 445). הקדום ביותר שנראה: צורת ההקטנה Tuleil el-Ful (Robinson, 1838, Biblical Researches II, עמ׳ 315, 317); Tell el Fûl ב־״סקר פלשתינה המערבית״ (SWP) (1874, Memoirs III, עמ׳ 158).|(Lapp 1993، ص 445). أقدم ما اطُّلع عليه: صيغة التصغير تليل الفول، Tuleil el-Ful (Robinson، 1838، Biblical Researches II، ص 315، 317)؛ وTell el Fûl في مسح فلسطين الغربية (SWP) (1874، Memoirs III، ص 158).
 Egyptian lists (r-ḥ-b) and the synagogue inscription (to quote).|רשימות מצריות (r-ḥ-b) וכתובת בית הכנסת (טעון ציטוט).|قوائم مصرية (r-ḥ-b) ونقش الكنيس (النص لاحقًا).
 Mandate records (to cite).|רשומות מנדטוריות (להביא מקור).|سجلات انتدابية (المصدر لاحقًا).
-Genesis 36:40: ‘אַלּוּף תִּמְנָע אַלּוּף עַלְוָה, אַלּוּף יְתֵת’ (‘Chief Timna, Chief Alvah, Chief Jetheth’), among the chiefs of Esau (Edom, 36:43). In 36:12 Timna is the concubine of Eliphaz. The valley's Hebrew name was given about 1950 by Israel's Negev names committee (the decision itself not yet read).|בראשית לו מ: ‘אַלּוּף תִּמְנָע אַלּוּף עַלְוָה, אַלּוּף יְתֵת’, בין אלופי עשו (אדום, פסוק מג). בפסוק יב תמנע היא פילגשו של אליפז. שמה העברי של הבקעה ניתן בערך 1950 בידי ועדת השמות הישראלית לנגב (ההחלטה עצמה עדיין לא נקראה).|التكوين 36:40: ‘אַלּוּף תִּמְנָע אַלּוּף עַלְוָה، אַלּוּף יְתֵת’ (‹أمير تمناع، أمير علوة، أمير يتيت›)، بين أمراء عيسو (أدوم، 36:43). وفي 36:12 تمناع سرّية أليفاز. وأُعطي الوادي اسمه العبري نحو 1950 من لجنة أسماء النقب الإسرائيلية (لم يُقرأ القرار نفسه بعد).
+Genesis 36:40: ‘אַלּוּף תִּמְנָע אַלּוּף עַלְוָה, אַלּוּף יְתֵת’ (‘Chief Timna, Chief Alvah, Chief Jetheth’), among the chiefs of Esau (Edom, 36:43). In 36:12 Timna is the concubine of Eliphaz. The valley's Hebrew name was given about 1950 by Israel's Negev names committee (the decision itself not yet read).|בראשית לו מ: ‘אַלּוּף תִּמְנָע אַלּוּף עַלְוָה, אַלּוּף יְתֵת’, בין אלופי עשו (אדום, פסוק מג). בפסוק יב תמנע היא פילגשו של אליפז. שמה העברי של הבקעה ניתן בערך 1950 בידי ועדת השמות הישראלית לנגב (ההחלטה עצמה עדיין לא נקראה).|التكوين 36:40: ‘אַלּוּף תִּמְנָע אַלּוּף עַלְוָה, אַלּוּף יְתֵת’ (‹أمير تمناع، أمير علوة، أمير يتيت›)، بين أمراء عيسو (أدوم، 36:43). وفي 36:12 تمناع سرّية أليفاز. وأُعطي الوادي اسمه العبري نحو 1950 من لجنة أسماء النقب الإسرائيلية (لم يُقرأ القرار نفسه بعد).
 ‘al-Meneijje’ (A. Musil, 1902); ‘Mene'iyeh’ (N. Glueck, The Other Side of the Jordan, 1940, p. 90). The Arabic spelling and the British survey map's label not yet seen.|‘al-Meneijje’ (A. Musil, 1902); ‘Mene'iyeh’ (N. Glueck, The Other Side of the Jordan, 1940, עמ׳ 90). הכתיב הערבי והכיתוב במפת הסקר הבריטית עדיין לא נראו.|‘al-Meneijje’ (A. Musil، 1902)؛ ‘Mene'iyeh’ (N. Glueck, The Other Side of the Jordan، 1940، ص 90). ولم يُطّلع بعد على الكتابة العربية ولا على التسمية في خريطة المسح البريطانية.
 Amarna letters EA 146–155 (to quote).|מכתבי אל־עמארנה EA 146–155 (טעון ציטוט).|رسائل تل العمارنة EA 146–155 (النص لاحقًا).
 Bible, 1 Kings 5:15; Phoenician inscriptions (to quote).|המקרא, מלכים א ה טו; כתובות פיניקיות (טעון ציטוט).|الكتاب المقدس العبري، الملوك الأول 5:15؛ نقوش فينيقية (النص لاحقًا).
@@ -663,7 +418,7 @@ To anchor (Israeli arrangements of 1967–68).|טעון עיגון (ההסדרי
 Excavations of E. Mader (1926–1928) and Y. Magen (1980s), who date the enclosure to Herod's time (Vincent dated the present wall later); the site is Josephus' great terebinth ‘six furlongs from the city’ (War 4.533) by tradition (Greek to quote).|חפירות E. Mader (1926–1928) ו־Y. Magen (שנות ה־80 של המאה ה־20), המתארכים את המתחם לימי הורדוס (Vincent תיארך את החומה הנוכחית מאוחר יותר); לפי המסורת האתר הוא האלה הגדולה של יוספוס, ׳שישה ריס מן העיר׳ (מלחמת היהודים 4.533) (היוונית טעונה ציטוט).|تنقيبات E. Mader (1926–1928) وY. Magen (ثمانينيات القرن العشرين)، ويؤرخان الحرم إلى عهد هيرودس (أرّخ Vincent الجدار الحالي بعد ذلك)؛ والموقع بحسب التقليد هو شجرة البطم الكبيرة عند يوسيفوس، ‹على ستة ستاديا من المدينة› (الحرب 4.533) (النص اليوناني لاحقًا).
 The excavated ruins (Mader; Magen).|החורבות החפורות (Mader; Magen).|الأطلال المنقَّبة (Mader؛ Magen).
 Sukenik's excavation (to cite).|החפירה של Sukenik (להביא מקור).|تنقيب Sukenik (المصدر لاحقًا).
-Josephus, War 1.419–421 and Ant. 15.323–325 (to quote); excavations of Corbo and Netzer.|יוספוס, מלחמת היהודים 1.419–421 וקדמוניות 15.323–325 (טעון ציטוט); חפירות Corbo ו־Netzer.|يوسيفوس، الحرب 1.419–421 والعاديات 15.323–325 (النص لاحقًا)؛ تنقيبات Corbo وNetzer.
+Josephus, War 1.419–421 and Ant. 15.323–325 (to quote); excavations of Corbo and Netzer.|יוספוס, מלחמת היהודים 1.419–421 וקדמוניות 15.323–325 (טעון ציטוט); חפירות Corbo ו־Netzer.|يوسيفوس، الحرب اليهودية 1.419–421 والعاديات 15.323–325 (النص لاحقًا)؛ تنقيبات Corbo وNetzer.
 Netzer's excavations (to cite).|חפירות Netzer (להביא מקור).|تنقيبات Netzer (المصدر لاحقًا).
 Excavations: ‘an earthen rampart of likely Middle Bronze Age date was identified on the northern side of Jaffa in Area D’ (A. A. Burke et al., American Journal of Archaeology 121, 2017, p. 92); A. A. Burke (2011) dates it to late MB IIA, with Hyksos scarabs from J. Kaplan's digs. Kaplan's own MB rampart in Area A ‘could not be corroborated’ (Burke et al. 2017, p. 92). No text names Jaffa before 1550 BCE; that it was already called Yapu is an inference. No open-licence plan or photo yet.|חפירות: ׳סוללת עפר, כנראה מתקופת הברונזה התיכונה, זוהתה בצד הצפוני של יפו בשטח D׳ (A. A. Burke et al., American Journal of Archaeology 121, 2017, עמ׳ 92); A. A. Burke (2011) מתארך אותה לסוף הברונזה התיכונה 2א, עם חרפושיות חיקסוסיות מחפירות J. Kaplan. את הסוללה מן הברונזה התיכונה שמצא קפלן עצמו בשטח A ׳לא היה אפשר לאשש׳ (Burke et al. 2017, עמ׳ 92). אף כתובת אינה מזכירה את יפו לפני 1550 לפנה״ס; שכבר נקראה יפו (Yapu) הוא היקש. עדיין אין תוכנית או תצלום ברישיון פתוח.|تنقيبات: ‹حُدّد ساتر ترابي يُرجَّح أنه من العصر البرونزي الأوسط على الجانب الشمالي من يافا في المنطقة D› (A. A. Burke et al., American Journal of Archaeology 121، 2017، ص 92)؛ ويؤرخه A. A. Burke (2011) إلى أواخر العصر البرونزي الأوسط IIA، مع جعارين هكسوسية من تنقيبات J. Kaplan. أما ساتر كابلان نفسه في المنطقة A ‹فلم يمكن إثباته› (Burke et al. 2017، ص 92). ولا نص يذكر يافا قبل 1550 ق.م؛ وكونها سُمّيت آنذاك يابو (Yapu) استنتاج. ولا مخطط أو صورة برخصة مفتوحة بعد.
 The town above the harbour (see the harbour card); Hellenistic remains on the hill (to cite).|העיר שמעל הנמל (ראו את כרטיס הנמל); שרידים הלניסטיים על הגבעה (להביא מקור).|البلدة فوق الميناء (انظر بطاقة الميناء)؛ بقايا هلنستية على التل (المصدر لاحقًا).
@@ -700,7 +455,7 @@ The ridge itself; the excavations since the 19th century.|הרכס עצמו; ה�
 The Bible (1 Kings 6–8); an ostracon from Arad (no. 18) ends ‘בית יהוה הא ישב’, ‘he is staying in the house of YHWH’; Y. Aharoni read this as the Jerusalem Temple, others as the Arad shrine. No remains of the building have been excavated.|המקרא (מלכים א ו–ח); אוסטרקון מערד (מס׳ 18) מסתיים במילים ‘בית יהוה הא ישב’; Y. Aharoni הבין שזה המקדש בירושלים, ואחרים הבינו שזה המקדש שבערד. לא נחפרו שום שרידים של הבניין.|الكتاب المقدس العبري (الملوك الأول 6–8)؛ شقفة مكتوبة من عراد (رقم 18) تنتهي بـ‘בית יהוה הא ישב’، ‹هو مقيم في بيت يهوه›؛ قرأها Y. Aharoni على أنها هيكل أورشليم، وقرأها آخرون معبدَ عراد. ولم تُنقَّب أي بقايا من البناء.
 2 Kings 25:9 (see the Iron Age card).|מלכים ב כה ט (ראו את כרטיס תקופת הברזל).|الملوك الثاني 25:9 (انظر بطاقة العصر الحديدي).
 Ezra 6:15 (Aramaic): ‘וְשֵׁיצִיא בַּיְתָה דְנָה עַד יוֹם תְּלָתָה לִירַח אֲדָר דִּי־הִיא שְׁנַת־שֵׁת לְמַלְכוּת דָּרְיָוֶשׁ מַלְכָּא’, ‘And this house was finished on the third day of the month Adar, which was in the sixth year of the reign of Darius the king’ (JPS 1917).|עזרא ו טו (ארמית): ‘וְשֵׁיצִיא בַּיְתָה דְנָה עַד יוֹם תְּלָתָה לִירַח אֲדָר דִּי־הִיא שְׁנַת־שֵׁת לְמַלְכוּת דָּרְיָוֶשׁ מַלְכָּא’, ׳והבית הזה הושלם ביום השלישי לחודש אדר, היא שנת שש למלכות דריווש המלך׳.|عزرا 6:15 (بالآرامية): ‘וְשֵׁיצִיא בַּיְתָה דְנָה עַד יוֹם תְּלָתָה לִירַח אֲדָר דִּי־הִיא שְׁנַת־שֵׁת לְמַלְכוּת דָּרְיָוֶשׁ מַלְכָּא’، ‹وكمل هذا البيت في اليوم الثالث من شهر أذار، في السنة السادسة من ملك داريوس الملك›.
-Josephus, War 6.435 (see the Roman card).|יוספוס, War 6.435 (ראו את הכרטיס הרומי).|يوسيفوس، War 6.435 (انظر البطاقة الرومانية).
+Josephus, War 6.435 (see the Roman card).|יוספוס, מלחמת היהודים 6.435 (ראו את הכרטיס הרומי).|يوسيفوس، الحرب اليهودية 6.435 (انظر البطاقة الرومانية).
 The Bordeaux Pilgrim (333) on the Temple site: ‘Sunt ibi et statuae duae Adriani, est et non longe de statuas lapis pertusus, ad quem ueniunt Iudaei singulis annis et unguent eum et lamentant se cum gemitu’, ‘There are two statues of Hadrian, and not far from them a pierced stone, to which the Jews come every year, anoint it and lament with groans’ (Geyer, CSEL 39, p. 22).|הנוסע מבורדו (333) על מקום המקדש: ‘Sunt ibi et statuae duae Adriani, est et non longe de statuas lapis pertusus, ad quem ueniunt Iudaei singulis annis et unguent eum et lamentant se cum gemitu’, ׳שני פסלים של הדריאנוס יש שם, ולא רחוק מהם אבן נקובה, שאליה באים היהודים מדי שנה בשנה, מושחים אותה ומקוננים באנחה׳ (Geyer, CSEL 39, עמ׳ 22).|حاج بوردو (333) عن موضع الهيكل: ‘Sunt ibi et statuae duae Adriani, est et non longe de statuas lapis pertusus, ad quem ueniunt Iudaei singulis annis et unguent eum et lamentant se cum gemitu’، ‹هناك تمثالان لهادريان، وغير بعيد عنهما حجر مثقوب، يأتي إليه اليهود كل سنة فيدهنونه وينوحون بأنين› (Geyer, CSEL 39، ص 22).
 The Dome of the Rock's dated inscription (see the Early Islamic card).|הכתובת המתוארכת של כיפת הסלע (ראו את כרטיס התקופה האסלאמית הקדומה).|نقش قبة الصخرة المؤرَّخ (انظر بطاقة الفترة الإسلامية المبكرة).
 To anchor (Mujīr al-Dīn; Ottoman firmans on the Western Wall).|טעון עיגון (מוג׳יר א־דין; פירמאנים עות׳מאניים על הכותל המערבי).|بحاجة إلى إسناد (مجير الدين؛ فرمانات عثمانية عن الحائط الغربي).
@@ -733,7 +488,7 @@ Identification with Joshua 15:9 (to quote); the spring itself.|הזיהוי עם
 Ottoman register 1596; Survey of Western Palestine; Village Statistics 1945 (to cite).|מרשם המס העות׳מאני של 1596; ״סקר פלשתינה המערבית״ (SWP); סטטיסטיקת הכפרים (Village Statistics) 1945 (להביא מקור).|دفتر الضرائب العثماني لسنة 1596؛ مسح فلسطين الغربية (SWP)؛ إحصاءات القرى (Village Statistics) 1945 (المصدر لاحقًا).
 Ezra 2:33; 1 Chronicles 8:12; Yannai (2024).|עזרא ב לג; דברי הימים א ח יב; Yannai (2024).|عزرا 2:33؛ أخبار الأيام الأول 8:12؛ Yannai (2024).
 1 Maccabees 11:34.|מקבים א 11:34.|المكابيين الأول 11:34.
-Josephus, War 3.54–55; coin RPC V.3 68517.|יוספוס, War 3.54–55; מטבע RPC V.3 68517.|يوسيفوس، War 3.54–55؛ قطعة نقد RPC V.3 68517.
+Josephus, War 3.54–55; coin RPC V.3 68517.|יוספוס, מלחמת היהודים 3.54–55; מטבע RPC V.3 68517.|يوسيفوس، الحرب اليهودية 3.54–55؛ قطعة نقد RPC V.3 68517.
 Theodosius, De situ Terrae Sanctae 4.|תאודוסיוס, De situ Terrae Sanctae 4.|ثيودوسيوس، De situ Terrae Sanctae 4.
 al-Muqaddasī (c. 985), in Le Strange (1890), pp. 493–494.|אל־מוקדסי (בערך 985), אצל Le Strange (1890), עמ׳ 493–494.|المقدسي (نحو 985)، عند Le Strange (1890)، ص 493–494.
 William of Tyre 8.1; the Jisr Jindas inscription.|וילהלם מצור 8.1; כתובת גשר ג׳ינדאס.|وليم الصوري 8.1؛ نقش جسر جنداس.
@@ -798,7 +553,7 @@ Excavations: a thin early Persian level (Stratum V, ‘6th–early 5th cent. B.C
 Josephus, Antiquities 13.255 (to quote); the excavated destruction.|יוספוס, קדמוניות 13.255 (טעון ציטוט); החורבן שנחפר.|يوسيفوس، العاديات 13.255 (النص لاحقًا)؛ والدمار المنقَّب.
 Josephus, Antiquities 13.255 (see the Hellenistic card); the excavated destruction.|יוספוס, קדמוניות 13.255 (ראו את הכרטיס ההלניסטי); החורבן שנחפר.|يوسيفوس، العاديات 13.255 (انظر البطاقة الهلنستية)؛ والدمار المنقَّب.
 The mound itself; Bordeaux Pilgrim (333) still places ‘Sechim’ at the foot of Gerizim (see the Joseph's Tomb spot).|התל עצמו; הנוסע מבורדו (333) עדיין ממקם את ‘Sechim’ למרגלות הר גריזים (ראו את הנקודה קבר יוסף).|التل نفسه؛ وما زال حاج بوردو (333) يضع ‘Sechim’ عند سفح جرزيم (انظر نقطة قبر يوسف).
-The city's era on its coins: BMC Palestine p. 50, no. 34, and Hill's proof of the era (see the Roman card); Josephus, War 4.449 (see the Roman card).|מניין השנים של העיר על מטבעותיה: BMC Palestine עמ׳ 50, מס׳ 34, והוכחתו של Hill למניין (ראו את הכרטיס הרומי); יוספוס, מלחמת היהודים 4.449 (ראו את הכרטיס הרומי).|تقويم المدينة على نقودها: BMC Palestine ص 50، رقم 34، وإثبات Hill للتقويم (انظر البطاقة الرومانية)؛ يوسيفوس، الحرب 4.449 (انظر البطاقة الرومانية).
+The city's era on its coins: BMC Palestine p. 50, no. 34, and Hill's proof of the era (see the Roman card); Josephus, War 4.449 (see the Roman card).|מניין השנים של העיר על מטבעותיה: BMC Palestine עמ׳ 50, מס׳ 34, והוכחתו של Hill למניין (ראו את הכרטיס הרומי); יוספוס, מלחמת היהודים 4.449 (ראו את הכרטיס הרומי).|تقويم المدينة على نقودها: BMC Palestine ص 50، رقم 34، وإثبات Hill للتقويم (انظر البطاقة الرومانية)؛ يوسيفوس، الحرب اليهودية 4.449 (انظر البطاقة الرومانية).
 Scholarly consensus, anchor to come (Procopius; John Malalas; the Samaritan chronicles).|הסכמה מחקרית, עוגן יתווסף (פרוקופיוס; יוחנן מללס; הכרוניקות השומרוניות).|إجماع الباحثين، سيُضاف مرتكز (بروكوبيوس؛ يوحنا ملالاس؛ الحوليات السامرية).
 Ibn Baṭṭūṭa (1326) and al-Dimashqī (c. 1300); see the Ayyubid–Mamluk card.|אבן בטוטה (1326) וא־דמשקי (בערך 1300); ראו את הכרטיס האיובי–ממלוכי.|ابن بطوطة (1326) والدمشقي (نحو 1300)؛ انظر البطاقة الأيوبية–المملوكية.
 Excavations of Y. Magen: ‘The archaeological excavations at Mt. Gerizim proved unequivocally that the temple on the mount was built in the middle of the fifth century B.C.E. … The dating of the temple is based on the architecture … the carbon-14 tests … and the pottery vessels and coins that are dated to the fifth century B.C.E.’ (Magen, Biblical Archaeology Society, 6 Sept 2012). Josephus puts the temple's building in Alexander's time; J. Magness questions Magen's date (Journal of Ancient Judaism 16, 2025; to read).|חפירות Y. Magen: ׳החפירות הארכאולוגיות בהר גריזים הוכיחו חד־משמעית שהמקדש על ההר נבנה באמצע המאה החמישית לפנה״ס … תיארוך המקדש מבוסס על האדריכלות … בדיקות פחמן־14 … וכלי החרס והמטבעות המתוארכים למאה החמישית לפנה״ס׳ (Magen, Biblical Archaeology Society, 6 בספטמבר 2012). יוספוס ממקם את בניית המקדש בימי אלכסנדר; J. Magness מפקפקת בתאריך של Magen (Journal of Ancient Judaism 16, 2025; לקריאה).|تنقيبات Y. Magen: ‹أثبتت التنقيبات الأثرية في جبل جرزيم بشكل قاطع أن الهيكل على الجبل بُني في منتصف القرن الخامس ق.م … ويستند تأريخ الهيكل إلى العمارة … وفحوص الكربون-14 … والأواني الفخارية والنقود المؤرَّخة إلى القرن الخامس ق.م› (Magen, Biblical Archaeology Society، 6 أيلول/سبتمبر 2012). ويضع يوسيفوس بناء الهيكل في زمن الإسكندر؛ وتشكّك J. Magness في تاريخ Magen (Journal of Ancient Judaism 16، 2025؛ للقراءة).
