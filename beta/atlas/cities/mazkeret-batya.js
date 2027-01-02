@@ -23,6 +23,7 @@ function perPeriod(from, to, f){
 }
 
 const PERIOD_ANCHORS = STOPS.map(() => null);
+PERIOD_ANCHORS[2] = {"site": "aqir", "status": "draft", "claim": "In 1945 the Mandate government counts 2,480 Arabs at ʿAqir and 450 Jews at Mazkeret Batya (Eqron), side by side.", "shows": "The government's own village list of 1945: its lines for ʿAqir and for the moshava, Ramle sub-district.", "quote": "‘Aqir   2,480   2,480   11,322   3,222   1,281   15,825", "trans": "ʿAqir: population, Arabs 2,480, total 2,480; land in dunams, Arab-owned 11,322, Jewish-owned 3,222, public 1,281, total 15,825.", "where": "Government of Palestine, Village Statistics, 1945, as reprinted by Sami Hadawi (PLO Research Center, Beirut, 1970), Ramle Sub-District, Table I, p. 66. The page in the original 1945 edition is still to check.", "also": [{"claim": "THE SAME LIST, THE MOSHAVA.", "shows": "The same table's line for Mazkeret Batya, under its other name Eqron.", "quote": "Mazkeret Batyah (‘Eqron)   450   450   8,306   299   8,605", "trans": "Mazkeret Batya (Eqron): population, Jews 450, total 450; land in dunams, Jewish-owned 8,306, public 299, total 8,605.", "where": "Same, p. 66."}], "more": ["Hadawi's reprint of Village Statistics 1945 (Ramle Sub-District, Table I)."]};
 
 const SITES = [
   {id:"town", at:[34.8560, 31.8422], side:"right", phases:[
